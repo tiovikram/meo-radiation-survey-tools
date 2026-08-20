@@ -1,0 +1,811 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/29516/NEPP-TR-2017-Berg-15-061-XCKU040-2FFVA1156-Kintex-UltraScale-TN45195.pdf",
+    "title": "Xilinx Kintex-UltraScale Field Programmable Gate Array Single Event Effects (SEE) Heavy-ion Test Report",
+    "date": "2017-09",
+    "document_number": "NEPP-TR-2017-Berg-15-061 / TN45195",
+    "authors": [
+      "Melanie Berg",
+      "Hak Kim",
+      "Anthony Phan",
+      "Christina Seidleck",
+      "Ken Label",
+      "Michael Campola"
+    ],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 25 MeV/amu tune (tests 10/2016 and 3/2017)",
+    "modality": "text",
+    "pages": 51
+  },
+  "parts": [
+    {
+      "part_number": "XCKU040-2FFVA1156",
+      "manufacturer": "Xilinx",
+      "function": "Kintex-UltraScale SRAM-based Field Programmable Gate Array (no embedded mitigation, no embedded processor)",
+      "technology": "TSMC 20 nm planar HPL high-k metal gate (HKMG) process",
+      "lot_date_code": "1509",
+      "sample_size": 5,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 19.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 19.8,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Device current monitored (VCCINT, VCCO, VCCAUX, VCCMGT, VTxRx) throughout heavy-ion testing at room temperature; no latchup-like event observed in the UltraScale series. Highest normal-incidence LET in the facility ion table is 19.8 MeVcm2/mg (Kr); runs were taken to 1e7 particles/cm2.",
+          "source_quotes": [
+            {
+              "quote": "The following lists the history of “SEL-like” events in Xilinx devices: ... Xilinx UltraScale series no latchup-like event observed.",
+              "page": 49
+            },
+            {
+              "quote": "Facility:    Texas A&M University Cyclotron Single Event Effects Test Facility, 25 MeV/amu tune).\nFlux: 1.0x102 to 1.0x105 particles/cm2/s\nFluence: All tests will be run to 1 x 107 particles/cm2 or until destructive or functional events occurred.\nTest Temperature: Room Temperature",
+              "page": 47
+            },
+            {
+              "quote": "Table 12: LET Table\nIon  Energy (MEV/Nucleon)  LET (MeV*cm2/mg) 0°  LET (MeV*cm2/mg) 60 °\nHe 25 .07 .14\nN 25 .9 .18\nNe 25 1.8 3.6\nAr 25 5.5 11.0\nKr 25 19.8 40.0",
+              "page": 47
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.1111e-08,
+          "xs_at_let_mev_cm2_mg": 0.07,
+          "xs_basis": "per design (whole counter-array design; derived as 1/MFTF)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Counter array design under analysis, mitigation scheme: DTMR with partitioning; mean fluence to first system failure (MFTF) read from Figure 31 as approximately 9e+07 particles/cm2 at LET 0.07 MeVcm2/mg; room temperature, TAMU 25 MeV/amu, scrubber on or off (scrubbing did not change the system SEU rate)",
+          "source_quotes": [
+            {
+              "quote": "Figure 31: Kintex-UltraScale Mitigation Study: Counter Arrays Mean Fluence to Failure (MFTF) versus LET",
+              "page": 50
+            },
+            {
+              "quote": "MFTF, for all TMR schemes, is measured as the average fluence to first system failure. However, for BTMR we discriminate between first time to system failure and first time to TMR domain failure.",
+              "page": 46
+            },
+            {
+              "quote": "Table 12: LET Table\nIon  Energy (MEV/Nucleon)  LET (MeV*cm2/mg) 0°  LET (MeV*cm2/mg) 60 °\nHe 25 .07 .14\nN 25 .9 .18\nNe 25 1.8 3.6\nAr 25 5.5 11.0\nKr 25 19.8 40.0",
+              "page": 47
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-08,
+          "xs_at_let_mev_cm2_mg": 0.07,
+          "xs_basis": "per design (whole counter-array design; derived as 1/MFTF)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Counter array design under analysis, mitigation scheme: BTMR with partitioning; mean fluence to first system failure (MFTF) read from Figure 31 as approximately 5e+07 particles/cm2 at LET 0.07 MeVcm2/mg; room temperature, TAMU 25 MeV/amu, scrubber on or off (scrubbing did not change the system SEU rate)",
+          "source_quotes": [
+            {
+              "quote": "Figure 31: Kintex-UltraScale Mitigation Study: Counter Arrays Mean Fluence to Failure (MFTF) versus LET",
+              "page": 50
+            },
+            {
+              "quote": "MFTF, for all TMR schemes, is measured as the average fluence to first system failure. However, for BTMR we discriminate between first time to system failure and first time to TMR domain failure.",
+              "page": 46
+            },
+            {
+              "quote": "Table 12: LET Table\nIon  Energy (MEV/Nucleon)  LET (MeV*cm2/mg) 0°  LET (MeV*cm2/mg) 60 °\nHe 25 .07 .14\nN 25 .9 .18\nNe 25 1.8 3.6\nAr 25 5.5 11.0\nKr 25 19.8 40.0",
+              "page": 47
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.666667e-06,
+          "xs_at_let_mev_cm2_mg": 0.9,
+          "xs_basis": "per design (whole counter-array design; derived as 1/MFTF)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Counter array design under analysis, mitigation scheme: No TMR (unmitigated counter array); mean fluence to first system failure (MFTF) read from Figure 31 as approximately 6e+05 particles/cm2 at LET 0.9 MeVcm2/mg; room temperature, TAMU 25 MeV/amu, scrubber on or off (scrubbing did not change the system SEU rate)",
+          "source_quotes": [
+            {
+              "quote": "Figure 31: Kintex-UltraScale Mitigation Study: Counter Arrays Mean Fluence to Failure (MFTF) versus LET",
+              "page": 50
+            },
+            {
+              "quote": "MFTF, for all TMR schemes, is measured as the average fluence to first system failure. However, for BTMR we discriminate between first time to system failure and first time to TMR domain failure.",
+              "page": 46
+            },
+            {
+              "quote": "Table 12: LET Table\nIon  Energy (MEV/Nucleon)  LET (MeV*cm2/mg) 0°  LET (MeV*cm2/mg) 60 °\nHe 25 .07 .14\nN 25 .9 .18\nNe 25 1.8 3.6\nAr 25 5.5 11.0\nKr 25 19.8 40.0",
+              "page": 47
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.857143e-06,
+          "xs_at_let_mev_cm2_mg": 0.9,
+          "xs_basis": "per design (whole counter-array design; derived as 1/MFTF)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Counter array design under analysis, mitigation scheme: LTMR (local TMR); mean fluence to first system failure (MFTF) read from Figure 31 as approximately 3.5e+05 particles/cm2 at LET 0.9 MeVcm2/mg; room temperature, TAMU 25 MeV/amu, scrubber on or off (scrubbing did not change the system SEU rate)",
+          "source_quotes": [
+            {
+              "quote": "Figure 31: Kintex-UltraScale Mitigation Study: Counter Arrays Mean Fluence to Failure (MFTF) versus LET",
+              "page": 50
+            },
+            {
+              "quote": "MFTF, for all TMR schemes, is measured as the average fluence to first system failure. However, for BTMR we discriminate between first time to system failure and first time to TMR domain failure.",
+              "page": 46
+            },
+            {
+              "quote": "Table 12: LET Table\nIon  Energy (MEV/Nucleon)  LET (MeV*cm2/mg) 0°  LET (MeV*cm2/mg) 60 °\nHe 25 .07 .14\nN 25 .9 .18\nNe 25 1.8 3.6\nAr 25 5.5 11.0\nKr 25 19.8 40.0",
+              "page": 47
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.5e-06,
+          "xs_at_let_mev_cm2_mg": 0.9,
+          "xs_basis": "per design (whole counter-array design; derived as 1/MFTF)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Counter array design under analysis, mitigation scheme: BTMR with partitioning; mean fluence to first system failure (MFTF) read from Figure 31 as approximately 4e+05 particles/cm2 at LET 0.9 MeVcm2/mg; room temperature, TAMU 25 MeV/amu, scrubber on or off (scrubbing did not change the system SEU rate)",
+          "source_quotes": [
+            {
+              "quote": "Figure 31: Kintex-UltraScale Mitigation Study: Counter Arrays Mean Fluence to Failure (MFTF) versus LET",
+              "page": 50
+            },
+            {
+              "quote": "MFTF, for all TMR schemes, is measured as the average fluence to first system failure. However, for BTMR we discriminate between first time to system failure and first time to TMR domain failure.",
+              "page": 46
+            },
+            {
+              "quote": "Table 12: LET Table\nIon  Energy (MEV/Nucleon)  LET (MeV*cm2/mg) 0°  LET (MeV*cm2/mg) 60 °\nHe 25 .07 .14\nN 25 .9 .18\nNe 25 1.8 3.6\nAr 25 5.5 11.0\nKr 25 19.8 40.0",
+              "page": 47
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.6667e-08,
+          "xs_at_let_mev_cm2_mg": 0.9,
+          "xs_basis": "per design (whole counter-array design; derived as 1/MFTF)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Counter array design under analysis, mitigation scheme: DTMR without partitioning; mean fluence to first system failure (MFTF) read from Figure 31 as approximately 1.5e+07 particles/cm2 at LET 0.9 MeVcm2/mg; room temperature, TAMU 25 MeV/amu, scrubber on or off (scrubbing did not change the system SEU rate)",
+          "source_quotes": [
+            {
+              "quote": "Figure 31: Kintex-UltraScale Mitigation Study: Counter Arrays Mean Fluence to Failure (MFTF) versus LET",
+              "page": 50
+            },
+            {
+              "quote": "MFTF, for all TMR schemes, is measured as the average fluence to first system failure. However, for BTMR we discriminate between first time to system failure and first time to TMR domain failure.",
+              "page": 46
+            },
+            {
+              "quote": "Table 12: LET Table\nIon  Energy (MEV/Nucleon)  LET (MeV*cm2/mg) 0°  LET (MeV*cm2/mg) 60 °\nHe 25 .07 .14\nN 25 .9 .18\nNe 25 1.8 3.6\nAr 25 5.5 11.0\nKr 25 19.8 40.0",
+              "page": 47
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.25e-05,
+          "xs_at_let_mev_cm2_mg": 1.8,
+          "xs_basis": "per design (whole counter-array design; derived as 1/MFTF)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Counter array design under analysis, mitigation scheme: No TMR (unmitigated counter array); mean fluence to first system failure (MFTF) read from Figure 31 as approximately 8e+04 particles/cm2 at LET 1.8 MeVcm2/mg; room temperature, TAMU 25 MeV/amu, scrubber on or off (scrubbing did not change the system SEU rate)",
+          "source_quotes": [
+            {
+              "quote": "Figure 31: Kintex-UltraScale Mitigation Study: Counter Arrays Mean Fluence to Failure (MFTF) versus LET",
+              "page": 50
+            },
+            {
+              "quote": "MFTF, for all TMR schemes, is measured as the average fluence to first system failure. However, for BTMR we discriminate between first time to system failure and first time to TMR domain failure.",
+              "page": 46
+            },
+            {
+              "quote": "Table 12: LET Table\nIon  Energy (MEV/Nucleon)  LET (MeV*cm2/mg) 0°  LET (MeV*cm2/mg) 60 °\nHe 25 .07 .14\nN 25 .9 .18\nNe 25 1.8 3.6\nAr 25 5.5 11.0\nKr 25 19.8 40.0",
+              "page": 47
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.090909e-06,
+          "xs_at_let_mev_cm2_mg": 1.8,
+          "xs_basis": "per design (whole counter-array design; derived as 1/MFTF)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Counter array design under analysis, mitigation scheme: LTMR (local TMR); mean fluence to first system failure (MFTF) read from Figure 31 as approximately 1.1e+05 particles/cm2 at LET 1.8 MeVcm2/mg; room temperature, TAMU 25 MeV/amu, scrubber on or off (scrubbing did not change the system SEU rate)",
+          "source_quotes": [
+            {
+              "quote": "Figure 31: Kintex-UltraScale Mitigation Study: Counter Arrays Mean Fluence to Failure (MFTF) versus LET",
+              "page": 50
+            },
+            {
+              "quote": "MFTF, for all TMR schemes, is measured as the average fluence to first system failure. However, for BTMR we discriminate between first time to system failure and first time to TMR domain failure.",
+              "page": 46
+            },
+            {
+              "quote": "Table 12: LET Table\nIon  Energy (MEV/Nucleon)  LET (MeV*cm2/mg) 0°  LET (MeV*cm2/mg) 60 °\nHe 25 .07 .14\nN 25 .9 .18\nNe 25 1.8 3.6\nAr 25 5.5 11.0\nKr 25 19.8 40.0",
+              "page": 47
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.8181818e-05,
+          "xs_at_let_mev_cm2_mg": 1.8,
+          "xs_basis": "per design (whole counter-array design; derived as 1/MFTF)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Counter array design under analysis, mitigation scheme: BTMR with partitioning; mean fluence to first system failure (MFTF) read from Figure 31 as approximately 5.5e+04 particles/cm2 at LET 1.8 MeVcm2/mg; room temperature, TAMU 25 MeV/amu, scrubber on or off (scrubbing did not change the system SEU rate)",
+          "source_quotes": [
+            {
+              "quote": "Figure 31: Kintex-UltraScale Mitigation Study: Counter Arrays Mean Fluence to Failure (MFTF) versus LET",
+              "page": 50
+            },
+            {
+              "quote": "MFTF, for all TMR schemes, is measured as the average fluence to first system failure. However, for BTMR we discriminate between first time to system failure and first time to TMR domain failure.",
+              "page": 46
+            },
+            {
+              "quote": "Table 12: LET Table\nIon  Energy (MEV/Nucleon)  LET (MeV*cm2/mg) 0°  LET (MeV*cm2/mg) 60 °\nHe 25 .07 .14\nN 25 .9 .18\nNe 25 1.8 3.6\nAr 25 5.5 11.0\nKr 25 19.8 40.0",
+              "page": 47
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.85714e-07,
+          "xs_at_let_mev_cm2_mg": 1.8,
+          "xs_basis": "per design (whole counter-array design; derived as 1/MFTF)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Counter array design under analysis, mitigation scheme: DTMR with partitioning; mean fluence to first system failure (MFTF) read from Figure 31 as approximately 3.5e+06 particles/cm2 at LET 1.8 MeVcm2/mg; room temperature, TAMU 25 MeV/amu, scrubber on or off (scrubbing did not change the system SEU rate)",
+          "source_quotes": [
+            {
+              "quote": "Figure 31: Kintex-UltraScale Mitigation Study: Counter Arrays Mean Fluence to Failure (MFTF) versus LET",
+              "page": 50
+            },
+            {
+              "quote": "MFTF, for all TMR schemes, is measured as the average fluence to first system failure. However, for BTMR we discriminate between first time to system failure and first time to TMR domain failure.",
+              "page": 46
+            },
+            {
+              "quote": "Table 12: LET Table\nIon  Energy (MEV/Nucleon)  LET (MeV*cm2/mg) 0°  LET (MeV*cm2/mg) 60 °\nHe 25 .07 .14\nN 25 .9 .18\nNe 25 1.8 3.6\nAr 25 5.5 11.0\nKr 25 19.8 40.0",
+              "page": 47
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.55556e-07,
+          "xs_at_let_mev_cm2_mg": 1.8,
+          "xs_basis": "per design (whole counter-array design; derived as 1/MFTF)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Counter array design under analysis, mitigation scheme: DTMR without partitioning; mean fluence to first system failure (MFTF) read from Figure 31 as approximately 1.8e+06 particles/cm2 at LET 1.8 MeVcm2/mg; room temperature, TAMU 25 MeV/amu, scrubber on or off (scrubbing did not change the system SEU rate)",
+          "source_quotes": [
+            {
+              "quote": "Figure 31: Kintex-UltraScale Mitigation Study: Counter Arrays Mean Fluence to Failure (MFTF) versus LET",
+              "page": 50
+            },
+            {
+              "quote": "MFTF, for all TMR schemes, is measured as the average fluence to first system failure. However, for BTMR we discriminate between first time to system failure and first time to TMR domain failure.",
+              "page": 46
+            },
+            {
+              "quote": "Table 12: LET Table\nIon  Energy (MEV/Nucleon)  LET (MeV*cm2/mg) 0°  LET (MeV*cm2/mg) 60 °\nHe 25 .07 .14\nN 25 .9 .18\nNe 25 1.8 3.6\nAr 25 5.5 11.0\nKr 25 19.8 40.0",
+              "page": 47
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.6923077e-05,
+          "xs_at_let_mev_cm2_mg": 5.5,
+          "xs_basis": "per design (whole counter-array design; derived as 1/MFTF)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Counter array design under analysis, mitigation scheme: No TMR (unmitigated counter array); mean fluence to first system failure (MFTF) read from Figure 31 as approximately 1.3e+04 particles/cm2 at LET 5.5 MeVcm2/mg; room temperature, TAMU 25 MeV/amu, scrubber on or off (scrubbing did not change the system SEU rate)",
+          "source_quotes": [
+            {
+              "quote": "Figure 31: Kintex-UltraScale Mitigation Study: Counter Arrays Mean Fluence to Failure (MFTF) versus LET",
+              "page": 50
+            },
+            {
+              "quote": "MFTF, for all TMR schemes, is measured as the average fluence to first system failure. However, for BTMR we discriminate between first time to system failure and first time to TMR domain failure.",
+              "page": 46
+            },
+            {
+              "quote": "Table 12: LET Table\nIon  Energy (MEV/Nucleon)  LET (MeV*cm2/mg) 0°  LET (MeV*cm2/mg) 60 °\nHe 25 .07 .14\nN 25 .9 .18\nNe 25 1.8 3.6\nAr 25 5.5 11.0\nKr 25 19.8 40.0",
+              "page": 47
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.000133333333,
+          "xs_at_let_mev_cm2_mg": 5.5,
+          "xs_basis": "per design (whole counter-array design; derived as 1/MFTF)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Counter array design under analysis, mitigation scheme: BTMR with partitioning; mean fluence to first system failure (MFTF) read from Figure 31 as approximately 7.5e+03 particles/cm2 at LET 5.5 MeVcm2/mg; room temperature, TAMU 25 MeV/amu, scrubber on or off (scrubbing did not change the system SEU rate)",
+          "source_quotes": [
+            {
+              "quote": "Figure 31: Kintex-UltraScale Mitigation Study: Counter Arrays Mean Fluence to Failure (MFTF) versus LET",
+              "page": 50
+            },
+            {
+              "quote": "MFTF, for all TMR schemes, is measured as the average fluence to first system failure. However, for BTMR we discriminate between first time to system failure and first time to TMR domain failure.",
+              "page": 46
+            },
+            {
+              "quote": "Table 12: LET Table\nIon  Energy (MEV/Nucleon)  LET (MeV*cm2/mg) 0°  LET (MeV*cm2/mg) 60 °\nHe 25 .07 .14\nN 25 .9 .18\nNe 25 1.8 3.6\nAr 25 5.5 11.0\nKr 25 19.8 40.0",
+              "page": 47
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.428571e-06,
+          "xs_at_let_mev_cm2_mg": 5.5,
+          "xs_basis": "per design (whole counter-array design; derived as 1/MFTF)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Counter array design under analysis, mitigation scheme: DTMR (partitioned and unpartitioned, overlapping in the figure); mean fluence to first system failure (MFTF) read from Figure 31 as approximately 7e+05 particles/cm2 at LET 5.5 MeVcm2/mg; room temperature, TAMU 25 MeV/amu, scrubber on or off (scrubbing did not change the system SEU rate)",
+          "source_quotes": [
+            {
+              "quote": "Figure 31: Kintex-UltraScale Mitigation Study: Counter Arrays Mean Fluence to Failure (MFTF) versus LET",
+              "page": 50
+            },
+            {
+              "quote": "MFTF, for all TMR schemes, is measured as the average fluence to first system failure. However, for BTMR we discriminate between first time to system failure and first time to TMR domain failure.",
+              "page": 46
+            },
+            {
+              "quote": "Table 12: LET Table\nIon  Energy (MEV/Nucleon)  LET (MeV*cm2/mg) 0°  LET (MeV*cm2/mg) 60 °\nHe 25 .07 .14\nN 25 .9 .18\nNe 25 1.8 3.6\nAr 25 5.5 11.0\nKr 25 19.8 40.0",
+              "page": 47
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-11,
+          "xs_at_let_mev_cm2_mg": 2.0,
+          "xs_basis": "per configuration bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "Configuration memory SEU cross-section for the 20 nm Kintex UltraScale, taken from prior work (David Lee et al.) and reproduced in Figure 30 as a placeholder; this document's own configuration data were still being analysed. Read off the plotted UltraScale curve.",
+          "source_quotes": [
+            {
+              "quote": "Figure 30: Previous testing Configuration Memory SEU Cross-Sections: David Lee et. al. “Single-Event Characterization of the 20 nm Xilinx Kintex UltraScale Field-Programmable Gate Array under Heavy Ion Irradiation,” https://www.osti.gov/scitech/servlets/purl/1263983",
+              "page": 49
+            },
+            {
+              "quote": "Configuration data from heavy-ion tests are currently being analyzed and will be published in the next version of the test report. As a place marker, configuration data from David Lee et. al. “Single-Event Characterization of the 20 nm Xilinx Kintex UltraScale Field-Programmable Gate Array under Heavy Ion Irradiation,” https://www.osti.gov/scitech/servlets/purl/1263983. The data is shown in Figure 30.",
+              "page": 48
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3e-10,
+          "xs_at_let_mev_cm2_mg": 5.0,
+          "xs_basis": "per configuration bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "Configuration memory SEU cross-section for the 20 nm Kintex UltraScale, taken from prior work (David Lee et al.) and reproduced in Figure 30 as a placeholder; this document's own configuration data were still being analysed. Read off the plotted UltraScale curve.",
+          "source_quotes": [
+            {
+              "quote": "Figure 30: Previous testing Configuration Memory SEU Cross-Sections: David Lee et. al. “Single-Event Characterization of the 20 nm Xilinx Kintex UltraScale Field-Programmable Gate Array under Heavy Ion Irradiation,” https://www.osti.gov/scitech/servlets/purl/1263983",
+              "page": 49
+            },
+            {
+              "quote": "Configuration data from heavy-ion tests are currently being analyzed and will be published in the next version of the test report. As a place marker, configuration data from David Lee et. al. “Single-Event Characterization of the 20 nm Xilinx Kintex UltraScale Field-Programmable Gate Array under Heavy Ion Irradiation,” https://www.osti.gov/scitech/servlets/purl/1263983. The data is shown in Figure 30.",
+              "page": 48
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9e-10,
+          "xs_at_let_mev_cm2_mg": 10.0,
+          "xs_basis": "per configuration bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "Configuration memory SEU cross-section for the 20 nm Kintex UltraScale, taken from prior work (David Lee et al.) and reproduced in Figure 30 as a placeholder; this document's own configuration data were still being analysed. Read off the plotted UltraScale curve.",
+          "source_quotes": [
+            {
+              "quote": "Figure 30: Previous testing Configuration Memory SEU Cross-Sections: David Lee et. al. “Single-Event Characterization of the 20 nm Xilinx Kintex UltraScale Field-Programmable Gate Array under Heavy Ion Irradiation,” https://www.osti.gov/scitech/servlets/purl/1263983",
+              "page": 49
+            },
+            {
+              "quote": "Configuration data from heavy-ion tests are currently being analyzed and will be published in the next version of the test report. As a place marker, configuration data from David Lee et. al. “Single-Event Characterization of the 20 nm Xilinx Kintex UltraScale Field-Programmable Gate Array under Heavy Ion Irradiation,” https://www.osti.gov/scitech/servlets/purl/1263983. The data is shown in Figure 30.",
+              "page": 48
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.2e-09,
+          "xs_at_let_mev_cm2_mg": 20.0,
+          "xs_basis": "per configuration bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "Configuration memory SEU cross-section for the 20 nm Kintex UltraScale, taken from prior work (David Lee et al.) and reproduced in Figure 30 as a placeholder; this document's own configuration data were still being analysed. Read off the plotted UltraScale curve.",
+          "source_quotes": [
+            {
+              "quote": "Figure 30: Previous testing Configuration Memory SEU Cross-Sections: David Lee et. al. “Single-Event Characterization of the 20 nm Xilinx Kintex UltraScale Field-Programmable Gate Array under Heavy Ion Irradiation,” https://www.osti.gov/scitech/servlets/purl/1263983",
+              "page": 49
+            },
+            {
+              "quote": "Configuration data from heavy-ion tests are currently being analyzed and will be published in the next version of the test report. As a place marker, configuration data from David Lee et. al. “Single-Event Characterization of the 20 nm Xilinx Kintex UltraScale Field-Programmable Gate Array under Heavy Ion Irradiation,” https://www.osti.gov/scitech/servlets/purl/1263983. The data is shown in Figure 30.",
+              "page": 48
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.6e-09,
+          "xs_at_let_mev_cm2_mg": 65.0,
+          "xs_basis": "per configuration bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "Configuration memory SEU cross-section for the 20 nm Kintex UltraScale, taken from prior work (David Lee et al.) and reproduced in Figure 30 as a placeholder; this document's own configuration data were still being analysed. Read off the plotted UltraScale curve.",
+          "source_quotes": [
+            {
+              "quote": "Figure 30: Previous testing Configuration Memory SEU Cross-Sections: David Lee et. al. “Single-Event Characterization of the 20 nm Xilinx Kintex UltraScale Field-Programmable Gate Array under Heavy Ion Irradiation,” https://www.osti.gov/scitech/servlets/purl/1263983",
+              "page": 49
+            },
+            {
+              "quote": "Configuration data from heavy-ion tests are currently being analyzed and will be published in the next version of the test report. As a place marker, configuration data from David Lee et. al. “Single-Event Characterization of the 20 nm Xilinx Kintex UltraScale Field-Programmable Gate Array under Heavy Ion Irradiation,” https://www.osti.gov/scitech/servlets/purl/1263983. The data is shown in Figure 30.",
+              "page": 48
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Part-number mismatch: the index lists 'XCKU040-1LFFVA1156I Kintex-UltraScale' and Table 1's caption says 'General XCKU040-1LFFVA1156I Features', but the DUT is stated in Section 3.1 and Table 2 as XCKU040-2FFVA1156 (lot date code 1509). document.reference uses the index string; part_number uses the DUT as tested.",
+        "Counter-array results are published only as Mean Fluence To Failure (MFTF, particles/cm2) versus LET in Figure 31, which has no schema home. Each MFTF point is recorded as a design-level cross-section derived as 1/MFTF, with the MFTF value quoted in the condition; this derivation assumes Poisson statistics for first system failure.",
+        "Figure 31 MFTF values are read from a log-axis scatter plot with heavily overlapping markers at LET ~0.07 and ~5.5; 1-2 significant figures at best, figure-derived, low confidence. Not every series is resolvable at every LET.",
+        "Figure 30 configuration-memory cross-sections are NOT this document's measurement: they are reproduced from David Lee et al. as a placeholder while this campaign's configuration data were being analysed. Recorded with provenance 'quoted_heritage'; values read off the plotted curve.",
+        "Table 12 typo: the N ion is listed as LET 0.9 at 0 degrees and 0.18 at 60 degrees; the 60-degree value should be about 1.8 (1/cos60 = 2x).",
+        "The SEL statement is a qualitative, series-level assertion ('Xilinx UltraScale series no latchup-like event observed') with no stated maximum LET, temperature margin, or fluence for the SEL screen specifically. let_threshold 19.8 uses the highest normal-incidence LET in Table 12; the counter-array figures only show data to LET 5.5, so the true SEL bound may be lower. The 1e-7 limiting cross-section is derived from the stated 1e7 particles/cm2 run fluence.",
+        "MFTF for BTMR distinguishes first time to system failure from first time to TMR domain failure; Figure 31's BTMR points are not labelled as to which is plotted.",
+        "No BRAM cross-section, no SEFI cross-section and no per-DFF/data-path cross-sections are reported numerically in this revision; the report defines the framework (Pconfiguration, P(fs)functionalLogic, PSEFI) but publishes only the counter-array MFTF study.",
+        "DUTs were mechanically thinned to a target of 120 um or below (Ultra Tec ASAP-1)."
+      ],
+      "notes": "Five populated boards with XCKU040-2FFVA1156 were available. Mitigation study conclusion: DTMR is the strongest scheme in an SRAM-based FPGA; BTMR may be acceptable for flushable designs; LTMR is not acceptable in SRAM-based FPGAs; partitioning may not be necessary; GTMR is discouraged because clock skew is hard to control. Scrubbing was found not to affect the system SEU rate."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

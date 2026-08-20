@@ -1,0 +1,577 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/docs/tasks/040-Microelectronics-Nonvolatile-Memory/NEPP-NASA-TM-23-009-MTFDHBK256TDP-2024June-Wilcox-20240011158.pdf",
+    "title": "Heavy Ion Test Report Micron MTFDHBK256TDP-1AT12AIYY NVMe Solid-State Drive (NASA/TM-20240011158, REAG 23-009)",
+    "date": "2024-06-11",
+    "document_number": "NASA/TM-20240011158 (REAG Tracking ID 23-009)",
+    "authors": [
+      "Edward P. Wilcox"
+    ],
+    "test_facility": "Brookhaven National Lab - NASA Space Radiation Laboratory (NSRL). Heavy ion, in-air, ambient room temperature, supply 3.3 V. Beams / LET listed as 190/Fe, 460/Ag, 170/Ag, 380/Bi (MeV/amu / ion). Flux: varies. Fluence: testing generally conducted until unrecoverable failure; certain runs completed at 1e5/cm2.",
+    "modality": "text",
+    "pages": 22
+  },
+  "parts": [
+    {
+      "part_number": "MTFDHBK256TDP-1AT12AIYY",
+      "manufacturer": "Micron",
+      "function": "256 GB NVMe (non-volatile memory express) solid-state drive, Micron 2100AI/AT family; M.2 2230 module, industrial grade board carrying automotive-grade (+105 C) BGA parts. Provisioned from the factory as 256 GB triple-level cell (TLC); certain devices reconfigured to 100% single-level cell (SLC) at 1/3 total capacity using Micron's diagnostic and device management CLI software.",
+      "technology": "NAND Flash",
+      "lot_date_code": "3BA22 and 3PA22",
+      "sample_size": 13,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 9.1,
+          "let_threshold_upper_mev_cm2_mg": 17.3,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "UNRECOVERABLE (destructive at the system level) failure threshold, SLC configuration. Device reconfigured to 100% SLC at 1/3 capacity; scope is the ENTIRE DEVICE; active pseudorandom 1 GB write/read loops over 1024 random 1 MB locations; 3.3 V, ambient room temperature, in-air; 6 unique parts tested. An unrecoverable failure is one where a power cycle had no effect and the SSD would no longer mount in an operating system, even as a bare block-level device. Threshold bracketed 9.1 < LETth < 17.3 MeVcm2/mg; the fluence reached at the highest PASSING LET (9.1) was 1e5/cm2, far below a standard acceptance level of 1e7/cm2.",
+          "source_quotes": [
+            {
+              "quote": "Unrecoverable events occurred with an LET threshold between 2.5 and 5.1 MeVcm2/mg in triple-level cell (TLC) mode and with an LET threshold between 9.1 and 17.3 MeVcm2/mg in single-level cell (SLC) mode.",
+              "page": 6
+            },
+            {
+              "quote": "Micron       Entire          6                  9.1 < x < 17.3                     1x105/cm2\n (SLC)        Device",
+              "page": 17
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 2.5,
+          "let_threshold_upper_mev_cm2_mg": 5.1,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "UNRECOVERABLE (destructive at the system level) failure threshold, TLC configuration (as-shipped 256 GB TLC). Scope is the ENTIRE DEVICE; active pseudorandom 1 GB write/read loops; 3.3 V, ambient room temperature, in-air; 7 unique parts tested. Threshold bracketed 2.5 < LETth < 5.1 MeVcm2/mg; the fluence reached at the highest PASSING LET (2.5) was 9.4e4/cm2.",
+          "source_quotes": [
+            {
+              "quote": "Unrecoverable events occurred with an LET threshold between 2.5 and 5.1 MeVcm2/mg in triple-level cell (TLC) mode and with an LET threshold between 9.1 and 17.3 MeVcm2/mg in single-level cell (SLC) mode.",
+              "page": 6
+            },
+            {
+              "quote": "Micron       Entire          7                  2.5 < x < 5.1                     9.4x104/cm2\n (TLC)        Device",
+              "page": 17
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.3e-5,
+          "xs_at_let_mev_cm2_mg": 2.5,
+          "xs_basis": "per device (whole SSD); derived as total timeout events / total fluence = 2 / 1.55e5 = 1.3e-5 cm2, i.e. 1/MFBF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SLC configuration, LET 2.5 MeVcm2/mg, random read/write test mode, 3.3 V, ambient room temperature. Table II row: 2 total timeout events in 1.55e5/cm2, MFBF 7.75e4/cm2. Events counted here are ALL system-level timeout events, both recoverable-by-power-cycle and unrecoverable; the report does not separate them by LET in Table II.",
+          "source_quotes": [
+            {
+              "quote": "SLC       2.5        2                       1.55E+05          7.75E+04",
+              "page": 16
+            },
+            {
+              "quote": "Table II. Total events observed at each test configuration\n              xLC       LET        Total Timeout         Total Fluence             MFBF\n                                      Events",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.9e-5,
+          "xs_at_let_mev_cm2_mg": 5.1,
+          "xs_basis": "per device (whole SSD); derived as total timeout events / total fluence = 25 / 3.62e5 = 6.9e-5 cm2, i.e. 1/MFBF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SLC configuration, LET 5.1 MeVcm2/mg, random read/write test mode, 3.3 V, ambient room temperature. Table II row: 25 total timeout events in 3.62e5/cm2, MFBF 1.45e4/cm2. Recoverable and unrecoverable events combined.",
+          "source_quotes": [
+            {
+              "quote": "SLC       5.1        25                      3.62E+05          1.45E+04",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8e-05,
+          "xs_at_let_mev_cm2_mg": 9.1,
+          "xs_basis": "per device (whole SSD); derived as total timeout events / total fluence = 8 / 9.99e4 = 8.0e-5 cm2, i.e. 1/MFBF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SLC configuration, LET 9.1 MeVcm2/mg (170 MeV/amu Ag), random read/write test mode, 3.3 V, ambient room temperature. Table II row: 8 total timeout events in 9.99e4/cm2, MFBF 1.25e4/cm2. This is the highest PASSING LET for SLC - no unrecoverable failure occurred here. Recoverable and unrecoverable events combined.",
+          "source_quotes": [
+            {
+              "quote": "SLC       9.1        8                       9.99E+04          1.25E+04",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.00026,
+          "xs_at_let_mev_cm2_mg": 17.3,
+          "xs_basis": "per device (whole SSD); derived as total timeout events / total fluence = 15 / 5.79e4 = 2.6e-4 cm2, i.e. 1/MFBF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SLC configuration, LET 17.3 MeVcm2/mg (380 MeV/amu Bi), random read/write test mode, 3.3 V, ambient room temperature. Table II row: 15 total timeout events in 5.79e4/cm2, MFBF 3.86e3/cm2. Unrecoverable failures occurred at this LET in SLC mode. Recoverable and unrecoverable events combined.",
+          "source_quotes": [
+            {
+              "quote": "SLC       17.3       15                      5.79E+04          3.86E+03",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.1e-5,
+          "xs_at_let_mev_cm2_mg": 2.5,
+          "xs_basis": "per device (whole SSD); derived as total timeout events / total fluence = 1 / 9.38e4 = 1.1e-5 cm2, i.e. 1/MFBF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "TLC configuration, LET 2.5 MeVcm2/mg, random read/write test mode, 3.3 V, ambient room temperature. Table II row: 1 total timeout event in 9.38e4/cm2, MFBF 9.38e4/cm2. Single-event statistics - the derived cross section carries roughly 100% Poisson uncertainty. This is the highest PASSING LET for TLC.",
+          "source_quotes": [
+            {
+              "quote": "TLC       2.5        1                       9.38E+04          9.38E+04",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.00014,
+          "xs_at_let_mev_cm2_mg": 5.1,
+          "xs_basis": "per device (whole SSD); derived as total timeout events / total fluence = 11 / 7.89e4 = 1.4e-4 cm2, i.e. 1/MFBF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "TLC configuration, LET 5.1 MeVcm2/mg, random read/write test mode, 3.3 V, ambient room temperature. Table II row: 11 total timeout events in 7.89e4/cm2, MFBF 7.17e3/cm2. Unrecoverable failures occurred at this LET in TLC mode.",
+          "source_quotes": [
+            {
+              "quote": "TLC       5.1        11                      7.89E+04          7.17E+03",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0003,
+          "xs_at_let_mev_cm2_mg": 9.1,
+          "xs_basis": "per device (whole SSD); derived as total timeout events / total fluence = 12 / 3.94e4 = 3.0e-4 cm2, i.e. 1/MFBF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "TLC configuration, LET 9.1 MeVcm2/mg (170 MeV/amu Ag), random read/write test mode, 3.3 V, ambient room temperature. Table II row: 12 total timeout events in 3.94e4/cm2, MFBF 3.28e3/cm2.",
+          "source_quotes": [
+            {
+              "quote": "TLC       9.1        12                      3.94E+04          3.28E+03",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0004,
+          "xs_at_let_mev_cm2_mg": 17.3,
+          "xs_basis": "per device (whole SSD); derived as total timeout events / total fluence = 9 / 2.23e4 = 4.0e-4 cm2, i.e. 1/MFBF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "TLC configuration, LET 17.3 MeVcm2/mg (380 MeV/amu Bi), random read/write test mode, 3.3 V, ambient room temperature. Table II row: 9 total timeout events in 2.23e4/cm2, MFBF 2.48e3/cm2. Highest-LET, highest-cross-section point of the campaign.",
+          "source_quotes": [
+            {
+              "quote": "TLC       17.3       9                       2.23E+04          2.48E+03",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 17.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "NO CLEAR SEL SIGNATURE at the highest LET tested (17.3 MeVcm2/mg, 380 MeV/amu Bi), room temperature only, 3.3 V. No evidence of sustained high-current events. The single anomalous high-current observation (device #26 at LET 9.1, static biased, 295 mA) is recorded as a separate see[] record and could not be positively distinguished from a functional interrupt; see flags. The report explicitly recommends a closer look at physical SEL at elevated temperature. NO CROSS SECTION OR FLUENCE for an SEL-specific limit is quoted for this statement, so no limiting cross section is derived here.",
+          "source_quotes": [
+            {
+              "quote": "Tests were performed at room temperature, and no evidence of sustained high-current events was observed at the highest LET (17.3 MeVcm2/mg).",
+              "page": 6
+            },
+            {
+              "quote": "No clear signatures for single-event latchup were observed during this room-temperature test. A single irradiation did show what appears to be a high-current event (Fig. 11) but this was only noticeable during a static irradiation.",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.5e-6,
+          "xs_at_let_mev_cm2_mg": 9.1,
+          "xs_basis": "per device (whole SSD); derived as 1/fluence for a zero-event run, 1/4.02e5 = 2.5e-6 cm2",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "UNBIASED irradiation, zero system-level memory errors. Device #27, TLC configuration, 170 MeV/amu Ag, LET 9.1 MeVcm2/mg. Power supply disabled and USB physically unplugged. Two runs totalling 4.02e5/cm2 (1.02e5 at 3000/cm2/spill and 3.00e5 at 14000/cm2/spill). No memory errors at the system level after irradiation; device read and wrote nominally. Limiting cross section derived as 1/4.02e5 per the v2.7 addendum; the report quotes no cross section.",
+          "source_quotes": [
+            {
+              "quote": "Device #27 is a TLC device irradiated with 170 MeV/amu Ag (LET 9.1 MeVcm2/mg). Two runs totaled 4.02x105/cm2 with a flux per spill of 3000/cm2/spill (fluence 1.02x105) and 14000/cm2/spill (fluence 3.00x105/cm2). In each case no memory errors were observed at the system level after irradiation, and the device read and wrote nominally.",
+              "page": 18
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.3e-6,
+          "xs_at_let_mev_cm2_mg": 17.3,
+          "xs_basis": "per device (whole SSD); derived as 1/fluence for a zero-event run, 1/3.00e5 = 3.3e-6 cm2",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "UNBIASED irradiation, zero system-level memory errors. Device #21, SLC configuration, 380 MeV/amu Bi, LET 17.3 MeVcm2/mg, single run of 3.00e5/cm2 at a flux of 7000/cm2/spill. No memory errors at the system level after irradiation; device read and wrote nominally. Limiting cross section derived as 1/3.00e5 per the v2.7 addendum.",
+          "source_quotes": [
+            {
+              "quote": "Device #21 is an SLC device irradiated with 380 MeV/amu Bi (LET 17.3 MeVcm2/mg). A single run of 3.00x105/cm2 with a flux of 7000/cm2/spill was performed. No memory errors were observed at the system level after irradiation, and the device read and wrote nominally.",
+              "page": 18
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.3e-6,
+          "xs_at_let_mev_cm2_mg": 17.3,
+          "xs_basis": "per device (whole SSD); derived as 1/fluence for a run with zero memory errors, 1/3.00e5 = 3.3e-6 cm2",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "UNBIASED irradiation, zero system-level memory errors BUT PERMANENT WRITE-SPEED DEGRADATION. Device #16, TLC configuration, 380 MeV/amu Bi, LET 17.3 MeVcm2/mg, single run of 3.00e5/cm2 at a flux of 2500/cm2/spill. No memory errors, but write speed fell from 230 MB/s pre-run to 44 MB/s post-run (a factor of ~5.2); read speed essentially unchanged, 188 MB/s to 185 MB/s. The limiting cross section applies to MEMORY ERRORS only - the device did suffer a parametric performance degradation from this exposure, so this is not a clean no-effect run. The report counts no functional failure here. Speed values have no numeric slot in the schema and are recorded here and in flags.",
+          "source_quotes": [
+            {
+              "quote": "Device #16 is a TLC device irradiated with 380 MeV/amu Bi (LET 17.3 MeVcm2/mg). A single run of 3.00x105/cm2 with a flux of 2500/cm2/spill was performed. No memory errors were observed at the system level after irradiation, and the device had reduced writing speed. Prior to the run, the device was written at 230 MB/s and readback at 188 MB/s. After the unbiased run, the part was writing at 44 MB/s and reading at 185 MB/s.",
+              "page": 18
+            },
+            {
+              "quote": "No functional failures were ever observed with unbiased irradiations.",
+              "page": 18
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.8e-6,
+          "xs_at_let_mev_cm2_mg": 9.1,
+          "xs_basis": "per device (whole SSD); derived as 1 event / 1.02e5 cm-2 = 9.8e-6 cm2",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "BIASED STATIC irradiation, single anomalous high-current event. Device #26, TLC configuration, 170 MeV/amu Ag, LET 9.1 MeVcm2/mg, fluence 1.02e5/cm2, flux 500/cm2/spill, 3.3 V with no active commands. Just before the run ended the supply current jumped to 295 mA and stayed there until power cycled - well below normal WRITING current levels and very close to the normal READ current level. Afterwards the device read and wrote correctly once, then was permanently unusable. THIS RECORD AND THE SEL LOWER-BOUND RECORD ARE ALTERNATIVE READINGS OF THE SAME OBSERVATION and must not be counted as two independent findings: the report says it is difficult to disprove latchup but equally possible this was the same functional interruption seen in read/write testing, made visible by the low standby current of a static run. Cross section derived from a single event; ~100% Poisson uncertainty.",
+          "source_quotes": [
+            {
+              "quote": "One device was tested in a biased configuration with no active commands. Device #26 is a TLC-configured memory irradiated with 170 MeV/amu Ag (LET 9.1 MeVcm2/mg) to a fluence of 1.02x105/cm2. The flux was 500/cm2/spill. This run is the only anomalous high-current event during testing. Right before the run ended, the current jumped to 295 mA and remained there (note this is well below normal writing current levels) until power cycled. Afterwards, the device read and wrote correctly, but only once. It was subsequently unusable for further testing.",
+              "page": 18
+            },
+            {
+              "quote": "One run at an LET of 9.1 MeVcm2/mg showed an elevated current within normal read/write power levels and is discussed in Section 9.",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "ALL CROSS SECTIONS IN THIS FILE ARE DERIVED, NOT PRINTED. The report publishes event counts, total fluences and MFBF (mean fluence between failures) but never a cross section. The eight Table II records use sigma = events/fluence = 1/MFBF; the three unbiased-run records use 1/fluence for a zero-event run per the v2.7 addendum; the device #26 record uses 1 event / 1.02e5. All arithmetic was checked against the printed MFBF column and agrees to the printed precision.",
+        "EFFECT TYPE IS NOT NAMED BY THE REPORT. Events are described only as 'timeout events', 'recoverable/unrecoverable SEE' and 'system-level events'. The Summary speculates that 'The precise failure mode may be related to single-event functional interrupts induced during active reading and writing', but this is explicitly tentative, so the generic SEE code is used throughout rather than SEFI. Only the latchup statements are recorded as SEL.",
+        "LET-TO-BEAM MAPPING IS ONLY PARTLY STATED. Section 8.3/8.4 confirm 170 MeV/amu Ag = LET 9.1 and 380 MeV/amu Bi = LET 17.3. The Test Facility page lists four beams (190/Fe, 460/Ag, 170/Ag, 380/Bi) and Table II lists four LETs (2.5, 5.1, 9.1, 17.3), so 190 MeV/amu Fe = 2.5 and 460 MeV/amu Ag = 5.1 by elimination - PLAUSIBLE BUT NOT STATED IN THE DOCUMENT. Only the two confirmed mappings are asserted in condition text.",
+        "The stackup/LET calculations (sections 5.1-5.4, PDF pages 12-13) are image-only screenshots with no text layer, so the delivered LET at the die could not be cross-checked against the values in Table II.",
+        "TABLE II MIXES RECOVERABLE AND UNRECOVERABLE EVENTS: 'Note that Table II and Fig. 9 reflect all observed failures, both recoverable and non-recoverable.' The derived cross sections are therefore for ALL system-level timeout events, not for the unrecoverable subset. The unrecoverable subset is only characterised by the bracketed LET thresholds in Table III; per-LET unrecoverable event counts are not given.",
+        "SEL VERSUS SEFI AMBIGUITY (mutually exclusive readings). The device #26 high-current record and the SEL lower_bound record at LET 17.3 describe the same body of evidence read two ways. The report cannot rule out physical latchup and recommends elevated-temperature retest. Do not count both as independent findings.",
+        "SINGLE-EVENT STATISTICS at two points: SLC LET 2.5 (2 events) and TLC LET 2.5 (1 event), plus the single device #26 event. Their derived cross sections carry roughly 70-100% Poisson uncertainty.",
+        "NO PART REACHED A STANDARD ACCEPTANCE FLUENCE. 'Because none of the parts could be tested to fluences approaching standard radiation acceptance test levels (e.g., 107/cm2) the fluence at each highest-passing LET is noted.' The highest fluence anywhere in the campaign is 4.02e5/cm2.",
+        "HERITAGE (not this document's measurement, no numbers given, so no see[] record was emitted): 'Previous testing by NASA GSFC also showed no functional failures from unbiased irradiations with 200 MeV protons' (page 18) and 'prior devices that showed the same effects from 200 MeV proton testing were observed to be in a self-induced write lock mode per the manufacturer's diagnostic software' (page 19). No fluence, cross section or dose accompanies either statement.",
+        "DEVICE #16 WRITE-SPEED DEGRADATION has no numeric slot in the schema: write 230 MB/s -> 44 MB/s, read 188 MB/s -> 185 MB/s, after an unbiased 3.00e5/cm2 Bi run at LET 17.3. Recorded verbatim in the condition of the corresponding see[] record.",
+        "DEVICE #26 CURRENT LEVEL has no numeric slot: current stepped to 295 mA and latched there until power cycled.",
+        "Quantity Tested in Table I is 13, which reconciles exactly with Table III (6 unique SLC parts + 7 unique TLC parts). Individual devices are identified only by numbers (#16, #21, #26, #27) with no mapping to lot 3BA22 versus 3PA22.",
+        "Two lot date codes (3BA22 and 3PA22) are reported for the population but no result is attributed to a specific lot, so no lot-resolved records could be produced.",
+        "Fig. 9 (MFBF bar/line chart) is a plot of the same numbers already tabulated in Table II and was not separately read off. Fig. 10 and Fig. 11 are power-supply current traces; the only quantitative value recoverable from Fig. 11 (295 mA) is stated in the text and is captured.",
+        "No TID and no displacement-damage data of any kind appear in this document, so tid[] and dd[] are empty. Doses accumulated during the heavy-ion runs are not reported."
+      ],
+      "notes": "System-level SEE test of a COTS automotive/industrial NVMe SSD at NSRL. Test method: repeated write-read loops of a pseudorandom 1 GB spread over 1024 random 1 MB locations, re-randomised each loop to spread coverage and defeat caching. An SSD timeout of 3 s triggered an autonomous recovery sequence (power cut + beam inhibit, 3 s down, 15 s powered with beam still inhibited, then resume), so testing proceeded unattended unless the error was unrecoverable. Three test modes were available: unbiased (supply off, USB unplugged), powered static (3.3 V, no commanded operations), and powered write-read (the primary method). Devices were tested unmodified - not delidded; one part was decapsulated only for construction analysis. The M.2 module carries several small support ICs alongside the single-chip SSD and these were unshielded and part of the test; the USB-to-NVMe converter sat ~10 inches from the beam spot, unshielded. Key qualitative finding: SLC tolerated ~3.6x higher LET before unrecoverable failure than TLC, yet unbiased irradiations (which would still upset the bit cells) produced no functional failures, which argues against simple bit-cell upset as the failure mechanism and points at a functional interrupt during active read/write. Extensive failure analysis had not been performed at publication. Test date 2024-06-11, report date 2024-07-15. Sponsored by NEPP and the OUSD Trusted and Assured Microelectronics Program."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers are 1-based PDF page indices. The PDF has 5 pages of front matter, so PDF page = printed page + 3: Table I and the Test Result Summary are on PDF page 6 (printed 3), the Test Facility beam list on PDF page 11 (printed 8), Test Conditions on PDF page 14 (printed 11), Table II on PDF page 16 (printed 13), Table III on PDF page 17 (printed 14), the static-test sections on PDF page 18 (printed 15) and the Summary plus Table IV on PDF page 19 (printed 16).",
+      "PDF pages 20, 21 and 22 contain no extractable text (trailing blank / cover-stock pages). No data was lost.",
+      "Merged part count is 1, matching parts_claimed_by_index = 1.",
+      "Fifteen see[] records are emitted for the single part but they do NOT represent fifteen independent findings. Two are the unrecoverable-failure LET brackets (one per memory configuration); eight are per-configuration cross sections derived from the Table II event counts and describe the same campaign as those brackets; one is the SEL no-signature bound; three are unbiased zero-event limits; one is the single biased-static high-current event, which is an alternative reading of the SEL bound.",
+      "No cross section, Weibull fit, saturation value, proton datum, TID level or displacement-damage fluence appears anywhere in this document. Every cross section reported here is derived arithmetically from printed event counts and fluences and is flagged as such on each record."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

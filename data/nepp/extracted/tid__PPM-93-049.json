@@ -1,0 +1,86 @@
+{
+  "document": {
+    "reference": "tid/PPM-93-049.pdf",
+    "title": "Radiation Report on FAST/MUE Part No. 54ACT112DMQB (54ACT112), Control No. 6002A",
+    "date": "1993-04-02",
+    "document_number": "PPM-93-049",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray source (Paramax Systems Corporation / GSFC)",
+    "modality": "scanned",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "54ACT112DMQB",
+      "manufacturer": "National Semiconductor Corp.",
+      "function": "Dual JK Flip-Flop",
+      "technology": "CMOS",
+      "lot_date_code": "9139A",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 60.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All 8 irradiated parts; irradiated and annealed under bias per Figure 1 (Vcc = 5.0 VDC, Vcc/2 = 2.5 VDC, 2.0 kOhm resistors). Four functional tests at 1.0 MHz plus DC and AC parametrics at 25 C",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.019, 0.556],
+          "annealing": "168 h at 25 C under bias after 60 krad; all parts passed",
+          "source_quotes": [
+            {"quote": "All eight irradiated parts passed all electrical tests at each irradiation and annealing level up to and including the 60-krad irradiation and subsequent 168-hour anneal at 25°C.", "page": 2},
+            {"quote": "The dose rate was between 0.07 and 2.0 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "failed_at",
+          "failed_at_krad": 100.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "ICCL (supply current, reset state, VCC = 5.5 V), manufacturer spec maximum 8.0 uA. One part of eight (S/N 254) read 8.7 uA after the 100 krad exposure and the subsequent 168-hour anneal. Biased per Figure 1",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.019, 0.556],
+          "annealing": "168 h anneal after the 100 krad exposure; the narrative says 25 C, Table II says 100 C (see flags). No rebound effects observed after the final 100 C anneal",
+          "source_quotes": [
+            {"quote": "After the 100-krad irradiation and subsequent 168-hour anneal at 25°C, one part (S/N 254) marginally exceeded the maximum specification limit of 8.0 uA for ICCL, with a reading of 8.7 uA.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "The other seven irradiated parts (all except S/N 254); biased per Figure 1",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.019, 0.556],
+          "annealing": "168 h at 100 C after 100 krad; no rebound effects observed",
+          "source_quotes": [
+            {"quote": "All other irradiated parts passed all electrical tests throughout all irradiation and annealing steps. No significant sensitivity to radiation was observed in any test parameter.", "page": 3},
+            {"quote": "After a final annealing at 100°C, no rebound effects were observed.", "page": 3}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Part number differs from index: doc=54ACT112 / 54ACT112DMQB, index=54AC112. ACT and AC are different logic families.",
+        "Anneal temperature contradiction: the narrative says the 100 krad exposure was followed by a '168-hour anneal at 25°C', while Table II (radiation schedule) lists step 9 after the 100 krad irradiation as '168 HOUR ANNEALING @100°C'. Table IV column headers also read '100 krads' then 'Anneal 168 hrs @100°C'. The 25 C in the narrative appears to be an error.",
+        "Dose rate converted from krads/hour to rad/s: 0.07-2.0 krad/h = 0.019-0.556 rad(Si)/s. Per-step rates in Table II are 0.25, 0.07, 0.50, 1.01, 1.00 and 2.00 krads/hour.",
+        "The 8.7 uA ICCL reading is described by the report itself as 'marginally' exceeding the 8.0 uA limit, and only one of eight parts was affected.",
+        "Document is a scan; Table IV numeric values are partly illegible and were not transcribed. Only the narrative results were extracted."
+      ],
+      "notes": "10 parts tested: SN 252-259 irradiated (8), SN 250-251 controls. 16-pin DIP. Test engineer A. Karygiannis, test equipment S-50. Charge number C33294, FAST/MUE control number 6002A. Dose levels 5, 10, 20, 40, 60 krad, then 168 h anneal at 25 C, then continued to 100 krad cumulative. High-temperature (100 C) anneal performed per MIL-STD-883D Method 1019 Para. 3.10.1 to accelerate rebound."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index part number 54AC112 does not match the document's 54ACT112DMQB."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

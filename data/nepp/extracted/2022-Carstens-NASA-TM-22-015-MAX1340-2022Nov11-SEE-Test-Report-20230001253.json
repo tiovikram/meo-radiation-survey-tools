@@ -1,0 +1,117 @@
+{
+  "document": {
+    "reference": "2022-Carstens-NASA-TM-22-015-MAX1340-2022Nov11-SEE-Test-Report-20230001253.pdf",
+    "title": "MAX1340 12-Bit, Multichannel ADCs/DACs Single-Event Effects Characterization Test Report Using Heavy Ions",
+    "date": "2022-11-09",
+    "document_number": "NASA/TM-20230001253 (REAG ID 22-015)",
+    "authors": ["Thomas A. Carstens", "Michael J. Campola", "Anthony M. Phan", "Hak S. Kim"],
+    "test_facility": "Lawrence Berkeley National Laboratory 88-Inch Cyclotron, 16 MeV/amu cocktail, in air",
+    "modality": "text",
+    "pages": 14
+  },
+  "parts": [
+    {
+      "part_number": "MAX1340",
+      "manufacturer": "Maxim",
+      "function": "Multichannel 12-bit ADC plus quad 12-bit DAC in one IC, with FIFO, temperature sensor, configurable GPIO ports and serial interface; 36-pin TQFN",
+      "technology": "BiCMOS",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 8.07,
+          "let_threshold_upper_mev_cm2_mg": 13.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 8.07,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Ar-18 at normal incidence, 546 MeV, LET 8.07 MeV*cm2/mg. No single-event effects of any kind to a fluence of 1.00E7 ions/cm2. Room temperature, no vacuum, digital supply 3.3 V, analog supply 5 V, DUT operated in digital-to-analog mode. This is the lower edge of the SEL threshold bracket; the upper edge is the LET 13 point where latchup occurred.",
+          "source_quotes": [
+            {"quote": "Initially the MAX1340 was irradiated with Ar ions (LET of 8.07 MeV-cm2/mg). During heavy ion irradiation the DUT did not experience any destructive single event effects. This is seen in Figure 5 where the currents for the digital and analog inputs showed no large current spikes. This device was exposed to a fluence of 1.00x107 cm-2 without any single event effects.", "page": 10},
+            {"quote": "Test Temperature: Room\nVacuum: No\nDigital Positive Power Input: 3.3V\nPositive Analog Power Input: 5V", "page": 10}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.5e-7,
+          "xs_at_let_mev_cm2_mg": 13.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "V-23 at normal incidence, 624 MeV, LET 13 MeV*cm2/mg. NON-DESTRUCTIVE latchup: one event at a fluence of 1.18E6 ions/cm2; the beam was shut down, the DUT power-cycled, and normal operation returned. Room temperature, no vacuum, VDD 3.3 V, AVDD 5 V, digital-to-analog mode.",
+          "source_quotes": [
+            {"quote": "During irradiation with V ions (LET = 13 MeV-cm2/mg), the MAX1340 experienced latch up, as seen in Figure 6. This event occurred at a fluence of 1.18x106 cm-2. After the current spike the beam was shut down, and the DUT was power cycled. After this power cycle the MAX1340 returned to normal operations.", "page": 11},
+            {"quote": "At a LET of 13 MeV-cm2/mg the device experienced non-destructive latch up. The device was able to return to normal operations after a power cycle.", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.4e-6,
+          "xs_at_let_mev_cm2_mg": 18.9,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Cu-29 at normal incidence, 788 MeV, LET 18.9 MeV*cm2/mg. DESTRUCTIVE latchup at a fluence of 2.94E5 ions/cm2 - VDD and AVDD currents rose sharply and stayed high after a power cycle. Room temperature, no vacuum, VDD 3.3 V, AVDD 5 V, digital-to-analog mode. Test terminated by the destructive event.",
+          "source_quotes": [
+            {"quote": "During heavy ion irradiation with Cu (LET = 18.9 MeV-cm2/mg) the MAX1340 experienced destructive latch-up. This can be seen in Figure 7 where the currents for VDD and AVDD experienced a sharp increase in current. This occurred at a fluence of 2.94x105 cm-2. The current remined in the high state after a power cycle of the DUT confirming the latch up was destructive.", "page": 11},
+            {"quote": "At a LET of 18.9 MeV-cm2/mg the MAX1340 experienced destructive latch up at a fluence of 2.94x105 cm-2.", "page": 12}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The 1.0E-7 cm2 value at LET 8.07 is DERIVED as 1/fluence from the zero-event Ar run (stated fluence 1.00E7 ions/cm2); it is an upper limit, not a measurement.",
+        "The 8.5E-7 cm2 (LET 13) and 3.4E-6 cm2 (LET 18.9) cross-sections are DERIVED by the extractor as 1/fluence-to-first-event, since each run ended on a single latchup. The report itself publishes no cross-sections. Single-event statistics: the 95% confidence interval spans roughly a factor of 20, and because each run was terminated at the first event these are lower-bound-ish estimates of the true cross-section rather than well-determined values.",
+        "SEL threshold is bracketed only coarsely: 8.07 < LETth <= 13 MeV*cm2/mg. Only three LET points were run (Ar, V, Cu) and no angular tilt was used (Table 3 lists tilt angle 0 for all three ions).",
+        "The device latched non-destructively at LET 13 but destructively at LET 18.9. Whether the destructive outcome reflects a genuinely different failure mode or simply that more energy was deposited in the same latchup path is not addressed by the report.",
+        "The 8.07 MeV*cm2/mg 'no events' result and the LET 13 latchup were obtained on two different DUTs, and the report does not state which device saw which ion; only two of the ten supplied parts were tested at all.",
+        "Two different tables are both numbered 'Table 3' (List of Necessary Equipment on printed page 5, and the ion beam properties table on printed page 6).",
+        "Two different figures are both numbered 'Figure 5' (the Digital to Analog Function diagram on printed page 4, and the MAX1340 current during Argon irradiation on printed page 6).",
+        "No lot date code is recorded ('n/a' in Table 1).",
+        "Section numbering skips 5 (goes 4, 4.1, 6. TEST PERSONNEL).",
+        "No total ionizing dose testing and no SEU/SET/SEFI functional upset characterisation - this was a destructive-SEE screen only. The device was not functionally exercised for upsets; only supply currents were monitored."
+      ],
+      "notes": "Ten parts were supplied, eight decapsulated, two used as controls, but 'due to testing constraints only two devices were tested under heavy ion beam conditions'. Test plan called for each run to go to the lesser of 1E7 ions/cm2 or a destructive event. The practical conclusion is that the MAX1340 is SEL-sensitive at low LET (threshold at or below 13 MeV*cm2/mg) and suffers permanent damage by LET 18.9 - unsuitable without latchup protection for any orbit with meaningful heavy-ion flux."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

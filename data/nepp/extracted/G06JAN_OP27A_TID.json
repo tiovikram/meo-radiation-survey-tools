@@ -1,0 +1,70 @@
+{
+  "document": {
+    "reference": "G06JAN_OP27A_TID.pdf",
+    "title": "Total Dose Test Results: OP27A Low-Noise, Precision, Operational Amplifier",
+    "date": "2006-01-25",
+    "document_number": "G06JAN_OP27A_TID",
+    "authors": ["Craig Stauffer", "Stephen Buchner"],
+    "test_facility": "NASA/GSFC Co60 gamma source",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "OP27A",
+      "manufacturer": "Analog Devices",
+      "function": "Low-Noise, precision operational amplifier",
+      "technology": "Linear Bipolar",
+      "lot_date_code": "0448",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Bias +/-15 V, Vin grounded, Vout floating, room temperature; input offset current (spec max 3.5E-08 A) and input bias current (spec max 4.0E-08 A) - average passes at 20 krad (1.65E-08 A) and exceeds spec at 30 krad (4.03E-08 A)",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "5. Conclusion\n   The parts go out of specification between 20 and 30 krad(Si).", "page": 4},
+            {"quote": "Input Offset Current (A) as a Function of Total Dose\n                                  (Max. = 3.5E-08 A)\n\n            TID     Control    DUT_A2     DUT_A3 DUT_A4 DUT_A5          Average     St. Dev.\n            20      1.10E-08   1.77E-08   1.89E-08 6.75E-09 2.28E-08    1.65E-08    6.88E-09\n            30      1.10E-08   4.79E-08   4.29E-08 2.36E-08 4.70E-08    4.03E-08    1.14E-08", "page": 4},
+            {"quote": "Dose levels were 0, 5, 10, 15, 20, 30, & 40 krad (Si) and the dose rate was 0.02 rads(Si)/s. After each exposure the devices were characterized using a parametric analyzer.", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Input offset voltage - no specification comparison possible (measured in a different configuration from the data sheet); characterised to the highest tabulated dose of 50 krad(Si)",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Input Offset Voltage (V) as a Function of Total Dose\n\n              TID      Control     DUT_A2      DUT_A3      DUT_A4      DUT_A5 Average       St. Dev.\n              50      -2.18E-05   -3.70E-05   -6.25E-05   -5.54E-05   -4.42E-05 -4.98E-05   1.14E-05\n (These results cannot be compared with the specifications in the data sheet as they were\n                        not measured in the same configuration.)", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Dose rate contradiction: Table I header reads 'Target dose rate (rad (Si)/min)' with value '0.02 krad(Si)/s', while the text says 'the dose rate was 0.02 rads(Si)/s'. Recorded 0.02 rad(Si)/s per the narrative.",
+        "Text states dose levels of 0-40 krad(Si), but all results tables include a 50 krad(Si) row.",
+        "Full part number M38510/13503BGA; 5 devices total, 4 irradiated plus 1 control."
+      ],
+      "notes": "Input offset current and input bias current tables are identical in this report (both labelled 'Table III'); the same data appear under two parameter names with different stated spec maxima (3.5E-08 A and 4.0E-08 A). Both cross the spec between 20 and 30 krad(Si)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

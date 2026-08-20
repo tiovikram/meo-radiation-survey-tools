@@ -1,0 +1,95 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-587.pdf",
+    "title": "Radiation Report on GPEP/PPL Part Nos. 2299000-1, -2",
+    "date": "1991-09-20",
+    "document_number": "PPM-91-587",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC",
+    "modality": "scanned",
+    "pages": 10
+  },
+  "parts": [
+    {
+      "part_number": "2299000-1,-2",
+      "manufacturer": "Teledyne MicroElectronics",
+      "function": "64K x 16 SRAM (per Table I; a handwritten annotation on the scan queries this and suggests 128K x 8)",
+      "technology": "CMOS",
+      "lot_date_code": "9106, 9109, 9111 (radiation samples); 9047, 9049 (control samples)",
+      "sample_size": 4,
+
+      "tid": [
+        {
+          "value_krad": 1000.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "THREE of the four irradiated parts (SNs 201, 202, 211) passed ALL tests - functional tests 1-4, DC parametric (VIH, VIL, VOH1-3, VOL1-3, IIH, IIL, IOZH, IOZL, ICCSB, ICCD, ICCX) and AC parametric (TAA1-8 LH/HL) - through 1 Mrad and subsequent 25 C annealing. Parts irradiated under bias per Figure 1 (VCC = 5.0 V +/-10%, addresses and data lines tied through 2 k resistors); all electrical measurements performed off-site at 25 C.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.347, 2.53],
+          "annealing": "25 C under bias for 120 hours and 168 hours (cumulative); all three parts still passed",
+          "source_quotes": [
+            {"quote": "Three of the four irradiated parts passed all tests on irradiation to 1Mrads and subsequent annealing at 25°C.", "page": 2},
+            {"quote": "The total dose radiation steps were 25, 50, 100, 300, 600 and 1000 krads. After 1000 krads, parts were annealed at 25°C for 120 and 168 hours (cumulative). The dose rate was between 1.3 - 9.1 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 600.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 1000.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "VOL3 (output low voltage, VCC = 4.5 V, VIL = 0.0 V, VIH = 1.5 V, LOAD = +8.0 mA) vs the 400 mV maximum specification, on ONE part: SN 212, part number 2299000-2, LDC 9106. The VOL3 reading was 408 mV against the 400 mV limit after the final cumulative exposure of 1 Mrad - a marginal failure. Table IV shows the 4-part mean VOL3 rising from 164 mV initial to 169 mV (sd 54) at 1000 krad.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.347, 2.53],
+          "annealing": "This part PASSED after both annealing treatments (120 h and 168 h at 25 C under bias); the 168 h mean VOL3 returned to 157 mV (sd 5)",
+          "source_quotes": [
+            {"quote": "One part, SN 212 - 2299000-2, marginally failed VOL3 after the final cumulative exposure of 1Mrads (the VOL3 reading was 408mV against the maximum specification limit of 400mV). However, this part passed after both annealing treatments.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 1000.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functionality only: all four irradiated parts passed all four functional tests (Func1 and Func2 at 6.25 MHz, Func3 and Func4 at 2 MHz, covering all-ones, all-zeros, checkerboard, inverse checkerboard, 10N march, row/column address, sliding diagonal, ping pong, surround, row and column GALPAT patterns) at every radiation and annealing step.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.347, 2.53],
+          "annealing": "25 C under bias, 120 h and 168 h cumulative - still functional",
+          "source_quotes": [
+            {"quote": "All parts passed functionally at all radiation and annealing steps.", "page": 2},
+            {"quote": "Func1 @6.25MHz  Pass  Pass  Pass  Pass  Pass  Pass  Pass  Pass", "page": 7}
+          ]
+        }
+      ],
+
+      "see": [],
+      "dd": [],
+
+      "confidence": "high",
+      "flags": [
+        "TWO DISTINCT PART NUMBERS (2299000-1 and 2299000-2) were irradiated together, two of each type, and Table IV pools the mean and standard deviation over all four parts. The results therefore CANNOT be separated by part number, except for the SN 212 VOL3 failure which is explicitly a 2299000-2. Kept as one merged entry matching the index string '2299000-1,-2'.",
+        "Function is questioned on the scan itself: Table I prints '64K x 16 SRAMs' and a handwritten reviewer note circles it and writes '128K x 8' with 'verify, if this is correct. How are they configured? 128K x 8-bit?'. The printed value is recorded.",
+        "Dose rate is stated as '1.3 - 9.1 krads/hour' in the memo but Table II lists per-step rates of 1250, 1250, 2630, 3300, 6800 and 9100 rads/hr; the low end therefore appears to be 1.25 krad/hr, not 1.3. Recorded as a range converted to 0.347-2.53 rad(Si)/s.",
+        "Table II shows the 120 hour and 168 hour anneals BOTH starting on 08/30/91, so they are cumulative from the same start, not sequential 120+168 hours.",
+        "Table IV omits the post-120-hour anneal data (available on request per the table note); only the 168 hour anneal column is present.",
+        "Quantity tested is 6 (4 irradiated: SNs 201, 202, 211, 212; 2 controls: SNs 200, 210). sample_size records the 4 irradiated parts.",
+        "Parametric drift worth noting though within spec: VIH mean fell from 1.88 V to 1.72 V and VIL from 1.58 V to 1.40 V by 1 Mrad; ICCX mean rose from 0.8 mA to 1.2 mA (spec max 8 mA); AC access times TAA*_HL rose from ~46 ns to ~57 ns (spec max 110 ns).",
+        "Scanned document; all values read visually from the scan. Table III/IV numbers are legible but low contrast."
+      ],
+      "notes": "Co-60 total dose only; no SEE or displacement damage data. Steps 25, 50, 100, 300, 600, 1000 krad cumulative, then 120 h and 168 h anneal at 25 C under bias. Functional tests performed at VCC = 5.0 V only. Write/read cycle timing was performed go/nogo at 6.25 MHz; only address access time propagation delays (TAA) were measured among the AC tests, and all other AC tests were not performed."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index lists a single part '2299000-1,-2'; the document actually irradiated two distinct part numbers but reports their results pooled, so a single merged parts[] entry is emitted."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

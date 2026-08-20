@@ -1,0 +1,121 @@
+{
+  "document": {
+    "reference": "tid/PPM-92-099.pdf",
+    "title": "Radiation Report on M54HC373YBF, GGS/WIND/WAVES Control No. 5728",
+    "date": "1992-03-09",
+    "document_number": "PPM-92-099",
+    "authors": [
+      "K. Sahu"
+    ],
+    "test_facility": "Cobalt-60 gamma ray source (GSFC / Unisys, Lanham MD)",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "M54HC373YBF (generic 54HC373)",
+      "manufacturer": "SGS-Thomson",
+      "function": "Octal latch (tri-state) / octal transparent latch, 3-state",
+      "technology": "CMOS",
+      "lot_date_code": "88916",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Biased (Vcc = 5 V +/- 10%, inputs/outputs at Vcc/2 through 1 kOhm resistors, Figure 1); 2 of the 4 irradiated parts exceeded the 4.0 uA maximum specification limit on all three ICC tests (ICCH, ICCL, ICCZ) at 10 krad and above",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.031,
+            0.033
+          ],
+          "annealing": "168 h at +25 C then 168 h at +100 C; no significant recovery observed",
+          "source_quotes": [
+            {
+              "quote": "All parts passed all tests on irradiation to 5 krads. However, at 10 krads and above, two parts exceeded the specification limits on all three ICC tests and IOZH. After 20 krads, the maximum readings were 82.8 uA for ICCH, 315.0 uA for ICCL and 529.0 uA for ICCZ, against maximum specification limits of 4.0 uA for each.",
+              "page": 2
+            },
+            {
+              "quote": "The dose rate was between 0.11 and 0.12 krads/hour, depending on the total dose level (see Table II for radiation schedule).",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Biased; 2 of the 4 irradiated parts exceeded the IOZH (three-state output leakage, high) specification limit of +0.5 uA at 10 krad and above",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.031,
+            0.033
+          ],
+          "annealing": "168 h at +25 C then 168 h at +100 C; no significant recovery observed",
+          "source_quotes": [
+            {
+              "quote": "However, at 10 krads and above, two parts exceeded the specification limits on all three ICC tests and IOZH.",
+              "page": 2
+            },
+            {
+              "quote": "TABLE IV: IOZH nA -500 500 ... 10 krads mean 323.9 sd 505.5 ... 20 krads mean 86 sd 122.9",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Biased; all parts passed both functional tests (1 MHz at Vcc = 4.5 V and 6.0 V) throughout every irradiation step to the maximum cumulative dose of 20 krad and through both annealing treatments - no functional failure",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.031,
+            0.033
+          ],
+          "annealing": "168 h at +25 C then 168 h at +100 C",
+          "source_quotes": [
+            {
+              "quote": "All parts passed the functional tests throughout the radiation exposures and the subsequent annealing treatments at 25°C and 100°C for 168 hours each.",
+              "page": 2
+            },
+            {
+              "quote": "The total dose radiation steps were 5, 10, 15 and 20 krads. After 20 krads, parts were annealed at +25°C for 168 hours and then at +100°C for 168 hours.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Quantity tested 5 = 4 irradiated under bias (S/N 131, 132, 133, 134) plus 1 control sample (S/N 130). All irradiated parts were biased; there is no unbiased arm.",
+        "Only 2 of the 4 irradiated parts failed; the other 2 passed all tests to 20 krad. The report does not give a level for the passing pair beyond the maximum dose applied, so no separate at_least parametric entry is emitted for them.",
+        "Table III's spec-limit column for the ICC tests reads '< +4uA' and IOZH/IOZL read '< +0.5uA'/'> -0.5uA'; Table IV expresses IOZH in nA with limits -500/500 nA. Same limit, different unit; recorded as printed in the narrative (4.0 uA for ICC).",
+        "The report does not state the maximum dose as a survival level explicitly for parametrics; 20 krad was simply the last exposure applied.",
+        "Table IV numerals are heavily degraded by the scan in the 15 krad column (partly obscured by shading). All values recorded here come from the narrative on PDF page 2, which is legible.",
+        "The 100 C anneal probes MIL-STD-883 Method 1019 rebound; the report states no significant recovery was observed on either anneal.",
+        "Test specifications are from the SGS-Thomson data sheet, 1988 (per Table III header); no post-irradiation limits were supplied."
+      ],
+      "notes": "Sequence: 5, 10, 15, 20 krad cumulative, then 168 h anneal at +25 C and 168 h anneal at +100 C. The part remained functional to 20 krad; degradation was confined to quiescent supply current (all three ICC conditions) and three-state output leakage IOZH, in 2 of 4 samples, first seen between 5 and 10 krad."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Single part (M54HC373YBF), matching parts_claimed_by_index = 1.",
+      "Scanned document read visually; page numbers are 1-based PDF indices. PDF page 1 is the advisory sheet, so PDF page N corresponds to printed page N-1.",
+      "The exact IOZH specification limit is taken from Table III/Table IV (0.5 uA / 500 nA) because the narrative names the parameter without repeating its limit.",
+      "No SEE or displacement damage testing was performed in this report."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

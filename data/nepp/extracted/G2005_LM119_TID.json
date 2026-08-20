@@ -1,0 +1,54 @@
+{
+  "document": {
+    "reference": "G2005_LM119_TID.pdf",
+    "title": "Total Ionizing Dose Test: LM119 High-Speed Dual Comparator (National Semiconductor)",
+    "date": "2006-06-16",
+    "document_number": "G2005_LM119_TID",
+    "authors": ["Jim Forney", "Hak Kim", "Stephen Buchner"],
+    "test_facility": "NASA/GSFC Co60 gamma cell",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "LM119",
+      "manufacturer": "National Semiconductor",
+      "function": "High-Speed Dual Voltage Comparator",
+      "technology": "Bipolar",
+      "lot_date_code": "0423B",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 40.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Biased, supply +/-8 V, output floating; steps 0, 5, 10, 15, 20, 30, 40 krad(Si)",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Four parts were irradiated with gamma rays in the NASA/GSFC Co60 cell at a dose rate of 0.02 rad(Si)/s. The parts were irradiated under bias ... The total dose radiation levels were 0, 5, 10, 15, 20, 30, and 40 krad(Si).", "page": 3},
+            {"quote": "The power supply was +/- 8V so that it was not possible to compare the results with the values specified in the data sheet.", "page": 3},
+            {"quote": "Radiation changes the values of the parameters. The data here is applicable only to the conditions under which this test was done.", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "No pass/fail criterion was applied: the report states data-sheet specs could not be compared because the supply was +/-8 V. 40 krad(Si) is the maximum dose tested, not a demonstrated tolerance.",
+        "Parametric drift was measured but not judged against spec: input current rose from 4.72e-7 A at 0 krad to 2.31e-6 A at 40 krad (average of 4 DUTs); input offset voltage average 0.584 V -> 0.692 V.",
+        "No failure level is reported anywhere in the document."
+      ],
+      "notes": "Full part number 5962-9679801XHA, case markings LM119WQMLV-A / H7A0423B, 10-pin DIP. 4 radiation samples (SN 1-4), no control samples. Measurements by parametric analyzer after each exposure; Vin scanned -10 mV to +10 mV."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": ["Document reports parameter-vs-dose tables only; it states no tolerance and no failure dose."],
+    "parts_claimed_by_index": 1
+  }
+}

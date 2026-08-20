@@ -1,0 +1,305 @@
+{
+  "document": {
+    "reference": "2019-Wilcox-NSREC-DW-Paper-TR-17-049-MT29F1T08CMHBB-SEE-TR-19-020-MT29F4T08CTHBBM5-TID-20205000822.pdf",
+    "title": "A TID and SEE Characterization of Multi-Terabit COTS 3D NAND Flash",
+    "date": "2019-09-01",
+    "document_number": "TR-17-049 (SEE) / TR-19-020 (TID) / 20205000822",
+    "authors": ["Edward P. Wilcox", "Michael J. Campola"],
+    "test_facility": "Texas A&M Cyclotron Facility (15 MeV/amu) and Lawrence Berkeley National Laboratory (10 MeV/amu) for SEE; Co-60 irradiator for TID",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "MT29F1T08CMHBB",
+      "manufacturer": "Micron",
+      "function": "1 Tb (4 x 256 Gb die) 32-layer MLC 3D NAND flash, 132-ball plastic LBGA; only the top die was tested",
+      "technology": "32-layer floating-gate 3D NAND flash",
+      "lot_date_code": null,
+      "sample_size": 12,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 58.8,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Fluence greater than 1E7 cm-2 at LET 58.8 MeV-cm2/mg and a device temperature of 62 degC; VCC = 3.3 V, VCCQ = 1.8 V. No latchup and no destructive effects (loss of functionality, unprogrammable pages) were observed.",
+          "source_quotes": [
+            {"quote": "No destructive effects (such as loss of functionality or unprogrammable pages [4]) were observed during testing. One device received a fluence greater than 1x107 cm-2 at a linear energy transfer (LET) of 58.8 MeV-cm2/mg and a device temperature of 62°C without exhibiting latchup.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 0.1,
+          "saturated_xs_cm2": 1.0e-3,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per die",
+          "xs_bound": "measured",
+          "weibull": {"l0": 0.1, "w": 230.0, "s": 1.522},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Continuous read or continuous erase/program/read cycling, VCC = 3.3 V. Weibull fit parameters printed on Fig. 4: LETth = 0.1, CSsat = 1E-3, Shape = 1.522, Width = 230. The authors state the SEFI cross-section should be taken per die, not per package.",
+          "source_quotes": [
+            {"quote": "Weibull Parameters: LETth=0.1 CSsat=1x10-3 Shape=1.522 Width=230", "page": 3},
+            {"quote": "Fig. 4. SEFI cross section curve during continuous read or continuous erase/program/read cycling.", "page": 3},
+            {"quote": "For this reason, the SEFI cross-section should be considered per die, rather than per package.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.5e-10,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "MLC (2-bit-per-cell) mode, 0xAA pattern, VCC = 3.3 V, VCCQ = 1.8 V. Saturated cross-section read off the Weibull fit in Fig. 3 at LET ~50-60 MeV*cm2/mg.",
+          "source_quotes": [
+            {"quote": "Fig. 3. Single-event upset cross section for MLC and SLC modes, with Weibull curves fit.", "page": 3},
+            {"quote": "Particularly at lower LET, the device shows a higher sensitivity to single-event upsets when operated in MLC mode, where threshold voltage (Vth) margins are reduced to “store” two bits of information in one floating gate transistor.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 7.0e-11,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "SLC (1-bit-per-cell) mode, 0xAA pattern, VCC = 3.3 V, VCCQ = 1.8 V. Value read off Fig. 3 at the highest LET plotted (~50 MeV*cm2/mg); SLC gives about half the MLC cross-section at high LET and far less at low LET.",
+          "source_quotes": [
+            {"quote": "Fig. 3. Single-event upset cross section for MLC and SLC modes, with Weibull curves fit.", "page": 3},
+            {"quote": "SLC mode, by comparison, stores only one bit in a floating gate cell and inherently provides larger margin against data corruption.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.0e-12,
+          "xs_at_let_mev_cm2_mg": 1.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "MLC mode at the lowest LET plotted in Fig. 3 (~1 MeV*cm2/mg). At this LET the SLC cross-section is roughly 2E-13 cm2/bit, more than an order of magnitude lower, illustrating the MLC/SLC margin difference.",
+          "source_quotes": [
+            {"quote": "Fig. 3. Single-event upset cross section for MLC and SLC modes, with Weibull curves fit.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.5e-10,
+          "xs_at_let_mev_cm2_mg": 17.2,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "MLC mode, 0xAA pattern, powered off during irradiation, Ar at 60 deg incidence, effective LET 17.2 MeV*cm2/mg. Read off Fig. 7. The 70 deg strike upsets more cells than a vertical strike despite a slightly lower effective LET, a three-dimensional effect.",
+          "source_quotes": [
+            {"quote": "Fig. 7. Effects of angle compared with effective LET", "page": 4},
+            {"quote": "The red and black bars suggest higher LET eff results in higher cross section (as expected), though the blue and black bars hint at a three-dimensional effect: the 70° strike upsets more cells as it passes diagonally through the array than a vertical strike despite having a slightly lower effective LET.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "SEU cross-section values are read off the log-axis plot of Fig. 3 to 2 significant figures; the paper publishes no numeric SEU table.",
+        "The abstract calls the SEE part 'MT29F1T08CMHBBM5' while Table I calls it 'MT29F1T08CMHBB'; the index uses the Table I form, which is adopted here.",
+        "Only the top die of each four-die stack was tested because of particle-range limits; die-stacking effects were not studied and the SEFI cross-section is per die, not per package.",
+        "In SLC mode a strong data-pattern dependence was found (erased '1' cells rarely upset, programmed '0' cells were far more susceptible); the quoted SLC saturated cross-section is for the 0xAA pattern only. No byte-level pattern dependence was seen in MLC mode.",
+        "Several runs classified as SEFI showed elevated, sustained supply current requiring a power cycle to clear, though the current never exceeded device maximums."
+      ],
+      "notes": "Strong angular dependence on multi-bit upsets: Ar at 70 deg down the long axis produced many 2-bit and 3-bit-per-byte upsets. Three-dimensional plots show single ion strikes producing ~32 single-bit upsets on the same byte address across 32 different pages as the particle traverses the vertical structure. SEFIs typically produced pages or blocks that read as mostly or entirely incorrect but were recoverable without reprogramming; a power cycle was usually required."
+    },
+    {
+      "part_number": "MT29F4T08CTHBBM5",
+      "manufacturer": "Micron",
+      "function": "4 Tb (16 x 256 Gb die) 32-layer MLC 3D NAND flash, 132-ball plastic LBGA",
+      "technology": "32-layer floating-gate 3D NAND flash",
+      "lot_date_code": "201816",
+      "sample_size": 13,
+      "tid": [
+        {
+          "value_krad": 35.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 40.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Dynamic SLC Erase-Program-Read cycles actively run during irradiation, single chip-enable active. Byte error rate per cycle remained relatively low until approximately 40 krad(Si), where it rapidly jumped to 100%.",
+          "dose_rate_rad_s": 14.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Fig. 10 shows an irradiation performed with dynamic SLC Erase-Program-Read cycles actively run during exposure. The byte error rate of each cycle remains relatively low until approximately 40 krad(Si), where it rapidly jumps to 100%.", "page": 5},
+            {"quote": "Devices were exposed with a Co-60 irradiator under varying bias conditions (described later) at a dose rate of approximately 14 rad(Si)/s.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 35.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 45.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DYNAMIC bias configuration (continuous Erase-Program-Read during irradiation): block erase failure rate was 0% at 35 krad(Si) and 100% at 45 krad(Si). Worst-case of the three configurations.",
+          "dose_rate_rad_s": 14.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Fig. 14. Block erase failure points by biasing type.", "page": 6},
+            {"quote": "While multiple effects are involved (e.g., accumulated number of erase cycles, time between measurements, short-term annealing) the worst-case failure occurs when the erase circuitry is active during irradiation and may warrant additional study.", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 35.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 45.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "BIASED (standby) dose-step irradiation: block erase failure rate was 0% at 35 krad(Si), approximately 18% at 45 krad(Si), and 100% at 55 krad(Si). Read off Fig. 14.",
+          "dose_rate_rad_s": 14.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Fig. 14. Block erase failure points by biasing type.", "page": 6},
+            {"quote": "Since the high-voltage charge pump circuits are most vulnerable to TID, a comparison is made in Figs. 14 and 15 between typical dose-step irradiation (both biased and grounded) and a continuous cycling of Erase-Program-Read operations during irradiation.", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 45.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 55.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "UNBIASED (grounded) dose-step irradiation: block erase failure rate was 0% at 45 krad(Si) and 100% at 55 krad(Si). The most tolerant of the three configurations. Read off Fig. 14.",
+          "dose_rate_rad_s": 14.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Fig. 14. Block erase failure points by biasing type.", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Block erase supply current during dynamic SLC E-P-R cycling: the erase current increased with dose as expected but showed an odd and repeatable discontinuity near 30 krad(Si). No external VPP supply was used.",
+          "dose_rate_rad_s": 14.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "At the same time, the ICC during erase operations was carefully monitored for changes (an external VPP supply was not used). The erase current increased with dose as expected, with an odd (and repeatable across devices) discontinuity near 30 krad(Si).", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Block erase current, grounded and biased dose-step irradiations (averages of 8 chips from 2 ICs each): rose from about 50 mA pre-irradiation to about 60 mA by 50 krad(Si). Devices cycled Erase/Program/Read in situ (DUT7, DUT8) reached about 72 mA at the same dose. Read off Fig. 15.",
+          "dose_rate_rad_s": 14.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Fig. 15. Erase operations dynamically performed during irradiation compared to a typical dose-step test.", "page": 6},
+            {"quote": "Grounded: Average of 8 chips from 2 ICs  Biased: Average of 8 chips from 2 ICs  DUT7, 8: 1 chip each, Erase/Program/Read in-situ", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Read-only cycling during irradiation, SLC and MLC modes: byte error rate rises with dose, MLC faster than SLC because of its smaller threshold-voltage margins. Errors per page are non-uniformly distributed at 25 and 50 krad(Si).",
+          "dose_rate_rad_s": 14.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Fig. 11 shows an irradiation under constant read-only cycling for SLC and MLC modes. With lesser margins, MLC mode shows a faster increase in error rate with accumulated dose.", "page": 5},
+            {"quote": "A non-uniform distribution of errors is evidenced by the histograms in Fig. 12, showing the number of errors per page at 25 krad(Si) and 50 krad(Si) for a single device operated in SLC mode.", "page": 5}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Block-erase failure percentages (0% / 18% / 100%) were read off the bar chart in Fig. 14; the paper gives no numeric table.",
+        "TID failure level is strongly configuration dependent: dynamic E-P-R cycling fails between 35 and 45 krad(Si), biased standby between 35 and 45 krad(Si) partially and fully by 55 krad(Si), and unbiased between 45 and 55 krad(Si). These are reported as separate entries and must not be averaged.",
+        "Pages near the physical top and bottom of the 3D stack showed much higher TID-induced upset sensitivity than middle layers, with a sharp cutoff the authors could not explain and could not attribute to a test-setup artefact.",
+        "One or many of the 16 die inside each package were tested depending on the objective of a given irradiation, so sample sizes per data point vary.",
+        "Byte error rate versus dose curves (Figs. 10, 11, 13) are plots only; no numeric error-rate values were extracted."
+      ],
+      "notes": "Failures are attributed to the higher-voltage charge-pump transistors in the erasure circuitry, consistent with the NAND flash literature. No directional dependence was apparent when two devices were irradiated in opposite physical directions (to 50 and 45 krad(Si))."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Two parts emitted, matching the index count: the four-die MT29F1T08CMHBB used for SEE and the sixteen-die MT29F4T08CTHBBM5 used for TID.",
+      "Most SEU and all block-erase-failure values were read off plots and carry confidence 'low' or 'medium'."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

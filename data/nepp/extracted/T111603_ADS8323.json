@@ -1,0 +1,116 @@
+{
+  "document": {
+    "reference": "T111603_ADS8323.pdf",
+    "title": "Heavy Ion Latch-up Test Results for the Texas Instruments ADS8323 ADC (Synopsis V1.0)",
+    "date": "2003-11-18",
+    "document_number": "T111603_ADS8323",
+    "authors": [
+      "Ray Ladbury",
+      "John Sutton",
+      "Chris Palor",
+      "Anthony Sanders"
+    ],
+    "test_facility": "Texas A&M Cyclotron Facility (heavy ions: Ar 8.6, Xe 51.3 MeV*cm2/mg)",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "ADS8323",
+      "manufacturer": "Texas Instruments",
+      "function": "16-bit Analog-to-Digital Converter",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 17.2,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.0e-7,
+          "xs_at_let_mev_cm2_mg": 17.2,
+          "xs_basis": "per device, averaged over the two devices tested",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Vcc = 5.0 V single supply, ambient (room) temperature; effective LET 17.2 MeV*cm2/mg (Ar at angle of incidence); 1 of 2 devices latched; fluences up to 1.0e7 ions/cm2.",
+          "source_quotes": [
+            {
+              "quote": "One out of 2 ADS8323 tested exhibited SEL at an LET of 17.2 MeVcm2/mg and for and particle fluences up to 1.0E7 particles per cm2. This indicates that the SEL threshold LET is around this level. The value of this threshold implies that the device is unlikely to be proton sensitive.",
+              "page": 2
+            },
+            {
+              "quote": "Because the threshold LET for SEL for the ADS8323 is ~17, this device is not considered a suitable spaceflight candidate. (Category 4)",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.5e-5,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device, averaged over the two devices tested",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Vcc = 5.0 V, ambient temperature. Document explicitly states the cross section is saturated by LET 53.1 MeV*cm2/mg (Xe); value read off the plotted point at effective LET approx. 53. The point at effective LET approx. 75 sits slightly lower, approx. 1.1e-5 cm2.",
+          "source_quotes": [
+            {
+              "quote": "The Xe test data indicate that the cross section is saturated by an LET of 53.1 MeVcm2/mg. (See the figure below, which plots the averaged cross section for two devices.)",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Both cross-section values are figure-derived: read to 2 significant figures from the unnumbered 'Average Cross Section vs. Effective LET' log plot on PDF page 3. No numerical cross-section table exists in the document.",
+        "Unit/number inconsistency: the ion table on page 1 lists Xe at LET 51.3 MeV*cm2/mg, but the results narrative says the cross section is saturated by an LET of 53.1 MeV*cm2/mg (digits transposed). The plotted saturation point is at approx. 53 on the x axis. Recorded per the narrative; flagged.",
+        "The report says the SEL threshold is 'around' 17.2 and later '~17'. Recorded as upper_bound at 17.2 because SEL was actually observed at that LET, so the true threshold is at or below it. The lowest LET tested (Ar at normal incidence, 8.6) is not reported as a no-event condition, so no lower bracket is available.",
+        "Only 1 of 2 samples latched; the report does not give a per-device cross section, only the average of the two.",
+        "Testing was truncated ('further testing was not carried out') because the parts were deemed unlikely to meet JWST requirements, so the data set is 3 points.",
+        "Manufacturer contradiction within the document: title and introduction say 'Texas Instruments ADS8323', section II says 'The Analog Devices ADS8323 is a CMOS 16-Bit ADC'. Texas Instruments recorded."
+      ],
+      "notes": "Two samples tested. SEL detected either as a sudden supply-current increase above the limiting current IL or as loss of correspondence between output and input; in some runs the SEL holding voltage was investigated instead of cycling power immediately. Report assigns the part GSFC Category 4 (not recommended for any NASA/GSFC spaceflight application). Device described in the text as 'Analog Devices ADS8323' in section II but as a Texas Instruments part in the title and introduction."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "All cross sections are figure-derived per the v2.1 addendum; confidence 'low'.",
+      "Manufacturer contradiction inside the document (title/intro say Texas Instruments, section II says Analog Devices); Texas Instruments recorded, as it appears in the title, introduction and conclusions.",
+      "Page numbers are 1-based PDF page indices."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/28380/NEPP-TR-TID-2017Jan-16-041-MB85AS4MT-Fujitsu-ReRAM-TN39593.pdf",
+    "title": "Total Ionizing Dose Test Report for the MB85AS4MT ReRAM",
+    "date": "2017-02-14",
+    "document_number": "NEPP-TR-TID-2017Jan-16-041 (TN39593)",
+    "authors": ["Dakai Chen", "Edward Wilcox", "Kenneth LaBel"],
+    "test_facility": "Room-air gamma ray (Co-60) source with Pb/Al filter box, active air-ionization dosimetry, per MIL-STD-883-H TM1019",
+    "modality": "text",
+    "pages": 12
+  },
+  "parts": [
+    {
+      "part_number": "MB85AS4MT",
+      "manufacturer": "Fujitsu Semiconductor",
+      "function": "4 Mbit (512K x 8) Resistive Random Access Memory (ReRAM) with SPI interface, 8-pin SOIC",
+      "technology": "ReRAM memory array with standard CMOS peripheral circuits",
+      "lot_date_code": "1638",
+      "sample_size": 10,
+
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 75.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Read-only samples (DUTs 1, 2, 3, 5 - 4 of 5 read-only parts). Biased in standby mode during irradiation at 3.3 V, ambient temperature; programmed to checkerboard AA before irradiation and read only at each dose step. Failure mode: cannot communicate (loss of SPI communication); no memory-array errors prior to functional failure.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 h (1 week) under the irradiation bias configuration; DUTs 1, 2, 3, 5 did NOT recover functionality",
+          "source_quotes": [
+            {"quote": "    1       Read Only             50          75 Cannot communicate\n    2       Read Only             50          75 Cannot communicate\n    3       Read Only             50          75 Cannot communicate\n    5       Read Only             50          75 Cannot communicate", "page": 9},
+            {"quote": "In general, the read-only samples showed a higher surviving dose than the samples that were read/write cycled. 4 out of 5 read-only samples remained functional up to 50 krad(Si).", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Read-only sample DUT 4 (worst of the 5 read-only parts). Biased in standby mode at 3.3 V, ambient temperature; checkerboard AA, read only at each dose step. Failure mode: cannot communicate.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 h under bias; DUT 4 recovered and was operating normally after anneal",
+          "source_quotes": [
+            {"quote": "    4       Read Only             20          50 Cannot communicate", "page": 9},
+            {"quote": "After annealing for 168 hours under bias, DUTs 4 and 6 (each saw only 50 krad(Si)) were operating normally. Remainder of parts still failed, including DUTs 7 & 9 which also only got 50 krad(Si).", "page": 9}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Read/write cycled samples (DUTs 6, 7, 9 - 3 of 5 R/W parts). Biased in standby mode at 3.3 V during irradiation; at each dose step exercised through verify AA, program/verify 55, 00, FF, then back to AA. Failure modes: DUT 6 cannot communicate with intermittent operation; DUTs 7 and 9 had the first 256 bytes unusable with the rest of memory reading/writing OK.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 h under bias; DUT 6 recovered and operated normally, DUTs 7 and 9 still failed",
+          "source_quotes": [
+            {"quote": "     6      R/W                   20          50    Cannot communicate. Intermittent operation -- occasionally able to read and write multiple data patterns cleanly, usually unresponsive to any command.", "page": 9},
+            {"quote": "     7      R/W                       20          50    First 256 bytes seemed unusable. Rest of mem R/W ok. Comm is ok. Came back after testing other parts and now couldn't comm at all.\n     9      R/W                       20          50 First 256 bytes seem unusable. Rest of mem R/W ok. Comm is ok.", "page": 9},
+            {"quote": "The samples that were read/write cycled showed a wider spread in the surviving TID level, with 3 out of 5 samples functional up to 20 krad(Si) and 1 sample functional up to 75 krad(Si).", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 75.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Read/write cycled sample DUT 10. Standby bias at 3.3 V during irradiation, exercised through the AA/55/00/FF/AA pattern sequence at each dose step. Failure mode: cannot communicate.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 h under bias; DUT 10 did not recover",
+          "source_quotes": [
+            {"quote": "    10      R/W                       50          75 Cannot communicate", "page": 9}
+          ]
+        },
+        {
+          "value_krad": 75.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 125.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Read/write cycled sample DUT 8 (best-case part in the lot). Standby bias at 3.3 V during irradiation, exercised through the AA/55/00/FF/AA pattern sequence at each dose step. Failure mode: cannot communicate.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 h under bias; DUT 8 did not recover",
+          "source_quotes": [
+            {"quote": "     8      R/W                       75         125 Cannot communicate", "page": 9}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 75.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Standby current against the 45 uA datasheet maximum, read-only samples DUTs 1, 2, 3, 5. Nominal pre-irradiation standby current ~10 uA; at 50 krad(Si) still 13.5-14.6 uA (in spec); at 75 krad(Si) 0.839-8.39 mA (far out of spec). Biased standby mode, 3.3 V, ambient.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 h under bias; 4 parts annealed back to within the 45 uA standby-current specification, but only 2 parts recovered functionality",
+          "source_quotes": [
+            {"quote": "        50000      0.0146    0.0141    0.0135    0.0215    0.0144    0.2660    0.0147    0.0131    0.0162 0.0130 0.0100  0.0101       0.045\n        75000      0.9540    0.8390    6.7400              1.5300                        0.1610           8.3900 0.0099  0.0101       0.045", "page": 9},
+            {"quote": "Note that functional failure can occur even if the standby current is below the specification limit of 45 μA. However, all failures occurred as the standby current increased beyond the nominal level of ~10 μA. Only 2 parts recovered functionality, even though 4 parts annealed to within the specification range for the standby current.", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Standby current against the 45 uA datasheet maximum, read/write cycled sample DUT 6. 10.2 uA at 20 krad(Si), 266 uA at 50 krad(Si). Biased standby mode, 3.3 V, ambient.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 h under bias; DUT 6 standby current returned to 13.6 uA and functionality was restored",
+          "source_quotes": [
+            {"quote": "        20000      0.0099    0.0101    0.0100    0.0108    0.0106    0.0102    0.0106    0.0101    0.0102 0.0099 0.0099  0.0101       0.045\n        50000      0.0146    0.0141    0.0135    0.0215    0.0144    0.2660    0.0147    0.0131    0.0162 0.0130 0.0100  0.0101       0.045", "page": 9},
+            {"quote": "       125000      0.0688    1.4990    0.2050    0.0125    0.2240    0.0136    0.0118    0.8370    0.0130 0.1130 0.0100  0.0102       0.045 *\n*this is after anneal", "page": 9}
+          ]
+        }
+      ],
+
+      "see": [],
+      "dd": [],
+
+      "confidence": "high",
+      "flags": [
+        "Narrative vs Appendix contradiction on the headline failure level: Results (page 6) states 'The parts showed functional failure between 20 to 50 krad(Si)', but the Appendix summary table (page 9) shows 5 of 10 parts last passed 50 krad(Si) or higher (DUTs 1, 2, 3, 5, 10 at 50; DUT 8 at 75). Per-DUT appendix values are recorded as primary.",
+        "The narrative statement '1 sample functional up to 75 krad(Si)' matches DUT 8, but the planned dose steps (10, 20, 50, 100, 200, 500, 1000 krad) do not match the steps actually used in the appendix (10, 20, 50, 75, 125 krad). The dose-step schedule was evidently refined during the test.",
+        "Annealing duration is given as '1 week' in the Test Method (page 4) and as 168 hours elsewhere (pages 6 and 9) - consistent, but the appendix note says DUTs 4 and 6 'each saw only 50 krad(Si)' while the summary table lists their failing dose as 50 krad(Si), i.e. they were characterised at 50 krad and failed there.",
+        "Figure 1 is captioned 'Pin configuration for the RM24C64' - a copy/paste error; the DUT is the MB85AS4MT.",
+        "Standby-current values in the appendix table are in milliamps (header says 'Accumulated Dose (rad)' with the MAX column 0.045 = 45 uA); converted to uA in the condition text.",
+        "The failure mechanism is in the CMOS peripheral/control circuits, not the ReRAM array: 'There was no error from the memory array prior to the functional failure.' The memory cells themselves were not shown to fail at any dose reached.",
+        "No SEE or displacement damage data in this document."
+      ],
+      "notes": "Co-60 TID to functional failure. 10 DUTs + 2 controls (C11 read-only, C12 R/W), biased in standby mode at 3.3 V during irradiation, dose rate 50 rad(Si)/s. Five parts read-only at each step, five exercised with a full read/write pattern sequence. Read-only parts survived higher dose on average than read/write cycled parts. Per the schema's parameter-scope note, the parametric (standby current) entries and the functional entries for the same DUTs come from the same irradiation sequence and must be grouped by condition, not summed."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

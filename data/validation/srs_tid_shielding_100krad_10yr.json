@@ -1,0 +1,51 @@
+{
+  "source": "tool_screenshots/total_ionizing_dose_tool_TID/*.png (spaceradiationservices.com TID Visualizer)",
+  "transcribed": "2026-08-13",
+  "settings": {
+    "model": "Ax8-ESP",
+    "solve_for": "shielding",
+    "target_tid_krad": 100,
+    "lifetime_years": 10
+  },
+  "notes": [
+    "SRS footnote: 'Shielding values use discrete numbers. Values >= 99 mm are set to 99 mm.'",
+    "SRS reports discrete ladder values; our solver is continuous, so sub-step differences are expected.",
+    "leo row 80 col 2000 was partially occluded in the capture; transcribed as 16.0 (matches neighbouring gradient), treat with caution.",
+    "Cislunar column omitted from comparison: our phase-1 grid ends at 35800 km.",
+    "CORRECTION (2026-08-18 audit): the uniform x2 previously attributed to an SRS 'RDM=2 margin' was OUR bug. SHIELDOSE-2's third output column is documented in shieldose2.f as '1/2 DOSE AT CENTER OF ALUMINUM SPHERES' (Seltzer convention: D*(1-dlnD/dlnZ) = half of 2*[D - z*dD/dz]); spacepy labels it 'Spherical' without doubling. Fixed by doubling the column for all species. Two further fixes: solar-duration np.interp clamp beyond 10 active years (solar dose is exactly linear in active years), and B/B0 now uses McIlwain dipole B0=31165.3nT/L^3 per IRBEM's fly_in_nasa_aeap1, not traced Bmin.",
+    "Solar-only (cislunar 84.3 yr) cross-check drove the ESP duration-scaling fix: annual-quantile-times-T convention (TP Figs 5.2.1-3/4), not the TP text's sum statistics. Post-x2-fix residual there (~1.4) is consistent with SRS counting every mission year as solar-active (x11/7) vs our TP 7-active-years-per-cycle convention; unresolvable without their internals."
+  ],
+  "leo": {
+    "altitudes_km": [200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700, 1800, 1900, 2000],
+    "inclinations_deg": [0, 10, 20, 30, 40, 50, 60, 70, 80, 90],
+    "values_by_inclination_desc": {
+      "90": [0.4, 0.5, 0.6, 0.8, 0.9, 1.1, 1.3, 1.5, 1.7, 2.0, 2.5, 3.0, 3.5, 4.0, 5.0, 6.3, 8.5, 12.0, 16.0],
+      "80": [0.4, 0.5, 0.6, 0.8, 1.0, 1.1, 1.3, 1.5, 1.8, 2.3, 3.0, 3.5, 4.3, 5.0, 6.5, 9.0, 12.5, 16.0, 16.0],
+      "70": [0.4, 0.5, 0.7, 0.8, 1.0, 1.3, 1.5, 1.7, 2.0, 2.3, 2.8, 3.3, 3.8, 4.5, 5.3, 7.0, 10.0, 14.0, 17.0],
+      "60": [0.3, 0.4, 0.5, 0.7, 0.9, 1.1, 1.3, 1.5, 1.8, 2.3, 2.8, 3.3, 3.8, 4.8, 5.8, 7.8, 11.5, 16.0, 30.0],
+      "50": [0.1, 0.3, 0.4, 0.5, 0.7, 0.8, 1.0, 1.3, 1.6, 2.0, 2.5, 3.3, 4.0, 5.0, 7.0, 11.0, 16.0, 30.0, 30.0],
+      "40": [0.1, 0.2, 0.3, 0.4, 0.6, 0.7, 0.9, 1.1, 1.3, 1.7, 2.5, 3.3, 4.8, 7.0, 11.5, 17.0, 30.0, 30.0, 40.0],
+      "30": [0.1, 0.1, 0.1, 0.2, 0.4, 0.6, 0.8, 1.0, 1.3, 1.8, 2.8, 4.3, 6.5, 12.5, 30.0, 30.0, 40.0, 50.0, 99.0],
+      "20": [0.1, 0.1, 0.1, 0.1, 0.1, 0.2, 0.4, 0.7, 1.0, 1.5, 2.5, 4.5, 10.0, 20.0, 30.0, 40.0, 99.0, 99.0, 99.0],
+      "10": [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.4, 0.6, 1.0, 1.8, 4.5, 12.0, 30.0, 40.0, 50.0, 99.0, 99.0, 99.0],
+      "0":  [0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.1, 0.2, 0.5, 0.9, 1.7, 4.3, 11.5, 30.0, 40.0, 99.0, 99.0, 99.0, 99.0]
+    }
+  },
+  "meo_geo": {
+    "altitudes_km": [2500, 3000, 4000, 5000, 6000, 7000, 8000, 9000, 10000, 12500, 15000, 17500, 20000, 22500, 25000, 27500, 30000, 35800],
+    "inclinations_deg": [0, 10, 20, 30, 40, 50, 60, 70, 80, 90],
+    "cislunar_column_mm": 0.9,
+    "values_by_inclination_desc": {
+      "90": [30.0, 30.0, 16.0, 9.5, 6.5, 5.8, 5.5, 5.8, 6.0, 6.8, 7.0, 6.8, 6.5, 6.0, 5.8, 5.3, 4.5, 3.3],
+      "80": [30.0, 30.0, 16.0, 9.5, 6.8, 5.8, 5.5, 5.8, 6.0, 6.8, 7.0, 6.8, 6.5, 6.3, 5.8, 5.3, 4.5, 3.3],
+      "70": [30.0, 30.0, 17.0, 9.5, 7.0, 6.0, 5.8, 5.8, 6.0, 6.8, 7.0, 7.0, 6.5, 6.3, 5.8, 5.3, 4.8, 3.3],
+      "60": [40.0, 40.0, 18.0, 10.0, 7.3, 6.3, 6.0, 6.0, 6.3, 7.0, 7.3, 7.0, 6.8, 6.3, 5.8, 5.3, 4.8, 3.3],
+      "50": [40.0, 40.0, 30.0, 11.0, 7.8, 6.5, 6.3, 6.3, 6.5, 7.0, 7.3, 7.3, 6.8, 6.5, 6.0, 5.5, 4.8, 3.5],
+      "40": [50.0, 50.0, 30.0, 12.5, 8.5, 6.5, 6.3, 6.5, 6.8, 7.5, 7.5, 7.5, 7.0, 6.8, 6.3, 5.8, 5.0, 3.5],
+      "30": [99.0, 99.0, 40.0, 16.0, 9.5, 7.0, 6.3, 6.3, 6.8, 7.5, 7.8, 7.8, 7.3, 7.0, 6.5, 6.0, 5.5, 3.8],
+      "20": [99.0, 99.0, 99.0, 30.0, 12.0, 8.3, 6.0, 5.8, 6.3, 7.8, 8.0, 8.0, 7.5, 7.3, 6.8, 6.3, 5.8, 4.3],
+      "10": [99.0, 99.0, 99.0, 40.0, 15.0, 9.5, 6.5, 5.0, 5.5, 7.5, 8.3, 8.0, 7.8, 7.5, 7.0, 6.5, 6.0, 4.5],
+      "0":  [99.0, 99.0, 99.0, 40.0, 17.0, 10.0, 7.0, 5.0, 5.0, 7.3, 8.3, 8.3, 7.8, 7.5, 7.0, 6.8, 6.3, 4.8]
+    }
+  }
+}

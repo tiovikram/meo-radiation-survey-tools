@@ -1,0 +1,88 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-028.pdf",
+    "title": "Radiation Report on OM3914NTM (Omnirel) (LDC 9909)",
+    "date": "1999-09-10",
+    "document_number": "PPM-99-028",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "OM3914NTM",
+      "manufacturer": "Omnirel",
+      "function": "3 Amp Three Terminal Negative Adjustable Voltage Regulator",
+      "technology": "Bipolar",
+      "lot_date_code": "9909",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Reference Voltage (VIN = 3.0V, IOUT = 10mA); spec limit -1.238 to -1.262 V; irradiated under bias per Figure 1 (IO = 5mA, IADJ = 2uA, VO = 10V)",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.05,
+          "dose_rate_range_rad_s": [0.0386, 0.0817],
+          "annealing": "168 h under bias at 25C; some recovery, most parts still marginally outside spec",
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 10kRads. After the 20kRad to 50kRad irradiations, all parts showed some degradation in Reference Voltage with a lowest reading of -1.208V with a specification limit of -1.238V.", "page": 1},
+            {"quote": "After the 20kRad irradiation, four parts marginally exceeded the specification limit of -1.238V for Reference Voltage with readings in the range of -1.237 to -1.235V. All parts passed all other tests.", "page": 1},
+            {"quote": "Average Dose Rate = 50,000 RADS/256 HOURS=195.3 RADS/HOUR=0.05RADS/SEC", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Load Regulation (VIN - VOUT = 3.0V, 10mA <= IOUT <= 2.0A); spec limit -1.0 to 1.0 %; irradiated under bias per Figure 1",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.05,
+          "dose_rate_range_rad_s": [0.0386, 0.0817],
+          "annealing": "168 h under bias at 25C; some recovery, most parts still marginally outside spec",
+          "source_quotes": [
+            {"quote": "After the 30 and 50kRad irradiations, parts showed very minor degradation in Load Regulation.", "page": 1},
+            {"quote": "After the 30kRad irradiation, six parts marginally exceeded the specification limit for Reference Voltage with readings in the range of -1.230 to -1.222V. One part fell marginally below the specification limit of -1.00% for Load Reg with a reading of -1.04%. All parts passed all other tests.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "highest cumulative level applied; Line Regulation, Adj. Pin Current and Ripple Rejection passed at all levels",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.05,
+          "dose_rate_range_rad_s": [0.0386, 0.0817],
+          "annealing": "168 h under bias at 25C",
+          "source_quotes": [
+            {"quote": "After the 50kRad irradiation, all parts fell marginally below the specification limit for Reference Voltage with readings in the range of -1.219 to -1.208V. Six parts fell marginally below the specification limit for Load Regulation with readings in the range of -1.02 to -1.55%. All parts passed all other tests.", "page": 1},
+            {"quote": "The total dose radiation levels were 2.5, 5.0, 10.0, 20.0, 30.0, and 50.0kRads.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "index part number 'OM3914'; document uses OM3914NTM (Table I 'Generic Part Number: OM3914nTM'), SMD 5962-8774101UA",
+        "Table II caption reads 'Radiation Schedule for OM1850STM3' — apparent template copy/paste error in the document",
+        "dose_rate_range_rad_s converted from per-step rates 0.139-0.294 kRads/hour given in Table II (0.139 kRad/h = 0.0386 rad/s; 0.294 kRad/h = 0.0817 rad/s)",
+        "HST/COS programme TID requirement of 10 kRads (RDM = 5) is a project requirement, not a measured tolerance"
+      ],
+      "notes": "10 samples measured initially: SNs 82-89 irradiated (8), SNs 80-81 controls. Manufacturer guaranteed no radiation tolerance/hardness. Radiation-sensitive parameters identified by the report: Ref. Voltage and Load Reg."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

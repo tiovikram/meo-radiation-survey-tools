@@ -1,0 +1,72 @@
+{
+  "document": {
+    "reference": "T032802_5HP.pdf",
+    "title": "Single Event Latchup Test Results IBM 5HP CMOS Ring Oscillator (Synopsis V1.0)",
+    "date": "2002-03-28",
+    "document_number": "T032802_5HP",
+    "authors": ["Robert Reed", "Chris Palor"],
+    "test_facility": "Texas A&M University Cyclotron (in air)",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "IBM 5HP CMOS Ring Oscillator",
+      "manufacturer": "IBM (5HP process); samples supplied by Auburn University",
+      "function": "Ring oscillator test structure (RO #1 period ~8.8 ns / 300 inverters; RO #3 period 7.5 ns / 225 inverters)",
+      "technology": "IBM 5HP CMOS (0.5 um SiGe BiCMOS process family); inverter area 0.25 um x 5.0 um",
+      "lot_date_code": null,
+      "sample_size": 3,
+
+      "tid": [],
+
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 81.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-8,
+          "xs_at_let_mev_cm2_mg": 81.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "Case temperature 63 C; VDD = 4 V, Inhibit = 4 V, VDD buffer = 3.6 V; latchup trip current IL = 17 mA on positive and negative supplies; fluence 5e7 p/cm2 at each of LET 20, 40.5 and 81 MeV-cm2/mg; packages 1, 4 and 6",
+          "source_quotes": [
+            {"quote": "Heavy ion testing was carried out on package number 1, 4, and 6 conditions to a fluence of 5x107 p/cm2 for LET of 20, 40.5 and 81 MeV cm2 / mg. None of the ROs experienced SELs for the electrical conditions described above.", "page": 6},
+            {"quote": "Tests were performed on package number 1, 4 and 6 (see Table 1) to measure SEL susceptibility as a function of particle LET for various DUT configurations. The test setup allowed for monitoring the temperature, all SEL testing was done at 63 C. The supply bias (VDD) and Inhibit bias conditions were 4V. VDD buffer was set at 3.6V. All supply currents stayed below the nominal operation conditions for the entire test cycle.", "page": 5}
+          ]
+        }
+      ],
+
+      "dd": [],
+
+      "confidence": "medium",
+      "flags": [
+        "part number differs from index: index says '5HP SiGe HBT', but the document tests an IBM 5HP CMOS ring oscillator (CMOS inverters), not a SiGe HBT.",
+        "LET inconsistency: Table 4 (page 3) lists only Kr LET 20 and Xe LET 40.5 MeV-cm2/mg, but the Results (page 6) report a third point at LET 81. The 81 value is presumably Xe at ~60 degrees tilt; the document never states the angle. Recorded 81 as the highest LET reached.",
+        "limiting cross section 2e-8 cm2 is derived as 1/fluence from the stated 5e7 p/cm2 zero-SEL run; not printed in the document.",
+        "SETs were defined (output deviation > 0.5 V) and monitored, but the document explicitly states 'The number of deviation during an irradiation was not tabulated' - so no SET rate or cross section can be extracted, and the absence of an SET record here does NOT mean SETs were absent.",
+        "Case temperature is given as 60-63 C in Test Methods (page 3) and as 63 C in Test Techniques (page 5).",
+        "Some oscillators in Table 2 were marked 'Not Working' before irradiation; the report does not state which oscillator channels within packages 1, 4 and 6 were actually exercised.",
+        "Document body is dated 12/03/02 in the page footer while the title page is dated March 28, 2002."
+      ],
+      "notes": "Heavy-ion SEL screening only; no TID or displacement damage data and no SEL cross section (no events). Goal was to determine SEL sensitivity and, if SEL occurred, whether it was destructive - no SEL occurred, so destructiveness was not determined. Flux 3.0e4 to 1.2e5 particles/cm2/s. Exposure level chosen so that each inverter would be struck by at least 500 ions."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

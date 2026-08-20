@@ -1,0 +1,131 @@
+{
+  "document": {
+    "reference": "tid/PPM-92-163.pdf",
+    "title": "Radiation Report on GGS/WIND/3D PLASMA Project Part No. AD712TQ/883B (control no. 6296)",
+    "date": "1992-05-27",
+    "document_number": "PPM-92-163",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray source",
+    "modality": "scanned",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "AD712TQ/883B",
+      "manufacturer": "Analog Devices",
+      "function": "Dual Op Amp",
+      "technology": "BiFET",
+      "lot_date_code": "8929C",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "S/N 67 failed catastrophically after the 5 krad irradiation and was removed from all further testing; kept under bias per Figure 1 during irradiation and annealing",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0139, 0.0306],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "also, one part, S/N 67, failed catastrophically and was removed from any further testing (for details, see Table II).", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 5.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Ios marginally exceeded its specification limit on S/N 65 and S/N 68 after the 5 krad irradiation; all parts had passed initial electrical tests, so 5 krad is the first tested level with a failure",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0139, 0.0306],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All parts passed initial electrical tests. After the 5-krad irradiation, two parts, S/N 65 and 68, marginally exceeded the specification limit for Ios;", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "S/N 66 only - passed all tests on irradiation up to 10 krad",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0139, 0.0306],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "However, S/N 66 passed all tests on irradiation up to 10 krads.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Ios on S/N 66 exceeded its specification limit at 15 krad (S/N 65 and S/N 68 had already failed Ios at 5 krad)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0139, 0.0306],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "After 15 krads, S/N 65 exceeded the specification limit for Vos and Ios and S/N 66 exceeded the limit for Ios.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Vos on S/N 65 exceeded its specification limit at 15 krad",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0139, 0.0306],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "After 15 krads, S/N 65 exceeded the specification limit for Vos and Ios and S/N 66 exceeded the limit for Ios.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Final dose level; further degradation in Ios and Vos with no new failure mode named",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0139, 0.0306],
+          "annealing": "168 h at +25 C under bias after the 20 krad step; no significant recovery observed",
+          "source_quotes": [
+            {"quote": "After 20 krads, parts showed further degradation in Ios and Vos. No significant recovery was observed after 168 hours of annealing at 25C.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "S/N 67 suffered a catastrophic (functional) failure at only 5 krad(Si) - a single-part result far below the parametric failure levels of the rest of the lot, and the sample is only four parts",
+        "S/N 68's radiation exposure was limited to 10 krad only per Table II, so it contributes nothing above that level",
+        "Dose rate is quoted as a range 0.05 to 0.11 krad/hour depending on the total dose level, converted here to 0.0139 to 0.0306 rad(Si)/s; dose_rate_rad_s left null per schema",
+        "Failure levels are strongly part-dependent (Ios fails on two parts at 5 krad but not on S/N 66 until 15 krad); the tid[] entries are per-part-group, not a single tolerance",
+        "Specification limit values for Ios and Vos are not quoted in the summary text (they are in Table III, not transcribed here)",
+        "Scanned document; values transcribed visually"
+      ],
+      "notes": "Dose steps 5, 10, 15 and 20 krad(Si) only. Input offset current is the first parameter to drift out of spec, followed by input offset voltage. No recovery on annealing. The catastrophic loss of S/N 67 at 5 krad(Si) is the most significant single result."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

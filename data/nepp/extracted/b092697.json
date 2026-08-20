@@ -1,0 +1,119 @@
+{
+  "document": {
+    "reference": "b092697.pdf",
+    "title": "Initial Radiation Report On the Chip Express CX2041",
+    "date": "1997-10-28",
+    "document_number": null,
+    "authors": ["R. Katz", "A. Feizi"],
+    "test_facility": "TID: Cobalt-60 source at NASA/GSFC; SEE: Brookhaven National Laboratory",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "CX2041",
+      "manufacturer": "Chip Express",
+      "function": "Laser-programmed gate array (contains RAM sections, flip-flops, clock network)",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 7.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Co-60, ICC measured in situ under bias. Device response was good until approximately 7 to 8 krad(Si), at which point the supply current began to increase rapidly. No specification limit or pass/fail criterion is stated, so this is the onset of parametric degradation, not a failure level.",
+          "dose_rate_rad_s": 0.0579,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "As can be seen from the graph, the device gave a good response until approximately 7 to 8 krads (Si), when the supply current started to rapidly increase.", "page": 3},
+            {"quote": "A sample Chip Express CX2041 was irradiated at NASA/GSFC in the Cobalt-60 source. The dose rate was 5 krads (Si) / day and ICC was measured in situ. Testing proceeded until 14 krads (Si).", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 14.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Co-60 to 14 krad(Si) total dose under bias; functional test performed approximately 17 hours after removal from the radiation chamber and from bias. Device passed functional tests. Supply currents (mA) pre-rad vs post 14 krad(Si): static 0 vs 110.0, clock network 4.7 vs 114.3, dynamic 12.7 vs 123.4; currents decreased after removal from bias but remained well above nominal.",
+          "dose_rate_rad_s": 0.0579,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": "Approximately 17 h unbiased at room ambient after removal from the chamber; device currents decreased but remained significantly above nominal. Continuous functional testing thereafter showed no errors with currents still decreasing.",
+          "source_quotes": [
+            {"quote": "A functional test was performed on the sample approximately 17 hours after being removed from both the radiation chamber and bias. The device passed functional tests and device currents did decrease. Here's a summary:", "page": 3},
+            {"quote": "Pre-Rad       Post 14 krad (Si)\n static                     0               110.0\n clock network             4.7              114.3\n dynamic                   12.7             123.4", "page": 3},
+            {"quote": "Presently, the device is undergoing continuous functional tests with no errors and the currents continue to decrease but are still significantly higher than nominal.", "page": 4}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 18.8,
+          "let_threshold_upper_mev_cm2_mg": 22.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "VCC = 4.5 or 5.5 VDC, nominal temperature, RAM sections unused. Both devices latched with Ti-48 at effective LET 22 MeV-cm2/mg (31.5 deg tilt); neither latched at LET 18.8 (normal incidence). Runs were 1E7 ions/cm2 unless terminated by a latchup; power supply current-limited at 800 mA, which shut down the test and protected the part.",
+          "source_quotes": [
+            {"quote": "Both devices performed similarly and latched when exposed to Titanium with a LET = 22 MeV-cm2/mg. Neither device latched at LET = 18.8 MeV-cm2/mg.", "page": 1},
+            {"quote": "Two sample Chip Express CX2041's were irradiated at DOE/BNL in September 1997. The RAM sections of the CX2041's were not used and the parts were biased at either VCC = 4.5 VDC or VCC = 5.5 VDC and were at nominal temperatures. All runs were 107 ions/cm2 unless terminated by a latchup.", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.0e-10,
+          "xs_at_let_mev_cm2_mg": 18.8,
+          "xs_basis": "flip-flop",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Ti-48, 227 MeV, normal incidence, LET(Si) 18.8 MeV-cm2/mg, VCC = 4.5 or 5.5 VDC, nominal temperature, RAM sections unused. Value is the average over the two devices.",
+          "source_quotes": [
+            {"quote": "The upset cross-section was small at LET = 18.8 MeV-cm2/mg and averaged 4 x 10-10 cm2/flip-flop.", "page": 1}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Run table column headed 'Fluence #/cm2/sec' actually carries flux units (values 1.2E4-1.2E5), not fluence; the narrative separately states runs were 1E7 ions/cm2. Recorded per the narrative.",
+        "Units of the pre-rad/post-rad supply-current summary table are not printed; mA is inferred from the narrative remark about 'steps between 1 and 2 mA' in the ICC plot.",
+        "Dose rate 5 krad(Si)/day converted to 0.0579 rad(Si)/s.",
+        "The report gives no specification limits and declares no TID pass/fail criterion; the 7-8 krad number is the onset of rapid ICC rise read from the narrative describing Figure 1.",
+        "TID sample size is 1 (a single device); the SEE sample size is 2 (CX1, CX2). The parts[] sample_size field records the SEE sample count.",
+        "Run table lists Br-79 exposures at LET 37.1 for both devices; the narrative reports no result for these runs, so no record is emitted for them.",
+        "No SEU cross-section is reported at LETs other than 18.8; ICC strip charts of the latchups (page 1-2) are figures with no extractable numeric axis values."
+      ],
+      "notes": "'Initial' report - TID tested August 1997 at GSFC Co-60, SEE tested September 1997 at BNL. The device latches between LET 18.8 and 22 MeV-cm2/mg, which is a low SEL threshold. TID behaviour is dominated by supply-current increase rather than functional failure: the part still passed functional tests at 14 krad(Si) and recovered partially unbiased."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

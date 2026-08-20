@@ -1,0 +1,211 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/docs/tasks/075-EEE-Parts-Assurance/NEPP-NASA-TM-24-001-EdgeCortix-SAKURA-I-2024Jan-Proton-Test-Report-20240006221.pdf",
+    "title": "EdgeCortix SAKURA-I Machine-Learning, PCIe Accelerator SEE Proton Test (NASA/TM-20240006221)",
+    "date": "2024-03-18",
+    "document_number": "NASA/TM-20240006221 (REAG ID 24-001)",
+    "authors": ["Seth Roffe", "Scott Stansberry", "Jeffrey Grosman", "Jeffry Milrod", "Manish Sinha", "Uzzal Podder", "Stan Crow"],
+    "test_facility": "Massachusetts General Hospital Francis H. Burr Proton Therapy Center; 200 MeV protons, in air, normal incidence, 1-inch collimator",
+    "modality": "text",
+    "pages": 18
+  },
+  "parts": [
+    {
+      "part_number": "SAKURA-I",
+      "manufacturer": "EdgeCortix",
+      "function": "PCIe Gen 3.0 x16 machine-learning inference accelerator ASIC (edge AI accelerator), 20 MB on-chip cache, 16 GB external LPDDR4, 40 TOPS, 10-12 W",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No destructive SEE of any kind observed over the whole campaign (126 usable runs) with 200 MeV protons at flux up to ~1E9 p/cm2/s, room temperature, 12 V supply, normal incidence. The report notes heavy-ion testing is still needed for a true survival test.",
+          "source_quotes": [
+            {"quote": "The SAKURA-I card did not experience any destructive SEEs during the 200-MeV proton irradiation with a flux reaching ~ 10^9 p/cm2 s.", "page": 8},
+            {"quote": "No destructive effects were observed for the entirety of the radiation test, though heavy-ion testing will be needed to perform a true survival test.", "page": 13}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Non-persistent TOLERABLE upsets (confidence-score deviation from the golden run that still classifies correctly, recovered on the next inference): observed in 53.2% of the 126 usable runs. YOLOv5 object detection on COCO images.",
+          "source_quotes": [
+            {"quote": "     Non-Persistent Upsets - Tolerable                                     53.2%", "page": 17},
+            {"quote": "Out of the 126 runs that did not encounter beam or software issues, the non-persistent errors were the most common, with SEFIs being second most common.", "page": 17}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Non-persistent MISPREDICTION upsets (extra, missing or wrongly-classed objects, recovered on the next inference): 0.79% of 126 runs.",
+          "source_quotes": [
+            {"quote": "    Non-Persistent Upsets – Misprediction                                  0.79%", "page": 17},
+            {"quote": "An example of the temporary misprediction can be seen in Figure 8, where two of the birds were classified as both “hot dog” and “bird,” marked in red.", "page": 16}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "PERSISTENT TOLERABLE upsets (survive a model-parameter reload from the host and even the next run; only a host power cycle clears them, but classification stays correct): 3.97% of 126 runs.",
+          "source_quotes": [
+            {"quote": "       Persistent Upsets – Tolerable                                       3.97%", "page": 17},
+            {"quote": "Persistent errors remained for the remainder of the run, after a memory refresh from the host PC, and even persisted to the next run without a reset in between. ... It was only when the PC was power cycled, and thus the card was restarted entirely, that the system would recover.", "page": 14}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "PERSISTENT MISPREDICTION upsets (many random high-confidence bounding boxes, different every inference, consistent across all input images; require a host power cycle): 2.38% of 126 runs.",
+          "source_quotes": [
+            {"quote": "      Persistent Upsets - Misprediction                                    2.38%", "page": 17},
+            {"quote": "The persistent errors showed several incorrect predictions with very high confidence scores in random spots. Additionally, the added bounding boxes and predictions are different every inference after the first error.", "page": 16}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEFI, defined as loss of communication with the device (PCIe protocol hardware upset or system hang with loss of data telemetry); requires a host reboot / full card reset: 26.2% of 126 runs.",
+          "source_quotes": [
+            {"quote": "                    SEFI                                                   26.2%", "page": 17},
+            {"quote": "Single-event functional interrupts (SEFIs) were often seen and defined as losses in the communication with the device. These errors likely consisted of either upsets within the PCIe protocol hardware in the card or a system hang which led to a loss in data telemetry.", "page": 13}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Error-free runs: 13.5% of the 126 usable runs showed no errors at all.",
+          "source_quotes": [
+            {"quote": "                  No Errors                                                13.5%", "page": 17},
+            {"quote": "Table 2: Frequencies of Error Classification (N=126).", "page": 17}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "NO CROSS SECTIONS ANYWHERE. The report gives per-run error-classification frequencies out of N=126 runs, not events per fluence. Per-run fluences were recorded during the test ('After a run, the fluence was recorded...') but are not published, so no cross section can be derived and none was invented. The frequencies are carried in the condition text of each see[] record.",
+        "Frequencies sum to 100.04% (13.5 + 53.2 + 0.79 + 3.97 + 2.38 + 26.2), consistent with rounding.",
+        "Flux is given as ~1E7 - 1E9 p/cm2/s; total fluence and per-run fluence are not stated.",
+        "Only one proton energy (200 MeV) and one incidence angle (normal) were used; no LET, no heavy-ion data, no TID.",
+        "Upsets are observed at the application level (YOLOv5 confidence scores and bounding boxes), not at the register or memory-cell level; they cannot be converted to bit-upset cross sections.",
+        "Single card tested; no lot date code or sample-size statement beyond the one DUT."
+      ],
+      "notes": "Three run methodologies were used: (1) repeated inferences with no host data transfer after setup, one input image; (2) repeated inferences with model-parameter reloads after a set number of iterations; (3) repeated inferences, no host transfer, five input images (input-dependence check). Most upsets appeared as spikes/drops in output confidence score that recovered on the next inference, attributed to model data being reloaded into on-chip memory from the un-irradiated external DDR each iteration; the same upset repeatedly produced the same confidence-change magnitude within a run. Persistent errors survived a host memory refresh and the run boundary and cleared only on a power cycle. Host PC was outside the beam."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "This is a preliminary characterisation report; the authors state that more analysis and heavy-ion testing are required. No quantitative susceptibility metric (cross section or rate) is derivable from the published data."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

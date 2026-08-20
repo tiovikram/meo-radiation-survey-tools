@@ -1,0 +1,74 @@
+{
+  "document": {
+    "reference": "T081610_STAR-250NDR.pdf",
+    "title": "Single-Event Latchup Testing of the Cypress Semiconductor STAR-250NDR Active Pixel Sensor",
+    "date": "2010-08-16",
+    "document_number": "T081610_STAR-250NDR",
+    "authors": ["J. A. Pellish", "H. S. Kim"],
+    "test_facility": "Texas A&M University Radiation Effects Facility (15 MeV/amu tune)",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "STAR-250NDR",
+      "manufacturer": "Cypress Semiconductor (FillFactor at time of procurement; now ON Semi)",
+      "function": "512 x 512 CMOS Active Pixel Sensor (non-destructive readout)",
+      "technology": "Bulk CMOS with custom epitaxial layer",
+      "lot_date_code": "Custom part (circa 2005)",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 77.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "70 C, static operation, VPIX 3.5 V / VRST 5.0 V / VAA 5.5 V / VDD 6.0 V; 181Ta at normal incidence (LET 77) and 129Xe at 45 deg tilt (LET 73); fluence 1e7 cm-2 per run",
+          "source_quotes": [
+            {
+              "quote": "we had to switch back to the 15 MeV/amu tune using both 129Xe at 45° tilt (73 MeV-cm2/mg) and 181Ta at normal incidence.",
+              "page": 4
+            },
+            {
+              "quote": "Ion    Energy (MeV) Range in Silicon Silicon LET (MeV cm2/mg)  129Xe  1509  120  52 ; 181Ta  2076  119  77",
+              "page": 4
+            },
+            {
+              "quote": "In all cases, the current increased slowly during irradiation and essentially leveled-off after approximately 40 s. Supply currents always returned to nominal values after power cycling the device under test.",
+              "page": 4
+            },
+            {
+              "quote": "This manufacturing lot of parts (custom STAR-250NDR) is recommended for use in NASA/GSFC spaceflight applications. This recommendation does not extend beyond the conditions tested and only applies to single-event latchup.",
+              "page": 5
+            },
+            {
+              "quote": "Fluence:    All tests run to a fluence of 1×107 cm-2 or until a high-current event is observed",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "No SEL was declared, but the report does observe a slow current increase during irradiation which the authors attribute to pixel saturation in non-destructive readout mode, not latchup. The lower bound rests on that interpretation.",
+        "Highest LET actually delivered is 77 MeV·cm2/mg (181Ta normal incidence); 129Xe at 45 deg gives 73. Table II normal-incidence Xe LET of 52 was superseded.",
+        "Devices are custom vehicles differing from the standard STAR-250 product (on-chip ADC and parts of the state machine removed)."
+      ],
+      "notes": "SEL only; the report explicitly states no SEU or SET behaviour is covered. No cross-section is reported."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

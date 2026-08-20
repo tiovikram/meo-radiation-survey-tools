@@ -1,0 +1,326 @@
+{
+ "document": {
+  "reference": "https://nepp.nasa.gov/files/27878/NEPP-CP-2015-Chen-Poster-NSREC-TN24782.pdf",
+  "title": "Single-Event Effect Performance of a Conductive-Bridge Memory EEPROM",
+  "date": "2015-07-13",
+  "document_number": "NEPP-CP-2015-Chen-Poster-NSREC / TN24782",
+  "authors": [
+   "Dakai Chen",
+   "Edward Wilcox",
+   "Melanie Berg",
+   "Hak Kim",
+   "Anthony Phan",
+   "Marco Figueiredo",
+   "Christina Seidleck",
+   "Kenneth LaBel"
+  ],
+  "test_facility": "Lawrence Berkeley National Laboratory (LBNL) Berkeley Accelerator Space Effects (BASE) Facility, 16 MeV/amu cocktail; pulsed-laser testing at the Naval Research Laboratory (590 nm single photon dye laser)",
+  "modality": "text",
+  "pages": 1
+ },
+ "parts": [
+  {
+   "part_number": "Adesto CBRAM EEPROM (64 Kb)",
+   "manufacturer": "Adesto Technologies",
+   "function": "Stand-alone electrically erasable programmable read-only memory (EEPROM) built on conductive-bridge RAM (CBRAM) resistive memory, 1T1R architecture, 8-lead SOIC; available in 32/64/128 Kb, 64 Kb version evaluated; guaranteed endurance 10,000 write cycles",
+   "technology": "CBRAM / programmable metallization cell, resistive elements fabricated back-end-of-line on a standard CMOS process (3rd generation die)",
+   "lot_date_code": null,
+   "sample_size": 4,
+   "tid": [
+    {
+     "value_krad": 450.0,
+     "bound": "at_least",
+     "dose_unit": "rad(GeS2)",
+     "failed_at_krad": null,
+     "failure_mode": null,
+     "provenance": "quoted_heritage",
+     "condition": "Gamma rays, device in an electrically passive state; cited from references [13]-[14], not measured in this work",
+     "dose_rate_rad_s": null,
+     "dose_rate_range_rad_s": null,
+     "annealing": null,
+     "source_quotes": [
+      {
+       "quote": "Previous studies found that the Adesto CBRAM is robust when tested in electrically passive state up to 450 krad(GeS2) of gamma rays, and up to 3 Mrad(CaF2) of 10 keV x-rays [13]−[14].",
+       "page": 1
+      }
+     ]
+    },
+    {
+     "value_krad": 3000.0,
+     "bound": "at_least",
+     "dose_unit": "rad(CaF2)",
+     "failed_at_krad": null,
+     "failure_mode": null,
+     "provenance": "quoted_heritage",
+     "condition": "10 keV x-rays, device in an electrically passive state; cited from references [13]-[14], not measured in this work",
+     "dose_rate_rad_s": null,
+     "dose_rate_range_rad_s": null,
+     "annealing": null,
+     "source_quotes": [
+      {
+       "quote": "Previous studies found that the Adesto CBRAM is robust when tested in electrically passive state up to 450 krad(GeS2) of gamma rays, and up to 3 Mrad(CaF2) of 10 keV x-rays [13]−[14].",
+       "page": 1
+      }
+     ]
+    }
+   ],
+   "see": [
+    {
+     "effect": "SEU",
+     "bound": "between",
+     "provenance": "measured",
+     "let_threshold_mev_cm2_mg": 10.0,
+     "let_threshold_upper_mev_cm2_mg": 20.0,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 1.6e-11,
+     "xs_at_let_mev_cm2_mg": 10.0,
+     "xs_basis": "bit",
+     "xs_bound": "limiting",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "condition": "Single-bit upsets in the CBRAM array, observed only while the device was continuously exercised in write/read cycles; 1-to-0 and 0-to-1 errors both seen; no angular dependence",
+     "source_quotes": [
+      {
+       "quote": "The bit upset LET threshold is between 10 and 20 MeV·cm2/mg, with a cross section of 1.6 × 10-11 cm2/bit (95% confidence level) at 10 MeV·cm2/mg.",
+       "page": 1
+      },
+      {
+       "quote": "Bit upset characteristics: • LETth between 10 and 20 MeV·cm2/mg • Observed in Write/Read mode only; immune during static and read-only tests • Consisted of 1 to 0 and 0 to 1 type errors; although 1 to 0 errors are theoretically more likely for these devices • No angular dependence",
+       "page": 1
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "provenance": "measured",
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 2.5e-11,
+     "xs_at_let_mev_cm2_mg": 85.0,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "condition": "Highest effective-LET single-bit-upset point of Figure 5 (Xe at a tilt angle), device continuously exercised in write/read cycles; errors clearable by a second read (buffer upsets) and errors clearing after a power cycle (peripheral SETs) were filtered out",
+     "source_quotes": [
+      {
+       "quote": "Figure 5. SBU cross section per bit vs. effective LET for each ion specie. SBUs were only observed while the device is continuously exercised in write/read cycles. Error bars indicate Poisson errors.",
+       "page": 1
+      },
+      {
+       "quote": "Figure 5 shows the single-bit upset (SBU) cross section as a function of LET for each ion specie. We filtered the errors which can be cleared by a second read (likely due to buffer upsets) and SEUs that cleared after power cycle (due to single-event transient (SET) in the peripheral circuits).",
+       "page": 1
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": "lower_bound",
+     "provenance": "measured",
+     "let_threshold_mev_cm2_mg": 49.3,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": null,
+     "xs_bound": null,
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "condition": "Static (standby) and read-only test modes: the CBRAM array is immune to bit upsets when powered off or in standby, up to the highest LET used (Xe, 49.3 at normal incidence, higher at angle)",
+     "source_quotes": [
+      {
+       "quote": "The CBRAM array is immune to bit upsets in the standby mode.",
+       "page": 1
+      },
+      {
+       "quote": "The CBRAM appears to be hardened against heavy ion-induced bit upset when powered off or in standby mode, unlike floating-gate or charge-trap flash and EEPROMs.",
+       "page": 1
+      }
+     ]
+    },
+    {
+     "effect": "SEFI",
+     "bound": null,
+     "provenance": "measured",
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 3e-06,
+     "xs_at_let_mev_cm2_mg": 7.3,
+     "xs_basis": "device",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "condition": "Dynamic test mode (device continuously exercised), low-LET region of Figure 6 (Ar, LET 7.3); read from the plot",
+     "source_quotes": [
+      {
+       "quote": "Figure 6. SEFI cross section vs. effective LET for parts irradiated while continuously exercised or statically biased. The cross sections for statically biased case represent upper fluence limits. Error bars indicate Poisson errors.",
+       "page": 1
+      }
+     ]
+    },
+    {
+     "effect": "SEFI",
+     "bound": null,
+     "provenance": "measured",
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 1e-05,
+     "xs_at_let_mev_cm2_mg": 80.0,
+     "xs_basis": "device",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "condition": "Dynamic test mode, highest effective-LET region of Figure 6 (Xe at a tilt angle); read from the plot",
+     "source_quotes": [
+      {
+       "quote": "Figure 6. SEFI cross section vs. effective LET for parts irradiated while continuously exercised or statically biased. The cross sections for statically biased case represent upper fluence limits. Error bars indicate Poisson errors.",
+       "page": 1
+      },
+      {
+       "quote": "Figure 6 shows the SEFI cross section vs. effective LET for static and dynamic test modes. Table II categorizes the SEFIs. A type of potentially dangerous SEFI occurred during static irradiation, and resulted in data loss.",
+       "page": 1
+      }
+     ]
+    },
+    {
+     "effect": "SET",
+     "bound": null,
+     "provenance": "measured",
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": null,
+     "xs_bound": null,
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "laser_pulse_energy_pj": null,
+     "condition": "NRL pulsed laser, 590 nm single photon dye laser, die acid-etched: SEFI originated from the bandgap reference circuits, SRAM and logic circuits; strikes on the sense amplifiers did not lead to upsets. No pulse energy or cross section is reported",
+     "source_quotes": [
+      {
+       "quote": "Pulsed-laser testing determined that SEFI originated from the Bandgap Reference circuits, Static Random Access Memory (SRAM), and logic circuits. Strikes on the sense amplifier circuits did not lead to upsets, contrary to a previous investigation on another resistive memory device [15].",
+       "page": 1
+      }
+     ]
+    }
+   ],
+   "dd": [
+    {
+     "proton_fluence_p_cm2": null,
+     "proton_energy_mev": null,
+     "neutron_fluence_n_cm2": 100000000000000.0,
+     "neutron_energy_mev": null,
+     "electron_fluence_e_cm2": null,
+     "electron_energy_mev": null,
+     "parameter": null,
+     "degradation": "No displacement damage degradation reported at this fluence",
+     "source_quotes": [
+      {
+       "quote": "The device is also hardened against displacement damage up to 1014 n/cm2 of 1 MeV equivalent neutrons [14].",
+       "page": 1
+      }
+     ]
+    }
+   ],
+   "confidence": "low",
+   "flags": [
+    "the 1.6E-11 cm2/bit value at LET 10 is a 95% confidence level no-event limit (no upsets were seen at or below LET 10), recorded with xs_bound 'limiting'",
+    "the SBU cross section of 2.5E-11 cm2/bit at effective LET ~85 and both SEFI cross sections are read off Figures 5 and 6 (small poster plots), 2 significant figures at best; the SEFI values in particular should be treated as good to within a factor of about two, and individual points could not be resolved to ion species",
+    "Figure 6 static-mode points are described by the authors as upper fluence limits, not measurements",
+    "TID and neutron displacement damage entries are cited from references [13], [14] and are NOT this document's measurements (provenance quoted_heritage); dose units are rad(GeS2) and rad(CaF2) as printed, not rad(Si)",
+    "supply current spikes of approximately 2-3 mA were seen during irradiation, possibly indicating signal contention",
+    "samples were acid-etched to expose the die surface before testing",
+    "endurance was a concern because the device was cycled continuously during exposure, but total write cycles stayed well below the 10,000 limit",
+    "the poster gives no manufacturer part number, only 'the Adesto CBRAM EEPROM ... 64 Kb version'",
+    "standby/read-only immunity is recorded as a lower_bound at LET 49.3 (the highest normal-incidence LET in Table I) with a null cross section: the poster publishes no fluence for those runs, so no limiting cross section can be derived"
+   ],
+   "notes": "SEFI recovery behaviour (Table II): dynamic-mode SEFIs cleared on the next read with no data loss (address counter offset by one byte, or random/FF errors); static and dynamic SEFIs needing a power cycle also caused no data loss (mass errors reading all 00 or FF, stuck address, stuck bit); static and dynamic SEFIs needing a rewrite DID lose data (mass errors reading 00/FF/random, values changing after a power cycle). The rewrite-class SEFI can occur silently in standby, which the authors flag as the main concern for space use."
+  }
+ ],
+ "extraction": {
+  "status": "ok",
+  "warnings": [
+   "The index attributes this document to part 'MZ7KE256HMHA' (a Samsung solid-state drive). This poster is entirely about an Adesto CBRAM-based EEPROM; the string MZ7KE256HMHA does not appear in it and no Samsung device is discussed. The index attribution appears to be wrong.",
+   "The poster gives no manufacturer part number for the device under test, so part_number is recorded descriptively as 'Adesto CBRAM EEPROM (64 Kb)'.",
+   "Numbers derived from Figures 5 and 6 are the only cross sections available for most conditions - the poster publishes no run table."
+  ],
+  "parts_claimed_by_index": 1
+ }
+}

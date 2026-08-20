@@ -1,0 +1,123 @@
+{
+  "document": {
+    "reference": "tid/VdC09NOV_PCMA33.pdf",
+    "title": "Total Ionizing Dose Testing of the PCM A33",
+    "date": "2010-01-29",
+    "document_number": "VdC09NOV_PCMA33",
+    "authors": [
+      "Hak S. Kim"
+    ],
+    "test_facility": "NASA-GSFC Radiation Effects Facility (GSFC REF) Co-60 gamma source",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "PCM A33",
+      "manufacturer": "Numonyx",
+      "function": "Nonvolatile memory (phase change memory)",
+      "technology": "90 nm chalcogenide PCM",
+      "lot_date_code": "Lot number T9300051, date code 0930",
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 300.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Biased during irradiation: VCC = VCCQ = 3.0 V, all other inputs grounded, all outputs floating. Ambient temperature, no heating or cooling. Functionality verified after each incremental dose by writing/reading an AA pattern then the complementary 55 pattern with the GSFC Low Cost Digital Tester. No functional failure and no out-of-specification current up to the maximum dose delivered, 300 krad(Si).",
+          "dose_rate_rad_s": 16.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "No deliberate anneal. Irradiation was split into two periods (0-50 krad on 2009-10-15, 50-300 krad on 2009-10-26 to 2009-10-28) with an 11-day unbiased room-temperature break between them because of facility availability; the baseline was re-established after the break.",
+          "source_quotes": [
+            {
+              "quote": "5.1   Functionality\nThe DUT showed no functional problem up to 300 Krad(Si) dose.",
+              "page": 5
+            },
+            {
+              "quote": "The PCM A33 showed robustness to the Co60 gamma ray up to 300 Krads(Si). It suffered no functional failure and device current was within the specification. However, only one device was used for this test and a test with more samples is desired for part to part variation study.",
+              "page": 5
+            },
+            {
+              "quote": "The DUT was exposed incrementally to GSFC REF’s Co60 gamma ray source at the average dose rate of 16 rad (Si)/sec.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Read current ICCR, biased VCC = VCCQ = 3.0 V, ambient temperature. Drifted from 5.0 mA pre-rad to 5.5 mA at 300 krad(Si) (+10%), monotonic, remaining within specification. Parameter-specific record.",
+          "dose_rate_rad_s": 16.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "11-day unbiased break between the 50 krad and 300 krad phases; ICCR returned to 5.0 mA at the re-established 50 krad baseline.",
+          "source_quotes": [
+            {
+              "quote": "5.2     Read Current\nThere was slight increase in the read current increased as the DUT gets higher dose. The initial reading current was 5.0 mA and it was 5.5 mA after 300 Krads(Si). See Figure 5 for the read current graph and refer to Appendix A for the complete data.",
+              "page": 5
+            },
+            {
+              "quote": "                 Dose (Krad)\n    Period                         ICCR (mA)    ICCW (mA)         Note\n             Increment    Total\n               Pre-Rad         0           5          30\n                      1        1           5          30\n                      1        2           5         30.3",
+              "page": 6
+            },
+            {
+              "quote": "                     25      250         5.5         35.4\n                     25      275         5.5         35.6   Overnight Exposure\n                     25      300         5.5         35.6",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Write current ICCW, biased VCC = VCCQ = 3.0 V, ambient temperature. Drifted from 30 mA pre-rad to 35.6 mA at 300 krad(Si) (+19%), steadily increasing with dose but explicitly stated to remain well under the device specification. Parameter-specific record.",
+          "dose_rate_rad_s": 16.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "11-day unbiased break between the 50 krad and 300 krad phases; ICCW dropped from 31.8 mA to 31 mA across the break, i.e. partial recovery, and the baseline was re-established there.",
+          "source_quotes": [
+            {
+              "quote": "5.3      Write Current\nEven though the write current of the DUT steadily increased as the total dose level increased, it was well under the device specification. The write current after 300 Krads(Si) was 35.6 mA. See Figure 5 for the write current graph and refer to Appendix A for the complete data. There was a drop in the write current value after a break in the irradiation due to the unavailability of the facility.",
+              "page": 5
+            },
+            {
+              "quote": "                     15       50         5.2         31.8\n               Baseline       50           5          31\n                     25       75         5.1          32    Overnight Exposure\n                     25      100         5.2          33",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "n = 1. A single device was tested; the report itself states that more samples are needed for part-to-part variation. Every tolerance figure here rests on one part.",
+        "Table 4 in the document is captioned 'AFL12028 TID Irradiation log' - the wrong part name, evidently copied from another report. Its contents (dose 0-50 krad on 10/15/2009 and 50-300 krad on 10/26-10/28/2009) are consistent with the rest of the document and were used.",
+        "Section 5.3 states the write current was 'well under the device specification' but no numeric specification limit is printed anywhere in the report; the pass judgement cannot be independently checked. Recorded as bound 'at_least' rather than 'characterised_to' because the document does assert a pass ('device current was within the specification'), but that assertion is unverifiable from the document alone.",
+        "The parameter drifts (ICCR 5.0 -> 5.5 mA, ICCW 30 -> 35.6 mA) are non-zero and monotonic; 300 krad(Si) is the maximum dose delivered, not a demonstrated failure level. Extrapolation beyond 300 krad is unsupported.",
+        "Appendix A shows a discontinuity across the facility break: ICCW fell from 31.8 mA (end of period 1, 50 krad) to 31 mA at the re-established 50 krad baseline, and ICCR from 5.2 to 5.0 mA. This is unbiased room-temperature annealing over 11 days, which the report acknowledges but does not quantify. Post-break values are therefore not strictly continuous with pre-break values.",
+        "Only functionality (AA/55 write-read patterns), ICCR and ICCW were measured. No retention, endurance, read-margin or timing characterisation, so 'no functional problem' is limited to that test scope.",
+        "16 rad(Si)/s is stated as an AVERAGE dose rate; per-step rates are not given. It sits below the MIL-STD-883 TM1019 high-rate window (50-300 rad(Si)/s) and three orders of magnitude above typical ELDRS low-rate conditions. No low-dose-rate exposure was performed, so this result says nothing about dose-rate sensitivity."
+      ],
+      "notes": "Sequence of doses (krad(Si)): 1, 2, 5, 10, 15, 25, 35, 50 in period 1; then 75, 100, 125, 150, 175, 200, 225, 250, 275, 300 in period 2, with overnight exposures at the 75 and 300 krad steps. ICCR readings by dose: 5.0 pre-rad, 5.1 at 25-35, 5.2 at 50, then post-baseline 5.1 at 75, 5.2 at 100, 5.3 at 125-150, 5.4 at 175, 5.5 from 200 to 300 krad. ICCW readings: 30 pre-rad, 30.3 at 2, 30.5 at 5, 30.7 at 10-15, 31.5 at 25, 31.7 at 35, 31.8 at 50, then post-baseline 31 at 50, 32 at 75, 33 at 100, 34 at 125, 34.5 at 150, 35 at 175-200-225, 35.4 at 250, 35.6 at 275 and 300 krad. Test performed for the NASA Electronic Parts and Packaging (NEPP) program; package 56-pin TSOP II; test equipment Agilent N6702A DC supply and the GSFC Low Cost Digital Tester (LCDT)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Three tid[] entries are emitted for a single condition set: one functional and two parameter-specific (ICCR, ICCW). They are not independent tolerances - all three are the same 300 krad(Si) exposure of the same single part - and must not be counted as three data points.",
+      "Figure 5 (device current vs. TID) duplicates the tabulated Appendix A data, so no figure-derived low-confidence values were needed.",
+      "Page numbers are 1-based PDF page indices; the document's printed page numbers are offset by one (printed -1 is PDF page 1).",
+      "Wrong part name in the Table 4 caption ('AFL12028') flagged but not treated as a contradiction affecting any value."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

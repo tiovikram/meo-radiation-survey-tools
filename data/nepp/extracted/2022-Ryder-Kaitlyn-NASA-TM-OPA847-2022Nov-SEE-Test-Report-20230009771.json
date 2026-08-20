@@ -1,0 +1,89 @@
+{
+  "document": {
+    "reference": "2022-Ryder-Kaitlyn-NASA-TM-OPA847-2022Nov-SEE-Test-Report-20230009771.pdf",
+    "title": "Single-Event Effects Test Report Texas Instruments, OPA847 Ultra-Low Noise Operational Amplifier",
+    "date": "2022-11-11",
+    "document_number": "NASA/TM-20230009771",
+    "authors": ["Kaitlyn L. Ryder", "Jonathan D. Barth", "Michael J. Campola", "Thomas A. Carstens", "Richard J. Hare"],
+    "test_facility": "Lawrence Berkeley National Laboratory 88-inch Cyclotron, 16 MeV/amu tune",
+    "modality": "text",
+    "pages": 12
+  },
+  "parts": [
+    {
+      "part_number": "OPA847",
+      "manufacturer": "Texas Instruments",
+      "function": "Wideband, ultra-low noise voltage-feedback operational amplifier",
+      "technology": "Complementary bipolar",
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 69.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 69.9,
+          "xs_basis": "cm2/device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Ag ions at 45 deg, surface LET 39.17 -> effective LET 69.9 MeV cm2/mg, 5.715 cm air gap; supply +/-5 V, nominal supply current 20 mA, input voltage -50 mV / 0 V / +50 mV; elevated temperatures 68, 74, 75, 77 and 85 C; effective fluence 1.0e7 cm-2 per run (8.9e6 for run 18); in-air",
+          "source_quotes": [
+            {"quote": "SEL was not observed during testing at any of the test conditions, including elevated temperature and an LET of 69.9 MeV∙cm2/mg up to an effective fluence of 1.0×107 cm-2.", "page": 8},
+            {"quote": "Testing was completed to an effective fluence of at least 1×107 cm-2 at an LET of 69.9 MeV∙cm2/mg to screen for SEL.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-4,
+          "xs_at_let_mev_cm2_mg": 70.0,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "set_amplitude_volts": 2.5,
+          "set_duration_us": 1.0,
+          "provenance": "measured",
+          "condition": "Positive- and negative-going SETs, Ag at 45 deg (effective LET 69.9 MeV cm2/mg, quoted as 70 in the results text); supply +/-5 V, input -50 mV / 0 V / +50 mV, 68-85 C; SETs counted above the noise floor with amplitude between 0.52 V and 1.47 V",
+          "source_quotes": [
+            {"quote": "Positive- and negative-going SETs were observed in the operational amplifier during testing. The maximum SET cross-sections observed was on the order of 10-4 cm2 at an LET of 70 MeV∙cm2/mg. Amplitudes were less than rail-to-rail, with extremes of roughly Vout±2.5 V. All observed SETs were less than 1 µs in duration and most were less than 0.3 µs in duration.", "page": 8}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SEL limiting cross section 1e-7 cm2 derived as 1/fluence from the stated 1e7 cm-2 effective-fluence zero-event runs; the report does not state a limiting cross section",
+        "SET cross section is stated only as 'on the order of 10-4 cm2' - recorded as 1e-4 cm2 to one significant figure",
+        "SET was measured at a single LET only (69.9 MeV cm2/mg), so no LET threshold or saturated cross section can be derived; the report's results text rounds the effective LET to 70",
+        "set_amplitude_volts 2.5 is the extreme observed amplitude (Vout +/- 2.5 V) and set_duration_us 1.0 is the stated upper bound on all SET durations (most were < 0.3 us)",
+        "no per-run SET counts or cross sections are tabulated in the run log - only the six-run beam log is given"
+      ],
+      "notes": "Six runs (16-21) all with Ag at 45 deg, effective LET 69.9 MeV cm2/mg, at 68-85 C. Three delidded parts were available. Testing supported the Atmosphere Observing System (AOS) program."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

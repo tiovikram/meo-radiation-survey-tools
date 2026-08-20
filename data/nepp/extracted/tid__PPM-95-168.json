@@ -1,0 +1,121 @@
+{
+  "document": {
+    "reference": "tid/PPM-95-168.pdf",
+    "title": "Radiation Report on 1280A (Control No. 11952)",
+    "date": "1995-08-24",
+    "document_number": "PPM-95-168",
+    "authors": [
+      "K. Sahu"
+    ],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "scanned",
+    "pages": 12
+  },
+  "parts": [
+    {
+      "part_number": "1280A",
+      "manufacturer": "Actel",
+      "function": "Field Programmable Gate Array",
+      "technology": "CMOS",
+      "lot_date_code": "unknown",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "irradiated under bias; all six functional tests plus DC/AC parametrics; 3 burned-in (S/N 105,106,107) and 3 not burned-in (S/N 165,177,178)",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.02778,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All parts passed initial electrical measurements. All irradiated parts passed all electrical measurements up to and including the 5 krad irradiation level.",
+              "page": 1
+            },
+            {
+              "quote": "The total dose radiation levels were 5, 10, 15 and 20 krads*. The dose rate was 0.10 krads/hour (see Table II for radiation schedule).",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "ICC tests (spec max 20 mA); all irradiated parts exceeded, readings 82.8 to 256 mA",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.02778,
+          "dose_rate_range_rad_s": null,
+          "annealing": "96 h at 25C after 10 krad: ICC still out of spec, 50.9 to 111 mA",
+          "source_quotes": [
+            {
+              "quote": "After the 10 krad irradiation, all irradiated parts exceeded the maximum specification limit of 20 mA for all ICC tests, with readings ranging from 82.8 to 256 mA (the maximum the test equipment was set up to measure). All irradiated parts continued to pass all other electrical and functional tests at this level.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "all six functional tests; S/N 106 and 107 (burned-in) and 165, 177 and 178 (not burned-in) failed; VOH/VOL, TPLH and TPHL also out of spec",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.02778,
+          "dose_rate_range_rad_s": null,
+          "annealing": "264 h at 25C after 15 krad: all irradiated parts passed all six functional tests and all VOH and VOL tests",
+          "source_quotes": [
+            {
+              "quote": "After the 15 krad irradiation, S/N 106 and 107 (BI) and 165, 177 and 178 (NBI) failed all six functional tests. The same parts also exceeded maximum or minimum specification limits for all VOH and VOL tests, which also constitute functional failures, and consequently exceeded maximum specification limits for TPLH and TPHL.",
+              "page": 1
+            },
+            {
+              "quote": "After the 15 krad irradiation, the parts were annealed at 25 degC for 264 hours, after which the parts were retested. At this point, all irradiated parts passed all six functional tests, and also passed all VOH and VOL tests.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 15.0,
+          "bound": "between",
+          "failed_at_krad": 20.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "all six functional tests after 20 krad; S/N 106 and 107 (BI) and 165 and 177 (NBI) failed; S/N 105 (BI) and 178 (NBI) continued to pass",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.02778,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "After the 20 krad irradiation, S/N 106 and 107 (BI) and 165 and 177 (NBI) failed all six functional tests. S/N 105 (BI) and 178 (NBI) continued to pass all six functional tests. S/N 106 (BI) and 177 (NBI) read 1000 us for both TPLH and TPHL, which is indicative of functional failure.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Two of six parts (S/N 105 BI and 178 NBI) still passed all six functional tests at the highest level tested, 20 krad; functional failure level is part-dependent.",
+        "Dose rate converted: 0.10 krad/hour = 0.0278 rad(Si)/s.",
+        "Burn-in comparison: 'there does not seem to be a consistent difference between BI and NBI parts, although, at two steps, the NBI parts proved to be more sensitive to radiation.' (page 2)",
+        "Manufacturer guaranteed no radiation tolerance/hardness for this part."
+      ],
+      "notes": "ICC parametric failure (10 krad) precedes functional failure (15 krad). Annealing at 25C recovered functionality after 15 krad but not ICC."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

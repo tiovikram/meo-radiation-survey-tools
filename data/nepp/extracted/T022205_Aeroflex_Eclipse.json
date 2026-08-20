@@ -1,0 +1,428 @@
+{
+  "document": {
+    "reference": "T022205_Aeroflex_Eclipse.pdf",
+    "title": "Aeroflex ECLIPSE Single Event Effects (SEE) High-Speed Test Results",
+    "date": "2006-06-06",
+    "document_number": "T022205_Aeroflex_Eclipse",
+    "authors": ["Melanie Berg", "Hak Kim", "Mark Friendlich", "Anthony Phan", "Ray Ladbury", "Ken LaBel", "Steve Buchner"],
+    "test_facility": "Texas A&M University Cyclotron SEE Test Facility (15 MeV/amu); Crocker Nuclear Laboratory UC Davis (63 MeV protons); Indiana University Cyclotron Facility (195 MeV protons)",
+    "modality": "text",
+    "pages": 15
+  },
+  "parts": [
+    {
+      "part_number": "Eclipse FPGA (UT6325)",
+      "manufacturer": "Aeroflex",
+      "function": "Antifuse FPGA",
+      "technology": "0.25 um CMOS antifuse, 5 metal layers",
+      "lot_date_code": "no lot date code; device marking WF01G/QL1082",
+      "sample_size": 12,
+      "tid": [
+        {
+          "value_krad": 200.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated during 63 MeV proton SEU runs at Crocker Nuclear Laboratory, fluence 7.14E11 p/cm2. Reported as a range of 100 to 200 krad(Si) per device",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "7.1 Proton dose levels (63 MeV protons) of 100 to 200 krads(Si) per device.", "page": 14}
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated during 195 MeV proton SEU runs at Indiana University Cyclotron Facility, fluence 1.0E12 p/cm2",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "7.2 Proton dose levels (195 MeV protons) of 300 krads(Si) per device", "page": 14}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 74.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature, 3.3 V I/O and 1.5 V core, each part in the beam until an SEL occurred or 10^7 ions/cm2. Xe at 45 degrees gives effective LET 74.5",
+          "source_quotes": [
+            {"quote": "During our experiment, no Single Event latchup events occurred, yielding a threshold SEL LET for latchup of > 74.5 MeV•cm2/mg.", "page": 11}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 8.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "bit",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Shift-register DUT architectures, 50-100 MHz, alternating data pattern, room temperature. Most runs at LET 8.5 (Ar, normal incidence) yielded no error but a small number of runs did produce errors",
+          "source_quotes": [
+            {"quote": "Most runs at an LET of 8.5Mev*cm2/mg yielded no error. However, there was a small number of runs with error. LET threshold is approximately at this point of 8.5Mev*cm2/mg.", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.5e-10,
+          "xs_at_let_mev_cm2_mg": 12.0,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "0F0L architecture (no combinatorial logic, no fanout), 50-100 MHz, alternating data pattern; Ar at 45 degrees (effective LET 12). Read from Figure 10",
+          "source_quotes": [
+            {"quote": "Figure 10: Comparison of two Architectures: Cross Section and LET @ 50-100MHZ – Data Pattern = Alternating", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.8e-7,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "0F0L architecture, 50-100 MHz, alternating data pattern; Xe at 45 degrees (effective LET 74.5). Read from Figure 10",
+          "source_quotes": [
+            {"quote": "Figure 10: Comparison of two Architectures: Cross Section and LET @ 50-100MHZ – Data Pattern = Alternating", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.5e-10,
+          "xs_at_let_mev_cm2_mg": 12.0,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8F8L architecture (8 inverters between DFFs, with fanout), 50-100 MHz, alternating data pattern; Ar at 45 degrees (effective LET 12). Read from Figure 10",
+          "source_quotes": [
+            {"quote": "Figure 10: Comparison of two Architectures: Cross Section and LET @ 50-100MHZ – Data Pattern = Alternating", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.0e-9,
+          "xs_at_let_mev_cm2_mg": 20.7,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8F8L architecture, 50-100 MHz, alternating data pattern; Cu at normal incidence (LET 20.7). Read from Figure 10",
+          "source_quotes": [
+            {"quote": "Figure 10: Comparison of two Architectures: Cross Section and LET @ 50-100MHZ – Data Pattern = Alternating", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.5e-8,
+          "xs_at_let_mev_cm2_mg": 28.5,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8F8L architecture, 50-100 MHz, alternating data pattern; Kr at normal incidence (LET 28.5). Read from Figure 10",
+          "source_quotes": [
+            {"quote": "Figure 10: Comparison of two Architectures: Cross Section and LET @ 50-100MHZ – Data Pattern = Alternating", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.0e-8,
+          "xs_at_let_mev_cm2_mg": 40.26,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8F8L architecture, 50-100 MHz, alternating data pattern; Kr at 45 degrees (effective LET 40.26). Read from Figure 10",
+          "source_quotes": [
+            {"quote": "Figure 10: Comparison of two Architectures: Cross Section and LET @ 50-100MHZ – Data Pattern = Alternating", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.1e-7,
+          "xs_at_let_mev_cm2_mg": 52.7,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8F8L and 0F0L architectures coincide at this point, 50-100 MHz, alternating data pattern; Xe at normal incidence (LET 52.7). Read from Figure 10",
+          "source_quotes": [
+            {"quote": "Figure 10: Comparison of two Architectures: Cross Section and LET @ 50-100MHZ – Data Pattern = Alternating", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.2e-7,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8F8L architecture, 50-100 MHz, alternating data pattern; Xe at 45 degrees (effective LET 74.5). Highest LET tested. Read from Figure 10",
+          "source_quotes": [
+            {"quote": "Figure 10: Comparison of two Architectures: Cross Section and LET @ 50-100MHZ – Data Pattern = Alternating", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 6.65e-16,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F4L architecture at worst-case 150 MHz, 63 MeV protons, fluence 7.14E11 p/cm2, Crocker Nuclear Laboratory. Low statistics",
+          "source_quotes": [
+            {"quote": "No SEUs observed at 15 MHz for any string. Few SEUs observed at worst case 150 MHz. SEU Cross-section of 6.65E-16 cm2 per device for 4F4L.", "page": 14}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 3.5e-15,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F8L architecture at worst-case 150 MHz, 63 MeV protons, fluence 7.14E11 p/cm2. Low statistics",
+          "source_quotes": [
+            {"quote": "A SEU Cross-section of 3.5E-15 cm2 per device for 4F8L has been calculated. There is roughly an order of magnitude confidence level on results (low statistics).", "page": 14}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 8.5e-16,
+          "proton_xs_at_energy_mev": 195.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 195.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8F0L architecture at worst-case 150 MHz, 195 MeV incident protons, fluence 1.0E12 p/cm2, Indiana University Cyclotron Facility",
+          "source_quotes": [
+            {"quote": "A SEU Cross-section of 8.5E-16 cm2 was calculated per device for 8F0L and a SEU Cross-section of 2.8E-16 cm2 was calculated per device for 8F8L", "page": 14}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 2.8e-16,
+          "proton_xs_at_energy_mev": 195.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 195.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8F8L architecture at worst-case 150 MHz, 195 MeV incident protons, fluence 1.0E12 p/cm2",
+          "source_quotes": [
+            {"quote": "A SEU Cross-section of 8.5E-16 cm2 was calculated per device for 8F0L and a SEU Cross-section of 2.8E-16 cm2 was calculated per device for 8F8L", "page": 14}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 1.4e-12,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "All shift-register strings at 15 MHz, 63 MeV protons: no SEUs observed. Limit derived as 1/fluence with fluence 7.14E11 p/cm2 (see flags)",
+          "source_quotes": [
+            {"quote": "No SEUs observed at 15 MHz for any string.", "page": 14},
+            {"quote": "Fluence: All tests were run to 7.14E11 p/cm2", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 1.0e-12,
+          "proton_energy_mev": 195.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "All shift-register strings at 18.75 MHz, 195 MeV protons: no SEUs observed. Limit derived as 1/fluence with fluence 1.0E12 p/cm2 (see flags)",
+          "source_quotes": [
+            {"quote": "There were no SEUs observed at 18.75 MHz for any string.", "page": 14},
+            {"quote": "Fluence: All tests were run to 1.0E12 p/cm2", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Heavy-ion cross sections at LETs 12 to 74.5 are read from Figure 10, a LOG-axis plot, to 2 significant figures. Figure 10's plotted x-positions (roughly 12, 20, 30, 41, 55, 79) do not exactly match the ion table's effective LETs (12, 20.7, 28.5, 40.26, 52.7, 74.5); the ion-table values are used.",
+        "The two limiting proton cross sections are DERIVED as 1/fluence from the zero-event 15 MHz and 18.75 MHz runs; the report does not state them. Fluences quoted in the source_quotes.",
+        "Contradiction: the ion table (Table 1) lists Cu at LET 20.7 with no 45-degree entry, but Section 6 lists effective LETs of 'approximately 8.5, 12, 28.5, 40.26, 52.7, 74.5' - omitting 20.7 entirely, while Figure 10 plots a point near 20.",
+        "Contradiction in operating frequency: Section 4 says 15 MHz to 150 MHz; the DUT architecture figure says 4 MHZ to 120MHZ; Section 6.3 plots frequency to 120 MHz.",
+        "The DUT description mixes Eclipse with RTAX parts: Section 2.1 describes '8F8L in RTAX 1000 device' and 'RTAX2000 (contains two architectures)', and the test-setup block diagram is labelled 'RTAX DUT'. This appears to be copy-paste from an RTAX report; the results text is consistently about the Eclipse.",
+        "Post-irradiation timing degradation: circuits that originally ran at 100 MHz could no longer run at 80 MHz or above after heavy-ion testing (highest working frequency observed 60 MHz). One never-tested circuit still ran at 100 MHz. No schema slot fits a post-rad maximum operating frequency.",
+        "Bursts were seen only at LET values greater than 21 MeV*cm2/mg and were attributed to the reset line; some occurrences lost SHFT_CLK with no recovery except a system reset. No cross section given for either.",
+        "CREME96 worst-case GEO error rate for 0F0L at 50-100 MHz: < 5E-9 errors-bit/day, versus the Actel/Aeroflex datasheet claim of < 4E-11. No schema slot fits an on-orbit error rate.",
+        "Proton TID levels are doses accumulated during SEE runs (provenance incidental); no parametric or functional TID measurements were made.",
+        "Device categorised by the report as Category 2; also flagged 'Research Test Vehicle: Please contact the P.I. before utilizing this device for spaceflight applications'."
+      ],
+      "notes": "Six architectures tested, two parts each (12 devices). Architectures named in the report: 0F0L, 0F8L, 4F4L, 4F8L, 8F0L, 8F8L, plus a 1120-DFF design. Static data patterns produced lower cross sections than the alternating pattern for all strings; cross section did NOT increase with frequency, indicating transients are not a significant contributor."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index part name is 'Eclipse FPGA'; the document names the device 'Aeroflex Eclipse - UT6325' with marking WF01G/QL1082. part_number recorded as 'Eclipse FPGA (UT6325)'."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

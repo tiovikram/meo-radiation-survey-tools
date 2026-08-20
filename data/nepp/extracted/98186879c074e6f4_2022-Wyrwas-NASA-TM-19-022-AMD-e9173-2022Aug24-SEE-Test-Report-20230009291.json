@@ -1,0 +1,1943 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/docs/tasks/065-GPU-Devices/2022-Wyrwas-NASA-TM-19-022-AMD-e9173-2022Aug24-SEE-Test-Report-20230009291.pdf",
+    "title": "AMD Radeon e9173 Low Power PCIE GPU Single Event Effects Test Report",
+    "date": "2023-06-21",
+    "document_number": "NASA/TM-20230009291",
+    "authors": [
+      "Edward J. Wyrwas"
+    ],
+    "test_facility": "Lawrence Berkeley National Laboratory (LBNL), 16 MeV/amu ion cocktail, in-air chamber. Ions and LET (MeV*cm2/mg): Nitrogen 1.16, Neon 2.39, Chlorine 6.00, Copper 16.53, Krypton 25.01. Test date 2022-08-24, 16:00-24:00 Pacific.",
+    "modality": "text",
+    "pages": 22
+  },
+  "parts": [
+    {
+      "part_number": "Radeon e9173",
+      "manufacturer": "AMD",
+      "function": "Low power PCIe x8 embedded graphics processing unit (GPU); E9170 chip, 2 GB GDDR5, 512 shaders, 32 texture map units, 16 render output units, 8 compute units, base clock 1124 MHz, boost clock 1219 MHz, memory clock 1500 MHz, 64-bit memory width",
+      "technology": "COTS PCIe GPU card, die thinned by 225 microns for heavy ion testing; half-enclosed in an aluminium cold-plate clamshell with thermal interface material",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.16,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEFI threshold is BELOW the lowest LET tested. Every one of the 12 Nitrogen runs at LET 1.16 MeV*cm2/mg terminated in a SEFI, across all five NPE test patterns (Idle, TensorFlow math, RAMjET Ai, Sun-vs-Moon Ai, GLXGears graphics). No lower-LET ion was run, so the test never bracketed the threshold from below. LBNL 88-inch cyclotron, 16 MeV/amu cocktail, in-air chamber, die thinned by 225 um.",
+          "source_quotes": [
+            {
+              "quote": "Each test run was terminated when erroneous behavior of the system was recorded or\nobserved in real-time. Electrical anomalies or graphical anomalies were recorded to csv files\nand video media files through components in the test bench. The entire test run was “played\nback” during post-processing to identify any additional errors not seen at the beam line in real-\ntime. Each run terminated with a well-documented anomaly.",
+              "page": 8
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.31e-05,
+          "xs_at_let_mev_cm2_mg": 1.16,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "AGGREGATE for the N (Nitrogen) condition, LET 1.16 MeV*cm2/mg: the document's own 'average cross section' over 12 runs, with a total fluence per condition of 1.02e+06 ions/cm2 and 12 SEFIs (one per run, each run being terminated by its SEFI). Test patterns run at this LET: Graphics, IDLE, RAMjET, SunMoon, TF Math. LBNL 16 MeV/amu cocktail, in-air, die thinned 225 um. Lowest LET point. All five test patterns were exercised.",
+          "source_quotes": [
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.76e-05,
+          "xs_at_let_mev_cm2_mg": 2.39,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "AGGREGATE for the Ne (Neon) condition, LET 2.39 MeV*cm2/mg: the document's own 'average cross section' over 15 runs, with a total fluence per condition of 6.16e+06 ions/cm2 and 15 SEFIs (one per run, each run being terminated by its SEFI). Test patterns run at this LET: Graphics, IDLE, RAMjET, SunMoon, TF Math. LBNL 16 MeV/amu cocktail, in-air, die thinned 225 um. Widest per-run spread in the whole campaign: 7.04e-07 to 2.68e-04 cm2 at one fixed LET, a factor of 380, driven by beam flux varying from 3.03e+02 to 2.87e+04 ions/cm2/s.",
+          "source_quotes": [
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "       19    1    TF Math      Ne        30       5.27E+03 1.58E+05           2.39   6.33E-06 6.16E+06       3.76E-05      1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.58e-05,
+          "xs_at_let_mev_cm2_mg": 6.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "AGGREGATE for the Cl (Chlorine) condition, LET 6.0 MeV*cm2/mg: the document's own 'average cross section' over 8 runs, with a total fluence per condition of 1.42e+05 ions/cm2 and 8 SEFIs (one per run, each run being terminated by its SEFI). Test patterns run at this LET: Graphics, IDLE. LBNL 16 MeV/amu cocktail, in-air, die thinned 225 um. Highest average cross section of the campaign.",
+          "source_quotes": [
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "       60    2      IDLE       Cl      14.88      4.15E+03 6.17E+04           6.00   1.62E-05 1.42E+05       8.58E-05      1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.35e-06,
+          "xs_at_let_mev_cm2_mg": 16.53,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "AGGREGATE for the Cu (Copper) condition, LET 16.53 MeV*cm2/mg: the document's own 'average cross section' over 4 runs, with a total fluence per condition of 6.63e+05 ions/cm2 and 4 SEFIs (one per run, each run being terminated by its SEFI). Test patterns run at this LET: Graphics, IDLE. LBNL 16 MeV/amu cocktail, in-air, die thinned 225 um. Average cross section FALLS relative to the lighter ions. The report attributes this to the limited range of Cu at 16 MeV/amu rather than to device physics.",
+          "source_quotes": [
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "       70    2      IDLE       Cu     106.76      1.77E+03 1.89E+05          16.53   5.29E-06 6.63E+05       6.35E-06      1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.21e-06,
+          "xs_at_let_mev_cm2_mg": 25.01,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "AGGREGATE for the Kr (Krypton) condition, LET 25.01 MeV*cm2/mg: the document's own 'average cross section' over 6 runs, with a total fluence per condition of 6.88e+06 ions/cm2 and 6 SEFIs (one per run, each run being terminated by its SEFI). Test patterns run at this LET: Graphics, IDLE. LBNL 16 MeV/amu cocktail, in-air, die thinned 225 um. Lowest average cross section of the campaign despite the highest LET. The report attributes this to the limited range of Kr at 16 MeV/amu rather than to device physics.",
+          "source_quotes": [
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "       77    2      IDLE       Kr      63.25      1.90E+04 1.20E+06          25.01   8.33E-07 6.88E+06       1.21E-06      1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.11e-05,
+          "xs_at_let_mev_cm2_mg": 1.16,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 1, DUT 1, test pattern IDLE (Ubuntu OS 20.04 Idle Test - no stressors except Linux kernel operations), ion N (Nitrogen) at LET 1.16 MeV*cm2/mg. Run length 15.59 s at a flux of 3.04e+03 ions/cm2/s for an effective fluence of 4.74e+04 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.71e-06,
+          "xs_at_let_mev_cm2_mg": 1.16,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 2, DUT 1, test pattern IDLE (Ubuntu OS 20.04 Idle Test - no stressors except Linux kernel operations), ion N (Nitrogen) at LET 1.16 MeV*cm2/mg. Run length 58.1 s at a flux of 3.01e+03 ions/cm2/s for an effective fluence of 1.75e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.18e-05,
+          "xs_at_let_mev_cm2_mg": 1.16,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 3, DUT 1, test pattern IDLE (Ubuntu OS 20.04 Idle Test - no stressors except Linux kernel operations), ion N (Nitrogen) at LET 1.16 MeV*cm2/mg. Run length 29.2 s at a flux of 2.89e+03 ions/cm2/s for an effective fluence of 8.44e+04 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "        3    1      IDLE       N       29.2       2.89E+03 8.44E+04           1.16   1.18E-05                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.83e-05,
+          "xs_at_let_mev_cm2_mg": 1.16,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 4, DUT 1, test pattern TF Math (TensorFlow-ROCm matrix math test (Math Test)), ion N (Nitrogen) at LET 1.16 MeV*cm2/mg. Run length 20.5 s at a flux of 1.27e+03 ions/cm2/s for an effective fluence of 2.61e+04 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "        4    1    TF Math      N       20.5       1.27E+03 2.61E+04           1.16   3.83E-05                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.64e-06,
+          "xs_at_let_mev_cm2_mg": 1.16,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 5, DUT 1, test pattern IDLE (Ubuntu OS 20.04 Idle Test - no stressors except Linux kernel operations), ion N (Nitrogen) at LET 1.16 MeV*cm2/mg. Run length 300.0 s at a flux of 1.26e+03 ions/cm2/s for an effective fluence of 3.79e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "        5    1      IDLE       N        300       1.26E+03 3.79E+05           1.16   2.64E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.22e-05,
+          "xs_at_let_mev_cm2_mg": 1.16,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 6, DUT 1, test pattern IDLE (Ubuntu OS 20.04 Idle Test - no stressors except Linux kernel operations), ion N (Nitrogen) at LET 1.16 MeV*cm2/mg. Run length 66.42 s at a flux of 1.24e+03 ions/cm2/s for an effective fluence of 8.23e+04 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "        6    1      IDLE       N       66.42      1.24E+03 8.23E+04           1.16   1.22E-05                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.94e-05,
+          "xs_at_let_mev_cm2_mg": 1.16,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 7, DUT 1, test pattern RAMjET (RApid Machine-learnEd Triage (RAMjET) microlensing Ai inference (Ai Dynamic Test)), ion N (Nitrogen) at LET 1.16 MeV*cm2/mg. Run length 26.59 s at a flux of 1.28e+03 ions/cm2/s for an effective fluence of 3.40e+04 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "        7    1    RAMjET       N       26.59      1.28E+03 3.40E+04           1.16   2.94E-05                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.56e-05,
+          "xs_at_let_mev_cm2_mg": 1.16,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 8, DUT 1, test pattern RAMjET (RApid Machine-learnEd Triage (RAMjET) microlensing Ai inference (Ai Dynamic Test)), ion N (Nitrogen) at LET 1.16 MeV*cm2/mg. Run length 49.96 s at a flux of 1.28e+03 ions/cm2/s for an effective fluence of 6.41e+04 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "        8    1    RAMjET       N       49.96      1.28E+03 6.41E+04           1.16   1.56E-05                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.43e-05,
+          "xs_at_let_mev_cm2_mg": 1.16,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 9, DUT 1, test pattern SunMoon (Sun vs Moon Classifier Ai (Ai Static Test)), ion N (Nitrogen) at LET 1.16 MeV*cm2/mg. Run length 33.45 s at a flux of 1.23e+03 ions/cm2/s for an effective fluence of 4.12e+04 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "        9    1    SunMoon      N       33.45      1.23E+03 4.12E+04           1.16   2.43E-05                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.65e-05,
+          "xs_at_let_mev_cm2_mg": 1.16,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 10, DUT 1, test pattern SunMoon (Sun vs Moon Classifier Ai (Ai Static Test)), ion N (Nitrogen) at LET 1.16 MeV*cm2/mg. Run length 30.0 s at a flux of 1.26e+03 ions/cm2/s for an effective fluence of 3.78e+04 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       10    1    SunMoon      N         30       1.26E+03 3.78E+04           1.16   2.65E-05                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.85e-05,
+          "xs_at_let_mev_cm2_mg": 1.16,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 11, DUT 1, test pattern SunMoon (Sun vs Moon Classifier Ai (Ai Static Test)), ion N (Nitrogen) at LET 1.16 MeV*cm2/mg. Run length 30.0 s at a flux of 5.70e+02 ions/cm2/s for an effective fluence of 1.71e+04 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       11    1    SunMoon      N         30       5.70E+02 1.71E+04           1.16   5.85E-05                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.12e-05,
+          "xs_at_let_mev_cm2_mg": 1.16,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 15, DUT 1, test pattern Graphics (Mesa GLXGears benchmark (Graphics Test)), ion N (Nitrogen) at LET 1.16 MeV*cm2/mg. Run length 57.33 s at a flux of 5.60e+02 ions/cm2/s for an effective fluence of 3.21e+04 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       15    1    Graphics     N       57.33      5.60E+02 3.21E+04           1.16   3.12E-05                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.33e-06,
+          "xs_at_let_mev_cm2_mg": 2.39,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 19, DUT 1, test pattern TF Math (TensorFlow-ROCm matrix math test (Math Test)), ion Ne (Neon) at LET 2.39 MeV*cm2/mg. Run length 30.0 s at a flux of 5.27e+03 ions/cm2/s for an effective fluence of 1.58e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       19    1    TF Math      Ne        30       5.27E+03 1.58E+05           2.39   6.33E-06 6.16E+06       3.76E-05      1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.37e-06,
+          "xs_at_let_mev_cm2_mg": 2.39,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 20, DUT 1, test pattern TF Math (TensorFlow-ROCm matrix math test (Math Test)), ion Ne (Neon) at LET 2.39 MeV*cm2/mg. Run length 30.0 s at a flux of 5.23e+03 ions/cm2/s for an effective fluence of 1.57e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       20    1    TF Math      Ne        30       5.23E+03 1.57E+05           2.39   6.37E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.37e-06,
+          "xs_at_let_mev_cm2_mg": 2.39,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 21, DUT 1, test pattern TF Math (TensorFlow-ROCm matrix math test (Math Test)), ion Ne (Neon) at LET 2.39 MeV*cm2/mg. Run length 30.0 s at a flux of 5.23e+03 ions/cm2/s for an effective fluence of 1.57e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       21    1    TF Math      Ne        30       5.23E+03 1.57E+05           2.39   6.37E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.04e-07,
+          "xs_at_let_mev_cm2_mg": 2.39,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 33, DUT 1, test pattern IDLE (Ubuntu OS 20.04 Idle Test - no stressors except Linux kernel operations), ion Ne (Neon) at LET 2.39 MeV*cm2/mg. Run length 60.0 s at a flux of 2.37e+04 ions/cm2/s for an effective fluence of 1.42e+06 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       33    1      IDLE       Ne        60       2.37E+04 1.42E+06           2.39   7.04E-07                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.11e-06,
+          "xs_at_let_mev_cm2_mg": 2.39,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 34, DUT 1, test pattern TF Math (TensorFlow-ROCm matrix math test (Math Test)), ion Ne (Neon) at LET 2.39 MeV*cm2/mg. Run length 41.58 s at a flux of 2.16e+04 ions/cm2/s for an effective fluence of 8.99e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       34    1    TF Math      Ne      41.58      2.16E+04 8.99E+05           2.39   1.11E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.53e-06,
+          "xs_at_let_mev_cm2_mg": 2.39,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 35, DUT 1, test pattern TF Math (TensorFlow-ROCm matrix math test (Math Test)), ion Ne (Neon) at LET 2.39 MeV*cm2/mg. Run length 30.99 s at a flux of 2.11e+04 ions/cm2/s for an effective fluence of 6.54e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       35    1    TF Math      Ne      30.99      2.11E+04 6.54E+05           2.39   1.53E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.65e-06,
+          "xs_at_let_mev_cm2_mg": 2.39,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 36, DUT 1, test pattern TF Math (TensorFlow-ROCm matrix math test (Math Test)), ion Ne (Neon) at LET 2.39 MeV*cm2/mg. Run length 30.57 s at a flux of 1.98e+04 ions/cm2/s for an effective fluence of 6.05e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       36    1    TF Math      Ne      30.57      1.98E+04 6.05E+05           2.39   1.65E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.8e-07,
+          "xs_at_let_mev_cm2_mg": 2.39,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 38, DUT 1, test pattern RAMjET (RApid Machine-learnEd Triage (RAMjET) microlensing Ai inference (Ai Dynamic Test)), ion Ne (Neon) at LET 2.39 MeV*cm2/mg. Run length 47.38 s at a flux of 2.15e+04 ions/cm2/s for an effective fluence of 1.02e+06 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       38    1    RAMjET       Ne      47.38      2.15E+04 1.02E+06           2.39   9.80E-07                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.64e-06,
+          "xs_at_let_mev_cm2_mg": 2.39,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 46, DUT 2, test pattern IDLE (Ubuntu OS 20.04 Idle Test - no stressors except Linux kernel operations), ion Ne (Neon) at LET 2.39 MeV*cm2/mg. Run length 25.0 s at a flux of 2.44e+04 ions/cm2/s for an effective fluence of 6.09e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       46    2      IDLE       Ne        25       2.44E+04 6.09E+05           2.39   1.64E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.13e-06,
+          "xs_at_let_mev_cm2_mg": 2.39,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 47, DUT 2, test pattern IDLE (Ubuntu OS 20.04 Idle Test - no stressors except Linux kernel operations), ion Ne (Neon) at LET 2.39 MeV*cm2/mg. Run length 15.14 s at a flux of 2.11e+04 ions/cm2/s for an effective fluence of 3.20e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       47    2      IDLE       Ne      15.14      2.11E+04 3.20E+05           2.39   3.13E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.06e-06,
+          "xs_at_let_mev_cm2_mg": 2.39,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 48, DUT 2, test pattern IDLE (Ubuntu OS 20.04 Idle Test - no stressors except Linux kernel operations), ion Ne (Neon) at LET 2.39 MeV*cm2/mg. Run length 28.47 s at a flux of 4.36e+03 ions/cm2/s for an effective fluence of 1.24e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       48    2      IDLE       Ne      28.47      4.36E+03 1.24E+05           2.39   8.06E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.000268,
+          "xs_at_let_mev_cm2_mg": 2.39,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 50, DUT 2, test pattern TF Math (TensorFlow-ROCm matrix math test (Math Test)), ion Ne (Neon) at LET 2.39 MeV*cm2/mg. Run length 11.39 s at a flux of 3.27e+02 ions/cm2/s for an effective fluence of 3.73e+03 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       50    2    TF Math      Ne      11.39      3.27E+02 3.73E+03           2.39   2.68E-04                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.000103,
+          "xs_at_let_mev_cm2_mg": 2.39,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 53, DUT 2, test pattern RAMjET (RApid Machine-learnEd Triage (RAMjET) microlensing Ai inference (Ai Dynamic Test)), ion Ne (Neon) at LET 2.39 MeV*cm2/mg. Run length 31.21 s at a flux of 3.11e+02 ions/cm2/s for an effective fluence of 9.71e+03 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       53    2    RAMjET       Ne      31.21      3.11E+02 9.71E+03           2.39   1.03E-04                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0001,
+          "xs_at_let_mev_cm2_mg": 2.39,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 55, DUT 2, test pattern SunMoon (Sun vs Moon Classifier Ai (Ai Static Test)), ion Ne (Neon) at LET 2.39 MeV*cm2/mg. Run length 31.88 s at a flux of 3.14e+02 ions/cm2/s for an effective fluence of 1.00e+04 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       55    2    SunMoon      Ne      31.88      3.14E+02 1.00E+04           2.39   1.00E-04                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.49e-05,
+          "xs_at_let_mev_cm2_mg": 2.39,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 58, DUT 2, test pattern Graphics (Mesa GLXGears benchmark (Graphics Test)), ion Ne (Neon) at LET 2.39 MeV*cm2/mg. Run length 60.0 s at a flux of 3.03e+02 ions/cm2/s for an effective fluence of 1.82e+04 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       58    2    Graphics     Ne        60       3.03E+02 1.82E+04           2.39   5.49E-05                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.62e-05,
+          "xs_at_let_mev_cm2_mg": 6.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 60, DUT 2, test pattern IDLE (Ubuntu OS 20.04 Idle Test - no stressors except Linux kernel operations), ion Cl (Chlorine) at LET 6.0 MeV*cm2/mg. Run length 14.88 s at a flux of 4.15e+03 ions/cm2/s for an effective fluence of 6.17e+04 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       60    2      IDLE       Cl      14.88      4.15E+03 6.17E+04           6.00   1.62E-05 1.42E+05       8.58E-05      1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.49e-05,
+          "xs_at_let_mev_cm2_mg": 6.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 61, DUT 2, test pattern IDLE (Ubuntu OS 20.04 Idle Test - no stressors except Linux kernel operations), ion Cl (Chlorine) at LET 6.0 MeV*cm2/mg. Run length 30.2 s at a flux of 6.03e+02 ions/cm2/s for an effective fluence of 1.82e+04 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       61    2      IDLE       Cl      30.2       6.03E+02 1.82E+04           6.00   5.49E-05                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.63e-05,
+          "xs_at_let_mev_cm2_mg": 6.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 62, DUT 2, test pattern IDLE (Ubuntu OS 20.04 Idle Test - no stressors except Linux kernel operations), ion Cl (Chlorine) at LET 6.0 MeV*cm2/mg. Run length 22.98 s at a flux of 5.70e+02 ions/cm2/s for an effective fluence of 1.31e+04 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       62    2      IDLE       Cl      22.98      5.70E+02 1.31E+04           6.00   7.63E-05                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.9e-05,
+          "xs_at_let_mev_cm2_mg": 6.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 63, DUT 2, test pattern Graphics (Mesa GLXGears benchmark (Graphics Test)), ion Cl (Chlorine) at LET 6.0 MeV*cm2/mg. Run length 16.95 s at a flux of 5.96e+02 ions/cm2/s for an effective fluence of 1.01e+04 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       63    2    Graphics     Cl      16.95      5.96E+02 1.01E+04           6.00   9.90E-05                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.94e-05,
+          "xs_at_let_mev_cm2_mg": 6.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 64, DUT 2, test pattern Graphics (Mesa GLXGears benchmark (Graphics Test)), ion Cl (Chlorine) at LET 6.0 MeV*cm2/mg. Run length 21.73 s at a flux of 5.80e+02 ions/cm2/s for an effective fluence of 1.26e+04 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       64    2    Graphics     Cl      21.73      5.80E+02 1.26E+04           6.00   7.94E-05                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.000106,
+          "xs_at_let_mev_cm2_mg": 6.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 65, DUT 2, test pattern Graphics (Mesa GLXGears benchmark (Graphics Test)), ion Cl (Chlorine) at LET 6.0 MeV*cm2/mg. Run length 15.82 s at a flux of 5.95e+02 ions/cm2/s for an effective fluence of 9.41e+03 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       65    2    Graphics     Cl      15.82      5.95E+02 9.41E+03           6.00   1.06E-04                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.62e-05,
+          "xs_at_let_mev_cm2_mg": 6.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 66, DUT not recorded in the table, test pattern Graphics (Mesa GLXGears benchmark (Graphics Test)), ion Cl (Chlorine) at LET 6.0 MeV*cm2/mg. Run length 17.81 s at a flux of 5.84e+02 ions/cm2/s for an effective fluence of 1.04e+04 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       66         Graphics     Cl      17.81      5.84E+02 1.04E+04           6.00   9.62E-05                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.000158,
+          "xs_at_let_mev_cm2_mg": 6.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 67, DUT 2, test pattern IDLE (Ubuntu OS 20.04 Idle Test - no stressors except Linux kernel operations), ion Cl (Chlorine) at LET 6.0 MeV*cm2/mg. Run length 10.7 s at a flux of 5.92e+02 ions/cm2/s for an effective fluence of 6.33e+03 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       67    2      IDLE       Cl      10.7       5.92E+02 6.33E+03           6.00   1.58E-04                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.29e-06,
+          "xs_at_let_mev_cm2_mg": 16.53,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 70, DUT 2, test pattern IDLE (Ubuntu OS 20.04 Idle Test - no stressors except Linux kernel operations), ion Cu (Copper) at LET 16.53 MeV*cm2/mg. Run length 106.76 s at a flux of 1.77e+03 ions/cm2/s for an effective fluence of 1.89e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       70    2      IDLE       Cu     106.76      1.77E+03 1.89E+05          16.53   5.29E-06 6.63E+05       6.35E-06      1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.01e-06,
+          "xs_at_let_mev_cm2_mg": 16.53,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 73, DUT not recorded in the table, test pattern Graphics (Mesa GLXGears benchmark (Graphics Test)), ion Cu (Copper) at LET 16.53 MeV*cm2/mg. Run length 66.03 s at a flux of 1.68e+03 ions/cm2/s for an effective fluence of 1.11e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       73         Graphics     Cu      66.03      1.68E+03 1.11E+05          16.53   9.01E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.95e-06,
+          "xs_at_let_mev_cm2_mg": 16.53,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 75, DUT 2, test pattern Graphics (Mesa GLXGears benchmark (Graphics Test)), ion Cu (Copper) at LET 16.53 MeV*cm2/mg. Run length 100.2 s at a flux of 1.68e+03 ions/cm2/s for an effective fluence of 1.68e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       75    2    Graphics     Cu      100.2      1.68E+03 1.68E+05          16.53   5.95E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.13e-06,
+          "xs_at_let_mev_cm2_mg": 16.53,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 76, DUT 2, test pattern Graphics (Mesa GLXGears benchmark (Graphics Test)), ion Cu (Copper) at LET 16.53 MeV*cm2/mg. Run length 120.0 s at a flux of 1.63e+03 ions/cm2/s for an effective fluence of 1.95e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       76    2    Graphics     Cu       120       1.63E+03 1.95E+05          16.53   5.13E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.33e-07,
+          "xs_at_let_mev_cm2_mg": 25.01,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 77, DUT 2, test pattern IDLE (Ubuntu OS 20.04 Idle Test - no stressors except Linux kernel operations), ion Kr (Krypton) at LET 25.01 MeV*cm2/mg. Run length 63.25 s at a flux of 1.90e+04 ions/cm2/s for an effective fluence of 1.20e+06 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       77    2      IDLE       Kr      63.25      1.90E+04 1.20E+06          25.01   8.33E-07 6.88E+06       1.21E-06      1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.38e-06,
+          "xs_at_let_mev_cm2_mg": 25.01,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 78, DUT 2, test pattern IDLE (Ubuntu OS 20.04 Idle Test - no stressors except Linux kernel operations), ion Kr (Krypton) at LET 25.01 MeV*cm2/mg. Run length 33.16 s at a flux of 2.19e+04 ions/cm2/s for an effective fluence of 7.25e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       78    2      IDLE       Kr      33.16      2.19E+04 7.25E+05          25.01   1.38E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.37e-07,
+          "xs_at_let_mev_cm2_mg": 25.01,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 79, DUT 2, test pattern IDLE (Ubuntu OS 20.04 Idle Test - no stressors except Linux kernel operations), ion Kr (Krypton) at LET 25.01 MeV*cm2/mg. Run length 103.36 s at a flux of 2.87e+04 ions/cm2/s for an effective fluence of 2.97e+06 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       79    2      IDLE       Kr     103.36      2.87E+04 2.97E+06          25.01   3.37E-07                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.71e-06,
+          "xs_at_let_mev_cm2_mg": 25.01,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 80, DUT 2, test pattern Graphics (Mesa GLXGears benchmark (Graphics Test)), ion Kr (Krypton) at LET 25.01 MeV*cm2/mg. Run length 19.94 s at a flux of 2.94e+04 ions/cm2/s for an effective fluence of 5.86e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       80    2    Graphics     Kr      19.94      2.94E+04 5.86E+05          25.01   1.71E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.19e-06,
+          "xs_at_let_mev_cm2_mg": 25.01,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 81, DUT 2, test pattern Graphics (Mesa GLXGears benchmark (Graphics Test)), ion Kr (Krypton) at LET 25.01 MeV*cm2/mg. Run length 27.63 s at a flux of 3.04e+04 ions/cm2/s for an effective fluence of 8.39e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       81    2    Graphics     Kr      27.63      3.04E+04 8.39E+05          25.01   1.19E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.8e-06,
+          "xs_at_let_mev_cm2_mg": 25.01,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 82, DUT 2, test pattern Graphics (Mesa GLXGears benchmark (Graphics Test)), ion Kr (Krypton) at LET 25.01 MeV*cm2/mg. Run length 19.38 s at a flux of 2.86e+04 ions/cm2/s for an effective fluence of 5.55e+05 ions/cm2; the run was terminated by 1 SEFI, so the cross section is 1/fluence for this single event.",
+          "source_quotes": [
+            {
+              "quote": "       82    2    Graphics     Kr      19.38      2.86E+04 5.55E+05          25.01   1.80E-06                              1",
+              "page": 10
+            },
+            {
+              "quote": "                               Table 3: Test Run Data and Cross Sections\n                                                                            LET   SEFI Cros s tot fl uence   a vera ge\n                                      Ti me of              Effecti ve\nRun#        DUT   Tes t Mode   i on                 Fl ux                (MeV2/mg s ecti on        per         cros s    #SEFI\n                                       run (s )             Fl uence\n                                                                           /cm)     (cm2)      condi ti on   s ecti on\n        1    1      IDLE       N       15.59      3.04E+03 4.74E+04           1.16   2.11E-05 1.02E+06       2.31E-05      1\n        2    1      IDLE       N       58.1       3.01E+03 1.75E+05           1.16   5.71E-06                              1",
+              "page": 10
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "EVERY cross section in this document is a SINGLE-EVENT estimate. The report states 'Each cross section was defined with an event-quantity of 1 since a SEFI end the test sequence', i.e. sigma = 1/fluence for one event. Each per-run value therefore carries roughly 100% Poisson uncertainty (68% interval on 1 event is about 0.17x to 3.3x), and none of them is a converged measurement.",
+        "THE DOCUMENT'S 'average cross section' IS AN ARITHMETIC MEAN OF 1/FLUENCE VALUES, NOT A POOLED ESTIMATE. Verified by recomputation: the printed averages reproduce exactly as the mean of the per-run cross sections, and the printed 'tot fluence per condition' reproduces exactly as the sum of the effective fluences. The statistically correct pooled estimator (number of SEFIs / total fluence) is materially different and, being an average of reciprocals, is always smaller: N 1.18e-05 vs 2.31e-05 printed; Ne 2.43e-06 vs 3.76e-05 printed (a factor of 15); Cl 5.64e-05 vs 8.58e-05; Cu 6.03e-06 vs 6.35e-06; Kr 8.73e-07 vs 1.21e-06. These pooled values are EXTRACTOR-DERIVED arithmetic on the document's own numbers, not printed in the report; they are recorded here rather than in a typed field for that reason.",
+        "CROSS SECTION IS NON-MONOTONIC IN LET, so no Weibull fit, no threshold fit and no saturated cross section can be taken from this data set. The average cross section rises from 2.31e-05 (LET 1.16) through 3.76e-05 (LET 2.39) to 8.58e-05 (LET 6.00), then FALLS to 6.35e-06 (LET 16.53) and 1.21e-06 (LET 25.01). The report attributes the fall to the limited range of Cu and Kr at 16 MeV/amu, not to device behaviour, and recommends re-testing at NSRL/BNL at higher energy. The Cu and Kr numbers are therefore UNDERESTIMATES and must not be used as saturated cross sections or fed to a Petersen FOM.",
+        "DUT COUNT CONTRADICTION: section 2 states 'One (1) AMD e9173, cannibalized and arbitrarily selected from a batch of Dell Wyse 5070 systems' was thinned and tested, with 'Another GPU from the same batch of Dell systems ... retained as the control sample and its COTS heatsink was left intact'. Table 3 nevertheless has a DUT column containing both 1 and 2, with the switch occurring at run 46. Recorded sample_size 2 on the evidence of Table 3; flagged because the narrative says only one part was prepared for beam.",
+        "Runs are NON-CONTIGUOUS: only 45 runs are tabulated, numbered 1-11, 15, 19-21, 33-36, 38, 46-48, 50, 53, 55, 58, 60-67, 70, 73, 75-82. At least 82 runs were performed; the results of the other 37+ are not reported and no explanation is given for their omission. Any rate computed from this table is conditioned on an unexplained selection.",
+        "The LET column header in Table 3 prints the units as '(MeV2/mg/cm)', which is garbled. The correct unit for the tabulated values (1.16, 2.39, 6.00, 16.53, 25.01) is MeV*cm2/mg, and they are recorded as such.",
+        "Rows 66 and 73 have a BLANK DUT column; the cross sections are recorded but the DUT is not identified in those two records.",
+        "NO TID DATA. The report gives no accumulated dose, no dose rate and no TID results of any kind, so no tid[] record (not even an 'incidental' one) can be supported by a quote. tid[] is deliberately empty rather than estimated from fluence.",
+        "NO SEL, SEGR, SEB OR SEU RESULTS. The report characterises only SEFI (test-terminating functional interrupt). It does not state whether latchup was monitored, and supply-current monitoring is described only qualitatively ('clock frequency hysteresis or abnormal readings well outside of the specified range'). The absence of an SEL record here means 'not reported', not 'no latchup'.",
+        "NO PROTON TESTING was performed, so all proton fields are null.",
+        "The device is a COTS part cannibalized from Dell Wyse 5070 systems, arbitrarily selected, with no lot date code, date code or traceability information anywhere in the report.",
+        "Sub-SEFI anomalies are documented qualitatively in Figures 4 and 12-14 (pixel artifacts; power reporting beyond specification; frame rate dropping below the anticipated 60 fps; failure to save results to disk on one iteration) but are given NO cross sections, fluences or event counts, so they cannot be recorded as see[] records.",
+        "The die was thinned by 225 microns for heavy-ion testing, so these cross sections apply to a thinned part; the report itself notes 'there is always a likelihood that a little more silicon can be removed during die thinning to promote further penetration of ions'."
+      ],
+      "notes": "SEE campaign on a COTS AMD Radeon e9173 GPU for Artemis-generation graphics/compute/Ai applications under a <50 W piece-part constraint. Tested at LBNL in air with the 16 MeV/amu cocktail on 2022-08-24 (16:00-24:00 Pacific). A secondary purpose was validating video-capture hardware and software workflows for GPU/microprocessor/SoC testing. Five NEPP Processor Enclave (NPE) test patterns were used: Ubuntu 20.04 idle, TensorFlow-ROCm matrix math, RAMjET microlensing Ai inference, Sun-vs-Moon classifier Ai, and Mesa GLXGears. Test vehicle was an AMD Ryzen 3 2200G mATX system running Ubuntu 20.04.3 with Vulkan, OpenGL, TensorFlow-ROCm 2.3 and OpenCL, the DUT on a PCIe x8 extension bridge with separately monitored power. SEFI detection was by keyboard number-lock interrupt, network ping response, observed auto-reboot, and the sensors/rocm-smi health monitors, with the full run played back from lossless video in post-processing. Every run was terminated by a well-documented anomaly. The authors' own conclusion is that the Cu and Kr points are suppressed by ion range at 16 MeV/amu and that the campaign should be repeated at the NASA Space Radiation Laboratory at BNL where higher energies are available."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers are 1-based PDF page indices and differ from the printed page numbers by +3 (PDF page 10 carries printed page 7). Table 3, the sole source of quantitative results, is PDF page 10; Figure 5 (the SEFI cross-section curve, which plots Table 3 and adds nothing new) is PDF page 9; the results narrative is PDF pages 8-9.",
+      "Index claims 1 part; document reports 1 part type (AMD Radeon e9173). Agreement on the part, though Table 3 identifies two physical DUTs - see flags.",
+      "51 see[] records are emitted for one part: 1 threshold bound, 5 per-ion aggregates carrying the document's own average cross sections, and 45 per-run records (one per tabulated run, each with its own test pattern, flux and fluence). The aggregates are NOT independent of the per-run records - they are the document's arithmetic means over exactly those runs, and a reducer must not count them twice.",
+      "Table 3 rows were parsed directly from the PDF text layer and each per-run source_quote is the verbatim tabulated row.",
+      "The printed 'tot fluence per condition' and 'average cross section' were checked by recomputation against the per-run rows and reproduce exactly; the arithmetic is internally consistent even though the estimator chosen is not the pooled one (see flags)."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

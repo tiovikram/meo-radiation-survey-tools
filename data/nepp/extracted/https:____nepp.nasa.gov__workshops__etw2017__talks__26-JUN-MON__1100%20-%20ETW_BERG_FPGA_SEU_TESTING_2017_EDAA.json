@@ -1,0 +1,343 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/workshops/etw2017/talks/26-JUN-MON/1100%20-%20ETW_BERG_FPGA_SEU_TESTING_2017_EDAA.pdf",
+    "title": "NASA Electronic Parts and Packaging (NEPP) Program - Update of Single Event Upset Field Programmable Gate Array Testing",
+    "date": "2017-06-26",
+    "document_number": "ETW2017 Berg FPGA SEU Testing",
+    "authors": ["Melanie Berg", "Kenneth LaBel", "Michael Campola", "Jonathan Pellish"],
+    "test_facility": "Texas A&M University Cyclotron Facility (25 MeV/amu) and Lawrence Berkeley National Laboratory Cyclotron Facility (16 MeV/amu)",
+    "modality": "text",
+    "pages": 54
+  },
+  "parts": [
+    {
+      "part_number": "RT4G150-CG1657M",
+      "manufacturer": "Microsemi",
+      "function": "Flash-configuration space-grade FPGA (RTG4): 158214 4-input LUTs, 158214 DFFs, 720 user I/O, 210K uSRAM bits, 209 18Kb LSRAM blocks, 462 DSP math blocks, 8 PLLs, 48 radiation-hardened global routes",
+      "technology": "Bulk UMC 65 nm CMOS with epitaxial layer, flash-based configuration",
+      "lot_date_code": "Rev B and Rev C boards",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 160.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "Manufacturer-reported TID tolerance cited by NEPP as a constraint on how much heavy-ion testing each device can absorb; not measured in this work",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Microsemi reports that devices show TID tolerance up to 160Krads.\n– When testing with heavy-ions, dose tolerance will be much higher.\n– TID limits the amount of testing per device.", "page": 16}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 49.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Configuration re-programmability (erase, write, verify) performed after irradiation with the beam off, within particle dose limits; LBNL Xe at LET 49.3, room temperature",
+          "source_quotes": [
+            {"quote": "During this test campaign, tests were only performed up to an LET of 49.3MeVcm2/mg. Higher LETs will be used during future testing. No re-programmability failures were observed up to an LET of 49.3MeVcm2/mg when within particle dose limits. We did not try to reprogram while the beam was turned on.", "page": 22}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.6e-09,
+          "xs_at_let_mev_cm2_mg": 20.4,
+          "xs_basis": "bit",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Rev C windowed shift register WSR16 with checkerboard data pattern and DFF SET filter enabled, 100 MHz; cross-section per DFF. Highest of the twelve WSR variants plotted.",
+          "source_quotes": [
+            {"quote": "Rev C: WSRs with SET FILTER versus LET at 100MHz", "page": 23},
+            {"quote": "Add combinatorial logic, increase cross section.", "page": 23}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.7e-09,
+          "xs_at_let_mev_cm2_mg": 20.4,
+          "xs_basis": "bit",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Rev C windowed shift register WSR0 (no added combinatorial logic) with checkerboard data pattern and DFF SET filter enabled, 100 MHz; cross-section per DFF",
+          "source_quotes": [
+            {"quote": "Rev C: WSRs with SET FILTER versus LET at 100MHz", "page": 23}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 5.0e-08,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "RTG4 embedded Large-SRAM (LSRAM), total bit upsets, no EDAC; plateau reached from about LET 16 to 25 MeV·cm2/mg. Microsemi included SRAM bit interleaving.",
+          "source_quotes": [
+            {"quote": "Microsemi SRAM SEU Cross-Sections versus LET", "page": 26},
+            {"quote": "Large SRAM. Microsemi included SRAM bit interleaving. Makes a difference with EDAC.", "page": 26}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.4e-07,
+          "xs_at_let_mev_cm2_mg": 49.0,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "RTG4 embedded Micro-SRAM (uSRAM), total bit upsets, static pattern, no EDAC, LET 49 MeV·cm2/mg",
+          "source_quotes": [
+            {"quote": "Microsemi SRAM SEU Cross-Sections versus LET ... EDAC was only tested with uSRAM", "page": 26}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-12,
+          "xs_at_let_mev_cm2_mg": 7.0,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "RTG4 embedded Micro-SRAM (uSRAM) WITH EDAC, single-bit upsets, LET about 7 MeV·cm2/mg; EDAC was only tested on the uSRAM",
+          "source_quotes": [
+            {"quote": "Microsemi SRAM SEU Cross-Sections versus LET ... MicroMem EDAC Singlebit Upsets", "page": 26}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.2e-09,
+          "xs_at_let_mev_cm2_mg": 1.8,
+          "xs_basis": "device",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "RTG4 18x18 multiply-accumulate math block (DSP) with feedback, NO SET filter; cross-section per DSP block, Ne at LET 1.8",
+          "source_quotes": [
+            {"quote": "RTG4 Math-block (DSP) SEU Cross-Sections versus LET", "page": 28}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.3e-08,
+          "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "device",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "RTG4 18x18 multiply-accumulate math block (DSP), no feedback, NO SET filter; cross-section per DSP block, Ar at LET 5.7",
+          "source_quotes": [
+            {"quote": "RTG4 Math-block (DSP) SEU Cross-Sections versus LET. As LET increases, the SET filter is not as effective. This is as expected.", "page": 28}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.0e-09,
+          "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "device",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "RTG4 18x18 multiply-accumulate math block (DSP), no feedback, WITH SET filter; cross-section per DSP block, Ar at LET 5.7. At LET 1.8 no errors were observed in this configuration.",
+          "source_quotes": [
+            {"quote": "RTG4 Math-block (DSP) SEU Cross-Sections versus LET ... No errors observed DSP No Feedback SET filter", "page": 28}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.0e-11,
+          "xs_at_let_mev_cm2_mg": 1.8,
+          "xs_basis": "device",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "RTG4 18x18 multiply-accumulate math block (DSP) with feedback, WITH SET filter; cross-section per DSP block, Ne at LET 1.8",
+          "source_quotes": [
+            {"quote": "RTG4 Math-block (DSP) SEU Cross-Sections versus LET", "page": 28}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Every cross-section above is read off a plot (slides 23, 26, 28) to 2 significant figures; the deck contains no numeric result tables",
+        "Index lists the part as RT4G150-CB1657; the deck's DUT is RT4G150-CG1657M",
+        "The 160 krad TID figure is a Microsemi-reported number cited as a testing constraint, NOT a measurement made in this work",
+        "SEL was monitored throughout heavy-ion testing but no SEL result or maximum-LET screening statement is given for the RTG4, so no SEL record is emitted. Xe (LET 38.9 at 0 deg / 78.8 at 60 deg) could not be obtained at TAMU; the highest available TAMU LET was Kr (19.8 at 0 deg / 40.0 at 60 deg) and the highest LBNL LET was Xe 49.3.",
+        "Slide 26 SRAM cross-sections were labelled 'Microsemi SRAM' and cover both LSRAM and uSRAM on two panels with overlapping legends; series identification at the read-off points is uncertain",
+        "The LSRAM curve plateaus over the tested range so saturated_xs_cm2 is used there; the WSR and DSP curves are still rising at the highest tested LET, so xs_bound greater_than is used and saturated_xs_cm2 left null",
+        "WSR SEU cross-sections at LET ~20.4 span roughly 0 to 6.6e-9 cm2/DFF across the twelve WSR/data-pattern variants; only the highest (WSR16 checkerboard) and the WSR0 checkerboard case are recorded",
+        "Comparison data for the predecessor RTAX4000D and RTAX2000 (slide 25) are prior-generation parts, not this DUT, and are not recorded here",
+        "Fluence per run: all tests run to 1e7 particles/cm2 or until destructive or functional events occurred; flux 1e4 to 5e5 particles/cm2/s; room temperature",
+        "This is a workshop presentation summarising test reports that were still being written ('Third version will be completed in June 2017'); it is not the primary test report"
+      ],
+      "notes": "Qualitative global-route findings: direct clock I/O had the lowest SEU susceptibility; the clock conditioning circuit (PLL) was worse but acceptable; the TMR PLL gave no improvement and may be worse at high frequency; the internal oscillator clock is SEU soft and should not be used in critical circuits. Parts were mechanically thinned to 70-90 um. Test structures: global routes and shift registers 2 kHz-150 MHz, counters 5-100 MHz, FIR/DSP 1-100 MHz."
+    },
+    {
+      "part_number": "XCKU040-1LFFVA1156I",
+      "manufacturer": "Xilinx",
+      "function": "Kintex-UltraScale SRAM-based FPGA (no embedded user-fabric mitigation, no embedded processor)",
+      "technology": "20 nm planar process (TSMC)",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 0.87,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "BRAM interconnect bits within the configuration bit-stream; multiple-bit upsets first observed at LET 0.87 MeV·cm2/mg, none below. Room temperature, TAMU 25 MeV/amu.",
+          "source_quotes": [
+            {"quote": "No interconnect upsets observed with LET lower than 0.87 MeVcm2/mg.\n– The is mostly likely a statistical numbers issue. The number of SEUs that occur below 0.87 MeVcm2/mg is significantly small.\n• Starting at LET = 0.87 MeVcm2 , multiple bit BRAM interconnects SEUs were observed.", "page": 42}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Device supply currents (VCCINT, VCCO, VCCAUX, VCCMGT, VTxRx) and on-chip diode temperature monitored throughout heavy-ion testing; no latchup or latchup-like event observed anywhere in the Xilinx UltraScale series",
+          "source_quotes": [
+            {"quote": "Xilinx UltraScale series no latchup-like event observed.", "page": 43},
+            {"quote": "Potential Single Event Latch-up (SEL) is checked throughout heavy-ion testing by monitoring device current.", "page": 33}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Index lists the part as 'XC7K325T-1FBG900 Kintex K7'. That part number appears nowhere in the deck; the DUT is XCKU040-1LFFVA1156I (Kintex-UltraScale). The Xilinx 7-series is discussed only as prior history.",
+        "The SEL record has no LET bound because the deck states no maximum screened LET for this device; the mitigation study plots reach only about LET 5.5 and Xe was unavailable at TAMU. bound is therefore left null rather than asserting a lower_bound.",
+        "The SEL statement is made about the UltraScale series as a whole, not solely about the XCKU040 DUT",
+        "No cross-sections at all are given for this device. The mitigation study (slide 44) reports Mean Fluence To Failure (MFTF) in particles/cm2 versus LET, for which the schema has no field. Read off slide 44 at LET ~5.5: No TMR ~1e4, LTMR ~1e4-1e5, BTMR partition ~1e5, DTMR no partition and DTMR partition ~1e6-1e7 particles/cm2; the first observed DTMR-partition failure occurs near LET 3.",
+        "Slide 41 reproduces a configuration-bit cross-section trend figure attributed to David Lee et al., 'Single-Event Characterization of the 20 nm Xilinx Kintex UltraScale FPGA under Heavy Ion Irradiation'. That is cited third-party data, not this campaign's measurement, and no value is extracted from it.",
+        "The full Kintex-UltraScale SEU dataset is explicitly stated to be still under analysis at the time of the talk",
+        "Fluence per run: 1e7 particles/cm2 or until destructive or functional events occurred; flux 1e2 to 5e5 particles/cm2/s; room temperature"
+      ],
+      "notes": "Mitigation findings: DTMR is the strongest mitigation scheme in an SRAM-based FPGA; BTMR may be acceptable for flushable designs; LTMR is not acceptable in SRAM-based FPGAs for any design; partitioning may not be necessary; GTMR should be avoided because clock skew is hard to control. Test structures were 50 MHz counter arrays with no TMR, DTMR with and without partitioning, BTMR with partition and LTMR with partition, mitigated using Synopsys tools."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Both index part numbers disagree with the document. Index RT4G150-CB1657 vs document RT4G150-CG1657M; index 'XC7K325T-1FBG900 Kintex K7' vs document XCKU040-1LFFVA1156I (Kintex-UltraScale). The document's part numbers are used.",
+      "This is an ETW workshop presentation, not a test report. All quantitative results are figure-only and are recorded at low confidence; the underlying RTG4 and Kintex-UltraScale test reports are referenced as separate deliverables.",
+      "Later sections of the deck cover Xilinx Zynq UltraScale+ / Kintex-UltraScale+ transceiver SEE TEST PLANS (no results yet), a new SEU system-response characterisation methodology, and FPGA security and trust work; none carry extractable part results."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

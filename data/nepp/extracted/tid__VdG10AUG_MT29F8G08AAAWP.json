@@ -1,0 +1,86 @@
+{
+  "document": {
+    "reference": "tid/VdG10AUG_MT29F8G08AAAWP.pdf",
+    "title": "Total Dose Test Report for Micron 8G NAND Flash Nonvolatile Memory",
+    "date": "2011-05",
+    "document_number": "VdG10AUG_MT29F8G08AAAWP",
+    "authors": ["Timothy R. Oldham", "Mark Friendlich", "Marty Carts"],
+    "test_facility": "Room air Co-60 source (pencils raised from floor), standard Pb/Al filter box, MIL-STD Test Method 1019.7 Condition A",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "MT29F8G08AAAWP",
+      "manufacturer": "Micron",
+      "function": "8G NAND Flash nonvolatile memory (floating gate NAND cell)",
+      "technology": "CMOS, 60 nm",
+      "lot_date_code": "0948",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Biased at 3.6 V (3.3 V nominal +10%), programmed with checkerboard (AA) pattern, not actively exercised during exposure; first read-back bit errors (zero-to-one) in the AA pattern",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "There were no errors observed in any DUT at any dose level until the 50 krad (SiO2) dose was reached. At 50 krads, all five DUTs had errors in the initial reading of the AA pattern: DUT 1—9errors; DUT 2—12 errors; DUT 3—3 errors; DUT 4—2 errors; and DUT 5—6 errors. We note that the unirradiated control device also had one error.",
+              "page": 4
+            },
+            {
+              "quote": "However, the parts all erased successfully, with no errors, and programmed successfully to the complement pattern (55). There were no errors in the dynamic SEU mode, and no errors when the AA pattern was rewritten for the next exposure, so the parts were all considered to be fully functional.",
+              "page": 4
+            },
+            {
+              "quote": "Dose Levels (krad (Si)): 10, 20, 30, 50, 75, and 100krads(Si) continuing in 50krads (Si) steps until functional failure. Target dose rate (rad (Si)/min): 1200-1800",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "between",
+          "failed_at_krad": 75.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Biased at 3.6 V, checkerboard pattern; erase and write functions failed on all five DUTs (3473 to 144561 bad words on erase)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "At the next exposure level, 75 krads (SiO2), all five DUTs suffered functional failure. There were no errors in the initial read of the AA pattern, but the DUT would not erase completely. The number of bad words ranged from a minimum of 3473 to a maximum of 144561. Writing the 55 complement pattern also resulted in error counts ranging from thousands to hundreds of thousands. Restoring the AA pattern resulted in error counts from tens of thousands to a maximum of 2.5 million.",
+              "page": 5
+            },
+            {
+              "quote": "Clearly, both the erase and write functions were not working for significant portions of the memory, although not every address was bad, as sometimes happens. Therefore the parts were considered to have failed, and the test was stopped.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Unit contradiction: the results section quotes dose in krad(SiO2) while the part-information table specifies the dose levels in krad(Si). Values are recorded as printed in the results section with dose_unit rad(SiO2); no conversion has been applied.",
+        "Dose rate: the target rate in Table I is 1200-1800 rad/min (20-30 rad/s), while the test-facility section says 'Dose rate typically varies slightly from one exposure to the next, up to 30 rads/s'.",
+        "The unirradiated control device also showed one error at the same read-back, which weakens the 50 krad bit-error result slightly."
+      ],
+      "notes": "Marked DRAFT. Five samples irradiated (SN 2-6) plus one unirradiated control (SN 1). Error correction was not used during the test. Heavy-ion SEE testing had not been performed at the time of this report."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

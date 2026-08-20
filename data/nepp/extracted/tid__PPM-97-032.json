@@ -1,0 +1,78 @@
+{
+  "document": {
+    "reference": "tid/PPM-97-032.pdf",
+    "title": "Radiation Report on: REF-43B, Project MIDEX/MAP, Job # LD78198, Project part # REF-43B (5962-90603012A)",
+    "date": "1997-08-05",
+    "document_number": "PPM-97-032 (revised)",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co-60 gamma ray source (GSFC / Unisys Corporation, Federal Systems Division, Lanham MD)",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "REF-43B",
+      "manufacturer": "PMI (Precision Monolithics Inc.)",
+      "function": "+2.5 V Low Power Voltage Reference, 20-pin LCC (project part number 5962-90603012A). Biased for irradiation with VIN = +36 V DC through R1 = 10 Ohm, output loaded with R2 = 100 kOhm to ground.",
+      "technology": "Bipolar",
+      "lot_date_code": "9536A",
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Parameter VREF (output reference voltage). Eight parts irradiated under bias (Figure 1: VIN = +36 V DC, R1 = 10 Ohm, R2 = 100 kOhm load), two controls. All parts passed every test to 5.0 krad with no significant degradation; after the 10 krad step ALL eight parts had fallen BELOW the VREF specification limit, with readings of 2.49743 to 2.49499 V. They remained below spec at every subsequent level: 2.49663-2.49385 V at 20 krad, 2.49679-2.49181 V at 30 and 50 krad, and 2.49480-2.49207 V at 100 krad. Maximum degradation was 0.23 % from the specification limit.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.017, 0.139],
+          "annealing": "168 h at 25 C after the 50 krad exposure (i.e. mid-sequence, before the 100 krad step); little recovery - readings 2.49630 to 2.49340 V, still below spec",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {"quote": "All parts passed all tests to 5.0 kRads. No significant degradation was noted in any parameter.", "page": 1},
+            {"quote": "After the 10.0 and 15.0 kRad irradiations, all parts fell below the specification limit for VREF with readings in the range of 2.49743 to 2.49499V. All parts passed all other tests.", "page": 1},
+            {"quote": "In summary, the only parameter that showed any degradation was VREF, which degraded by a maximum of 0.23% from the specification limit.", "page": 1},
+            {"quote": "After annealing the parts for 168 hours at 25°C, parts showed little recovery in VREF with readings within the range of 2.49630 to 2.49340V.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parameters OTHER than VREF. Every one of the eight irradiated parts passed all other tests at every dose level to 100 krad(Si), the highest level tested, and after annealing. Pass/fail against the manufacturer's pre-irradiation data specification limits (Table III); no post-irradiation limits existed.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.017, 0.139],
+          "annealing": "168 h at 25 C after the 50 krad exposure; all other parameters still within spec",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {"quote": "After the 100 kRad irradiation, all parts continued to fall below the specification limit for VREF with readings in the range of 2.49480 to 2.49207V. All parts passed all other tests.", "page": 1},
+            {"quote": "The total dose radiation levels were 2.5, 5.0, 10.0, 15.0, 20.0 30.0, 50.0, and 100.0 kRads.* The dose rate was between 0.06 and 0.50 kRads/hour (0.017 to 0.139 Rads/s). See Table II for the radiation schedule.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "ANOMALOUS DATA POINT at 20 krad: 'all parts fell below the specification limit VREF with readings in the range of 2.49663 to 2.49385V except for SN73, which exceeded the specification limit of 2.50250V with a reading of 2.52385V'. S/N 73 jumped roughly 30 mV ABOVE the upper limit at 20 krad while every other part sat ~7 mV below the lower limit, and this excursion is never mentioned again at 30, 50 or 100 krad. It is most likely a measurement error, but the report neither retracts nor explains it. This gives the upper specification limit as 2.50250 V.",
+        "The document's own numbers make the '0.23 % from the specification limit' summary checkable: the worst reading, 2.49181 V at 30/50 krad, is 0.23 % below approximately 2.4975 V, which is therefore the implied LOWER specification limit. That limit is not stated explicitly anywhere in the memo text (it is in Table III, not transcribed).",
+        "SEQUENCE ANOMALY: the 168-hour 25 C anneal was performed after the 50 krad exposure and BEFORE the 100 krad exposure, not at the end. The 100 krad data therefore follows a 168-hour room-temperature anneal, and the campaign has no post-100-krad anneal at all.",
+        "Part number conflict: the memo SUBJECT line and title give 'REF-43B (5962-90603012A)' while Table I gives 'MIDEX/MAP Part Number: 5962-9060301M2A'. The two differ in the last three characters.",
+        "The degradation is small in absolute terms (a few millivolts out of 2.5 V, 0.23 % worst case) but the part is out of specification from 10 krad onward, so a user bound by the data-sheet limit gets 5 krad(Si) while a user who can tolerate 0.25 % reference drift gets 100 krad(Si). Both readings are legitimate.",
+        "dose_rate_range_rad_s [0.017, 0.139] is quoted directly by the document as the rad(Si)/s equivalent of 0.06 to 0.50 krad/hour, so no conversion was needed. Table II holds the per-step schedule and was not transcribed.",
+        "'No radiation tolerance/hardness was guaranteed by the manufacturer for this part' - there is no heritage TID level to record.",
+        "Little recovery from 168 h at 25 C, and no high-temperature rebound test was performed on this bipolar part - a gap relative to MIL-STD-883D Method 1019 practice for linear bipolar devices.",
+        "Scanned document read visually; the memo is a clean typeset scan and fully legible."
+      ],
+      "notes": "Ten parts: eight irradiated (S/N 72-79) under +36 V input bias with a 100 kOhm output load, two controls (S/N 70, 71). All passed initial electrical measurements. The ONLY parameter that responds to dose is the reference output voltage VREF, which drops out of specification between 5 and 10 krad(Si) and then stays essentially flat - the drift from 10 krad to 100 krad is only about 3 mV, so almost all of the degradation occurs in the first 10 krad. Maximum total degradation 0.23 % from the specification limit. A 168-hour room-temperature anneal after 50 krad produced little recovery."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

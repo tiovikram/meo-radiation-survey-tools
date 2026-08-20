@@ -1,0 +1,279 @@
+{
+  "document": {
+    "reference": "T031604_TSS901E.pdf",
+    "title": "Test Report: Single Event Testing of the TSS901E 1355 Controller",
+    "date": "2004-03-16",
+    "document_number": "T031604_TSS901E",
+    "authors": ["Mark Walter", "Moses McCall", "Christian Poivey", "Stephen Buchner"],
+    "test_facility": "Texas A&M Cyclotron Facility",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "TSS901E",
+      "manufacturer": "Atmel",
+      "function": "Triple Point-to-Point IEEE 1355 controller ASIC (3 independent communication channels, 96 registers of 32 bits, 40 static / 56 dynamic)",
+      "technology": "0.6 um CMOS triple-metal Sea of Gates",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 87.4,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "No latchup observed even at the highest LET tested, 87.4 MeV.cm2/mg. Delidded ASIC on a 4LINKS board, 5 V operation, room temperature (20 C), clock 80, 100 or 140 MHz, normal incidence only. Board current was monitored for sudden increases.",
+          "source_quotes": [
+            {"quote": "No latchups were observed, even at the highest LETs (87.4 MeV.cm2/mg.)", "page": 4},
+            {"quote": "No SELs were observed.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 29.3,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Register miscompares (SEUs in the 40 static registers that could be monitored). Zero register miscompares at LET 29.3 and 20.7 in both master and slave configurations at all three clock frequencies, so the register SEU threshold is above 29.3 MeV.cm2/mg.",
+          "source_quotes": [
+            {"quote": "Only 40 of the 96 registers could be monitored for SEUs. The SEU threshold for those registers was greater than 29.3 MeV.cm2/mg, whereas the SEU cross-section for Link drops and Link errors is below 20 MeV.cm2/mg.", "page": 4},
+            {"quote": "The registers have a higher LET threshold than other parts of the device, indicating that they are less SEU sensitive.", "page": 9},
+            {"quote": "38to40 master 140 74 29.3 2.00E+05 28 0 0 3 3 0 31 3 0 5.18E-05 5.01E-06 0.00E+00", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 20.7,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Link errors and link drops. Both were still observed at the lowest LET tested (20.7 MeV.cm2/mg) in both master and slave configurations, so the threshold for these effects lies at or below 20.7. The report describes this as 'below 20 MeV.cm2/mg'.",
+          "source_quotes": [
+            {"quote": "Only 40 of the 96 registers could be monitored for SEUs. The SEU threshold for those registers was greater than 29.3 MeV.cm2/mg, whereas the SEU cross-section for Link drops and Link errors is below 20 MeV.cm2/mg.", "page": 4},
+            {"quote": "63to65 master 100 74 20.7 8.44E+06 28 0 0 0 0 1 28 1 0 1.11E-06 3.95E-08 0.00E+00", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.36e-05,
+          "xs_at_let_mev_cm2_mg": 87.4,
+          "xs_basis": "per device (register miscompares)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "DUT as Master, 140 MHz clock, LET 87.4 MeV.cm2/mg. Runs 1-4 summed: fluence 2.63e5 /cm2, 22 register miscompares.",
+          "source_quotes": [
+            {"quote": "1to4 master 140 74 87.4 2.63E+05 2 4 3 3 5 1 10 8 22 1.27E-05 1.01E-05 8.36E-05", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.27e-05,
+          "xs_at_let_mev_cm2_mg": 87.4,
+          "xs_basis": "per link (link errors)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "DUT as Master, 140 MHz clock, LET 87.4. Link errors (parity errors in the data part of the packet), 10 events over 2.63e5 /cm2 across three links.",
+          "source_quotes": [
+            {"quote": "1to4 master 140 74 87.4 2.63E+05 2 4 3 3 5 1 10 8 22 1.27E-05 1.01E-05 8.36E-05", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.01e-05,
+          "xs_at_let_mev_cm2_mg": 87.4,
+          "xs_basis": "per link (link drops)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "DUT as Master, 140 MHz clock, LET 87.4. Link drops (errors in the packet header that halt communications), 8 events over 2.63e5 /cm2. Communications could always be restarted by software; power cycling was never necessary.",
+          "source_quotes": [
+            {"quote": "1to4 master 140 74 87.4 2.63E+05 2 4 3 3 5 1 10 8 22 1.27E-05 1.01E-05 8.36E-05", "page": 5},
+            {"quote": "It was never necessary to restart communications by cycling power.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.99e-05,
+          "xs_at_let_mev_cm2_mg": 87.4,
+          "xs_basis": "per device (register miscompares)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "DUT as Master, 100 MHz clock, LET 87.4. Runs 11-13 summed: fluence 1.00e5 /cm2, 3 register miscompares. Link error 1.66e-5 and link drop 1.33e-5 cm2/link at the same point.",
+          "source_quotes": [
+            {"quote": "11to13 master 100 74 87.4 1.00E+05 1 1 3 1 1 2 5 4 3 1.66E-05 1.33E-05 2.99E-05", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.55e-04,
+          "xs_at_let_mev_cm2_mg": 87.4,
+          "xs_basis": "per device (register miscompares)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "DUT as Master, 80 MHz clock, LET 87.4. Runs 14-16 summed: fluence 1.61e5 /cm2, 25 register miscompares. Link error 6.21e-6 and link drop 1.45e-5 cm2/link at the same point.",
+          "source_quotes": [
+            {"quote": "14to16 master 80 74 87.4 1.61E+05 2 2 0 3 1 2 3 7 25 6.21E-06 1.45E-05 1.55E-04", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.60e-05,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per device (register miscompares)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "DUT as Master, 140 MHz clock, LET 53.9. Runs 35-37 summed: fluence 5.21e4 /cm2, 5 register miscompares. Link error 2.56e-5 and link drop 2.56e-5 cm2/link at the same point.",
+          "source_quotes": [
+            {"quote": "35to37 master 140 74 53.9 5.21E+04 2 0 1 3 1 1 4 4 5 2.56E-05 2.56E-05 9.60E-05", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.20e-04,
+          "xs_at_let_mev_cm2_mg": 87.4,
+          "xs_basis": "per device (register miscompares)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "DUT as Slave, 100 MHz clock, LET 87.4. Runs 8-10 summed: fluence 9.97e4 /cm2, 12 register miscompares. Link error 7.66e-4 and link drop 4.01e-5 cm2/link at the same point. Note that all errors are detected in the master, so the 'slave' rows describe the response when the irradiated part is configured as slave.",
+          "source_quotes": [
+            {"quote": "8to10 100 87.4 9.97E+04 13 1 110 3 106 0 12 229 4 7.66E-04 4.01E-05 1.20E-04", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.10e-05,
+          "xs_at_let_mev_cm2_mg": 87.4,
+          "xs_basis": "per device (register miscompares)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "DUT as Slave, 140 MHz clock, LET 87.4. Runs 5-7 summed: fluence 1.97e5 /cm2, 14 register miscompares. Link drop 2.53e-5 cm2/link at the same point; the link-error value (3.85e-3 cm2/link) is inflated by burst events and should not be used.",
+          "source_quotes": [
+            {"quote": "5to7 140 87.4 1.97E+05 438 3 985 1 857 1 14 2280 5 3.85E-03 2.53E-05 7.10E-05", "page": 7}
+          ]
+        }
+      ],
+      "tid": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Several link-error cross-sections in Tables I and II are corrupted by single-ion error bursts and are physically meaningless as cross-sections: 3.91E+01 cm2/link (slave, 80 MHz, LET 87.4, from 13,163,771 errors), 9.73E+01 (slave, 140 MHz, LET 29.3, from 32,061,258 errors) and 1.31E+03 cm2/link (slave, 80 MHz, LET 29.3, from 1,645,115,568 errors). Master run 47 similarly logged 82,763,676 errors. The report states these bursts are most likely a single ion hit to the phase lock loop and should be counted as one event, but the tabulated cross-sections were not recomputed on that basis. None of these values are recorded as measurements here.",
+        "Register miscompare cross-sections of 0.00E+00 are tabulated at LET 29.3 and 20.7 in both configurations. Per schema v2.5 no cross-section has been derived from these zero-event rows; the corresponding fluences are 2.00e5, 2.59e5, 1.94e5, 9.85e6, 8.44e6 and 6.87e6 /cm2 (master) and 1.10e5, 4.39e5, 4.19e5, 5.47e6, 7.89e6 and 5.42e6 /cm2 (slave).",
+        "Only a representative subset of Tables I and II is transcribed: the master configuration at LET 87.4 for all three clock frequencies plus the 140 MHz point at LET 53.9, and the slave configuration at LET 87.4 for 140 and 100 MHz. The full matrix covers four LETs (87.4, 53.9, 29.3, 20.7) x three frequencies x two configurations, with three runs summed per point.",
+        "Only 40 of 96 registers could be monitored, so the register cross-section understates the true register SEU rate by roughly a factor of 2.4 if the unmonitored dynamic registers are equally sensitive.",
+        "Irradiations could only be done at normal incidence because the inter-computer cables were too short to allow the DUT computer to rotate, so no angular LET variation was possible.",
+        "Cross-section units differ between quantities: link errors and link drops are cm2/link, register miscompares are cm2 (per device over the 40 monitored registers). xs_basis records which.",
+        "The document has no lot or date code information for the part ('There is no information about the date and lot codes for this part').",
+        "Table II run 5 has '?' entries in the link-drop columns, so the slave 140 MHz link-drop total of 5 is uncertain."
+      ],
+      "notes": "Test date 16 March 2004, at 5 V operation, room temperature (20 C). The part had previously been tested in October 2003 at 6 MHz; this campaign retested at 80, 100 and 140 MHz to check clock-frequency dependence. Main conclusions: the SEU cross-section is independent of clock frequency; the cross-sections are consistent with the earlier measurement so the predicted in-flight rate (1 event in three years) is unchanged; the registers have a higher LET threshold than the rest of the device; no SELs; power cycling was never required to restart communications after a link drop. All errors appear only in the Master because only the Master detects errors while the Slave acts as a dumb terminal. Errors in the packet Header lead to Link Drops; errors in the data part are Link Errors. Figures 2-5 plot the same cross-sections that are tabulated in Tables I and II."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

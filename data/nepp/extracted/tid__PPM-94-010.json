@@ -1,0 +1,59 @@
+{
+  "document": {
+    "reference": "tid/PPM-94-010.pdf",
+    "title": "Radiation Report on GOES/SXI Part No. M38510-008-01BCA (LM139), Control No. 10702",
+    "date": "1994-04-25",
+    "document_number": "PPM-94-010",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray source (GSFC)",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "LM139",
+      "manufacturer": "PMI",
+      "function": "Quad Voltage Comparator",
+      "technology": "Bipolar",
+      "lot_date_code": "9311",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 75.0,
+          "bound": "between",
+          "failed_at_krad": 100.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Open-loop gain A_OL (Vcc = 5 V, VOUT = 11 V to 1 V) against the manufacturer's minimum specification of 50 V/mV. All four irradiated parts passed all electrical measurements up to and including 75 krad; at 100 krad, section 3 of all four parts failed A_OL with readings from 25.45 to 25.90 V/mV. All other electrical tests still passed at 100 krad. Parts irradiated under bias per Figure 1 (Vcc = 30.0 V +/-0.5 Vdc, R = 15 kohm, TA = 25 C).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.103, 0.347],
+          "annealing": "168 h at 25 C: no significant changes in any parameter. 168 h at 100 C (per MIL-STD-883D Method 1019 para 3.10.1, to accelerate rebound): no rebound effects observed.",
+          "source_quotes": [
+            {"quote": "All four irradiated parts passed all electrical measurements up to and including the 75 krad level. At the 100 krad irradiation level, section 3 of all four parts failed to meet the minimum specification level of 50 V/mV for A_OL, with readings ranging from 25.45 to 25.90 V/mV. All irradiated parts passed all other electrical tests at the 100 krad level.", "page": 1},
+            {"quote": "After annealing for 168 hours at 25°C, no significant changes were observed in any parameter. After annealing for 168 hours at 100°C, no rebound effects were observed.", "page": 1},
+            {"quote": "The total dose radiation levels were 10, 20, 30, 50, 75 and 100 krads. The dose rate was between 0.37 and 1.25 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 1},
+            {"quote": "Radiation-sensitive parameters were: A_OL.", "page": 6}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "The failure is section-specific: only section 3 (one of the four comparators in the quad) failed A_OL, and Table IV note 2 states that all parameters except Icc_5V and Icc_30V are reported for section 3 only, 'which was the only case in which failures occurred'. Data for the other three sections exist but are not in this report.",
+        "PART NUMBER DISCREPANCY within the document: the memo subject line reads 'Part No. M38510-008-01BCA (LM139)' while Table I gives the GOES/SXI part number as 'M38510/112-01BCA'. Table IV's title also uses M38510/112-01BCA.",
+        "Dose rate is a per-step range. Table II gives 0.50, 0.50, 0.50, 1.00, 0.37 and 1.25 krads/hour for the successive steps; the narrative says 'between 0.37 and 1.25 krads/hour'. Converted to rad(Si)/s as [0.103, 0.347].",
+        "Specification limits used are the manufacturer's non-irradiated data sheet limits; no post-irradiation limits were provided. Table I footnote: 'No radiation tolerance/hardness was guaranteed by the manufacturer for this part.'",
+        "A_OL degraded by roughly a factor of 2 below the 50 V/mV minimum with essentially no annealing recovery at 25 C and no rebound at 100 C.",
+        "Scanned document; the narrative was used for all values, Table IV only for corroboration."
+      ],
+      "notes": "Quantity tested 5 (4 irradiated, SNs 62-65, plus 1 control, SN 61). Test equipment A540, test engineer T. Mondy. Single-parameter, single-section failure between 75 and 100 krad(Si); everything else passed to 100 krad(Si)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

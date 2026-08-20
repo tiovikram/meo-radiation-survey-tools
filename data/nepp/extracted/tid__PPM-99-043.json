@@ -1,0 +1,84 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-043.pdf",
+    "title": "Radiation Report on U310 (Siliconix) (LDC 9548)",
+    "date": "2000-01-03",
+    "document_number": "PPM-99-043",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "U310",
+      "manufacturer": "Siliconix",
+      "function": "N-Channel JFET",
+      "technology": "JFET",
+      "lot_date_code": "9548",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "IGSS_1 (VGS = -15V, VDS = 0V), spec limit max -150 pA; irradiated under bias with VGS = -20.0 V +/-0.2 V (Figure 1). Seven of eight parts fell marginally below the limit after 50 krad, readings -163 to -240 pA (mean -179 pA, sd 29 pA)",
+          "dose_rate_rad_s": 0.05,
+          "dose_rate_range_rad_s": [0.035, 0.061],
+          "annealing": "168 h under bias at 25 C after the 50 krad step; IGSS_1 showed a slight continued decrease (mean -240 pA, sd 45 pA)",
+          "source_quotes": [
+            {
+              "quote": "All parts passed all tests up to 30kRads. After the 50kRad irradiation, seven parts fell marginally below the specification limit for IGSS_1. After annealing the parts at 25°C for 168 hours, the readings showed a slight continued decrease for IGSS_1. See Figure 2 for more details. No significant change was noted in any other parameter.",
+              "page": 1
+            },
+            {
+              "quote": "After the 50kRad irradiation, seven parts fell marginally below the specification limit of -150pA for IGSS_1 with readings in the range of -163 to -240pA. All parts passed all other tests.",
+              "page": 1
+            },
+            {
+              "quote": "1     IGSS_1                 pA             -150      -12       0.6    -15     3.5     -22    5.5     -53     20      -85     17     -179     29     -240     45",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "IGSS_2 (VGS = -25V, VDS = 0V, max -1000 nA), IDSS (VGS = 0V, VDS = 10V pulsed, 20-60 mA), VGS(F) (IG = 1mA, VDS = 0V, max 1.0 V) and VGSoff (ID = 1nA, VDS = 10V, -1.0 to -6.0 V) - all parts passed at every level up to the maximum tested dose of 50 krad(Si); irradiated under bias with VGS = -20.0 V",
+          "dose_rate_rad_s": 0.05,
+          "dose_rate_range_rad_s": [0.035, 0.061],
+          "annealing": "168 h under bias at 25 C; no significant change in any of these parameters",
+          "source_quotes": [
+            {
+              "quote": "After the 50kRad irradiation, seven parts fell marginally below the specification limit of -150pA for IGSS_1 with readings in the range of -163 to -240pA. All parts passed all other tests.",
+              "page": 1
+            },
+            {
+              "quote": "After annealing the parts for 168 hours at 25°C, the parts showed a slight increase in the readings for IGSS_1. No significant change was noted in any other parameter.",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Dose rate: stated average is 0.16 kRads/hour (0.05 Rads/s) in the narrative, and Table II computes 50,000 RADS/304 HOURS = 164.5 RADS/HOUR = 0.05 RADS/SEC. Per-step rates in Table II range 0.109-0.219 kRads/hour (0.030-0.061 rad(Si)/s); the range field records that per-step spread (converted from kRads/hour)",
+        "Manufacturer guaranteed no radiation tolerance/hardness; the specification limits used are the manufacturer's pre-irradiation data sheet limits, no post-irradiation limits were provided",
+        "Narrative says post-anneal readings showed 'a slight continued decrease' for IGSS_1 in one place and 'a slight increase in the readings' in another; Table IV shows the mean going from -179 pA to -240 pA (more negative, i.e. further out of spec)"
+      ],
+      "notes": "HST/COS TID requirement stated as 10 kRads (RDM = 5); the part met that requirement with margin. 10 samples measured initially; 8 (SN 140, 141, 206, 412, 436, 455, 907, 956) irradiated, 2 (SN 039, 327) controls. Radiation-sensitive parameter identified by the report: IGSS_1."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

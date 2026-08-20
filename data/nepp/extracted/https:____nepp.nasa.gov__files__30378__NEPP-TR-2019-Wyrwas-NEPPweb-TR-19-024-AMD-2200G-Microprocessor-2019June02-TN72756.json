@@ -1,0 +1,107 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/30378/NEPP-TR-2019-Wyrwas-NEPPweb-TR-19-024-AMD-2200G-Microprocessor-2019June02-TN72756.pdf",
+    "title": "Proton Testing of AMD Ryzen 3 2200G Microprocessors",
+    "date": "2019-07-23",
+    "document_number": "NEPP-TR-2019, REAG ID 19-024, TN72756",
+    "authors": ["Edward Wyrwas", "Carl Szabo"],
+    "test_facility": "Massachusetts General Hospital Francis H. Burr Proton Therapy Center, 200 MeV protons",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "Ryzen 3 2200G (YD2200C5FBBOX), codename Raven Ridge",
+      "manufacturer": "AMD (fabricated by Global Foundries)",
+      "function": "Quad-core 3.5 GHz microprocessor SOC with integrated graphics",
+      "technology": "14nm FinFET",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": 1.03e-9,
+          "proton_energy_mev": 200,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Campaign average over all 21 runs (4 cores; IDLE / MATH / FULL software loads, some with an EVGA GTX 1050 discrete graphics card installed); Windows 10 x64; flux 2.37E7 to 8.98E7 p+/s",
+          "source_quotes": [
+            {
+              "quote": "Table 6: Summary of Test Campaign Results — Ryzen 3 2200G  average  Flux 7.41E+07 p+/sec  Effective Fluence 2.22E+09 p+  SEFI Cross section 1.03E-09 cm2",
+              "page": 8
+            },
+            {
+              "quote": "Testing was conducted at Massachusetts General Hospital’s (MGH) Francis H. Burr Proton Therapy Center on June 2nd, 2019 using 200-MeV protons.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": 1.46e-10,
+          "proton_energy_mev": 200,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Minimum single-run SEFI cross-section reported in the campaign summary (corresponds to run 16, 2200G+1050, FULL, effective fluence 6.87E9 p+)",
+          "source_quotes": [
+            {
+              "quote": "Table 6: Summary of Test Campaign Results — Ryzen 3 2200G  min  Flux 2.37E+07  Effective Fluence 2.69E+08  SEFI Cross section 1.46E-10",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": 3.71e-9,
+          "proton_energy_mev": 200,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Maximum single-run SEFI cross-section reported in the campaign summary (corresponds to run 18, 2200G+1050, FULL, effective fluence 2.69E8 p+)",
+          "source_quotes": [
+            {
+              "quote": "Table 6: Summary of Test Campaign Results — Ryzen 3 2200G  max  Flux 8.98E+07  Effective Fluence 6.87E+09  SEFI Cross section 3.71E-09",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Per-run SEFI cross-sections are simply 1/fluence for each run (one SEFI per run), so they are fluence-limited rather than a converged cross-section; the min/max spread of 1.46E-10 to 3.71E-09 reflects run length, not device physics.",
+        "Runs 6 and 20 in Table 5 have blank SEFI cross-section and SEFI-count columns, so 19 of 21 runs recorded a SEFI.",
+        "Table 6 pairs the min cross-section with the min flux and the min fluence in the same row; those are independent column minima, not values from one run.",
+        "Six runs (16-21) had an EVGA GTX 1050 discrete graphics card in the system alongside the DUT; the reported campaign summary mixes those with 2200G-only runs.",
+        "Schema has no field for a measured (non-limiting) proton cross-section; the values are recorded in limiting_proton_xs_cm2 with xs_bound 'measured'.",
+        "Only one device was tested (Quantity = 1 in Table 1)."
+      ],
+      "notes": "Machine-check errors decoding to L1/L2 cache errors were also observed (mixture of corrected and uncorrected); no per-effect cross-section is reported for those. Per-run dose ranged 15.62 to 398.05 rad(Si) in Table 5; no cumulative dose or TID characterisation is reported, so no tid[] entries are emitted."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 2 parts ('Ryzen 3 2200G' and 'Ryzen 3 2200G Raven Ridge (YD2200C5FBBOX)'); these are the same device and are merged into a single parts[] entry."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

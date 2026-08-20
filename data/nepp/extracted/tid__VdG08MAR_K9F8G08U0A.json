@@ -1,0 +1,154 @@
+{
+  "document": {
+    "reference": "tid/VdG08MAR_K9F8G08U0A.pdf",
+    "title": "Total Dose Test Report for Samsung 8G NAND Flash Nonvolatile Memory",
+    "date": "2008-05-05",
+    "document_number": "VdG08MAR_K9F8G08U0A",
+    "authors": ["Timothy R. Oldham", "Mark Friendlich", "Steve Cox"],
+    "test_facility": "Gamma (room-air Co60 pencil source with Pb/Al filter box, MIL-STD Test Method 1019.6 step/stress)",
+    "modality": "text",
+    "pages": 10
+  },
+  "parts": [
+    {
+      "part_number": "K9F8G08U0A",
+      "manufacturer": "Samsung",
+      "function": "8 Gbit NAND Flash nonvolatile memory (floating-gate NAND cell)",
+      "technology": "CMOS, 60 nm",
+      "lot_date_code": "716",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All five DUTs, all test modes. Devices programmed with checkerboard (AA) and biased at 3.6 V during exposure but not actively exercised. No errors other than manufacturer-marked bad blocks up to and including 50 krad.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The Samsung 8G NAND, K9F8G08U0A, had no errors up to 50 krads (SiO2), with the first errors occurring at 75 krads (SiO2), which was the next data point.", "page": 8},
+            {"quote": "Target dose rate (rad (Si)/min):   1200-1800", "page": 1},
+            {"quote": "Dose rate typically varies slightly from one exposure to the next, up to 30 rads/s.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "between",
+          "failed_at_krad": 75.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUT 5 (exercised: read/erase/write, four patterns). At 75 krad the initial read was clean but rewriting the 55 pattern produced 70 single-bit errors and resetting to AA produced 55, all ones written incorrectly as zeroes. The report's failure criterion is 'programming starts to introduce errors'.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "DUT 5, after 75 krads(SiO2), had no errors in the initial read, but when the pattern was reversed (to 55), there were 70 errors. These were all single bit errors, where a zero was written instead of a one. Then at the end, when the pattern was reset to AA for the next exposure, there were 55 errors, also ones written incorrectly as zeroes.", "page": 4},
+            {"quote": "Therefore, we consider the part to have failed, when programming starts to introduce errors. Errors may occur before this point, particularly in the read-only parts. But if they can be reset correctly, the part is not considered to have failed.", "page": 8}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "between",
+          "failed_at_krad": 125.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUT 4 (exercised). No errors at all through 100 krad; at 125 krad it showed 2 errors on the initial read, 16 in the 55 pattern and 11 when reset to AA, all single-bit one-to-zero.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "DUT 4 had two errors in the initial read, 16 errors in the 55 pattern, and 11 when reset to AA. These were all single bit one-to-zero errors.", "page": 5},
+            {"quote": "DUTs 3 and 4 had no errors, either initially, or at any other point when being exercised.", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 125.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "between",
+          "failed_at_krad": 150.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUT 3 (exercised). Clean through 125 krad; at 150 krad the initial read was clean but writing new patterns produced 50 one-to-zero errors in the 55 pattern and 42 when reset to AA.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "DUT 3 had no errors in the initial read, but when new patterns were written, in the course of exercising the part, errors started to occur. There were 50 one-to-zero errors in the 55 pattern, and 42 errors when the DUT was reset to AA for the next exposure.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 150.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "between",
+          "failed_at_krad": 200.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUT 1 (read-only mode). No uncorrectable errors through 150 krad; at 200 krad it developed more than one million errors and eight permanently bad blocks (2002/2003, 5272/5273, 6310/6311, 6762/6763) that read all zeroes and would not respond to write or erase commands.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "At 200 krads (SiO2), DUT 1, which had had no errors previously, suddenly had more than one million, most of which did not reset. Eight blocks (actually, four pairs of blocks) had gone completely bad. ... Instead of a checkerboard pattern, they were reading all zeroes, and they did not respond to any write or erase commands.", "page": 6},
+            {"quote": "DUTs 1 and 2 were read-only, so they were not exercised in the same way, so they are not shown. They were not written as often, and so had no errors attributable to write operations until 200 krads (SiO2).", "page": 8}
+          ]
+        },
+        {
+          "value_krad": 700.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "High-voltage charge pump / erase function only. The charge pump - the first thing to fail in every previous flash memory the group had tested - was still working after 700 krad, at which point the test was stopped voluntarily. Erase left the memory in an all-ones state as expected throughout.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": "62 days unbiased on a bench: every DUT still had hundreds of thousands to millions of errors in every pattern; recovery far from complete",
+          "source_quotes": [
+            {"quote": "At this point, the test could have been stopped, but the remaining 4 parts received one more dose increment, to 700 krads (SiO2), because the charge pump still had not failed. It did not fail at 700 krads, either—the only thing that changed was that there were more errors.", "page": 7},
+            {"quote": "In this case, the charge pump was still working, even after 700 krads (SiO2).", "page": 9},
+            {"quote": "They were checked for annealing, a few weeks later—62 days, to be exact. Every DUT had significant numbers of errors, in every pattern, even after that much annealing time.", "page": 8}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Power supply current. At 100 krad standby (1 mA pre-rad) and erase (8 mA pre-rad) currents were unchanged; read (10-14 mA) and write (14-17 mA) currents increased by at most 1-2 mA.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Pre-radiation, the standby current was 1 mA, compared to 8 mA during erase operations, 10-14 mA during read operations, depending on the pattern, and 14-17 mA during writes, again depending on the pattern. At this dose level, standby and erase currents had not changed at all. There was in increase of at most 1-2 mA during read and write operations, depending on which DUT one looks at.", "page": 5}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Dose-unit inconsistency within the document: Table I heads the dose column 'Dose Levels (krad (Si))' and the target dose rate 'rad (Si)/min', while every result in Section V and the recommendations are stated in krad(SiO2). All tid[] values are recorded as printed in the results section, i.e. rad(SiO2); no conversion was applied.",
+        "Dose rate: the target 1200-1800 rad/min converts to 20-30 rad/s, consistent with the facility note 'up to 30 rads/s'; recorded as a range because no single effective rate is stated.",
+        "The tolerance is strongly dependent on whether the part is exercised: read-only DUTs 1 and 2 survived far longer than the read/erase/write DUTs 3-5. One tid[] entry per DUT/mode; do not collapse them.",
+        "Failure mechanism is in the write control logic, not the memory cells or the charge pump; the report doubts that the manufacturer's 4-bit ECC would correct these errors because the programming itself is wrong."
+      ],
+      "notes": "Five samples irradiated (SN 1-5), one unirradiated control (SN 6). DUTs 1-2 read-only, DUTs 3-5 exercised through four patterns and dynamic mode. Errors are highly non-random (e.g. 22 consecutive errors in blocks 3884/3885, column 275, page numbers differing by multiples of four) and concentrated in the middle of the logical address range. The part has not been characterised for SEE."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Report reports doses in krad(SiO2) in the results but krad(Si) in the device-information table; values recorded as printed with dose_unit set to rad(SiO2).",
+      "tid[] entries are per-DUT and per-test-mode; the tolerance depends on whether the part is written during the test. Group by condition before summarising."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

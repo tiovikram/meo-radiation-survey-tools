@@ -1,0 +1,272 @@
+{
+  "document": {
+    "reference": "tns04_Hansen.pdf",
+    "title": "A Study of the SEU Performance of InP and SiGe Shift Registers",
+    "date": "2001-10-09",
+    "document_number": null,
+    "authors": [
+      "D. L. Hansen",
+      "P. W. Marshall",
+      "K. Jobe",
+      "M. A. Carts",
+      "C. J. Marshall",
+      "P. Chu",
+      "S. F. Meyers"
+    ],
+    "test_facility": "Brookhaven National Laboratory (heavy ion, in vacuum); Crocker Nuclear Laboratory, UC Davis 76-inch isochronous cyclotron (protons)",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "5HP SiGe Shift Register",
+      "manufacturer": "IBM",
+      "function": "16-bit shift register test circuit (standard cell library)",
+      "technology": "IBM 5HP SiGe BiCMOS HBT; emitters 1.0x0.5, 2.5x0.5 and 5.0x0.5 um2; 399 transistors excluding bias circuitry",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 3000.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated during proton SEU irradiation (25/38/63 MeV, normal incidence, room temperature); -5.2 V, 130 mA supply",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Both the SiGe and InP devices were irradiated to a total dose in excess of 3 Mrad without significant degradation in performance.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 1.78,
+          "saturated_xs_cm2": 8.9e-05,
+          "xs_basis": "per device, event cross section (one event = one ion-circuit interaction, regardless of number of data bits corrupted)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, 4 GHz clock, normal and angled incidence (7Li, 12C, 28Si, 35Cl, 58Ni, 79Br, 127I; LET 0.3-80 MeV cm2/mg in Si), -5.2 V / 130 mA, room temperature, in vacuum",
+          "source_quotes": [
+            {
+              "quote": "For the SiGe circuit operating at 4 GHz, we measure a L0.1 of 1.78 MeV cm2/mg, while for the InP operating at 7.5 GHz circuit we measure L0.1 = 4.12 MeV cm2/mg.",
+              "page": 2
+            },
+            {
+              "quote": "We determined σsat by taking an average of the cross sections measured at the highest LET data points. For InP at 7.5GHz and SiGe at 4 GHz, σsat are about 1.5×10-4 cm2, and 8.9×10-5 cm2, respectively.",
+              "page": 2
+            },
+            {
+              "quote": "The threshold LET (L0.1), was determined as the LET value for at (σsat)/10.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device, event cross section",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Protons, monoenergetic 25, 38 and 63 MeV, normal incidence, room temperature; cross section vs data rate (Fig. 7)",
+          "source_quotes": [
+            {
+              "quote": "The SiGe cross-section shows a pronounced jump near the bandwidth limit of the device.",
+              "page": 3
+            },
+            {
+              "quote": "At all frequencies, the InP circuits have a lower interaction cross-section than SiGe circuits. The SiGe shift registers have a cross section more than 3 times higher, at 1 GHz, and more than 8 times higher at 3 GHz.",
+              "page": 3
+            },
+            {
+              "quote": "The data was taken with monoenergetic beams of 25, 38, and 63 MeV.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "proton cross-section magnitudes appear only in Figures 7-10 and were not read off the figures; only the SiGe/InP ratios stated in prose are recorded",
+        "'event cross section' here counts ion-circuit interactions, not upset bits; it is not the conventional per-bit SEU cross section",
+        "L0.1 is defined as the LET at sigma_sat/10, not a conventional onset threshold",
+        "LET values are quoted in Si even for the InP part; the authors note LET in InP differs at high LET"
+      ],
+      "notes": "Average bits in error per event rises above ~1 GHz and more steeply at higher LET; below ~1 GHz it converges to single-bit errors. Bias circuitry did not upset (microbeam confirmed, though microbeam LETs were limited to <=8 MeV cm2/mg). 3 Mrad TID is incidental accumulation during the proton SEU runs, not a TID characterisation."
+    },
+    {
+      "part_number": "InP G1",
+      "manufacturer": "HRL Laboratories",
+      "function": "16-bit shift register test circuit (standard cell library)",
+      "technology": "HRL InP G1 HBT; emitters 2x2 and 2x5 um2; 560 transistors excluding bias circuitry; extra buffers in data/clock paths and latches",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 3000.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated during proton SEU irradiation (25/38/63 MeV, normal incidence, room temperature); -5.2 V, 130 mA supply",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Both the SiGe and InP devices were irradiated to a total dose in excess of 3 Mrad without significant degradation in performance.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 4.12,
+          "saturated_xs_cm2": 0.00015,
+          "xs_basis": "per device, event cross section (one event = one ion-circuit interaction, regardless of number of data bits corrupted)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, 7.5 GHz clock, normal and angled incidence (7Li, 12C, 28Si, 35Cl, 58Ni, 79Br, 127I; LET 0.3-80 MeV cm2/mg in Si), -5.2 V / 130 mA, room temperature, in vacuum",
+          "source_quotes": [
+            {
+              "quote": "For the SiGe circuit operating at 4 GHz, we measure a L0.1 of 1.78 MeV cm2/mg, while for the InP operating at 7.5 GHz circuit we measure L0.1 = 4.12 MeV cm2/mg.",
+              "page": 2
+            },
+            {
+              "quote": "For InP at 7.5GHz and SiGe at 4 GHz, σsat are about 1.5×10-4 cm2, and 8.9×10-5 cm2, respectively.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 24.7,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device, event cross section",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion at LET = 24.7 MeV cm2/mg, 4 GHz clock (single comparison point against the SiGe device at matched frequency)",
+          "source_quotes": [
+            {
+              "quote": "In order to make a more direct comparison, a single data point taken using the InP device at 4 GHz with a LET of 24.7 MeV cm2/mg is also plotted and suggests that at identical frequencies, the SiGe shift register would have a cross section",
+              "page": 2
+            },
+            {
+              "quote": "more than three times that of the InP circuit (Fig.",
+              "page": 2
+            },
+            {
+              "quote": "3).",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device, event cross section",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Protons, monoenergetic 25, 38 and 63 MeV, normal incidence, room temperature, 7 GHz; cross section nearly constant over the frequency range tested (device not tested near its bandwidth limit)",
+          "source_quotes": [
+            {
+              "quote": "The InP shift register was not tested near its bandwidth limit and cross section remains nearly constant over the entire frequency range. At all frequencies, the InP circuits have a lower interaction cross-section than SiGe circuits.",
+              "page": 3
+            },
+            {
+              "quote": "The data was taken with monoenergetic beams of 25, 38, and 63 MeV.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "the LET=24.7 entry is a single comparison data point, not a threshold; let_threshold_mev_cm2_mg here records the ion LET of that point, not an onset LET",
+        "proton cross-section magnitudes appear only in Figures 7-10 and were not read off the figures",
+        "LET values quoted in Si; the authors note LET in InP differs materially at high LET"
+      ],
+      "notes": "InP heavy-ion data collected at 7.5 GHz while proton data was collected at 7 GHz. At LET near L0 the bits-in-error per event is highest, attributed to clock-tree upsets. Average bits per event ~constant to ~3 GHz then rises to 1.6 at 8 GHz (at LET 24.7). Published proton-from-heavy-ion models (Petersen/Rollins, Barak, Edmonds) disagree with the InP data by an order of magnitude or more."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Both parts are technology demonstrator test circuits, not commercial part numbers.",
+      "3 Mrad total dose is stated jointly for both devices and is incidental to the proton SEU test."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

@@ -1,0 +1,398 @@
+{
+  "document": {
+    "reference": "RADECS07_TAMU07MAY_GSFC07.pdf",
+    "title": "Total Dose Effects on Error Rates in Linear Bipolar Systems",
+    "date": "2007-09-06",
+    "document_number": "RADECS07_TAMU07MAY_GSFC07",
+    "authors": ["Stephen Buchner", "Dale McMorrow", "Muriel Bernard", "Nicolas Roche", "Laurent Dusseau"],
+    "test_facility": "NASA/GSFC Co60 cell (TID); Naval Research Laboratory pulsed laser; Texas A&M Cyclotron Facility 15 MeV/amu (heavy ions)",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "LM124",
+      "manufacturer": "National Semiconductor",
+      "function": "Quad operational amplifier",
+      "technology": "Linear bipolar",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 150.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Co60, biased during exposure with Vin = 1 V, Vdd = 5 V, Vss = -5 V, outputs floating; device remained functional (slew rate measured to verify functionality)",
+          "dose_rate_rad_s": 1.389,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "As would be expected for a non radiation-hardened device, the electrical performance is degraded following a TID of 150 krad(Si). However, the device is still functional.", "page": 5},
+            {"quote": "The part was irradiated at a moderate dose rate of 5 krad(Si)/hour to a total dose of 150 krad(Si).", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 150.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Slew rate of the amplifier biased in the voltage-follower (VF) configuration, measured in the VF configuration with a +/-0.5 V input: 8 us/V pre-rad, 20 us/V after 150 krad(Si)",
+          "dose_rate_rad_s": 1.389,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Before irradiation, the slew rate was 8 µs/V for all three devices. After irradiation, the slew rate increased to 16.4 µs/V for the NIWG, to 20 µs/V for the VF, and 31 µs/V for the IWG.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 150.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Slew rate of the amplifier biased in the inverter-with-gain (IWG, gain -10) configuration, measured in the VF configuration: 8 us/V pre-rad, 31 us/V after 150 krad(Si)",
+          "dose_rate_rad_s": 1.389,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Before irradiation, the slew rate was 8 µs/V for all three devices. After irradiation, the slew rate increased to 16.4 µs/V for the NIWG, to 20 µs/V for the VF, and 31 µs/V for the IWG.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 150.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Slew rate of the amplifier biased in the non-inverter-with-gain (NIWG, gain 11) configuration, measured in the VF configuration: 8 us/V pre-rad, 16.4 us/V after 150 krad(Si)",
+          "dose_rate_rad_s": 1.389,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Before irradiation, the slew rate was 8 µs/V for all three devices. After irradiation, the slew rate increased to 16.4 µs/V for the NIWG, to 20 µs/V for the VF, and 31 µs/V for the IWG.", "page": 5}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 4.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.5e-4,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Pristine (un-irradiated) device, NIWG configuration, Vdd = 5 V, Vss = -5 V, Vin = 0.13 V; only SETs with amplitude more negative than -0.2 V and width longer than 5 us counted; heavy ions Ne/Kr/Xe at 0 and 45 deg (effective LET 2.8, 4, 30.1, 42.6, 54.8, 77.5)",
+          "source_quotes": [
+            {"quote": "Fig. 11. Plot of SET cross-section as a function of effective LET for the NIWG configuration. Only SETs with amplitudes more negative than -0.2 V and longer than 5 µs were counted in the calculation of the cross-section.", "page": 7},
+            {"quote": "The figure shows that, following irradiation, the saturated cross-section increases by roughly an order of magnitude and the threshold LET is reduced. No SETs met the criteria for the two lowest LETs.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.2e-3,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Device irradiated to 150 krad(Si), NIWG configuration, Vdd = 5 V, Vss = -5 V, Vin = 0.13 V; same -0.2 V / 5 us counting criteria; SETs meeting the criteria were observed at the lowest effective LET (~3)",
+          "source_quotes": [
+            {"quote": "Fig. 11 shows plots of SET cross-section as a function of ion effective LET for the pristine and irradiated devices. The figure shows that, following irradiation, the saturated cross-section increases by roughly an order of magnitude and the threshold LET is reduced.", "page": 7},
+            {"quote": "If the shift in the SET threshold is ignored, the SET rate increases by at least an order of magnitude in the irradiated part as compared to the pristine part.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "laser_pulse_energy_pj": 4.3,
+          "set_amplitude_volts": -1.0,
+          "set_duration_us": 2.0,
+          "condition": "Pulsed-laser SET, 1 ps pulses at 590 nm, 1 kHz, 1.1 um FWHM spot focused on transistor Q20; pristine device, IWG (inverter with gain -10) configuration; largest pre-rad amplitude of the three configurations; FWHM width 2-3 us",
+          "source_quotes": [
+            {"quote": "IWG has the largest SET amplitude (~1V), whereas VF has the smallest (~0.5V). All three SETs have widths (FWHM) of between 2 and 3 µs.", "page": 3},
+            {"quote": "Comparison of SETs from the different configurations required the use of a fixed laser pulse energy of 4.3 pJ.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "laser_pulse_energy_pj": 4.3,
+          "set_amplitude_volts": -0.5,
+          "set_duration_us": 2.0,
+          "condition": "Pulsed-laser SET on transistor Q20; pristine device, VF (voltage follower, gain 1) configuration; smallest pre-rad amplitude; FWHM width 2-3 us",
+          "source_quotes": [
+            {"quote": "IWG has the largest SET amplitude (~1V), whereas VF has the smallest (~0.5V). All three SETs have widths (FWHM) of between 2 and 3 µs.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "laser_pulse_energy_pj": 4.3,
+          "set_amplitude_volts": -0.5,
+          "set_duration_us": 19.0,
+          "condition": "Pulsed-laser SET on transistor Q20; device irradiated to 150 krad(Si), IWG configuration; amplitude reduced by up to 50% versus pristine, width increased from 2 us to 19 us",
+          "source_quotes": [
+            {"quote": "Following exposure to ionizing radiation, only SETs in the IWG configuration exhibit a significant reduction in amplitude (up to 50%). More noticeable are changes in SET width for IWG and NIWG configurations, which increase from 2 µs to 19 µs.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "laser_pulse_energy_pj": 4.3,
+          "set_amplitude_volts": null,
+          "set_duration_us": 19.0,
+          "condition": "Pulsed-laser SET on transistor Q20; device irradiated to 150 krad(Si), NIWG configuration; width increased from 2 us to 19 us",
+          "source_quotes": [
+            {"quote": "More noticeable are changes in SET width for IWG and NIWG configurations, which increase from 2 µs to 19 µs.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "laser_pulse_energy_pj": 4.3,
+          "set_amplitude_volts": null,
+          "set_duration_us": 5.0,
+          "condition": "Pulsed-laser SET on transistor Q20; device irradiated to 150 krad(Si), VF configuration; width increased from 2 us to 5 us",
+          "source_quotes": [
+            {"quote": "This may be contrasted with the SETs for the VF configuration, for which the width increases from 2 µs to 5 µs.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "set_amplitude_volts": -2.0,
+          "set_duration_us": null,
+          "condition": "Heavy-ion SET, Ne at 0 deg (LET 2.8), NIWG configuration, pristine device; maximum SET amplitudes greater than 2 V (Fig. 8, amplitude vs width)",
+          "source_quotes": [
+            {"quote": "In particular, the maximum SETs have amplitudes greater than 2 V in the pristine device but less than 1 V in the irradiated device, and there is a general increase in width by a factor of approximately two.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "set_amplitude_volts": -1.0,
+          "set_duration_us": null,
+          "condition": "Heavy-ion SET, Ne at 0 deg (LET 2.8), NIWG configuration, device irradiated to 150 krad(Si); maximum SET amplitudes less than 1 V, widths roughly doubled",
+          "source_quotes": [
+            {"quote": "In particular, the maximum SETs have amplitudes greater than 2 V in the pristine device but less than 1 V in the irradiated device, and there is a general increase in width by a factor of approximately two.", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Saturated cross-sections (1.5e-4 cm2 pristine, 1.2e-3 cm2 irradiated) read from Fig. 11, plot only, log axis; 2 significant figures; measured points at effective LET 54.8 and 77.5 lie at approximately the same value in each curve, so a plateau is observed. Pristine points read approximately: 1.0e-4 (LET 30), 6e-5 (LET 43), 1.5e-4 (LET 55), 1.0e-4 (LET 78); irradiated: 1.3e-6 (LET ~3), 1.4e-4 (LET 30), 2.0e-4 (LET 43), 1.2e-3 (LET 55), 1.2e-3 (LET 78).",
+        "Cross-sections are application-specific: only SETs more negative than -0.2 V and longer than 5 us were counted, so these are NOT total SET cross-sections.",
+        "Pristine SET threshold recorded as lower_bound 4.0 because 'No SETs met the criteria for the two lowest LETs' (2.8 and 4); the irradiated device shows a point at the lowest LET, hence upper_bound 2.8 for the irradiated case.",
+        "Laser SET records have no LET (laser test); pulse energy 4.3 pJ recorded. Fig. 4 uses a different pulse-energy series (0.24, 0.36, 0.48, 0.60, 0.72 pJ) on resistor R1; no amplitudes are quoted numerically for those and they are not recorded.",
+        "SET amplitude values from Figs. 3, 8 and 9 are read from plots; amplitudes at LET 54.8 saturate at the rail voltages (+/-5 V) in both pristine and irradiated devices.",
+        "Only three of the four amplifiers in the package were tested (VF, IWG, NIWG); the fourth was not connected. Devices were irradiated with bias applied in the same configuration in which they were operated.",
+        "Positive components of the bipolar SETs in IWG have widths on the order of 1 us, versus about 30 us in VF - configuration dependence, not a TID effect."
+      ],
+      "notes": "This paper's central finding is that TID distorts SET shapes: some SETs become wider and others narrower, so the SET error rate can either increase or decrease with dose. A worked example gives an order-of-magnitude SET rate increase after 150 krad(Si). SET-sensitive nodes identified with the pulsed laser: Q9 (intermediate stage), Q20 (differential input stage) and R1 (floating-base transistor acting as a resistor)."
+    },
+    {
+      "part_number": "RM124",
+      "manufacturer": "Texas Instruments",
+      "function": "Radiation-hardened quad operational amplifier (rad-hard version of the LM124)",
+      "technology": "Linear bipolar, radiation hardened",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Total dose of 100 krad(Si) applied with the device in the IWG configuration; no specification limits or pass/fail criteria are stated. The only reported outcome is that pulsed-laser SET shapes on Q9 were essentially unchanged.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "This was confirmed by exposing an RM124 (manufactured by Texas Instruments), the radiation-hardened version of the LM124, to a total dose of 100 krad(Si) in the IWG configuration.", "page": 7}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": -3.4,
+          "set_duration_us": null,
+          "condition": "Pulsed-laser SET focused on transistor Q9, IWG configuration, pristine device (Fig. 12); the irradiated (100 krad(Si)) trace is essentially identical",
+          "source_quotes": [
+            {"quote": "Fig. 12. SETs generated with pulsed laser light focused on transistor Q9 in the radiation-hardened RM124 operational amplifier. The device was in the IWG configuration.", "page": 7},
+            {"quote": "Fig. 12 compares the SETs obtained for transistor Q9 in the IWG configuration using pulsed laser light. It is evident that the changes following irradiation are negligible.", "page": 7}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "SET amplitude -3.4 V read from Fig. 12 (plot only); pristine and irradiated traces overlay to within the plot resolution. 2 significant figures.",
+        "No dose rate is stated for the RM124 irradiation.",
+        "No cross-section or LET threshold data were measured for the RM124; only pulsed-laser SET shape comparison.",
+        "This is a control experiment supporting the paper's mechanism argument, not a qualification test of the RM124."
+      ],
+      "notes": "Cited as evidence that in a radiation-hardened device the SETs are not distorted by TID, so any change in the observed SET rate over a mission reflects the environment rather than the device."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Heavy ions used (Table I): Ne 0 deg (2.8), Ne 45 deg (4), Kr 0 deg (30.1), Kr 45 deg (42.6), Xe 0 deg (54.8), Xe 45 deg (77.5) MeV.cm2/mg effective LET; approximately 400 transients captured per run."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

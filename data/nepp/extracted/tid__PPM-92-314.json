@@ -1,0 +1,93 @@
+{
+  "document": {
+    "reference": "tid/PPM-92-314.pdf",
+    "title": "Radiation Report on FAST/MUE Part No. 5962-87548023A (MD8251), Control No. 6143",
+    "date": "1992-12-29",
+    "document_number": "PPM-92-314",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray source (GSFC)",
+    "modality": "scanned",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "5962-87548023A",
+      "manufacturer": "Intel Corp.",
+      "function": "MD8251 Programmable Communication Interface (USART), 20-pin DIP",
+      "technology": "CMOS",
+      "lot_date_code": "9213",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 40.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated and annealed under bias per Figure 1: VCC = 5.0 +/- 0.5 V, VCC/2 = 2.5 +/- 0.25 V, all pull resistors 1.0 kohm +/-10% 1/4 W. Electrical measurements at 25 C. First failure is SN 154 on VOH1 and VOH2 (spec min +2.4 V, max +5.5 V, VCC = 4.5 V, load -400 uA on OUTS pins) after the 40 krad step; all other irradiated parts still passed at that level. All eight parts passed every electrical test through 20 krad.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.069, 0.569],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All ten parts passed initial (pre-rad) electrical tests. All irradiated parts passed all electrical tests up to and including the 20-krad irradiation level. After the 40-krad irradiation, one part (SN 154) failed VOH1 and VOH2 (see Note 1 at bottom of Table III for more details). All other irradiated parts continued to pass at this irradiation level.", "page": 2},
+            {"quote": "The dose rate was between 0.07 and 2.0 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 60.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Same bias. Lot-wide VOH failure: after the 60 krad step ALL eight irradiated parts failed VOH1 and VOH2 in the same way. Table IV shows the VOH1 mean collapsing from 3.44 V at 40 krad to 1.36 V at 60 krad against the 2.4 V minimum. The failures persisted through the 168 hour 25 C anneal and through the further irradiation to 100 krad cumulative.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.069, 0.569],
+          "annealing": "168 hours at 25 C under bias after the 60 krad step; the VOH1 and VOH2 failures continued and in addition SN 156 failed the VOL2 test",
+          "source_quotes": [
+            {"quote": "After the 60-krad irradiation, all eight irradiated parts failed VOH1 and VOH2 in the same way. After annealing for 168 hours at 25°C, the VOH1 and VOH2 failures continued. In addition, one part (SN 156) failed the VOL2 test (see Note 1 at the bottom of Table III for more details).", "page": 3},
+            {"quote": "VOH1     V   2.4  5.5  3.50 .11  3.51 .09  3.53 .05  3.55 .07  3.44 .07  1.36 1.8  1.37 1.8  1.21 1.7  3.34 .65", "page": 8}
+          ]
+        },
+        {
+          "value_krad": 60.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 100.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Same bias. First functional-test failure: after continued irradiation to 100 krad cumulative, SN 157 failed functional test #5 (synchronous mode, VCC = 5.0 V, 1.0 MHz). All eleven functional tests had passed at every level up to and including 60 krad and through the intervening 25 C anneal. VOH and VOL failures also continued at 100 krad.",
+          "dose_rate_rad_s": 0.569,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Final 168 hours at 100 C under bias to investigate rebound (MIL-STD-883D Method 1019 para 3.10.1). Catastrophic rebound: all eight parts then failed at least eight functional tests, with TRDZH and TDFHZ - specification maxima 200 ns and 250 ns - exceeding 1 ms (the largest value the ATE could measure). Additional VOL failures also appeared. Note that VOH1/VOH2 means recovered to 3.34/3.24 V (back in spec) at the same point.",
+          "source_quotes": [
+            {"quote": "After continued irradiation to 100 krads (cumulative), the VOH and VOL failures continued. SN 157 also failed functional test #5, with VCC = 5.0 V and frequency of 1.0 MHz.", "page": 3},
+            {"quote": "After a final annealing at 100°C to investigate rebound effects, all eight irradiated parts failed at least eight functional tests with TRDZH and TDFHZ, which have a maximum specification limit of 200 and 250 ns, respectively, showing values exceeding 1 ms. There were also additional VOL failures.", "page": 3},
+            {"quote": "After 168 hours of annealing at 100°C, TRDZH and TDFHZ increased to more than 1 ms, the maximum value that the ATE could measure for this parameter.", "page": 8}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Dose rate inconsistency: the narrative says 'between 0.07 and 2.0 krads/hour' but Table II lists the per-step rates as 0.25, 0.25, 0.51, 1.00, 1.00 and 2.05 krad/hour. 0.07 appears to be a unit slip - 0.25 krad/hour equals 0.069 rad/s. The recorded range 0.069-0.569 rad(Si)/s is converted from Table II.",
+        "The report casts doubt on its own VOH failure mechanism. Table III Note 1 states: 'It is not clear from the data what is actually causing the VOH failures... The VOH test results may be affected by shifts in the input threshold values, timing characteristics, loading conditions, and/or increased sensitivity to the test conditions.' The VOH test is performed by running a functional pattern and then measuring VOH on each output pin, and in SN 154's case the output simply did not transition during the VOH measurement although it did during the functional test.",
+        "The Table IV VOH1/VOH2 means at 60 and 100 krad (1.36, 1.21 V) carry standard deviations of 1.7-1.8 V, i.e. the population is bimodal (some parts near 3.5 V, some near 0 V), so the mean is not a meaningful central value.",
+        "Rebound is severe and is the most important result: after the 100 C anneal the parts are dramatically WORSE functionally (TRDZH and TDFHZ blow past 200/250 ns to over 1 ms) even though VOH1/VOH2 recover to in-spec values (3.34/3.24 V). A tolerance figure quoted without the rebound result would badly overstate this part.",
+        "Control number is inconsistent: the memo subject line says Control No. 6143 while Table I says FAST/MUE Control Number 6145.",
+        "The irradiation was interrupted for a 168 hour 25 C anneal after 60 krad and then resumed to 100 krad cumulative, so the 100 krad point is not a continuous exposure.",
+        "Spec limits are the manufacturer's non-irradiated datasheet limits; no post-irradiation limits were provided.",
+        "Scanned typescript. Table IV is legible but the pass/fail cells at 100 krad for FUNC4 and FUNC5 are printed in the 'nPmF' notation (n parts passed, m failed) and are partly illegible in the scan.",
+        "TDFLZ and TDFHZ rows in Table IV show '>1ms' entries after the 100 C anneal with no standard deviation, consistent with ATE saturation."
+      ],
+      "notes": "FAST/MUE project, Charge Number C24022. Ten parts tested: SN 152-159 irradiated, SN 150 and 151 as controls; the controls remained constant and are excluded from the Table IV statistics. Radiation levels 5, 10, 20, 40, 60 and then 100 krad(Si) cumulative, 28 October - 20 November 1992. Test engineer A. Karygiannis. Eleven functional tests were run (eight at 1.0 MHz, three at 3.125 MHz), in asynchronous and synchronous modes and at 16x baud rate. The 64x baud rate mode was not tested. No SEE or displacement damage testing."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

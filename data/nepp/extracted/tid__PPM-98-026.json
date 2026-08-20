@@ -1,0 +1,73 @@
+{
+  "document": {
+    "reference": "tid/PPM-98-026.pdf",
+    "title": "Radiation Report on LM117H (National Semiconductor) (LDC 9727)",
+    "date": "1998-09-24",
+    "document_number": "PPM-98-026",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "LM117H",
+      "manufacturer": "National Semiconductor",
+      "function": "Voltage Regulator",
+      "technology": "Bipolar",
+      "lot_date_code": "9727",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 40.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "V_Line1 (Test #9, spec limit -7.4 to 12.5 mV, VDIF = 3V to 40V); parts irradiated under bias, VCC = 30.0 V, VOUT ~15.0 V",
+          "dose_rate_rad_s": 0.21,
+          "dose_rate_range_rad_s": [0.125, 0.33],
+          "annealing": "72 h @ 25C under bias after 80 krad (partial recovery to 14.0-14.1 mV); 96 h and 240 h @ 25C under bias after 200 krad, all parts back within spec after 96 h",
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 20.0 kRads.", "page": 1},
+            {"quote": "After the 40.0 kRad irradiation, all parts exceeded the specification limit of 12.5mV for V_Line1 with readings in the range of 14.1 to 17.0mV. All parts passed all other tests.", "page": 1},
+            {"quote": "The dose rate was 1.200 kRads/hour (0.33 Rads/s).", "page": 1},
+            {"quote": "Effective Dose Rate = 200,000 RADS/11 DAYS=757.5 RADS/HOUR=0.21 RADS/SEC", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 200.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parameters other than V_Line1 (IQ_3V, IQ_13V, IADJ_3V, IADJ_40V, Delta_IADJ_1, V_Out_1/2/3, V_Load1, V_Load2) passed to the maximum level tested, 200.0 krad",
+          "dose_rate_rad_s": 0.21,
+          "dose_rate_range_rad_s": [0.125, 0.33],
+          "annealing": "96 h and 240 h @ 25C under bias after 200 krad",
+          "source_quotes": [
+            {"quote": "After the 100 to 200kRad irradiations, the parts continued to exceed the specification limit for V_Line1. After annealing the parts for 96 hours at 25°C, the parts showed significant recovery in V_Line1 with all parts measuring within the specification limits. ... No significant degradation was observed in any other parameter.", "page": 1},
+            {"quote": "Radiation sensitive parameters: V_Line1.", "page": 7}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Narrative and Table II say the final anneal was 240 hours; Table IV column header says 168 hours",
+        "Narrative says recovery after '72 hours at 25C' anneal in the executive summary but the detailed text at the 80 krad step also calls it 72 hours -- consistent; Table II lists it as the weekend anneal",
+        "Final 200 krad step used a lower dose rate (0.450 kRads/hour = 0.125 rad/s) than the earlier steps (1.200 kRads/hour = 0.33 rad/s); range field spans both",
+        "Manufacturer guaranteed no radiation tolerance/hardness; limits are pre-irradiation data sheet limits"
+      ],
+      "notes": "Only V_Line1 (line regulation) was radiation sensitive; it exceeded spec from 40 krad onward and recovered within spec after room-temperature annealing."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "document": {
+    "reference": "62492.pdf",
+    "title": "Test Report for NASA VLSI Design Center Test Structure Heavy Ion Experiment at Brookhaven National Laboratories 6/24/92",
+    "date": "1992-06-26",
+    "document_number": "62492",
+    "authors": [
+      "K. A. LaBel"
+    ],
+    "test_facility": "Brookhaven National Laboratory Single Event Upset Test Facility (SEUTF), tandem Van de Graaff",
+    "modality": "scanned",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "NASA VLSI Design Center SEU-tolerant test structure (for High Speed Reed Solomon Encoder)",
+      "manufacturer": "Hewlett Packard (fabrication); designed by NASA Space Engineering Research Center for VLSI System Design, University of Idaho",
+      "function": "Five 8-bit shift register test structures: three SEU-tolerant memory cell designs plus two unhardened registers for comparison",
+      "technology": "Bulk CMOS-on-epi",
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 30.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Threshold LET at which stepwise increases in device operating current (SEL) were first observed. +5 V ±10% supply, nominally inverted 1 MHz clock, test patterns 00H/FFH/AAH, room temperature, normal incidence plus angled runs. Ions: 267 MeV Ni-58 (LET 26.6 at 0°) and 212 MeV Cl-35 (LET 11.4 at 0°); additional LET values obtained by varying angle of incidence.",
+          "source_quotes": [
+            {
+              "quote": "The test results on these devices were interesting. SEL conditions were seen as a step-wise increase in device operating current. This is not atypical for devices on a EPI substrate. SEL was seen at an LET of approximately 30 as the threshold value.",
+              "page": 4
+            },
+            {
+              "quote": "ION | ENERGY IN MeV | LET (at 0 degrees) IN MeV*CM2/MG :  Ni-58  267  26.6 ;  Cl-35  212  11.4.  Flux was nominally 1E5 particles/cm2/sec.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 30.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 30.0,
+          "xs_basis": "per device, derived as 1/fluence from the maximum run fluence of 1e7 particles/cm2",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "NO SEUs were observed on ANY of the five test structures (three SEU-tolerant designs or the two unhardened comparison registers), with any of the 00H/FFH/AAH test patterns, at any LET up to the point where SEL occurred (approximately LET 30). Max run fluence 1e7 particles/cm2, flux nominally 1e5 particles/cm2/s.",
+          "source_quotes": [
+            {
+              "quote": "No SEUs were seen on any of the test structures or with any test pattern until SEL was seen. Therefore, it was impossible to determine any information concerning SEU hardness of the test structures. Note that because the stepwise latchup occurred in such small jumps, it was initially difficult to discern the SEL state.",
+              "page": 4
+            },
+            {
+              "quote": "In future testing, it might be adequate to increase the FLUX/FLUENCE of each test run at lower LET values in order to induce SEUs prior to latchup. Max FLUENCE during this series of tests was 1E7 particles/cm2.",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The limiting SEU cross section 1e-7 cm2 is DERIVED as 1/fluence from the stated maximum run fluence of 1e7 particles/cm2 (v2.7 addendum). The report does not state a cross section itself.",
+        "The SEL threshold 'approximately 30' is given to one significant figure only and is not bracketed by a stated last-pass LET; it lies between the 0-degree LET of Ni-58 (26.6) and the angled values obtainable from it, so it is plausibly an effective-LET reading.",
+        "The report explicitly states it could NOT determine SEU hardness because SEL masked SEU: 'it was impossible to determine any information concerning SEU hardness of the test structures'. The SEU lower_bound record must be read as 'not measurable below the SEL threshold', NOT as evidence of SEU hardness.",
+        "The report notes the stepwise latchup occurred in such small current jumps that the SEL state was initially difficult to discern, so the SEL threshold may be an overestimate (earlier, smaller events could have been missed).",
+        "Index part list disagreement: the index lists two parts, 'RAM' and 'RS Encoder'. The document describes neither as a discrete tested part - it tests a single custom NASA VLSI Design Center test-structure die containing five 8-bit shift registers, procured to qualify memory cell designs for a Reed Solomon Encoder. One merged parts[] entry is emitted.",
+        "No individual per-structure results are reported: the three SEU-tolerant designs and the two unhardened registers are not distinguished in the results section because no SEUs occurred in any of them.",
+        "No TID or displacement damage testing in this document."
+      ],
+      "notes": "Test performed 6/24/92 at the Brookhaven National Laboratory Single Event Upset Test Facility (SEUTF), tandem Van de Graaff accelerator, DUTs in a vacuum chamber. Version 1.0 report dated June 26, 1992. Four samples on the DUT board, three used for testing (one in the beam at a time) and one as the STANDARD comparison sample. Tester: Orion Instruments Omnilab; five outputs from XOR of DUT with standard. Reference for the memory cell designs: Whitaker, Sterling, Canaris, John, Liu, Kathy, University of Idaho, 'SEU Hardened Memory Cells for a CCSDS Reed Solomon Encoder', IEEE Transactions on Nuclear Science, Dec. 1991."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 2
+  }
+}

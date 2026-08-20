@@ -1,0 +1,84 @@
+{
+  "document": {
+    "reference": "tid/PPM-92-069.pdf",
+    "title": "Radiation Report on AD524, SMEX Common Buy Part No. 5962-8853901EA, Control No. 1665",
+    "date": "1992-02-18",
+    "document_number": "PPM-92-069",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC",
+    "modality": "scanned",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "AD524",
+      "manufacturer": "Analog Devices",
+      "function": "Precision Instrumentation Amplifier with Tri-State Outputs",
+      "technology": "Monolithic silicon",
+      "lot_date_code": "9004",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "failed_at",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated under bias, +/-15 V supplies, gain = 1, RL = 2.2 kohm; parameter IOS (input offset current, spec limit 35 nA); one of eight parts marginally exceeded at 10 krad",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.083, 1.472],
+          "annealing": "+25 C under bias for 168 h (measurements at 24 h and 168 h); some recovery observed but all parts still exceeded limits for at least one parameter",
+          "source_quotes": [
+            {"quote": "All irradiated parts passed all electrical measurements through 10 krads of exposure with the exception of one part which marginally exceeded the specification limit of 35 nA for the IOS parameter.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 25.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated under bias, +/-15 V, gain = 1; parameters +Ibias and -Ibias (spec limits +/-50 nA); all parts exceeded at 25 krad with readings as high as 300 nA",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.083, 1.472],
+          "annealing": "+25 C under bias for 168 h; some recovery, but all parts still exceeded limits for at least one parameter",
+          "source_quotes": [
+            {"quote": "Upon further irradiation to 25 krads, all of the parts exceeded the specified limits of 50 nA for +Ibias and -Ibias with readings as high as 300 nA.", "page": 2},
+            {"quote": "Upon further irradiation to 100 krads, these parameters continued to degrade with the most significant degradation for +Ibias and -Ibias. These two parameters had readings up to 800 nA.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 25.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated under bias, +/-15 V, gain = 1; parameters IOS, VosOut (limit -3 mV) and VosIn (limit 100 uV); five parts exceeded at 25 krad with readings up to 270 nA (IOS), -12 mV (VosOut) and -230 uV (VosIn)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.083, 1.472],
+          "annealing": "+25 C under bias for 168 h; partial recovery only",
+          "source_quotes": [
+            {"quote": "In addition, five parts exceeded the limits for IOS, VosOut and VosIn. These parameters had readings up to 270 nA for IOS, -12 mV for VosOut (limit = -3 mV), and -230 uV for VosIn (limit = 100 uV).", "page": 2},
+            {"quote": "Some recovery was observed after annealing the parts for 168 hours; however, all of the parts still exceeded the limits for at least one of the previously mentioned parameters.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Dose rate contradiction: the narrative says 'The dose rate was between 0.3 and 5.3 krads/hour, depending on the total dose level (see Table II)', but Table II lists 500, 730, 1250, 1250 and 250 rads/hour, i.e. 0.25 to 1.25 krads/hour. The narrative range is recorded (converted to 0.083-1.472 rad/s); the Table II range would be 0.069-0.347 rad/s.",
+        "Scanned document; Table IV numeric values are heavily degraded by the scan and were not read off. Only the narrative summary values are recorded.",
+        "S/N 503 was marginally below spec for -PSRR at gains 1X and 10X before irradiation; those parameters were disregarded for that unit throughout testing."
+      ],
+      "notes": "10 samples: 8 irradiated (SN 502-509), 2 controls (SN 500, 501). 16-pin DIP. Dose steps 10, 25, 50, 75, 100 krad. Full part number 5962-8853901EA (SMEX Common Buy). All irradiation and annealing under bias."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers in source_quotes are PDF page indices; the scanned memo body is on PDF page 2 (printed page 1)."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

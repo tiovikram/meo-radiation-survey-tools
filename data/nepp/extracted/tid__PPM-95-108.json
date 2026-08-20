@@ -1,0 +1,109 @@
+{
+  "document": {
+    "reference": "tid/PPM-95-108.pdf",
+    "title": "Radiation Report on CASSINI/CIRS Part No. AD565, Control No. 11425",
+    "date": "1994-12-07",
+    "document_number": "PPM-95-108",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co-60 gamma ray source",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "AD565",
+      "manufacturer": "Analog Devices",
+      "function": "12-bit DAC",
+      "technology": "Bipolar",
+      "lot_date_code": "9132A",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated and annealed under bias per Figure 1 (VCC = +15 +/- 0.5 V, VEE = -15 +/- 0.5 V, RL = 10 kOhm, TA = 25 C); parameter LE (linearity error, all codes), spec limits -0.50 to +0.50 lsb; at 10 krad S/N 62 and 67 read 2.85 and 0.54 lsb",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0222, 0.408],
+          "annealing": "168 h at 25 C after 100 krad - no recovery observed; then 168 h at 100 C - no rebound effects observed",
+          "source_quotes": [
+            {
+              "quote": "At the 5 krad irradiation level, S/N 62, again exceeded the maximum specification limit of ± 0.50 lsb for LE, with a reading of 1.16 lsb. All other irradiated parts read within the specification limits for all electrical measurements.",
+              "page": 1
+            },
+            {
+              "quote": "At the 10 krad level, S/N 62 and 67 exceeded the maximum specification limit for LE, with readings of 2.85 and 0.54 lsb, respectively. Throughout all the following irradiation steps, various parts exceeded the maximum specification limit of ± 0.50 lsb for LE, with the exception of S/N 65 and 66, which passed all electrical tests throughout all irradiation and annealing steps. Values for LE for the other parts ranged from 0.54 to 2.85 lsb.",
+              "page": 1
+            },
+            {
+              "quote": "LE      -0.50 lsb        0.50 lsb        All codes",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Irradiated and annealed under bias per Figure 1 (VCC = +15 V, VEE = -15 V, RL = 10 kOhm, TA = 25 C); S/N 65 and 66 only, all parameters of Table III",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0222, 0.408],
+          "annealing": "168 h at 25 C after 100 krad, then 168 h at 100 C",
+          "source_quotes": [
+            {
+              "quote": "Throughout all the following irradiation steps, various parts exceeded the maximum specification limit of ± 0.50 lsb for LE, with the exception of S/N 65 and 66, which passed all electrical tests throughout all irradiation and annealing steps.",
+              "page": 1
+            },
+            {
+              "quote": "The total dose radiation levels were 5, 10, 15, 20, 30, 50, 75 and 100 krads*.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Irradiated and annealed under bias per Figure 1 (VCC = +15 V, VEE = -15 V, RL = 10 kOhm, TA = 25 C); all parameters EXCEPT LE (Icc, Iee, Vref, Ref_R, IFS, +Pss, -Pss, Iih B1-B12, Iil B1-B12, MCE) - LE was the only radiation-sensitive parameter identified",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0222, 0.408],
+          "annealing": "168 h at 25 C after 100 krad, then 168 h at 100 C",
+          "source_quotes": [
+            {
+              "quote": "Radiation-sensitive parameter: LE.",
+              "page": 6
+            },
+            {
+              "quote": "At the 5 krad irradiation level, S/N 62, again exceeded the maximum specification limit of ± 0.50 lsb for LE, with a reading of 1.16 lsb. All other irradiated parts read within the specification limits for all electrical measurements.",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "S/N 62 exceeded the LE specification limit (1.11 lsb vs +/-0.50 lsb) on the INITIAL, pre-irradiation electrical measurement; its subsequent LE excursions are therefore not purely radiation-induced. The first radiation-induced LE failure is S/N 67 at 10 krad.",
+        "dose_rate_range_rad_s converted from the stated 0.08 to 1.47 krads/hour (80/3600 = 0.0222 rad/s to 1470/3600 = 0.408 rad/s)",
+        "tid[1] (S/N 65 and 66 pass to 100 krad) is a part-subset scope that overlaps tid[0] and tid[2]; do not count as an independent finding",
+        "tid[2] rests on the Table IV note 'Radiation-sensitive parameter: LE' plus tabulated means that stay within spec through 100 krad and both anneals; no explicit narrative pass statement for the non-LE parameters at the higher dose steps",
+        "Document number is PPM-95-108 but the memo is dated December 7, 1994 and the irradiation ran 10/25/94 to 11/21/94"
+      ],
+      "notes": "Quantity tested was 10; eight parts (S/N 63-70) were irradiated and two (S/N 61, 62) are listed in Table I as control samples, yet the narrative discusses S/N 62 as an irradiated part - see flags. sample_size records the eight irradiated parts. Package 24-pin DIP. CASSINI/CIRS part number M38510/12103BJA. Manufacturer guaranteed no radiation tolerance/hardness. High-temperature (100 C) anneal was performed per MIL-STD-883D Method 1019 Para 3.10.1 to accelerate time-dependent rebound; no rebound was seen."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Table I lists S/N 61 and 62 as control samples and S/N 63-70 as radiation samples, but the narrative repeatedly reports S/N 62 as an irradiated part exceeding the LE limit at initial, 5 and 10 krad. Recorded as printed; contradiction flagged on the part."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

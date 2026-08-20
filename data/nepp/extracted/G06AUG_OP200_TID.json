@@ -1,0 +1,70 @@
+{
+  "document": {
+    "reference": "G06AUG_OP200_TID.pdf",
+    "title": "Test Report: Total Ionizing Dose Response of OP200",
+    "date": "2006-10-07",
+    "document_number": "G06AUG_OP200_TID",
+    "authors": ["Jim Forney", "Stephen Buchner"],
+    "test_facility": "Co60 gamma cell, NASA-GSFC",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "OP200",
+      "manufacturer": "Analog Devices",
+      "function": "Dual Low Offset, Low Power Operational Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "0237A",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 21.0,
+          "bound": "between",
+          "failed_at_krad": 40.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Positive input bias current Iin(+), spec 5 nA; voltage follower, V+ = 15 V, V- = -15 V, inputs grounded, outputs floating",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The supply currents, input offset voltage, and input offset current remained within specifications up to 50 krad(Si). The input bias current went out of specification between 21 and 40 krad(Si).", "page": 5},
+            {"quote": "Positive Input Bias Current (A) (Specified to be 5 nA) ... 21      2.79E-09 2.47E-09 1.91E-09 2.35E-09 2.38E-09         3.61E-10\n          40      1.02E-08 9.83E-09 9.23E-09 9.86E-09 9.78E-09         4.07E-10", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Positive supply current I(+) (spec 1.55 mA), input offset current IOB (spec 2.5 nA) and input offset voltage Voff (spec 75 uV); voltage follower, V+ = 15 V, V- = -15 V",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The supply currents, input offset voltage, and input offset current remained within specifications up to 50 krad(Si).", "page": 5},
+            {"quote": "Target dose rate (rad (Si)/sec)    20 mrads/s", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Table 1 lists dose levels as 0, 3.6, 6, 11, 16, 21, 40, 50 krad(Si) while the result tables II-V use 3.5 for the second step",
+        "Table V (input offset voltage) average column is inconsistent with the listed per-DUT values (e.g. at 3.5 krad the four readings -5.0e-5, -9.0e-5, -4.0e-5, -4.6e-5 are averaged as +5.65e-5); the sign/arithmetic appears wrong but no pass/fail conclusion depends on it",
+        "Bipolar part tested at ~20 mrad(Si)/s specifically to screen for ELDRS; no high-dose-rate comparison arm is reported"
+      ],
+      "notes": "5 parts characterised; SNs 1-4 irradiated, SN 5 used as control."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

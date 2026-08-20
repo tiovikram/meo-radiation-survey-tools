@@ -1,0 +1,76 @@
+{
+  "document": {
+    "reference": "B080100c.pdf",
+    "title": "Single Event Transient and Destructive Single Event Effects Testing of the AFL12015DX/CH Advanced Analog Lambda, Inc. DC/DC Converters (Draft Synopsis V1.0)",
+    "date": "2000-08-24",
+    "document_number": null,
+    "authors": ["Jim Howard", "Robert Reed", "Barry Willits", "Jim Forney", "Hak Kim"],
+    "test_facility": "Brookhaven National Laboratory Single Event Effects Test Facility (heavy ion)",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "AFL12015DX/CH",
+      "manufacturer": "Advanced Analog Lambda, Inc.",
+      "function": "DC/DC Converter",
+      "technology": null,
+      "lot_date_code": "0005",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEB",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 37.0,
+          "saturated_xs_cm2": 1e-05,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "116/117/113 V input at ~55.6-58.5 W load, region #2 (power MOSFETs), 20-25 C, Br ion LET 37",
+          "source_quotes": [
+            {"quote": "the device did experience a destructive event when region #2 was exposed under the second set of conditions. That event resulted in the output dropping to zero volts and a loss of functionality that was not recovered after a power cycle.", "page": 2},
+            {"quote": "This destructive condition occurred for the only LET ion used (LET = 37). ... The only thing that can be said about the LET threshold is that it is less than 37.", "page": 2},
+            {"quote": "The calculated cross section for this one event is less than 1 x 10-5 cm2, as the event occurred almost immediately after the beam was turned on.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 37.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "126 V input at ~7.8 W load (high voltage, low loading), all four die regions, Br ion LET 37",
+          "source_quotes": [
+            {"quote": "For the first of the conditions (high voltage and low loading), no single event transients were observed at the output voltage port and no destructive events were observed for any of the four regions.", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "sample size of one; document states no statistical significance can be placed on the cross section",
+        "cross section is a limiting value (<1e-5 cm2) from a single event, not a saturated cross section",
+        "heritage remark about a different part (AFL12005SX/CH destructive event at LET 12) not recorded as data for this part"
+      ],
+      "notes": "Device de-lidded and active area divided into four regions; destructive event only in region #2 under the high-load condition. Classified Category 3 by the authors."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Only one ion (Br, LET 37) was used, so no LET-dependent characterisation exists; both SEE records are bounds, not measurements."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

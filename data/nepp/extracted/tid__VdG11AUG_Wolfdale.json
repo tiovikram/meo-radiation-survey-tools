@@ -1,0 +1,54 @@
+{
+  "document": {
+    "reference": "tid/VdG11AUG_Wolfdale.pdf",
+    "title": "Radiation Hardness Total Ionizing Dose Testing of Intel Wolfdale Processor",
+    "date": null,
+    "document_number": "VdG11AUG_Wolfdale",
+    "authors": [],
+    "test_facility": "Co-60 gamma source, Pb/Al spectrum-moderating shielding box",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "Wolfdale Processor",
+      "manufacturer": "Intel",
+      "function": "Core 2 Duo microprocessor, LGA775 package",
+      "technology": "45 nm CMOS with Hi-K gate dielectric",
+      "lot_date_code": null,
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 1030.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "DUTs 7, 8, 9 powered/biased in an Intel burn-in board during irradiation, forced-air cooled; functionality verified by booting Windows XP and running an application; full parametric characterisation performed by Intel post-test",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [1.06, 1.26],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "At every test all DUTs were operational with no detected differences. Burn-In Board supply current never varied throughout the test.", "page": 6},
+            {"quote": "12/01  533 K ( @ 4.55 Krad(Si)/hr)  533 K  780 K  1030 K  0", "page": 5},
+            {"quote": "Dose rates for the irradiations varied between 63.6 and 75.6 rad/min in order to set insertion and extraction times within normal business hours..", "page": 3},
+            {"quote": "the result of no observed change of any parameter on any DUT, with the tolerance of the test equipment used, was concluded.", "page": 6}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Table 1 (irradiation schedule) and Table 2 (parametric results) disagree on accumulated dose: Table 1 gives 533/780/1030 krad(Si) for DUT groups 1-3/4-6/7-9, Table 2 gives 500/750/1000 krad(Si); Table 1 values recorded",
+        "conclusion states 'up to 1.036 Krads(Si) levels', which contradicts both tables (apparent typo for 1.036 Mrad(Si))"
+      ],
+      "notes": "Nine parts irradiated in three dose groups (533, 780, 1030 krad(Si)), one control (DUT 10). No degradation of any kind was detected at any level, so 1030 krad(Si) is a pass-through level and not a measured tolerance. Verification was functional-only during the campaign (boot to a running application); full parametric characterisation was done afterwards by Intel and reported as within tester tolerance for Vmax, Vmin, performance and power on every DUT. Dose rate converted from 63.6-75.6 rad/min to 1.06-1.26 rad(Si)/s."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

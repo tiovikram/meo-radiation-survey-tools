@@ -1,0 +1,83 @@
+{
+  "document": {
+    "reference": "tid/PPM-94-038.pdf",
+    "title": "Radiation Report on CASSINI/CIRS Part No. LM139 (Quad Voltage Comparator), Control No. 11422",
+    "date": "1994-11-08",
+    "document_number": "PPM-94-038",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray source (GSFC / Unisys Corporation Government Systems Group, Lanham MD)",
+    "modality": "scanned",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "LM139",
+      "manufacturer": "National",
+      "function": "Quad Voltage Comparator",
+      "technology": "Bipolar",
+      "lot_date_code": "9108, 9228",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All electrical parameters of Table III (Icc at 5 V and 30 V, VOS_5V, VOS_30V, PSRR, P_IIB/N_IIB/IIOS at 5 V and 30 V, AOL, I_SINK, V_SAT, I_LEAK) at TA = 25 C; parts irradiated under bias, Vcc = 15 VDC per the Table V bias circuit (15 kohm pull-ups)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.022, 0.408],
+          "annealing": "168 hours at 25 C (all parts still passed all electrical tests), then 168 hours at 100 C (no rebound effects observed)",
+          "source_quotes": [
+            {"quote": "The total dose testing was performed using a cobalt-60 gamma ray source.  During the radiation testing, ten parts were irradiated under bias (see Table V for bias configuration), ten parts were irradiated unbiased and three parts were used as control samples.  The total dose radiation levels were 5, 10, 15, 20, 30, 50, 75 and 100 krads*.  The dose rates were between 0.08 and 1.47 krads/hour (see Table II for radiation schedule).", "page": 1},
+            {"quote": "All parts passed initial electrical measurements.  All irradiated parts passed all electrical tests throughout all irradiation steps up to and including the 100 krad level.", "page": 1},
+            {"quote": "After annealing for 168 hours at 25°C, all irradiated parts continued to pass all electrical tests.", "page": 1},
+            {"quote": "After annealing for 168 hours at 100°C, no rebound effects were observed.", "page": 1},
+            {"quote": "Vcc = 15 VDC", "page": 7},
+            {"quote": "Radiation-sensitive parameters were:  none.", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All electrical parameters of Table III at TA = 25 C; parts irradiated UNBIASED (all pins grounded / no bias applied)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.022, 0.408],
+          "annealing": "168 hours at 25 C, then 168 hours at 100 C; no rebound effects observed",
+          "source_quotes": [
+            {"quote": "During the radiation testing, ten parts were irradiated under bias (see Table V for bias configuration), ten parts were irradiated unbiased and three parts were used as control samples.", "page": 1},
+            {"quote": "All parts passed initial electrical measurements.  All irradiated parts passed all electrical tests throughout all irradiation steps up to and including the 100 krad level.", "page": 1},
+            {"quote": "After annealing for 168 hours at 100°C, no rebound effects were observed.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "sample-count contradiction: the page-1 narrative says ten parts irradiated under bias, ten unbiased and three controls (23 parts), while Table I gives Quantity Tested: 10 with control samples S/N 80, 81 and radiation samples S/N 82-89 (8 parts), and Table IV note 1 says the statistics were computed over 'the eight parts irradiated in this testing'. sample_size recorded as 8 following Table I / Table IV",
+        "because of that contradiction the separate biased and unbiased tid[] entries rest on the narrative alone; Table I gives no bias split for S/N 82-89, so the two entries may describe the same eight parts rather than two independent groups - do not count them as two independent findings",
+        "dose-rate discrepancy: the narrative states 0.08 to 1.47 krads/hour, but the lowest per-step rate listed in Table II is 0.25 krads/hour (steps are 0.29, 0.29, 0.77, 0.25, 0.53, 1.11, 1.47, 0.38 krads/hour). Range recorded as the stated 0.08-1.47 krads/hour = 0.022-0.408 rad(Si)/s",
+        "Table II event 10 is labelled '168-HOUR ANNEALING @25C' but its measurement line reads 'POST-336 HOUR ANNEAL ELECTRICAL MEASUREMENTS'; the narrative says 168 hours at 25 C, which is the value recorded",
+        "page 8 of the PDF is an unrelated FY1997 EOSDIS budget/manpower chart, not part of this radiation report",
+        "spec limits in Table III are manufacturer non-irradiated data sheet limits; no post-irradiation limits were provided",
+        "Table IV note 2: values for all parameters except Icc_5V and Icc_30V are given only for comparator section 1; other sections available on request",
+        "Table IV scan quality is poor; no numeric value was transcribed from it because the pass/fail conclusion is stated in the narrative"
+      ],
+      "notes": "Clean pass: no parameter failed at any level to 100 krad(Si), and Table IV explicitly records 'Radiation-sensitive parameters were: none.' No rebound after 168 h at 100 C. The document reports no failure level at all, so the part's tolerance is only bounded below at 100 krad(Si)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "parts_claimed_by_index = 1 (LM139); extracted count is 1, agrees",
+      "two tid[] entries are emitted for the two stated bias conditions (biased at Vcc=15 VDC, and unbiased); both are the same 'at_least 100 krad' outcome and the document's sample accounting is internally inconsistent about whether two groups existed"
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

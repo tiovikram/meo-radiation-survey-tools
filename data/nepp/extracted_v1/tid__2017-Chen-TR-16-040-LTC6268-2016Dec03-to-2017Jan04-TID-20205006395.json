@@ -1,0 +1,65 @@
+{
+  "document": {
+    "reference": "tid/2017-Chen-TR-16-040-LTC6268-2016Dec03-to-2017Jan04-TID-20205006395.pdf",
+    "title": "Total Ionizing Dose Test Report for the LTC6268-10 Operational Amplifier",
+    "date": "2017-02-09",
+    "document_number": "TR-16-040",
+    "authors": [
+      "Dakai Chen",
+      "James Forney",
+      "Anthony Phan",
+      "Steven Feng"
+    ],
+    "test_facility": "Room air Co-60 gamma ray facility (MIL-STD-883-H TM 1019); Pb/Al filter box, air ionization probe dosimetry",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "LTC6268-10",
+      "manufacturer": "Linear Technology",
+      "function": "Operational amplifier (4 GHz FET-input)",
+      "technology": "BiCMOS",
+      "lot_date_code": "1433",
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "condition": "BIASED (inverter configuration, gain 40 dB, V+ = 2.5 V, V- = -2.5 V); 6 samples per the text. All measured parameters (input bias current, input offset voltage, supply current, CMRR, PSRR) showed minimal change to the highest tested dose.",
+          "dose_rate_rad_s": 0.01,
+          "annealing": "No annealing was required for the low dose rate irradiation test.",
+          "source_quote": "All measured electrical parameters showed minimal change up to the highest tested TID of 20 krad(Si).",
+          "page": 6
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "condition": "UNBIASED (all pins grounded); 2 samples. Same result: minimal change to the highest tested dose.",
+          "dose_rate_rad_s": 0.01,
+          "annealing": "No annealing was required for the low dose rate irradiation test.",
+          "source_quote": "All measured electrical parameters showed minimal change up to the highest tested TID of 20 krad(Si).",
+          "page": 6
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "notes": "sample_size 10 is 'Quantity Tested' from Table I (2 controls + 8 radiation samples, serial numbers 3-10). Dose rate 0.01 rad(Si)/s appears in every figure caption; the appendix header gives '0.6 (rad/min)', which is the same value. Quoted setup: Six samples were irradiated under bias and two samples were irradiated with all pins grounded. ... The parts were biased as an inverter with a gain of 40 dB. ... The TID steps were: 1.5, 3, 9, 15, and 20 krad(Si)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Sample-count inconsistency: p.3 says 'Six samples were irradiated under bias and two samples were irradiated with all pins grounded' (8 total), and Table I lists radiation serial numbers 3-10 (8 samples). But the Appendix (p.9) labels Dut_1 through Dut_8 'Biased during irradiation' and only Dut_9/Dut_10 'UNBiased', which implies 8 biased + 2 unbiased = 10. The p.3 text (6 biased / 2 unbiased) was used for the tid[] conditions.",
+      "Dose-step inconsistency: p.3 lists TID steps 1.5, 3, 9, 15, 20 krad(Si); the appendix column headers read 0, 1.5, 3, 9, 15, 21. The prose value of 20 krad(Si) was used as the highest tested dose.",
+      "No part failed, so only a lower bound at the maximum tested dose is available for both conditions.",
+      "PSRR readings exceeded specification even before irradiation because of test-board measurement noise; the authors state TID had negligible effect on PSRR. No degradation numbers extracted.",
+      "The appendix raw-data table (p.9) contains per-DUT per-dose-step measurements for 5 parameters. The schema has no place for raw per-sample time series, so none of it is captured.",
+      "Appendix 'Input Offset' rows are labelled with unit 'uA' but the values (13-724) and the specification (+/-0.7 mV) indicate microvolts. Not extracted."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,427 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/docs/tasks/070-Test-Reports/NEPP-TR-2019-Wilcox-TR-18-035-RH-OBC-1-2019June01-MGH-20205006200.pdf",
+    "title": "Vorago RH-OBC-1 Single Event Effect Characterization Test Report",
+    "date": "2020-08-06",
+    "document_number": "NEPP-TR-2019-Wilcox-TR-18-035 (REAG-ID 18-035)",
+    "authors": ["Ted Wilcox", "Christina Seidleck"],
+    "test_facility": "Massachusetts General Hospital Francis Burr Proton Therapy Center, 200 MeV protons, scattered",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "RH-OBC-1",
+      "manufacturer": "Vorago Technologies",
+      "function": "CubeSat Kit Bus compatible single board computer",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 12.2,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Total dose accumulated as a by-product of the 200 MeV proton board-level irradiations (at least 3e11 p/cm2); no noticeable degradation",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "The entire board was subject to at least 3x1011 protons/cm2 from the board-level irradiations alone, which also contributed approximately 12.2 krad(Si) of total dose without noticeable degradation.",
+              "page": 11
+            },
+            {
+              "quote": "Limited total ionizing dose data was also obtained as a byproduct of this proton test.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": 3.3e-12,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "No destructive effects (no SEL, no hard failure) anywhere on the board under 200 MeV protons to a total board-level fluence of at least 3E+11 p/cm2, 16 cm collimator, main board power 4.5-5.5 V",
+          "source_quotes": [
+            {
+              "quote": "The RH-OBC-1 board did not suffer any destructive effects under 200 MeV proton exposure. The entire board was subject to at least 3x1011 protons/cm2 from the board-level irradiations alone",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Board-level (16 cm collimator) irradiation: Boot FRAM SEFI in run 12 (5.0 V board / 3.3-1.5 V regulators, 1.01E+10 p/cm2) and run 15 (5.5 V / 3.6-1.65 V, 3.39E+10 p/cm2). Watchdog could not power-cycle the Boot FRAM; full board power cycle required",
+          "source_quotes": [
+            {
+              "quote": "Boot FRAM errors indicated SEFI; Reset signal was sent to MCU which correctly rebooted; however, MCU was then unable to load its boot code from the locked-up Boot FRAM. Watchdog detected this condition and continuously tried to restart system without success, as it could not power cycle the Boot FRAM. Board required full power cycle to restore functionality.",
+              "page": 10
+            },
+            {
+              "quote": "15 5.5 3.6/1.65 200 9.82E+07 3.39E+10 not available not available Boot FRAM SEFI Higher voltage conditions, same result as run #12",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Board-level irradiation: User FRAM SEFI in run 14 (5.0 V / 3.3-1.5 V, 4.98E+10 p/cm2) and run 16 (4.5 V / 3.15-1.425 V, 6.03E+10 p/cm2); rest of system remained functional, power cycle needed to restore the User FRAM",
+          "source_quotes": [
+            {
+              "quote": "User FRAM errors indicated SEFI. The rest of the system remained functional, and MCU could be rebooted successfully (from the Boot FRAM). A power cycle was necessary to restore functionality to the User FRAM.",
+              "page": 10
+            },
+            {
+              "quote": "16 4.5 3.15/ 1.425 200 1.16E+08 6.03E+10 2609 611 User FRAM SEFI Lower voltage conditions, same result as run #14.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 4.0e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Board-level irradiation run 10 (5.0 V board, 3.3/1.5 V regulators, 2.50E+09 p/cm2): one unexplained MCU reset with no valid reset source reported at boot. Believed to be the only MCU fault during the test",
+          "source_quotes": [
+            {
+              "quote": "Mysterious device reset generated within MCU; device did not report a valid reset source upon boot as it would from a multi-bit error, external reset, power on reset, etc.",
+              "page": 10
+            },
+            {
+              "quote": "One unknown reset was created inside the MCU core, and is believed to be the only MCU fault during this test. It appears to be an internal fault and did not cause a Power-On Reset (POR) to be commanded by the ISL706 watchdog/supervisor IC.",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Board-level destructive limiting proton cross-section 3.3E-12 cm2 derived as 1/3E+11 from the stated total board fluence (v2.7).",
+        "MCU-reset cross-section 4.0E-10 cm2 derived as 1 event / 2.50E+09 p/cm2 (run 10) and applies to the single board, not to a piece part.",
+        "Board-level ROM/RAM single-bit-error counts are tabulated (runs 9, 11, 13, 14, 16) but are attributed to the VA10820 MCU and are recorded on that part's entry instead.",
+        "No dose rate is stated for the incidental TID; the beam flux was ~1E+08 p/cm2/s during board-level runs."
+      ],
+      "notes": "One board tested, modified with current-shunt resistors and voltage monitoring at each component. Rad-hard Cobham ADC, regulators and ISL706 supervisor/watchdog all performed without error. Vorago now provides a mitigation strategy including powering down the Boot FRAM when not in use."
+    },
+    {
+      "part_number": "VA10820",
+      "manufacturer": "Vorago Technologies",
+      "function": "ARM Cortex-M0 microcontroller (core of the RH-OBC-1)",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.1e-7,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "ROM single-bit errors, corrected by the internal EDAC. Focused 2.8 cm collimated 200 MeV protons on the MCU, run 1: voltage regulators at 3.3/1.5 V, 1136 ROM SBE at 1.00E+10 p/cm2",
+          "source_quotes": [
+            {
+              "quote": "1 3.3/1.5 200 5.10E+07 1.00E+10 1136 286 None",
+              "page": 8
+            },
+            {
+              "quote": "Single-bit errors were detected in the MCU core as expected, but were automatically handled by the device's EDAC system. No multi-bit errors were detected.",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 2.9e-8,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "RAM single-bit errors, corrected by the internal EDAC. Focused 200 MeV protons on the MCU, run 1: voltage regulators at 3.3/1.5 V, 286 RAM SBE at 1.00E+10 p/cm2",
+          "source_quotes": [
+            {
+              "quote": "1 3.3/1.5 200 5.10E+07 1.00E+10 1136 286 None",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": 1.0e-11,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Multi-bit errors (MBE), which would have forced an automatic reset: none detected in any run. Limiting value derived from the 1.00E+11 p/cm2 of run 19 (3.3/1.5 V)",
+          "source_quotes": [
+            {
+              "quote": "No multi-bit errors were detected.",
+              "page": 11
+            },
+            {
+              "quote": "19 3.3/1.5 200 7.77E+07 1.00E+11 3285 847 None",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Cross-sections are DERIVED as SBE count / fluence; the document tabulates counts and fluences only.",
+        "Internal inconsistency: run 1 gives 1136 ROM SBE at 1.00E+10 p/cm2 (1.1E-07 cm2) but run 19 gives 3285 ROM SBE at 1.00E+11 p/cm2 (3.3E-08 cm2), a factor 3.5 disagreement at the same regulator setting. Runs 2 and 3 (1025 and 1265 SBE at 1.00E+10) agree with run 1. Either the run-19 fluence or its SBE count is likely mis-stated. Confidence set to low for this reason.",
+        "Regulator-voltage dependence is weak: ROM SBE 1136 / 1025 / 1265 at 3.3-1.5 V, 3.6-1.65 V and 3.15-1.425 V respectively (runs 1-3, all at 1.00E+10 p/cm2)."
+      ],
+      "notes": "Piece-part results here come from the 2.8 cm collimated beam focused on the MCU while the rest of the board was shadowed. The document notes the VA10820 had previously been heavy-ion characterised by Vorago at LBNL; those results are not reproduced here."
+    },
+    {
+      "part_number": "HI-3110",
+      "manufacturer": "Holt Integrated Circuits",
+      "function": "CAN bus transceiver (commercial)",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": 1.0e-10,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Focused 2.8 cm collimated 200 MeV protons on the CAN transceiver, run 4, voltage regulators at 3.6/1.65 V, 1.00E+10 p/cm2; no errors observed (loopback byte miscompares counted)",
+          "source_quotes": [
+            {
+              "quote": "4 3.6/1.65 200 6.61E+07 1.00E+10 No errors observed.",
+              "page": 8
+            },
+            {
+              "quote": "The commercial CAN transceiver functioned without error.",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Limiting cross-section 1.0E-10 cm2 derived as 1/1.00E+10 p/cm2 for the zero-event run (v2.7)."
+      ],
+      "notes": "The board's power-gating circuit can cycle power to the CAN transceiver rails to recover from an on-orbit latchup; no latchup was observed in this test."
+    },
+    {
+      "part_number": "FM25V20A",
+      "manufacturer": "Cypress",
+      "function": "User FRAM nonvolatile memory",
+      "technology": "FRAM",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 6.1e-11,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Focused 2.8 cm collimated 200 MeV protons on the User FRAM. Two SEFIs (continuous 0xFF data, power cycle required) in runs 5 (3.6/1.65 V, 1.84E+09 p/cm2) and 7 (3.3/1.5 V, 1.11E+10 p/cm2); run 6 (3.6/1.65 V, 2.00E+10 p/cm2) saw no errors",
+          "source_quotes": [
+            {
+              "quote": "5 3.6/1.65 200 5.59E+07 1.84E+09 SEFI with continuous 0xFF data from FRAM; power cycle required\n6 3.6/1.65 200 5.62E+07 2.00E+10 No errors observed.\n7 3.3/1.5 200 5.97E+07 1.11E+10 SEFI with continuous 0xFF data from FRAM; power cycle required",
+              "page": 8
+            },
+            {
+              "quote": "However, the two Cypress FRAM memories were both susceptible to functional interrupts (SEFI), and the board as tested lacked any means to gate power to these devices to automatically recover.",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Cross-section DERIVED as 2 SEFI / 3.295E+10 p/cm2 (the summed fluence of runs 5, 6 and 7). The document states no cross-section.",
+        "Run-to-run inconsistency: a SEFI occurred after only 1.84E+09 p/cm2 (run 5) while run 6 at the same regulator setting saw none in 2.00E+10 p/cm2, an order of magnitude more; with only two events the statistics are very poor."
+      ],
+      "notes": "SEFI recovery required a power cycle; the User FRAM SEFI left the rest of the system functional."
+    },
+    {
+      "part_number": "CYPT15B102",
+      "manufacturer": "Cypress",
+      "function": "Boot FRAM nonvolatile memory",
+      "technology": "FRAM",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 5.1e-11,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Focused 2.8 cm collimated 200 MeV protons on the Boot FRAM, run 18, voltage regulators at 3.3/1.5 V; run aborted when SEFI detected at 1.95E+10 p/cm2, all readbacks 0xFF, power cycle required",
+          "source_quotes": [
+            {
+              "quote": "18 3.3/1.5 200 6.87E+07 1.95E+10 Run aborted when SEFI detected; all readbacks 0xFF; power cycle required",
+              "page": 9
+            },
+            {
+              "quote": "Most critically, without means to cycle power to the Boot FRAM, any subsequent condition causing a commanded or uncommanded MCU reset could leave the MCU unable to reload its own boot code until an external board-level power cycle is commanded.",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Cross-section DERIVED as 1 SEFI / 1.95E+10 p/cm2 (run 18); the document states no cross-section. Single-event statistics."
+      ],
+      "notes": "The same failure mode was reproduced at board level (runs 12 and 15). Vorago's mitigation strategy now includes powering down the Boot FRAM when not in use."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 1 part (RH-OBC-1). The document reports the board plus four individually collimated components (VA10820 MCU, HI-3110 CAN transceiver, FM25V20A User FRAM, CYPT15B102 Boot FRAM); five parts[] entries are emitted. Board-level and piece-part results for the FRAMs describe the same failure mode and should not be double counted."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

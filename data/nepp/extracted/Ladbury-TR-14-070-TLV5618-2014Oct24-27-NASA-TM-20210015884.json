@@ -1,0 +1,92 @@
+{
+  "document": {
+    "reference": "Ladbury-TR-14-070-TLV5618-2014Oct24-27-NASA-TM-20210015884.pdf",
+    "title": "SEE Test Report for Texas Instruments TLV5618 2.7-V to 5.5-V Low-Power Dual 12-Bit Digital-to-Analog Converter with Power Down",
+    "date": "2014-11-04",
+    "document_number": "NASA/TM-20210015884 (TR-14-070)",
+    "authors": ["Raymond Ladbury", "Ted Wilcox"],
+    "test_facility": "Texas A&M University Radiation Effects Facility, 15 MeV/amu tune (heavy ion)",
+    "modality": "text",
+    "pages": 14
+  },
+  "parts": [
+    {
+      "part_number": "TLV5618",
+      "manufacturer": "Texas Instruments",
+      "function": "Dual 12-bit digital-to-analog converter with power down, 2.7-5.5 V",
+      "technology": "Bulk CMOS, 8-pin SOIC (de-encapsulated for test)",
+      "lot_date_code": "0801A",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.8,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Ne at normal incidence (lowest LET tested, 1.8 MeVcm2/mg); ambient and 75 C, 3.3 and 5.5 Vdc, 20 kHz operation",
+          "source_quotes": [
+            {"quote": "SETs were seen down to the lowest test linear energy transfer (LET): Ne at normal incidence with an LET of 1.8 MeVcm2/mg.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 5.7,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Ar at normal incidence (5.7 MeVcm2/mg) was the lowest LET at which SEUs appeared; no SEUs reported at the 1.8 MeVcm2/mg Ne point, so the onset lies between 1.8 and 5.7. Ambient and 75 C, 3.3 and 5.5 Vdc",
+          "source_quotes": [
+            {"quote": "SEUs were seen starting at an LET of 5.7 MeVcm2/mg (Ar at normal incidence). An SEU required the digital code to be rewritten to recover normal functionality.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 11.4,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Ar at 60 degrees to the normal gives effective LET 11.4 MeVcm2/mg; worst-case temperature 75 C, supply up to 5.5 Vdc, current limit 110% of maximum application rating, fluence 1E7 cm-2 per condition or until latchup",
+          "source_quotes": [
+            {"quote": "No SEL was seen for LET values below 11.4 MeVcm2/mg (Ar at 60 to the normal).", "page": 9},
+            {"quote": "All tests will be run to a fluence of 1×107 cm-2 or until a latchup event is observed", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The SEL sentence 'No SEL was seen for LET values below 11.4 MeVcm2/mg' does not state whether SEL was observed at 11.4 itself; recorded as a lower bound (onset at or above 11.4). Figure 4 (SEL cross-section vs LET, page 11) plots data but no numeric saturated cross-section or Weibull parameters are tabulated.",
+        "Prior heritage (Malou, RADECS 2007 / referred to in text as 'Malou in 2012') is cited as observing SEL at lower LET than this test, with a fit onset of about 2.5 MeVcm2/g and a very slowly saturating cross-section. That is a quoted third-party result, not measured here.",
+        "Cross-sections for SET, SEU and SEL appear only as figures (Figures 3 and 4, pages 10-11); no numeric saturated cross-sections or fit parameters are given in the text, so none are extracted.",
+        "Results are reported in aggregate over the planned temperature (25 C / 75 C) and supply-voltage (3.3 / 5.5 Vdc) conditions; the report does not break results out per condition, so no condition-specific records could be made.",
+        "Page numbers cited are PDF page numbers; printed page numbers are 3 lower (results are printed page 6)."
+      ],
+      "notes": "6 parts provided for de-encapsulation, only 2 survived and were irradiated. Ions available: Ne (2.5), Ar (7.7), Kr (25.4), Ag (38.5), Xe (47.3), Au (80.2) MeVcm2/mg at surface; angles used to reach effective LETs. Predicted on-orbit rates for OSIRIS-REx OLA: SET less than once per device, SEU less than once in 40 years per device, SEL less than once in 100 years per device; the report warns these could rise by 1000x or more during solar particle events since proton-induced effects are plausible given the low onset LETs."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

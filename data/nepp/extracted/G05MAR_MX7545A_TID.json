@@ -1,0 +1,121 @@
+{
+  "document": {
+    "reference": "G05MAR_MX7545A_TID.pdf",
+    "title": "Radiation Report on MX7545A (DC: 0503A)",
+    "date": "2005-03-23",
+    "document_number": "G05MAR_MX7545A_TID",
+    "authors": ["C. Palor", "A. Pham"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "MX7545A",
+      "manufacturer": "Maxim",
+      "function": "12-Bit buffered multiplying DAC",
+      "technology": "TTL/CMOS",
+      "lot_date_code": "0503A",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "at_least",
+          "failed_at_krad": 15.0,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parameters (INL, DNL, offset error) vs manufacturer datasheet limits; irradiated under bias, Vdd = +5 V, Vout = 0 V, Ta = 25 C",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.78,
+          "dose_rate_range_rad_s": [0.08, 1.59],
+          "annealing": "25C under bias, 168 h",
+          "source_quotes": [
+            {
+              "quote": "All devices met manufacturer's datasheet specifications up to 10 krads (Si).",
+              "page": 1
+            },
+            {
+              "quote": "Average Dose Rate = 0.78 rads (Si)/sec",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "value_krad": 15.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Offset error (OE) vs ±3 LSB datasheet limit; all devices exceeded by an average of 0.419 LSB (table mean 3.419 LSB); INL and DNL still in spec at this dose",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.78,
+          "dose_rate_range_rad_s": [0.08, 1.59],
+          "annealing": "25C under bias, 168 h; offset error did NOT recover (mean 5.680 LSB after anneal)",
+          "source_quotes": [
+            {
+              "quote": "At 15 krads (Si) all devices exceed the manufacturer's datasheet limit of ±3 LSB for offset error by an average of 0.42LSB. at this dose INL & DNL met the datasheet's specification.",
+              "page": 1
+            },
+            {
+              "quote": "3     OE         Vdd = +5V, Vout = 0V, Ta = 25C   LSB      --        ±3        -0.023 2.28E-02    -0.130 4.02E-02     0.007 4.63E-02     1.416 1.58E-01 3.419 1.21E-01        5.661 2.51E-01     5.680 3.45E-01",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Offset error (OE) vs ±3 LSB datasheet limit; all devices exceeded by an average of 2.661 LSB (table mean 5.661 LSB)",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.78,
+          "dose_rate_range_rad_s": [0.08, 1.59],
+          "annealing": "25C under bias, 168 h; offset error did not recover, all devices exceeded the datasheet maximum by an average of 2.68 LSB",
+          "source_quotes": [
+            {
+              "quote": "Also at the 20 krads (Si) dose step offset error of all devices continued to exceed the specified maximum of ±3 LSB by an average of 2.661 LSB After a 168-hour biased anneal DNL recovered and met the datasheet specifications; however, the offset error did not recover, and all devices exceeded the specified maximum by an average of 2.68LSB.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "DNL vs ±1 LSB datasheet limit; DUT1 and DUT5 each exceeded by 0.01 LSB (population mean -0.878 LSB still met spec)",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.78,
+          "dose_rate_range_rad_s": [0.08, 1.59],
+          "annealing": "25C under bias, 168 h; DUT1 and DUT5 recovered to DNL -0.89 and -0.65",
+          "source_quotes": [
+            {
+              "quote": "At 20 krads (Si) DUT1 & DUT5 both exceed the manufacturer's maximum specification limit of 1 LSB by 0.01LSB & 0.01LSB (the mean met the datasheet specification with a value of -0.87).",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Per-step dose rates 0.08-1.59 rads(Si)/sec; stated average 0.78 rads(Si)/sec. Both populated per v2.7.",
+        "Sample-count contradiction: narrative says five samples irradiated (1, 2, 3, 4, 5) and one control (C), but Table I lists radiation samples as '1, 2, 3, 5' and Quantity Tested 6.",
+        "Table III/IV is labelled 'Table III. Electrical Characteristics' but contains the post-irradiation summary the text calls Table IV.",
+        "The narrative sentence about the control sample is truncated in the source ('but due to an oversight of the test engineer.'); control-sample data are not reported.",
+        "External package markings: 20 pin dip; MAXIM 5962-877024RA; 2D0306. Full part number 5962-877024RA.",
+        "Manufacturer guaranteed no radiation tolerance/hardness."
+      ],
+      "notes": "DNL was already near the ±1 LSB limit pre-irradiation (initial mean -0.884 LSB), so the 20 krad DNL failure is a marginal drift from a near-limit initial value."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

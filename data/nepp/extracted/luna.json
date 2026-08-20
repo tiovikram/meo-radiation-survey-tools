@@ -1,0 +1,85 @@
+{
+  "document": {
+    "reference": "luna.pdf",
+    "title": "Preliminary Test Synapsis for IBM Luna-ES Page Mode SEU Experiment",
+    "date": "1995-08-18",
+    "document_number": null,
+    "authors": [],
+    "test_facility": "Brookhaven National Laboratory twin Tandem Van de Graaff accelerators (testing by JHU/APL for NASA GSFC)",
+    "modality": "text",
+    "pages": 2
+  },
+  "parts": [
+    {
+      "part_number": "Luna ES",
+      "manufacturer": "IBM",
+      "function": "16 Mbit DRAM (4Mx4), 5V, DD3 version",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 37.4,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-6,
+          "xs_at_let_mev_cm2_mg": 37.4,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Block SEFI (entire 1024-address row stuck at FFH). Page-mode Mode 2 (write a page, wait N ms, read, no RAS/CBR refresh). Br-79 at 276 MeV, normal incidence.",
+          "source_quotes": [
+            {"quote": "cross section for block SEFI is approximately 1E6 cm2,", "page": 1},
+            {"quote": "Testing was performed with a Br-79 ion, energy of 276 MeV with a LET at\nnormal incidence of 37.4 MeV*cm2/mg. Maximum fluence for test runs were\n1E7 particles/cm2.", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 37.4,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Modes 1 and 3 (periodic single RAS or CBR refresh performed, from the 64 ms device spec out to 1 refresh per 8 s). Br-79, LET 37.4, fluence up to 1e7 p/cm2. No block SEFIs observed.",
+          "source_quotes": [
+            {"quote": "- as long as periodic single RAS or CBR refreshes were performed\n    (as per device spec of every 64 msec, up until a maximum tested\n    of 1 refresh per 8 seconds), no block SEFIs were observed (Modes\n  1 and 3),", "page": 1},
+            {"quote": "Maximum fluence for test runs were\n1E7 particles/cm2.", "page": 1}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Cross-section printed as '1E6 cm2' which is physically impossible for a device; recorded as 1e-6 cm2 assuming a lost minus sign. Confidence low; auditor must verify against the original.",
+        "SEFI cross section is not tied to a stated fluence in the text, so it could not be re-derived.",
+        "No SEL/SEU/latch-up data reported; only block SEFI behaviour was investigated.",
+        "Report is explicitly labelled 'Preliminary Test Synapsis'."
+      ],
+      "notes": "Block SEFI = an entire row (1024 addresses) stuck at FFH, cleared by 1 RAS or CBR refresh in 14 of 15 occurrences (2 RAS needed once). Several block SEFIs first appeared as fewer than 1024 stuck addresses (e.g. 722) before growing to 1024. Writes alone do not refresh the device."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Document is a short informal test synopsis; no tabulated run data, fluence per run, or error counts are given beyond the summary bullets."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

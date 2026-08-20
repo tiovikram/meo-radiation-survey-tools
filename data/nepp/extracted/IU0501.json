@@ -1,0 +1,1008 @@
+{
+  "document": {
+    "reference": "IU0501.pdf",
+    "title": "Proton Single Event Effects Testing of the Intel Pentium III (P3) Microprocessor (Synopsis V4.0)",
+    "date": "2001-09-18",
+    "document_number": "IU0501",
+    "authors": [
+      "Jim Howard",
+      "Ken LaBel",
+      "Marty Carts",
+      "Ron Stattel",
+      "Charlie Rogers",
+      "Tim Irwin"
+    ],
+    "test_facility": "Indiana University Cyclotron Facility (IUCF), 189.9 MeV protons incident on DUT structure, flux 4.2e7 to 5.2e8 p/cm2/s",
+    "modality": "text",
+    "pages": 32
+  },
+  "parts": [
+    {
+      "part_number": "Pentium III (SL4ME 933 MHz PGA370; SL4MF 1000 MHz PGA370 x2; SL4KK 933 MHz SC242; SL47M 850 MHz SC242)",
+      "manufacturer": "Intel",
+      "function": "Microprocessor",
+      "technology": null,
+      "lot_date_code": "Package markings: L045A581-0194, Q112A279-0442, Q111A242-0067, 11040081-0098 (imc '00), 10280400-0308 (imc '99)",
+      "sample_size": 5,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Five processors (850 MHz SC242, 933 MHz SC242, 933 MHz PGA370, two 1000 MHz PGA370) at ten clock speeds, 381 test conditions; per-run proton fluences 7.3e8 to 5.0e10 p/cm2; latchup would appear as a sharp increase in I_Vcc_core. No latchup observed.",
+          "source_quotes": [
+            {
+              "quote": "In all of the testing, no evidence of latchup was observed (presence of latchup would be indicated by a sharp increase in I_Vcc_core). There were two of the 381 cases that required a hard boot (power cycle) to resume normal operations.",
+              "page": 29
+            },
+            {
+              "quote": "exposed to proton fluences (per run) that varied from 7.3 x 108 to 5.0 x 1010 protons/cm2. The parts were tested in 381 conditions (processor speed, various cache on/off, ECC on/off, and software executing).",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Cross-section presented only as Figure 14 (SEFI cross-section vs processor speed, cache on and cache off); no numeric values are stated in the text. Cache operation raises the SEFI rate by a factor of 2 to 3; no significant speed dependence.",
+          "source_quotes": [
+            {
+              "quote": "It is quite obvious from this figure that the cache represents the most sensitive region of the device and its operation causes the SEFI rate to increase by approximately a factor of 2 to 3 in magnitude.",
+              "page": 29
+            },
+            {
+              "quote": "Also, no significant speed dependence is observed.",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Exception cross-section (events that would lead to a SEFI if unhandled); presented only as Figure 15 vs processor speed and cache state. No numeric values are stated in the text; similar in magnitude to the SEFI cross-section, no speed dependence.",
+          "source_quotes": [
+            {
+              "quote": "Next to be considered is the exception cross section (i.e., those events that if not handled would lead to a SEFI). Figure 15 shows the data for the exceptions as a function of the DUT operating speed and cache state.",
+              "page": 29
+            },
+            {
+              "quote": "The cross section is similar to the SEFI cross section and again no speed dependence is observed.",
+              "page": 30
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 0.0,
+          "xs_basis": "per bit",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C (cache test), DUT speed 1000 MHz, cache Off: zero single-tag, multiple-tag and cache-bit errors recorded",
+          "source_quotes": [
+            {
+              "quote": "1000 Off 0 0 0",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2.8e-14,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C, DUT speed 1000 MHz, cache state 'L1 Data': single-bit cache TAG errors",
+          "source_quotes": [
+            {
+              "quote": "1000 L1 Data 2.8e-14 0 3.88e-14",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 0.0,
+          "xs_basis": "per bit",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C, DUT speed 1000 MHz, cache state 'L1 Data': multiple-bit cache TAG errors - none observed",
+          "source_quotes": [
+            {
+              "quote": "1000 L1 Data 2.8e-14 0 3.88e-14",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 3.88e-14,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C, DUT speed 1000 MHz, cache state 'L1 Data': cache BIT errors",
+          "source_quotes": [
+            {
+              "quote": "1000 L1 Data 2.8e-14 0 3.88e-14",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 4.5e-14,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C, DUT speed 1000 MHz, cache state 'L1 & L2': single-bit cache TAG errors",
+          "source_quotes": [
+            {
+              "quote": "1000 L1 & L2 4.5e-14 9.36e-17 2.64e-15",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 9.36e-17,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C, DUT speed 1000 MHz, cache state 'L1 & L2': multiple-bit cache TAG errors",
+          "source_quotes": [
+            {
+              "quote": "1000 L1 & L2 4.5e-14 9.36e-17 2.64e-15",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2.64e-15,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C, DUT speed 1000 MHz, cache state 'L1 & L2': cache BIT errors",
+          "source_quotes": [
+            {
+              "quote": "1000 L1 & L2 4.5e-14 9.36e-17 2.64e-15",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 0.0,
+          "xs_basis": "per bit",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C (cache test), DUT speed 933 MHz, cache Off: zero single-tag, multiple-tag and cache-bit errors recorded",
+          "source_quotes": [
+            {
+              "quote": "933 Off 0 0 0",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2.33e-14,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C, DUT speed 933 MHz, cache state 'L1 Data': single-bit cache TAG errors",
+          "source_quotes": [
+            {
+              "quote": "933 L1 Data 2.33e-14 0 4.07e-14",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 0.0,
+          "xs_basis": "per bit",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C, DUT speed 933 MHz, cache state 'L1 Data': multiple-bit cache TAG errors - none observed",
+          "source_quotes": [
+            {
+              "quote": "933 L1 Data 2.33e-14 0 4.07e-14",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 4.07e-14,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C, DUT speed 933 MHz, cache state 'L1 Data': cache BIT errors",
+          "source_quotes": [
+            {
+              "quote": "933 L1 Data 2.33e-14 0 4.07e-14",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 3.39e-14,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C, DUT speed 933 MHz, cache state 'L1 & L2': single-bit cache TAG errors",
+          "source_quotes": [
+            {
+              "quote": "933 L1 & L2 3.39e-14 2.11e-16 2.43e-15",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2.11e-16,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C, DUT speed 933 MHz, cache state 'L1 & L2': multiple-bit cache TAG errors",
+          "source_quotes": [
+            {
+              "quote": "933 L1 & L2 3.39e-14 2.11e-16 2.43e-15",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2.43e-15,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C, DUT speed 933 MHz, cache state 'L1 & L2': cache BIT errors",
+          "source_quotes": [
+            {
+              "quote": "933 L1 & L2 3.39e-14 2.11e-16 2.43e-15",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 0.0,
+          "xs_basis": "per bit",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C (cache test), DUT speed 850 MHz, cache Off: zero single-tag, multiple-tag and cache-bit errors recorded",
+          "source_quotes": [
+            {
+              "quote": "850 Off 0 0 0",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.9e-14,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C, DUT speed 850 MHz, cache state 'L1 Data': single-bit cache TAG errors",
+          "source_quotes": [
+            {
+              "quote": "850 L1 Data 1.9e-14 0 2.89e-14",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 0.0,
+          "xs_basis": "per bit",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C, DUT speed 850 MHz, cache state 'L1 Data': multiple-bit cache TAG errors - none observed",
+          "source_quotes": [
+            {
+              "quote": "850 L1 Data 1.9e-14 0 2.89e-14",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2.89e-14,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C, DUT speed 850 MHz, cache state 'L1 Data': cache BIT errors",
+          "source_quotes": [
+            {
+              "quote": "850 L1 Data 1.9e-14 0 2.89e-14",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 3.83e-14,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C, DUT speed 850 MHz, cache state 'L1 & L2': single-bit cache TAG errors",
+          "source_quotes": [
+            {
+              "quote": "850 L1 & L2 3.83e-14 3.54e-16 1.57e-15",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 3.54e-16,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C, DUT speed 850 MHz, cache state 'L1 & L2': multiple-bit cache TAG errors",
+          "source_quotes": [
+            {
+              "quote": "850 L1 & L2 3.83e-14 3.54e-16 1.57e-15",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.57e-15,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C, DUT speed 850 MHz, cache state 'L1 & L2': cache BIT errors",
+          "source_quotes": [
+            {
+              "quote": "850 L1 & L2 3.83e-14 3.54e-16 1.57e-15",
+              "page": 31
+            },
+            {
+              "quote": "TABLE V Per Bit Cache Cross Sections from Test C — DUT Spd / Cache State / Single Tag Errors / Multiple Tag Errors / Cache Bit Errors",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 4.19e-12,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test A - general-purpose CPU registers (EBX, ECX, EDX, EBP, EDI held at 0xAAAAAAAA); 1 upsets in a fluence of 2.39e+11 p/cm2. All tests except E were run with cache Off, because the SEFI rate would otherwise have been too high to collect data.",
+          "source_quotes": [
+            {
+              "quote": "P3 A 1 2.39e+11 4.19e-12",
+              "page": 31
+            },
+            {
+              "quote": "TABLE VI Total Cross Sections for Other Tests — DUT / Test / Number of Upsets / Fluence (p/cm2) / Cross Section (cm2)",
+              "page": 31
+            },
+            {
+              "quote": "This data for all tests but test E (since test E tests the Instruction Cache, its operation is required) was taken with the Cache Off or the SEFI would have been too high to collect any significant data.",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 3.91e-12,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test B - Floating Point Unit with maximum data transfer; 0 upsets in a fluence of 2.56e+11 p/cm2. All tests except E were run with cache Off, because the SEFI rate would otherwise have been too high to collect data.",
+          "source_quotes": [
+            {
+              "quote": "P3 B 0 2.56e+11 3.91e-12",
+              "page": 31
+            },
+            {
+              "quote": "TABLE VI Total Cross Sections for Other Tests — DUT / Test / Number of Upsets / Fluence (p/cm2) / Cross Section (cm2)",
+              "page": 31
+            },
+            {
+              "quote": "This data for all tests but test E (since test E tests the Instruction Cache, its operation is required) was taken with the Cache Off or the SEFI would have been too high to collect any significant data.",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 2.52e-12,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test D - task switching; 1 upsets in a fluence of 3.96e+11 p/cm2. All tests except E were run with cache Off, because the SEFI rate would otherwise have been too high to collect data.",
+          "source_quotes": [
+            {
+              "quote": "P3 D 1 3.96e+11 2.52e-12",
+              "page": 31
+            },
+            {
+              "quote": "TABLE VI Total Cross Sections for Other Tests — DUT / Test / Number of Upsets / Fluence (p/cm2) / Cross Section (cm2)",
+              "page": 31
+            },
+            {
+              "quote": "This data for all tests but test E (since test E tests the Instruction Cache, its operation is required) was taken with the Cache Off or the SEFI would have been too high to collect any significant data.",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 1.75e-09,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test E - instruction cache (run with cache on, since the test requires it); 562 upsets in a fluence of 3.22e+11 p/cm2. All tests except E were run with cache Off, because the SEFI rate would otherwise have been too high to collect data.",
+          "source_quotes": [
+            {
+              "quote": "P3 E 562 3.22e+11 1.75e-09",
+              "page": 31
+            },
+            {
+              "quote": "TABLE VI Total Cross Sections for Other Tests — DUT / Test / Number of Upsets / Fluence (p/cm2) / Cross Section (cm2)",
+              "page": 31
+            },
+            {
+              "quote": "This data for all tests but test E (since test E tests the Instruction Cache, its operation is required) was taken with the Cache Off or the SEFI would have been too high to collect any significant data.",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 1.53e-11,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test F - floating point / data comparison; 6 upsets in a fluence of 3.92e+11 p/cm2. All tests except E were run with cache Off, because the SEFI rate would otherwise have been too high to collect data.",
+          "source_quotes": [
+            {
+              "quote": "P3 F 6 3.92e+11 1.53e-11",
+              "page": 31
+            },
+            {
+              "quote": "TABLE VI Total Cross Sections for Other Tests — DUT / Test / Number of Upsets / Fluence (p/cm2) / Cross Section (cm2)",
+              "page": 31
+            },
+            {
+              "quote": "This data for all tests but test E (since test E tests the Instruction Cache, its operation is required) was taken with the Cache Off or the SEFI would have been too high to collect any significant data.",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 1.53e-11,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test G - floating point / data comparison; 4 upsets in a fluence of 2.62e+11 p/cm2. All tests except E were run with cache Off, because the SEFI rate would otherwise have been too high to collect data.",
+          "source_quotes": [
+            {
+              "quote": "P3 G 4 2.62e+11 1.53e-11",
+              "page": 31
+            },
+            {
+              "quote": "TABLE VI Total Cross Sections for Other Tests — DUT / Test / Number of Upsets / Fluence (p/cm2) / Cross Section (cm2)",
+              "page": 31
+            },
+            {
+              "quote": "This data for all tests but test E (since test E tests the Instruction Cache, its operation is required) was taken with the Cache Off or the SEFI would have been too high to collect any significant data.",
+              "page": 31
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SEFI and exception (Figures 14 and 15) cross-sections are presented only graphically; no numeric values appear in the text, so no numbers are recorded for those two records.",
+        "Table VI cross-sections are consistent with count/fluence arithmetic for every row; Test B is a zero-event run and its value (3.91e-12) is an upper limit ('< 3.91 x 10-12' in the table).",
+        "Table V cross-sections are per bit; Table VI cross-sections are per device. The schema has only one cross-section field per record, so the basis is recorded in xs_basis.",
+        "Proton cross-sections are recorded in limiting_proton_xs_cm2 for Table VI (the only proton cross-section field) and in saturated_xs_cm2 for the per-bit Table V values; xs_bound distinguishes measured from limiting.",
+        "Zero-valued rows in Table V are recorded with saturated_xs_cm2 = 0.0 and xs_bound 'limiting' - the table prints a literal 0, not an upper limit, and no run fluence is given for those rows.",
+        "The five devices span two packages (SC242 and PGA370) and three speed grades; Tables V and VI aggregate results under 'P3' or by speed only, so per-device results cannot be separated.",
+        "Two of the 381 test conditions required a hard boot (power cycle) to resume operation; the report does not classify these as latchup.",
+        "The report calls this the 'third proton test' in one sentence and 'this second proton testing' in the next.",
+        "Authors note the L1 and L2 caches appear not to be the same technology (multiple-bit tag upsets appear only in the L1 & L2 case; L1 cache bits are 10-20x more sensitive than L2), but state this cannot be confirmed without Intel hardware information."
+      ],
+      "notes": "Ten test routines (A-J) were available; results are reported for A-G. Test C provides per-bit cache and cache-tag cross-sections. No TID characterisation was performed."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 1 part ('Pentium III'); five physical devices across three speed grades and two packages are merged into a single parts[] entry, as the document reports results aggregated across them.",
+      "Table quotes are whitespace-normalised reconstructions of multi-column rows from pdftotext -layout output; superscripts are flattened."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

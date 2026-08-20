@@ -1,0 +1,109 @@
+{
+  "document": {
+    "reference": "12-053_NRL20130219_VRG8660_laser.pdf",
+    "title": "Pulsed-laser Test Report of the VRG8660 Linear Regulator",
+    "date": "2013-02-19",
+    "document_number": "12-053",
+    "authors": [
+      "Michael Campola",
+      "Dakai Chen",
+      "Ted Wilcox",
+      "Anthony Phan",
+      "Sana Rezgui"
+    ],
+    "test_facility": "Naval Research Laboratory (NRL) pulsed YLF laser, 590 nm",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "VRG8660",
+      "manufacturer": "Aeroflex Plainview",
+      "function": "Positive adjustable regulator (low dropout, RH117 die)",
+      "technology": "Bipolar",
+      "lot_date_code": "0686,0687",
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "condition": "HIGH dose rate. Vendor/heritage qualification level quoted in the Device Description; NOT a result of this test.",
+          "dose_rate_rad_s": null,
+          "annealing": null,
+          "source_quote": "The part is total dose qualified at high dose rate to 100 krad(Si), and qualified at low dose rate (0.01 rad(Si)/s) to 50 krad(Si).",
+          "page": 1
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "condition": "LOW dose rate (0.01 rad(Si)/s). Vendor/heritage qualification level quoted in the Device Description; NOT a result of this test.",
+          "dose_rate_rad_s": 0.01,
+          "annealing": null,
+          "source_quote": "The part is total dose qualified at high dose rate to 100 krad(Si), and qualified at low dose rate (0.01 rad(Si)/s) to 50 krad(Si).",
+          "page": 1
+        }
+      ],
+      "see": [
+        {
+          "effect": "SET",
+          "let_threshold_mev_cm2_mg": 5.3,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Pulsed-laser SET onset. Preceding sentences: 'Figure 10 shows a SET at region L2 with laser energy of 17.6 pJ. We could not observe any SET at the next highest optical density setting for laser energy of 1.76 pJ.' Laser energy threshold bracketed between 1.10 and 11.0 pJ, which the authors convert to equivalent heavy-ion LETs of 5.3 (lower) and 53 (upper) MeV*cm2/mg. 5.3 recorded as the lower edge of the bracket; the upper edge is 53. Location L2; 590 nm YLF laser, 2 um 1/e penetration depth, 1.7 um beam diameter. Vin = 5 V, Vout = 1.5 V, Iout = 0.1-0.5 A, room temperature, DC.",
+          "source_quote": "Therefore, the energy threshold is between 1.10 and 11.0 pJ, which approximately corresponds to equivalent heavy ion LETs of 5.3 and 53 MeV.cm2/mg.",
+          "page": 4
+        },
+        {
+          "effect": "SET",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Worst-case SET at location L3/L7: amplitude -2.5 V, pulse width < 3 us, at Vin = 5 V, Iout = 0.1 A, laser energy 110 pJ. No cross-section is measurable from pulsed-laser testing.",
+          "source_quote": "Figure 7 shows the worst case SETs from these regions, with an amplitude of -2.5 V and pulse width of < 3 us. These occur with Vin of 5 V, Iout of 0.1 A, and laser energy of 110 pJ.",
+          "page": 4
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "notes": "LET values are laser-energy-to-LET CONVERSIONS from empirical correlation, not measured heavy-ion LETs; the authors state they 'are meant to provide a general indication of the nodal sensitivity'. Confidence is low for this reason and because of the arithmetic inconsistency noted in extraction.warnings. The TID entries are quoted qualification heritage, not measurements made in this test."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "ARITHMETIC INCONSISTENCY in the threshold sentence (p.4): the observed/not-observed laser energies are given as 17.6 pJ and 1.76 pJ, but the conclusion drawn is 'the energy threshold is between 1.10 and 11.0 pJ'. The sister report 12-041 (VRG8662) contains the identical sentence with the self-consistent bracket '1.76 and 17.6 pJ'. The stated LET pair (5.3 and 53) matches VRG8662 exactly, so 1.10/11.0 is very likely a typo for 1.76/17.6. Numbers are recorded verbatim as printed.",
+      "AMPLITUDE INCONSISTENCY: the Results section (p.4) gives the worst-case SET amplitude as -2.5 V, the Conclusion (p.6) as -1.2 V. The Results value was recorded.",
+      "Figure 1 is captioned 'Pin configuration for the VRG8662' in a VRG8660 report -- copy/paste from the sister document.",
+      "Introduction says the part is 'manufactured by Linear Technologies, and packaged by Aeroflex Plainview' while Table I gives Manufacturer = Aeroflex Plainview. Table I used.",
+      "The TID numbers are the part's pre-existing qualification levels quoted from the device description, NOT results of this test. The schema has no field to mark a tolerance as inherited heritage rather than measured, so it is flagged in `condition`.",
+      "Pulsed-laser SET data has no cross-section, no LET threshold in the heavy-ion sense, and the primary measurands are transient amplitude (V) and pulse width (s). The schema's see[] cannot hold amplitude or pulse width; they are recorded in `condition` text only."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

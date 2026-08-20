@@ -1,0 +1,1013 @@
+{
+  "document": {
+    "reference": "b010694.pdf",
+    "title": "Test Report for Heavy Ion Tests at BNL, 1/6-7/94",
+    "date": "1994-01-07",
+    "document_number": "b010694",
+    "authors": [
+      "K. A. LaBel",
+      "C. M. Crabtree"
+    ],
+    "test_facility": "Brookhaven National Laboratory Single Event Upset Test Facility (SEUTF), dual Tandem Van de Graaff, nominal 25 C in vacuum, 6-7 January 1994; ions F-19 139.3 MeV LET 3.44, Cl-35 212 MeV LET 11.3, Ni-58 262.8 MeV LET 26.9, Au-197 340.4 MeV LET 82 MeV*cm2/mg at 0 deg; effective LET to 120 by tilting; Omnilab and VXI PC-based testers; fluence target 1e7 particles/cm2",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "A1280A",
+      "manufacturer": "Actel",
+      "function": "Field programmable gate array (anti-fuse FPGA), tested with triple modular redundancy (TMR) hardening",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 5.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per module",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. MODE 0 (input buffer and serial shift register), ALL-0s / ALL-1s pattern. LET threshold for zero upsets approximately 5 MeV*cm2/mg. Clock speed was varied on some runs with no observed dependency. Output uses a TMR voting scheme.",
+          "source_quotes": [
+            {
+              "quote": "Figures 1 and 2 show the SEU cross section per module versus the test LET value for all DUTs in mode\n0. In this mode the LET threshold for zero upsets for all 0s/all 1s patterns was ~5 while the threshold for\nzero upsets for the checked pattern was ^LT; 5.",
+              "page": 3
+            },
+            {
+              "quote": "SEU LETth is\ndefined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2. SEL LETth is\ndefined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 5.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per module",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. MODE 0, CHECKERBOARD pattern. Threshold for zero upsets BELOW 5 MeV*cm2/mg, i.e. more sensitive than the all-0s/all-1s pattern, attributed to the serial shift register being more upset-prone during a state change.",
+          "source_quotes": [
+            {
+              "quote": "In this mode the LET threshold for zero upsets for all 0s/all 1s patterns was ~5 while the threshold for\nzero upsets for the checked pattern was ^LT; 5. This is explained by the fact that the serial shift register\nbeing monitored in mode 0 is more SEU prone with a checked pattern, i.e., during a state change.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 10.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per module",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. MODE 1 (output buffer and clock line): no SEUs at LET below 10 MeV*cm2/mg regardless of data pattern, as expected since I/O buffers and the clock line show no pattern dependency.",
+          "source_quotes": [
+            {
+              "quote": "For mode 1 no SEUs were seen at LET < 10 regardless of the pattern. This is to be expected since mode 1\ncounts the SEUs on the output buffer and clock line both of which are expected to display no pattern\ndependency.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "The report itself calls these results 'very preliminary' with further testing scheduled for February 1994. Part confidence set low on that basis.",
+        "NOT LISTED IN THE INDEX for this document. The index claims 8 parts and omits the A1280A, which this report tests and discusses at length (section IV.1, Figures 1 and 2). Emitted anyway.",
+        "The narrative for the checkerboard threshold is corrupted in the PDF text layer: 'the threshold for zero upsets for the checked pattern was ^LT; 5' - '^LT;' is a mangled '<'. Read as 'less than 5'.",
+        "No cross-section values are quoted in the text for this part; Figures 1 and 2 (SEU cross section per module vs LET, one figure per DUT) are embedded images with no extractable text, so no sigma values could be recovered.",
+        "Cross sections for this part are PER MODULE, not per device or per bit.",
+        "The section header and figure captions spell the part 'A128A' in three places and 'A1280A' elsewhere.",
+        "This part was tested 'in conjunction with Code 300', not for FUSE like the others.",
+        "No SEL result is reported for the A1280A - it is absent from the latchup discussion entirely. No SEL record is emitted rather than a misleading null.",
+        "No TID data of any kind in this document."
+      ],
+      "notes": "Two DUTs. Mode 0 exercised the input buffer and serial shift register; mode 1 the output buffer and clock line. The summary says the TMR scheme 'looked positive to reduce SEU events' and that the device may have use but has potentially high error rates and, like any device with SEU LETth < 10, needs proton testing."
+    },
+    {
+      "part_number": "LM139A",
+      "manufacturer": "National Semiconductor (NSC)",
+      "function": "Quad voltage comparator",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 50.0,
+          "let_threshold_upper_mev_cm2_mg": 55.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. LET threshold for zero upsets bracketed between 50 and 55 MeV*cm2/mg. (For a comparator these 'upsets' are output transients; the report classes them as SEU.)",
+          "source_quotes": [
+            {
+              "quote": "Figures 3 and 4 show the SEU cross section per device versus the test LET value for all DUTs. The LET\nthreshold for zero upsets is between 50 - 55.",
+              "page": 4
+            },
+            {
+              "quote": "SEU LETth is\ndefined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2. SEL LETth is\ndefined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 82.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. POSSIBLE, UNCONFIRMED latchup or other permanent damage: ALL samples showed a PERMANENT CURRENT DECREASE at LET 82 MeV*cm2/mg and above, persisting even after power cycling. The report explicitly states it is not certain that latchup was seen, and scheduled further testing. Note the direction - a current DECREASE is atypical of classical SEL, which raises supply current.",
+          "source_quotes": [
+            {
+              "quote": "It is not certain if latchup was seen, all samples of this device showed a permanent current decrease at LETs of 82 and greater even after the power was cycled.\nFurther testing of this device is scheduled.",
+              "page": 4
+            },
+            {
+              "quote": "The LM139 and LM108 both have potential use, but need further testing in order to determine if the\n    current phenomena observed in both devices at LETs > 82 were latchup conditions.",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "The permanent current decrease at LET >= 82 is recorded as a possible SEL because that is the only slot for it, but the report does NOT confirm it as latchup and the current went DOWN, not up. It may equally be permanent damage of another kind. Treat as an unresolved anomaly, not an SEL threshold. Confidence low.",
+        "Index and this document disagree on the part number: index 'LM139A', document 'LM139' throughout. Emitted under the index's LM139A with the document's LM139 noted.",
+        "No cross-section values are quoted in the text; Figures 3 and 4 are embedded images with no extractable text, so no sigma values could be recovered from the plots.",
+        "Sample size not stated ('all samples of this device').",
+        "No TID data of any kind in this document."
+      ],
+      "notes": "Tested for the FUSE project. The summary says the part has potential use but needs further testing to establish whether the LET > 82 current phenomenon is latchup."
+    },
+    {
+      "part_number": "LM108",
+      "manufacturer": "National Semiconductor (NSC)",
+      "function": "Operational amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 26.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. LET threshold for zero upsets is BELOW 26 MeV*cm2/mg; the data from all DUTs agreed well. The report notes the threshold needs a closer approximation. (For an op-amp these are output transients classed as SEU by the report.)",
+          "source_quotes": [
+            {
+              "quote": "Figures 5 and 6 show the SEU cross section per device versus the test LET value for all DUTs. The LET\nthreshold for zero upsets is < 26. The dasta from all dUTs corresponds well.",
+              "page": 5
+            },
+            {
+              "quote": "SEU LETth is\ndefined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2. SEL LETth is\ndefined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.",
+              "page": 1
+            },
+            {
+              "quote": "The LM108\n    needs a closer approximation of the SEU LETth.",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 82.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. POSSIBLE, UNCONFIRMED latchup: ALL samples showed a PERMANENT INCREASE in current after exposure to LET 82 MeV*cm2/mg and higher. The report states it is not certain whether latchup was seen and scheduled further testing. (The companion LM139 showed a permanent current DECREASE under the same conditions.)",
+          "source_quotes": [
+            {
+              "quote": "Again, it is not certain if latchup was seen, all samples showed a permanent increase in current after exposure to LET values of\n82 and higher. This device will be tested further.",
+              "page": 5
+            },
+            {
+              "quote": "The LM139 and LM108 both have potential use, but need further testing in order to determine if the\n    current phenomena observed in both devices at LETs > 82 were latchup conditions.",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "The permanent current increase at LET >= 82 is recorded as a possible SEL but the report does not confirm it as latchup. Confidence low.",
+        "No cross-section values are quoted in the text; Figures 5 and 6 are embedded images with no extractable text.",
+        "Sample size not stated.",
+        "No TID data of any kind in this document."
+      ],
+      "notes": "Tested for FUSE. Summary: potential use, but both the SEU threshold and the nature of the LET > 82 current phenomenon need further work."
+    },
+    {
+      "part_number": "SPT7922",
+      "manufacturer": "Signal Processing Technologies",
+      "function": "12-bit, 30 MSPS analog-to-digital converter",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 3.4,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 0.0015,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. LET threshold for zero upsets is BELOW 3.4 MeV*cm2/mg - i.e. upsets were already occurring at the lowest LET available (F-19 at 0 deg, LET 3.44). Maximum SATURATION cross section approximately 1.5e-3 cm2 per device; the report describes this explicitly as a saturation cross section.",
+          "source_quotes": [
+            {
+              "quote": "Figures 7 and 8 show the SEU cross section per device versus the test LET value for all DUTs. The LET\nthreshold for zero upsets is < 3.4. The maximum saturation cross section per device is ~1.5E-03 cm2.",
+              "page": 6
+            },
+            {
+              "quote": "SEU LETth is\ndefined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2. SEL LETth is\ndefined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 120.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. No latchup up to an effective LET of 120 MeV*cm2/mg, with a no-event limiting cross section below 1e-7 cm2 per device. (Effective LET 120 was reached by tilting; the 0 deg ion table tops out at 82 for Au.)",
+          "source_quotes": [
+            {
+              "quote": "The SEL LETth is > 120 at a cross section of < 1E-07 cm2.",
+              "page": 6
+            },
+            {
+              "quote": "SEU LETth is\ndefined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2. SEL LETth is\ndefined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The introduction calls this part 'SPT7822' while the sample table, the results section and the index all say SPT7922. Recorded as SPT7922.",
+        "The saturated cross section of 1.5e-3 cm2 per device is stated in the text as a saturation value, so it is recorded in saturated_xs_cm2; the underlying curve (Figures 7 and 8) is an image with no extractable text, so the plateau could not be verified independently.",
+        "Threshold is an upper bound only: the lowest LET the facility offered at 0 deg is 3.44, and upsets were already present there, so the true SEU threshold is unbounded below by this test.",
+        "The summary notes this part 'may have use but has potentially high error rates' and, having SEU LETth < 10, needs proton testing - which this document does not provide.",
+        "Sample size not stated.",
+        "No TID data of any kind in this document."
+      ],
+      "notes": "Tested for FUSE. Very SEU-soft (threshold below the lowest available LET) but latchup-immune to LET 120."
+    },
+    {
+      "part_number": "CP20420",
+      "manufacturer": "Crosspoint Solutions",
+      "function": "User-programmable device (FPGA)",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 12.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. LET threshold for zero upsets approximately 12.5 MeV*cm2/mg. SEU cross section reported PER BIT (latchup cross section per device) in Figure 9.",
+          "source_quotes": [
+            {
+              "quote": "Figure 9 shows the SEU cross section per bit and latchup cross section per device versus the test LET\nvalue for all DUTs. The LET threshold for zero upsets is ~12.5.",
+              "page": 8
+            },
+            {
+              "quote": "SEU LETth is\ndefined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2. SEL LETth is\ndefined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 15.0,
+          "let_threshold_upper_mev_cm2_mg": 26.6,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. BOTH samples latched up at an effective LET of 26.6 MeV*cm2/mg. No LET values between 15 and 26.6 were attainable at the facility, so the latchup threshold is bracketed between 15 (highest LET with no latchup) and 26.6 (lowest LET with latchup). On latchup, power and beam were terminated and the run ended prematurely.",
+          "source_quotes": [
+            {
+              "quote": "Both samples latched up at an LET of 26.6. Since no LET values between 15 and 26.6 could be attained, the latchup threshold is between those\ntwo values.",
+              "page": 8
+            },
+            {
+              "quote": "SEU LETth is\ndefined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2. SEL LETth is\ndefined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.",
+              "page": 1
+            },
+            {
+              "quote": "Generally, devices demonstrating an SEL LETth < 35 are not recommended as candidates for space\n    applications. Falling into this category is the CP2420.",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "PART NUMBER DISAGREEMENT: the index says 'CP20420' but the document says 'CP2420' everywhere (introduction, sample table, section IV.5, summary). Emitted under the index string with the document's spelling noted; CP2420 is almost certainly correct.",
+        "Effective LET 26.6 is quoted for the latchup; the ion table gives Ni-58 at 0 deg as LET 26.9. The 26.6 value appears only in the results narrative.",
+        "SEU cross sections for this part are PER BIT while the latchup cross section is PER DEVICE (Figure 9 plots both on one axis). No numeric cross-section values appear in the text; Figure 9 is an embedded image with no extractable text.",
+        "The SEL bracket's lower edge (15) is not an LET listed anywhere else in the report; it is presumably the highest tilted-F or tilted-Cl LET that was run.",
+        "The report recommends AGAINST this part for space applications on the strength of the sub-35 SEL threshold.",
+        "No TID data of any kind in this document."
+      ],
+      "notes": "Tested for FUSE. Both samples latched; testing at that LET was terminated on the latchup condition."
+    },
+    {
+      "part_number": "88C20",
+      "manufacturer": "National Semiconductor (NSC)",
+      "function": "Differential line driver / receiver pair (tested as a pair)",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 11.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1e-05,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. RECEIVER result (see flags - the report does not map 'receiver' to a part number). LET threshold for zero upsets approximately 11.3 MeV*cm2/mg; maximum saturation cross section approximately 1.0e-5 cm2 per device.",
+          "source_quotes": [
+            {
+              "quote": "Figure 10 shows the SEU cross section per device versus the test LET value for all receivers. The LET\nthreshold for zero upsets is ~11.3. The maximum saturation cross section per device is ~1.0E-05 cm2.",
+              "page": 8
+            },
+            {
+              "quote": "SEU LETth is\ndefined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2. SEL LETth is\ndefined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 120.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. TRANSMITTER result (see flags). No upsets to an effective LET of 120 MeV*cm2/mg, no-event limiting cross section below 1e-7 cm2 per device.",
+          "source_quotes": [
+            {
+              "quote": "For the transmitters, the SEU and SEL LETths were > 120 at cross sections < 1E-7 cm2.",
+              "page": 8
+            },
+            {
+              "quote": "SEU LETth is\ndefined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2. SEL LETth is\ndefined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 120.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. TRANSMITTER result (see flags). No latchup to an effective LET of 120 MeV*cm2/mg, no-event limiting cross section below 1e-7 cm2 per device.",
+          "source_quotes": [
+            {
+              "quote": "For the transmitters, the SEU and SEL LETths were > 120 at cross sections < 1E-7 cm2.",
+              "page": 8
+            },
+            {
+              "quote": "SEU LETth is\ndefined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2. SEL LETth is\ndefined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The report presents the 88C20/88C30 results as 'receivers' and 'transmitters' and NEVER says which part number is which. Both records are therefore attached to both part entries; exactly one applies to each device. A reducer must not count them twice, and must not assume the mapping.",
+        "NO SEL RESULT IS REPORTED FOR THE RECEIVERS. The report gives SEU and SEL only for the transmitters and SEU only for the receivers. No receiver SEL record is emitted rather than a misleading null.",
+        "The saturation cross section of 1.0e-5 cm2 is stated as such in the text; Figure 10 is an embedded image with no extractable text, so the plateau could not be verified.",
+        "The sample table lists the pair as '88C20, 88C3' (truncated) with technology CMOS; the introduction and results say 88C30.",
+        "Sample size not stated.",
+        "No TID data of any kind in this document."
+      ],
+      "notes": "Tested for FUSE. Summary: recommended for use where some errors can be tolerated; no errors were seen on the transmitter and the receiver has a fairly reasonable SEU tolerance."
+    },
+    {
+      "part_number": "88C30",
+      "manufacturer": "National Semiconductor (NSC)",
+      "function": "Differential line driver / receiver pair (tested as a pair)",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 11.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1e-05,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. RECEIVER result (see flags - the report does not map 'receiver' to a part number). LET threshold for zero upsets approximately 11.3 MeV*cm2/mg; maximum saturation cross section approximately 1.0e-5 cm2 per device.",
+          "source_quotes": [
+            {
+              "quote": "Figure 10 shows the SEU cross section per device versus the test LET value for all receivers. The LET\nthreshold for zero upsets is ~11.3. The maximum saturation cross section per device is ~1.0E-05 cm2.",
+              "page": 8
+            },
+            {
+              "quote": "SEU LETth is\ndefined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2. SEL LETth is\ndefined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 120.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. TRANSMITTER result (see flags). No upsets to an effective LET of 120 MeV*cm2/mg, no-event limiting cross section below 1e-7 cm2 per device.",
+          "source_quotes": [
+            {
+              "quote": "For the transmitters, the SEU and SEL LETths were > 120 at cross sections < 1E-7 cm2.",
+              "page": 8
+            },
+            {
+              "quote": "SEU LETth is\ndefined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2. SEL LETth is\ndefined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 120.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. TRANSMITTER result (see flags). No latchup to an effective LET of 120 MeV*cm2/mg, no-event limiting cross section below 1e-7 cm2 per device.",
+          "source_quotes": [
+            {
+              "quote": "For the transmitters, the SEU and SEL LETths were > 120 at cross sections < 1E-7 cm2.",
+              "page": 8
+            },
+            {
+              "quote": "SEU LETth is\ndefined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2. SEL LETth is\ndefined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The report presents the 88C20/88C30 results as 'receivers' and 'transmitters' and NEVER says which part number is which. Both records are therefore attached to both part entries; exactly one applies to each device. A reducer must not count them twice, and must not assume the mapping.",
+        "NO SEL RESULT IS REPORTED FOR THE RECEIVERS. The report gives SEU and SEL only for the transmitters and SEU only for the receivers. No receiver SEL record is emitted rather than a misleading null.",
+        "The saturation cross section of 1.0e-5 cm2 is stated as such in the text; Figure 10 is an embedded image with no extractable text, so the plateau could not be verified.",
+        "The sample table lists the pair as '88C20, 88C3' (truncated) with technology CMOS; the introduction and results say 88C30.",
+        "Sample size not stated.",
+        "No TID data of any kind in this document."
+      ],
+      "notes": "Tested for FUSE. Summary: recommended for use where some errors can be tolerated; no errors were seen on the transmitter and the receiver has a fairly reasonable SEU tolerance."
+    },
+    {
+      "part_number": "TSC4429",
+      "manufacturer": "National Semiconductor (NSC)",
+      "function": "MOSFET gate driver",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 120.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. ALL samples: no upsets to an effective LET of 120 MeV*cm2/mg, no-event limiting cross section below 1e-7 cm2 per device.",
+          "source_quotes": [
+            {
+              "quote": "All samples of this device indicated SEU and SEL LETths > 120 at cross sections < 1E-7 cm2.",
+              "page": 9
+            },
+            {
+              "quote": "SEU LETth is\ndefined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2. SEL LETth is\ndefined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.",
+              "page": 1
+            },
+            {
+              "quote": "Findings on the TSC4429 show this device to be virtually SEU and SEL immune for LETs > 120.\n   This device would be recommended for a spacecraft application.",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 120.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. ALL samples: no latchup to an effective LET of 120 MeV*cm2/mg, no-event limiting cross section below 1e-7 cm2 per device.",
+          "source_quotes": [
+            {
+              "quote": "All samples of this device indicated SEU and SEL LETths > 120 at cross sections < 1E-7 cm2.",
+              "page": 9
+            },
+            {
+              "quote": "SEU LETth is\ndefined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2. SEL LETth is\ndefined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Entirely null results - the cleanest part in the report. The '< 1E-7 cm2' figures are no-event limiting cross sections, not measurements.",
+        "The sample table gives the technology as Bipolar, which is unusual for a device numbered like a Teledyne/Telcom TSC4429; the manufacturer is also listed as NSC. Recorded as printed.",
+        "No figure is provided for this part - the result is one sentence.",
+        "Sample size not stated.",
+        "No TID data of any kind in this document."
+      ],
+      "notes": "Tested for FUSE. Recommended for spacecraft application; virtually SEU and SEL immune to LET 120."
+    },
+    {
+      "part_number": "ODL200 TX/REC",
+      "manufacturer": "AT&T / CTS",
+      "function": "Fiber optic transmitter and receiver pair",
+      "technology": "Bipolar (IC only)",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 3.4,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 0.00025,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. RECEIVER: LET threshold for zero upsets BELOW 3.4 MeV*cm2/mg, i.e. upsets were already occurring at the lowest available LET (F-19 at 0 deg, 3.44). Maximum saturation cross section approximately 2.5e-4 cm2 per device.",
+          "source_quotes": [
+            {
+              "quote": "Figures 11 and 12 show the SEU cross section per device versus the test LET value for the receivers and\ntransmitters. The LET threshold for zero upsets for the receivers was < 3.4 with a maximum saturation\ncross section of ~2.5E-04 cm2.",
+              "page": 9
+            },
+            {
+              "quote": "SEU LETth is\ndefined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2. SEL LETth is\ndefined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 45.0,
+          "let_threshold_upper_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test (device operating as in a spacecraft application) at BNL SEUTF, nominal 25 C in vacuum, delidded samples, errors accumulated to a fluence of 1e7 particles/cm2 or until latchup. TRANSMITTER: LET threshold for zero upsets bracketed between 45 and 80 MeV*cm2/mg.",
+          "source_quotes": [
+            {
+              "quote": "The LET threshold for zero upsets for the transmitters was between 45 -\n80.",
+              "page": 9
+            },
+            {
+              "quote": "SEU LETth is\ndefined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2. SEL LETth is\ndefined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.",
+              "page": 1
+            },
+            {
+              "quote": "For the ODL200, although no errors were seen on the transmitter, the receiver does have a fairly\n    low SEU tolerance and should be used with some caution.",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "CONTRADICTION: section IV.8 gives the transmitter an SEU threshold BRACKET of 45-80 MeV*cm2/mg, which implies upsets were observed at or above 80; but the summary on page 11 says 'no errors were seen on the transmitter'. Both are recorded (the bracket as the primary value); the summary statement is the conflicting one.",
+        "NO SEL RESULT is reported for either the transmitter or the receiver of this part. No SEL record is emitted rather than a misleading null.",
+        "The index treats the transmitter and receiver as ONE part ('ODL200 TX/REC') and so does this extraction; the document reports them as separate devices with different thresholds. If a reducer needs per-device granularity, the receiver and transmitter records are distinguished in their condition text.",
+        "Technology given in the sample table as 'Bipolar (IC only)' - the optoelectronic elements are not silicon and were not separately characterised.",
+        "No numeric cross-section values beyond the receiver saturation appear in the text; Figures 11 and 12 are embedded images with no extractable text.",
+        "Sample size not stated.",
+        "No TID data of any kind in this document."
+      ],
+      "notes": "Tested for FUSE. Summary: because of the receiver's sensitivity the part would only be used where errors can be tolerated with some form of EDAC."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "PART COUNT DISAGREES WITH THE INDEX: 9 parts[] entries emitted against 8 claimed. The index omits the Actel A1280A FPGA, which this report tests (section IV.1, Figures 1 and 2) and discusses in its summary. The other eight match the index, modulo two spelling disagreements: index 'CP20420' vs document 'CP2420', and index 'LM139A' vs document 'LM139'.",
+      "The 88C20 and 88C30 are reported only as 'receivers' and 'transmitters' with no mapping to part numbers, so each of the two parts[] entries carries BOTH the receiver and the transmitter records. Exactly one of each applies per device; do not count them twice.",
+      "EVERY cross-section-vs-LET curve in this document (Figures 1-12) is an embedded image with no text layer. Only the numbers stated in the narrative could be extracted - thresholds, three saturation cross sections, and the < 1e-7 no-event limits. No per-LET cross-section points were recoverable from any figure.",
+      "The report's own definitions are unusual and are preserved in the condition text: SEU LETth = minimum LET causing an effect at a fluence of 1e7 particles/cm2; SEL LETth = MAXIMUM LET at which no latchup occurs at that fluence. The 'LET threshold for zero upsets' phrasing used per part follows the SEU definition.",
+      "Two parts (LM139/LM139A and LM108) showed permanent, power-cycle-resistant supply-current changes at LET >= 82 - a DECREASE for the LM139 and an INCREASE for the LM108 - which the report declines to call latchup. Both are recorded as upper-bound SEL records with confidence low and explicit flags.",
+      "Page numbers are 1-based PDF page indices and match the printed footer numbers 1-11.",
+      "No TID or displacement-damage data anywhere in this document."
+    ],
+    "parts_claimed_by_index": 8
+  }
+}

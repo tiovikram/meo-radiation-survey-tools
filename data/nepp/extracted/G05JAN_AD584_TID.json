@@ -1,0 +1,91 @@
+{
+  "document": {
+    "reference": "G05JAN_AD584_TID.pdf",
+    "title": "Radiation Report on AD584TH/883B (LDC 0348B & 0413D)",
+    "date": "2005-01-20",
+    "document_number": "G05JAN_AD584_TID",
+    "authors": ["C. Palor", "A. Pham"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "AD584TH",
+      "manufacturer": "Analog Devices",
+      "function": "Pin Programmable Precision Voltage Reference",
+      "technology": ">2.5um2 Bipolar",
+      "lot_date_code": "0348B (DUT 1,2,3,5,6); 0413D (DUT 4)",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "10 V Output Voltage, RLOAD = 0 ohm (PS1 = 15 V, 50 mA); DUT3 and DUT6 exceeded the datasheet maximum at 15 krad(Si); irradiated under bias per Figure 1",
+          "dose_rate_rad_s": 0.663,
+          "dose_rate_range_rad_s": [0.0817, 1.395],
+          "annealing": "25C bias, 168 h after 20 krad; devices did not recover (all except DUT4 exceeded the datasheet maximum by 0.001-0.006 V)",
+          "source_quotes": [
+            {"quote": "All devices met the manufacturers datasheet specifications on all parametric tests up to 10krad(Si). At 15krad(Si), two devices (DUT3 & DUT6) exceeded the specified output voltage (RLOAD =0Ω) maximum of 10.01V by 0.003V & 0.003V.", "page": 1},
+            {"quote": "The devices continued to degrade after 20krads(Si) and did not recover after a 168-hour biased anneal.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "10 V Output Voltage, RLOAD = 10.0 ohm (PS2 = 30 V, 50 mA); DUT3 and DUT6 exceeded the datasheet maximum by 0.001 V and 0.002 V at 15 krad(Si)",
+          "dose_rate_rad_s": 0.663,
+          "dose_rate_range_rad_s": [0.0817, 1.395],
+          "annealing": "25C bias, 168 h after 20 krad; no recovery",
+          "source_quotes": [
+            {"quote": "DUT3 & DUT6 also exceeded the datasheet maximum of output voltage (RLOAD =10.0Ω) by 0.001V & 0.002V.", "page": 1},
+            {"quote": "After the 15krad(Si) radiation dose, two devices (DUT3 & DUT6) exceeded the datasheet maximum by 0.001V & 0.002V.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Line regulation / load regulation and quiescent current (spec: load regulation max 50 ppm/mA, quiescent current max 1 A); all devices met specification at every dose level to 20 krad(Si) and after the 168 h anneal",
+          "dose_rate_rad_s": 0.663,
+          "dose_rate_range_rad_s": [0.0817, 1.395],
+          "annealing": "25C bias, 168 h; no significant change",
+          "source_quotes": [
+            {"quote": "All devices me the datasheet specification for Line Regulation and quiescent current up to the 20krad(Si) level, no significant change was seen after a 168-hour biased anneal.", "page": 1},
+            {"quote": "All devices met the datasheet specifications for load regulation and quiescent current for all radiation levels. No significant change was noted in the load regulation and quiescent current after annealing the devices for 168 hours at 25°C.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Contradiction: the narrative repeatedly cites a datasheet maximum of 10.01 V for the 10 V output voltage, while Table III lists the specification limit as min 9.995 V / max 10.005 V. Primary value taken as the narrative's 10.01 V threshold; both recorded here.",
+        "Arithmetic inconsistent in the narrative: 'At 15krad(Si), two devices (DUT3 & DUT6) exceeded the specified output voltage (RLOAD =0Ω) maximum of 10.01V by 0.003V & 0.003V' vs later 'After 15krads(Si), DUT3 & DUT 6 exceed the datasheet specified maximum of 10.01V by 0.001V & 0.003V'.",
+        "Narrative for RLOAD = 10 ohm at 15 krad lists five values for four named devices ('DUT1, DUT2, DUT4 & DUT5 ... with values of 10.007V. 10.008V, 10.009V, 10.01V, & 10.010V') and then 'DUT3, DUT4, DUT5, & DUT6 exceeded the maximum specification limit by 0.003V, 0.001V, 0.002V, 0.004V & 0.001V' (four devices, five deltas).",
+        "Part number differs from index: doc = AD584TH / AD584TH/883B, index = AD584.",
+        "Dose rate: average stated as 39.78 rads(Si)/min = 0.663 rad/s; per-step rates from Table II are 16.6, 83.7, 10.0, 4.9 and 83.7 rads(Si)/min = 0.277, 1.395, 0.167, 0.0817, 1.395 rad/s (range recorded). Converted from rads/min.",
+        "Control sample (device 7) was not tested at each radiation step due to an oversight of the test engineer, so control drift cannot be separated from radiation-induced drift.",
+        "Manufacturer guaranteed no radiation tolerance/hardness.",
+        "Two devices (DUT3, DUT6) were already within 0.005 V of the specification maximum before irradiation (10.005 V and 10.008 V), so the 15 krad 'failure' is a marginal excursion of a pre-existing marginal condition."
+      ],
+      "notes": "Six samples irradiated (DUT 1-6), device 7 as control. Radiation levels 1, 5, 10, 15, 20 krad(Si), then a 168 h biased anneal at 25C."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "document": {
+    "reference": "B030302_LP3470.pdf",
+    "title": "Heavy ion Single Event Effects test of Power On Reset LP3470 from National Semiconductors - Test Report",
+    "date": "2002-03-15",
+    "document_number": "B030302_LP3470",
+    "authors": ["Christian Poivey", "Scott Kniffin", "Chris Palor"],
+    "test_facility": "Brookhaven National Laboratories (BNL) heavy ion facility, March 2002",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "LP3470IM5-4.63",
+      "manufacturer": "National Semiconductor",
+      "function": "Tiny power on reset (voltage supervisor)",
+      "technology": "CMOS",
+      "lot_date_code": "0036",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 26.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "VCC = 5 V, room temperature, typical application configuration (C1 = 100 nF, R1 = 50 kohm), normal incidence Ni-58",
+          "source_quotes": [
+            {"quote": "The device is not sensitive to SEL up to a LET of about 27 MeVcm2/mg (maximum tested LET).", "page": 4},
+            {"quote": "The test results show that the voltage supervisor LP3470 is not sensitive to SEL up to a LET of 26 MeVcm2/mg.", "page": 6},
+            {"quote": "Ni-58            266             ~7E+04           42          26.5", "page": 4}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 1.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "RESET events (output deviating >2 V from nominal for at least the 20 ms reset timeout); VCC = 5 V, C1 = 100 nF, R1 = 50 kohm",
+          "source_quotes": [
+            {"quote": "Figure 1 shows the cross section curves of the RESET errors sensitivity. This part is extremely sensitive with a LET threshold of about 1.5 MeVcm2/mg. The maximum measured cross section is 8E-5 cm2/device.", "page": 4},
+            {"quote": "The results show a very high SEU sensitivity with a LET threshold at 1.4 MeVcm2/mg and a cross section at saturation higher than 1e-4 cm2/device.", "page": 6},
+            {"quote": "At high LET, the device sensitivity is very high, and the part stays continuously in RESET. Therefore for a LET higher than 8 MeVcm2/mg we have not been able to measure the device sensitivity.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "SEL bound: section 4.1 says 'about 27 MeVcm2/mg (maximum tested LET)', the conclusion says 26 MeVcm2/mg; Table 2/Table 3 give the actual maximum tested LET as 26.5/26.55. Recorded 26.5 (table value).",
+        "SET/RESET threshold: section 4.2 says 'about 1.5 MeVcm2/mg', conclusion says 1.4 MeVcm2/mg (= the LET of the lowest ion, C-12). Recorded 1.5 from the results section.",
+        "Cross section: section 4.2 says 'maximum measured cross section is 8E-5 cm2/device'; conclusion says 'cross section at saturation higher than 1e-4 cm2/device'. Saturation was never reached (measurement impossible above LET 8), so saturated_xs_cm2 left null.",
+        "Document names the effect 'SET and SEU' in section 4.2 and 'SEU sensitivity' in the conclusion; recorded as SET because the observed error is an output transient/RESET assertion on a power-on-reset part."
+      ],
+      "notes": "Two error types seen: short glitches (<1 us) counted in the SET column and long RESET events (>= 20 ms timeout). Most errors were RESET. Table 3 maximum measured RESET cross section 7.09E-5 cm2/device at LETeff 2.57 (DUT 3); short-glitch cross section 2.00E-06 cm2/device at LETeff 2.04 (C-12, 45 deg tilt). No events at LET 1.44 normal incidence over 1E7 cm-2. Two DUTs used (dut#1 and dut#3). Estimated worst-case ST5 RESET rate 3 per device-day (GCR solar minimum, 2 um sensitive-volume thickness). Authors recommend a proton SEE test. Package marking D31C, 5-SOP (NS MF05). No prior SEE data available."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index part string is 'LP3470 Tiny Power on Reset'; document gives the full part number LP3470IM5-4.63."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

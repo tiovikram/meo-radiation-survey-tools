@@ -1,0 +1,58 @@
+{
+  "document": {
+    "reference": "G06AUG_54ACTQ16244_0548_TID.pdf",
+    "title": "Total Ionizing Dose Test: 54ACTQ16244 16 Bit Buffer/Line Driver with Tri-State Outputs (National Semiconductor)",
+    "date": "2006-01-17",
+    "document_number": null,
+    "authors": ["Jim Forney", "Hak Kim", "Stephen Buchner"],
+    "test_facility": "Co60 gamma cell, NASA-GSFC",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "54ACTQ16244",
+      "manufacturer": "National Semiconductor",
+      "function": "16-Bit Buffer/Line Driver with Tri-State Outputs",
+      "technology": "CMOS",
+      "lot_date_code": "0548",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Biased Vcc = 5 V, Vss = gnd, outputs floating, inputs grounded; parameters measured: Vout, supply current, input leakage current, tri-state output current",
+          "dose_rate_rad_s": 30.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "100 hours room temperature after final exposure",
+          "source_quotes": [
+            {"quote": "All parts were within specifications after exposure to a total ionizing dose of 50 krad(Si).", "page": 5},
+            {"quote": "Exposure Levels:      0, 10, 20, 30, 40, and 50", "page": 2},
+            {"quote": "Target Dose Rate:      30 rads(Si)/s", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Dose rate 30 rad(Si)/s is stated as a TARGET, not a measured rate.",
+        "Generic part number is given as 54ACTQ16244LMQB in Table 1, but the case markings read '54ACTQ244LMQB/Q' and '5962-9218601M2A' while the full part number is given as 5962-9561901QXA — the case markings do not match the stated full part number.",
+        "The document says 'Four parts were irradiated and there was one control device' but Table 1 lists 'Quantity Tested: 5' and 'Serial Numbers of Radiation Samples: 1, 2, 3, 4'.",
+        "The report tabulates data but states no specification limits table (Table III is referenced as 'specified parametric values' but the table shown with that number is supply current data); the pass/fail conclusion is asserted without printed limits."
+      ],
+      "notes": "Supply current rose from ~2e-3 A (30-40 krad) to ~4.5e-3 A at 50 krad and tri-state output current rose from ~1.2e-8 A pre-rad to ~2.6e-7 A at 50 krad; both partially recovered after the 100 h room-temperature anneal. The report nonetheless declares all parts within specification."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Table numbering in the Results section is inconsistent (Table II is described as containing both Vout and supply-current data; Table III is described as containing specification limits but shows supply current)."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

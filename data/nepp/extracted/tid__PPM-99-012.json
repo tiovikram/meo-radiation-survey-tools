@@ -1,0 +1,106 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-012.pdf",
+    "title": "Radiation Report on DG412 (Maxim) (LDC 9829)",
+    "date": "1999-01-15",
+    "document_number": "PPM-99-012",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source (GSFC / Unisys Federal Systems)",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "DG412",
+      "manufacturer": "Maxim",
+      "function": "Improved, Quad, SPST Analog Switches (5962-9073102MEA), Precision Monolithic Quad SPST CMOS Analog Switch",
+      "technology": "CMOS",
+      "lot_date_code": "9728",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 15.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional test (100 kHz, VIL = 0.8 V, VIH = 2.4 V, Load = +/-10 mA); irradiated under bias",
+          "dose_rate_rad_s": 0.006,
+          "dose_rate_range_rad_s": [0.0042, 0.0214],
+          "annealing": "25C under bias, 168 hours after 15.0 krad; no significant change in any parameter",
+          "source_quotes": [
+            {"quote": "All parts passed all initial electrical tests. All parts passed the functional test upon irradiation from 2.5 to 15kRads.", "page": 1},
+            {"quote": "Effective Dose Rate = 15,000 RADS/27 DAYS=23.1 RADS/HOUR=0.006 RADS/SEC", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 2.5,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 2.5,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "IDD_vil and ISS_vil (VIN = 0.0 V), spec limit +/-1.0 uA; irradiated under bias",
+          "dose_rate_rad_s": 0.006,
+          "dose_rate_range_rad_s": [0.0042, 0.0214],
+          "annealing": "72 h at 25C under bias after 2.5 krad; some recovery in a few sensitive parameters",
+          "source_quotes": [
+            {"quote": "After the 2.5kRad irradiation, the parts showed significant degradation in IDD_vil with all readings greater than 5µA and ISS_vil with all readings less than -5µA with a specification limit of ±1.0µA for both.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 2.5,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 2.5,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "IN1-4_Iih (VIN1-4 = 2.4 V, VDD = 15 V, VSS = -15 V), spec limit +/-0.5 nA; irradiated under bias",
+          "dose_rate_rad_s": 0.006,
+          "dose_rate_range_rad_s": [0.0042, 0.0214],
+          "annealing": "72 h at 25C under bias after 2.5 krad; mean recovered to 1283 nA, still out of spec",
+          "source_quotes": [
+            {"quote": "All parts showed significant degradation in IN1-4_Iih with readings greater than 5000nA with a specification limit of ±0.5nA.", "page": 1},
+            {"quote": "24-27 IN1-4_Iih                    nA    -0.5     0.5     0.63        0.02   >5000             1283    2375 >41000", "page": 8}
+          ]
+        },
+        {
+          "value_krad": 15.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Idoff, Isoff, Idon, Ison leakage currents; parts already exceeded these pre-irradiation limits because of open-socket leakage in the ATE, so only the net increase is meaningful",
+          "dose_rate_rad_s": 0.006,
+          "dose_rate_range_rad_s": [0.0042, 0.0214],
+          "annealing": "168 h at 25C under bias after 15.0 krad; no significant change in any parameter",
+          "source_quotes": [
+            {"quote": "However, for Iil, Iih, Idoff, Isoff, Idon, and Ison, the parts initially exceeded the specification limits of 0.50, 0.50, 0.25, 0.25, 0.4, and 0.4nA, respectively. This is because the open socket leakage itself was above the specification limits due to the noise in the power supplies and the load boards for the ATE. For these parts, it will be necessary to observe the net increase or decrease in these values to determine if the part is degrading or not.", "page": 1},
+            {"quote": "Upon continued irradiation to 15kRads, the parts showed continued degradation in Iil, Iih, Idoff, and Isoff, but showed a decrease in IDD and ISS.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "lot date code disagreement inside the document: the subject line says 'LDC 9829' but Table I says 'Lot Date Code (LDC): 9728'; Table I value recorded",
+        "serial-number disagreement inside the document: the narrative names radiation samples 52-59 and controls 50, 51 while Table I names radiation samples 53-60 and controls 51, 52",
+        "dose rates converted from krad/hour to rad/s: per-step schedule 0.015-0.077 krad/hour (0.0042-0.0214 rad/s); the report's stated effective rate over the whole 27-day campaign is 0.006 rad/s",
+        "several Table IV entries are censored values ('>100', '<-100', '>41000', '<-850'), so the exact degraded magnitudes are unknown",
+        "leakage parameters Idoff/Isoff/Idon/Ison were already out of spec pre-irradiation due to ATE open-socket leakage; a failure dose for those cannot be assigned",
+        "manufacturer guaranteed no radiation tolerance/hardness; specification limits are the manufacturer's pre-irradiation data-sheet limits"
+      ],
+      "notes": "Radiation-sensitive parameters listed by the report: IDD, ISS, Iil, Iih, Idoff, Isoff, Idon, Ison. The part remained functional to the highest tested level (15 krad(Si)) but drifted parametrically out of spec at the very first dose step (2.5 krad(Si)). Dose steps: 2.5, 5.0, 7.5, 10.0 and 15.0 krad(Si), with anneals after 2.5, 5.0 and 15.0 krad."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "The functional at_least record (15 krad) and the parametric failed_at records (2.5 krad) describe the same parts under the same exposure; they are per-parameter scopes, not independent tolerances."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

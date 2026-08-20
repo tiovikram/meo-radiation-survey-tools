@@ -1,0 +1,128 @@
+{
+  "document": {
+    "reference": "d040896a.pdf",
+    "title": "Proton SEU Results on ATMEL FPGA (Version 2)",
+    "date": "1996-04-23",
+    "document_number": null,
+    "authors": [],
+    "test_facility": "UC Davis cyclotron (63 MeV protons)",
+    "modality": "text",
+    "pages": 1
+  },
+  "parts": [
+    {
+      "part_number": "AT6002-JC",
+      "manufacturer": "ATMEL",
+      "function": "FPGA w/2-4K usable cells",
+      "technology": "CMOS single poly, double metal w/epitaxial substrate, 0.8 um, 10 um epi",
+      "lot_date_code": "9512",
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 14.0,
+          "failure_mode": "parametric",
+          "provenance": "incidental",
+          "condition": "Icc increase during 63 MeV proton SEE runs; dose accumulated incidentally",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": "some annealing appeared to be occurring",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "Icc on the devices increased dramatically when TID exceeded 10-14 kRad(Si) per device.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 24.0,
+          "bound": "between",
+          "failed_at_krad": 27.0,
+          "failure_mode": "functional",
+          "provenance": "incidental",
+          "condition": "functional failure during 63 MeV proton SEE runs; dose accumulated incidentally",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": "some annealing appeared to be occurring",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "Functional failures were observed between 24-27 kRad(Si), however some annealing appeared to be occurring.",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per shift register stage",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": 2e-14,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic, 100 kHz clock through 1024-stage shift register; normal incidence; Vcc, Vcc-5%, Vcc-10%; 3 DATA errors in 8 runs totalling 3.83E12 p/cm2",
+          "source_quotes": [
+            {
+              "quote": "A total of 3 DATA errors during 8 runs totalling 3.83E12 protons/cm2 were observed. Data error cross-sections from protons are < 2E-14 per shift register or stage.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Device reconfiguration (SEU in configuration portion); within device specification (Vcc and Vcc-5%) and Icc < max specified; fluences 1 to 5E10 p/cm2 per run, flux 2E8 p/cm2/s",
+          "source_quotes": [
+            {
+              "quote": "When running within device specification (Vcc and Vcc-5%) as well as operating Icc < maximum specified for the device, NO reconfigurations occurred.",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Report states data-error cross-section as an upper limit (< 2E-14 per stage) even though 3 errors were observed in 3.83E12 p/cm2; recorded as limiting_proton_xs_cm2 as printed.",
+        "Reconfiguration (SEFI) run count reported as zero events; no per-run fluence breakdown given, so no limiting cross-section derived. Fluences stated as 1 to 5E10 protons/cm2.",
+        "TID numbers are incidental dose accumulated during the proton SEE runs, not a TID characterisation.",
+        "Errors observed when the device was operated out of spec for Icc or Vcc were explicitly excluded by the authors."
+      ],
+      "notes": "Quick-look proton SEE synopsis, not a detailed report. One proton energy (63 MeV tuned), normal incidence only."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

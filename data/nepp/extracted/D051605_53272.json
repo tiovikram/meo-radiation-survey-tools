@@ -1,0 +1,69 @@
+{
+  "document": {
+    "reference": "D051605_53272.pdf",
+    "title": "Proton Testing of the 53272 Power MOSFET Optocoupler Manufactured by Micropac",
+    "date": "2005-06-07",
+    "document_number": "D051605_53272",
+    "authors": ["Stephen Buchner", "Paul W. Marshall"],
+    "test_facility": "Crocker Nuclear Laboratory, University of California at Davis (63 MeV protons)",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "53272",
+      "manufacturer": "Micropac",
+      "function": "Single-channel power MOSFET optocoupler (solid-state relay): GaAsP LED plus two parallel silicon power MOSFETs",
+      "technology": "Hybrid GaAsP LED + Si power MOSFET",
+      "lot_date_code": "0444",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Total dose co-accumulated during the 63 MeV proton exposure (unbiased, all pins grounded, room temperature). Cumulative dose per run: 10, 20, 40, 60, 100 krad(Si) corresponding to total fluences 7.46e10 to 7.45e11 p/cm2.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Table 1. Fluence and Total Dose for each exposure. Run Number | Total Dose (Krad(Si)) | Delta Fluence (#/cm2) | Total Fluence (#/cm2) | 1 10 7.46E+10 7.46E+10 | 2 20 7.48E+10 1.49E+11 | 3 40 1.49E+11 2.98E+11 | 4 60 1.49E+11 4.47E+11 | 5 100 2.97E+11 7.45E+11", "page": 2},
+            {"quote": "Power Supply Voltage: The devices were not powered during exposure.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [
+        {
+          "proton_fluence_p_cm2": 7.0e11,
+          "proton_energy_mev": 63.0,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "LED input current IF required to switch the output (turn-on threshold current)",
+          "degradation": "Switching level increased by about 8 mA after a fluence of 7e11 protons/cm2 (VDS = 24 V applied across the power MOSFETs, IF ramped 0-20 mA in 0.5 mA steps). No output-voltage sag at zero light intensity, so the MOSFETs did not become leaky.",
+          "source_quotes": [
+            {"quote": "Exposure to a proton fluence of 7x1011 protons/cm2 caused an increase in the switching level by about 8 mA. There is no sagging of the output voltage with zero light intensity, even after a fluence of 7x1011 protons/cm2, suggesting that the MOSFETs do not become leaky.", "page": 3},
+            {"quote": "For the measurements, 24 V was applied across the power MOSFETs and the input current IF was ramped from 0 mA to 20 mA in steps of 0.5 mA.", "page": 3}
+          ]
+        }
+      ],
+      "confidence": "high",
+      "flags": [
+        "Text quotes the maximum fluence as 7e11 p/cm2 while Table 1 gives a total fluence of 7.45e11 p/cm2 and the figure legends label the top curve 7.00E+11; the dd record uses the narrative value 7e11 as stated with the degradation.",
+        "Figure legends for Devices #2-#4 list an intermediate fluence of 4.20E+11 while Device #1 lists 4.60E+11; Table 1 gives 4.47E+11 for run 4.",
+        "The 100 krad(Si) total dose is proton-induced dose accumulated during the DD test with the parts unbiased; it is not a TID characterisation and no TID pass/fail is declared."
+      ],
+      "notes": "Lot acceptance test for SDO. Only the turn-on (switching) threshold current degraded; no quantitative per-fluence table of switching current is given, only Figs. 2-5 of output voltage vs input current per device."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

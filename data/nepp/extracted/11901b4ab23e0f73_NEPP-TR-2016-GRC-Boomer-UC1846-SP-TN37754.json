@@ -1,0 +1,59 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/27461/NEPP-TR-2016-GRC-Boomer-UC1846-SP-TN37754.pdf",
+    "title": "Evaluation of Rad-Tolerant PWM Controller, UC1846-SP, Over Wide Temperature Range",
+    "date": "2016-11-29",
+    "document_number": "NEPP-TR-2016-GRC-Boomer-UC1846-SP-TN37754",
+    "authors": ["Kristen Boomer", "Ahmad Hammoud"],
+    "test_facility": "NASA Glenn Research Center, liquid-nitrogen-cooled environmental chamber (thermal testing only; no radiation source used)",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "UC1846",
+      "manufacturer": "Texas Instruments",
+      "function": "Radiation-tolerant current-mode pulse-width-modulation (PWM) controller, 500 kHz operation, QML-V, for flyback / buck / boost DC-DC converter topologies",
+      "technology": null,
+      "lot_date_code": "1000391MMT",
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 40.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "dose_unit": "rad(Si)",
+          "condition": "Manufacturer's rad-tolerant QML-V qualification level, cited from the Texas Instruments UC1846-SP data sheet (SLUS871C, October 2015) in the Background section. NO radiation testing of any kind was performed in this document; the entire investigation is thermal (-192 C to +140 C, 20 thermal cycles, restart at extremes).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The device is designated as a rad-tolerant QML-V part, up to 40 kRad (Si) total ionization dose TID-tolerance, and is specified for operation in the temperature range of -55 °C to +125 °C [1].", "page": 1},
+            {"quote": "1. Texas Instruments, Inc. \"UC1846-SP Rad-Tolerant Class-V, Current-Mode PWM Controller\" data sheet, SLUS871C, October 2015.", "page": 8}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "NO RADIATION TESTING WAS PERFORMED. This is an extreme-temperature and thermal-cycling evaluation, not a radiation test report. The single tid[] entry is a vendor data-sheet number quoted in passing (provenance quoted_heritage) and must never be counted as an independent measurement of TID tolerance.",
+        "The part is repeatedly described as 'rad-tolerant' and 'QML-V qualified' in the Background and Conclusion, but no dose, dose rate, facility, bias condition or post-irradiation measurement appears anywhere in the document.",
+        "Part-number variants used inconsistently in the source: UC1846-SP, UC1846J-SP and UC1846-sp all appear. The index part number is UC1846. Full part number 5962-8680603EVA, package CDIP-J.",
+        "The Conclusion states 'The plastic packaging of this device was also not affected' while Table I gives the package as CDIP-J, a ceramic dual in-line package. Internal contradiction in the source.",
+        "Quantity tested is not stated explicitly; the text describes 'a circuit board, populated with the UC1846J-SP chip' (singular), so sample_size is recorded as 1.",
+        "Non-radiation findings, recorded here only so they are not mistaken for radiation results: the controller maintained good operation from -120 C to +140 C, exceeding its -55 to +125 C specification at both ends; outputs became erratic between about -125 C and -145 C and ceased entirely near -150 C, while the internal reference and oscillator continued to function down to -192 C; behaviour recovered fully on warming to -120 C; 20 thermal cycles between -120 C and +140 C produced no change; restart at -120 C and +140 C succeeded."
+      ],
+      "notes": "Purely thermal characterisation performed at NASA Glenn Research Center under GESS-3 Contract NNC12BA01B in support of the NEPP program. Test parameters were switching frequency (set to ~30 kHz by external components), internally generated reference voltage VREF, source current Is, and duty cycle at both maximum and minimum settings. Temperature rate 10 C/min with 20-minute soak. The only radiation-relevant content in the entire document is the vendor's 40 krad(Si) TID-tolerance claim."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "This document contains no radiation test data. Status is recorded as 'ok' rather than 'no_radiation_data' only because the document does carry one quoted-heritage TID figure (40 krad(Si) from the TI data sheet); a consumer filtering on provenance == 'measured' will correctly find nothing here."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

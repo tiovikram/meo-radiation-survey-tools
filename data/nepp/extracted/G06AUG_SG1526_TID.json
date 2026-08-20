@@ -1,0 +1,86 @@
+{
+  "document": {
+    "reference": "G06AUG_SG1526_TID.pdf",
+    "title": "Total Ionizing Dose Test: SG1526 Regulating Pulse Width Modulator (Linfinity)",
+    "date": "2006-10-17",
+    "document_number": "G06AUG_SG1526_TID",
+    "authors": ["Stephen Buchner", "Jim Forney", "Hak Kim"],
+    "test_facility": "NASA/GSFC Co60 gamma ray source",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "SG1526BJ/883B",
+      "manufacturer": "Linfinity",
+      "function": "Regulating Pulse Width Modulator",
+      "technology": "Bipolar",
+      "lot_date_code": "1B0216P",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input (bias) current, maximum specification 1 uA; irradiated under bias, no control part",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": "None; no annealing was done after the last radiation dose",
+          "source_quotes": [
+            {
+              "quote": "The input bias current went out of specification between 10 and 20 krad(Si).",
+              "page": 8
+            },
+            {
+              "quote": "Table XV Input Current (µA) (Max. = 1 µA)\n       10           0.65        0.61      0.57      0.35      0.36      0.36      0.48      0.14\n       20           1.28        1.26      1.07      0.63      0.68      0.66      0.93      0.31",
+              "page": 7
+            },
+            {
+              "quote": "The total dose radiation levels were 0, 5, 10, 20, 30, and 40 krad(Si). The targeted dose rate was 0.02 rad/s. After each radiation exposure, parts were electrically tested. No annealing was done after the last radiation dose.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All other measured parameters (duty cycle, high/low output voltage, valley and peak voltages, frequency, rise/fall times, reference voltage, standby current, sense bias current, input offset current) remained within their data-sheet limits through the maximum dose of 40 krad(Si)",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": "None",
+          "source_quotes": [
+            {
+              "quote": "When the output was set low and the input and supply voltages were set to 15 V, the output voltage exceeded the maximum slightly. This is attributed to a measurement problem as the device was out of specification prior to any radiation exposure. The output voltage did not change very much with dose.",
+              "page": 8
+            },
+            {
+              "quote": "Dose Levels (krad (Si)) 0, 5, 10, 20, 30 and 40",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Table XVI (input offset current, max 0.1 uA) shows device averages of 0.088 uA at 30 krad and 0.103 uA at 40 krad with individual readings up to 0.2 uA at 30 and 40 krad, i.e. individual parts exceed the stated maximum. The conclusion section does not mention this parameter; recorded here as a flag rather than a separate tolerance.",
+        "Table IV (Low V at Vc/Vin = 15V, max 0.3 V) shows readings above the limit at every dose level including 0 krad; the report attributes this to a measurement problem, so it is not treated as a radiation-induced failure.",
+        "The report reproduces the pin-out figure caption as 'Figure 1' for both the pin-out and the bias configuration."
+      ],
+      "notes": "Six parts irradiated, no control part. Package 18-pin DIP. TID entries are per-parameter; scope is stated in condition."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

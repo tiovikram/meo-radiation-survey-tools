@@ -1,0 +1,965 @@
+{
+  "document": {
+    "reference": "IU1200.pdf",
+    "title": "Single Event Effects Testing of the Intel Pentium III (P3) and AMD K7 Microprocessors",
+    "date": "2001-02-16",
+    "document_number": "IU1200",
+    "authors": [
+      "Jim Howard",
+      "Ken LaBel",
+      "Marty Carts",
+      "Ron Stattel",
+      "Charlie Rogers"
+    ],
+    "test_facility": "Indiana University Cyclotron Facility, 189.9 MeV protons incident on DUT structure, flux 2.0E6 to 1.5E8 p/cm2/s",
+    "modality": "text",
+    "pages": 21
+  },
+  "parts": [
+    {
+      "part_number": "Pentium III",
+      "manufacturer": "Intel",
+      "function": "Microprocessor (SC242 / Slot 1 module, on-die L2 cache)",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 4,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "189.9 MeV protons at IUCF; no latchup in 195 different test conditions with per-run fluences from 1.5E5 to 2.0E10 protons/cm2. Proton test - no LET threshold is derivable.",
+          "source_quotes": [
+            {
+              "quote": "During these tests the processors were running one of the tests in the test executive (tests were varied) and exposed to proton fluences (per run) that varied from 1.5 x 105 to 2.0 x 1010 protons/cm2. The P3 parts were tested in 195 different conditions (processor speed, cache on/off, and software executing) and the K7 parts were tested in 130 different conditions. In all of the testing, no evidence of latchup was observed (presence of latchup would be indicated by a sharp increase in I_Vcc_core).",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.53e-11,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test A (register integrity), cache off, 189.9 MeV protons, fluence 6.53E10 /cm2, 1 upset",
+          "source_quotes": [
+            {
+              "quote": "TABLE III Proton SEU (Cache Off) Results — DUT Test Number of Upsets Fluence (cm2/sec) Cross Section (cm2): P3 A 1 6.53 x 1010 1.53 x 10-11 / P3 B 0 5.3 x 1010 < 1.89 x 10-11 / P3 C 0 4.7 x 1010 < 2.13 x 10-11 / P3 D 1 7.7 x 1010 1.3 x 10-11 / P3 F 1 5.17 x 1010 1.93 x 10-11 / P3 G 1 3.98 x 1010 2.51 x 10-11 / K7 A 0 5.11 x 1010 < 1.96 x 10-11 / K7 B 0 1.4 x 1010 < 7.14 x 10-11 / K7 C 0 3.19 x 1010 < 3.13 x 10-11 / K7 D 1 3.47x 1010 2.88 x 10-11 / K7 F 3 3.04 x 1010 3.29 x 10-11 / K7 G 0 2.85 x 1010 < 3.51 x 10-11",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 1.89e-11,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test B (floating point functions), cache off, fluence 5.3E10 /cm2, 0 upsets",
+          "source_quotes": [
+            {
+              "quote": "TABLE III Proton SEU (Cache Off) Results — DUT Test Number of Upsets Fluence (cm2/sec) Cross Section (cm2): P3 A 1 6.53 x 1010 1.53 x 10-11 / P3 B 0 5.3 x 1010 < 1.89 x 10-11 / P3 C 0 4.7 x 1010 < 2.13 x 10-11 / P3 D 1 7.7 x 1010 1.3 x 10-11 / P3 F 1 5.17 x 1010 1.93 x 10-11 / P3 G 1 3.98 x 1010 2.51 x 10-11 / K7 A 0 5.11 x 1010 < 1.96 x 10-11 / K7 B 0 1.4 x 1010 < 7.14 x 10-11 / K7 C 0 3.19 x 1010 < 3.13 x 10-11 / K7 D 1 3.47x 1010 2.88 x 10-11 / K7 F 3 3.04 x 1010 3.29 x 10-11 / K7 G 0 2.85 x 1010 < 3.51 x 10-11",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 2.13e-11,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C (memory block compare), cache off, fluence 4.7E10 /cm2, 0 upsets",
+          "source_quotes": [
+            {
+              "quote": "TABLE III Proton SEU (Cache Off) Results — DUT Test Number of Upsets Fluence (cm2/sec) Cross Section (cm2): P3 A 1 6.53 x 1010 1.53 x 10-11 / P3 B 0 5.3 x 1010 < 1.89 x 10-11 / P3 C 0 4.7 x 1010 < 2.13 x 10-11 / P3 D 1 7.7 x 1010 1.3 x 10-11 / P3 F 1 5.17 x 1010 1.93 x 10-11 / P3 G 1 3.98 x 1010 2.51 x 10-11 / K7 A 0 5.11 x 1010 < 1.96 x 10-11 / K7 B 0 1.4 x 1010 < 7.14 x 10-11 / K7 C 0 3.19 x 1010 < 3.13 x 10-11 / K7 D 1 3.47x 1010 2.88 x 10-11 / K7 F 3 3.04 x 1010 3.29 x 10-11 / K7 G 0 2.85 x 1010 < 3.51 x 10-11",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.3e-11,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test D (task switching), cache off, fluence 7.7E10 /cm2, 1 upset",
+          "source_quotes": [
+            {
+              "quote": "TABLE III Proton SEU (Cache Off) Results — DUT Test Number of Upsets Fluence (cm2/sec) Cross Section (cm2): P3 A 1 6.53 x 1010 1.53 x 10-11 / P3 B 0 5.3 x 1010 < 1.89 x 10-11 / P3 C 0 4.7 x 1010 < 2.13 x 10-11 / P3 D 1 7.7 x 1010 1.3 x 10-11 / P3 F 1 5.17 x 1010 1.93 x 10-11 / P3 G 1 3.98 x 1010 2.51 x 10-11 / K7 A 0 5.11 x 1010 < 1.96 x 10-11 / K7 B 0 1.4 x 1010 < 7.14 x 10-11 / K7 C 0 3.19 x 1010 < 3.13 x 10-11 / K7 D 1 3.47x 1010 2.88 x 10-11 / K7 F 3 3.04 x 1010 3.29 x 10-11 / K7 G 0 2.85 x 1010 < 3.51 x 10-11",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.93e-11,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test F (nested transcendental functions), cache off, fluence 5.17E10 /cm2, 1 upset",
+          "source_quotes": [
+            {
+              "quote": "TABLE III Proton SEU (Cache Off) Results — DUT Test Number of Upsets Fluence (cm2/sec) Cross Section (cm2): P3 A 1 6.53 x 1010 1.53 x 10-11 / P3 B 0 5.3 x 1010 < 1.89 x 10-11 / P3 C 0 4.7 x 1010 < 2.13 x 10-11 / P3 D 1 7.7 x 1010 1.3 x 10-11 / P3 F 1 5.17 x 1010 1.93 x 10-11 / P3 G 1 3.98 x 1010 2.51 x 10-11 / K7 A 0 5.11 x 1010 < 1.96 x 10-11 / K7 B 0 1.4 x 1010 < 7.14 x 10-11 / K7 C 0 3.19 x 1010 < 3.13 x 10-11 / K7 D 1 3.47x 1010 2.88 x 10-11 / K7 F 3 3.04 x 1010 3.29 x 10-11 / K7 G 0 2.85 x 1010 < 3.51 x 10-11",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 2.51e-11,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test G (MMX/SSE functions), cache off, fluence 3.98E10 /cm2, 1 upset",
+          "source_quotes": [
+            {
+              "quote": "TABLE III Proton SEU (Cache Off) Results — DUT Test Number of Upsets Fluence (cm2/sec) Cross Section (cm2): P3 A 1 6.53 x 1010 1.53 x 10-11 / P3 B 0 5.3 x 1010 < 1.89 x 10-11 / P3 C 0 4.7 x 1010 < 2.13 x 10-11 / P3 D 1 7.7 x 1010 1.3 x 10-11 / P3 F 1 5.17 x 1010 1.93 x 10-11 / P3 G 1 3.98 x 1010 2.51 x 10-11 / K7 A 0 5.11 x 1010 < 1.96 x 10-11 / K7 B 0 1.4 x 1010 < 7.14 x 10-11 / K7 C 0 3.19 x 1010 < 3.13 x 10-11 / K7 D 1 3.47x 1010 2.88 x 10-11 / K7 F 3 3.04 x 1010 3.29 x 10-11 / K7 G 0 2.85 x 1010 < 3.51 x 10-11",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SEFI, cache on (L1 & L2), 460-933 MHz; the curve is flat with speed, spanning about 9E-10 to 1.5E-9 cm2. Read from Figure 12.",
+          "source_quotes": [
+            {
+              "quote": "Figure 12. SEFI cross section of the Pentium III processor as a function of the operating clock speed.",
+              "page": 20
+            },
+            {
+              "quote": "Figures 12 and 13 show the Pentium III and AMD K7, respectively, SEFI cross sections as a function of the processor speed with various cache states. It is quite obvious from this figure that the cache represents the most sensitive region of the device and its operation causes the SEFI rate to increase by approximately a factor of 3 to 10 in magnitude. There is approximately a factor of three difference between the P3 and K7 SEFI cross sections, with the K7 being higher.",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.5e-10,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SEFI, cache off, 460-933 MHz; scattered from about 6E-11 to 8E-10 cm2 with no speed trend. Read from Figure 12.",
+          "source_quotes": [
+            {
+              "quote": "Figure 12. SEFI cross section of the Pentium III processor as a function of the operating clock speed.",
+              "page": 20
+            },
+            {
+              "quote": "Figures 12 and 13 show the Pentium III and AMD K7, respectively, SEFI cross sections as a function of the processor speed with various cache states. It is quite obvious from this figure that the cache represents the most sensitive region of the device and its operation causes the SEFI rate to increase by approximately a factor of 3 to 10 in magnitude. There is approximately a factor of three difference between the P3 and K7 SEFI cross sections, with the K7 being higher.",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.2e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Exceptions (events that would become SEFIs if not handled in software), cache on, 460-933 MHz; about 9E-10 to 1.7E-9 cm2. Read from Figure 14 (captioned 'Figure 12').",
+          "source_quotes": [
+            {
+              "quote": "Figure 12. Exception cross section of the Pentium III and AMD K7 processors as a function of the operating clock speed.",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.5e-10,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Exceptions, cache off, 460-933 MHz; about 1.3E-10 to 1.8E-10 cm2. Read from Figure 14.",
+          "source_quotes": [
+            {
+              "quote": "Figure 12. Exception cross section of the Pentium III and AMD K7 processors as a function of the operating clock speed.",
+              "page": 20
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "SEFI and exception cross sections are read off Figures 12 and 14, which are plots only; 2 significant figures, confidence low. The Table III SEU cross sections are tabulated and are high confidence.",
+        "Table III column heading for fluence reads 'cm2/sec' but the values are fluences in cm-2; the cross sections are consistent with fluence, not flux.",
+        "The exception-cross-section figure is captioned 'Figure 12' although the text refers to it as Figure 14; there are two figures captioned 'Figure 12' in the document.",
+        "The text says 'Figures 6 and 7 also show no processor speed differences' where Figures 12 and 13 are meant.",
+        "Table I lists DUT 850_1 with Speed '750 MHz' while its package marking reads 850/256/100/1.65V - an evident table error.",
+        "Very few SEU events were observed (0-3 per test), so the tabulated cross sections carry large Poisson uncertainty; the '<' rows are no-event limits, not measurements.",
+        "No SEL was observed under 189.9 MeV proton irradiation, but a proton test yields no LET threshold; the SEL record therefore carries bound null with the no-event fluences described in condition rather than a numeric lower bound."
+      ],
+      "notes": "Rated speeds tested: 750, 850, 933 MHz (four devices); operated over a range of clock speeds down to about 460 MHz. Bias +/-15 V not applicable; junction temperature monitored by on-die diode. Two events required a hard power cycle to recover. Table III data were taken with cache off because the SEFI rate with cache on was too high to accumulate SEU statistics."
+    },
+    {
+      "part_number": "K7 (Athlon)",
+      "manufacturer": "Advanced Micro Devices (AMD)",
+      "function": "Microprocessor (SC242 / Slot A module, off-die L2 cache)",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 6,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "189.9 MeV protons at IUCF; no latchup in 130 different test conditions with per-run fluences from 1.5E5 to 2.0E10 protons/cm2. Some K7 parts showed high current transients on the core supply (tens of amperes) with no destructive events.",
+          "source_quotes": [
+            {
+              "quote": "During these tests the processors were running one of the tests in the test executive (tests were varied) and exposed to proton fluences (per run) that varied from 1.5 x 105 to 2.0 x 1010 protons/cm2. The P3 parts were tested in 195 different conditions (processor speed, cache on/off, and software executing) and the K7 parts were tested in 130 different conditions. In all of the testing, no evidence of latchup was observed (presence of latchup would be indicated by a sharp increase in I_Vcc_core).",
+              "page": 19
+            },
+            {
+              "quote": "It should also be mentioned that some K7 processors had a high current transient on the core power supply. While these transients were very high (tens of amperes in some cases), no destructive events were ever observed.",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 1.96e-11,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test A (register integrity), cache off, fluence 5.11E10 /cm2, 0 upsets",
+          "source_quotes": [
+            {
+              "quote": "TABLE III Proton SEU (Cache Off) Results — DUT Test Number of Upsets Fluence (cm2/sec) Cross Section (cm2): P3 A 1 6.53 x 1010 1.53 x 10-11 / P3 B 0 5.3 x 1010 < 1.89 x 10-11 / P3 C 0 4.7 x 1010 < 2.13 x 10-11 / P3 D 1 7.7 x 1010 1.3 x 10-11 / P3 F 1 5.17 x 1010 1.93 x 10-11 / P3 G 1 3.98 x 1010 2.51 x 10-11 / K7 A 0 5.11 x 1010 < 1.96 x 10-11 / K7 B 0 1.4 x 1010 < 7.14 x 10-11 / K7 C 0 3.19 x 1010 < 3.13 x 10-11 / K7 D 1 3.47x 1010 2.88 x 10-11 / K7 F 3 3.04 x 1010 3.29 x 10-11 / K7 G 0 2.85 x 1010 < 3.51 x 10-11",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 7.14e-11,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test B (floating point functions), cache off, fluence 1.4E10 /cm2, 0 upsets",
+          "source_quotes": [
+            {
+              "quote": "TABLE III Proton SEU (Cache Off) Results — DUT Test Number of Upsets Fluence (cm2/sec) Cross Section (cm2): P3 A 1 6.53 x 1010 1.53 x 10-11 / P3 B 0 5.3 x 1010 < 1.89 x 10-11 / P3 C 0 4.7 x 1010 < 2.13 x 10-11 / P3 D 1 7.7 x 1010 1.3 x 10-11 / P3 F 1 5.17 x 1010 1.93 x 10-11 / P3 G 1 3.98 x 1010 2.51 x 10-11 / K7 A 0 5.11 x 1010 < 1.96 x 10-11 / K7 B 0 1.4 x 1010 < 7.14 x 10-11 / K7 C 0 3.19 x 1010 < 3.13 x 10-11 / K7 D 1 3.47x 1010 2.88 x 10-11 / K7 F 3 3.04 x 1010 3.29 x 10-11 / K7 G 0 2.85 x 1010 < 3.51 x 10-11",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 3.13e-11,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test C (memory block compare), cache off, fluence 3.19E10 /cm2, 0 upsets",
+          "source_quotes": [
+            {
+              "quote": "TABLE III Proton SEU (Cache Off) Results — DUT Test Number of Upsets Fluence (cm2/sec) Cross Section (cm2): P3 A 1 6.53 x 1010 1.53 x 10-11 / P3 B 0 5.3 x 1010 < 1.89 x 10-11 / P3 C 0 4.7 x 1010 < 2.13 x 10-11 / P3 D 1 7.7 x 1010 1.3 x 10-11 / P3 F 1 5.17 x 1010 1.93 x 10-11 / P3 G 1 3.98 x 1010 2.51 x 10-11 / K7 A 0 5.11 x 1010 < 1.96 x 10-11 / K7 B 0 1.4 x 1010 < 7.14 x 10-11 / K7 C 0 3.19 x 1010 < 3.13 x 10-11 / K7 D 1 3.47x 1010 2.88 x 10-11 / K7 F 3 3.04 x 1010 3.29 x 10-11 / K7 G 0 2.85 x 1010 < 3.51 x 10-11",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 2.88e-11,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test D (task switching), cache off, fluence 3.47E10 /cm2, 1 upset",
+          "source_quotes": [
+            {
+              "quote": "TABLE III Proton SEU (Cache Off) Results — DUT Test Number of Upsets Fluence (cm2/sec) Cross Section (cm2): P3 A 1 6.53 x 1010 1.53 x 10-11 / P3 B 0 5.3 x 1010 < 1.89 x 10-11 / P3 C 0 4.7 x 1010 < 2.13 x 10-11 / P3 D 1 7.7 x 1010 1.3 x 10-11 / P3 F 1 5.17 x 1010 1.93 x 10-11 / P3 G 1 3.98 x 1010 2.51 x 10-11 / K7 A 0 5.11 x 1010 < 1.96 x 10-11 / K7 B 0 1.4 x 1010 < 7.14 x 10-11 / K7 C 0 3.19 x 1010 < 3.13 x 10-11 / K7 D 1 3.47x 1010 2.88 x 10-11 / K7 F 3 3.04 x 1010 3.29 x 10-11 / K7 G 0 2.85 x 1010 < 3.51 x 10-11",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 3.29e-11,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test F (nested transcendental functions), cache off, fluence 3.04E10 /cm2, 3 upsets",
+          "source_quotes": [
+            {
+              "quote": "TABLE III Proton SEU (Cache Off) Results — DUT Test Number of Upsets Fluence (cm2/sec) Cross Section (cm2): P3 A 1 6.53 x 1010 1.53 x 10-11 / P3 B 0 5.3 x 1010 < 1.89 x 10-11 / P3 C 0 4.7 x 1010 < 2.13 x 10-11 / P3 D 1 7.7 x 1010 1.3 x 10-11 / P3 F 1 5.17 x 1010 1.93 x 10-11 / P3 G 1 3.98 x 1010 2.51 x 10-11 / K7 A 0 5.11 x 1010 < 1.96 x 10-11 / K7 B 0 1.4 x 1010 < 7.14 x 10-11 / K7 C 0 3.19 x 1010 < 3.13 x 10-11 / K7 D 1 3.47x 1010 2.88 x 10-11 / K7 F 3 3.04 x 1010 3.29 x 10-11 / K7 G 0 2.85 x 1010 < 3.51 x 10-11",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 3.51e-11,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Test G (MMX functions 0-3), cache off, fluence 2.85E10 /cm2, 0 upsets",
+          "source_quotes": [
+            {
+              "quote": "TABLE III Proton SEU (Cache Off) Results — DUT Test Number of Upsets Fluence (cm2/sec) Cross Section (cm2): P3 A 1 6.53 x 1010 1.53 x 10-11 / P3 B 0 5.3 x 1010 < 1.89 x 10-11 / P3 C 0 4.7 x 1010 < 2.13 x 10-11 / P3 D 1 7.7 x 1010 1.3 x 10-11 / P3 F 1 5.17 x 1010 1.93 x 10-11 / P3 G 1 3.98 x 1010 2.51 x 10-11 / K7 A 0 5.11 x 1010 < 1.96 x 10-11 / K7 B 0 1.4 x 1010 < 7.14 x 10-11 / K7 C 0 3.19 x 1010 < 3.13 x 10-11 / K7 D 1 3.47x 1010 2.88 x 10-11 / K7 F 3 3.04 x 1010 3.29 x 10-11 / K7 G 0 2.85 x 1010 < 3.51 x 10-11",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.6e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SEFI, cache on, 600 MHz (rated speed). Read from Figure 13.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13. SEFI cross section of the AMD K7 processor as a function of the operating clock speed.",
+              "page": 20
+            },
+            {
+              "quote": "Figures 12 and 13 show the Pentium III and AMD K7, respectively, SEFI cross sections as a function of the processor speed with various cache states. It is quite obvious from this figure that the cache represents the most sensitive region of the device and its operation causes the SEFI rate to increase by approximately a factor of 3 to 10 in magnitude. There is approximately a factor of three difference between the P3 and K7 SEFI cross sections, with the K7 being higher.",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 3.5e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SEFI, cache on, 650 MHz. Read from Figure 13.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13. SEFI cross section of the AMD K7 processor as a function of the operating clock speed.",
+              "page": 20
+            },
+            {
+              "quote": "Figures 12 and 13 show the Pentium III and AMD K7, respectively, SEFI cross sections as a function of the processor speed with various cache states. It is quite obvious from this figure that the cache represents the most sensitive region of the device and its operation causes the SEFI rate to increase by approximately a factor of 3 to 10 in magnitude. There is approximately a factor of three difference between the P3 and K7 SEFI cross sections, with the K7 being higher.",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.8e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SEFI, cache on, 900 MHz. Read from Figure 13.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13. SEFI cross section of the AMD K7 processor as a function of the operating clock speed.",
+              "page": 20
+            },
+            {
+              "quote": "Figures 12 and 13 show the Pentium III and AMD K7, respectively, SEFI cross sections as a function of the processor speed with various cache states. It is quite obvious from this figure that the cache represents the most sensitive region of the device and its operation causes the SEFI rate to increase by approximately a factor of 3 to 10 in magnitude. There is approximately a factor of three difference between the P3 and K7 SEFI cross sections, with the K7 being higher.",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 3e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SEFI, cache on, 1000 MHz. Read from Figure 13.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13. SEFI cross section of the AMD K7 processor as a function of the operating clock speed.",
+              "page": 20
+            },
+            {
+              "quote": "Figures 12 and 13 show the Pentium III and AMD K7, respectively, SEFI cross sections as a function of the processor speed with various cache states. It is quite obvious from this figure that the cache represents the most sensitive region of the device and its operation causes the SEFI rate to increase by approximately a factor of 3 to 10 in magnitude. There is approximately a factor of three difference between the P3 and K7 SEFI cross sections, with the K7 being higher.",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.7e-10,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SEFI, cache off, 600 MHz. Read from Figure 13.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13. SEFI cross section of the AMD K7 processor as a function of the operating clock speed.",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 6.5e-10,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SEFI, cache off, 650 MHz. Read from Figure 13.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13. SEFI cross section of the AMD K7 processor as a function of the operating clock speed.",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 2.4e-10,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SEFI, cache off, 900 MHz. Read from Figure 13.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13. SEFI cross section of the AMD K7 processor as a function of the operating clock speed.",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 7.5e-10,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SEFI, cache off, 1000 MHz. Read from Figure 13.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13. SEFI cross section of the AMD K7 processor as a function of the operating clock speed.",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.7e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Exceptions, cache on, 650-700 MHz. Read from Figure 14 (captioned 'Figure 12').",
+          "source_quotes": [
+            {
+              "quote": "Figure 12. Exception cross section of the Pentium III and AMD K7 processors as a function of the operating clock speed.",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.5e-10,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Exceptions, cache off, 600-700 MHz; about 1.0E-10 to 2.0E-10 cm2. Read from Figure 14.",
+          "source_quotes": [
+            {
+              "quote": "Figure 12. Exception cross section of the Pentium III and AMD K7 processors as a function of the operating clock speed.",
+              "page": 20
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "SEFI and exception cross sections are read off Figures 13 and 14 (plots only); 2 significant figures, confidence low.",
+        "K7 parts could only be run at their rated speed because the motherboards could not be clocked down, so no speed dependence could be separated from part-to-part variation.",
+        "The high core-supply current transients (tens of amperes) were not seen in all K7 parts and not consistently across a speed family; AMD would not supply foundry information.",
+        "Very few SEU events were observed; four of six Table III rows are no-event limits.",
+        "No SEL was observed under 189.9 MeV proton irradiation, but a proton test yields no LET threshold; the SEL record therefore carries bound null with the no-event fluences described in condition rather than a numeric lower bound."
+      ],
+      "notes": "Rated speeds tested: 600, 650 (x2), 900, 1000 (x2) MHz - six devices. Two events required a hard power cycle. The report notes the K7 SEFI cross section is roughly 3x higher than the Pentium III."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 2
+  }
+}

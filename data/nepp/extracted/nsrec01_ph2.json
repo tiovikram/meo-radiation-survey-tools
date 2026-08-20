@@ -1,0 +1,500 @@
+{
+  "document": {
+    "reference": "nsrec01_ph2.pdf",
+    "title": "Development of a Test Methodology for Single Event Transients (SET) in Linear Devices",
+    "date": "2001-07-17",
+    "document_number": null,
+    "authors": ["Christian Poivey", "James W. Howard, Jr.", "Steve Buchner", "Kenneth A. LaBel", "James D. Forney", "Hak S. Kim", "Arheindal Assad"],
+    "test_facility": "Brookhaven National Laboratory (BNL) Tandem Van de Graaff (comparators); Texas A&M cyclotron (LM124); NRL dye laser pumped by YLF laser (590 nm, 3 ps, max 5 nJ)",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "LM139",
+      "manufacturer": "National Semiconductor (NSC)",
+      "function": "Voltage Comparator",
+      "technology": "Linear bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 4.0e-4,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "comparator",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": 3.5,
+          "provenance": "measured",
+          "condition": "Vcc = +/-5 V, low differential input voltage dVi = 0.05 to 0.2 V, BNL heavy ions at normal incidence (no tilted beam). Cross section plateaus above LET ~11 MeV*cm2/mg. Worst-case transient is a saturated rail-to-rail pulse with FWMH < 3.5 us.",
+          "source_quotes": [
+            {
+              "quote": "Fig. 4. LM139 cross section curve for different values of δVi.",
+              "page": 6
+            },
+            {
+              "quote": "At high LET and low δ Vi, the transients are saturated as shown in Fig. 3. The two devices showed a strong correlation between the input bias conditions and the SET sensitivity.",
+              "page": 2
+            },
+            {
+              "quote": "The worst case transient is a negative going or positive going rail to rail and saturated transient (FWMH < 3.5 µ s). This transient could be obtained with a low δ Vi (< 0.6 V), and a high heavy ion LET (> 20 MeVcm2/mg) or a high laser energy (>10 pJ).",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-4,
+          "xs_at_let_mev_cm2_mg": 60.0,
+          "xs_basis": "comparator",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Vcc = +/-5 V, high differential input voltage dVi = 2 V (least sensitive bias), I ion at LET 60 MeV*cm2/mg; curve is still rising at the highest LET measured",
+          "source_quotes": [
+            {
+              "quote": "Fig. 4. LM139 cross section curve for different values of δVi.",
+              "page": 6
+            },
+            {
+              "quote": "We can see in these figures the smaller δ Vi is, the higher the SET sensitivity is.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "all LM139 cross sections read from Fig. 4 (log sigma axis 1e-7 to 1e-3 cm2/comparator, linear LET axis 0-60); 2 significant figures, figure-derived; no tabulated cross-section values appear anywhere in the paper",
+        "cross-section basis is per comparator, not per device (the LM139 is a quad comparator)",
+        "the dVi = 2 V curve has not plateaued at the highest LET measured (60), so its 1e-4 value is xs_at_let, not a saturation value",
+        "down-arrow no-event limits appear at low LET in Fig. 4 but are not resolvable to a numeric threshold, so LET thresholds are left null rather than guessed",
+        "the paper notes that tilted-beam (effective LET) points do not fall on the cross-section curves for these devices, so effective-LET data are unreliable - BNL runs used no tilted beam",
+        "sample size and lot date codes are not given for any device in this paper"
+      ],
+      "notes": "Transient polarity follows the sign of dVi: positive dVi gives negative-going pulses and vice versa. At dVi < 0.7 V more than 90% of transients are rail to rail; above 1 V none are. Pull-up resistor affects transient duration but not sensitivity. Laser work identified the second stage of the input differential amplifier (Q2/Q3) plus input transistors Q1/Q4 as the sensitive regions for the LM139."
+    },
+    {
+      "part_number": "HS139",
+      "manufacturer": "Intersil",
+      "function": "Voltage Comparator (TID-hardened version, not SET hardened)",
+      "technology": "Linear bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 4.0e-4,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "comparator",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": 5.0,
+          "set_duration_us": 3.5,
+          "provenance": "measured",
+          "condition": "Vcc = +/-5 V, low differential input voltage dVi (0.05 to 0.3 V), BNL heavy ions at normal incidence; cross section plateaus above LET ~19 MeV*cm2/mg. Saturated rail-to-rail transient (Fig. 3 shows a +5 V to -5 V excursion recovering over roughly 8 us, FWMH < 3.5 us).",
+          "source_quotes": [
+            {
+              "quote": "Fig. 5. HS139 cross section curve for different values of δVi.",
+              "page": 6
+            },
+            {
+              "quote": "Fig. 3. HS 139, example of a saturated rail to rail transient.",
+              "page": 6
+            },
+            {
+              "quote": "The worst case transient is a negative going or positive going rail to rail and saturated transient (FWMH < 3.5 µ s). This transient could be obtained with a low δ Vi (< 0.6 V), and a high heavy ion LET (> 20 MeVcm2/mg) or a high laser energy (>10 pJ).",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "saturated cross section read from Fig. 5 (log sigma axis 1e-7 to 1e-3 cm2/comparator, LET axis 0-40); 2 significant figures, figure-derived",
+        "set_amplitude_volts 5.0 is the magnitude of the rail-to-rail excursion read from Fig. 3 (output swings from +5 V to about -5 V); the schema has no field for a rail-to-rail span",
+        "the tested HS139 is the pre-SET-hardened version; an SET hardened part was available at publication - heritage data for the hardened version must not be conflated with this",
+        "per-dVi thresholds shown as down arrows in Fig. 5 near LET 2.9 to 9 are not resolvable to numeric values and are left null"
+      ],
+      "notes": "Laser results show the second stage of the input differential amplifier (Q2 for positive dVi, Q3 for negative dVi) is the most sensitive region; unlike the LM139, the HS139 input transistors Q1/Q4 are significantly less sensitive."
+    },
+    {
+      "part_number": "LM124",
+      "manufacturer": "National Semiconductor (NSC)",
+      "function": "Operational Amplifier",
+      "technology": "Linear bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 42.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Voltage comparator application, worst case bias Vcc = +/-15 V and dVi = 0.05 V, TAMU heavy ions: exactly one event observed at LET 42 MeV*cm2/mg - the lowest LET at which any event was seen in this application",
+          "source_quotes": [
+            {
+              "quote": "The LM124 exhibits a very low sensitivity when it is used as a voltage comparator. In the worst case condition (Vcc=+/-15V and δ Vi=0.05V) only one event was observed at the LET of 42 MeVcm2/mg.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.0e-6,
+          "xs_at_let_mev_cm2_mg": 60.0,
+          "xs_basis": "amplifier",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": 2.0,
+          "set_duration_us": 0.1,
+          "provenance": "measured",
+          "condition": "Voltage comparator application, Vcc = +/-15 V, dVi = 0.05 V, LET 60 MeV*cm2/mg. 99% of transients are small positive-going (up to the +Vcc rail) with maximum amplitude 2 V and maximum FWMH 100 ns; the remaining 1% are large negative-going transients with amplitude > 10 V and duration > 10 us.",
+          "source_quotes": [
+            {
+              "quote": "At the 60 MeVcm2/mg LET, the SET cross section is 6 x 10−6 cm2/amplifier. 99% of transients are small positive going (up to the +Vcc rail) transients. The maximum voltage amplitude is 2V and the maximum Full Width at Middle Height (FWMH) is 100 ns. The remaining 1% of transients are large negative going transients with a voltage amplitude larger than 10V and a duration longer than 10 µ s.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.0e-7,
+          "xs_at_let_mev_cm2_mg": 60.0,
+          "xs_basis": "amplifier",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Voltage comparator application, power supply +5/0 V, LET 60 MeV*cm2/mg: sensitivity significantly lower than at +/-15 V; cross section stated as an upper limit",
+          "source_quotes": [
+            {
+              "quote": "When the power supply voltage is +5/0V, the sensitivity is significantly lower. The SET cross section at the LET of 60 MeVcm2/mg is lower than 5 x 10−7 cm2/amplifier.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.86,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-5,
+          "xs_at_let_mev_cm2_mg": 30.0,
+          "xs_basis": "amplifier",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": 15.0,
+          "set_duration_us": 1.5,
+          "provenance": "measured",
+          "condition": "Non-inverting gain x101 application, Vcc = +/-15 V, input voltage 0.05 V and 0.1 V - the worst-case LM124 configuration. Typical low-LET transient (Fig. 8, LET 2.86) is a large bipolar pulse whose positive component reaches the +Vcc rail with 1.5 us FWMH and whose negative component is under 0.5 V.",
+          "source_quotes": [
+            {
+              "quote": "Fig. 7 shows the SET cross section curve for the non-inverting gain of 101 application. The LET threshold is lower than 2.86 MeVcm2/mg and the cross section at the LET of 30 MeVcm2/mg is 10−5 cm2/amplifier. These worst case results have been obtained with a +/-15V power supply voltage for both input voltages investigated.",
+              "page": 2
+            },
+            {
+              "quote": "The transient’s positive going component goes up to the +Vcc rail and has a 1.5 µ s FWMH. The transient’s negative going component has a less than 0.5V amplitude.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 9.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Non-inverting gain and voltage follower applications, power supply +5/0 V, HIGH input voltages: no event observed at LET 9 MeV*cm2/mg (Ar), only a few events at LET 30 (Kr)",
+          "source_quotes": [
+            {
+              "quote": "When the power supply voltage is +5/0V, the SET sensitivity is significantly lower for high input voltages. In these conditions, no event has been observed at the LET of 9 MeVcm2/mg and only a few events have been observed at the LET of 30 MeVcm2/mg.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": 30.0,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": -3.0,
+          "set_duration_us": 10.0,
+          "provenance": "measured",
+          "condition": "Non-inverting gain x11 application, Vcc = +/-15 V, input 0.1 V, LET 30 MeV*cm2/mg (Kr): large bipolar transient whose negative-going component reaches 3 V amplitude and lasts longer than 10 us (duration recorded as a lower bound)",
+          "source_quotes": [
+            {
+              "quote": "When the application gain is lower the transient’s negative going component becomes larger as shown in Fig. 9 for the non inverting gain of 11 application, its maximum voltage amplitude is 3V and its duration is greater than 10 µ s.",
+              "page": 2
+            },
+            {
+              "quote": "Fig. 9. LM124, Non-inverting gain x11 application, large bipolar transient at high LET with a small positive going component, LET = 30 MeVcm2/mg, Vcc = +/- 15V, V+ = 0.1V.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": 30.0,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": 2.0,
+          "set_duration_us": 10.0,
+          "provenance": "measured",
+          "condition": "Long-duration positive-going transient type, seen only at high LET (up to 35% of all transients); worst-case amplitude 2 V and maximum FWMH larger than 10 us (duration recorded as a lower bound). Attributed to the internal compensation capacitor Cc via transistors Q8/Q9.",
+          "source_quotes": [
+            {
+              "quote": "The worst case amplitude of long duration transients is 2V and their maximum FWMH is larger than 10 µ s. A typical waveform of a long duration transient is shown in Fig. 10.",
+              "page": 3
+            },
+            {
+              "quote": "Second, long duration positive going transients that only appear at high LET and could represent up to 35% of the total number of transients.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": 2.0,
+          "set_duration_us": 0.6,
+          "provenance": "measured",
+          "condition": "Small positive-going transient type; marginal at low LET, up to 25% of all transients at high LET. Worst-case amplitude 2 V, worst-case FWMH 600 ns.",
+          "source_quotes": [
+            {
+              "quote": "The worst case amplitude of a small transient is 2V. The worst case FWMH is 600 ns.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": 64.0,
+          "set_amplitude_volts": -3.5,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "NRL pulsed laser (590 nm, 3 ps, 5 um spot) on transistor Q12, voltage comparator application, Vcc = +/-15 V, V+ = 0.05 V, V- = 0 V: large negative-going transient. Fig. 12 shows the output falling from about +14 V to about -3.5 V with a recovery ramp of roughly 70 us.",
+          "source_quotes": [
+            {
+              "quote": "A typical negative going transient for the comparator application is shown in Fig. 12. This transient is obtained when the transistor Q12 is irradiated with a 64 pJ laser beam.",
+              "page": 3
+            },
+            {
+              "quote": "Fig. 12. LM124, voltage comparator application, typical large negative going transient, Transistor Q12 irradiated with a 64 pJ laser beam, Vcc = +/- 15V, V+ = 0.05V, V- = 0V.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": 214.0,
+          "set_amplitude_volts": -7.0,
+          "set_duration_us": 20.0,
+          "provenance": "measured",
+          "condition": "NRL pulsed laser on transistors Q5/Q6, non-inverting gain x101 application, Vcc = +/-15 V, V+ = 0.05 V: bipolar transient whose negative-going component reaches 7 V amplitude with about 20 us FWMH. Amplitude of the negative component shrinks as laser energy is reduced.",
+          "source_quotes": [
+            {
+              "quote": "A typical bipolar transient for the non-inverting gain application is shown in Figure 13. This transient is obtained when the transistors Q5/Q6 are irradiated with a 214 pJ laser beam. We can see that at this high laser energy, the negative going component is significant: the voltage amplitude is 7V and the FWMH is about 20 µ s.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "cross sections are per amplifier for the LM124 and per comparator for the LM139/HS139; xs_basis records which",
+        "LET threshold 2.86 is 'lower than 2.86 MeVcm2/mg' - an upper bound at the lowest LET tested (Ne at TAMU), not a measured threshold",
+        "the paper explicitly warns that the effective-LET (cosine) concept does NOT hold for these devices: tilted-beam points give higher cross sections than expected (visible in Fig. 7), so any effective-LET value here is suspect",
+        "several set_duration_us values are stated as 'greater than 10 us' or 'larger than 10 us'; recorded as 10.0 with the inequality captured in condition, since the schema has no duration bound field",
+        "the >10 V amplitude of the rare large negative-going transients in the comparator application could not be captured completely because the oscilloscope time base was set for the small positive transients - the reported amplitudes for that class are truncated",
+        "the SET cross section at LET 30 for the non-inverting gain x101 is given as 1e-5 cm2/amplifier in the text; Fig. 7 shows the curve still rising to about 1e-5 at LET 43, so no saturation value can be claimed",
+        "sample sizes, lot date codes and fluences are not reported for any device"
+      ],
+      "notes": "Six laser-sensitive regions identified (Q5/Q6 and the 100 uA current source -> large positive or bipolar; Q8/Q9 -> small long-duration positive; Q12 and the 4 uA current source -> large negative; Q11 collector -> large negative or small bipolar). Voltage comparator application is the LEAST sensitive LM124 configuration, contrary to expectation; non-inverting gain and voltage follower are worst. Highest sensitivity always at +/-15 V supply with the lowest input voltages."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "This is a methodology paper reporting SET data on three devices; all numeric cross sections are either quoted in the narrative or read off Figs. 4, 5 and 7 - the paper contains no cross-section tables.",
+      "No TID or displacement-damage data in this document."
+    ],
+    "parts_claimed_by_index": 3
+  }
+}

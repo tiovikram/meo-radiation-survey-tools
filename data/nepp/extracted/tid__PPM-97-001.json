@@ -1,0 +1,59 @@
+{
+  "document": {
+    "reference": "tid/PPM-97-001.pdf",
+    "title": "Radiation Report on: DAC8800",
+    "date": "1996-10-17",
+    "document_number": "PPM-97-001",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "DAC8800",
+      "manufacturer": "PMI",
+      "function": "Octal 8-bit D-to-A Converter",
+      "technology": "CMOS",
+      "lot_date_code": "9351",
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 1.0,
+          "bound": "failed_at",
+          "failed_at_krad": 1.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated and annealed under bias per Figure 1: VDD = 12 VDC, logic/reference rails 5 VDC, all pull-up/pull-down resistors 2 kohm",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0042, 0.0164],
+          "annealing": "48 h at 25 C after 2 krad - 'a very small amount of recovery was observed in Icc and other parameters'; 168 h at 100 C after 3 krad - no rebound effects observed",
+          "source_quotes": [
+            {"quote": "After the 1 krad irradiation, both irradiated parts exceeded the maximum specification limit of 2.000 mA for Icch_ttl and Iccl_ttl. S/N 59 read 2.894 and 2.938 mA, respectively, and S/N 60 read 4.066 and 3.287 mA, respectively.", "page": 1},
+            {"quote": "The total dose radiation levels were 1, 2 and 3 krads. After the 2 krad irradiation, the parts were annealed at 25°C for 48 hours. The dose rate was between 0.015 and 0.059 krads/hour (see Table II for radiation schedule).", "page": 1},
+            {"quote": "After annealing for 48 hours at 25°C, a very small amount of recovery was observed in Icc and other parameters.", "page": 1},
+            {"quote": "After annealing at 100°C for 168 hours, no rebound effects were observed.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "document defines its dose unit as rads(SiO2), not rads(Si): 'The term rads, as used in this document, means rads(SiO2)'. No conversion factor is given, so the value is recorded unconverted and is NOT strictly krad(Si)",
+        "1 krad was the lowest level tested and the part already failed there, so the true tolerance is below 1 krad and is not bracketed by this test",
+        "post-1 krad electrical measurements were delayed 12 days due to test equipment problems, with the parts kept unbiased (shorted) during that period - room-temperature annealing may have occurred before the 1 krad readings were taken",
+        "dose_rate_range_rad_s is a unit conversion of the document's 0.015-0.059 krad/hour",
+        "Table II lists several annealing/measurement dates as 1995 while the surrounding irradiation dates are 1996; apparent typos in the scanned schedule"
+      ],
+      "notes": "MSFC control number 15373, charge number ER61130, 20-pin DIP. 3 parts total: 2 irradiated (SNs 59, 60), 1 control (SN 58). Failures at 1 krad: Icch_ttl/Iccl_ttl and Icch_cmos/Iccl_cmos above limits, PSRR_B through PSRR_H marginally below limits. At 2 krad also s_PD (91.1 mW S/N 59, 90.8 mW S/N 60 vs 24.0 mW limit) plus several DNL/VZSW/TE channels. At 3 krad the same degradation with approximately the same readings. Manufacturer guaranteed no radiation tolerance/hardness. Specification limits are manufacturer pre-irradiation data-sheet limits. Page numbers cited are PDF page numbers."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Dose unit is rads(SiO2) per the document's own footnote, which does not match the schema's krad(Si) convention; recorded as-is with a flag rather than converted with an assumed factor."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

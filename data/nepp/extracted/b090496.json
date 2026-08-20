@@ -1,0 +1,129 @@
+{
+  "document": {
+    "reference": "b090496.pdf",
+    "title": "Heavy Ion SEU Results on NSC CLAy-31 (Test synopsis V. 2.1)",
+    "date": "1996-11-07",
+    "document_number": "b090496",
+    "authors": [],
+    "test_facility": "Brookhaven National Laboratory (BNL) heavy ions, 4 and 22 September 1996",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "CLAy-31",
+      "manufacturer": "National Semiconductor",
+      "function": "RAM-based Field Programmable Gate Array (64Kx1 configuration RAM, 3136 usable gates; tested as 3022-stage shift register)",
+      "technology": "CS065 CMOS",
+      "lot_date_code": "F006E0920, wafer 4",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 5.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 8.0e-7,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per shift register (Fig. 1 caption says per shift register stage)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Data errors (SEU in 3022-stage shift register); dynamic mode, 1 MHz clock, Vcc = 5 V, ~25 C vacuum chamber ambient; fluence 1E6 particles/cm2 for LET threshold tests",
+          "source_quotes": [
+            {
+              "quote": "Data errors are shown in Figure 1. LETth is ~5 MeV*cm2/mg. Saturation cross section is ~8E-7cm2 per shift register.",
+              "page": 2
+            },
+            {
+              "quote": "Figure 1: CLAy-31 Data Error Cross Section per Shift Register Stage.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 5.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 7.0e-8,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit of configuration RAM",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Single Event Reconfiguration (SER) - upset of the configuration RAM requiring reload; dynamic mode, Vcc = 5 V, ~25 C",
+          "source_quotes": [
+            {
+              "quote": "SERs were observed as noted in Figure 2. LETth is again ~5 MeV*cm2/mg. Saturation cross section is ~7E-8cm2 per bit of configuration RAM.",
+              "page": 2
+            },
+            {
+              "quote": "Figure 2: CLAy-31 Configuration Error Cross Section per bit.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEL tests at Vcc = 5 V and 5.5 V, 70 C, fluence 1E6 particles/cm2; nominal Icc 22 mA, latchup trip arbitrarily defined at 80 mA. Step-wise Icc increases up to 80-177 mA were counted as SEL during testing but the authors conclude they were probably clearable by reconfiguration (snapback or internal-node reconfiguration) and would not require a power reset.",
+          "source_quotes": [
+            {
+              "quote": "SEU tests were performed with a nominal Vcc of 5V at the vacuum chamber ambient temperature (~25C), while SEL tests were performed at both 5 and 5.5V at a temperature of 70C. Particle fluences for LET threshold tests and for SEL were at 1E6 particles/cm2.",
+              "page": 1
+            },
+            {
+              "quote": "On several occasions, however, Icc continued its stepwise increase until current consumption limit for SEL was trigerred. On analysis, though this event (>80 mA) was treated as SEL during testing, it would probably be cleared by a reconfiguration and would not require a power reset. Maximum currents observed were between 80 and 177 mA.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SEU/SER threshold and saturated cross-sections are approximate ('~') values stated in the text as read from Figures 1 and 2; no numeric table is given.",
+        "xs_basis ambiguity: narrative says '~8E-7 cm2 per shift register' but the Figure 1 caption says 'per Shift Register Stage' (3022 stages) - a factor-of-3022 difference. Recorded the narrative value.",
+        "SEL records: current-limit trips (>80 mA) were logged as SEL during test but the authors conclude the anomalous stepwise Icc increase is probably NOT true latchup (snapback or internal reconfiguration). No SEL LET threshold or cross-section is stated. Mutually exclusive readings: destructive/true SEL vs. clearable configuration anomaly.",
+        "Ion set: F-19 3.38, Si-28 7.88, Cl-35 11.4, Ni-58 26.6, Br-79 37.2, I-127 59.9 MeV*cm2/mg; intermediate LETs by angle."
+      ],
+      "notes": "SER (Single Event Reconfiguration) is an upset of the configuration RAM causing a functional reconfiguration of the device; classified here as SEFI. No TID or displacement-damage data in this document. Proton SEU tests were stated as planned for 12/96 but are not reported here."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

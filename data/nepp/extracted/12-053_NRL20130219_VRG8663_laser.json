@@ -1,0 +1,94 @@
+{
+  "document": {
+    "reference": "12-053_NRL20130219_VRG8663_laser.pdf",
+    "title": "Pulsed-laser Test Report of the VRG8663 Linear Regulator",
+    "date": "2013-02-19",
+    "document_number": "12-053",
+    "authors": ["Dakai Chen", "Michael Campola", "Ted Wilcox", "Anthony Phan", "Sana Rezgui"],
+    "test_facility": "Naval Research Laboratory pulsed-laser facility (YLF laser, 590 nm, 1/e penetration depth 2 um, beam diameter 1.7 um)",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "VRG8663",
+      "manufacturer": "Aeroflex Plainview",
+      "function": "Negative adjustable low dropout (LDO) voltage regulator, 3.0 A (RH1185 die)",
+      "technology": "Bipolar",
+      "lot_date_code": "0304, 0306",
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "dose_unit": "rad(Si)",
+          "condition": "High dose rate qualification level cited from the part's existing qualification, not measured in this study",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The part is total dose qualified at high dose rate to 100 krad(Si), and qualified at low dose rate (0.01 rad(Si)/s) to 50 krad(Si).", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "dose_unit": "rad(Si)",
+          "condition": "Low dose rate qualification level cited from the part's existing qualification, not measured in this study",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The part is total dose qualified at high dose rate to 100 krad(Si), and qualified at low dose rate (0.01 rad(Si)/s) to 50 krad(Si).", "page": 1}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 84.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Pulsed-laser at die location L6; Vin = -5 V, Vout = -3.3 V, Iout = 0.1 A, room temperature, DC operation. Laser threshold energy between 28 and 35 pJ, converted by the authors to equivalent heavy-ion LETs of 84 and 105 MeV-cm2/mg using empirical correlation data. Threshold bracketed as 84 < SET LETth-equivalent < 105 MeV-cm2/mg; let_threshold_mev_cm2_mg holds the lower edge (84), upper edge is 105.",
+          "source_quotes": [
+            {"quote": "We found that the SET threshold energy at L6 was between 28 and 35 pJ, which approximately corresponds to equivalent heavy ion LETs of 84 and 105 MeV·cm2/mg.", "page": 4},
+            {"quote": "The relationship between the laser energy and LET is calculated based on empirical data from previous experiments [2]. Many factors can cause deviations in the correlation, such as the overlayer metallization, feature size, sensitive volume dimensions, doping profile, etc. The corresponding LET values shown here are meant to provide a general indication of the nodal sensitivity.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "LET values are laser-energy equivalents from an empirical correlation, not heavy-ion measurements; the report explicitly cautions they are only a general indication of nodal sensitivity.",
+        "Higher laser energy corresponds to lower equivalent LET, so the bracket [28, 35] pJ maps to [105, 84] MeV-cm2/mg; recorded as between with 84 (lower edge) and 105 (upper edge).",
+        "Photomicrograph in Figure 5 is captioned 'Photomicrograph of the RH1085 die' while the device text describes an RH1185 die - likely a typo in the caption.",
+        "Pulsed laser is not an ionising-dose or heavy-ion beam, so no cross-section can be derived from these runs."
+      ],
+      "notes": "Five sensitive die locations found (L1-L6, L5 omitted as similar to L4). Worst case transients at L1: amplitude -1.5 V and pulse width 0.7 us FWHM at laser energy 110 pJ. Laser energy was fixed at 110 pJ for the majority of runs; only L6 was energy-swept, so only L6 yields a threshold."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

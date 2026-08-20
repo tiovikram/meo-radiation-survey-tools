@@ -1,0 +1,85 @@
+{
+  "document": {
+    "reference": "tid/VdG10DEC_MSK5900.pdf",
+    "title": "Total Ionizing Dose Test of the MSK5900 Linear Voltage Regulator",
+    "date": "2011-01-20",
+    "document_number": "VdG10DEC_MSK5900",
+    "authors": ["Anthony Phan", "Mike Xapsos"],
+    "test_facility": "Low dose rate gamma ray facility, NASA Goddard Space Flight Center",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "MSK5900",
+      "manufacturer": "M.S. Kennedy Corporation",
+      "function": "Linear Voltage Regulator",
+      "technology": "Bipolar",
+      "lot_date_code": "1020",
+      "sample_size": 7,
+      "tid": [
+        {
+          "value_krad": 35.0,
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Dropout voltage (spec 0.7 V maximum); devices #1-4 biased with supply voltage at +10 V during irradiation and annealing",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": "1 week at room temperature; dropout voltage did not recover (biased devices 0.73, 0.72, 0.74, 0.74 V post-anneal)",
+          "source_quotes": [
+            {"quote": "The dropout voltage appeared to go slightly out of specs at the highest dose of 50 krad-Si. All other electrical parameters remained within specs up to and including 50 krad-Si.", "page": 4},
+            {"quote": "Dropout Voltage (V) Spec: 0.7 V Maximum ... 1 0.68 0.68 0.68 0.68 0.68 0.66 0.73 0.73 / 2 0.67 0.67 0.67 0.67 0.67 0.65 0.72 0.72 / 3 0.69 0.69 0.69 0.69 0.69 0.67 0.74 0.74 / 4 0.68 0.69 0.68 0.69 0.69 0.67 0.74 0.74", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 35.0,
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Dropout voltage (spec 0.7 V maximum); devices #6-8 with all pins grounded during irradiation and annealing",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": "1 week at room temperature; dropout voltage did not recover (grounded devices 0.74, 0.75, 0.74 V post-anneal)",
+          "source_quotes": [
+            {"quote": "Dropout Voltage (V) Spec: 0.7 V Maximum ... 6 0.68 0.69 0.69 0.69 0.69 0.66 0.70 0.74 / 7 0.70 0.70 0.70 0.70 0.70 0.67 0.74 0.75 / 8 0.68 0.68 0.68 0.69 0.68 0.66 0.73 0.74", "page": 6},
+            {"quote": "During irradiation and annealing 4 devices (#1-4) were biased with the supply voltage at +10 V. Three other devices (#6-8) had all pins grounded. One device (#5) was used as a control.", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All electrical parameters other than dropout voltage (input voltage range, feedback voltage, quiescent current, line and load regulation, shutdown threshold, shutdown hysteresis); both bias configurations (+10 V biased and all pins grounded)",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": "1 week at room temperature",
+          "source_quotes": [
+            {"quote": "All other electrical parameters remained within specs up to and including 50 krad-Si.", "page": 4},
+            {"quote": "The electrical parameters generally showed little effect due to total dose up to a dose of 50 krad-Si.", "page": 8}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "The report's summary tables average across both bias configurations (4 biased at +10 V and 3 all-pins-grounded). Per rule 4 the dropout-voltage result has been split by bias condition using the per-device table; both conditions exceed the 0.7 V spec at 50 krad.",
+        "Grounded device #6 reads exactly 0.70 V at 50 krad (at the spec limit, not above it) yet degrades to 0.74 V after anneal - the failure is marginal at 50 krad for that unit.",
+        "Table header 'Input Voltage Range High (V) Spec: 7.5 V Maximum' contains values around 3.2 V, which do not plausibly belong to that parameter - suspected mislabelled table. No value extracted from it.",
+        "Table I lists 'Dose Levels (krad-Si): 5, 10, 15, 20, 35, 50' - 50 krad was the last dose point, so no upper failure level exists for the other parameters.",
+        "Dropout voltage is worse after the 1-week room-temperature anneal than immediately post-irradiation (rebound/reverse annealing), including in the control device (0.68 -> 0.74 V), which suggests a measurement-setup shift rather than pure radiation damage."
+      ],
+      "notes": "8 devices total: #1-4 biased at +10 V, #6-8 all pins grounded, #5 control. sample_size counts the 7 irradiated units. Full part number 5962R0522001KSA, 12-pin surface mount."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

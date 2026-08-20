@@ -1,0 +1,318 @@
+{
+  "document": {
+    "reference": "B012605_28C010.pdf",
+    "title": "SEE Testing of 28C010T EEPROM (Maxwell)",
+    "date": "2005-01-26",
+    "document_number": "B012605_28C010",
+    "authors": ["Stephen Buchner", "Chris Palor"],
+    "test_facility": "Brookhaven National Laboratory",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "28C010",
+      "manufacturer": "Maxwell",
+      "function": "1M EEPROM (128K x 8-bit), radiation hardened",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "dose_unit": "rad(Si)",
+          "condition": "Vendor/device-description hardness claim quoted in the Device Description section; no TID irradiation was performed in this report.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The part is a 1M EEPROM (128K X 8-bit) that is radiation hardened:\n  TID >100 krad\n  SEU>90 MeV.cm2/mg in READ mode\n  SEU=18 MeV.cm2/mg in WRITE mode.", "page": 2}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 90.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "READ mode, 2 of the 3 parts tested showed no SEUs at LET = 90 MeV*cm2/mg. Data pattern AA (10101010) written to one quarter of memory and read continuously during exposure.",
+          "source_quotes": [
+            {"quote": "Three parts were tested. Two of them exhibited no SEUs during the READ cycle at a LET=90 MeV.cm2/mg.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 20.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2.8e-6,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "READ mode, the one anomalous ('third') part of the three, which was sensitive to burst-error SEUs. Summary states the threshold is 'around 20 MeV.cm2/mg'. Saturated cross-section read off Fig. 1 where the curve plateaus over effective LET 60-84 MeV*cm2/mg.",
+          "source_quotes": [
+            {"quote": "The third part was sensitive to SEUs during the READ cycle. Fig. 1 shows a plot of cross section vs LET.", "page": 2},
+            {"quote": "These parts are supposed to be radiation hardened. Two of them behave as advertised, but the third one was sensitive to single events consisting of bursts of errors during the READ mode. The LET threshold for that part is around 20 MeV.cm2/mg.", "page": 3},
+            {"quote": "Fig. 1. SEU cross-section as a function of effective ion LET for one of the EEPROMs. Note each event consisted of a burst of one or more errors.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-7,
+          "xs_at_let_mev_cm2_mg": 26.58,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "READ mode, anomalous third part; cross-section read from Fig. 1 at effective LET 26.58 MeV*cm2/mg (Ni-58, 265 MeV).",
+          "source_quotes": [
+            {"quote": "Fig. 1. SEU cross-section as a function of effective ion LET for one of the EEPROMs. Note each event consisted of a burst of one or more errors.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.1e-6,
+          "xs_at_let_mev_cm2_mg": 37.47,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "READ mode, anomalous third part; cross-section read from Fig. 1 at effective LET 37.47 MeV*cm2/mg (Br-81, 278 MeV).",
+          "source_quotes": [
+            {"quote": "Fig. 1. SEU cross-section as a function of effective ion LET for one of the EEPROMs. Note each event consisted of a burst of one or more errors.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.3e-6,
+          "xs_at_let_mev_cm2_mg": 53.0,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "READ mode, anomalous third part; cross-section read from Fig. 1 at effective LET 53 MeV*cm2/mg (tilted I-127).",
+          "source_quotes": [
+            {"quote": "Fig. 1. SEU cross-section as a function of effective ion LET for one of the EEPROMs. Note each event consisted of a burst of one or more errors.", "page": 3},
+            {"quote": "Table 1 shows the number of errors recorded as a function of ion LET. For example, for LET = 53 MeV.cm2/mg there are seven events, the smallest having two errors (127-125) and the largest having 40 (71-31).", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.9e-6,
+          "xs_at_let_mev_cm2_mg": 59.73,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "READ mode, anomalous third part; cross-section read from Fig. 1 at effective LET 59.73 MeV*cm2/mg (I-127, 321 MeV, normal incidence).",
+          "source_quotes": [
+            {"quote": "Fig. 1. SEU cross-section as a function of effective ion LET for one of the EEPROMs. Note each event consisted of a burst of one or more errors.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.7e-6,
+          "xs_at_let_mev_cm2_mg": 84.2,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "READ mode, anomalous third part; cross-section read from Fig. 1 at effective LET 84.2 MeV*cm2/mg (tilted I-127).",
+          "source_quotes": [
+            {"quote": "Fig. 1. SEU cross-section as a function of effective ion LET for one of the EEPROMs. Note each event consisted of a burst of one or more errors.", "page": 3},
+            {"quote": "Table 1 ... 84.2  10,12,13,17,32,37,59,60,69,123,130,145,187,202", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 60.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-7,
+          "xs_at_let_mev_cm2_mg": 60.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "All three parts, LET = 60 MeV*cm2/mg, fluence 5e6 particles/cm2. Latch-up threshold current set at 50 mA against a 6 mA normal read current / 9 mA write current.",
+          "source_quotes": [
+            {"quote": "No SELs were observed in all three parts at a LET = 60 MeV.cm2/mg for a fluence of 5x106 particles/cm2.", "page": 2},
+            {"quote": "Normal operating current was 6 mA and the latchup threshold was set at 50 mA. During the WRITE operation, the current was 9 mA.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 84.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 84.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "LET = 84 MeV*cm2/mg at fluence 1e7 particles/cm2. The report caveats this point: the ion range at this tilted condition is short.",
+          "source_quotes": [
+            {"quote": "No latchup was observed at LET=84 MeV.cm2/mg for a fluence of 107 particles/cm2, but the short range of the ions is an issue.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 90.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "Vendor/device-description hardness claim for READ mode, quoted in the Device Description section. Not measured in this report.",
+          "source_quotes": [
+            {"quote": "SEU>90 MeV.cm2/mg in READ mode", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 18.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "Vendor/device-description SEU threshold for WRITE mode, quoted in the Device Description section. Not measured in this report - the report's stated goal included WRITE-mode SEU but no WRITE-mode results are presented.",
+          "source_quotes": [
+            {"quote": "SEU=18 MeV.cm2/mg in WRITE mode.", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "All numeric cross-sections in this record are figure-derived from Fig. 1 (page 3), read to 2 significant figures on a log axis spanning 1e-7 to 1e-5. Confidence is low.",
+        "Fig. 1 shows data for ONE device only (the anomalous third part); the other two parts showed no SEUs to LET 90 MeV*cm2/mg. Part-to-part variation across the three samples is enormous and the saturated cross-section applies only to the outlier.",
+        "Part-to-part contradiction: two parts show no SEU up to LET 90 while the third has an LET threshold of ~20 MeV*cm2/mg. Both readings are recorded here as separate see[] entries; they must not be averaged.",
+        "SEL entries carry DERIVED limiting cross-sections (1/fluence) per schema v2.7: 1/5e6 = 2.0e-7 cm2 at LET 60, and 1/1e7 = 1.0e-7 cm2 at LET 84.",
+        "The stated goal includes measuring SEU sensitivity 'during the WRITE function', but no WRITE-mode results are reported - only READ-mode SEU and SEL.",
+        "Table 1 gives cumulative burst error counts by LET but no per-run fluences, so no cross-sections can be derived from it arithmetically.",
+        "Part markings on the metal cover were '28C010TRPFE-12 RAD-SAMPLE'; the index part number is 28C010 and the report title says 28C010T.",
+        "LET 53, 75 and 84.2 MeV*cm2/mg are effective (tilted) LETs; the Ions Used table lists only three normal-incidence ions at 59.73, 37.47 and 26.58 MeV*cm2/mg.",
+        "No cross-section is reported at LET = 75 MeV*cm2/mg in Fig. 1 despite Table 1 listing burst errors there; the figure has a point near 2.7e-6 at ~75 which is captured as the 84.2 reading being indistinguishable at this resolution."
+      ],
+      "notes": "GSFC category assigned: Category 2 (recommended for spaceflight but may require mitigation). Flux set to 3e3 ions/cm2(/s) so that multiple events per read cycle were improbable. Each SEU event consisted of a burst of one or more sequential-address errors. Sample size 3 refers to the parts irradiated; the TID and WRITE-mode SEU numbers are vendor claims, not measurements."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "document": {
+    "reference": "tid/PPM-98-016.pdf",
+    "title": "Radiation Report on PE21198 (M83532/02D006BA) (LDC 9740)",
+    "date": "1998-05-08",
+    "document_number": "PPM-98-016",
+    "authors": [
+      "K. Sahu",
+      "S. Kniffin"
+    ],
+    "test_facility": "Co60 gamma ray source (GSFC); dose rate 0.300 to 1.250 kRad/hour (0.08 to 0.35 rad(Si)/s), effective dose rate 0.14 rad(Si)/s",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "PE21198",
+      "manufacturer": "Hytek/Pulse Engineering",
+      "function": "Delay line, 5 taps (nominal 10, 20, 30, 40, 50 ns)",
+      "technology": "Bipolar",
+      "lot_date_code": "9740",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All 15 DC parameters of Table III (Icc; voh_tap1-5; vol_tap1-5; Iih1; Iih2; Iil; V_CLAMP) measured after every dose step, all five irradiated parts (SN 328-332) under bias per Figure 1 (RL = 2 kOhm +/-5% 1/4 W, VDD = 5 V +/-0.5 V, VDD/2 = 2.5 V +/-0.1 V). All parts passed all tests to 100.0 krad(Si) with no significant degradation in any parameter. The report explicitly records 'Radiation sensitive parameters: None.'",
+          "dose_rate_rad_s": 0.14,
+          "dose_rate_range_rad_s": [0.08, 0.35],
+          "annealing": "168 hours at 25 C under bias after the 100.0 krad exposure; no significant change in any parameter.",
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 100.0 kRads. No significant degradation was noted in any parameter.\n\nAfter annealing the parts for 168 hours at 25°C, parts showed no significant change in any parameter.", "page": 1},
+            {"quote": "The total dose radiation levels were 10.0, 20.0, 30.0, 50.0, 75.0, and 100.0\nkRads.1 The dose rate was between 0.300 and 1.250 kRads/hour (0.08 to 0.35 Rads/s).", "page": 1},
+            {"quote": "Effective Dose Rate = 100,000 RADS/8 DAYS=520.8 RADS/HOUR=0.14 RADS/SEC", "page": 5},
+            {"quote": "       Radiation sensitive parameters: None.", "page": 7}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Propagation delay at the five taps (Tap 1 spec 8-10 ns, Tap 2 18-22 ns, Tap 3 28-32 ns, Tap 4 38-42 ns, Tap 5 47.5-52.5 ns), VCC = 5 V, VIN = 3 V pulse. Because of the bench complexity these were measured ONLY initially and after the final 168 h anneal, not at intermediate dose steps. Means moved from 10.2 / 20.6 / 30.4 / 40.8 / 50.7 ns initially to 10.4 / 20.7 / 30.4 / 41.1 / 50.9 ns after 100 krad(Si) plus anneal - Tap 1 at 10.4 ns is marginally ABOVE its 10 ns spec maximum, see flags.",
+          "dose_rate_rad_s": 0.14,
+          "dose_rate_range_rad_s": [0.08, 0.35],
+          "annealing": "168 hours at 25 C under bias; the only post-irradiation delay measurement is this post-anneal one.",
+          "source_quotes": [
+            {"quote": "3/ Due to the complexity of the bench setup needed to read the propogation delay, the measurements were only made initially and after final annealing.", "page": 7},
+            {"quote": " A     Tap 1      /3    ns    8      10      10.2      0.08                                                                                                 10.4    0.20\n B     Tap 2      /3    ns    18     22      20.6      0.14                                                                                                 20.7    0.33\n C     Tap 3      /3    ns    28     32      30.4      0.20                                                                                                 30.4    0.31\n D     Tap 4      /3    ns    38     42      40.8      0.22                                                                                                 41.1    0.23\nE Tap 5      /3      ns 47.5 52.5 50.7 0.80                                                                                                         50.9 0.87", "page": 7},
+            {"quote": "All parts passed all tests up to 100.0 kRads. No significant degradation was noted in any parameter.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Tap 1 propagation delay mean is 10.2 ns INITIALLY and 10.4 ns post-anneal, against a Table III specification maximum of 10 ns. The parts were therefore marginally out of the delay spec BEFORE irradiation, yet the narrative says all parts passed all tests during initial electrical measurements and up to 100 krad. Recorded as a pass per the narrative, flagged as an internal inconsistency; the delay shift attributable to radiation is only about 0.2 ns.",
+        "Iih1 mean wanders 0 -> 0 -> 0 -> -1 -> -1 -> 1 -> 6 -> 2 uA across the dose steps with standard deviations of 1-4.5 uA, against a 50 uA limit. The 6 uA excursion at 100 krad is the largest relative change in the table but is an order of magnitude inside spec, consistent with 'no significant degradation'.",
+        "Specification limits are the manufacturer's PRE-irradiation data-sheet limits; no post-irradiation limits were provided. The manufacturer guaranteed no radiation tolerance/hardness for this part.",
+        "Individual dose-step dose rates differ (0.500 kRad/h for the 10-30 krad steps, 0.300 for the 50 krad step, 1.250 for the 75 and 100 krad steps). Both the range and the stated effective rate are recorded per v2.7.",
+        "The two tid[] entries are per-parameter-group scopes of ONE campaign, not two independent tolerances.",
+        "100 krad(Si) is where testing STOPPED, not where the part failed; no failure level exists in this document.",
+        "The subject line writes the military part number as M83532/02D006BA while the body writes M83532/02D0006BA (an extra zero).",
+        "Only six samples total, of which five were irradiated and one (SN 327) was a control. The narrative says 'two parts were used as control samples' while Table I and the serial-number list identify exactly one control (SN 327). Recorded as one control, five irradiated.",
+        "No SEE or displacement-damage data in this document."
+      ],
+      "notes": "14-pin DIP metal case; tested for the Integral Spectrometer project (charge number C80777); test equipment A540; test engineer S. Archer-Davies. Dose steps 10, 20, 30, 50, 75, 100 krad(Si) run 1998-04-21 to 1998-04-28, anneal to 1998-05-06. A clean pass-through report: the part is insensitive to total dose at least to 100 krad(Si)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers are 1-based PDF page indices and match the printed footer numbers 1-7.",
+      "Table IV column headings are wide and were reflowed by pdftotext; the Tap 1-5 rows have blank cells for every intermediate dose step, confirmed by footnote 3 to be a deliberate omission rather than a parsing loss."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

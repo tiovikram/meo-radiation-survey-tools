@@ -1,0 +1,274 @@
+{
+  "document": {
+    "reference": "T121508_IRH7250.pdf",
+    "title": "SEE Test Report: Single event effects testing of the International Rectifier IRH7250 Power nMOSFET",
+    "date": "2008-12-15",
+    "document_number": "T121508_IRH7250",
+    "authors": [
+      "Jean-Marie Lauenstein",
+      "Hak Kim"
+    ],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune; normal beam incidence in air; flux 5e3 particles/cm2/s; fluence 1e5 to 3e5 p/cm2 per run",
+    "modality": "text",
+    "pages": 10
+  },
+  "parts": [
+    {
+      "part_number": "IRH7250",
+      "manufacturer": "International Rectifier",
+      "function": "26 A, 200 V n-channel vertical power MOSFET, 4th generation radiation-hardened HEXFET technology; TO-3 package delivered without lids",
+      "technology": "Vertical power nMOSFET (HEXFET, rad-hard 4th generation)",
+      "lot_date_code": null,
+      "sample_size": 10,
+      "see": [
+        {
+          "effect": "SEGR",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 28.1,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": 0.0,
+          "vds_threshold_volts": 192.5,
+          "vds_threshold_bound": "between",
+          "vds_last_pass_volts": 190.0,
+          "vds_first_fail_volts": 195.0,
+          "provenance": "measured",
+          "condition": "1012 MeV Krypton at normal incidence, incident LET 28.1 MeV*cm2/mg, range 131 um in Si, air gap 3.5 cm. Vgs held at 0 V; Vds swept upward in 5 V steps, one beam run per step to 1e5 p/cm2. LET was NOT the swept variable - the recorded value is the fixed test LET. Minimum (worst-case across DUTs) last pass / first fail. Two DUTs tested at this bias. DUT #1: microbreak at 165 Vds (Igss just over the 100 nA spec at 20 Vgs), full gate break at 195 Vds. DUT #2 reached the maximum 200 Vds without permanent breakage, though it showed a 230 mA transient Id at 180 Vds and a temporary microbreak (gate current jumped to -200 uA during the run) at 190 Vds that cleared on the post-run stress test. Devices were circuit-protected from SEB with a 500 ohm, 50 W series drain resistor and no stiffening capacitor, so the failure mode is gate rupture, not burnout.",
+          "source_quotes": [
+            {
+              "quote": "With the gate-source voltage (Vgs) held at 0 V, the minimum last pass/first fail drain-source voltage (Vds) for these devices was 190V/195V under 1012 MeV Krypton irradiation, and 80V/85V under 1362 MeV Silver irradiation.",
+              "page": 1
+            },
+            {
+              "quote": "Two DUTs were tested with Vgs held at 0V, incrementing Vds by 5V at each beam run. The first DUT experienced a microbreak at 165Vds, resulting in an Igss of just over the 100nA specification for 20Vgs. This gate leakage current remained at this level until a full gate break (Figure C1) occurred at 195Vds. The second DUT reached the maximum 200Vds without permanent breakage",
+              "page": 4
+            },
+            {
+              "quote": " 16    Kr       28.1       1012     131     4.78E+03    3.31E+04   1.49E+01   6.87E+02    0      1      0      195             Fail    Full break on sweep",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 28.1,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": -12.0,
+          "vds_threshold_volts": 127.5,
+          "vds_threshold_bound": "between",
+          "vds_last_pass_volts": 125.0,
+          "vds_first_fail_volts": 130.0,
+          "provenance": "measured",
+          "condition": "1012 MeV Krypton at normal incidence, incident LET 28.1 MeV*cm2/mg, air gap 3.5 cm. Vgs held at -12 V; Vds swept upward in 5 V steps, fluence 3e5 p/cm2 per run above 100 Vds. LET was NOT the swept variable. Minimum (worst-case across DUTs) last pass / first fail. Three DUTs tested at this bias: DUT #2 (previously tested at 0 Vgs) experienced a permanent microbreak at 105 Vds (Igss +12 uA/-4 uA at +/-20 Vgs) and a total break at 130 Vds; DUT #3 broke on the stress test at 130 Vds; DUT #4 had microbreaks during the run at 140 Vds with complete rupture during the subsequent stress test.",
+          "source_quotes": [
+            {
+              "quote": "At –12Vgs, the minimum last pass/first fail Vds was 125V/130V with Krypton and 50V/55V with Silver irradiation.",
+              "page": 1
+            },
+            {
+              "quote": "This second DUT was then tested at -12Vgs. It experienced a permanent microbreak at 105Vds, with an Igss of +12µA/-4µA at +/- 20Vgs. A total break occurred 130Vds. Two more DUTs were tested at this -12Vgs, one rupturing at 130Vds during the stress test, and the other experiencing microbreaks during the run at 140Vds, with complete rupture during the subsequent stress test.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 41.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": 0.0,
+          "vds_threshold_volts": 82.5,
+          "vds_threshold_bound": "between",
+          "vds_last_pass_volts": 80.0,
+          "vds_first_fail_volts": 85.0,
+          "provenance": "measured",
+          "condition": "1362 MeV Silver at normal incidence, incident LET 41.3 MeV*cm2/mg, range 126.8 um in Si, air gap 1.5 cm. Vgs held at 0 V; Vds swept upward in 5 V steps at 3e5 p/cm2 per run. LET was NOT the swept variable. Minimum (worst-case across DUTs) last pass / first fail. Three DUTs tested at this bias: all three experienced uA-level microbreaks in runs prior to full gate rupture, which occurred at 90, 100 and 105 Vds. The lowest Vds at which any microbreak occurred was 85 Vds. DUT #6 showed a stair-step pattern of increasing gate current during irradiation at 95 Vds before full rupture at 100 Vds; the same pattern appeared in DUT #7 from 85 Vds onward before rupture at 105 Vds.",
+          "source_quotes": [
+            {
+              "quote": "With the gate-source voltage (Vgs) held at 0 V, the minimum last pass/first fail drain-source voltage (Vds) for these devices was 190V/195V under 1012 MeV Krypton irradiation, and 80V/85V under 1362 MeV Silver irradiation.",
+              "page": 1
+            },
+            {
+              "quote": "Three DUTs were tested at 0Vgs, with all three experiencing µA-level microbreaks in runs prior to full gate rupture at 90, 100, or 105 Vds. The lowest Vds at which a microbreak occurred was 85Vds.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 41.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": -12.0,
+          "vds_threshold_volts": 52.5,
+          "vds_threshold_bound": "between",
+          "vds_last_pass_volts": 50.0,
+          "vds_first_fail_volts": 55.0,
+          "provenance": "measured",
+          "condition": "1362 MeV Silver at normal incidence, incident LET 41.3 MeV*cm2/mg, air gap 1.5 cm. Vgs held at -12 V; Vds swept upward in 5 V steps at 3e5 p/cm2 per run. LET was NOT the swept variable. Minimum (worst-case across DUTs) last pass / first fail. This is the WORST-CASE bias condition of the whole campaign. Three DUTs tested: they ruptured at 55, 60 and 65 Vds. One DUT experienced a small microbreak (<100 nA) during irradiation but showed no degradation on the post-run gate stress test; no other microbreaks occurred.",
+          "source_quotes": [
+            {
+              "quote": "At –12Vgs, the minimum last pass/first fail Vds was 125V/130V with Krypton and 50V/55V with Silver irradiation.",
+              "page": 1
+            },
+            {
+              "quote": "Finally, three additional DUTs were tested at -12Vgs. One DUT experienced a small microbreak (< 100nA) during irradiation, but showed no degradation during the post-run gate stress test. No other microbreaks occurred; devices ruptured at 55, 60, or 65 Vds.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "provenance": "measured",
+          "condition": "NOT MEASURABLE BY DESIGN. The DUTs were deliberately protected from single-event burnout with a 500 ohm, 50 W series resistor at the drain node and no stiffening capacitor, so every device failure in this campaign was gate rupture. No SEB threshold can be derived from this data. Recorded so that a null SEB result is not read as 'never tested'.",
+          "source_quotes": [
+            {
+              "quote": "The test devices were protected from single-event burnout (SEB) using a current-limiting resistor at the drain node; the failure mode for these devices was therefore SEGR.",
+              "page": 1
+            },
+            {
+              "quote": "To protect the devices from single-event burnout, an additional 500Ω, 50W resistor was placed in series at the drain node, and no stiffening capacitor was used.",
+              "page": 2
+            },
+            {
+              "quote": "Devices were circuit-protected from single-event burnout; all device failures were due to gate rupture.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "tid": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "The higher-energy ions used in this study reduce the vendor-published single-event SOA by 0-20% at 0 Vgs and 17-33% at -12 Vgs, despite the test ion LETs closely matching those used in the vendor tests. This is an energy/range effect, not an LET effect, and means vendor SOA curves derived from low-energy ions are non-conservative for this part.",
+        "LET calculator disagreement: Figure III plots LET calculated with the Brookhaven TVDG calculator (to match the vendor's method) for silver, while the LETs tabulated in Appendix B and quoted here are TAMU SRIM values, which are slightly higher. The report does not give the TVDG values numerically.",
+        "vds_threshold_volts is recorded as the midpoint of the last-pass/first-fail bracket in each case (192.5, 127.5, 82.5 and 52.5 V); the real information is in vds_last_pass_volts and vds_first_fail_volts. The 5 V step size sets the resolution.",
+        "MICROBREAKS occur well below the full-rupture voltage and are not captured by the last pass/first fail fields: at 0 Vgs with Kr a microbreak (Igss just above the 100 nA vendor limit) occurred at 165 Vds, 30 V below the first full break, and at 0 Vgs with Ag the lowest microbreak was at 85 Vds. The report explicitly states that device reliability after a microbreak was not evaluated, so an application-level derating may need to use the microbreak voltage rather than the rupture voltage.",
+        "Device-to-device spread is significant and is not captured by the recorded minimum: at 0 Vgs / Kr, DUT #1 broke at 195 Vds while DUT #2 survived 200 Vds (the maximum tested, close to the 200 V rating); at -12 Vgs / Kr the three DUTs failed at 130, 130 and 140 Vds; at 0 Vgs / Ag at 90, 100 and 105 Vds; at -12 Vgs / Ag at 55, 60 and 65 Vds.",
+        "DUT #2 was tested first at 0 Vgs up to 200 Vds and then re-used for the -12 Vgs sequence, so its -12 Vgs result carries the prior exposure history (approximately 490 rad(Si) cumulative) and a prior temporary microbreak.",
+        "Two suspected typographical errors in Appendix B Table B2 that do not affect the recorded results: run 22 lists a fluence of 9.85E+07 (all neighbouring runs are approximately 1E+05), and run 39 lists 3.01E+03 where 3.01E+05 is implied by its dose column.",
+        "Cumulative ionizing dose during the campaign reached only approximately 1.4 krad(Si) per DUT (Appendix B 'Cum. Dose' column, in rad(Si)); no TID characterisation was performed and no tid[] entry is emitted.",
+        "Die area 0.010 cm2 (approximately 0.102 cm x 0.102 cm). Overlayer thickness for LET calculation approximated as 10 um Si-equivalent; epilayer thickness approximated as 26 um from literature for 200 V power MOSFETs - both are estimates, not measurements."
+      ],
+      "notes": "Ten pieces tested, all at normal incidence in air, room ambient. Pre-test characterisation (Table B1) shows a tight lot: Vth 3.22-3.26 V, BVdss 229-230 V, Igss +/-15-20 nA. Gate current was limited to 1 mA and a device was considered completely ruptured when gate leakage reached that limit. After each run a gate stress test swept Vgs from 0 to +20 V then 0 to -20 V at 0 Vds; many ruptures occurred during this post-run sweep rather than during irradiation. Vendor Igss specification is +/-100 nA at Vgs = +/-20 V, Vds = 0 V. Failures at -12 Vgs occur at roughly 65% (Kr) and 65% (Ag) of the corresponding 0 Vgs voltage, and silver reduces the tolerable Vds to roughly 42% of the krypton value at both gate biases."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers are 1-based PDF page indices and coincide with the printed page numbers.",
+      "Per v2.5, the fixed test LET is recorded in let_threshold_mev_cm2_mg with bound left null, because voltage - not LET - was the swept variable. These are Vds thresholds, not LET thresholds.",
+      "Four see[] records are emitted for the four (ion, Vgs) bias points, plus one explanatory SEB record documenting that SEB was suppressed by circuit protection and therefore not measurable."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

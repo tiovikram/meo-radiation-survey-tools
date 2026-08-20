@@ -1,0 +1,621 @@
+{
+  "document": {
+    "reference": "tns05_W12_Howard.pdf",
+    "title": "Validation and Testing of Design Hardening for Single Event Effects Using the 8051 Microcontroller",
+    "date": "2005-01-01",
+    "document_number": "tns05_W12_Howard",
+    "authors": ["James W. Howard Jr.", "Kenneth A. LaBel", "Martin A. Carts", "Christina Seidleck", "Jody W. Gambles", "Steven L. Ruggles"],
+    "test_facility": "Texas A&M University Cyclotron Facility, 15 MeV/amu energy tune",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "CULPRiT C8051",
+      "manufacturer": "NASA Institute of Advanced Microelectronics (IAuE) / Ultra Low Power (ULP) process foundry",
+      "function": "8051-compatible ROMless microcontroller core (MSC-51 family compatible C8051 HDL core), hardened-by-design test vehicle with on-chip level-shifting I/O interface",
+      "technology": "CMOS Ultra Low Power Radiation Tolerant (CULPRiT), 0.35 um library, 500 mV core supply, Single Event Resistant Topology (SERT) storage cells with dual-rail combinational logic and heavy dual guard-barring",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 20.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": "bit",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "All seven software tests (interrupt, logic, memory, program counter, registers, special function registers, stack), effective LET range tested 2 to 85 MeV-cm2/mg. 500 mV core supply.",
+          "source_quotes": [
+            {"quote": "The first observation to make from these figures is the difference in the LET threshold levels between the commercial versions and the CULPRiT. In almost every case, the two commercial devices show events at the lowest LET tested, approximately 2 MeV-cm2/mg. The CULPRiT devices, on the other hand, do not show any effects until an LET of greater than 20 MeV-cm2/mg.", "page": 5},
+            {"quote": "All testing reported in this summary was conducted at the Texas A&M University Cyclotron Facility using the 15 MeV/amu energy tune. Effective Linear Energy Transfer (LET) for the testing ranged from 2 to 85 MeV-cm2/mg.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.0e-07,
+          "xs_at_let_mev_cm2_mg": 87.0,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Interrupt test (4 of 6 interrupt vectors triggering routines that modify the accumulator). Highest-LET point on the CULPRiT curve; the curve is still rising at 87 MeV-cm2/mg so this is not a saturated value. Read from Figure 3.",
+          "source_quotes": [
+            {"quote": "Figure 3. Interrupt Test Cross Section Comparison.", "page": 5},
+            {"quote": "Figures 3 through 9 show the per-bit cross section curves for the seven different software tests. In each of these figures, the cross section curves for the Intel, Dallas Semiconductor and CULPRiT devices are plotted for comparison.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.0e-08,
+          "xs_at_let_mev_cm2_mg": 87.0,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Logic test (addition/subtraction, logic and multiplication/division miscompares). Highest-LET point on the CULPRiT curve. Read from Figure 4.",
+          "source_quotes": [
+            {"quote": "Figure 4. Logic Test Cross Section Comparison.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.0e-07,
+          "xs_at_let_mev_cm2_mg": 87.0,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Program counter test (continuous constant fetches at various code offsets). Highest-LET point on the CULPRiT curve. Read from Figure 5.",
+          "source_quotes": [
+            {"quote": "Figure 5. Program Counter Test Cross Section Comparison.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.2e-07,
+          "xs_at_let_mev_cm2_mg": 87.0,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Stack test (arithmetic by pushing and popping operands on the stack). Highest-LET point on the CULPRiT curve. Read from Figure 6.",
+          "source_quotes": [
+            {"quote": "Figure 6. Stack Test Cross Section Comparison.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.3e-08,
+          "xs_at_let_mev_cm2_mg": 62.0,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Special Function Register test (12 of 21 available SFRs compared against learned static values). Highest-LET CULPRiT point on this figure. Read from Figure 7.",
+          "source_quotes": [
+            {"quote": "Figure 7. SFR Test Cross Section Comparison.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.2e-07,
+          "xs_at_let_mev_cm2_mg": 87.0,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Register test (four banks of general-purpose registers loaded with 0xAA/0x55, exercising the PSW bank-select). Highest-LET point on the CULPRiT curve. Read from Figure 8.",
+          "source_quotes": [
+            {"quote": "Figure 8. Register Test Cross Section Comparison.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.5e-07,
+          "xs_at_let_mev_cm2_mg": 87.0,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Memory test (internal data memory D:0x20 to D:0x080 for the CULPRiT DUT, 0x55 pattern, continuous compare). Highest-LET point on the CULPRiT curve. Above approximately 60 MeV-cm2/mg the CULPRiT cross section jumps about one order of magnitude, a behaviour not seen in any other test, and reaches approximately the same per-bit level as the commercial devices. Read from Figure 9.",
+          "source_quotes": [
+            {"quote": "Figure 9. Memory Test Cross Section Comparison.", "page": 6},
+            {"quote": "In Figure 9 (Memory Test results), the initial flow of the cross section curves seems to indicate that this trend will continue. However, after an LET of approximately 60 MeV-cm2/mg, the CULPRiT data takes an approximate one order of magnitude jump in cross section that is not observed in any of the other tests.", "page": 5},
+            {"quote": "Also the fact that the per-bit memory upset cross section for the CULPRiT devices and the commercial technologies are approximately equal, as shown in Figure 9, indicates that the cell itself has become sensitive to upset.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 20.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-06,
+          "xs_at_let_mev_cm2_mg": 87.0,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "SEFI detected as loss of the periodic telemetry report from the DUT computer, requiring a forced reboot by the Test Controller. Threshold above 20 MeV-cm2/mg; highest-LET point read from Figure 10.",
+          "source_quotes": [
+            {"quote": "Finally, Figure 10 shows the SEFI cross section for all three devices tested (SEFI data is available since the microcontroller was actively tested). As with the SEU type events, the threshold LETs shown for the commercial devices is approximately 2 and the CULPRiT devices show thresholds above 20 MeV-cm2/mg. Also, the saturation cross section is over an order of magnitude lower for the CULPRiT technology than for the commercial technologies.", "page": 6},
+            {"quote": "Figure 10. SEFI Cross Section Comparison.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 85.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "500 mV core operating voltage plus heavy dual guard-barring in the cell library; power supply monitored for latchup indication. No evidence of latchup to the highest LET tested, approximately 85 MeV-cm2/mg.",
+          "source_quotes": [
+            {"quote": "The CULPRiT technology devices do not show any evidence of latchup to the highest LET tested, approximately 85 MeV-cm2/mg. Since no latchup was observed for the CULPRiT devices, a measurement of latchup cross section for the commercial devices was not done (i.e., not required for the validation of the CULPRiT technology).", "page": 6},
+            {"quote": "The main argument for why latchup is not an issue for the CULPRiT devices is that the operating voltage of 0.5 volts should be below the holding voltage required for latchup to occur. In addition to this, the cell library used also incorporates the heavy dual guard-barring scheme [4].", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "all cross sections are read from Figures 3-10, plot only; no cross-section tables appear in the paper. Values given to 2 significant figures.",
+        "the CULPRiT curves are still rising at the maximum tested LET (approximately 85-87 MeV-cm2/mg), so xs_at_let is used throughout and saturated_xs_cm2 is left null even though the narrative refers to 'saturation cross section' for the commercial parts",
+        "no lot date codes or sample sizes are given for any of the three devices",
+        "the same paper notes the dual guard-bar scheme has been demonstrated immune to SEL to test limits of 120 MeV-cm2/mg in other circuits; that is heritage from reference [4], not measured here"
+      ],
+      "notes": "SEU mechanism theory given by the authors: at LET around 20 the deposited energy is wide enough to produce an SET in both halves of the dual-rail combinational logic; a second mechanism starting at LET 40-60 upsets multiple redundant storage nodes within the SERT cell itself (node separation several microns in this 0.35 um library, with effective transistor thresholds around 70 mV at 0.5 V operation). Related CULPRiT USES compression-chip data showed cross section proportional to clock frequency at LET 37.6 (zero-frequency intercept at zero cross section, i.e. all SEUs are captured SETs) and a dc-bias component at LET 58.5."
+    },
+    {
+      "part_number": "DS80C320",
+      "manufacturer": "Dallas Semiconductor",
+      "function": "ROMless 8052 microcontroller, enhanced (second serial port, seven additional interrupts, watchdog timer, power fail reset, dual data pointers, variable speed peripheral access); shortened machine cycle giving roughly 2.5x the throughput of a standard 8052",
+      "technology": "CMOS commercial, rated 4.25 to 5.5 V over 0 to 70 C at clock speeds up to 25 MHz",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": "bit",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Events observed at the lowest effective LET tested (approximately 2 MeV-cm2/mg) in almost every software test, so the SEU threshold is below 2 MeV-cm2/mg",
+          "source_quotes": [
+            {"quote": "In almost every case, the two commercial devices show events at the lowest LET tested, approximately 2 MeV-cm2/mg.", "page": 5},
+            {"quote": "Effective Linear Energy Transfer (LET) for the testing ranged from 2 to 85 MeV-cm2/mg.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2.0e-06,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Interrupt test, saturation region of the Dallas curve (LET approximately 30-40 MeV-cm2/mg). Read from Figure 3.",
+          "source_quotes": [
+            {"quote": "Figure 3. Interrupt Test Cross Section Comparison.", "page": 5},
+            {"quote": "In Figures 3 through 8, the saturation cross section for the commercial devices is typically one to two orders of magnitude higher than that of the CULPRiT devices.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.0e-06,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Logic test, saturation region of the Dallas curve (LET approximately 30 MeV-cm2/mg). Read from Figure 4.",
+          "source_quotes": [
+            {"quote": "Figure 4. Logic Test Cross Section Comparison.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2.0e-06,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Program counter test, saturation region of the Dallas curve (LET approximately 30 MeV-cm2/mg). Read from Figure 5.",
+          "source_quotes": [
+            {"quote": "Figure 5. Program Counter Test Cross Section Comparison.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.2e-06,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Stack test, saturation region of the Dallas curve (LET approximately 30 MeV-cm2/mg). Read from Figure 6.",
+          "source_quotes": [
+            {"quote": "Figure 6. Stack Test Cross Section Comparison.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.0e-06,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Special Function Register test, saturation region of the Dallas curve (LET approximately 30-55 MeV-cm2/mg). Read from Figure 7.",
+          "source_quotes": [
+            {"quote": "Figure 7. SFR Test Cross Section Comparison.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 4.0e-07,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Register test, saturation region of the Dallas curve (LET approximately 30 MeV-cm2/mg). Read from Figure 8.",
+          "source_quotes": [
+            {"quote": "Figure 8. Register Test Cross Section Comparison.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 5.0e-08,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Memory test (internal data memory D:0x20 to D:0xff, 0x55 pattern), saturation region of the Dallas curve (LET approximately 30 MeV-cm2/mg). Read from Figure 9.",
+          "source_quotes": [
+            {"quote": "Figure 9. Memory Test Cross Section Comparison.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 2.0,
+          "saturated_xs_cm2": 2.0e-05,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "SEFI threshold approximately 2 MeV-cm2/mg; saturation cross section read from Figure 10 at LET approximately 30-40 MeV-cm2/mg.",
+          "source_quotes": [
+            {"quote": "As with the SEU type events, the threshold LETs shown for the commercial devices is approximately 2 and the CULPRiT devices show thresholds above 20 MeV-cm2/mg. Also, the saturation cross section is over an order of magnitude lower for the CULPRiT technology than for the commercial technologies.", "page": 6},
+            {"quote": "Figure 10. SEFI Cross Section Comparison.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 40.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Latchup onset LET marked on Figure 10 ('Latchup Began'); power supply monitored for latchup indication. No latchup cross section was measured because it was not required for validating the CULPRiT technology.",
+          "source_quotes": [
+            {"quote": "Figure 10 also shows the LET values where latchup events started. Latchup for the Intel device occurs at an LET of approximately 30 MeV-cm2/mg and the Dallas Semiconductor device shows evidence of latchup around 40 MeV-cm2/mg.", "page": 6},
+            {"quote": "Since no latchup was observed for the CULPRiT devices, a measurement of latchup cross section for the commercial devices was not done (i.e., not required for the validation of the CULPRiT technology).", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "part number DS80C320 is NOT stated in the document, which identifies the device only as a 'ROMless 8052 microcontroller' from Dallas Semiconductor. The part number is taken from the work-list index.",
+        "all cross sections read from Figures 3-10, plot only; 2 significant figures",
+        "the latchup onset LET of approximately 40 MeV-cm2/mg is an approximate value marked on a figure, not a bracketed threshold measurement"
+      ],
+      "notes": "Used as a baseline commercial comparison against the CULPRiT hardened-by-design part. None of the Dallas enhanced features (second serial port, extra interrupts, watchdog, dual data pointers) were used, in order to maximise similarity between the Dallas and Intel test codes."
+    },
+    {
+      "part_number": "P80C3224",
+      "manufacturer": "Intel",
+      "function": "ROMless CMOS version of the classic 8052 MCS-51 microcontroller",
+      "technology": "Intel P629.0 CHMOS III-E process; rated +5 V over 0 to 70 C at clock speeds of 3.5 MHz to 24 MHz",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": "bit",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Events observed at the lowest effective LET tested (approximately 2 MeV-cm2/mg) in almost every software test, so the SEU threshold is below 2 MeV-cm2/mg",
+          "source_quotes": [
+            {"quote": "In almost every case, the two commercial devices show events at the lowest LET tested, approximately 2 MeV-cm2/mg.", "page": 5},
+            {"quote": "Effective Linear Energy Transfer (LET) for the testing ranged from 2 to 85 MeV-cm2/mg.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 3.0e-05,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Interrupt test, highest point on the Intel curve (LET approximately 41 MeV-cm2/mg). Read from Figure 3.",
+          "source_quotes": [
+            {"quote": "Figure 3. Interrupt Test Cross Section Comparison.", "page": 5},
+            {"quote": "In Figures 3 through 8, the saturation cross section for the commercial devices is typically one to two orders of magnitude higher than that of the CULPRiT devices.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 5.0e-06,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Logic test, highest point on the Intel curve (LET approximately 41 MeV-cm2/mg). Read from Figure 4.",
+          "source_quotes": [
+            {"quote": "Figure 4. Logic Test Cross Section Comparison.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2.0e-05,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Program counter test, highest point on the Intel curve (LET approximately 41 MeV-cm2/mg). Read from Figure 5.",
+          "source_quotes": [
+            {"quote": "Figure 5. Program Counter Test Cross Section Comparison.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.5e-06,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Stack test, saturation region of the Intel curve (LET approximately 30-41 MeV-cm2/mg). Read from Figure 6.",
+          "source_quotes": [
+            {"quote": "Figure 6. Stack Test Cross Section Comparison.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.2e-06,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Special Function Register test, highest point on the Intel curve (LET approximately 30-41 MeV-cm2/mg). Read from Figure 7.",
+          "source_quotes": [
+            {"quote": "Figure 7. SFR Test Cross Section Comparison.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 5.0e-07,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Register test, saturation region of the Intel curve (LET approximately 30 MeV-cm2/mg). Read from Figure 8.",
+          "source_quotes": [
+            {"quote": "Figure 8. Register Test Cross Section Comparison.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.0e-07,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Memory test (internal data memory D:0x20 to D:0xff, 0x55 pattern), saturation region of the Intel curve (LET approximately 30 MeV-cm2/mg). Read from Figure 9.",
+          "source_quotes": [
+            {"quote": "Figure 9. Memory Test Cross Section Comparison.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 2.0,
+          "saturated_xs_cm2": 5.0e-05,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "SEFI threshold approximately 2 MeV-cm2/mg; saturation cross section read from Figure 10 at LET approximately 20-30 MeV-cm2/mg.",
+          "source_quotes": [
+            {"quote": "As with the SEU type events, the threshold LETs shown for the commercial devices is approximately 2 and the CULPRiT devices show thresholds above 20 MeV-cm2/mg. Also, the saturation cross section is over an order of magnitude lower for the CULPRiT technology than for the commercial technologies.", "page": 6},
+            {"quote": "Figure 10. SEFI Cross Section Comparison.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 30.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Latchup onset LET marked on Figure 10 ('Latchup Began'); power supply monitored for latchup indication. No latchup cross section was measured.",
+          "source_quotes": [
+            {"quote": "Figure 10 also shows the LET values where latchup events started. Latchup for the Intel device occurs at an LET of approximately 30 MeV-cm2/mg and the Dallas Semiconductor device shows evidence of latchup around 40 MeV-cm2/mg.", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "part number P80C3224 is NOT stated in the document, which identifies the device only as the 'ROMless, CMOS version of the classic 8052 MCS-51 microcontroller' from Intel, manufactured in Intel's P629.0 CHMOS III-E process. The part number is taken from the work-list index.",
+        "all cross sections read from Figures 3-10, plot only; 2 significant figures",
+        "the latchup onset LET of approximately 30 MeV-cm2/mg is an approximate value marked on a figure, not a bracketed threshold measurement"
+      ],
+      "notes": "Used as a baseline commercial comparison against the CULPRiT hardened-by-design part. Consistently the most SEE-sensitive of the three devices tested."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "This is a methodology paper about validating hardened-by-design (HBD) technology, but it contains real per-bit SEU and per-device SEFI cross-section curves for three devices, all published as plots only.",
+      "Two of the three part numbers (DS80C320, P80C3224) appear only in the work-list index, not in the document itself; the document identifies those devices generically by manufacturer and 8052 architecture.",
+      "No lot date codes, sample sizes, fluences or per-run tables are given anywhere in the paper.",
+      "The paper reports no TID data despite discussing TID as a required qualification test."
+    ],
+    "parts_claimed_by_index": 3
+  }
+}

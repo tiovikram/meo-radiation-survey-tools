@@ -1,0 +1,136 @@
+{
+  "document": {
+    "reference": "102890.pdf",
+    "title": "Test Report for SEEQ EEPROM Heavy Ion Tests at BNL 10-28/29-90 (DRAFT)",
+    "date": "1990-11",
+    "document_number": "SEP-9",
+    "authors": [
+      "Ken LaBel"
+    ],
+    "test_facility": "Brookhaven National Laboratories Single Event Upset Test Facility (SEUTF), Tandem Van de Graaff",
+    "modality": "scanned",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "DQ28C256",
+      "manufacturer": "SEEQ Technologies",
+      "function": "32k x 8 EEPROM",
+      "technology": "CMOS/EPI",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 64.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "condition": "Cumulative ionizing dose accumulated incidentally during heavy-ion SEE testing (not a controlled Co-60 TID test). Device failed functionally after ~64 krad(Si).",
+          "dose_rate_rad_s": null,
+          "annealing": null,
+          "source_quote": "Checking with the BNL control computer, it was discerned that the DUT had accumulated 64 krad (Si) before functional failure.",
+          "page": 8
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "let_threshold_mev_cm2_mg": 70.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "LETmax tested = 70 MeV*cm2/mg (F 140 MeV, Ni 268 MeV, I 320 MeV; effective LETs 3.38-70 via angle). No SEL observed -- 70 is a lower bound on LETth.",
+          "source_quote": "No latchup was seen on any test run (maximum LET of 70) during this experiment.",
+          "page": 6
+        },
+        {
+          "effect": "SEU",
+          "let_threshold_mev_cm2_mg": 70.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "READ mode. No upsets at any LET up to 70 (highest tested) -- 70 is a lower bound on LETth for read-mode SEU, not a measured threshold.",
+          "source_quote": "During read operations, we were unable to cause the occurrence of an SEU. I.e., no upsets occurred at LET values up to 70 (the highest tested).",
+          "page": 8
+        },
+        {
+          "effect": "SEU",
+          "let_threshold_mev_cm2_mg": 3.38,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "WRITE mode (write with no verify). SEUs at every LET tested starting at LET 3.38, which the author calls 'near the device LET threshold'. Write-mode LETth is stated as 3 on the Figure-1 plot annotation (p.7). Saturated cross section for this same condition is in the next see[] entry -- it comes from a different sentence and the schema allows only one source_quote per record.",
+          "source_quote": "During write operations, SEUs occurred at every LET value tested starting at an LET of 3.38. This is near the device LET threshold since only a few errors occurred at this LET value.",
+          "page": 8
+        },
+        {
+          "effect": "SEU",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 0.0054,
+          "xs_basis": "per_device",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "WRITE mode (write with no verify) -- asymptotic/saturated cross section, 5.4e-3 cm2/device, based on the number of bytes that had errors. Same condition as the preceding see[] entry, split only because the number is sourced from a different sentence. Nearly every SEU turned the affected byte to FF hex; only single bit flips occurred within a run.",
+          "source_quote": "The asymptotic cross-section based on the number of bytes that had errors was determined to be 5.4 E-3 cm2 per device.",
+          "page": 8
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "notes": "Only ONE sample was tested: of three devices, only one was successfully delidded. Date code is listed as 'TBS' in the device table (p.3), so lot_date_code is null. Write-mode LETth: the prose gives 3.38 (lowest LET tested, where 'only a few errors occurred'); the handwritten Figure 1 annotation on p.7 reads 'LETth = 3' and 'Max Asymptotic cross section = 5.4 E-3 cm2'. The 3.38 value from the prose was used. Write tests above LET 55 could not be performed because the device failed functionally (TID-induced, see tid[])."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Document is marked DRAFT. Report date is not stated; testing occurred 10/28-29/90 and the facility text also references Nov. 9 and 10, 1990. Date recorded as 1990-11 (approximate).",
+      "Index part number is 'DQ28C256'; document uses 'DQ28C256' in the device table and 'DQ28256' in the tester command listings. Table spelling used.",
+      "The 64 krad(Si) functional-failure figure is an incidental TID observation from heavy-ion exposure, not a Co-60 TID test, and no dose rate is available. It is recorded in tid[] with that caveat because it is a real, quoted, bounded tolerance number.",
+      "The write-mode saturated cross section (5.4e-3 cm2/device) is read from the prose; the supporting Figure 1 is a hand-drawn semilog plot (p.7) that cannot be digitised reliably.",
+      "The scan has no text layer; all values were read visually."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

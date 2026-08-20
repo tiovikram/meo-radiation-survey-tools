@@ -1,0 +1,100 @@
+{
+  "document": {
+    "reference": "2014-Campola-TR-GSFC-14-077-MAX4595-SEE-2014Oct26-TN78788.pdf",
+    "title": "Single Event Effect Testing of the Texas Instruments' MAX4595 Single-Channel Analog Switch",
+    "date": "2014-10-26",
+    "document_number": "TR-GSFC-14-077 (REAG ID 14-077), TN78788",
+    "authors": ["M. Campola", "T. Wilcox", "H. Kim"],
+    "test_facility": "Texas A&M University Cyclotron Facility (TAMU), 15 MeV/amu tune",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "MAX4595",
+      "manufacturer": "Texas Instruments",
+      "function": "SPST single-channel analog switch",
+      "technology": "CMOS (B8)",
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 85.4,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Room temperature and >70 C; test voltages 3.3 V, 5 V, 6 V; Kr/Xe/Au ions; SEL assumed if current reached twice the stand-by current",
+          "source_quotes": [
+            {
+              "quote": "There were no destructive single event effects capture during the testing.",
+              "page": 7
+            },
+            {
+              "quote": "The functionality of the MAX4595 was retained through all testing and no destructive single event effects were recorded for the LET tested at both room and elevated temperatures.",
+              "page": 9
+            },
+            {
+              "quote": "Ion     LET (MeV-cm2/mg)*      Range (um)*  Kr 27.8 134  Xe 51.5 119.7  Au 85.4 118.1  *at 30mm air-gap",
+              "page": 7
+            },
+            {
+              "quote": "SEL irradiations were continued until either latch-up was observed or a fluence of 107 ions/cm2/s was reached. SEL was assumed to occur if a current twice the magnitude of the stand-by current was observed during irradiation.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Clock removed and DC voltage applied to hold the switch high; negative-going transients, typical ~2.5 us long and -750 mV, worst case 10 us long and less than -1.5 V",
+          "source_quotes": [
+            {
+              "quote": "The typical transient that was captured was around 2.5us long and -750mV in amplitude.",
+              "page": 8
+            },
+            {
+              "quote": "The transients that were captured were at worst 10us long and had negative going amplitudes of less than 1.5V",
+              "page": 9
+            },
+            {
+              "quote": "Removing the clock and feeding a DC voltage to the part to hold the switch high resulted in obtaining transients of the following form: negative going as shown in Figure 7.",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Table 3 nominal LETs top out at 85.4 (Au) but the run log shows effective LETs up to 98.6 MeV-cm2/mg (Au at 30 deg tilt, run 34) with no destructive event; the SEL lower bound recorded here (85.4) is therefore conservative.",
+        "Fluence criterion is written as '107 ions/cm2/s' (units are per cm2, not per cm2/s, and the exponent formatting is lost); the run log shows per-run fluences of ~3E+06 ions/cm2, not 1E+07.",
+        "No SET cross-section, LET threshold, or event counts are reported - only transient waveform amplitude and width.",
+        "Report title attributes the MAX4595 to Texas Instruments; the part is a Maxim design (TI is the listed manufacturer in Table 1).",
+        "Report states these results do not qualify as a lot-specific test."
+      ],
+      "notes": "SEL-focused test; TID was explicitly not explored. Devices were acid-etched and mounted on daughter cards, which constrained the test tilt angles."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

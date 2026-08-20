@@ -1,0 +1,58 @@
+{
+  "document": {
+    "reference": "tid/PPM-98-006.pdf",
+    "title": "Radiation Report on: AD585 (Analog Devices) (LDC 9648)",
+    "date": "1998-04-10",
+    "document_number": "PPM-98-006",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source (GSFC)",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "AD585",
+      "manufacturer": "Analog Devices",
+      "function": "High Speed Precision Sample and Hold Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "9648",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated and annealed under bias (Figure 1: VS = +/-15 V, V1 = V2 = 5 V, 2 kohm load resistor). 14-pin DIP, project part number 5962-8754001CA. First out-of-spec readings at 50 krad: SN267 CMRR 75 dB against an 80 dB minimum, SN261 droop rate 1250 uV/ms against a 1000 uV/ms maximum. Radiation-sensitive parameters: v_offset, CMRR, droop rate.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.035, 0.174],
+          "annealing": "168 hours at 25 C under bias after the 100 krad step; partial recovery - all parts passed droop rate again, but four parts still below the CMRR limit at 74 dB and five parts above the V_Offset limit at 3.2 mV",
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 30.0 kRads.", "page": 1},
+            {"quote": "After the 50.0 kRad irradiation, SN 267 fell marginally below the specification limit of 80dB for CMRR with a reading of 75dB and SN 261 marginally exceeded the specification limit of 1000µV/msec for droop rate with a reading of 1250µV/msec. All parts passed all other tests.", "page": 1},
+            {"quote": "The total dose radiation levels were 5.0, 10.0, 15.0, 20.0, 30.0, 50.0, 75.0, and 100.0 kRads.* The dose rate was between 0.125 and 0.625 Rads/hour (0.035 to 0.174 Rads/s). See Table II for the radiation schedule and effective dose rate calculation. The effective dose rate over all testing was 0.064 Rads/sec.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "The dose rates printed as '0.125 to 0.625 Rads/hour (0.035 to 0.174 Rads/s)' are internally inconsistent by a factor of 1000: 0.125 rad/hour is 3.5e-5 rad/s, not 0.035 rad/s. Table II lists the steps as 'KRADS/HOUR', so the narrative's 'Rads/hour' is a typo for krad/hour and the per-second figures are the correct ones. Range recorded as 0.035-0.174 rad(Si)/s.",
+        "Effective dose rate over the whole campaign, including interim annealing, is stated as 0.064 rad(Si)/s (100 krad / 18 days); it is not recorded in dose_rate_rad_s because the document also gives a per-step range.",
+        "Table II's event list mislabels several measurement rows as 'POST-30.0 KRAD ELECTRICAL MEASUREMENT' after the 5, 10, 15 and 20 krad steps - a copy/paste error in the schedule table.",
+        "Degradation is progressive and marginal rather than a hard failure: by 100 krad three parts exceeded V_Offset (3.3, 3.3, 4.3 mV vs 3.0 mV), five parts were below CMRR (75 dB vs 80 dB) and seven parts exceeded droop rate (1100-1600 uV/ms vs 1000 uV/ms). The mean droop rate crosses the spec limit between 50 krad (391) and 75 krad (1056).",
+        "Spec limits are manufacturer pre-irradiation datasheet limits; no post-irradiation limits were provided. The manufacturer guaranteed no radiation tolerance/hardness.",
+        "PSRR- was added to the test suite only after the 5 krad irradiation, so no initial value exists for it."
+      ],
+      "notes": "Nine parts tested (SN 260-268); SN 260 was the control and is excluded from the Table IV means. Delta-RM, acquisition time, droop rate and PSRR were bench-measured because of ATE limitations. Job C80720, MAP Subsystems project."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

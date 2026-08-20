@@ -1,0 +1,1048 @@
+{
+  "document": {
+    "reference": "nsrec05_W23.pdf",
+    "title": "Recent Total Ionizing Dose Results and Displacement Damage Results for Candidate Spacecraft Electronics for NASA",
+    "date": "2005",
+    "document_number": "nsrec05_W23",
+    "authors": [
+      "Donna J. Cochran",
+      "Scott D. Kniffin",
+      "Raymond L. Ladbury",
+      "Martha V. O'Bryan",
+      "Christian F. Poivey",
+      "Hak Kim",
+      "Tim L. Irwin",
+      "Anthony M. Phan",
+      "Martin A. Carts",
+      "James D. Forney",
+      "James W. Howard Jr.",
+      "Rebecca C. DiBari",
+      "Stephen P. Buchner",
+      "Kenneth A. LaBel",
+      "Robert A. Reed",
+      "Anthony B. Sanders",
+      "Donald K. Hawkins",
+      "Christopher D. Palor"
+    ],
+    "test_facility": "Co-60 source at the Goddard Space Flight Center Radiation Effects Facility (GSFC REF), up to 0.5 rad(Si)/s, ion-chamber dosimetry (TID); University of California at Davis Crocker Nuclear Laboratory 76-inch cyclotron, 26.6-63 MeV protons (displacement damage)",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "MAX529",
+      "manufacturer": "Maxim",
+      "function": "8-Bit DAC",
+      "technology": null,
+      "lot_date_code": "0101, 0126",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All electrical tests, nominal supply, room temperature; Co-60, MIL-STD-883 TM 1019.6. Test not carried past 5 krad(Si) (Category 1: not tested to failure).",
+          "dose_rate_rad_s": 0.51,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "MAX529                Maxim      0101, 0126    8-Bit DAC       GSFC04MAY/SK             0.51       All parts passed all tests up to 5.0krads(Si).                  >5",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Category 1 (not tested to failure): the 5 krad(Si) level is where testing stopped, not where the part failed. The degradation-level column reads '>5'.",
+        "Summary-table entry only; the full report is G04May_MAX529_TID.pdf, not this document.",
+        "Two lot date codes (0101, 0126) were tested together; the table does not separate their results."
+      ],
+      "notes": "Facility/date/PI: GSFC04MAY / S. Kniffin. Detailed report reference [4]: S. Kniffin, P. Kang, 'Radiation Report on MAX529 (LDCs 0101 and 0126)'."
+    },
+    {
+      "part_number": "AD574",
+      "manufacturer": "Analog Devices",
+      "function": "12-Bit ADC",
+      "technology": null,
+      "lot_date_code": "9245, 9248, 9442",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "INL (integral non-linearity) exceeded the specification limit of 1 LSB; all devices affected at 30 krad(Si) and above. Co-60, statically biased, room temperature.",
+          "dose_rate_rad_s": 0.17,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "AD574          Analog Devices   9245, 9248,   12-Bit ADC      GSFC04SEP/SK             0.17       All parts passed all tests up to 20krads(Si). After 30krads(Si) and higher, all devices exceed the specification limit for INL (greater than 1lsb).",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Category 3 (degradation at 20-50 krad(Si)); degradation level column reads 30 krad(Si).",
+        "Three lot date codes (9245, 9248, 9442) tested together; the table does not separate their results.",
+        "Summary-table entry only; the full report is G04SEP_AD574_TID.pdf."
+      ],
+      "notes": "Facility/date/PI: GSFC04SEP / S. Kniffin. Detailed report reference [5]."
+    },
+    {
+      "part_number": "AD7545",
+      "manufacturer": "Analog Devices",
+      "function": "12-Bit DAC (table says '12-Bit ADC')",
+      "technology": null,
+      "lot_date_code": "0503A",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional failure at 5 krad(Si); no recovery observed after annealing. Co-60, room temperature. The last passing level is not stated.",
+          "dose_rate_rad_s": 0.15,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "AD7545          Analog Devices     0503A       12-Bit ADC      GSFC05JAN/BD             0.15       Functional failure at 5krad (Si), no recovery observed after annealing.                                                5          G05JAN_AD7545_TID.pdf",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Category 5 (degradation at 5 krad(Si) or less) - the most sensitive part in this document.",
+        "Function column says '12-Bit ADC' but the AD7545 is a 12-bit multiplying DAC; the referenced report [6] names the device AD7545AUQ/883B. Recorded as printed with this correction noted.",
+        "The last dose level at which the part passed is not stated, so no lower edge for the failure bracket can be given.",
+        "Summary-table entry only; the full report is G05JAN_AD7545_TID.pdf."
+      ],
+      "notes": "Facility/date/PI: GSFC05JAN / B. DiBari. Detailed report reference [6]."
+    },
+    {
+      "part_number": "AD7846SQ",
+      "manufacturer": "Analog Devices",
+      "function": "16-Bit DAC",
+      "technology": null,
+      "lot_date_code": "Q0408A",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "DNL (differential non-linearity) exceeded the specification limit at 10 krad(Si). Co-60, room temperature. Parametric degradation continued at higher levels.",
+          "dose_rate_rad_s": 0.42,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "AD7846SQ         Analog Devices    Q0408A       16-Bit DAC      GSFC05FEB/BD             0.42       DNL exceeds specification limit at 10krads(Si).",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional failure at 15 krad(Si), recovered after 168 h annealing; devices then taken to 20 krad(Si) with no functional failure; functional failures reappeared after 25 krad(Si).",
+          "dose_rate_rad_s": 0.42,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": "168 h annealing restored function after the 15 krad(Si) failure",
+          "source_quotes": [
+            {
+              "quote": "Functional failure at 15krads(Si), recovered after 168 hour annealing., parametric degradation continues. Devices were taken to 20krads(Si) and no functional failure was observed. After 25krads(Si), functional failures were again observed.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Category 4 (degradation at 5-20 krad(Si)); degradation level column reads 10 krad(Si).",
+        "Non-monotonic functional response: failed at 15 krad(Si), recovered with 168 h anneal, passed at 20 krad(Si), failed again after 25 krad(Si). The two tid[] entries (DNL parametric at 10 krad and functional at 15 krad) are different parameters from the same irradiation.",
+        "Summary-table entry only; the full report is G05FEB_AD7846_TID.pdf (reference [7] names it G05JAN_AD7846SQ_TID.pdf - the document is inconsistent)."
+      ],
+      "notes": "Facility/date/PI: GSFC05FEB / B. DiBari."
+    },
+    {
+      "part_number": "OP27",
+      "manufacturer": "Analog Devices",
+      "function": "Operational Amplifier",
+      "technology": null,
+      "lot_date_code": "0402F",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All electrical tests, all parts; Co-60, room temperature. Testing stopped at 20 krad(Si) (Category 1: not tested to failure).",
+          "dose_rate_rad_s": 0.6,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "OP27           Analog Devices     0402F       Op Amp          GSFCFEB05/BD              0.6       All parts passed all tests up to 20krads(Si).                  >20         G05FEB_OP27_TID.pdf",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Category 1 (not tested to failure); degradation level column reads '>20'.",
+        "Distinct from the OP27A entry in the same table, which is a different lot/grade and was tested to 100 krad(Si).",
+        "Summary-table entry only; the full report is G05FEB_OP27_TID.pdf."
+      ],
+      "notes": "Facility/date/PI: GSFCFEB05 / B. DiBari (date string transposed relative to the other rows, which use GSFC05FEB form)."
+    },
+    {
+      "part_number": "OP27A",
+      "manufacturer": "Analog Devices",
+      "function": "Operational Amplifier",
+      "technology": null,
+      "lot_date_code": "9347, 9407",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "between",
+          "failed_at_krad": 40.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input bias current +Ib and -Ib: three of the devices exceeded specification limits after 40 krad(Si); all devices exceeded after 50 krad(Si) and continued degrading through 100 krad(Si). Statically biased, Co-60, room temperature.",
+          "dose_rate_rad_s": 0.17,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": "168 h room-temperature anneal gave significant recovery, with two devices returning within specification limits",
+          "source_quotes": [
+            {
+              "quote": "OP27A          Analog Devices   9347, 9407    Op Amp          GSFC04SEP/SK             0.17       All parts passed all tests up to 30krads(Si). Degradation was seen in +Ib and -Ib from 50 to 100krads(Si). After annealing two of the devices return to within specification limits.",
+              "page": 3
+            },
+            {
+              "quote": "For both +Ib and -Ib, three devices exceeded the specification limits after 40krads(Si); all devices exceeded specification limits for both parameters after 50krads(Si) and continued to degrade through 100krads(Si).",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Contradiction between the summary table and the discussion. Table V says 'All parts passed all tests up to 30krads(Si). Degradation was seen in +Ib and -Ib from 50 to 100krads(Si)'; section IV.1 says three devices already exceeded limits after 40 krad(Si) and all devices after 50 krad(Si). The discussion (first failure between 30 and 40 krad(Si)) is recorded as primary; the table's 'from 50 krad' reading is the alternative.",
+        "Category 3 (degradation at 20-50 krad(Si)); degradation level column reads 50 krad(Si).",
+        "Two lot date codes were tested: both behaved similarly but LDC 9407 performed slightly better overall (Figures 1 and 2 compare +Ib and -Ib degradation by LDC). The tid[] entry does not separate them.",
+        "The lot-to-lot +Ib and -Ib degradation curves exist only as Figures 1 and 2 with no numeric values; no values were read off them because the pass/fail transitions are stated in text."
+      ],
+      "notes": "Facility/date/PI: GSFC04SEP / S. Kniffin. Tested to 100 krad(Si), statically biased. Detailed report reference [9]."
+    },
+    {
+      "part_number": "OP200",
+      "manufacturer": "Analog Devices",
+      "function": "Operational Amplifier",
+      "technology": null,
+      "lot_date_code": "2C0347G",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Offset current Ios exceeded specification limits after 10 krad(Si). Co-60, room temperature.",
+          "dose_rate_rad_s": 1.13,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": "After annealing, all devices returned to within specification limits",
+          "source_quotes": [
+            {
+              "quote": "OP200          Analog Devices    2C0347G      Op Amp          GSFC05JAN/BD             1.13       All parts passed all tests up to 5krads(Si). Ios exceeds specification limits after 10krads(Si). After annealing, all devices returned to within specification limits.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Category 4 (degradation at 5-20 krad(Si)); degradation level column reads 10 krad(Si).",
+        "Full recovery on annealing - the failure is annealable and the tolerance figure should not be treated as a hard limit.",
+        "Test-report filename in Table V is given as 'G05JAN_OP200_TID.pef' (typo for .pdf); reference [10] gives G05MAR_OP200_TID.pdf, a different date. Provenance of the underlying report is ambiguous."
+      ],
+      "notes": "Facility/date/PI: GSFC05JAN / B. DiBari. Reference [10] names the device OP200AZMDA."
+    },
+    {
+      "part_number": "OP42AZ",
+      "manufacturer": "Analog Devices",
+      "function": "Operational Amplifier",
+      "technology": null,
+      "lot_date_code": "2C0345G",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input bias current +Ib exceeded specification limits at 10 krad(Si). Co-60, room temperature. The last passing level is not stated explicitly; the Category 4 classification places first degradation in the 5-20 krad(Si) band.",
+          "dose_rate_rad_s": 1.07,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "OP42AZ          Analog Devices    2C0345G      Op Amp          GSFC05JAN/BD             1.07       +Ib exceeded specification limits at 10krad(Si).                10         G05JAN_OP42_TID.pdf",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Category 4 (degradation at 5-20 krad(Si)); degradation level column reads 10 krad(Si).",
+        "The last dose level at which the part passed is not stated; the lower edge of the bracket (5 krad(Si)) is inferred from the Category 4 definition and is therefore medium confidence.",
+        "Table V gives the report as G05JAN_OP42_TID.pdf; reference [11] gives G05MAR_OP42_TID.pdf and names the device OP42AZ/883."
+      ],
+      "notes": "Facility/date/PI: GSFC05JAN / B. DiBari."
+    },
+    {
+      "part_number": "OP400",
+      "manufacturer": "Analog Devices",
+      "function": "Operational Amplifier",
+      "technology": null,
+      "lot_date_code": "2B0404F",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 1.0,
+          "bound": "between",
+          "failed_at_krad": 5.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input bias current +Ib exceeded specification limits after 5 krad(Si); all devices passed all tests after 1 krad(Si). Co-60, room temperature.",
+          "dose_rate_rad_s": 1.13,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "OP400          Analog Devices    2B0404F      Op Amp          GSFC05JAN/BD             1.13       All devices pass all tests after 1 krad(Si). +Ib exceeded specification limits after 5krads(Si).                5          G05JAN_OP400_TID.pdf",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Category 5 (degradation at 5 krad(Si) or less) - among the most sensitive parts in this document.",
+        "Table V gives the report as G05JAN_OP400_TID.pdf; reference [12] gives G05MAR_OP400_TID.pdf and names the device OP400AYMDA."
+      ],
+      "notes": "Facility/date/PI: GSFC05JAN / B. DiBari."
+    },
+    {
+      "part_number": "OP77",
+      "manufacturer": "Analog Devices",
+      "function": "Operational Amplifier",
+      "technology": null,
+      "lot_date_code": "3B0402F",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input bias current +Ib exceeded specification limits after 10 krad(Si). Co-60, room temperature. The last passing level is not stated; the lower edge is inferred from the Category 4 definition.",
+          "dose_rate_rad_s": 1.13,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "OP77           Analog Devices    3B0402F      Op Amp          GSFC05MAR/BD             1.13       +Ib exceeded specification limits after 10krads(Si).                10         G05MAR_OP77_TID.pdf",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Category 4 (degradation at 5-20 krad(Si)); degradation level column reads 10 krad(Si).",
+        "The last passing dose level is not stated; the 5 krad(Si) lower edge is inferred from the Category 4 definition."
+      ],
+      "notes": "Facility/date/PI: GSFC05MAR / B. DiBari. Reference [13] names the device OP77AZMDA."
+    },
+    {
+      "part_number": "AD744",
+      "manufacturer": "Analog Devices",
+      "function": "BiFET Operational Amplifier",
+      "technology": null,
+      "lot_date_code": "0000G",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input bias current +Ib exceeded the specification limit on all devices after 10 krad(Si); all parts passed all tests up to 5 krad(Si). Co-60, room temperature.",
+          "dose_rate_rad_s": 0.71,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": "After annealing, all devices remained above the specification limit - no recovery",
+          "source_quotes": [
+            {
+              "quote": "AD744          Analog Devices     0000G       BiFET Op Amp    GSFC05FEB/BD             0.71       All parts passed all tests up to 5krads(Si). After 10krads(Si), all devices exceeded the specification limit for +Ib. After annealing, all devices remain above the specification limit.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Category 4 (degradation at 5-20 krad(Si)); degradation level column reads 10 krad(Si).",
+        "No recovery on annealing, unlike OP200.",
+        "Table V gives the report as G05FEB_AD744_TID.pdf; reference [14] gives G05MAR_AD744_TID.pdf and names the device AD744TH."
+      ],
+      "notes": "Facility/date/PI: GSFC05FEB / B. DiBari."
+    },
+    {
+      "part_number": "AFL2803R3S",
+      "manufacturer": "Advanced Analog (International Rectifier)",
+      "function": "3.3 V DC/DC Converter",
+      "technology": null,
+      "lot_date_code": "0351",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All electrical tests, all parts; Co-60, room temperature. Testing stopped at 10 krad(Si) (Category 1: not tested to failure). Lowest dose rate in this document.",
+          "dose_rate_rad_s": 0.028,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "AFL2803R3S       Advanced Analog        0351      3.3V, DC/DC         GSFC04JUN/SK            0.028       All parts passed all tests up to 10krads(Si).                 >10",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Category 1 (not tested to failure); degradation level column reads '>10'.",
+        "Tested for the GLAST project per reference [15]."
+      ],
+      "notes": "Facility/date/PI: GSFC04JUN / S. Kniffin."
+    },
+    {
+      "part_number": "MAX724ECK",
+      "manufacturer": "Maxim",
+      "function": "DC/DC Regulator",
+      "technology": null,
+      "lot_date_code": "0342",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All electrical tests, all parts; Co-60, room temperature. Testing stopped at 20 krad(Si) (Category 1: not tested to failure).",
+          "dose_rate_rad_s": 0.23,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "MAX724ECK              Maxim             0342      DC/DC Regulator     GSFC04NOV/SK             0.23       All parts passed all tests up to 20krads(Si).                 >20",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Category 1 (not tested to failure); degradation level column reads '>20'."
+      ],
+      "notes": "Facility/date/PI: GSFC04NOV / S. Kniffin."
+    },
+    {
+      "part_number": "54ACTQ16245",
+      "manufacturer": "National Semiconductor",
+      "function": "16-Bit Transceiver",
+      "technology": null,
+      "lot_date_code": "0409",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Output saturation voltage VOL: some measurements exceeded specification limits after 10 krad(Si), but returned within specification at higher dose levels and after annealing. Eight devices, statically biased, Co-60, room temperature.",
+          "dose_rate_rad_s": 0.23,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": "VOL returned within specification after annealing",
+          "source_quotes": [
+            {
+              "quote": "Some VOL measurements exceeded specification limits after 10krads(Si), however these parameters were within specification after this step.",
+              "page": 4
+            },
+            {
+              "quote": "Some VOL measurements exceeded specification limits after 10krads(Si) only to return to within specification limits at higher dose levels and following annealing.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Power supply current ICC: all 8 ICC measurements exceeded specification limits after 15 krad(Si) and 20 krad(Si). Eight devices, statically biased.",
+          "dose_rate_rad_s": 0.23,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": "168 h room-temperature anneal produced a significant secondary effect in five devices: the four ICC-high measurements swung from far above to far below the specification limits (interpreted as long-term charge-trap collection); ICC-low measurements continued to exceed limits in those five, and all other devices continued to exceed limits on all ICC parameters",
+          "source_quotes": [
+            {
+              "quote": "All 8 ICC measurements exceeded specification limits after 15krads(Si) and 20krads(Si). Significant changes occurred following annealing, see report.",
+              "page": 4
+            },
+            {
+              "quote": "Following the 15krads(Si) exposure, all devices go beyond specifications for all 8 ICC measurements.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Category 4 (degradation at 5-20 krad(Si)); degradation level column reads 10 krad(Si).",
+        "VOL degradation is non-monotonic: out of specification at 10 krad(Si), back within specification at higher levels. Treat the 10 krad(Si) VOL excursion with care.",
+        "Anomalous annealing behaviour: in five of eight devices the ICC-high readings inverted from well above to well below specification after 168 h at room temperature, which the report attributes to long-term charge-trap collection and takes as evidence of inconsistent electrical margin within the lot.",
+        "The two tid[] entries (VOL and ICC) are different parameters from the same irradiation of the same eight devices."
+      ],
+      "notes": "Facility/date/PI: GSFC04NOV / S. Kniffin. Tested to 20 krad(Si)."
+    },
+    {
+      "part_number": "HN58C1001T15",
+      "manufacturer": "Renesas",
+      "function": "EEPROM",
+      "technology": null,
+      "lot_date_code": "0433",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All electrical tests, all parts; Co-60, room temperature. Testing stopped at 100 krad(Si) (Category 1: not tested to failure). Highest TID tolerance demonstrated in this document.",
+          "dose_rate_rad_s": 0.8,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "HN58C1001T15           Renesas           0433     EEPROM                GSFC05JAN/SB              0.8       All parts passed all tests up to 100krads(Si).                >100",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Category 1 (not tested to failure); degradation level column reads '>100'."
+      ],
+      "notes": "Facility/date/PI: GSFC05JAN / S. Buchner. Detailed report reference [18]."
+    },
+    {
+      "part_number": "AD584",
+      "manufacturer": "Analog Devices",
+      "function": "Voltage Reference",
+      "technology": null,
+      "lot_date_code": "0348B, 0413D",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "VOUT at the 10 V tap exceeded specification limits after 15 krad(Si). Co-60, room temperature. The last passing level is not stated; the lower edge is inferred from the Category 4 definition.",
+          "dose_rate_rad_s": 0.7,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": "No recovery was noted after annealing",
+          "source_quotes": [
+            {
+              "quote": "AD584          Analog Devices    0348B, 0413D Voltage Reference     GSFC05JAN/BD              0.7       VOUT(10V) exceeded specification limits after 15krads(Si). No recovery was noted after annealing.                  15         G05JAN_AD584_TID.pdf",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Category 4 (degradation at 5-20 krad(Si)); degradation level column reads 15 krad(Si).",
+        "The last passing dose level is not stated; the lower bracket edge is inferred.",
+        "Two lot date codes (0348B, 0413D) tested together; the table does not separate their results.",
+        "Reference [19] names the device AD584TH/883B."
+      ],
+      "notes": "Facility/date/PI: GSFC05JAN / B. DiBari."
+    },
+    {
+      "part_number": "AD822",
+      "manufacturer": "Analog Devices",
+      "function": "Low Power FET-input Operational Amplifier",
+      "technology": null,
+      "lot_date_code": "0029B",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All electrical tests, all parts; Co-60, room temperature. Testing stopped at 10 krad(Si) (Category 1: not tested to failure).",
+          "dose_rate_rad_s": 0.04,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "AD822          Analog Devices       0029B     Low Power FET         GSFC04MAY/SK             0.04       All parts passed all tests up to 10krads(Si).                 >10",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Category 1 (not tested to failure); degradation level column reads '>10'.",
+        "Low dose rate (0.04 rad(Si)/s), relevant for a bipolar-input part if ELDRS is a concern; no high-dose-rate comparison is reported."
+      ],
+      "notes": "Facility/date/PI: GSFC04MAY / S. Kniffin."
+    },
+    {
+      "part_number": "LXA0387",
+      "manufacturer": "LSI Logic",
+      "function": "ASIC with 512k SRAM",
+      "technology": null,
+      "lot_date_code": "0414",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 90.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Parametric degradation at approximately 90 krad(Si). Co-60, room temperature. The last passing level is not stated.",
+          "dose_rate_rad_s": 1.3,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "LXA0387             LSI Logic         0414     ASIC/512k SRAM        GSFC04AUG/CP              1.3       Parametric degradation at ~90krads(Si). Functional failure at ~270krads(Si).                            ~90         G04AUG_LXA0387.pdf",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "value_krad": 270.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional failure at approximately 270 krad(Si). Co-60, room temperature.",
+          "dose_rate_rad_s": 1.3,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Parametric degradation at ~90krads(Si). Functional failure at ~270krads(Si).",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Category 2 (degradation at >50 krad(Si)); degradation level column reads '~90'.",
+        "Both levels are approximate ('~') in the source; no last-passing level is given for either, so neither bracket has a lower edge.",
+        "PI abbreviation 'CP' (Christopher D. Palor) is used in Table V but is not listed in Table II, which defines only SB, BD and SK."
+      ],
+      "notes": "Facility/date/PI: GSFC04AUG / C. Palor."
+    },
+    {
+      "part_number": "Custom C-2 LED (InGaN blue)",
+      "manufacturer": "Micropac (AXT Optoelectronics die)",
+      "function": "470 nm blue light emitting diode (InGaN), custom packaged calibration LED",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 5,
+      "tid": [],
+      "see": [],
+      "dd": [
+        {
+          "proton_fluence_p_cm2": 300000000000.0,
+          "proton_energy_mev": 63.0,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "Light output measured as photodiode collector current IC, with LED forward current IF swept 0.1-20 mA in log steps; unbiased during irradiation",
+          "degradation": "No significant degradation up to 3e11 p/cm2 (photocurrent drop of about 50 nA)",
+          "source_quotes": [
+            {
+              "quote": "Custom C-2 LED     Micropac (AXT         N/A      LED                   CNL 04NOV/SK         1x1010 p/cm2 No degradation was seen up to 3x1011 p/cm2. A small         5x1011 p/cm2 (InGaN blue)          Opto)                                                                   to 1x1012 decrease in Ic was seen after 5x1011 p/cm2 and 1x1012 p/cm2.",
+              "page": 4
+            },
+            {
+              "quote": "The LEDs showed no significant degradation up to 3x1011 p/cm2 with a photocurrent drop of ~50nA.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "proton_fluence_p_cm2": 500000000000.0,
+          "proton_energy_mev": 63.0,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "Photodiode collector current IC (light output) at LED forward currents 0.1-20 mA",
+          "degradation": "Slight degradation: photocurrent drop of 0.103 to 0.168 uA measured after 5e11 p/cm2 and 1e12 p/cm2. Devices continue to perform consistently provided IF > 1 mA.",
+          "source_quotes": [
+            {
+              "quote": "Slight degradation is seen after 5x1011 p/cm2 and 1x1012 p/cm2 with a 0.103 to 0.168uA drop in photocurrent. It should be noted that so long as IF is greater than 1mA, the devices do perform consistently.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "proton_fluence_p_cm2": 1000000000000.0,
+          "proton_energy_mev": 63.0,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "Photodiode collector current IC (light output), highest fluence tested",
+          "degradation": "Small decrease in IC; same 0.103-0.168 uA photocurrent drop band as the 5e11 p/cm2 step. Figure 3 shows the LED response versus total fluence.",
+          "source_quotes": [
+            {
+              "quote": "Fig. 3. Micropac (AXT Optoelectronics die) 470nm InGaN blue LED proton displacement damage as a function of total fluence in p/cm2.",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "flags": [
+        "Category 2. The degradation-level column is expressed as a fluence (5e11 p/cm2), not a dose, because this is a displacement-damage test.",
+        "Devices were UNBIASED during each irradiation step; five devices tested, in a custom wooden jig to exclude stray light.",
+        "A charge-injection annealing artefact was quantified: measuring twice after each exposure gave typically a 10 nA increase in collector current between the first and second measurement, judged not to change the results.",
+        "The proton energy is given as 63 MeV in the text and 26.6-63 MeV in Table I (facility range); 63 MeV is used.",
+        "No TID result is reported for this device, although a proton exposure necessarily deposits dose."
+      ],
+      "notes": "Facility/date/PI: UCD-CNL 04NOV / S. Kniffin. Flux/step given in the dose-rate column as 1e10 to 1e12 p/cm2. Detailed report reference [21], D04NOV_C2LED.pdf."
+    },
+    {
+      "part_number": "Custom TCM405 (GaN UV)",
+      "manufacturer": "Micropac (III-V Components die)",
+      "function": "Ultraviolet GaN light emitting diode, custom packaged calibration LED",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [],
+      "dd": [
+        {
+          "proton_fluence_p_cm2": 1000000000000.0,
+          "proton_energy_mev": 63.0,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "Light output (photodiode collector current IC) versus LED forward current; unbiased during irradiation",
+          "degradation": "No degradation seen up to 1e12 p/cm2, the highest fluence applied (Category 1: not tested to failure)",
+          "source_quotes": [
+            {
+              "quote": "Custom TCM405      Micropac (III-V       N/A      LED                   CNL04NOV/SK          1x1010 p/cm2 No degradation was seen up to 1x1012 p/cm2.                 >1x1012 p/cm2 (GaN UV)         Components)                                                                to 1x1012 p/cm2",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "flags": [
+        "Category 1 (not tested to failure); the degradation-level column reads '>1x10^12 p/cm2'.",
+        "Markedly harder than the companion InGaN blue LED, which showed measurable photocurrent loss by 5e11 p/cm2.",
+        "Devices unbiased during each irradiation step.",
+        "No TID result reported."
+      ],
+      "notes": "Facility/date/PI: UCD-CNL 04NOV / S. Kniffin. Shares the detailed report D04NOV_C2LED.pdf with the blue LED (references [21] and [22])."
+    },
+    {
+      "part_number": "62087-301 (LED)",
+      "manufacturer": "Micropac",
+      "function": "Light emitting diode, LED half of a custom LED/phototransistor encoder pair",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 4,
+      "tid": [],
+      "see": [],
+      "dd": [
+        {
+          "proton_fluence_p_cm2": 50000000000.0,
+          "proton_energy_mev": 63.0,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "Encoder pair transfer characteristic: phototransistor VCE measured while PT collector current IC was swept 1 uA to 20 mA in log steps, at LED forward currents IF held constant from 0 to 20 mA in 1 mA steps",
+          "degradation": "No significant degradation up to 5e10 p/cm2",
+          "source_quotes": [
+            {
+              "quote": "No significant degradation was seen up to 5x1010 p/cm2.",
+              "page": 6
+            },
+            {
+              "quote": "Fig. 5. Micropac custom encoder pair PT VCE measurements as a function of PT IC at various LED IF (5x1010 p/cm2).",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "proton_fluence_p_cm2": 300000000000.0,
+          "proton_energy_mev": 63.0,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "Encoder pair PT VCE at fixed LED IF (mission-required test fluence)",
+          "degradation": "Nearly an order of magnitude increase in VCE at any operating point where the pair is on; degradation uniform across all devices from 5e10 p/cm2 onward, seen both as reduced deliverable IC before shut-off and as increased VCE",
+          "source_quotes": [
+            {
+              "quote": "At the mission required test fluence of 3x1011 p/cm2, there is nearly an order of magnitude increase in VCE for any given point where the pair is on.",
+              "page": 6
+            },
+            {
+              "quote": "Degradation was uniform from this point forward, affecting all devices nearly equally. The devices show degradation in both the amount of IC that can be delivered before shut off and in the increase in VCE.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "proton_fluence_p_cm2": 1000000000000.0,
+          "proton_energy_mev": 63.0,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "Encoder pair operation at LED forward current IF = 1 mA (highest fluence tested)",
+          "degradation": "Effectively a failure of the pair at IF = 1 mA; degradation is dependent on LED forward current, so the pair still functioned at higher IF",
+          "source_quotes": [
+            {
+              "quote": "The device pairs also show what was effectively a failure for LED IF = 1mA at 1x1012 p/cm2 total fluence.",
+              "page": 6
+            },
+            {
+              "quote": "Degradation is dependent on LED forward current. See report.",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "flags": [
+        "Category 1 (not tested to failure); the degradation-level column reads 1e11 p/cm2 and is a fluence, not a dose.",
+        "The LED (62087-301) and phototransistor (61055-305) were irradiated and qualified TOGETHER as a packaged encoder pair in the mission flight configuration; the measurements (PT VCE versus PT IC at fixed LED IF) cannot separate LED degradation from PT degradation. The two parts[] entries share the same dd[] records and must not be counted as two independent findings.",
+        "Table V contains an OCR/typesetting corruption in this row: 'No degradation was seen up to115x10 2 p/cm . Uniform degradation occurs from 1x10 p/cm to 1x1012 p/cm2'. The discussion section resolves it: no significant degradation up to 5e10 p/cm2, uniform degradation from there to 1e12 p/cm2.",
+        "Degradation is dependent on LED forward current; at IF = 1 mA the pair had effectively failed by 1e12 p/cm2, while at higher IF it still functioned.",
+        "Devices were unbiased during each irradiation step. Four pairs tested.",
+        "Figures 4-9 show PT VCE versus PT IC at 0, 5e10, 1e11, 3e11, 5e11 and 1e12 p/cm2 but carry no readable numeric axis values in the text layer; the order-of-magnitude VCE increase at the 3e11 p/cm2 mission fluence is taken from the narrative rather than read off the plots.",
+        "No TID result reported for either part."
+      ],
+      "notes": "Facility/date/PI: UCD-CNL 04JAN / S. Kniffin. Four pairs tested, unbiased during irradiation. The pair was packaged as a single unit with the full LED area exposed, a small air gap, and a tall narrow aperture in front of the PT to mimic the encoder blade of the flight application. Detailed report reference [23], D111604_61055_62087.pdf."
+    },
+    {
+      "part_number": "61055-305 (PT)",
+      "manufacturer": "Micropac",
+      "function": "Phototransistor, receiver half of a custom LED/phototransistor encoder pair",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 4,
+      "tid": [],
+      "see": [],
+      "dd": [
+        {
+          "proton_fluence_p_cm2": 50000000000.0,
+          "proton_energy_mev": 63.0,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "Encoder pair transfer characteristic: phototransistor VCE measured while PT collector current IC was swept 1 uA to 20 mA in log steps, at LED forward currents IF held constant from 0 to 20 mA in 1 mA steps",
+          "degradation": "No significant degradation up to 5e10 p/cm2",
+          "source_quotes": [
+            {
+              "quote": "No significant degradation was seen up to 5x1010 p/cm2.",
+              "page": 6
+            },
+            {
+              "quote": "Fig. 5. Micropac custom encoder pair PT VCE measurements as a function of PT IC at various LED IF (5x1010 p/cm2).",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "proton_fluence_p_cm2": 300000000000.0,
+          "proton_energy_mev": 63.0,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "Encoder pair PT VCE at fixed LED IF (mission-required test fluence)",
+          "degradation": "Nearly an order of magnitude increase in VCE at any operating point where the pair is on; degradation uniform across all devices from 5e10 p/cm2 onward, seen both as reduced deliverable IC before shut-off and as increased VCE",
+          "source_quotes": [
+            {
+              "quote": "At the mission required test fluence of 3x1011 p/cm2, there is nearly an order of magnitude increase in VCE for any given point where the pair is on.",
+              "page": 6
+            },
+            {
+              "quote": "Degradation was uniform from this point forward, affecting all devices nearly equally. The devices show degradation in both the amount of IC that can be delivered before shut off and in the increase in VCE.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "proton_fluence_p_cm2": 1000000000000.0,
+          "proton_energy_mev": 63.0,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "Encoder pair operation at LED forward current IF = 1 mA (highest fluence tested)",
+          "degradation": "Effectively a failure of the pair at IF = 1 mA; degradation is dependent on LED forward current, so the pair still functioned at higher IF",
+          "source_quotes": [
+            {
+              "quote": "The device pairs also show what was effectively a failure for LED IF = 1mA at 1x1012 p/cm2 total fluence.",
+              "page": 6
+            },
+            {
+              "quote": "Degradation is dependent on LED forward current. See report.",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "flags": [
+        "Category 1 (not tested to failure); the degradation-level column reads 1e11 p/cm2 and is a fluence, not a dose.",
+        "The LED (62087-301) and phototransistor (61055-305) were irradiated and qualified TOGETHER as a packaged encoder pair in the mission flight configuration; the measurements (PT VCE versus PT IC at fixed LED IF) cannot separate LED degradation from PT degradation. The two parts[] entries share the same dd[] records and must not be counted as two independent findings.",
+        "Table V contains an OCR/typesetting corruption in this row: 'No degradation was seen up to115x10 2 p/cm . Uniform degradation occurs from 1x10 p/cm to 1x1012 p/cm2'. The discussion section resolves it: no significant degradation up to 5e10 p/cm2, uniform degradation from there to 1e12 p/cm2.",
+        "Degradation is dependent on LED forward current; at IF = 1 mA the pair had effectively failed by 1e12 p/cm2, while at higher IF it still functioned.",
+        "Devices were unbiased during each irradiation step. Four pairs tested.",
+        "Figures 4-9 show PT VCE versus PT IC at 0, 5e10, 1e11, 3e11, 5e11 and 1e12 p/cm2 but carry no readable numeric axis values in the text layer; the order-of-magnitude VCE increase at the 3e11 p/cm2 mission fluence is taken from the narrative rather than read off the plots.",
+        "No TID result reported for either part."
+      ],
+      "notes": "Facility/date/PI: UCD-CNL 04JAN / S. Kniffin. Four pairs tested, unbiased during irradiation. Measured quantity is PT VCE versus PT IC at various LED IF; see Figures 4-9. Detailed report reference [23]."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 22 parts; 22 parts[] entries emitted - counts agree. Table V contains 21 rows, one of which (the encoder pair) names two part numbers, 62087-301 (LED) and 61055-305 (PT).",
+      "This is a summary compendium. Every result is a one- or two-sentence digest of a separate full test report (listed in references [4]-[23]); the underlying dose-response data are not in this document.",
+      "The companion single-event-effects paper is M. O'Bryan et al., 'Recent Single Event Effects Results for Candidate Spacecraft Electronics for NASA'. This document contains NO SEE data, so every see[] array is empty by design.",
+      "The document's own Category scale (Table III) is a coarse classification, not a tolerance: Category 1 explicitly means 'not tested to failure', so several 'at_least' entries here are stopping points rather than capabilities.",
+      "Several parts have no stated last-passing dose level, so their failure brackets have no lower edge; where the Category band was used to infer one, the entry is marked medium confidence and flagged.",
+      "The reference list gives report filenames that in several cases disagree with the filenames printed in Table V (OP200, OP42, OP400, AD744, AD7846SQ)."
+    ],
+    "parts_claimed_by_index": 22
+  }
+}

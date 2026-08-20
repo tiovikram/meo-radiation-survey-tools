@@ -1,0 +1,88 @@
+{
+  "document": {
+    "reference": "G05NOV_SW06_TID.pdf",
+    "title": "Total Ionizing Dose Test Results: SW06 Quad Single Pole Single Throw (SPST) JFET Analog Switch from Analog Devices",
+    "date": "2006-01-27",
+    "document_number": "G05NOV_SW06_TID",
+    "authors": ["Stephen Buchner", "Jim Forney", "Hak Kim"],
+    "test_facility": "NASA/GSFC Co60 gamma ray source",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "SW06",
+      "manufacturer": "Analog Devices",
+      "function": "Quad SPST JFET Analog Switch",
+      "technology": "Bipolar",
+      "lot_date_code": "0202",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 15.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input bias current (spec max 5 uA); Vdd = 5 V, outputs floating, inputs grounded; 2 of 4 parts exceeded input leakage current spec after 30 krad(Si)",
+          "dose_rate_rad_s": 1.667,
+          "dose_rate_range_rad_s": null,
+          "annealing": "none after final irradiation step",
+          "source_quotes": [
+            {"quote": "Two parts exceeded input leakage current specifications after 30 krad(Si) and all parts exceeded specifications at 40 krad(Si). Other parametric measurements were within specifications up to 40 krad(Si).", "page": 4},
+            {"quote": "15      -2.89E-06 -3.34E-06 -3.84E-06 -4.02E-06 -3.52E-06          5.10E-07", "page": 4},
+            {"quote": "30      -4.70E-06 -3.86E-06 -5.50E-06 -5.73E-06 -4.95E-06          8.47E-07", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "failed_at",
+          "failed_at_krad": 40.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input bias current (spec max 5 uA) - ALL four parts exceeded spec at 40 krad(Si); Vdd = 5 V, outputs floating, inputs grounded",
+          "dose_rate_rad_s": 1.667,
+          "dose_rate_range_rad_s": null,
+          "annealing": "none after final irradiation step",
+          "source_quotes": [
+            {"quote": "Two parts exceeded input leakage current specifications after 30 krad(Si) and all parts exceeded specifications at 40 krad(Si).", "page": 4},
+            {"quote": "40      -5.53E-06 -4.50E-06 -6.03E-06 -6.33E-06 -5.60E-06          8.06E-07", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parameters other than input bias current (power supply current, spec max 6 mA; output resistance, spec max 80 ohms) remained within specification to 40 krad(Si); Vdd = 5 V",
+          "dose_rate_rad_s": 1.667,
+          "dose_rate_range_rad_s": null,
+          "annealing": "none after final irradiation step",
+          "source_quotes": [
+            {"quote": "Other parametric measurements were within specifications up to 40 krad(Si).", "page": 4},
+            {"quote": "40      3.83E-03    3.98E-03    3.96E-03   4.13E-03    3.98E-03    1.22E-04", "page": 4},
+            {"quote": "40       67.15       64.74       66.00      63.53       65.35        1.57", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "dose_rate_rad_s = 1.667 rad(Si)/s converted from the stated 'target dose rate was approximately 100 rads/min'",
+        "Part information table gives the generic part number as SW06BRC; index lists SW06",
+        "Total dose levels 5, 10, 15, 20, 30, 40 krad(Si) are stated in the text, but Tables II-IV omit the 20 krad row; the last measured passing level for input bias current is therefore 15 krad(Si), so the 'between' bracket is 15-30 krad rather than 20-30 krad"
+      ],
+      "notes": "Failure is on input bias current only; entries are per-parameter, scope stated in condition."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

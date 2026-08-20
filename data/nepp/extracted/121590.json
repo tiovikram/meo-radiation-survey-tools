@@ -1,0 +1,99 @@
+{
+  "document": {
+    "reference": "121590.pdf",
+    "title": "DRAFT Test Report for Heavy Ion Tests at BNL of Integrated Optical Devices (SEP-3: Heavy Ion Tests at BNL on HFE4811 and HFD3801)",
+    "date": "1990-12-15",
+    "document_number": "SEP-3",
+    "authors": ["Ken LaBel"],
+    "test_facility": "Brookhaven National Laboratories Single Event Upset Test Facility (SEUTF), Tandem Van de Graaff, 9-10 November 1990, vacuum chamber",
+    "modality": "scanned",
+    "pages": 30
+  },
+  "parts": [
+    {
+      "part_number": "HFD3801",
+      "manufacturer": "Honeywell",
+      "function": "TTL Integrated Fiber Optic Receiver (HFD3801-002)",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.0,
+          "saturated_xs_cm2": 7.2e-02,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Delidded receivers A and B in vacuum; 100 kHz square-wave optical input (the most SEU-susceptible pattern); runs filtered to DUT angles above the shadowing threshold angle; saturation value read from Figure 12 (receiver B data)",
+          "source_quotes": [
+            {"quote": "But it does show that the threshold LET value is between 1.5 and 2.", "page": 6},
+            {"quote": "The device saturation cross section is seen in Figure 12 as being 7.2 e-2 cm2 per device.", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "threshold is a bracket, not a point: the document says it lies between 1.5 and 2 MeV.cm2/mg; recorded as an upper bound of 2.0 with the lower side 1.5 noted here. The mission-rate calculation separately assumes a threshold of 1.66 MeV.cm2/mg",
+        "authors state explicitly that the sample size was insufficient to be statistically valid and that the intent was only to get a 'feel' for the devices",
+        "cross-sections are distorted by the optical fiber connector shadowing the DUT below roughly 45-55 degrees, and by insufficient Iodine penetration depth through the lens; the quoted saturation value comes from the filtered receiver-B curve in Figure 12",
+        "the scanned page order is jumbled: Section IV 'RESULTS AND DISCUSSION' appears on PDF page 8, after the receiver and transmitter analyses on PDF pages 5-7; page numbers cited here are PDF page indices",
+        "the document's stated objective includes latchup, but no latchup result is reported anywhere, so no SEL record was created",
+        "Receiver A and Receiver B curves disagree notably (Figure 10), attributed to hand-potting variance in the connectorized package"
+      ],
+      "notes": "SEU defined as failure of the comparison between the transmitted and received TTL signal. Square-wave patterns were far more SEU-susceptible than static patterns, and a low optical level (0) was more susceptible than a high level (1). Observed SEUs were ~5-6 ms wide. Derived mission bounds (SAMPEX-type 580 km circular orbit, 75 mils Al, 3-year mission, integral fluence 6.6E3 particles/cm2): SEU bound 475 SEUs per mission per device, and BER bound 2.51E-10 errors/bit/mission/device at 20 kbit/s. Proton effects are excluded from these bounds."
+    },
+    {
+      "part_number": "HFE4811",
+      "manufacturer": "Honeywell",
+      "function": "TTL Integrated Fiber Optic Transmitter (HFE4811-013)",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 13.0,
+          "saturated_xs_cm2": 3.2e-04,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Single delidded transmitter (TX A) in vacuum; 100 kHz square-wave output pattern (most SEU-susceptible); runs filtered to DUT angles above the shadowing threshold angle; saturation value read from Figure 20",
+          "source_quotes": [
+            {"quote": "Figure 19 plots the average cross section at lower LET values. From this plot, it shows the threshold LET is greater than 13.", "page": 7},
+            {"quote": "The saturation cross section from Figure 20 is 3.2e-4 cm2 per device.", "page": 7}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "sample size of one; authors state the data do not represent a statistically valid test sample",
+        "cross-sections distorted by optical-fiber shadowing of the DUT at angles below roughly 45-55 degrees; only runs above that angle were used",
+        "the document's stated objective includes latchup, but no latchup result is reported, so no SEL record was created"
+      ],
+      "notes": "Square-wave patterns were more SEU-susceptible than static ones, but the all-high and all-low upset rates were similar for the transmitter (unlike the receiver). Derived mission bounds (same orbit and shielding assumptions, LET threshold 13, daily integral flux 3.39E-2 particles/cm2/day, 3-year fluence 37.15 particles/cm2): SEU bound 1.19E-2 per mission, BER bound 6.29E-14 errors/bit/transmitter/mission at 2 kbit/s. Proton effects are excluded."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Appendix 1 raw per-run data and Figures 3-20 are scanned graphics; individual run cross-sections were not transcribed, only the summary values stated in the narrative",
+      "a companion pin-diode / IC standalone test was attempted but no working circuit could be completed, so no data exist for it"
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

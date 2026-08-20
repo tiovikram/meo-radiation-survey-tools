@@ -1,0 +1,93 @@
+{
+  "document": {
+    "reference": "tid/VdG09APR_RadFET.pdf",
+    "title": "Total Ionizing Dose (TID) Testing of the NMRC RADFET, Test Report V1",
+    "date": "2014-04-02",
+    "document_number": "VdG09APR_RadFET",
+    "authors": ["Michael Campola"],
+    "test_facility": "Co60 gamma source (GSFC)",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "NMRC RADFET 04 (400NM IMPL, MIL P1152 W2)",
+      "manufacturer": "Tyndall/NMRC, Cork, Ireland (die); packaged by Chip Supply, Orlando, FL",
+      "function": "RADFET dosimeter die - 4 P-channel MOSFETs in a 14-pin CerDIP flat pack, used as a TID dosimeter (threshold voltage shift vs dose)",
+      "technology": "P-channel MOSFET, 400 nm implant gate oxide",
+      "lot_date_code": "0201 (package marking 0201 687)",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated cold, on dry ice (near -55 C in the test setup) and stored on dry ice after irradiation; all leads grounded during exposure. Average threshold voltage shift reaches approximately 5.2 V at 30 krad(Si)",
+          "dose_rate_rad_s": 9.26,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Post-irradiation anneal tracked on and off dry ice for up to ~72 h; on ice the recovered shift is approximately 0.25 V at 4 h rising to approximately 1.45 V at 72 h, off ice approximately 0.70 V at 4 h saturating near 1.64 V by 60 h",
+          "source_quotes": [
+            {"quote": "Figure 5: Average response of RadFET on and off dry ice.", "page": 5},
+            {"quote": "NMRC RadFET Cold Irradiation vs. Room Temperature ... Average @ -55 C ... Average @ 30 C", "page": 5},
+            {"quote": "Irradiated on Dry Ice (near -55 C in test setup), stored on dry ice after irradtion.", "page": 2},
+            {"quote": "Dose Rates: 9.26 rads(Si)/sec (see schedule)", "page": 2},
+            {"quote": "The secondary goal of monitoring threshold change while irradiated on dry ice was confirmed to warrant a worst case during irradiation.", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 33.5,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated at room temperature (labelled 30 C in Figure 5), for comparison against the cold irradiation. Average threshold voltage shift reaches approximately 4.9 V at 33.5 krad(Si); at 10 krad(Si) the room-temperature average is approximately 2.2 V versus approximately 2.6 V for the -55 C case",
+          "dose_rate_rad_s": 9.26,
+          "dose_rate_range_rad_s": null,
+          "annealing": "off-ice anneal recovers approximately 1.64 V of threshold shift within ~60 hours",
+          "source_quotes": [
+            {"quote": "NMRC RadFET Cold Irradiation vs. Room Temperature ... Average @ -55 C ... Average @ 30 C", "page": 5},
+            {"quote": "During irradiation dry ice prevented the part from annealing while being tested and therefore changed the response of the device as it was characterized. This response is shown in Figure 5.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 33.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Per-DUT extracted threshold voltage shift, cold irradiation. At approximately 33 krad(Si) the individual devices span approximately 4.4 V to 5.4 V of threshold voltage shift",
+          "dose_rate_rad_s": 9.26,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Figure 4: Extracted threshold voltage changes", "page": 4},
+            {"quote": "The extracted threshold was then plotted vs. the dose accrued.", "page": 4},
+            {"quote": "The NMRC RadFET was tested such that the threshold voltage was able to be extracted using the tangent line of the drain current at the maximum transconductance value, shown in Figure 3. Figures 4 and 5 show the extracted threshold voltage shifts for different dose values. As shown there is a large change in this device property over dose.", "page": 6}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "all threshold voltage shift values are read from plots only (Figures 4 and 5); 2 significant figures",
+        "dose level contradiction: Section III states 'The devices were tested to levels of 0, 50, and 100krads (Si)'; the Table in Section V lists four 25 krad runs totalling 100 krad; Figure 3 is titled 'RADFET Radiation Response to 200krad While Cooled During Irradiation'; and Figures 4 and 5 only extend to approximately 33 krad(Si). The plotted maximum of approximately 33 krad is taken as primary because it is the level at which data are actually shown.",
+        "no specification limits or pass/fail criteria are declared - this is a dosimeter characterisation, so bound 'characterised_to' is used throughout",
+        "Figure 5 labels the room-temperature curve 'Average @ 30 C' while the body text refers to room-temperature storage/anneal; the two irradiation temperatures are approximately -55 C and approximately 30 C"
+      ],
+      "notes": "This is a test-method study, not a part qualification: the purpose was to verify proposed changes to MIL-STD-883 Method 1019.7 regarding cold-temperature storage. Key findings: (1) cold irradiation on dry ice gives a larger (worst-case) threshold voltage shift than room-temperature irradiation at the same dose; (2) dry-ice storage postpones post-irradiation annealing, and the report concludes the proposed 1019.7 changes are reasonable for devices stored cold for roughly 2 days. Threshold voltage extracted from the tangent line at maximum transconductance. All leads grounded during irradiation; parts placed on dry ice strictly within 30 minutes of the start of testing."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index part name is 'RadFET - Field Effect Transistor'; the document identifies the part by its package marking 'NMRC RADFET 04 / 400NM IMPL / MIL P1152 W2 / 0201 687'."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

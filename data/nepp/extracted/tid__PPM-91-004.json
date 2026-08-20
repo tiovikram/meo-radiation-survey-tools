@@ -1,0 +1,73 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-004.pdf",
+    "title": "Radiation Report on ISTP Common Buy Part No. HCS4538KMSR",
+    "date": "1991-01-03",
+    "document_number": "PPM-91-004",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC",
+    "modality": "scanned",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "HCS4538KMSR",
+      "manufacturer": "Harris Corp",
+      "function": "Dual Monostable Multivibrator",
+      "technology": "CMOS/SOS - Radiation Hardened",
+      "lot_date_code": "9025",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 300.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Irradiated under static bias per Figure 1 (outputs open, input X grounded); off-site electrical test (DC parameters and functional) per Table III on Sentry S-50 automatic test equipment, measurements at 25 C",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.39, 1.39],
+          "annealing": "96 h and 168 h at 25 C under bias after the 100 krad step",
+          "source_quotes": [
+            {"quote": "The total dose radiation steps were 50 and 100 krads. After 100 krads, parts were annealed at 25°C for 96 and 168 hours, and then the irradiation was continued up to 200 and 300 krads (cumulative). The dose rate was between 1.4-5.0 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 2},
+            {"quote": "However, at all radiation exposures, parts passed all tests, as per Table III, performed at the off-site facility using an automatic (S-50) tester.", "page": 3},
+            {"quote": "As Table IV shows, except for the on-site functional testing, all parts passed all tests and stayed well within the specification limits during this testing.", "page": 3},
+            {"quote": "Functional Tests 2 and 3 were performed using the Automatic tester (S-50) within one hour of the total dose exposure. All parts passed these tests, on exposures up to 300 krads.", "page": 7}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 50.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "On-site functional test (Functional 1) performed 2-3 minutes after exposure with the parts still in the radiation bias fixture and DC bias not removed; 250 kHz square wave input at 4.5 V, 50% duty cycle, outputs monitored on oscilloscope",
+          "dose_rate_rad_s": 0.694,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "However, after the first exposure to 50 krads, all parts failed the on-site functional test which was performed within 2-3 minutes after removing the parts from the radiation chamber. However, on performing this test after 5-10 minutes, all parts passed this test.", "page": 2},
+            {"quote": "On continued irradiation to 200 and 300 krads, parts continued to fail on-site functional testing immediately after the exposure, but passed the same test within the next 15-20 minutes. It was noted that as the radiation exposure was increased from 50 to 300 krads, the time taken by the parts to pass on-site functional testing increased from approximately 5 minutes to 15 minutes.", "page": 3},
+            {"quote": "2) 50 krads irradiation @ 2.5 krads/hr", "page": 5}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "recovery time after the 300 krad exposure is reported inconsistently: narrative (p.3) says parts passed the on-site functional test within 15-20 minutes, while Table IV note 2 (p.7) says one part took about 1 hour before it passed Functional 1 after 300 krads",
+        "on-site functional failure at 50 krad is transient/recoverable (parts passed the same test 5-10 minutes later and passed all off-site functional and parametric tests), so it is not a permanent tolerance limit",
+        "dose rate for the 50 krad entry (2.5 krads/hr = 0.694 rad/s) converted from Table II; overall range 1.4-5.0 krads/hr converted to 0.39-1.39 rad/s"
+      ],
+      "notes": "Ten parts tested: eight irradiated under bias, two used as control samples (S/N 3748, 3755). Per-step dose rates from Table II: 50 krad @ 2.5 krads/hr, 100 krad @ 2.5 krads/hr, 200 krad @ 5 krads/hr, 300 krad @ 1.4 krads/hr. Two distinct test regimes are reported: (i) an on-site bench functional check performed within minutes of each exposure without removing bias, which all eight parts failed immediately after every exposure from 50 krad upward but recovered from within 5-20 minutes; and (ii) off-site DC parametric and functional testing on a Sentry S-50, which all eight parts passed at every level through 300 krad cumulative, staying well within specification limits (Table IV). Table IV parametric drift is modest, e.g. ICC mean 0 uA initial rising to ~21 uA at 300 krad against a 40 uA max limit, and IIH mean 0 nA initial to ~4.8 nA at 200 krad against a 500 nA max limit. Figure 1 shows a bias VCC of approximately 5.0 V but the scan is not fully legible, so no VCC value is asserted. Table II notes an anomalous event: the initial 24 hour anneal was extended to 96 hours because the auxiliary S-50 load board adapter needed repair."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

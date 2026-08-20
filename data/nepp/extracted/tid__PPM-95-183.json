@@ -1,0 +1,77 @@
+{
+  "document": {
+    "reference": "tid/PPM-95-183.pdf",
+    "title": "Radiation Report on HST/NICMOS Part No. AD620SQ/883B, Control No. 12892",
+    "date": "1995-10-10",
+    "document_number": "PPM-95-183",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co-60 gamma ray source (Unisys Federal Systems, Lanham MD / GSFC)",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "AD620SQ/883B",
+      "manufacturer": "Analog Devices Inc",
+      "function": "Op-Amp (instrumentation amplifier)",
+      "technology": "CMOS",
+      "lot_date_code": "9435",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 3.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated under bias per Figure 1: VCC = +/-15 V, gain = 300 (RG = 165 ohm), ac input 20 mVpp at 10 kHz, RL = 10 kohm. Failing parameters P_IIB and N_IIB (input bias currents) vs the +/-2.0 nA manufacturer pre-irradiation limits; readings 3.2-4.7 nA (P_IIB) and 3.1-4.8 nA (N_IIB) after 10 krad.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0167, 0.1139],
+          "annealing": "Parts were irradiated and annealed under bias (Table II note); no annealing measurements are presented in Table IV",
+          "source_quotes": [
+            {"quote": "All parts passed all electrical tests throughout all irradiation steps up to and including the 3 krad irradiation level.", "page": 1},
+            {"quote": "After the 10 krad irradiation, all irradiated parts exceeded the maximum specification limit of 2 nA for P_IIB and 2nA for N_IIB, with readings ranging from 3.2 nA to 4.7 nA and 3.1 nA to 4.8 nA.", "page": 1},
+            {"quote": "The total dose radiation levels were 1, 2, 3, and 10 krads*. The dose rate was between 0.06 and 0.41 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 1},
+            {"quote": "*The term rads, as used in this document, means rads(silicon). All radiation levels cited are cumulative.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Single unit S/N 23 only, same bias (VCC = +/-15 V, Fig. 1). Parameters PSRR_X1, PSRR_X10, PSRR_X100 and ERROR_X1000 reported as short of the pre-irradiation limits of 80 dB, 95 dB, 110 dB and -0.70% (readings 67.6 dB, 90.7 dB, 100 dB and -0.74%).",
+          "dose_rate_rad_s": 0.1139,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "In addition S/N 23 readings for PSRR_X1, PSRR_X10, PSRR_X100, PSRR_X1000 and ERROR_X1000 are 67.6 dB, 90.7 dB, 100 dB, 116 dB and -0.74%, which are slightly less than the specification limits of 80 dB, 95 dB, 110 dB, 110 dB and -0.70%.", "page": 1},
+            {"quote": "5) 10 KRAD IRRADIATION (0.41 KRADS/HOUR)   08/31/95   POST-10 KRAD ELECTRICAL MEASUREMENT   09/01/95", "page": 4},
+            {"quote": "Radiation-sensitive parameters: PSRR_X1, PSRR_X10, PSRR_X100, PSRR_X1000, P_IIB, N_IIB and ERROR_X1000.", "page": 6}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "dose-rate range converted from 0.06-0.41 krad(Si)/hour to 0.0167-0.1139 rad(Si)/s; the 10 krad step alone was at 0.41 krad/h = 0.1139 rad/s",
+        "narrative internally inconsistent for S/N 23: PSRR_X1000 is quoted as 116 dB against a 110 dB minimum, which is NOT 'less than the specification limit'; recorded the four parameters that are genuinely short and flagged the fifth",
+        "specification limits used for pass/fail are the manufacturer's PRE-irradiation data-sheet limits; the report states no post-irradiation limits were provided by the manufacturer",
+        "Table I footnote states no radiation tolerance/hardness was guaranteed by the manufacturer for this part",
+        "Table I lists Part Technology as 'CMOS'; the AD620 is a bipolar instrumentation amplifier. Recorded as printed.",
+        "Table IV title says 'and Annealing' and Table II says parts were annealed under bias, but no annealing columns or annealing results appear anywhere in the document",
+        "poor-quality scan of Table IV; numeric cells were not used as the source of any extracted bound - all bounds come from the narrative on page 1"
+      ],
+      "notes": "Quantity tested 7: S/N 22-26 irradiated (sample_size = 5), S/N 20-21 held as unirradiated controls. Package 8-pin Cerdip. Charge number EE61747. Test equipment A540, test engineer Tim Mondy. Program HST/NICMOS. Radiation levels 1, 2, 3, 10 krad (cumulative), the first three at 0.06 krad/h and the 10 krad step at 0.41 krad/h. Bound kept as 'between' rather than v2.2 'characterised_to' because the report does declare explicit pass/fail against the stated limits ('All parts passed ... up to and including the 3 krad irradiation level'; 'exceeded the maximum specification limit'); the caveat that those limits are pre-irradiation manufacturer limits is recorded in flags. The second tid[] entry covers only S/N 23 and is a distinct sample-scoped condition, so it is not merged with the all-parts input-bias-current failure."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

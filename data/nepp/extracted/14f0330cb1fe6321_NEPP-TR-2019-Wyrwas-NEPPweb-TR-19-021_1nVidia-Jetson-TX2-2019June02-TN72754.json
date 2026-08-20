@@ -1,0 +1,326 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/30370/NEPP-TR-2019-Wyrwas-NEPPweb-TR-19-021_1nVidia-Jetson-TX2-2019June02-TN72754.pdf",
+    "title": "Proton Testing of nVidia Jetson TX2",
+    "date": "2019-06-02",
+    "document_number": "NEPP-TR-2019-Wyrwas / REAG ID 19-021 / TN72754",
+    "authors": [
+      "E. J. Wyrwas"
+    ],
+    "test_facility": "Massachusetts General Hospital Francis H. Burr Proton Therapy Center; 200 MeV protons; flux 1.0e7 to 1.0e8 protons/cm2/s; fluence 2.4e8 to 4.0e9 protons/cm2; Lucite bricks shielding the DUT power supply from scattered neutrons",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "Jetson TX2",
+      "manufacturer": "nVidia",
+      "function": "System on Chip (Tegra SOC) on a System on Module; ARM CPU cores plus CUDA GPU cores",
+      "technology": "20 nm, flip-chip BGA",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 0.68,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "dose_unit": "rad(Si)",
+          "condition": "DUT1 (module serial 0425018002797) accumulated approximately 680 rad(Si) over eleven proton runs. This is dose accumulated INCIDENTALLY during a SEE campaign, not a TID characterisation: no dose steps, no parametric measurements and no specification limits were used. DUT1 remained functional (recoverable by power cycle) throughout.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Single-Event Functional Interrupts (SEFI) occurred during all runs. Only two instances occurred where\npixel artifacts coincided with a SEFI. All SEFIs required the system to be reset through a power cycle.\nThe second DUT experienced pixel artifacts and a catastrophic failure during its first test run. This failure\nfollows the module and is currently undergoing root cause analysis. DUT1 received ~680 rad(Si) dose\nand DUT2 received ~60 rad(Si) dose.",
+              "page": 7
+            },
+            {
+              "quote": "   1    425018002797 Math/Simulation        51           5.09E+07          2.59E+09               94.43      3.85E-10",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "value_krad": 0.06,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "incidental",
+          "dose_unit": "rad(Si)",
+          "condition": "DUT2 (module serial 0423318020233) accumulated approximately 60 rad(Si) and suffered a CATASTROPHIC, non-recoverable failure during its first test run (run 13, effective fluence 1.61e9 p/cm2, 58.57 rad(Si) by the table). Dose accumulated incidentally during a SEE run; the failure is attributed in the report to a single-event mechanism under root-cause analysis, NOT to total dose, so this must not be read as a 60 rad(Si) TID tolerance.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Single-Event Functional Interrupts (SEFI) occurred during all runs. Only two instances occurred where\npixel artifacts coincided with a SEFI. All SEFIs required the system to be reset through a power cycle.\nThe second DUT experienced pixel artifacts and a catastrophic failure during its first test run. This failure\nfollows the module and is currently undergoing root cause analysis. DUT1 received ~680 rad(Si) dose\nand DUT2 received ~60 rad(Si) dose.",
+              "page": 7
+            },
+            {
+              "quote": "  13    423318020233 Math/Simulation       147          1.09E+07          1.61E+09               58.57      6.21E-10",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; AVERAGE over the 11 successful runs of Table 2 (events / effective fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.02e-09,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "200 MeV protons at MGH, DUT running the CUDA math/simulation payload (independent CPU and GPU matrix additions with result comparison) under Ubuntu Linux. SEFIs occurred during ALL runs; every SEFI required a power cycle to recover. Table 2 heads this column 'SEU Cross section' but the observed events are the SEFIs described in the results text.",
+          "source_quotes": [
+            {
+              "quote": "                              min                        9.99E+06          2.40E+08                         2.50E-10\n                              max                        1.11E+08          4.01E+09                         4.17E-09\n                            average                      4.92E+07          1.84E+09                         1.02E-09\n                            std dev                      3.01E+07          1.18E+09                         1.14E-09",
+              "page": 8
+            },
+            {
+              "quote": "Single-Event Functional Interrupts (SEFI) occurred during all runs. Only two instances occurred where\npixel artifacts coincided with a SEFI. All SEFIs required the system to be reset through a power cycle.\nThe second DUT experienced pixel artifacts and a catastrophic failure during its first test run. This failure\nfollows the module and is currently undergoing root cause analysis. DUT1 received ~680 rad(Si) dose\nand DUT2 received ~60 rad(Si) dose.",
+              "page": 7
+            },
+            {
+              "quote": "Facility:       Massachusetts General Hospital’s (MGH) Francis H. Burr Proton Therapy Center\nFlux:           1.0 x107 – 1.0 x108 protons/cm2/sec\nFluence:        2.4 x108 – 4.0 x109 protons/cm2\nIon species:    Proton, 200 MeV",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; MINIMUM of the 11 tabulated per-run values",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 2.5e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Lowest per-run cross section in Table 2: run 4, DUT1, flux 1.11e8 p/cm2/s, effective fluence 4.01e9 p/cm2, 145.77 rad(Si), 36 s run. 200 MeV protons.",
+          "source_quotes": [
+            {
+              "quote": "                              min                        9.99E+06          2.40E+08                         2.50E-10\n                              max                        1.11E+08          4.01E+09                         4.17E-09\n                            average                      4.92E+07          1.84E+09                         1.02E-09\n                            std dev                      3.01E+07          1.18E+09                         1.14E-09",
+              "page": 8
+            },
+            {
+              "quote": "   4    425018002797 Math/Simulation        36           1.11E+08          4.01E+09              145.77      2.50E-10",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; MAXIMUM of the 11 tabulated per-run values",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 4.17e-09,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Highest per-run cross section in Table 2: run 10, DUT1, flux 9.99e6 p/cm2/s, effective fluence 2.40e8 p/cm2, 8.72 rad(Si), 24 s run. 200 MeV protons. The spread from 2.50e-10 to 4.17e-9 (a factor of 17) simply reflects that each run terminated on its first SEFI, so the cross section is 1/fluence-to-failure.",
+          "source_quotes": [
+            {
+              "quote": "                              min                        9.99E+06          2.40E+08                         2.50E-10\n                              max                        1.11E+08          4.01E+09                         4.17E-09\n                            average                      4.92E+07          1.84E+09                         1.02E-09\n                            std dev                      3.01E+07          1.18E+09                         1.14E-09",
+              "page": 8
+            },
+            {
+              "quote": "  10    425018002797 Math/Simulation        24           9.99E+06          2.40E+08                8.72      4.17E-09",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "RUN 11 ANOMALY: DUT1 failed to load Linux; the run is tabulated with a time of 0 and no flux, fluence, dose or cross section. Recorded as an observed functional-interrupt event with no numeric result.",
+          "source_quotes": [
+            {
+              "quote": "  11    425018002797 Failure to load Linux 0",
+              "page": 8
+            },
+            {
+              "quote": "Single-Event Functional Interrupts (SEFI) occurred during all runs. Only two instances occurred where\npixel artifacts coincided with a SEFI. All SEFIs required the system to be reset through a power cycle.\nThe second DUT experienced pixel artifacts and a catastrophic failure during its first test run. This failure\nfollows the module and is currently undergoing root cause analysis. DUT1 received ~680 rad(Si) dose\nand DUT2 received ~60 rad(Si) dose.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "CATASTROPHIC DESTRUCTIVE FAILURE. DUT2 experienced pixel artifacts and a catastrophic, unrecoverable failure during its FIRST test run at 200 MeV protons, after approximately 60 rad(Si) and an effective fluence of 1.61e9 p/cm2. The report does not name the mechanism (root-cause analysis was ongoing) so the effect is recorded as the generic SEE; no threshold or cross section can be assigned from a single destructive event. Both the destructive-SEE reading and the alternative reading that this is a 60 rad(Si) total-dose limit are recorded; they are ALTERNATIVES and must not be counted as two independent findings.",
+          "source_quotes": [
+            {
+              "quote": "Single-Event Functional Interrupts (SEFI) occurred during all runs. Only two instances occurred where\npixel artifacts coincided with a SEFI. All SEFIs required the system to be reset through a power cycle.\nThe second DUT experienced pixel artifacts and a catastrophic failure during its first test run. This failure\nfollows the module and is currently undergoing root cause analysis. DUT1 received ~680 rad(Si) dose\nand DUT2 received ~60 rad(Si) dose.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Table 2's cross-section column is headed 'SEU Cross section' but the results text says SEFIs occurred during all runs and every event required a power cycle. Each tabulated value equals 1 event / effective fluence (e.g. 3.85e-10 x 2.59e9 = 1.00). Recorded as SEFI, not SEU. A consumer reading only the table header would record these as SEU cross sections.",
+        "DATE CONTRADICTION: the cover page gives 'Test Date: 2 June 2019' and the file name says 2019June02, but the Introduction says testing 'was conducted at Massachusetts General Hospital's (MGH) Francis H. Burr Proton Therapy Center on June 2, 2018'. Recorded 2019-06-02 per the cover page and file name; flagged.",
+        "The report explicitly calls this 'a very partial test vector': the authors state they lack insight into which element within the device upset, and recommend memory-mapping vectors in SRAM/DRAM and a bus-level test.",
+        "The dose figures (approximately 680 rad(Si) on DUT1, approximately 60 rad(Si) on DUT2) are INCIDENTAL to the SEE runs. No TID characterisation was performed - no dose steps, no parametric measurements, no specification limits. tid[] provenance is 'incidental' throughout and these must never be read as tolerances.",
+        "The DUT2 catastrophic failure and the DUT2 'TID' entry describe the SAME EXPOSURE (the single run 13). Cross-referenced: see[] record 5 and tid[] record 2 are alternative readings of one event.",
+        "Only 200 MeV protons were used; there is no heavy-ion data, no LET, no threshold and no Weibull or Bendel fit in this document.",
+        "Row 6 is missing from Table 2 (runs are numbered 1-5, 7-13); the report does not explain the gap.",
+        "The beam entered from the backside of the system board, through the module's thermal sink and onto the SOC; power-management and flash components on the other side were partly shielded by that geometry.",
+        "Figure 2 is captioned 'Screenshot of Jetson X1 tester software' and Figure 5 'nVidia Image of Jetson TX1 System' - both are TX1 artefacts reused in a TX2 report.",
+        "No displacement-damage measurements in this document."
+      ],
+      "notes": "Test date 2 June 2019 at MGH; report date 22 July 2019. Two DUTs: module serials 0425018002797 (DUT1) and 0423318020233 (DUT2), module SKU 699-83310-1000-D01 on carrier board SKU 945-82771-0000-000. REAG ID 19-021. Payload: nVidia CUDA 10 SDK samples - matrix arithmetic exercising ARM CPU and GPU cores with cross-comparison, plus the 'particles' and 'fluidsGL' GPU simulations; output frame buffer monitored for pixel artifacts. An external arbiter PC drove the DUT over a closed network (PuTTY/Plink) and logged temperature and processor utilisation. Thermal loading approximately +25 C over ambient at full load, +20 C partial, +10 C idle, consistent with prior TX1 results. Table 3 compares TX2 with TX1: TX2 average cross section 1.02e-9 cm2 vs TX1 6.22e-8 cm2, i.e. the TX2 is roughly 60x less sensitive per device. Because the device was recoverable on power cycle, the report suggests use in a radiative environment may be possible with a hardware or software watchdog."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 1 part; document reports 1 part. Agreement.",
+      "The per-run cross sections in Table 2 are each 1 event divided by that run's effective fluence (each run terminated on its first SEFI); only the average, min and max are emitted as see[] records rather than all eleven rows.",
+      "Page numbers are 1-based PDF page indices; they coincide with the printed 'Page N of 8' numbering."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

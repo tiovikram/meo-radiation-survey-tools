@@ -1,0 +1,96 @@
+{
+  "document": {
+    "reference": "2021-Phan-Joplin-TR-21-022-LTC2054-LDR-TID-2021July27-Nov22-NASA-TM-20210025882.pdf",
+    "title": "Low Dose Rate TID Test Report for the LTC2054HVMP Operational Amplifier (NASA/TM-20210025882, TR-21-022)",
+    "date": "2021-11-22",
+    "document_number": "NASA/TM-20210025882 (TR-21-022)",
+    "authors": ["Phan", "Joplin"],
+    "test_facility": "Room air source gamma ray facility compliant with MIL-STD-883 Method 1019, NIST-traceable dosimetry",
+    "modality": "text",
+    "pages": 26
+  },
+  "parts": [
+    {
+      "part_number": "LTC2054HVMPS5",
+      "manufacturer": "Linear Technology",
+      "function": "Low noise zero-drift operational amplifier, 2.7 V to +/-5.5 V supplies, 175 uA typical quiescent current",
+      "technology": "Bipolar",
+      "lot_date_code": "2034 (additional case markings LTFFC)",
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 80.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 90.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Biased group (5 parts): V+ = +6.0 V, V- = ground, voltage-follower configuration with a 0-5 V 1 kHz square wave on the non-inverting input, ambient laboratory temperature. Failing parameter is input offset voltage VOS, datasheet limit -10 uV; the failure point is where the K-factor tolerance limit (KTL, 99% probability of survival at 90% confidence per MIL-HDBK-814) lower limit crosses the specification, not where an individual part crossed it.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Biased condition VOS KTL lower limit exceeded datasheet specification of -10 µV between 80 krad(Si) and 90 krad(Si)", "page": 11},
+            {"quote": "VOS among the biased condition group was degraded to the point of the KTL lower limit exceeding the specification between 80 krad(Si) and 90 krad(Si).", "page": 23},
+            {"quote": "Radiation testing was done by exposing the parts to gamma radiation at LDR of 10 mrad(Si)/s.", "page": 8}
+          ]
+        },
+        {
+          "value_krad": 90.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 100.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Biased group (5 parts): V+ = +6.0 V, V- = ground, voltage-follower configuration with a 0-5 V 1 kHz square wave on the non-inverting input, ambient laboratory temperature. Failing parameter is quiescent current IQ, datasheet maximum 220 uA (no load); the failure point is where the KTL upper limit crosses the specification.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Biased condition IQ KTL upper limit exceeded datasheet specification of 220 µA between 90 krad(Si) and 100 krad(Si)", "page": 11},
+            {"quote": "IQ among the biased condition group was degraded to the point of the upper KTL limit exceeding the specification between 90 krad(Si) and 100 krad(Si).", "page": 23}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Unbiased group (5 parts): all leads grounded, ambient laboratory temperature. No parameter KTL limit exceeded a datasheet specification due to TID effects up to 100 krad(Si), the highest level tested. (AOL exceeded its 115 dB minimum in this group too, but the report shows AOL is not correlated with dose and does not attribute it to TID.)",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "No unbiased parameter KTL limits exceeded datasheet specifications due to TID effects up to a dose of 100 krad(Si)", "page": 11},
+            {"quote": "All unbiased parameters stayed within specification after 100 krad(Si) of TID at 10mrad(Si)/s dose rate except for open loop gain, AOL, but this could not be attributed to TID because any change in gain could not be correlated to TID.", "page": 12},
+            {"quote": "No parameters in the unbiased group exceeded datasheet specifications [2].", "page": 23}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Bias dependence is the headline result: the biased group failed VOS at 80-90 krad(Si) and IQ at 90-100 krad(Si), while the unbiased group passed 100 krad(Si). Three separate tid[] entries; they must not be merged or averaged.",
+        "The failure levels are KTL (K-factor tolerance limit, MIL-HDBK-814, 99% survival at 90% confidence) crossings of the datasheet limit, not measurements of an individual part going out of spec. A statistical bound, not a per-device failure dose.",
+        "Open loop gain AOL: the KTL lower limit exceeded the 115 dB datasheet minimum in BOTH biased and unbiased conditions, but the report explicitly declines to attribute this to TID because the dose-to-AOL correlation (-0.230 biased, -0.355 unbiased) is below the 0.476 critical value. This out-of-spec observation is therefore not recorded as a TID failure, but it qualifies the 'unbiased passed 100 krad' claim.",
+        "One part (SN1) was destroyed by engineering error during electrical testing, and subsequent analysis used 4 parts for that group. The report does not say whether SN1 was in the biased or the unbiased group.",
+        "Test stopped at 100 krad(Si), so no failure level is established for the unbiased condition.",
+        "Twelve parts were provided, ten irradiated and two used as controls; Table 1 records 'Quantity Tested: 10 (5 biased, 5 unbiased)'.",
+        "The report gives no annealing or rebound step, which MIL-STD-883 Method 1019 normally requires for bipolar parts; only irradiation to 100 krad(Si) is described.",
+        "Figure 10 is captioned 'Unbiased IB vs. TID' but reports the IOS correlation (rmean = 0.758) and appears between the IB and AOL figures - it is the IOS plot mislabelled."
+      ],
+      "notes": "Explicitly an ELDRS-oriented test: low dose rate 10 mrad(Si)/s per MIL-STD-883 Method 1019 Condition D, 118 days of exposure, dose steps 2.5, 5, 10, 20, 30, 40, 50, 60, 70, 80, 90 and 100 krad(Si). No high-dose-rate comparison is made in this report, so no ELDRS enhancement factor can be derived from it. Parameters tracked: VOS, IB, IOS, VOUT_H and VOUT_L (at 5 kohm and 100 kohm loads), AOL, IQ, SR. Table 4 gives Pearson correlation coefficients of dose to parameter mean and to log-variance for both conditions; every parameter except AOL is significantly correlated with dose in at least one statistic. All numeric parameter-versus-dose data is published only as Figures 3-22 (scatter plots with KTL bands); no per-dose parameter tables are given, so no individual parameter values are extracted here."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Figures 3-22 plot each parameter against dose with KTL bands but the document tabulates no parameter values, so only the report's own stated crossing levels are extracted. Reading individual points off twenty scatter plots would not add typed information beyond the pass/fail levels already stated in the text.",
+      "Page numbers are PDF page indices; the printed page numbers are 3 lower (PDF page 5 is printed page 2)."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

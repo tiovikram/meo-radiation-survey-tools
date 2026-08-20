@@ -1,0 +1,56 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-038.pdf",
+    "title": "Radiation Report on PIC7527 (SM627HRR) (Silicon General) (LDC 9450)",
+    "date": "1999-11-30",
+    "document_number": "PPM-99-038",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source (GSFC)",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "PIC7527",
+      "manufacturer": "Silicon General",
+      "function": "Switching Regulator",
+      "technology": "Hybrid",
+      "lot_date_code": "9450",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Irradiated under bias (+V = +80.0 V, -V = -80.0 V, R = 10 kohm, see Figure 1); all four parameters (Von State, Vf diode, Ir diode, Iin off State) within manufacturer pre-irradiation spec limits",
+          "dose_rate_rad_s": 0.06,
+          "dose_rate_range_rad_s": [0.0303, 0.129],
+          "annealing": "168 h at 25C under bias; no significant change in any parameter",
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 50kRads. After annealing the parts at 25°C for 168 hours, the parts showed no significant change in any parameter.", "page": 1},
+            {"quote": "The total dose radiation levels were 2.5, 5.0, 10.0, 20.0, 30.0, and 50.0kRads.1 The average dose rate was 0.21kRads/hour (0.06Rads/s).", "page": 1},
+            {"quote": "Average Dose Rate = 50,000 RADS/237 HOURS=211.0 RADS/HOUR=0.06RADS/SEC", "page": 5},
+            {"quote": "Radiation sensitive parameters: None.", "page": 7}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "dose_rate_range_rad_s converted from the per-step rates in Table II (0.109 to 0.465 kRads/hour) to rad/s; the stated average effective rate 0.06 rad/s is kept in dose_rate_rad_s.",
+        "Table IV header reads 'PIC7225 (SM627HRR)' while the rest of the document and Table I read 'PIC7527'; treated as a typo in the table header.",
+        "Test terminated at 50 krad, the highest level applied; no failure level was reached, so 50 krad is a floor, not a tolerance."
+      ],
+      "notes": "Generic part number SM627HRR. HST/COS TID requirement 10 kRads (RDM = 5). 5 parts tested: SN 154-157 irradiated, SN 153 control. Package 4-pin TO-66 metal can. Manufacturer guaranteed no radiation tolerance/hardness; spec limits used are the manufacturer's pre-irradiation data sheet limits."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

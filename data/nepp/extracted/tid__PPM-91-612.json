@@ -1,0 +1,102 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-612.pdf",
+    "title": "Radiation Report on ISTP Non-Common Buy Part No. SMJ320C30GBM28",
+    "date": "1991-10-11",
+    "document_number": "PPM-91-612",
+    "authors": [
+      "K. Sahu"
+    ],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC",
+    "modality": "scanned",
+    "pages": 26
+  },
+  "parts": [
+    {
+      "part_number": "SMJ320C30GBM28",
+      "manufacturer": "Texas Instruments",
+      "function": "32-bit Digital Signal Processor",
+      "technology": "CMOS",
+      "lot_date_code": "9025",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 2.5,
+          "bound": "between",
+          "failed_at_krad": 5.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Irradiated under bias per Figure 1 (reserved/emulation inputs pulled to VCC through 20 kohm, bus pins tied to VCC/2); functional tests run at maximum speed 30 MHz on a TI emulator board; electrical measurements off-site at 25 C",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.035,
+            0.047
+          ],
+          "annealing": "68 h at 25 C under bias after 7.5 krad (2 parts fully recovered); after the 10 krad step, cumulative 24/48/72/168 h at 25 C then 48 h at 100 C, with progressive partial recovery",
+          "source_quotes": [
+            {
+              "quote": "All eight parts passed all functional and ICC tests up to 2.5 krads.",
+              "page": 2
+            },
+            {
+              "quote": "After 5 krads, SN 53 failed three functional tests and five parts marginally exceeded the maximum specification limit of 1350mA for ICCD, the dynamic ICC, with maximum readings of 1400mA.",
+              "page": 2
+            },
+            {
+              "quote": "After 7.5 krads, all parts failed functional tests and exceeded the specification limit for ICCD.",
+              "page": 2
+            },
+            {
+              "quote": "The dose rate was between 125 to 170 rads/hour, depending on the total dose level (see Table II for radiation schedule).",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 2.5,
+          "bound": "between",
+          "failed_at_krad": 5.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated under bias per Figure 1; ICCD (dynamic supply current of evaluation module + DUT at maximum speed), specification limit 1350 mA",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.035,
+            0.047
+          ],
+          "annealing": "68 h at 25 C under bias after 7.5 krad (SN 52 recovered to pass ICCD); further 24/48/72/168 h at 25 C and 48 h at 100 C after the 10 krad step, ending with no ICCD failures",
+          "source_quotes": [
+            {
+              "quote": "After 5 krads, SN 53 failed three functional tests and five parts marginally exceeded the maximum specification limit of 1350mA for ICCD, the dynamic ICC, with maximum readings of 1400mA.",
+              "page": 2
+            },
+            {
+              "quote": "After 68 hours of annealing, two parts (SNs 55 and 59) recovered to pass all tests and SN 52 recovered to pass ICCD.",
+              "page": 2
+            },
+            {
+              "quote": "After 48 hours of high temperature annealing (100°C), three more parts recovered to pass all functional tests and no ICCD failures were observed.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "part number differs from index: doc=SMJ320C30GBM28 index=SMJ32OC30 (index string appears to use a letter O in place of the zero and drops the package suffix)",
+        "both failure modes cross their limits between the same pair of levels (2.5 and 5 krad); they are recorded as separate entries because functional and parametric onsets are distinct schema categories",
+        "damage is substantially recoverable at room temperature under bias, so the pass/fail boundary depends on how long after irradiation the part is measured",
+        "the document notes an anomaly: 'Strangely, SN 57 failed three functional tests (Nos. 2, 4 and 5)' after the 100 C anneal, having previously recovered",
+        "ICCS/ICCD are currents for the entire evaluation module plus DUT (quiescent module current alone measured 750 mA), not DUT-only supply currents"
+      ],
+      "notes": "ISTP Non-Common Buy control number 2149, charge number C14288, 180-pin grid array. 16 procured, 10 tested: 8 irradiated (SNs 52-59), 2 controls (SNs 50, 51). Functional tests: #1 reset, #2 receive/store commands and DMA, #3 floating point multiplier/registers/internal RAM/microinstructions, #4 digital speech processing, #5 digital waveform processing. Table IV progression: tests 3-5 begin failing at 7.5 krad and are full failures by 10 krad. Page numbers cited are PDF page numbers; PDF page 1 is the GSFC advisory sheet. Pages 8-26 are Figure 1 bias pin listings and Appendix A functional-test detail, with no additional radiation results."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "document": {
+    "reference": "tid/PPM-95-101.pdf",
+    "title": "Radiation Report on Part No. IDT7204, Control No. 11007",
+    "date": "1994-11-15",
+    "document_number": "PPM-95-101",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co-60 gamma ray source (GSFC); electrical testing on a Sentry S-50",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "IDT7204",
+      "manufacturer": "Integrated Device Technology Inc",
+      "function": "2K x 9-Bit Parallel CMOS Asynchronous FIFO",
+      "technology": "CMOS",
+      "lot_date_code": "9410, 9405",
+      "sample_size": 7,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "As-irradiated. All 7 irradiated parts (SN 52-58) passed every electrical and functional test up to and including the 30 krad level, the highest level tested. Irradiated under bias per Figure 1 (VCC = 5.00 V +/- 0.5 V, VCC/2 = 2.50 V +/- 0.5 V, GND = 0.00 V, R = 2 kOhm +/-10%). Six functional tests, four at 1 MHz and two at 20 MHz, plus DC and AC parametric tests against the Table III limits. Table IV note 4 states 'Radiation-sensitive parameters: none.'",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0111, 0.1639],
+          "dose_unit": "rad(Si)",
+          "annealing": "After 30 krad: 168 h at 25 C under bias, then 168 h at 100 C under bias (MIL-STD-883D Method 1019 para 3.10.1 rebound test). Unplanned 24 h room-temperature anneals also occurred before the post-5 krad and post-10 krad measurements while the S-50 tester was down for repair.",
+          "source_quotes": [
+            {"quote": "All parts passed initial electrical measurements. All irradiated parts passed all electrical and functional tests up to and including the 30 krad irradiation level.", "page": 1},
+            {"quote": "The total dose testing was performed using a 60Co gamma ray source. During the radiation testing, seven parts were irradiated under bias (see Figure 1 for bias configuration), and two parts were used as control samples. The total dose radiation levels were 2.5, 5, 10, 15, 20, and 30 krads*. The dose rate was between 0.04 and 0.59 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 1},
+            {"quote": "4/ Radiation-sensitive parameters: none.", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Post-anneal condition: after 168 hours at 25 C under bias following the 30 krad exposure, all 7 parts again passed every electrical and functional test. Same cumulative dose as the as-irradiated entry - not an independent tolerance.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0111, 0.1639],
+          "dose_unit": "rad(Si)",
+          "annealing": "168 h at 25 C under bias after the 30 krad step",
+          "source_quotes": [
+            {"quote": "After annealing for 168 hours at 25°C, all parts passed all electrical and functional tests.", "page": 1},
+            {"quote": "8) 168-HOUR ANNEALING @25°C\nPOST-168 HOUR ANNEAL ELECTRICAL MEASUREMENT", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "failed_at",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Rebound (time-dependent-effects) condition only: after the accelerated 168 h / 100 C anneal under bias following the 30 krad exposure, S/N 57 alone exceeded the ICC3 maximum specification limit of 4 mA with a reading of 10.65 mA. ICC3 is measured at VCC = 5.5 V with VIN = 5.3 V. The other six parts showed no rebound effects, and no part failed at any irradiation level. This is a rebound failure at 30 krad cumulative, NOT a failure at the 30 krad irradiation step.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0111, 0.1639],
+          "dose_unit": "rad(Si)",
+          "annealing": "168 h at 25 C under bias followed by 168 h at 100 C under bias; the failure appeared only after the 100 C step",
+          "source_quotes": [
+            {"quote": "After annealing for 168 hours at 100°C, no rebound effects were observed on all parts except one. This part (S/N 57) exceeded the maximum specification limit of 4 mA for ICC3, with a reading of 10.65 mA.", "page": 1},
+            {"quote": "ICC3        5.5V  0.0V  5.3V   VIN = 5.3V         VCC        >+0.0A   ,   <+4.0MA", "page": 5},
+            {"quote": "*High temperature annealing is performed to accelerate long term time dependent effects (TDE), namely, the \"rebound\" effect due to the growth of interface states after the radiation exposure. For more information on the need to perform this test, refer to MIL-STD-883D, Method 1019, Para. 3.10.1.", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The three tid[] entries all sit at 30 krad cumulative and describe the SAME exposure under three different measurement conditions (as-irradiated, post-25 C anneal, post-100 C rebound anneal). They must be grouped by condition, not counted as three independent tolerances.",
+        "The S/N 57 ICC3 excursion is a REBOUND failure that appeared only after the accelerated 100 C anneal; the part passed at every irradiation level including 30 krad. Recording it as failed_at 30 krad is the closest schema mapping and must not be read as a 30 krad irradiation failure.",
+        "Table III limits are the manufacturer's non-irradiated data-sheet limits: 'No post-irradiation limits were provided by the manufacturer at the time these tests were performed.' Table I footnote adds 'No radiation tolerance/hardness was guaranteed by the manufacturer for this part.'",
+        "Dose rate: Table II per-step rates are 0.15, 0.04, 0.29, 0.25, 0.06 and 0.59 krads/hour, matching the narrative's 0.04-0.59 krads/hour. Converted to 0.0111-0.1639 rad(Si)/s.",
+        "Schedule deviation: the Sentry S-50 tester was down for repair on 10/03/94 and 10/04/94, so parts sat annealing 24 hours at 25 C before the post-5 krad and post-10 krad measurements. This is an unplanned departure from the normal MIL-STD-883 Method 1019 measurement timing.",
+        "Table II item 3 is printed as '5 RAD IRRADIATION (0.04 KRADS/HOUR)'; from the narrative's dose level list this is a typo for 5 KRAD.",
+        "Table IV note 1 states the means were 'calculated over the eight parts irradiated in this testing', but Table I lists 7 radiation samples (SN 52-58) and the narrative says seven parts. The note appears to be boilerplate; sample_size is recorded as 7 per Table I and the narrative.",
+        "Document is dated November 15, 1994 but numbered PPM-95-101; the test dates in Table II run 09/29/94 to 10/27/94. Recorded date is as printed.",
+        "Table IV corroborates the narrative: the ICC3 mean rises from 0.26 mA (post-25 C anneal) to 1.52 mA with sd 3.7 after the 100 C anneal, consistent with a single 10.65 mA outlier averaged over 7 parts. Table IV numerals are faint in the scan and were used only for corroboration, never as a value source.",
+        "Part number differs from index: doc reports IDT7204 (HST/BASE part IDT7204L40DB); index lists '7204 2kx9 FIFO'."
+      ],
+      "notes": "9 parts tested: 7 irradiated under bias (SN 52-58), 2 controls (SN 50, 51). Package 28-pin DIP. Charge No. C44617, HST/BASE Control No. 11007. Test engineer P. Srioudom. Dose steps 2.5, 5, 10, 15, 20, 30 krad(Si) cumulative, then 168 h at 25 C and 168 h at 100 C, all under bias. Testing stopped at 30 krad, which was the highest level applied - the part's actual tolerance is above 30 krad and was not bounded from above. The only specification excursion in the entire campaign was S/N 57's ICC3 rebound after the 100 C anneal."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

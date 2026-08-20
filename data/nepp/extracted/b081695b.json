@@ -1,0 +1,95 @@
+{
+  "document": {
+    "reference": "b081695b.pdf",
+    "title": "Single Event Effect Test Report on the Interpoint MCH2805S DC-DC Converter",
+    "date": "1996-03-26",
+    "document_number": "b081695b",
+    "authors": ["Amy K. Moran", "Kenneth A. LaBel"],
+    "test_facility": "Brookhaven National Laboratories (BNL) Single Event Upset Test Facility (SEUTF), twin Tandem Van de Graaff accelerator",
+    "modality": "text",
+    "pages": 2
+  },
+  "parts": [
+    {
+      "part_number": "MCH2805S",
+      "manufacturer": "Interpoint",
+      "function": "DC-DC Converter (28 V in, single 5 V out)",
+      "technology": null,
+      "lot_date_code": "9526",
+      "sample_size": 2,
+
+      "tid": [],
+
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 82.7,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-6,
+          "xs_at_let_mev_cm2_mg": 82.7,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "Au-197 at 360 MeV, LET 82.7 MeV-cm2/mg normal incidence; 25 C nominal; 28 V input varied by +/-7 V, 5 V output loaded with 33 ohm/2 W resistor; monitored for glitches and 'long errors' (> 0.5 V output variation). Fluence 1e6 particles/cm2 per Test Procedure.",
+          "source_quotes": [
+            {"quote": "No device single event effects of any kind were observed, up to an LET of 82.7 MeV*cm2/mg.", "page": 2},
+            {"quote": "Two device samples were tested. Temperature was a nominal 25 deg C. Flux varied from ~ 1E4 - 1E5 particles/cm2/sec, with a fluence of 1E6 particles/cm2.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 82.7,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-6,
+          "xs_at_let_mev_cm2_mg": 82.7,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "Au-197 at 360 MeV, LET 82.7 MeV-cm2/mg normal incidence; 25 C nominal; computer-controlled power supplies monitored the DUT for latchup. Fluence 1e6 particles/cm2.",
+          "source_quotes": [
+            {"quote": "No device single event effects of any kind were observed, up to an LET of 82.7 MeV*cm2/mg.", "page": 2},
+            {"quote": "Additionally, computer-controlled power supplies monitored the DUT for SEL.", "page": 1}
+          ]
+        }
+      ],
+
+      "dd": [],
+
+      "confidence": "medium",
+      "flags": [
+        "fluence contradiction: the Introduction defines LETth against a fluence of 1.00E7 particles/cm2, but the Test Procedure states the actual runs used a fluence of 1E6 particles/cm2. The 1e6 figure is used for the derived limiting cross section.",
+        "limiting cross section 1e-6 cm2 is derived as 1/fluence from the 1e6 particles/cm2 zero-event run; not printed in the document.",
+        "Only two ions were used (I-127 LET 59.9 and Au-197 LET 82.7); intermediate LETs were obtained by tilting, but no per-LET results are tabulated. The single reported outcome is 'no effects of any kind up to LET 82.7'.",
+        "No cross-section curve, Weibull fit, or saturated cross section is reported (none could be, as no events occurred)."
+      ],
+      "notes": "Heavy-ion SEE test only; no TID or displacement damage data. Testing performed 16-19 August 1995. Conclusion: 'Due to the device's hardness to single event effects, it is recommended for use in all spaceflight applications.' The SEU and SEL records above derive from a single statement covering all effects; they are not two independent no-event experiments."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

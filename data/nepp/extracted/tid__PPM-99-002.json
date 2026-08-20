@@ -1,0 +1,108 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-002.pdf",
+    "title": "Radiation Report on LF147 (National Semiconductor) (LDC 9803)",
+    "date": "1999-01-08",
+    "document_number": "PPM-99-002",
+    "authors": [
+      "K. Sahu",
+      "S. Kniffin"
+    ],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "LF147",
+      "manufacturer": "National Semiconductor",
+      "function": "Wide Bandwidth Quad JFET Input Op Amps",
+      "technology": "JFET",
+      "lot_date_code": "9803",
+      "sample_size": 12,
+      "tid": [
+        {
+          "value_krad": 2.5,
+          "bound": "between",
+          "failed_at_krad": 5.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "High dose rate 0.02 R/s (83 Rads/hr), biased per Figure 1 (+VCC=+15V, -VCC=-15V, VIN=+1V), 8 samples",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Under the higher dose rate (0.02R/s), all parts passed all electrical tests initially and up to 2.5kRads. After 5kRads the parts showed excessive degradation in all parameters (including Ibias, Slew Rate, PSRR, etc.).",
+              "page": 1
+            },
+            {
+              "quote": "After the 5.0kRad irradiation, all parts fell outside the specification limits for all tests.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "High dose rate 0.02 R/s (83 Rads/hr), biased, after 72 h 25C biased anneal that followed the 5 kRad failure; 8 samples",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": "72 h at 25C under bias after 5.0 kRad; 168 h at 25C under bias after 50 kRad, no significant change",
+          "source_quotes": [
+            {
+              "quote": "After annealing the parts for 72 hours at 25°C, all parts recovered to within specification limits on all tests. Also, the parts passed all tests from 7.5 to 50kRads.",
+              "page": 1
+            },
+            {
+              "quote": "All parts showed no significant change after annealing for 168 hours at 25°C.",
+              "page": 1
+            },
+            {
+              "quote": "All parts passed all tests from 7.5kRads to 50.0kRads.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Low dose rate 0.004 R/s (15 Rads/hr), biased per Figure 1; 4 samples (SN 380-383)",
+          "dose_rate_rad_s": 0.004,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 h at 25C under bias after 10 kRad, no significant change",
+          "source_quotes": [
+            {
+              "quote": "Under lower dose rate testing, all parts passed all electrical tests initially and upon irradiation to 10kRads. All parts showed no significant change in any parameter after annealing for 168 hours at 25°C.",
+              "page": 1
+            },
+            {
+              "quote": "All parts passed all tests up to 10kRads.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Anomalous result: all parts failed all electrical tests at 5.0 kRad under 0.02 R/s, yet passed 7.5-50 kRad after a 72 h bias anneal. Document itself calls this 'rather surprising'. The 5 kRad failure is not a monotonic tolerance limit.",
+        "Body text names the wrong device: 'A radiation evaluation was performed on AD780 (M38510/11906BCA) Wide Bandwidth Quad JFET Input Op Amps (National Semiconductor)'. Subject line, Table I and Figure 1 all say LF147. Treated as a template typo.",
+        "Low-dose-rate leg was stopped at 10 kRad, so 10 kRad is a stopping point, not a failure level."
+      ],
+      "notes": "14 parts tested total: 8 high-dose-rate radiation samples, 4 low-dose-rate radiation samples, 2 controls (SN 5, 6). sample_size counts the 12 irradiated parts."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

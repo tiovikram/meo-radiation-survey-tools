@@ -1,0 +1,87 @@
+{
+  "document": {
+    "reference": "NRL121912_MSK5978RH.pdf",
+    "title": "Single Event Transient Testing of the MSK5978RH Voltage Regulator",
+    "date": "2012-12-19",
+    "document_number": null,
+    "authors": ["A. J. Boutte", "M. Campola", "D. Chen"],
+    "test_facility": "United States Naval Research Laboratory (NRL) Ultrafast Laser Facility (ULF)",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "MSK5978RH",
+      "manufacturer": "M. S. Kennedy Corporation",
+      "function": "Radiation hardened single-resistor adjustable voltage regulator",
+      "technology": "CMOS",
+      "lot_date_code": "1138",
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 300.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "Manufacturer hardness claim for the Linear Technology Space Qualified RH3080 die, hardened per MIL-STD-883 Method 1019.7 Condition A; no TID irradiation was performed in this test",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The MSK5978RH is manufactured using the Linear Technology Space Qualified RH3080 die and total dose hardened to 300 Krads(Si) using Method 1019.7 Condition A.", "page": 3}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": 220.0,
+          "set_amplitude_volts": 0.2,
+          "set_duration_us": 2.0,
+          "provenance": "measured",
+          "condition": "Pulsed-laser SET test, single photon absorption, optical density (OD) filter at 0; regulator configured input 5 V, output 3 V, with application-specific filter on the test board; negative-going transients at the sensitive node of Fig. 6",
+          "source_quotes": [
+            {"quote": "Four devices, all mounted to application specific test boards which included application filters, were tested using laser energy of 220pJ with optical density (OD) filter at 0 using single photon absorption.", "page": 3},
+            {"quote": "Results from the single even transient tests performed at NRL showed little effect on the DUT when using the application filter, typical result were negative going transients that were to be expected from previous results. Figure 5 shows the typical transient for this device which occurred at the sensitive node shown in Figure 6.", "page": 6},
+            {"quote": "Figure 5: Figure of typical transient for MSK 5978RH.", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "SET amplitude 0.2 V and duration 2.0 us read from Fig. 5 (plot only, page 6): baseline ~2.93 V dipping to ~2.73 V between ~7e-6 s and ~9e-6 s. Two significant figures; figure-derived.",
+        "Laser tests have no LET; all LET fields are null by design (v2.7).",
+        "Report gives no SET cross-section, no event count and no sensitive-area map beyond the Fig. 6 photograph.",
+        "Sample-size contradiction: the text says 'Four devices ... were tested' while Table 1 states 'Quantity Tested: 3'. sample_size records the table value.",
+        "Table 1 is captioned '53124 Test Information' but lists the 5978RH — caption belongs to a different part.",
+        "Part number in Table 1 is given as '5978RH' while the report title and index use MSK5978RH.",
+        "The 300 krad(Si) figure is a vendor heritage claim for the die, NOT a measurement in this document."
+      ],
+      "notes": "This was the SET acceptance test for lot date code 1138. The recommendation explicitly does not extend beyond single event transients with this specific application filter."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Text and Table 1 disagree on the number of devices tested (four vs three).",
+      "Table 1 caption names part 53124, not the 5978RH."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

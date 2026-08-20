@@ -1,0 +1,103 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-335.pdf",
+    "title": "Radiation Report on ISTP Non-Common Buy Part No. 2N4117A-1",
+    "date": "1991-05-10",
+    "document_number": "PPM-91-335",
+    "authors": [
+      "K. Sahu"
+    ],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC; parts irradiated and annealed under bias (Vgs = -32 V, Vds = 0 V, R = 100 kOhm); dose rate 500-5556 rad(Si)/hour",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "2N4117A-1",
+      "manufacturer": "Siliconix",
+      "function": "N-Channel JFET",
+      "technology": "JFET",
+      "lot_date_code": "9042",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "IGSS gate reverse current at Vgs = -20 V, Vds = 0 V; specification limit 1.0 pA maximum. ALL EIGHT irradiated parts exceeded the limit at the FIRST radiation step of 10 krad(Si). Mean IGSS rose from approximately 0.5 pA pre-rad to 1.6 pA at 10 krads, 2.4 at 20, 4.4 at 50, 5.4 at 100, 20 at 200 and 29-30 pA at 300 krads. Measurement performed on the bench, not on the ATE.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.139,
+            1.543
+          ],
+          "annealing": "24 h and 168 h at 25 C under bias after the 100 krad step; the 24 h anneal point shows IGSS mean 7.8 pA, i.e. no recovery (higher than the 5.4 pA at 100 krads)",
+          "source_quotes": [
+            {
+              "quote": "All parts passed all tests except one (IGSS) on irradiation up to 300 krads. Except for IGSS, no significant degradation was observed in any of the other electrical parameters. The degradation in IGSS was observed at the first radiation step of 10 krads, when all parts exceeded the specification limit of 1.0pA on this parameter (average initial readings were approx 0.5 pA and average post 300 krads readings were approximately 30pA for IGSS).",
+              "page": 2
+            },
+            {
+              "quote": "The total dose testing was performed using a cobalt-60 gamma ray source. During the radiation testing, eight parts were irradiated under bias (see Figure 1 for bias configuration), and two parts were used as control samples. The total dose radiation steps were 10, 20, 30, 50, 75 and 100 krads. After 100 krads, parts were annealed at 25oC for 24 and 168 hours, and then the irradiation was continued to 200 and 300 krads (cumulative). The dose rate was between 0.5 - 5.6 krads/hour, depending on the total dose level (see Table II for radiation schedule).",
+              "page": 2
+            },
+            {
+              "quote": "Parameters  Spec. Limits min max | Initials | 10 | 20 | 50 | 100 | 24 hrs | 200 | 300\n-IGSS   pA    -    1.0    0.5 0.1   1.6 0.2   2.4 0.2   4.4 0.6   5.4 2.0   7.8 3.0   20 5   29 10",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "All parameters EXCEPT IGSS: VBRgss (Ig = -1 uA, Vds = 0 V, min -40 V), Vgs(off) (Vds = 10 V, Id = 1 nA, -0.6 to -1.8 V), Idss (Vds = 10 V, Vgs = 0 V, pulsed, 15-90 nA - tabulated in uA), gfs (Vds = 10 V, Vgs = 0 V, f = 1 kHz, 70-210 uS) and gos (max 3 uS). No significant degradation observed in any of these to the maximum cumulative dose of 300 krad(Si).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.139,
+            1.543
+          ],
+          "annealing": "24 h and 168 h at 25 C under bias after the 100 krad step, before continuing to 200 and 300 krads",
+          "source_quotes": [
+            {
+              "quote": "All parts passed all tests except one (IGSS) on irradiation up to 300 krads. Except for IGSS, no significant degradation was observed in any of the other electrical parameters. The degradation in IGSS was observed at the first radiation step of 10 krads, when all parts exceeded the specification limit of 1.0pA on this parameter (average initial readings were approx 0.5 pA and average post 300 krads readings were approximately 30pA for IGSS).",
+              "page": 2
+            },
+            {
+              "quote": "The total dose testing was performed using a cobalt-60 gamma ray source. During the radiation testing, eight parts were irradiated under bias (see Figure 1 for bias configuration), and two parts were used as control samples. The total dose radiation steps were 10, 20, 30, 50, 75 and 100 krads. After 100 krads, parts were annealed at 25oC for 24 and 168 hours, and then the irradiation was continued to 200 and 300 krads (cumulative). The dose rate was between 0.5 - 5.6 krads/hour, depending on the total dose level (see Table II for radiation schedule).",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Unit inconsistency in Table IV: the IGSS row is labelled 'DA' (a scan corruption of 'pA') and the IDSS row is labelled 'uA' with values around 52-55 while Table III specifies IDSS limits of 15 to 90 nA. The IDSS unit in Table IV is therefore wrong or the values are in different units; IDSS is not asserted as a failure either way since the narrative says no significant degradation occurred outside IGSS.",
+        "Ten parts procured, EIGHT irradiated (SN 103-110) and TWO controls (SN 101, 102). Table I says 'Quantity Tested: 10'; sample size recorded as 8 (the irradiated population). Quantity procured was 267.",
+        "IGSS failed at the FIRST dose step (10 krad), so the true failure level is somewhere at or below 10 krad(Si) and was never bracketed. Recorded as failed_at 10 krad.",
+        "Dose rate is recorded as a range (0.139-1.543 rad(Si)/s) from Table II's per-step values 500, 500, 500, 1111, 1250, 570, 5263 and 5556 rads/hr. The narrative's stated '0.5 - 5.6 krads/hour' matches.",
+        "Table IV omits the 30 krad and 75 krad steps and the 168 h anneal, and note 2/ says data at other exposures is 'available and can be obtained upon request' - so the tabulated series is a subset of the campaign.",
+        "Table IV is headed 'for 2N4117' while the part is 2N4117A-1.",
+        "Table III is a hand-completed form; entries are handwritten and the scan quality is moderate.",
+        "No SEE or displacement-damage data in this document."
+      ],
+      "notes": "ISTP Non-Common Buy control number 1965. TO-72 package, N-channel JFET. Bias during irradiation and annealing: Vgs = -32 V through R = 100 kOhm, 1/2 W, Vds = 0 V, drain and source grounded. Electrical measurements performed off-site at 25 C; Vgs(off), IGSS and gfs performed on the bench. Delta limit dIDSS = +/-10%. Test methods per MIL-STD (3401, 3403, 3413, 3411, 3455, 3453). The device is TID-hard except for gate leakage, which degrades roughly 60x from pre-rad to 300 krad(Si) and breaches a very tight 1.0 pA specification immediately."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 1 part; document reports 1 part. Agreement.",
+      "TID entries are per-parameter (scope stated in condition), not independent tolerances.",
+      "Page numbers are 1-based PDF page indices."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

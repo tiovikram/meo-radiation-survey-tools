@@ -1,0 +1,142 @@
+{
+  "document": {
+    "reference": "T051010_NRL051010_IS705RH.pdf",
+    "title": "Pulsed Laser and Heavy Ion Single Event Transient (SET) Testing of the IS705RH Power On Reset Circuit",
+    "date": "2010-05-10",
+    "document_number": "T051010_NRL051010_IS705RH",
+    "authors": ["Michael Campola", "Jonathon Pellish", "Anthony Phan", "Hak Kim", "Tony Sanders", "Mike Xapsos"],
+    "test_facility": "Naval Research Laboratory (pulsed laser) and Texas A&M University Cyclotron Single Event Effects Test Facility (heavy ion)",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "IS705RH",
+      "manufacturer": "Intersil",
+      "function": "Power On Reset Circuit",
+      "technology": "CMOS option of the Intersil UHF-2 sub-micron process; TID and SEE hardened by design (edgeless N-channel devices, guard rings, logic redundancy)",
+      "lot_date_code": "002",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 5.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.6e-5,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": -0.72,
+          "set_duration_us": 200000.0,
+          "provenance": "measured",
+          "condition": "Heavy ion at TAMU, nominal 15 V supply with 5 V digital inputs, room temperature; Weibull fit to the 'compounded' cross section of Fig. 4 which merges this campaign's data with previous Intersil data. Transient is a full reset pulse of 200 ms driving the output from ~0.72 V to 0 V.",
+          "source_quotes": [
+            {
+              "quote": "Figure 4: Device Cross Section with Weibull fit",
+              "page": 3
+            },
+            {
+              "quote": "The observed transients were the of the duration for an expected reset signal if a input voltage was applied. This time value was 200ms. All transiensts shared this form, at both NRL with laser testing, and at TAMU’s heavy ion.",
+              "page": 3
+            },
+            {
+              "quote": "The onset was found to be lower than previous testing showed, however the cross section is in agreement to previous data.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": -0.72,
+          "set_duration_us": 200000.0,
+          "provenance": "measured",
+          "condition": "Pulsed laser at NRL, nominal 15 V supply with 5 V digital inputs, room temperature; unintended reset trigger of the same 200 ms form as the heavy-ion transients. No LET applies to a laser test.",
+          "source_quotes": [
+            {
+              "quote": "Single Event Transient – Input signal is triggered, amplified, or diminishes (i.e. output is not expected voltage) through the power on reset. This can manifest as a reset trigger that is not intended.",
+              "page": 3
+            },
+            {
+              "quote": "Figure 3: SET where the unexpected voltage drop was passed through the power on reset.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Latch test at >70 C, nominal 15 V supply; no latch-up detected. The report gives no LET or fluence for the latch runs, so no numeric bound can be recorded.",
+          "source_quotes": [
+            {
+              "quote": "The power on reset circuit was found not to latch, and when incorporated with previous data taken by Intersil, the error rate happens to be very low for a spaceflight mission in GEO, on the order of 3e-6 errors/year on orbit. ... No latch-up was detected.",
+              "page": 4
+            },
+            {
+              "quote": "Temperature: Room temperature, >70C (Latch test)",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "LET onset 5 and saturated cross section 1.6e-5 cm2 read from Fig. 4 (plot only, log sigma axis 1e-6 to 1e-4, linear LET axis 0-90); 2 significant figures, figure-derived",
+        "Fig. 4 is labelled 'Compounded Cross Section' and the text says it incorporates previous Intersil data, so the fit is not purely this document's measurement - provenance is mixed measured/quoted_heritage",
+        "Weibull fit is drawn in Fig. 4 but no width or shape parameters are printed anywhere in the report, so weibull{} is left null",
+        "SEL result has no LET or fluence attached, so it cannot be recorded as a lower_bound - only the qualitative 'no latch-up was detected' at >70 C",
+        "SET amplitude -0.72 V read from Fig. 3 (output drops from ~0.72 V to 0 V); set_duration_us 200000 is the stated 200 ms reset-pulse duration converted to microseconds",
+        "scatter in Fig. 4 is non-monotonic (a point near LET 27 sits above the fit at ~2.2e-5 cm2 while points at LET 38 and 83 sit at ~1e-5), so the fitted asymptote is poorly constrained",
+        "on-orbit rate of 3e-6 errors/year for GEO is a derived rate, not a measurement, and has no schema slot"
+      ],
+      "notes": "The SET is functionally a spurious power-on reset lasting the full 200 ms reset interval, not a short glitch. Total beam time 4 h at NRL and 4 h at TAMU. Two devices tested at each facility."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

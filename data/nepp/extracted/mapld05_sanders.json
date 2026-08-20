@@ -1,0 +1,79 @@
+{
+  "document": {
+    "reference": "mapld05_sanders.pdf",
+    "title": "Altera Stratix EP1S25 Field-Programmable Gate Array (FPGA) - MAPLD 2005 presentation #196",
+    "date": "2005",
+    "document_number": "mapld05_sanders (MAPLD 2005 #196)",
+    "authors": ["A. B. Sanders", "K. A. LaBel", "C. Poivey", "Joel A. Seely"],
+    "test_facility": "Texas A&M University (TAMU) cyclotron, room temperature",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "EP1S25",
+      "manufacturer": "Altera",
+      "function": "SRAM-based field-programmable gate array (Stratix, 25,660 logic elements, 1,944,576 RAM bits)",
+      "technology": "1.5 V, 0.13 um all-layer-copper CMOS SRAM process",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Ne at 262 MeV, 0 degrees, effective LET 2.8 MeV cm2/mg (the only LET tested); room temperature; 3.3 V to the DUT from a 5 V regulator; FPGA programmed with a binary counting pattern; fluences 1.42E5 to 3.10E6 cm-2 over 11 runs on 2 devices. One latchup event per run in all 11 runs.",
+          "source_quotes": [
+            {"quote": "The Altera Stratix EP1S25 experienced SEFIs before Single Event Latchup (SEL) occurred at an LET of 2.8 MeV/(mg/cm2)", "page": 7},
+            {"quote": "Two ALTERA Stratix EP1S25 experienced SEL conditions at an LET of 2.8 MeV/(mg/cm2)", "page": 8},
+            {"quote": "The devices were exposed from a fluence of 1.42 x 105 to 3.10 x 106 particles/cm2 of Neon", "page": 8},
+            {"quote": "Ne            262                  0                  256                                  2.8", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Ne at 262 MeV, 0 degrees, effective LET 2.8 MeV cm2/mg; SEFIs occurred before latchup in each run. No SEFI counts or cross sections reported.",
+          "source_quotes": [
+            {"quote": "The Altera Stratix EP1S25 experienced SEFIs before Single Event Latchup (SEL) occurred at an LET of 2.8 MeV/(mg/cm2)", "page": 7}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Only one LET (2.8) was tested, so 2.8 is an upper bound on the SEL and SEFI thresholds, not a measured threshold; the true threshold is below 2.8 MeV cm2/mg.",
+        "Per-run SEL cross sections at the single LET of 2.8 span 1.70E-07 to 7.04E-06 cm2 (a factor of 41) across the 11 runs, so no single representative or saturated cross section can be assigned; saturated_xs_cm2 left null.",
+        "The 'Latchup Curve' figure (page 8) plots average cross section against effective LET from 0 to 30 MeV cm2/mg although data exist only at LET 2.8; the figure title also misspells the part as 'EPS125'.",
+        "No SEU or configuration-SRAM upset results are reported despite the test procedure calling for configuration-SRAM readback; only latchup counts and cross sections are tabulated.",
+        "This is a conference presentation (slides), not a full test report; test dates, lot/date code and part temperature/voltage margins are not given."
+      ],
+      "notes": "Data collected table (page 7): DUT 1 six runs with cross sections 5.65E-07, 1.08E-06, 2.77E-07, 7.14E-07, 1.70E-07, 9.43E-07 cm2; DUT 2 five runs with 1.49E-06, 3.23E-07, 1.04E-06, 7.04E-06, 4.02E-06 cm2; every run recorded exactly 1 latchup event. Test used a HyperTerminal link at 115 kbps, 8N1, no parity, no hardware handshaking, with a separate monitoring board carrying RECONFIG_DUT and CRC_ERROR signals."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index part string 'Stratix EP1S25'; document part number EP1S25 (Altera Stratix family)."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

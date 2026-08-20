@@ -1,0 +1,355 @@
+{
+  "document": {
+    "reference": "L061806_TPS73601.pdf",
+    "title": "SEE Test Report V1.0: Heavy ion SEE test of TPS73601 from TEXAS INSTRUMENTS",
+    "date": "2006-06-16",
+    "document_number": "L061806_TPS73601",
+    "authors": [
+      "Christian Poivey",
+      "Anthony Phan",
+      "Hak Kim"
+    ],
+    "test_facility": "Lawrence Berkeley Laboratory (LBL) Cyclotron Single Event Effects Test Facility, 10 MeV/u cocktail; flux 1e3 to 1e5 particles/cm2/s; all runs to 1e6 p/cm2 or until >100 transient events; room temperature; normal incidence (tilt 0 deg on every run)",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "TPS73601",
+      "manufacturer": "Texas Instruments",
+      "function": "Low dropout linear adjustable voltage regulator (TPS73601MDBVREP), Vin 3.3 V, Vout 1.5 V",
+      "technology": "BiCMOS",
+      "lot_date_code": "unknown",
+      "sample_size": 2,
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 58.72,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No destructive event of any kind (SEL or SEGR) up to the maximum tested LET of 58.72 MeV*cm2/mg (1330 MeV Xe at normal incidence, range 97 um in Si), across all four load conditions Iout = 10, 50, 100 and 250 mA at Vin = 3.3 V, Vout = 1.5 V, room temperature. The report rounds this to 'up to the maximum tested LET of 59 MeVcm2/mg'.",
+          "source_quotes": [
+            {
+              "quote": "Detailed test results are shown in Table 3. No destructive event was observed up to the maximum tested LET of 59 MeVcm2/mg.",
+              "page": 4
+            },
+            {
+              "quote": "                 136\n                    Xe         1330               58.72               97",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 58.72,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEGR was one of the three declared SEE conditions of interest for this test. No destructive event was observed up to the maximum tested LET of 58.72 MeV*cm2/mg at any of the four load currents. Same measurement as the SEL record above - the report does not distinguish the two destructive mechanisms in its result statement.",
+          "source_quotes": [
+            {
+              "quote": "SEE Conditions:         SEL, SEGR, SET",
+              "page": 2
+            },
+            {
+              "quote": "Detailed test results are shown in Table 3. No destructive event was observed up to the maximum tested LET of 59 MeVcm2/mg.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.41e-5,
+          "xs_at_let_mev_cm2_mg": 3.45,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "set_amplitude_volts": 1.5,
+          "set_duration_us": 100000.0,
+          "provenance": "measured",
+          "condition": "Iout = 250 mA (highest load current), Vin = 3.3 V, Vout = 1.5 V, room temperature. SET sensitivity is VERY HIGH at this load with a threshold LET below 2 MeV*cm2/mg - transients were seen even with 184 MeV O at LET 2.22 (runs 93, 146, 147: 1.88e-5, 3.53e-5 and 9.00e-6 cm2). The recorded cross section 6.41e-5 cm2 is run 143 at Ne LET 3.45. All SETs at 250 mA are NEGATIVE-going transients of large amplitude, down to 0 V (i.e. the full 1.5 V output collapses), and long duration; maximum measured SET duration is about 100 ms (recorded as 100000 us). The report suggests these may trigger the device current-limit protection.",
+          "source_quotes": [
+            {
+              "quote": "TPS73601 has a high sensitivity to SET. SET sensitivity increase with load current. For low load current (Iout=10 mA), SET sensitivity is negligible. At the highest load current (Iout=250 mA) SET sensitivity is very high with a LETthreshold < 2 MeVcm2/mg.",
+              "page": 4
+            },
+            {
+              "quote": "143  2    250     Ne   0      3.45    3.00E+04    1.67E+06   107   6.41E-05\n146  2    250     O    0      2.22    6.00E+03    1.02E+06    36   3.53E-05",
+              "page": 5
+            },
+            {
+              "quote": "For the largest out current condition of 250 mA, all SET are negative going transient of large amplitude, down to 0V, and long duration. Figure 6 shows typical SET observed during irradiation with 250 mA output current. Maximum measured SET duration is about 100 ms.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.18e-3,
+          "xs_at_let_mev_cm2_mg": 31.28,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "MAXIMUM MEASURED CROSS SECTION of the campaign. Run 77, DUT SN1, Iout = 250 mA, 886 MeV Kr, LET 31.28 MeV*cm2/mg, normal incidence, flux 2e3 /cm2/s, fluence 3.81e4 /cm2, 45 SETs. Same nominal condition on the same DUT gives 1.11e-3 (run 78), 8.48e-4 (run 79) and 8.72e-5 (run 80) cm2 - a factor of 13 spread that correlates with fluence, so the low-fluence runs are statistically poor. Not a saturated value: the 250 mA cross section at the higher LET of 58.72 is LOWER (1.00e-4 to 2.22e-4), so the curve does not plateau monotonically.",
+          "source_quotes": [
+            {
+              "quote": " 77  1    250     Kr   0     31.28    2.00E+03    3.81E+04    45   1.18E-03\n 78  1    250     Kr   0     31.28    4.00E+02    2.71E+03     3   1.11E-03\n 79  1    250     Kr   0     31.28    4.00E+02    1.65E+04    14   8.48E-04\n 80  1    250     Kr   0     31.28    1.00E+04    1.80E+06   157   8.72E-05",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.81e-4,
+          "xs_at_let_mev_cm2_mg": 31.28,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "set_amplitude_volts": 0.22,
+          "set_duration_us": 10.0,
+          "provenance": "measured",
+          "condition": "Iout = 100 mA, 886 MeV Kr, LET 31.28 MeV*cm2/mg, normal incidence. Run 76, DUT SN1, flux 3e3 /cm2/s, fluence 5.24e5 /cm2, 95 SETs. Repeat runs at the same condition on the other DUT give 1.46e-4 and 1.75e-4 cm2 (runs 95, 96), so this point is well reproduced. At load currents up to 100 mA the SETs are SMALL-AMPLITUDE POSITIVE-going transients: from run 120 (Iout = 100 mA, LET 58.72) the maximum transient amplitude is 220 mV and the maximum FWHM is about 10 us.",
+          "source_quotes": [
+            {
+              "quote": " 76  1    100     Kr   0     31.28    3.00E+03    5.24E+05    95   1.81E-04",
+              "page": 5
+            },
+            {
+              "quote": "Up to a load current of 100 mA, SETs are small amplitude positive going transients.",
+              "page": 5
+            },
+            {
+              "quote": "Figure 5 shows SET amplitude versus FWHM plot for all SETs collected during an irradiation run at LET = 58 MeVcm2/mg for an output current of 100 mA. Maximum transient amplitude is 220 mV and maximum transient FWHM is about 10 µs.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.46e-4,
+          "xs_at_let_mev_cm2_mg": 31.28,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Iout = 50 mA, 886 MeV Kr, LET 31.28 MeV*cm2/mg, normal incidence. Runs 73 and 74, DUT SN1, flux 3e3 /cm2/s, fluences 6.99e5 and 6.89e5 /cm2, 102 and 99 SETs, giving 1.46e-4 and 1.44e-4 cm2 - excellent reproducibility. Run 100 on DUT SN2 at the same nominal condition gives 6.36e-5 cm2, a factor of 2.3 lower, indicating part-to-part variation.",
+          "source_quotes": [
+            {
+              "quote": " 73  1     50     Kr   0     31.28    3.00E+03    6.99E+05   102   1.46E-04\n 74  1     50     Kr   0     31.28    3.00E+03    6.89E+05    99   1.44E-04",
+              "page": 5
+            },
+            {
+              "quote": "100  2     50     Kr   0     31.28    1.00E+04    1.65E+06   105   6.36E-05",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.2e-7,
+          "xs_at_let_mev_cm2_mg": 31.28,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Iout = 10 mA (lowest load current), 886 MeV Kr, LET 31.28 MeV*cm2/mg, normal incidence. Run 75, DUT SN1, fluence 1.22e6 /cm2, ONE SET. Run 99 on DUT SN2 gives 9.26e-7 cm2 (one SET in 1.08e6 /cm2). At 10 mA the SET sensitivity is 2 to 3 orders of magnitude below the 50-250 mA values, which the report describes as negligible; the single-event statistics make these numbers uncertain by roughly a factor of 3.",
+          "source_quotes": [
+            {
+              "quote": " 75  1     10     Kr   0     31.28    2.00E+04    1.22E+06     1   8.20E-07",
+              "page": 5
+            },
+            {
+              "quote": "For low load current (Iout=10 mA), SET sensitivity is negligible.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 58.72,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.8e-7,
+          "xs_at_let_mev_cm2_mg": 58.72,
+          "xs_basis": "per device; derived as 1/fluence for a zero-event run",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "ZERO-EVENT RUN at the highest LET tested. Run 64, DUT SN1, Iout = 10 mA, 1330 MeV Xe, LET 58.72 MeV*cm2/mg, normal incidence, flux 4e3 /cm2/s, fluence 1.14e6 /cm2, ZERO SETs. Limiting cross section derived as 1/1.14e6 = 8.8e-7 cm2 per the v2.7 addendum. Combined with the zero-event runs at Iout = 10 mA / Ar LET 9.74 (run 90, fluence 1.00e6) and at Iout = 50 and 100 mA / O LET 2.2 (runs 91 and 92, fluences 1.19e6 and 1.84e6), this shows the 10 mA condition is effectively immune even at the maximum LET available.",
+          "source_quotes": [
+            {
+              "quote": " 64  1     10     Xe   0     58.72    4.00E+03    1.14E+06     0   0.00E+00",
+              "page": 5
+            },
+            {
+              "quote": " 90  1     10     Ar   0      9.74    2.00E+04    1.00E+06    0    0.00E+00\n 91  1     50     O    0       2.2    2.00E+04    1.19E+06    0    0.00E+00\n 92  1    100     O    0       2.2    2.00E+04    1.84E+06    0    0.00E+00",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "tid": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "SET cross section is a strong function of LOAD CURRENT, which is the dominant variable in this data set, not LET. At LET 31.28 the cross section spans 8.2e-7 (10 mA) to 1.18e-3 (250 mA), a factor of 1400. No single scalar cross section characterises this part; one record per load current is emitted at the common LET of 31.28.",
+        "The SET waveform CHANGES CHARACTER with load: up to 100 mA the transients are small positive-going pulses (max 220 mV, max FWHM approximately 10 us), while at 250 mA all transients are large negative-going excursions all the way to 0 V lasting up to about 100 ms. A rate calculation using a single cross section and ignoring this would badly misrepresent the system-level impact.",
+        "Cross sections are NOT saturated. At Iout = 250 mA the highest value (1.18e-3 at LET 31.28) is larger than the values at the higher LET of 58.72 (1.00e-4 to 2.22e-4), so the measured curve is non-monotonic in LET; this is at least partly an artefact of the very low fluences on the high-cross-section runs. saturated_xs_cm2 is left null throughout and xs_at_let_cm2 used instead.",
+        "Several 250 mA runs used fluences of only 2.71e3 to 3.81e4 /cm2 with 3 to 45 events (runs 67, 78, 79, 77), giving Poisson uncertainties of tens of percent; these are the runs producing the largest quoted cross sections.",
+        "Ion inconsistency in Table 1 versus Table 3: Table 1 lists five ions (O, Ar, Cu, Kr, Xe) with O at LET 2.22, but Table 3 also contains Ne runs at LET 3.45 (runs 143, 144, 145) and lists O at both 2.2 and 2.22. The Ne ion is not in Table 1.",
+        "Part-to-part variation between the two DUTs is up to a factor of about 2.3 at matched conditions (e.g. 50 mA / Kr 31.28: 1.46e-4 on SN1 versus 6.36e-5 on SN2).",
+        "The scope trigger threshold was set to 75 mV, so transients smaller than 75 mV were not counted; this sets the detection floor for the small positive-going SETs at low load.",
+        "No TID or DD characterisation was performed. Accumulated dose during the heavy-ion runs is not reported."
+      ],
+      "notes": "Three devices in the test lot: two exposed (SN1 and SN2) and one control. 5-pin TSSOP SOT23 (DBV) package, delidded for test. Test performed under the NEPP project. Bias: Vin = 3.3 V, Vout = 1.5 V set by 23.2 kohm / 95.3 kohm feedback divider, 0.1 uF input and 10 uF output capacitors (output capacitor ESR between 50 mohm and 1.5 ohm), resistive remote load. Four load conditions: Iout = 10, 50, 100 and 250 mA. Monitored parameters: power supply currents and output voltage. Digital scope triggered on output excursions above or below a 75 mV threshold, capturing both dropouts and overvoltage conditions. All 48 runs in Table 3 were at 0 degree tilt. Ions and LETs (10 MeV/u cocktail): O 184 MeV / 2.22 / 227 um, Ar 400 MeV / 9.74 / 130 um, Cu 659 MeV / 21.33 / 110 um, Kr 886 MeV / 31.28 / 110 um, Xe 1330 MeV / 58.72 / 97 um, plus Ne at 3.45 appearing only in the results table."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers are 1-based PDF page indices. The document has no printed page numbers.",
+      "Eight see[] records are emitted for the single part: two destructive-event lower bounds (SEL and SEGR, which are the SAME no-event observation reported once), five SET cross-section points selected to span the load-current dependence at the common LET of 31.28 MeV*cm2/mg plus the 250 mA threshold statement, and one derived limiting cross section from a zero-event run. The full 48-run matrix is in Table 3 on PDF page 5.",
+      "Figure 3 plots SET cross-section curves for all seven (DUT, Iout) combinations against LET, but every plotted point is also tabulated in Table 3, so no figure reading was required and no figure-derived values are recorded."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

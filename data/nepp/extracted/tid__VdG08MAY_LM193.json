@@ -1,0 +1,117 @@
+{
+  "document": {
+    "reference": "tid/VdG08MAY_LM193.pdf",
+    "title": "Total Ionizing Dose Radiation Test Report: LM193 Voltage Comparator (National Semiconductor)",
+    "date": "2008-07-11",
+    "document_number": "VdG08MAY_LM193",
+    "authors": [
+      "Stephen Buchner",
+      "James Forney"
+    ],
+    "test_facility": "Gamma ray source at 10 mrad(Si)/s; devices in a lead/aluminum box to remove everything but gamma rays; room temperature; biased at 10 V",
+    "modality": "text",
+    "pages": 14
+  },
+  "parts": [
+    {
+      "part_number": "LM193AJ-QMLV",
+      "manufacturer": "National Semiconductor",
+      "function": "Dual Voltage Comparator (full part number 5062-9452602VPA)",
+      "technology": "Linear Bipolar",
+      "lot_date_code": "0525A",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 7.5,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input bias current, both comparators (Vbias_A and Vbias_B), maximum specification 100 nA at supply voltage V+ = 5 V, Iin(+) or Iin(-) with output in linear range and VCM = 0 V. Five-device average Vbias_A rises from 8.20e-8 A at 5 krad (in spec) to 1.23e-7 A at 7.5 krad (out of spec); Vbias_B from 8.04e-8 A to 1.33e-7 A over the same interval. This is the earliest out-of-spec parameter and therefore the part's TID tolerance.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": "None - annealing was not done.",
+          "source_quotes": [
+            {
+              "quote": "Some of the parameters exceed the manufacturer's specifications at doses between 5 and 7.5 krad(Si).",
+              "page": 4
+            },
+            {
+              "quote": "Table II. Vbias_A as a function of Total Dose\n Total Dose          Control      Dut 1      Dut 2      Dut 3      Dut 4      Dut 5    Average    St. Dev.\n      5              1.59E-08   8.46E-08   8.43E-08   8.42E-08   8.09E-08   7.59E-08   8.20E-08   3.71E-09\n     7.5             1.57E-08   1.27E-07   1.27E-07   1.24E-07   1.24E-07   1.15E-07   1.23E-07   5.11E-09",
+              "page": 5
+            },
+            {
+              "quote": "   Input Bias Current                   and VCM = 0V.                      100    nA",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "value_krad": 12.0,
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input offset voltage, comparator A (Voffset_A), maximum specification 2 mV at supply voltage V+ = 5 V. Five-device average is 9.60e-4 V at 12 krad (in spec) and 2.12e-3 V at 15 krad (out of spec).",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": "None - annealing was not done.",
+          "source_quotes": [
+            {
+              "quote": "                                      Voffset_A as a function of Total Dose\n     12                1.00E-04   4.00E-04   7.00E-04   1.50E-03   1.50E-03   7.00E-04   9.60E-04   5.08E-04\n     15                2.00E-04   1.90E-03   1.50E-03   2.60E-03   2.60E-03   2.00E-03   2.12E-03   4.76E-04",
+              "page": 11
+            },
+            {
+              "quote": "Fig. 9. Plot of Voffset_A as a function of Total Dose.",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Saturation voltage Vsat_A and Vsat_B (max 400 mV), input offset voltage of comparator B (Voffset_B, max 2 mV), supply current Icc (max 1 mA) and large-signal response time (max 300 ns) all remained within specification at the highest dose applied, 20 krad(Si). No functional failure was observed at any level.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": "None - annealing was not done.",
+          "source_quotes": [
+            {
+              "quote": "                                    Vsat_A as a function of Total Dose\n     20             1.02E-01   1.19E-01   1.19E-01   1.19E-01   1.21E-01   1.16E-01   1.19E-01   1.67E-03",
+              "page": 9
+            },
+            {
+              "quote": "                            Icc as a function of Total Dose (Max = 1 mA)\n     20          5.00E-04   4.24E-04   4.24E-04   4.30E-04   4.24E-04   4.23E-04   4.25E-04   2.75E-06",
+              "page": 13
+            },
+            {
+              "quote": "               Response Time (ns) as a function of Total Dose (krad(Si)) (maximum is 300 nS)\n     20                     1.07E+02 1.13E+02 1.13E+02   1.13E+02 1.13E+02 1.13E+02   1.13E+02   0.00E+00",
+              "page": 14
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Table numbering in the source is inconsistent: 'Table II' is used twice, once for the electrical-parameter list on page 4 and again for the Vbias_A dose table on page 5. Quotes above identify the tables by content and PDF page.",
+        "The narrative statement 'Some of the parameters exceed the manufacturer's specifications at doses between 5 and 7.5 krad(Si)' matches the Vbias_A/Vbias_B averages crossing the 100 nA limit between those steps; the individual-device readings agree (all five DUTs are between 7.59e-8 and 8.46e-8 A at 5 krad and between 1.15e-7 and 1.27e-7 A at 7.5 krad), so no device-level disagreement exists for this parameter.",
+        "Ioffset_B (input offset current, spec 25 nA) is within spec on a five-device AVERAGE basis through 20 krad (1.53e-8 A) but individual DUT 4 exceeds 25 nA from 10 krad onward (3.02e-8 A at 10, 3.79e-8 at 12, 4.86e-8 at 15, 5.77e-8 at 20 krad). Not recorded as a tid[] entry because the report does not call it a failure, but an auditor should note it: on a worst-case-device basis Ioffset_B fails between 7.5 and 10 krad.",
+        "This part was tested for a specific application on the Express Logistics Carrier with an anticipated TID of 12 krad(Si) including a 2x margin; the measured input-bias-current failure at 7.5 krad is BELOW that requirement. The report contains no conclusions section stating this.",
+        "The report contains no annealing step, so no rebound / time-dependent-effects data exists for this ELDRS-relevant linear bipolar part."
+      ],
+      "notes": "Six devices tested; five exposed (DUT 1-5, serial numbers 2, 3, 4, 5, 6) and one control (serial number 1). Dual In-Line SOIC Ceramic package. Both comparators in each package were characterised separately (suffix _A and _B). Dose levels 0, 2, 5, 7.5, 10, 12, 15 and 20 krad(Si) at a target rate of 0.001 rad(Si)/s per Table I, though the introduction and test-method sections both state 10 mrad(Si)/s - see extraction warnings. Bias during exposure: 10 V supply (Agilent 6624), inputs grounded, outputs pulled up through 24.9 kohm. Parametric analyser HP4156B; timing measured with a square-wave input and an oscilloscope. Degradation is monotonic in input bias current (Vbias_A rises 17x from 2.12e-8 A pre-rad to 3.50e-7 A at 20 krad; Vbias_B rises 32x to 4.91e-7 A) and in input offset voltage; saturation voltage, supply current and response time barely move. Test engineer J. Forney."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Dose-rate contradiction in the source: the Introduction and Test Method both state a dose rate of 10 mrad(Si)/s, while Table I gives 'Target dose rate (rad (Si)/min): 0.001 rad(Si)/s' - a value that is both mislabelled (headed rad/min, given in rad/s) and a factor of 10 below the narrative. 0.01 rad(Si)/s (10 mrad/s) is recorded as the primary value because it appears twice in the narrative; the Table I value is flagged here.",
+      "Page numbers are 1-based PDF page indices; the printed page numbers (PageN of 14) coincide with them."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

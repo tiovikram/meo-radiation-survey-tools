@@ -1,0 +1,92 @@
+{
+  "document": {
+    "reference": "G052200.pdf",
+    "title": "Total Ionizing Dose (TID) Test Report, Version 1.0 - Interpoint Line Conditioning Module (LCM) LCM-120",
+    "date": "2000-07-18",
+    "document_number": "G052200",
+    "authors": [
+      "Anthony Sanders"
+    ],
+    "test_facility": "Co-60 gamma ray source, NASA GSFC Radiation Effects Facility (REF)",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "LCM-120",
+      "manufacturer": "Interpoint",
+      "function": "Line Conditioning Module / DC-DC converter",
+      "technology": "Hybrid module",
+      "lot_date_code": "T0003 (SN 0025), T9952 (SN 0011)",
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 23.0,
+          "bound": "between",
+          "failed_at_krad": 28.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUT1 SN0025 (DC T0003); 14 V input, 24 V output, 60 W load (50% loading); output voltage collapsed to 0 V",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.154,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "For Device Under Test One (DUT1), the device performed within specification up to 28Krads(Si).",
+              "page": 1
+            },
+            {
+              "quote": "device failure 5     5/24/00    28   14.04   0   60   0   27",
+              "page": 3
+            },
+            {
+              "quote": "DUT 1     SN 0025 DC T0003     Dose Rate = 555 rad/hr     50% Loading",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "value_krad": 12.0,
+          "bound": "between",
+          "failed_at_krad": 26.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUT2 SN0011 (DC T9952); 14 V input, 24 V output, 60 W load (50% loading); output voltage collapsed to 0 V",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.154,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "For DUT2, the device functioned up to 26Krads(Si).",
+              "page": 1
+            },
+            {
+              "quote": "device failure 5    5/27/00   26   14.01   0   60   0   29",
+              "page": 4
+            },
+            {
+              "quote": "DUT 2      SN 0011 DC T9952     Dose Rate = 555 rad/hr     50% Loading",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "narrative says DUT1 'performed within specification up to 28Krads(Si)' and DUT2 'functioned up to 26Krads(Si)', but the data tables mark 28 krad and 26 krad respectively as the 'device failure' rows; last passing measured points are 23 krad (DUT1) and 12 krad (DUT2)",
+        "dose rate 555 rad/hr converted to 0.154 rad/s",
+        "output voltage degraded only slightly before failure (23.94 -> 23.63 V for DUT1; 23.97 -> 23.81 V for DUT2); failure is abrupt, not a spec drift"
+      ],
+      "notes": "Device specified to output a minimum of 23 V with a 14 V input. Case temperature rose from 25 C to at most 42 C during irradiation at half power."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

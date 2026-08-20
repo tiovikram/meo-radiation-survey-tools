@@ -1,0 +1,107 @@
+{
+  "document": {
+    "reference": "12-041_NRL20130219_VRG8662_laser.pdf",
+    "title": "Pulsed-laser Test Report of the VRG8662 Linear Regulator",
+    "date": "2013-02-19",
+    "document_number": "12-041",
+    "authors": [
+      "Dakai Chen",
+      "Michael Campola",
+      "Ted Wilcox",
+      "Anthony Phan",
+      "Sana Rezgui"
+    ],
+    "test_facility": "Naval Research Laboratory (NRL) pulsed YLF laser, 590 nm",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "VRG8662",
+      "manufacturer": "Aeroflex Plainview",
+      "function": "Positive adjustable LDO (low dropout regulator, RH1086 die)",
+      "technology": "Bipolar",
+      "lot_date_code": "1890,1891",
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "condition": "HIGH dose rate. Vendor/heritage qualification level quoted in the Device Description; NOT a result of this test.",
+          "dose_rate_rad_s": null,
+          "annealing": null,
+          "source_quote": "The part is total dose qualified at high dose rate to 100 krad(Si), and qualified at low dose rate (0.01 rad(Si)/s) to 50 krad(Si).",
+          "page": 1
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "condition": "LOW dose rate (0.01 rad(Si)/s). Vendor/heritage qualification level quoted in the Device Description; NOT a result of this test.",
+          "dose_rate_rad_s": 0.01,
+          "annealing": null,
+          "source_quote": "The part is total dose qualified at high dose rate to 100 krad(Si), and qualified at low dose rate (0.01 rad(Si)/s) to 50 krad(Si).",
+          "page": 1
+        }
+      ],
+      "see": [
+        {
+          "effect": "SET",
+          "let_threshold_mev_cm2_mg": 5.3,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Pulsed-laser SET onset at location L2. SET seen at 17.6 pJ, none at 1.76 pJ, so the laser energy threshold is bracketed 1.76-17.6 pJ, converted by the authors to equivalent heavy-ion LETs of 5.3 (lower) and 53 (upper) MeV*cm2/mg. 5.3 recorded as the lower edge. 590 nm YLF laser. Vin = 5 V, Vout = 1.5 V, Iout = 0.1-0.5 A, room temperature, DC.",
+          "source_quote": "Therefore, the energy threshold is between 1.76 and 17.6 pJ, which approximately corresponds to equivalent heavy ion LETs of 5.3 and 53 MeV.cm2/mg.",
+          "page": 4
+        },
+        {
+          "effect": "SET",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Worst-case SET at regions L1/L2/L3: amplitude 1.2 V, pulse width 70 us, at Vin = 5 V, Iout = 0.1 A, laser energy 176 pJ. SETs at L4 and L5 were comparably smaller. No cross-section is measurable from pulsed-laser testing.",
+          "source_quote": "The worst case SET from these regions showed amplitude of 1.2 V and pulse width of 70 us, with Vin of 5 V, Iout of 0.1 A, and laser energy of 176 pJ.",
+          "page": 4
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "notes": "LET values are laser-energy-to-LET conversions from empirical correlation, not measured heavy-ion LETs. TID entries are quoted qualification heritage, not measurements from this test. This report is internally self-consistent, unlike its sister report 12-053 (VRG8660), which shares the same threshold sentence with different (likely mistyped) energies."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "The TID numbers are quoted qualification heritage, not results of this test. Flagged in `condition` because the schema has no field for it.",
+      "Pulsed-laser SET amplitude (1.2 V) and pulse width (70 us) have nowhere to live in the schema's see[] object; recorded in `condition` text only.",
+      "Only one device was tested (Quantity tested = 1), across lot date codes 1890 and 1891 -- the LDC field lists two codes for a single unit.",
+      "Report is internally consistent; it is the control case that exposes the typo in 12-053 (VRG8660)."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

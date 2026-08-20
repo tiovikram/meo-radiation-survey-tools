@@ -1,0 +1,120 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/24071/Berg_ETW2011.pdf",
+    "title": "Taming the Single Event Upset (SEU) Beast - Approaches and Results for Field Programmable Gate Array (FPGA) Devices and How to Apply Them",
+    "date": "2011",
+    "document_number": "Berg_ETW2011 (NEPP Electronic Technology Workshop 2011)",
+    "authors": ["Melanie Berg", "M. Friendlich", "C. Perez", "H. Kim", "K. LaBel"],
+    "test_facility": null,
+    "modality": "text",
+    "pages": 32
+  },
+  "parts": [
+    {
+      "part_number": "ProASIC3 (family; index says A3PE3000L)",
+      "manufacturer": "Microsemi (Actel)",
+      "function": "Flash-based FPGA, commercial, no embedded mitigation",
+      "technology": "Flash configuration cells",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per bit",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Windowed shift registers (WSR N=0, DFFs only, and WSR N=8, eight inverters between DFF stages), no mitigation, 100 MHz, checkerboard input pattern. Heavy ion; upsets present at the lowest LET plotted (2.80 MeV*cm2/mg).",
+          "source_quotes": [
+            {"quote": "2.80    3.96   8.60       12.16 20.30 28.71\n                                       LET    MeV*cm2/mg", "page": 28},
+            {"quote": "No-TMR100MHz CheckerboardLET Versus\n                             SEU Cross Section", "page": 28},
+            {"quote": "N=0: WSR with only DFFs • N=8: WSR with 8 inverters between each DFF stage • No Mitigation: P(fs)DFFSEU→SEU>P(fs)SET→SEU", "page": 28}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per bit",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Same WSR N=8 structure with user-inserted Local Triple Modular Redundancy (LTMR: triple DFFs plus voter and feedback correction), 100 MHz, checkerboard input pattern. Cross sections are substantially lower than the unmitigated case but are given only graphically.",
+          "source_quotes": [
+            {"quote": "LTMR is effective and has reduced PDFFSEU", "page": 31},
+            {"quote": "No-TMR and LTMR 100MHz Checkerboard\n                                    LET Versus SEU Cross Section", "page": 31},
+            {"quote": "2.80   3.96     8.60 12.16 20.30                 28.71\n                                                  LET MeV*cm2/mg", "page": 31}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Every cross-section value in this presentation is presented only as an unlabelled bar or line chart; no numeric cross sections, fluences, ion species, facility or test dates are given anywhere in the document. Only the LET axis tick values are legible.",
+        "The 2.80 MeV*cm2/mg value is the lowest LET plotted (upsets are present there), so it is an upper bound on the SEU threshold, not a measured threshold.",
+        "The document never states the specific part number; it refers only to the 'ProASIC3' family. The NEPP index associates this document with A3PE3000L.",
+        "LTMR mitigation effectiveness is shown only as a log-scale chart spanning 1.0E-10 to 1.0E-06 cm2/bit; no numeric improvement factor is stated.",
+        "Configuration (flash) is stated to be 'almost immune to SEUs' qualitatively, with no supporting numbers."
+      ],
+      "notes": "Presentation is primarily a derivation of the NASA REAG FPGA/ASIC susceptibility model P(fs)error = PConfiguration + P(fs)functionalLogic + PSEFI. Six WSR strings with differing amounts of combinatorial logic were tested. Key qualitative findings: WSR0 shows higher SEU cross section than WSR8 in the unmitigated ProASIC3 because the short WSR0 propagation delay leaves a larger fraction of the clock period during which a DFF upset can still be captured; with LTMR applied, P(fs)DFFSEU < P(fs)SET->SEU, i.e. combinatorial SET capture becomes the dominant term. Flash configuration cells are stated to be almost immune to SEU, so PConfiguration is dropped from the model for this device."
+    },
+    {
+      "part_number": "RTAX-S (RTAXs family; index says RTAX4000D)",
+      "manufacturer": "Microsemi (Actel)",
+      "function": "Antifuse-based FPGA with embedded radiation-hardening by design (localized TMR at every DFF)",
+      "technology": "Antifuse configuration, one-time programmable; R-CELL (sequential + combinatorial) and C-CELL (combinatorial) core logic",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per bit",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "LET = 75 MeV*cm2/mg; windowed shift registers with checkerboard input pattern, WSR chains N=0, N=8 inverters and N=16 inverters, at 1 MHz, 40 MHz and 80 MHz. SEU cross sections increase with both clock frequency and number of combinatorial cells.",
+          "source_quotes": [
+            {"quote": "LET=75 MeV*cm2/mg\n                                                                                       WSRs with Checkerboard Input Pattern", "page": 24},
+            {"quote": "Frequency: Increase Frequency→ Increase Cross section\n                      Combinatorial logic gates: Increase CCELLs → Increase Cross section", "page": 24},
+            {"quote": "Non-Linear Effects: WSR0 has the lowest SEU Cross Sections at High LETs", "page": 24}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "No numeric cross section is stated; the bar chart's y-axis runs from 0 to 7.0E-08 cm2/bit at LET = 75, and individual bar values are not labelled. saturated_xs_cm2 therefore left null.",
+        "No LET threshold is reported for RTAX-S; the LET-versus-cross-section figure on page 24 has no legible axis tick values.",
+        "The document never states the specific part number; it refers only to the 'RTAXs' family. The NEPP index associates this document with RTAX4000D.",
+        "No ion species, facility, fluence or test date is given anywhere in the document."
+      ],
+      "notes": "RTAX-S has embedded localized TMR (LTMR) at every DFF, so Plogic = 0 and PDFFSEU->SEU = 0 in the REAG model; the residual functional-logic term is entirely SET capture from combinatorial R-CELL and C-CELL logic. Antifuse configuration upsets are described as insignificant, so PConfiguration is dropped. At low LET, WSR0 shows a higher cross section than WSR8 (attributed to SET attenuation along the inverter chain at low LET plus an additional buffer after the LTMR DFFs); at high LET, WSR0 has the lowest cross section."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "This is a conference/workshop presentation on the NASA REAG FPGA/ASIC susceptibility model. It contains heavy-ion SEU results, but exclusively as unlabelled charts; no numeric cross sections, ion species, energies, fluences, facility, temperature, voltage or test dates appear anywhere.",
+      "Index parts A3PE3000L and RTAX4000D do not appear in the document; only the family names ProASIC3 and RTAXs are used. Parts were emitted at family level with this discrepancy flagged."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

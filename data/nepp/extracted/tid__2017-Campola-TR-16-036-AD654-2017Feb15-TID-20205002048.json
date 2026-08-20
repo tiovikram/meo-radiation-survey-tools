@@ -1,0 +1,152 @@
+{
+  "document": {
+    "reference": "tid/2017-Campola-TR-16-036-AD654-2017Feb15-TID-20205002048.pdf",
+    "title": "Total Ionizing Dose Test of Analog Devices' AD654 Voltage to Frequency Converter",
+    "date": "2017-04-27",
+    "document_number": "TR-16-036 (REAG ID 16-036)",
+    "authors": ["B. Freeman", "M. Campola"],
+    "test_facility": "60Co source, NASA GSFC Radiation Effects and Analysis Group, MIL-STD-883 Method 1019 Condition D (low dose rate)",
+    "modality": "text",
+    "pages": 10
+  },
+  "parts": [
+    {
+      "part_number": "AD654",
+      "manufacturer": "Analog Devices",
+      "function": "Voltage-to-Frequency Converter",
+      "technology": "Bipolar",
+      "lot_date_code": "0630",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 40.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All four irradiated DUTs unbiased (all pins grounded); electrical tests at VS = +12 V, VIO = 3.3 V, CT = 330 pF, RT = 4.7 kohm, VIn swept 0-5 V. All devices remained functional through the highest step (40 krad) and the subsequent anneal; quiescent current (spec 1.5-3 mA) and output frequency (spec 0-500 kHz) stayed within data-sheet limits.",
+          "dose_rate_rad_s": 0.008,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": "An anneal step was performed after 40 krad and plotted in Figures 7-11; its duration and temperature are not stated in the document",
+          "source_quotes": [
+            {
+              "quote": "Overall, all five devices remained functional throughout the duration of the test.",
+              "page": 10
+            },
+            {
+              "quote": "Four unbiased AD654s were irradiated at an average dose rate of 8 mrad (Si)/s using a 60Co source with all pins grounded. An additional device was used as a control.",
+              "page": 3
+            },
+            {
+              "quote": "1      AD654           4       Unbiased                     LDR             0, 1, 2, 5, 10, 15,\n                                                         10 mrad(Si)/s           20, 30, 40",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Average rise time (tRise), VIn 1-5 V - no data-sheet limit exists for this parameter, so no pass/fail can be declared; drift only",
+          "dose_rate_rad_s": 0.008,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": "Anneal point plotted in Figures 9 and 10b; duration/temperature not stated",
+          "source_quotes": [
+            {
+              "quote": "In general in Figure 9, the average rise time increased slightly with increasing dose.",
+              "page": 9
+            },
+            {
+              "quote": "The average rise time did increase with increasing dose, but results at lower dose steps were affected by one device with a particularly fast rise time. That one device did experience a slower rise time when radiation was applied, but the unit settled at a rise time similar to the other devices, which were unaffected.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Average positive pulse width (t+), VIn 1-5 V - no data-sheet limit exists for this parameter; drift only",
+          "dose_rate_rad_s": 0.008,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": "Anneal point plotted in Figure 8; duration/temperature not stated",
+          "source_quotes": [
+            {
+              "quote": "While the average positive pulse width did increase in Figure 8 when the devices were irradiated, the small change did not become larger with increasing dose.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Quiescent current IS at VIn = 0 V, spec 1.5-3 mA; no significant radiation effect through 40 krad (values remained in the 1.9-2.5 mA band of Figure 11)",
+          "dose_rate_rad_s": 0.008,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "When examining the quiescent current, measured when VIn was 0 V, of each device in Figure 11, the radiation did not have a significant effect.",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Output frequency FOut, VIn 0-5 V, spec 0-500 kHz; measured frequency stayed above the frequency calculated from RT and CT at every dose. Percent error versus the calculated value fell with dose (unit #3: 0.85% at 0 krad to 0.13% at 40 krad; control unchanged at ~1.44% -> 1.41%).",
+          "dose_rate_rad_s": 0.008,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "At 40 krad, unit #3 had the smallest percent error at 0.13% while the control stayed about the same with a 1.41% error.",
+              "page": 7
+            },
+            {
+              "quote": "While there was a slight decrease in the average output frequency in Figure 7, the change was respectively small.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Two dose rates are stated and they disagree: section 2.2 says 'an average dose rate of 8 mrad (Si)/s' while section 4.1 says 'The maximum dose rate was 10 mrad (Si)/s' and Table 2 lists the group dose rate as 10 mrad(Si)/s. 8 mrad/s (the stated average) is recorded; 10 mrad/s is the alternative/maximum.",
+        "ELDRS was the stated motivation ('Low dose rate (LDR) irradiations were performed in this test so that the device susceptibility to enhanced low dose rate sensitivity (ELDRS) could be determined') but only the LDR condition was run - there is no high-dose-rate comparison group, so no ELDRS ratio can be derived from this document.",
+        "No numeric per-dose parameter table is published; all parametric results exist only as Figures 7-11 (average curves with KTL error bars). No spec-limit violation is reported at any dose, so no numeric values were read off the figures.",
+        "An 'Anneal' step appears in every figure legend but its duration, temperature and bias are never stated in the document. Figure 10b's x-axis shows an unexplained '14.82' entry between the 40 krad and Anneal points.",
+        "Rise time and positive pulse width have no data-sheet specification limits, so those entries use bound 'characterised_to' rather than 'at_least'.",
+        "Cold solder joints affected the quiescent current measurements early in testing; the solder was redone later. Early quiescent-current data are therefore suspect (the report says they were still within data-sheet range).",
+        "The document has a broken cross-reference: 'After each exposure level, given in Error! Reference source not found.' - the intended reference is Table 2.",
+        "No SEE or displacement-damage testing in this document."
+      ],
+      "notes": "This test served as the radiation lot acceptance test (RLAT) for LDC 0630. Additional case marking 940388.1. Package SOIC-8 narrow body, soldered to a daughter card. Five devices total: four irradiated, one control. Averages plotted with KTL (one-sided tolerance limit) error bars, KTL = 5.437 for four samples at 99%/90%. Dose steps: 0, 1, 2, 5, 10, 15, 20, 30, 40 krad(Si)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 1 part; 1 part extracted - agreement.",
+      "The report declares no pass/fail failure level: the part survived the full 40 krad step stress with no specification violation, so the highest achievable statement is 'at least 40 krad(Si) at 8 mrad(Si)/s, unbiased'."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "document": {
+    "reference": "G07FEB_OMH3075_TID.pdf",
+    "title": "OMH3075 TID TEST REPORT V1 - Optek Hall Effect Sensor from Optek Technology",
+    "date": "2007-04-27",
+    "document_number": null,
+    "authors": ["Anthony B. Sanders", "Hak S. Kim", "Anthony Phan"],
+    "test_facility": "NASA GSFC Co60 Radiation Effects Facility (REF)",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "OMH3075S",
+      "manufacturer": "Optek Technology",
+      "function": "Hall Effect sensor / bipolar latch",
+      "technology": "Bipolar",
+      "lot_date_code": "M0551",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 40.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Biased with Vcc = 24 V during exposure; parameters supply current (Icc) and output saturation voltage (Vol at Vsat = 4.5 V), measured in both switch-on and switch-off magnetic conditions per MIL-STD-883 Method 1019.6",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The OMH3075S meets all specifications for supply current and output saturation voltage up to a TID of 40krad (Si).", "page": 8},
+            {"quote": "The dose levels were 5, 10, 15, 20, 30, 35, and 40krad (Si), at a dose rate of approximately 0.02 rad (Si)/sec. At each dose level the devices were characterized by using a gauss meter to measure device specifications.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Dose rate 0.02 rad(Si)/s is stated as a target/approximate value.",
+        "The stated dose-level list (5, 10, 15, 20, 30, 35, 40 krad) does not match the data tables, which include a 25 krad step and omit no step; Table III has PreRAD, 5, 10, 15, 20, 25, 30, 35 and 40 krad blocks.",
+        "Table II 'Electrical Characteristics' is present in the PDF only as an image and its specification limits are not recoverable from the text layer, so the pass/fail claim cannot be checked against printed limits.",
+        "BOP and BRP (magnetic operate/release points) are listed as parameters to be measured but no BOP/BRP pass/fail assessment is given; the conclusion covers only Icc and Vol.",
+        "Data show monotonic drift: Vol rose from ~158-180 mV pre-rad to ~183-196 mV at 40 krad, and Icc dropped from 6.8 mA to 6.3 mA from 15 krad onwards, with the control device unchanged at 6.8 mA. No specification limits are printed for these.",
+        "A DUT C 40 krad row reads 'Icc = 68 mA' where every other control reading is 6.8 mA; apparent decimal typo in the source table."
+      ],
+      "notes": "Six devices irradiated plus one control (DUT C). Testing performed for the Sample Analysis at Mars (SAM) instrument."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Dose-level list in the narrative disagrees with the data tables (25 krad step present in tables but not in the list)."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

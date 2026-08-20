@@ -1,0 +1,80 @@
+{
+  "document": {
+    "reference": "G07FEB_AD5334_TID.pdf",
+    "title": "AD5334 TID TEST REPORT V2",
+    "date": "2007-02",
+    "document_number": "G07FEB_AD5334_TID",
+    "authors": [
+      "Jim Forney",
+      "Anthony Sanders"
+    ],
+    "test_facility": "GSFC Co60 gamma source, MIL-STD-883 Method 1019.6; dose rate approximately 0.02 rad(Si)/s",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "AD5334",
+      "manufacturer": "Analog Devices",
+      "function": "Parallel-interface quad voltage-output 8-bit DAC",
+      "technology": "CMOS",
+      "lot_date_code": "0535",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Power supply current ICC: 'current instability' after 5 krad(Si). Biased during irradiation with VDD = 5 V and Vref = 5 V. Dose steps were 5, 10, 15, 20 and 30 krad(Si); characterisation by parametric analyzer after each step.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The AD5334 experienced current instability after 5 krad(Si). All other specifications\n      were met up to a TID of 30krad (Si).", "page": 6},
+            {"quote": "                     Dose Levels (krad (Si))    5,10,15,20,and 30\n\n              Target dose rate (rad (Si)/sec)   0.02 rads/sec", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All specifications OTHER than supply-current stability, i.e. logic input current VIL and differential nonlinearity (bit errors), met to the terminal dose of 30 krad(Si). VDD = 5 V and Vref = 5 V during irradiation.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The AD5334 experienced current instability after 5 krad(Si). All other specifications\n      were met up to a TID of 30krad (Si).", "page": 6},
+            {"quote": "The following electrical parameters were measured:\n              Logic Input current\n                      VIL\n              Power supply current\n                      ICC\n              Differential Nonlinearity (bit errors)", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "'Current instability after 5 krad(Si)' is the report's ONLY statement of the ICC result: it does not say whether ICC exceeded a specification limit, by how much, or at which subsequent dose step the instability was first seen. 5 krad is recorded as the failure level on the reading that 'after 5 krad' means the first post-5-krad characterisation showed it; the alternative reading ('somewhere above 5 krad') would make it a between-5-and-30 bracket. Confidence set to medium for this reason.",
+        "The document contains NO result tables or plots of any kind. Tables II (electrical characteristics) and the parameter list are pre-test specification material; every quantitative TID result in the report is the two sentences of the conclusion.",
+        "Table I lists 'Quantity Tested: 5' with control serial 1 and radiation serials 2, 3, 4, 5, 6, i.e. six devices total (five irradiated plus one control). Section 3 confirms 'There are six devices. Five devices were exposed ... one device was used as a control.' sample_size recorded as 5 (irradiated).",
+        "Table I gives 'Package Style: 8 pin TO can', which is wrong for a 24-pin parallel-interface quad DAC; the full part number AD5334BRU is a 24-lead TSSOP and the bias/test circuit schematics show 24 pins. Recorded as an error in the source document.",
+        "The document is headed 'This plan describes the testing...' but is titled a test report V2 and carries a conclusion, so it is a results report in substance.",
+        "No dose step between 5 and 30 krad is reported individually, and no annealing step is reported.",
+        "No SEE or displacement-damage data in this document."
+      ],
+      "notes": "Full part number AD5334BRU, LDC 0535, test engineer Jim Forney, principal investigator Anthony Sanders; tested for the Lunar Orbiter Laser Altimeter (LOLA) instrument. Parametric analyzer and dual power supply; bias circuit and test circuit schematics on PDF pages 5 and 6. Datasheet link given as http://www.analog.com/UploadedFiles/Data_Sheets/AD5334_5335_5336_5344.pdf"
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers are 1-based PDF page indices; the conclusion is on page 6.",
+      "This report publishes no measured data - only a two-sentence qualitative conclusion. Both tid[] records rest entirely on that conclusion sentence."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

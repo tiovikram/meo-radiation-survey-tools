@@ -1,0 +1,128 @@
+{
+  "document": {
+    "reference": "i111796b.pdf",
+    "title": "Proton SEU Results on TI and NEC 16Mbit 5V DRAM",
+    "date": "1997-02-13",
+    "document_number": null,
+    "authors": [],
+    "test_facility": "Indiana University Cyclotron Facility (IUCF), 196 MeV protons",
+    "modality": "text",
+    "pages": 1
+  },
+  "parts": [
+    {
+      "part_number": "TMS416400DJ-60",
+      "manufacturer": "Texas Instruments",
+      "function": "16 Mbit (4Mx4) DRAM, 5V logic interface",
+      "technology": null,
+      "lot_date_code": "423218",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 2.12e-14,
+          "proton_xs_at_energy_mev": 196.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 196.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Vcc 5 V nominal, ~25 C ambient; page/byte/refresh-only access modes, 1 MHz read/read-modify-write/write, refresh 61.03 ms, pattern alternating AAh; only single bit errors observed, no variance between modes",
+          "source_quotes": [
+            {"quote": "Only single bit errors were observed. The measured cross-section results were as follows:\nNEC - 3.03E-14 cm2 per bit\nTI - 2.12E-14 cm2 per bit.", "page": 1},
+            {"quote": "Proton energy incident on the device was 196 MeV.", "page": 1},
+            {"quote": "Particle fluences per run were ~ 1E10 protons/cm2. Three samples of each device were irradiated.", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 196.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "196 MeV protons, ~1E10 p/cm2 per run; destructive errors listed among error types sought, only single bit errors observed",
+          "source_quotes": [
+            {"quote": "Types of Errors Possible:\n  Single bit errors\n  Multiple bit errors\n  Block errors\n  Control errors\n  Destructive errors", "page": 1},
+            {"quote": "Only single bit errors were observed.", "page": 1}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "document states 'a nominal Vcc of 53V' which is inconsistent with the 5 V part table and is presumed a typographic error for 5 V (or 5.3 V); recorded condition as 5 V nominal",
+        "no numerical latchup/destructive-event limit stated; SEL record carries no threshold, only the statement that no destructive errors were seen at ~1E10 p/cm2",
+        "heavy-ion TAMU results for the TI device are referenced but not reported in this document"
+      ],
+      "notes": "GSFC Radiation Effects Group SEE category 2 assigned to the TI device based on combined proton + heavy-ion results (heavy-ion data not in this document)."
+    },
+    {
+      "part_number": "UPD4216400-60",
+      "manufacturer": "NEC",
+      "function": "16 Mbit (4Mx4) DRAM, 5V logic interface",
+      "technology": null,
+      "lot_date_code": "9624AV57",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 3.03e-14,
+          "proton_xs_at_energy_mev": 196.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 196.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Vcc 5 V nominal, ~25 C ambient; page/byte/refresh-only access modes, 1 MHz read/read-modify-write/write, refresh 61.03 ms, pattern alternating AAh; only single bit errors observed",
+          "source_quotes": [
+            {"quote": "Only single bit errors were observed. The measured cross-section results were as follows:\nNEC - 3.03E-14 cm2 per bit\nTI - 2.12E-14 cm2 per bit.", "page": 1},
+            {"quote": "Proton energy incident on the device was 196 MeV.", "page": 1}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "NEC device had not been heavy-ion tested at time of report; no SEE category assigned"
+      ],
+      "notes": "\"NEC device has not been heavy ion tested. Thus, a recommendation is pending that test.\""
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 1 part (TMS416400DJ); the document reports proton SEU results for TWO devices, the TI TMS416400DJ-60 and the NEC UPD4216400-60. Both are emitted."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

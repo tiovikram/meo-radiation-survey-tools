@@ -1,0 +1,103 @@
+{
+  "document": {
+    "reference": "G2005_54ACTQ04E_TID.pdf",
+    "title": "TOTAL IONIZING DOSE TEST REPORT: 54ACTQ04E HEX Inverter (National Semiconductor)",
+    "date": "2006-01",
+    "document_number": "G2005_54ACTQ04E_TID",
+    "authors": [
+      "Jim Forney",
+      "Hak Kim",
+      "Stephen Buchner"
+    ],
+    "test_facility": "Co60 gamma ray source, NASA/GSFC, per MIL-STD-883 Test Method 1019.6; average dose rate 50 rad(Si)/s",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "54ACTQ04",
+      "manufacturer": "National Semiconductor",
+      "function": "Hex inverter",
+      "technology": "CMOS",
+      "lot_date_code": "0518A",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 40.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Supply current ICC measured at VOL; specification limit 40 uA. Mean ICC(VOL) across the twelve measured channels was 225 uA at 20 krad(Si) and 518 uA at 40 krad(Si). Devices irradiated under bias per Figure 2. The report's conclusion states ICC exceeded specification at an exposure level between 20 and 40 krad(Si). This is the ONLY parameter that went out of specification.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Only the supply current ICC went out of specification following radiation exposure.\n   In fact, ICC exceeded specifications at an exposure level between 20 and 40 krad(Si).", "page": 6},
+            {"quote": "                             Parametric Values as a function of Total Dose\n                (Specifications are: VOH=5.5V, VOL=0.1V, Iin(H)=1µA, Iin(L)=1µA,\n                                         ICC(VOL)=40µA).", "page": 6},
+            {"quote": "20 krad\nICC(VOL)     2.12E-04 2.26E-04 2.21E-04 2.34E-04 2.22E-04 2.32E-04 2.01E-04 2.08E-04 2.25E-04 2.30E-04 2.44E-04 2.40E-04                                                   2.25E-04     1.28E-05", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Propagation delay, specification less than 9.5 ns. One channel per package measured after each step. Mean delay rose from 5.40/5.56 ns (Output 0 / Output 1) at 0 krad to 6.45/6.48 ns at 100 krad(Si), never approaching the 9.5 ns limit. Irradiated under bias.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Under power (bias) for one week at the end of the 100 krad(Si) exposure; propagation delay recovered fully to pre-irradiation values (mean 5.65 / 5.73 ns post-anneal vs 5.40 / 5.56 ns at 0 krad).",
+          "source_quotes": [
+            {"quote": "                          Propagation Delay as a Function of Total Dose.\n                                (Specification is less than 9.5 ns).", "page": 4},
+            {"quote": "               100 krad                                           Post Anneal\n     Dut # Output 0 (nS) Output 1 (nS)                    Dut # Output 0 (nS) Output 1 (nS)\n       Av      6.45          6.48                           Av      5.65          5.73", "page": 4},
+            {"quote": "Fig. 4. Propagation delay as a function of total dose. The results show that after a\nweek of annealing, the part recovers fully to its pre-irradiation values.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Output levels VOH and VOL and input currents Iin(H) and Iin(L); specifications VOH = 5.5 V, VOL = 0.1 V, Iin(H) = 1 uA, Iin(L) = 1 uA. Two channels per package measured after each dose step. All remained within specification through 100 krad(Si): VOH mean 5.5009 V at 0 krad and 5.4596 V at 100 krad; VOL mean -33 uV at 0 krad and 467 uV at 100 krad; input currents stayed at the pA level throughout, six orders of magnitude inside the 1 uA limits.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "One week under bias after 100 krad(Si); all parts passed all parametric specifications post-anneal (VOH mean 5.5007 V, ICC(VOL) mean 249 uA - still above the 40 uA limit in the raw table despite the conclusion's claim, see flags).",
+          "source_quotes": [
+            {"quote": "Only the supply current ICC went out of specification following radiation exposure.", "page": 6},
+            {"quote": "100 krad\nVOH         5.50E+00 5.50E+00 5.50E+00 5.50E+00 5.50E+00 5.50E+00 5.50E+00 5.50E+00 5.50E+00 5.50E+00 5.50E+00 5.01E+00                5.4596                                           1.43E-01", "page": 6},
+            {"quote": "After each radiation exposure or annealing treatment, one channel in each\n   package was electrically tested for propagation delay. Two channels in each package\n   were tested for Vout(H), Vout(L), Iin(H) and Iin(L). Annealing was done under\n   power for a week.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "CONTRADICTION between the conclusion and Table III on post-anneal ICC. The conclusion says 'after an exposure of 100 krad(Si) and following annealing under bias for one week, all parts passed all parametric specifications', but the post-anneal ICC(VOL) row of Table III gives a mean of 2.49E-04 A = 249 uA against a stated 40 uA specification - still six times over. Recorded per the tables; the conclusion's claim of a full parametric recovery is not supported by its own data for ICC. (The propagation delay DID recover fully.)",
+        "CONTRADICTION on VOH at 100 krad: channel 6B reads 5.01 V against the other eleven channels at 5.50 V, pulling the mean to 5.4596 V with a standard deviation of 0.143 V. Since the specification is quoted only as 'VOH=5.5V' with no tolerance, it is unclear whether 5.01 V is a failure. The conclusion says only ICC went out of spec. The outlier disappears after annealing (all twelve back at 5.50 V). Flagged rather than recorded as a failure.",
+        "The ICC(VOL) column is non-monotonic: mean 3.28e-8 A initially, 9.87e-7 at 5 krad, 1.21e-5 at 10, 2.25e-4 at 20, 5.18e-4 at 40, 9.41e-4 at 60, then it DROPS to 5.13e-4 at 100 krad. A rebound between 60 and 100 krad, or a measurement inconsistency; the report does not comment.",
+        "Two channels (3A and 3B) show anomalously high pre-irradiation ICC (3.70E-07 and 2.31E-08 A vs approximately 1E-10 A for the other ten) and dominate the initial mean and standard deviation.",
+        "The ICC(VOL) specification is written as 'ICC(VOL)=40uA' with no min/max sense; treated as a maximum, which is the only reading consistent with the conclusion.",
+        "Part number: the document title and case markings say 54ACTQ04E, Table I gives generic 54ACTQ04 and full 5962-89734001V2A, while the case marking and figures give 5962-8973401V2A (one fewer zero). The index lists 54ACTQ04.",
+        "The between-20-and-40-krad ICC failure level is stated only in the conclusion; the tables show ICC(VOL) already at 12.1 uA at 10 krad, i.e. rising steeply well before it crosses the limit.",
+        "Table I says 'Quantity Tested: 7' with control SN 7 and radiation SNs 1-6, i.e. six irradiated plus one control. sample_size recorded as 6 (irradiated).",
+        "No SEE or displacement-damage data in this document."
+      ],
+      "notes": "Full part number 5962-89734001V2A, LCC package, case markings H8C0518A / 54ACTQ04E-QMLV / 5962-8973401V2A. Dose steps 5, 10, 20, 40, 60 and 100 krad(Si) at an average 50 rad(Si)/s - a high dose rate typical of a CMOS part, where MIL-STD-883 M1019 permits it. Test equipment: parametric analyzer and power supply; test engineer J. Forney. The annealing step under power for one week fully recovered propagation delay (Fig. 4)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers are 1-based PDF page indices; page 1 is the title page, Table II is on page 4, Fig. 4 on page 5, Table III and the start of the conclusion on page 6, and the conclusion's final sentence on page 7.",
+      "The three tid[] entries are per-parameter scopes of ONE dose campaign, not three independent tolerances; group by condition before summarising.",
+      "Confidence set to medium at part level because the report's own conclusion contradicts its post-anneal ICC table."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

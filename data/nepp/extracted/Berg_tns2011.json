@@ -1,0 +1,382 @@
+{
+  "document": {
+    "reference": "Berg_tns2011.pdf",
+    "title": "Incorporating Probability Models of Complex Test Structures to Perform Technology Independent FPGA Single Event Upset Analysis",
+    "date": "2011",
+    "document_number": "Berg_tns2011",
+    "authors": ["M. Berg", "H. Kim", "M. Friendlich", "C. Perez", "C. Seidleck", "K. LaBel"],
+    "test_facility": "Texas A&M Cyclotron Facility, NASA REAG Low Cost Digital Testing (LCDT) System",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "A3PE3000",
+      "manufacturer": "Microsemi (Actel)",
+      "function": "ProASIC3 flash-based FPGA; tested with NASA REAG Windowed Shift Register (WSR) structures - WSR0 (DFFs only) and WSR8 (8 inverters per DFF) - with No-TMR and with user-inserted Localized TMR (LTMR)",
+      "technology": "Flash-configuration FPGA, commercial grade",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "bit",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No-TMR (unmitigated) WSR0 and WSR8, 100 MHz checkerboard pattern. Upsets are present at the lowest tested LET of 2.80 MeV*cm2/mg (Fig. 6), so the No-TMR threshold lies below it",
+          "source_quotes": [
+            {"quote": "Fig. 6: ProASIC3 WSR0 and WSR8 with No-TMR and user-Inserted LTMR. For No-TMR WSR0 has higher SEU Cross section than WSR8. With LTMR the trend is switched, WSR8 has a higher SEU cross section than WSR0", "page": 6},
+            {"quote": "Fig. 7: Ratio of ProASIC3-No-TMR WSR0 to No-TMR WSR8 σSEU across LET values ranging from 2.8 MeVcm2/mg to 28.71 MeVcm2/mg", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 3.96,
+          "let_threshold_upper_mev_cm2_mg": 8.6,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "bit",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "User-inserted Localized TMR (LTMR, Mentor Precision-RTL synthesis) WSR designs, 100 MHz checkerboard. The conclusion states LTMR raises LETth to near 8.6 MeV*cm2/mg; Fig. 6 shows no LTMR bars at the 2.80 and 3.96 points (down-arrow markers below the 1e-10 cm2/bit floor) with the first LTMR bars at 8.60, so the threshold is bracketed between 3.96 and 8.60",
+          "source_quotes": [
+            {"quote": "Regarding heavy-ion data, ProASIC3-LTMR has proven to improve SEU performance with respect to ProASIC3-No-TMR designs by increasing the LETth to near 8.6 MeV*cm2/mg and reducing the overall σSEU.", "page": 8},
+            {"quote": "In addition, the data shows that the LET threshold (LETth) for the LTMR-ProASIC3 is statistically similar to the RTAXS.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-07,
+          "xs_at_let_mev_cm2_mg": 28.71,
+          "xs_basis": "bit",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No-TMR WSR0 (DFFs only, no combinatorial logic between stages), 100 MHz checkerboard, highest tested LET 28.71 MeV*cm2/mg; read from the Fig. 6 bar chart (cm2/bit). Curve still rising, saturation not reached",
+          "source_quotes": [
+            {"quote": "Fig. 6: ProASIC3 WSR0 and WSR8 with No-TMR and user-Inserted LTMR. For No-TMR WSR0 has higher SEU Cross section than WSR8.", "page": 6},
+            {"quote": "Fig. 6 illustrates that for ProASIC3-No-TMR WSRs, σWSR0_SEU >σWSR8_SEU across all LETs.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.0e-08,
+          "xs_at_let_mev_cm2_mg": 28.71,
+          "xs_basis": "bit",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No-TMR WSR8 (8 inverters per DFF), 100 MHz checkerboard, highest tested LET 28.71 MeV*cm2/mg; read from Fig. 6 (cm2/bit). Counter-intuitively LOWER than WSR0 at every tested LET; the paper attributes this to the tau_dly dependence of DFF capture in an unmitigated design",
+          "source_quotes": [
+            {"quote": "Why are No-TMR-ProASIC3 σWSR0_SEU>σWSR8_SEU for every LET? Consider τdly. With No-TMR, the DFFs are not mitigated. Hence P(fs)DFFSEU→SEU>0 and there is a τdlyfs dependence.", "page": 6},
+            {"quote": "Fig. 6: ProASIC3 WSR0 and WSR8 with No-TMR and user-Inserted LTMR.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.1e-08,
+          "xs_at_let_mev_cm2_mg": 28.7,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "LTMR WSR8 at 100 MHz, LET 28.7 MeV*cm2/mg; read from Fig. 8 (cm2/bit)",
+          "source_quotes": [
+            {"quote": "Fig. 8: ProASIC3-LTMR-WSR0 and ProASIC3-LTMR-WSR8. As the frequency increases or the number of combinatorial blocks increases, the σSEU increases.", "page": 6},
+            {"quote": "As frequency increases, σWSRN_SEU also increases, as illustrated in Fig. 8", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.4e-08,
+          "xs_at_let_mev_cm2_mg": 28.7,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "LTMR WSR8 at 50 MHz, LET 28.7 MeV*cm2/mg; read from Fig. 8 (cm2/bit)",
+          "source_quotes": [
+            {"quote": "Fig. 8: ProASIC3-LTMR-WSR0 and ProASIC3-LTMR-WSR8. As the frequency increases or the number of combinatorial blocks increases, the σSEU increases.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.5e-09,
+          "xs_at_let_mev_cm2_mg": 28.7,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "LTMR WSR8 at 1 MHz, LET 28.7 MeV*cm2/mg; read from Fig. 8 (cm2/bit). Same design and LET as the 50 and 100 MHz records - frequency is the swept variable, giving roughly 3x across 1 to 100 MHz",
+          "source_quotes": [
+            {"quote": "Fig. 8: ProASIC3-LTMR-WSR0 and ProASIC3-LTMR-WSR8. As the frequency increases or the number of combinatorial blocks increases, the σSEU increases.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-08,
+          "xs_at_let_mev_cm2_mg": 20.3,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "LTMR WSR8 at 100 MHz, LET 20.3 MeV*cm2/mg; read from Fig. 8 (cm2/bit)",
+          "source_quotes": [
+            {"quote": "Fig. 8: ProASIC3-LTMR-WSR0 and ProASIC3-LTMR-WSR8. As the frequency increases or the number of combinatorial blocks increases, the σSEU increases.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.8e-09,
+          "xs_at_let_mev_cm2_mg": 8.6,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "LTMR WSR8 at 100 MHz, LET 8.6 MeV*cm2/mg - the lowest LET at which LTMR upsets were recorded; read from Fig. 8 (cm2/bit)",
+          "source_quotes": [
+            {"quote": "Fig. 8: ProASIC3-LTMR-WSR0 and ProASIC3-LTMR-WSR8. As the frequency increases or the number of combinatorial blocks increases, the σSEU increases.", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "All cross sections in this paper are published only as bar charts with decade-only log gridlines; every value here is figure-derived to 2 significant figures with the caption as the quote, and should be treated as carrying a factor-of-about-1.5 uncertainty. Fig. 6 spans four decades (1e-10 to 1e-6) and is the least resolvable; Fig. 8 spans two decades and is the most resolvable.",
+        "Cross-section units are cm2/BIT (equation 13 normalises by the number of DFFs in the WSR string), not cm2/device - xs_basis set to 'bit'.",
+        "Fig. 6 and Fig. 8 disagree for the same design/LET/frequency: LTMR WSR8 at LET ~28.7 and 100 MHz reads roughly 2.5e-8 cm2/bit in Fig. 6 versus roughly 3.3e-8 in Fig. 8. The recorded 3.1e-8 sits between the two readings; the discrepancy is unresolved.",
+        "LTMR cross sections at LET 2.80 and 3.96 MeV*cm2/mg fall below the 1e-10 cm2/bit floor of Fig. 6 (down-arrow markers); no value recorded.",
+        "Cross sections are strongly DESIGN-dependent (No-TMR vs LTMR, WSR0 vs WSR8) and frequency-dependent. They characterise a test structure, not the device, and must not be pooled.",
+        "No SEFI cross section is reported: 'Due to the level of detail required, σSEFI is still being evaluated and will be presented in the future once analysis is completed.'",
+        "Configuration upset probability (Pconfiguration) is stated to be near zero for flash-based ProASIC3 and for antifuse RTAXS; no configuration SEU number is given.",
+        "Part number A3PE3000 comes from this document's index entry and from the companion test report cited as reference [7] (T052110_A3PE3000.pdf); the manuscript itself only ever writes 'ProASIC3'. A duplicate copy of this same paper elsewhere in the corpus is indexed under A3PE3000L - see extraction.warnings.",
+        "Manuscript received date printed as 'October 9, 2001' - almost certainly a typo for 2011 given the 2011 references.",
+        "Tested LET values: 2.80, 3.96, 8.60, 12.16, 20.30, 28.71 MeV*cm2/mg. Frequencies 1, 50 and 100 MHz. Test pattern: checkerboard.",
+        "Sample size, lot date code, bias, temperature, flux and fluence are not stated anywhere in this manuscript."
+      ],
+      "notes": "Methodology paper (REAG-FPGA-SEU probability model); its device-level content is the WSR heavy-ion data. Key qualitative findings: for No-TMR, sigma(WSR0) > sigma(WSR8) at every LET because DFF capture dominates and tau_dly is shorter for WSR0; with LTMR the trend reverses, sigma(WSR0) < sigma(WSR8), because SET capture dominates once DFFs are mitigated; LTMR cross section rises with clock frequency. Static timing analysis gives average tau_dly of about 1 ns for WSR0 and 7.5 ns for WSR8."
+    },
+    {
+      "part_number": "RTAX2000S",
+      "manufacturer": "Microsemi (Actel)",
+      "function": "RTAX-S antifuse FPGA with embedded LTMR; tested with the same WSR0/WSR8 structures as a comparison baseline for the ProASIC3 study",
+      "technology": "Antifuse configuration FPGA with embedded LTMR (wired-or voter)",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.0e-10,
+          "xs_at_let_mev_cm2_mg": 8.6,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "RTAXS WSR N=0 (DFF-only) with embedded LTMR, 100 MHz checkerboard, LET 8.60 MeV*cm2/mg; read from Fig. 9 (cm2/bit). Data cited from prior work [2][6], not measured in this manuscript",
+          "source_quotes": [
+            {"quote": "Fig. 9: RTAXS with embedded LTMR versus ProASIC3 with user inserted LTMR. WSR Test Structures", "page": 7},
+            {"quote": "Microsemi RTAXS data [2][6] are used as a comparison.", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-10,
+          "xs_at_let_mev_cm2_mg": 8.6,
+          "xs_basis": "bit",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "RTAXS WSR N=8 with embedded LTMR, 100 MHz checkerboard, LET 8.60 MeV*cm2/mg. Fig. 9 marks this bar with a down-arrow at the 1e-10 cm2/bit axis floor, i.e. no measurable upsets - the recorded value is the plot's lower limit, NOT a measurement. Consistent with the paper's statement that added combinatorial logic attenuates SETs in the RTAXS below LET 10",
+          "source_quotes": [
+            {"quote": "Regarding the SEU response to increasing combinatorial logic in the RTAXS, it has also been observed that an increase in combinatorial logic at LET <10 MeV*cm2/mg can reduce σSEU (σWSR0_SEU>σWSR8_SEU) due to attenuation of SETs [2][6]. However, for LET >10 MeV*cm2/mg, the LTMR properties become dominant and the trend is reversed: (σWSR0_SEU <σWSR8_SEU).", "page": 7},
+            {"quote": "Fig. 9: RTAXS with embedded LTMR versus ProASIC3 with user inserted LTMR. WSR Test Structures", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.0e-09,
+          "xs_at_let_mev_cm2_mg": 28.71,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "RTAXS WSR N=0 with embedded LTMR, 100 MHz checkerboard, LET 28.71 MeV*cm2/mg; read from Fig. 9 (cm2/bit). Data cited from prior work [2][6]",
+          "source_quotes": [
+            {"quote": "Fig. 9: RTAXS with embedded LTMR versus ProASIC3 with user inserted LTMR. WSR Test Structures", "page": 7},
+            {"quote": "It is shown that although the RTAXS has an overall lower σSEU, the LTMR-ProASIC3 σSEU are not drastically higher. In addition, the data shows that the LET threshold (LETth) for the LTMR-ProASIC3 is statistically similar to the RTAXS.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.0e-09,
+          "xs_at_let_mev_cm2_mg": 28.71,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "RTAXS WSR N=8 with embedded LTMR, 100 MHz checkerboard, LET 28.71 MeV*cm2/mg; read from Fig. 9 (cm2/bit). Above LET 10 the N=8 cross section exceeds N=0, the reverse of the low-LET behaviour",
+          "source_quotes": [
+            {"quote": "Fig. 9: RTAXS with embedded LTMR versus ProASIC3 with user inserted LTMR. WSR Test Structures", "page": 7},
+            {"quote": "However, for LET >10 MeV*cm2/mg, the LTMR properties become dominant and the trend is reversed: (σWSR0_SEU <σWSR8_SEU).", "page": 7}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "PROVENANCE: the RTAXS data in this manuscript are explicitly cited from prior publications ([2] Berg et al., IEEE TNS 58(3), pp.1015-1022, June 2011, and [6] test report T120809_RTAX2000S.pdf) and used only for comparison; they are NOT this document's measurements.",
+        "All four values are read off the Fig. 9 log-axis bar chart (1e-10 to 1e-7, decade gridlines only), 2 significant figures at best.",
+        "Units are cm2/bit, not cm2/device.",
+        "The N=8 point at LET 8.60 is a below-floor / no-upset marker at the 1e-10 cm2/bit axis limit, recorded with xs_bound 'limiting'. No fluence is stated, so no true limit can be computed.",
+        "No RTAXS LET threshold value is stated numerically; the paper only says the LTMR-ProASIC3 LETth is 'statistically similar' to the RTAXS. No threshold record is emitted rather than transferring the ProASIC3's 8.6 value.",
+        "Only two LET points (8.60 and 28.71) are shown for the RTAXS in Fig. 9.",
+        "Part number RTAX2000S comes from this document's index entry and from the cited test report title (T120809_RTAX2000S.pdf); the manuscript only writes 'RTAXS'/'RTAX-S'. A duplicate copy of this paper elsewhere in the corpus is indexed under RTAX4000D - see extraction.warnings. Neither RTAX part number appears anywhere in the text."
+      ],
+      "notes": "The RTAXS contains embedded LTMR using a wired-or voter, which the paper credits with its lower overall cross section versus the ProASIC3's transistor-based majority voter; the ProASIC3 is also a commercial-grade part with faster switching and less routing capacitance, raising SET propagation probability."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "This is a modelling/methodology manuscript. Cross sections are published only as bar charts with decade-gridline log axes; no numeric results table appears anywhere in the document. Every extracted cross section is figure-derived at low confidence.",
+      "The RTAX2000S records are quoted heritage from earlier publications, not measurements made in this document.",
+      "Only WSR (Windowed Shift Register) chain data are presented; counter-array structures were also built but the paper states their data are not included.",
+      "SLUG COLLISION: this same paper appears twice in the corpus - once as the local file 'Berg_tns2011.pdf' (this record, batch 021) and once as the external reference 'https://nepp.nasa.gov/files/22025/Berg_tns2011.pdf'. Both resolve to the slug 'Berg_tns2011', so the two extractions overwrite each other. The other index entry names the parts A3PE3000L and RTAX4000D; this one names them A3PE3000 and RTAX2000S. None of these four part numbers appears in the document text - the paper only writes 'ProASIC3' and 'RTAXS'. The cited companion test reports are T052110_A3PE3000.pdf and T120809_RTAX2000S.pdf, which supports A3PE3000 / RTAX2000S over A3PE3000L / RTAX4000D."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

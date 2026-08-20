@@ -1,0 +1,114 @@
+{
+  "document": {
+    "reference": "tid/PPM-92-114.pdf",
+    "title": "Radiation Report on 4N49 (CDS/CS2 Project)",
+    "date": "1992-03-24",
+    "document_number": "PPM-92-114",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma-ray source",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "4N49 (CDS/CS2 part number JTXV4N49)",
+      "manufacturer": "Texas Instruments",
+      "function": "Opto-Coupler",
+      "technology": "Bipolar",
+      "lot_date_code": "9012",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Irradiated under bias per Figure 1 (VR = 2 V through 20 kohm, VCC = 36 V through 10 kohm)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0417, 0.2778],
+          "annealing": "24 h and 168 h at +25 C under bias; no significant recovery",
+          "source_quotes": [
+            {
+              "quote": "Parts passed all tests and stayed within the specified limits up to 30 krads of irradiation.",
+              "page": 2
+            },
+            {
+              "quote": "The dose rate was between 0.15 and 1 krads/hour, depending on the total dose level (see Table II for radiation schedule).",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "1 of 8 irradiated parts below the minimum specification limit for IC(ON)1 (spec min 2 mA at VCE = 5 V, IF = 1 mA); irradiated under bias",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0417, 0.2778],
+          "annealing": "24 h and 168 h at +25 C under bias; no significant recovery",
+          "source_quotes": [
+            {
+              "quote": "After 30 krads, 1 part failed to meet the minimum specification limits for IC(ON)1.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "3 of 8 irradiated parts below the minimum specification limit for IC(ON)1; irradiated under bias",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0417, 0.2778],
+          "annealing": "24 h and 168 h at +25 C under bias; no significant recovery",
+          "source_quotes": [
+            {
+              "quote": "After 50 krads of irradiation, 3 parts failed to meet the minimum specification limit for IC(ON)1.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "2 of 8 irradiated parts exceeded the maximum specification limit for IC(OFF)1 (spec max 100 nA at VCE = 20 V, IB = 0, IF = 0); irradiated under bias",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0417, 0.2778],
+          "annealing": "24 h and 168 h at +25 C under bias; no significant recovery",
+          "source_quotes": [
+            {
+              "quote": "Also, after 50 krads of irradiation, 2 parts exceeded the maximum specification limit for IC(OFF)1.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "The narrative is self-contradictory about 30 krad(Si): 'Parts passed all tests and stayed within the specified limits up to 30 krads' is immediately followed by 'After 30 krads, 1 part failed to meet the minimum specification limits for IC(ON)1.' Both are recorded; the at_least 30 entry may be an overstatement.",
+        "Dose rates in Table II are 0.25, 0.25, 0.5, 0.148 and 0.996 krad/hour per step, while the narrative summarises them as 'between 0.15 and 1 krads/hour'. The narrative range converted to rad(Si)/s (0.0417 to 0.2778) is recorded; the Table II per-step rates would give 0.0411 to 0.2767 rad(Si)/s.",
+        "Table IV (per-parameter means and standard deviations) is a poor-quality scan with several shaded/illegible columns; no values were extracted from it.",
+        "Radiation levels were 5, 10, 20, 30 and 50 krad(Si); testing stopped at 50 krad(Si) with parts still failing, so no upper limit is established.",
+        "Quoted page numbers are PDF page indices; the printed page numbers in the document are offset by one (the memo page carries no printed number, Table I is printed page 2)."
+      ],
+      "notes": "10 parts total: 8 irradiated (SN 202-209) and 2 controls (SN 200, 201). Parts irradiated and annealed under bias. No significant degradation observed in any parameter other than IC(ON)1 and IC(OFF)1. Delta limits from Table III: dIR = 25 uA or 100%, dIC(OFF)1 = 25 nA or 100%, dhFE = +/-20%, dIC(ON)1 = +/-25%."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Scanned document read visually; Table IV could not be reliably transcribed, so only the narrative summary values are reported."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

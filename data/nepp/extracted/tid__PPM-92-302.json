@@ -1,0 +1,101 @@
+{
+  "document": {
+    "reference": "tid/PPM-92-302.pdf",
+    "title": "Radiation Report on GOES Part No. JTXV2N2905AL, Control No. 7344 (includes Appendix A: GOES X128 Driver Transistor Radiation Test procedure, and Appendix B: test data)",
+    "date": "1992-12-11",
+    "document_number": "PPM-92-302",
+    "authors": [
+      "K. Sahu",
+      "Anh Phung",
+      "Loren Linstrom"
+    ],
+    "test_facility": "Cobalt-60 gamma ray source, GSFC Building 22",
+    "modality": "scanned",
+    "pages": 32
+  },
+  "parts": [
+    {
+      "part_number": "JTXV2N2905AL",
+      "manufacturer": "Motorola",
+      "function": "PNP switching transistor (GOES X128 inductosyn driver)",
+      "technology": "Bipolar",
+      "lot_date_code": "8626",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 60.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Irradiated powered and under bias in the X128 transistor radiation test circuit (PNP half, Q11-Q18): +V = -V = 5.000 V referenced to COM, 3.5 kohm emitter resistors, total supply current ~10.5 mA, circuit ambient temperature 18.1 to 19.1 C during irradiation. Cumulative dose steps 10, 20, 40 and 60 krad(Si). All 8 irradiated parts passed all electrical tests.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.1208,
+            0.2469
+          ],
+          "annealing": "168 hours at ambient room temperature under bias (schedule shows '25 C' struck out and replaced by hand with 'ambient room temperature'); post-anneal circuit ambient 20.6 C. Parts passed all electrical tests after annealing.",
+          "source_quotes": [
+            {
+              "quote": "RESULTS : All 8 radiated parts passed all electrical tests up to 60 Krads .",
+              "page": 19
+            },
+            {
+              "quote": "All irradiated parts passed all other electrical tests throughout all irradiation and annealing steps. A slight degradation was observed in HFE, although no parts exceeded the specification limits.",
+              "page": 2
+            },
+            {
+              "quote": "No significant changes were observed in Ve (emitter-to-base voltage) throughout all irradiation and annealing steps.",
+              "page": 2
+            },
+            {
+              "quote": "Ve ranged from 649.2 to 653.6 mV and circuit ambient temperature (T(circuit)) ranged from 18.1°C to 19.1°C throughout all irradiation steps.",
+              "page": 2
+            },
+            {
+              "quote": "IRRADIATE 10 Krads    540 Rads / Hr",
+              "page": 20
+            },
+            {
+              "quote": "IRRADIATE 20 Krads    435 Rads / Hr",
+              "page": 20
+            },
+            {
+              "quote": "IRRADIATE 40 Krads    889 Rads / Hr",
+              "page": 20
+            },
+            {
+              "quote": "IRRADIATE 60 Krads    870 Rads / Hr",
+              "page": 20
+            },
+            {
+              "quote": "The dose rate was between 0.44 and 0.89 krads/hour, depending on the total dose level.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Sample count contradiction: the memo (page 2) and the Radiation Test Report (page 19) both state 8 irradiated parts plus 2 controls, and Appendix B lists 8 serial numbers (509, 184, 245, 257, 430, 449, 464, 502), but Table I note 1 (page 4) says the means and standard deviations 'were calculated over the six parts irradiated in this testing'. 8 is recorded.",
+        "Part number varies within the document: JTXV2N2905AL (index and Radiation Test Report), JANS2N2905AL (Appendix A cover sheet and the GSFC Electrical Table), and plain 2N2905 (memo and Table I).",
+        "Annealing temperature contradiction: the memo says 'annealed at ambient room temperature for 168 hours' and the radiation schedule has '25 C' struck out and replaced in handwriting with 'ambient room temperature', while the Table I column header still reads '168 hrs. @25°C'. Measured circuit ambient during the anneal was 20.6 C.",
+        "Ve is called 'emitter-to-base voltage' in the memo but the test procedure records 'voltage between each emitter and circuit COM', which is not the same quantity.",
+        "Only two full electrical characterisations were performed (pre-irradiation and post-anneal); at the 10, 20, 40 and 60 krad steps only circuit ambient temperature and emitter voltage were recorded (Table I note 3). The 60 krad 'at_least' bound therefore rests on the post-anneal full electrical test, not on a full test at 60 krad.",
+        "Dose rate converted: individual step rates 540, 435, 889 and 870 rad(Si)/hr give a range of 0.1208 to 0.2469 rad(Si)/s; the memo quotes the range as 0.44 to 0.89 krad/hour, which matches the 435-889 rad/hr figures but omits the 540 rad/hr step.",
+        "Specification limits are the manufacturer's non-irradiated data-sheet limits (MIL-S-19500/290C Table I group A subgroup 2); no post-irradiation limits were provided."
+      ],
+      "notes": "GOES project, job EE33108, control number 7344, PCN 9204-2905, spec MIL-S-19500/290C. Radiation samples SN 509, 184, 245, 257, 430, 449, 464, 502 (circuit positions Q11-Q18); control samples SN 33 and 131. The X128 test circuit also provides ten NPN 2N2219AL positions (Q1-Q10), but that half of the procedure is struck through and marked N/A - no NPN devices were tested in this report. Table I current-gain means, pre-irradiation to post-anneal: HFEs1 195.5 -> 146.8 (min 75), HFEs2 202.3 -> 165.2 (min 100 / max 450), HFEs3 202.5 -> 172.9 (min 100), HFEs4 155.8 -> 136.8 (min 100 / max 300), HFEs5 68.81 -> 61.44 (min 50); all remained within limits. ICBO 0.21 -> 0.60 nA (max 10), IEBO 0.70 -> 0.84 nA (max 50), ICES 2.78 -> 2.15 nA (max 1 uA); VCESAT1 0.168 -> 0.176 V (max 0.4), VCESAT2 0.482 -> 0.541 V (max 1.6), VBESAT1 0.888 -> 0.889 V (max 1.3), VBESAT2 1.048 -> 1.044 V (max 2.6). VBRCBO/VBREBO/VBRCEO passed at both steps. Per-device emitter voltages fell roughly 2-4 mV between the 60 krad reading and the post-anneal reading."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Document is a scan with no text layer; read visually across all 32 pages. Numeric values in Table I (page 4) are partly shaded/overprinted; the values transcribed into notes should be treated as medium confidence.",
+      "Pages 25-32 are per-serial 'Emitter voltage vs. dose' plots for the 8 irradiated devices; no additional numeric data beyond the Appendix B table on page 23."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

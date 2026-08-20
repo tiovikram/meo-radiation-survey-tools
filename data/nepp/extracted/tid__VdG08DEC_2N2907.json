@@ -1,0 +1,54 @@
+{
+  "document": {
+    "reference": "tid/VdG08DEC_2N2907.pdf",
+    "title": "Total Ionizing Test Results: 2N2907 Transistor (Microsemi) (Provided by Micropac)",
+    "date": "2008-01-12",
+    "document_number": "VdG08DEC_2N2907",
+    "authors": ["Stephen Buchner", "James Forney"],
+    "test_facility": "Gamma ray source per MIL-STD-883 Method 1019.7 (GSFC)",
+    "modality": "text",
+    "pages": 17
+  },
+  "parts": [
+    {
+      "part_number": "2N2907",
+      "manufacturer": "Packaged by Micropac, manufactured by Semicoa",
+      "function": "PNP silicon small-signal switching transistor",
+      "technology": "Bipolar",
+      "lot_date_code": "NA (no part identification numbers or lot/date codes)",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Irradiated under bias per Figure 1 (VCC = 37.5 V through a 20 kohm resistor, device switched off); 5 irradiated parts (SN 2-6) plus 1 control (SN 1); dose steps 0, 10, 15, 20, 30, 40, 65, 100 krad(Si)",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Five were exposed to gamma rays from a radiation source per MIL-STD-883 Method 1019.7; one was used as a control. The dose levels were 0, 10, 15, 20, 30, 40, 65, and 100krad, (Si) at a dose rate of 50 rad (Si)/sec.", "page": 2},
+            {"quote": "Current Transfer Ratio (hfe1) for Ic = 0.1 mA and Vce = 10 V. ... 0 ... Average 129.4178 ... 100 ... Average 17.6008", "page": 5}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "no specification limits and no pass/fail criteria appear anywhere in the document, and there is no summary or conclusion section; 100 krad(Si) is the maximum dose applied, NOT a demonstrated tolerance - the 'at_least' bound records only that the campaign ran to 100 krad(Si) with the parts still measurable",
+        "manufacturer attribution disagrees: title and Introduction say Microsemi, Table I says 'Packaged by Micropac. Manufactured by Semicoa'",
+        "Table II (the list of 15 measured parameters) is an image with no extractable text",
+        "Dut_5 and/or Control values are missing from several tables at the 30 and 40 krad steps"
+      ],
+      "notes": "Data-only lot-qualification report (parts destined for Micropac SSPCs for GPM). Gain degradation is severe and strongly collector-current dependent (measurement conditions, not separate irradiation conditions): average hfe falls 0 -> 100 krad(Si) from 129.4 to 17.6 at Ic = 0.1 mA (-86%), 196.0 to 51.7 at Ic = 1 mA, 220.6 to 88.8 at Ic = 10 mA, 187 to 105 at Ic = 150 mA, and 102 to 64.1 at Ic = 500 mA. Average ICEO grows from -4.96E-11 A to -2.62E-09 A; IEB0 at 6 V from 2.85E-10 to 2.72E-09 A; VCE(sat) at Ic = 500 mA from 0.492 to 0.570 V. VBE(sat) is essentially unchanged. The unirradiated control shows no comparable drift."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": ["document states no specification limits, so no pass/fail TID level can be assigned; only measured parameter degradation to 100 krad(Si) is available"],
+    "parts_claimed_by_index": 1
+  }
+}

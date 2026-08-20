@@ -1,0 +1,230 @@
+{
+  "document": {
+    "reference": "T062208_ADG526A.pdf",
+    "title": "Test Report V2 - Single Event Effects (SEE) Testing of the ADG526A 16-Channel Analog Multiplexer",
+    "date": "2009-02-02",
+    "document_number": "T062208_ADG526A",
+    "authors": ["Michael Campola", "Craig Stauffer", "Hak Kim"],
+    "test_facility": "Texas A&M University Cyclotron SEE Test Facility, 15 MeV/amu tune (SEE); NASA GSFC Co60 facility referenced for prior TID)",
+    "modality": "text",
+    "pages": 12
+  },
+  "parts": [
+    {
+      "part_number": "ADG526A",
+      "manufacturer": "Analog Devices",
+      "function": "16-Channel Analog Multiplexer (LC2MOS)",
+      "technology": "LC2MOS",
+      "lot_date_code": "0704",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 46.4,
+          "bound": "failed_at",
+          "failed_at_krad": 46.4,
+          "failure_mode": "functional",
+          "provenance": "incidental",
+          "dose_unit": "rad(Si)",
+          "condition": "Part 5, dose accumulated during heavy-ion SEE runs (total fluence 1.06E+08 ions/cm2, total dose 4.64E+04 rads); 'dose related failure' - MUX no longer able to address inputs. NOT a TID characterisation.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Part # 5   Total Fluence 1.06E+08   Total Dose (Rads) 4.64E+04   Average Flux 3.32E+04   Test Result: dose related failure", "page": 12},
+            {"quote": "Part Failure – No signal output passed, the MUX was incapable of addressing the inputs and connecting to the output. Part failures were found to be dose related, as they reached the limits of TID testing done previously at NASA GSFC, and were not considered due to single events.", "page": 8}
+          ]
+        },
+        {
+          "value_krad": 26.1,
+          "bound": "failed_at",
+          "failed_at_krad": 26.1,
+          "failure_mode": "functional",
+          "provenance": "incidental",
+          "dose_unit": "rad(Si)",
+          "condition": "Part 6, dose accumulated during heavy-ion SEE runs (total fluence 8.13E+07 ions/cm2, total dose 2.61E+04 rads); 'dose related failure noticed with elevated temperature'. NOT a TID characterisation.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Part # 6   Total Fluence 8.13E+07   Total Dose (Rads) 2.61E+04   Average Flux 1.81E+04   Test Result: dose related failure noticed with elevated temperature", "page": 12}
+          ]
+        },
+        {
+          "value_krad": 26.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "dose_unit": "rad(Si)",
+          "condition": "Parts 4, 7 and 9 remained functional after accumulating 1.95E+04, 2.29E+04 and 2.60E+04 rads respectively during the SEE runs; the highest still-functional level (2.60E+04 rads, part 9) is recorded. NOT a TID characterisation.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Part # 4  4.67E+07  1.95E+04  2.05E+04  still functional | Part # 7  3.00E+07  2.29E+04  1.18E+04  still functional | Part # 9  1.60E+07  2.60E+04  1.01E+04  still functional", "page": 12}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 20.7,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.0e-8,
+          "xs_at_let_mev_cm2_mg": 20.7,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "'Latch hit hi' - ion hit flips an address-latch bit 0->1 so a higher address is passed. Observed at the lowest LET tested (Cu at 0 deg, 20.7 MeV.cm2/mg) and at all higher LET up to 174.8. Nominal 15 V supply, 5 V digital inputs, 0-5 V analog feedthrough, 2 kHz, room temperature.",
+          "source_quotes": [
+            {"quote": "Latch hit to higher address:   Lowest LET where events were observed: 20.7 MeV.cm2/mg   Highest LET where events were observed: Observed at all higher LET tested (tested up to 174.8 MeV.cm2/mg)", "page": 12},
+            {"quote": "Figure 9: Cross section of the ADG526A device shown with +/- one standard deviation bars at each LET.", "page": 10}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 53.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "'Latch hit lo' - ion hit flips an address-latch bit 1->0 so a lower address is passed. Lowest LET where observed 53.9 (Xe, 0 deg); observed at all higher LET up to 174.8. Nominal 15 V supply, 2 kHz.",
+          "source_quotes": [
+            {"quote": "Latch hit to lower address:  Lowest LET where events were observed: 53.9 MeV.cm2/mg  Highest LET where events were observed: Observed at all higher LET tested (tested up to 174.8 MeV.cm2/mg)", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 41.4,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "'Float hit' - break-before-make circuitry activated, no channel connected to output, output decays exponentially to zero. Lowest LET where observed 41.4 (Kr, 45 deg); observed at all higher LET up to 174.8.",
+          "source_quotes": [
+            {"quote": "Float hit:  Lowest LET where events were observed: 41.4 MeV.cm2/mg  Highest LET where events were observed: Observed at all higher LET tested (tested up to 174.8 MeV.cm2/mg)", "page": 12}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 174.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "'Decoder hit' - narrow output pulse with no address-bit change, seen only at LET 174.8 MeV.cm2/mg (Au, 60 deg) at 80 C.",
+          "source_quotes": [
+            {"quote": "SET:  Lowest LET where events were observed: 174.8 MeV.cm2/mg (@80C)   Highest LET where events were observed: 174.8 MeV.cm2/mg (@80C)", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 174.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "No latch-up observed up to LET 174.8 MeV.cm2/mg and up to 100 C; supply currents monitored for over-current. Latch-up test temperatures: room, 55 C, 70 C and greater.",
+          "source_quotes": [
+            {"quote": "Latch-up Events: No latch-up events were observed (tested up to 174.8 MeV.cm2/mg and up to @100C)", "page": 12},
+            {"quote": "The part did not latch through any of the testing at TAMU, however it showed agreement with TID testing results that led to two part failures on-site due to accumulated dose effects.", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.6e-4,
+          "xs_at_let_mev_cm2_mg": 174.8,
+          "xs_basis": "device",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Average SEU cross section over all upset types at the highest LET tested (174.8 MeV.cm2/mg, Au 60 deg), read from Figure 9. The curve is still rising at the highest LET, so this is a lower bound on the saturated cross section, not a saturation value.",
+          "source_quotes": [
+            {"quote": "Figure 9: Cross section of the ADG526A device shown with +/- one standard deviation bars at each LET.", "page": 10},
+            {"quote": "ADG526A Average Cross Section of SEU Events ... SEU Cross Section (cm2/device) ... LET (MeV*cm2/mg)", "page": 10}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Cross sections 8.0e-8 cm2 at LET 20.7 and 1.6e-4 cm2 at LET 174.8 were read off Figure 9 (log axis, plot only); 2 significant figures at best.",
+        "Saturation was NOT observed - the Figure 9 curve is still rising at the highest LET tested (174.8), so saturated_xs_cm2 is left null and xs_bound is 'greater_than'.",
+        "Section VI says 'achieving a minimum fluence of 1 x 106 (p/cm2) at each LET per part' while Section III says 'Minimum Fluence Achieved Per Part: 1 x 107 p/cm2' - the two statements disagree by a factor of 10.",
+        "The report writes ion fluences/fluxes in units of p/cm2 although heavy ions (Cu, Kr, Xe, Au) were used.",
+        "Table 4 column header reads 'Total Fluence (p/cm2.s)' but the values are clearly fluences (p/cm2), not rates - header typo in the source.",
+        "The 'Latch hit hi' threshold equals the lowest LET tested, so the true threshold is unbounded below 20.7.",
+        "Part failures during the SEE campaign are attributed to accumulated TID, not single events; recorded as tid[] entries with provenance 'incidental'."
+      ],
+      "notes": "Four distinct event signatures were reported (latch hit hi, latch hit lo, float hit, decoder-hit SET). No multiple-bit latch hits were observed. TID entries here are dose accumulated during SEE runs and must not be used as a TID tolerance; the report refers to separate prior GSFC Co60 TID testing whose numbers are not given."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

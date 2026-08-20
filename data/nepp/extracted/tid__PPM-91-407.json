@@ -1,0 +1,87 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-407.pdf",
+    "title": "Radiation Report on ISTP Non-Common Buy Part No. M54HC08YBF",
+    "date": "1991-06-17",
+    "document_number": "PPM-91-407",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC",
+    "modality": "scanned",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "M54HC08YBF",
+      "manufacturer": "SGS Thomson",
+      "function": "Quad 2-Input AND Gate",
+      "technology": "HCMOS",
+      "lot_date_code": "88938",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 18.5,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All tests except ICCL and ICCH: three functional tests at 10 MHz (VCC = 4.5, 5.0, 5.5 V), VOH1-5, VOL1-5, IIL, IIH, TPLH and TPHL; irradiated under bias per Figure 1 (VCC = 5.0 V, VCC/2 = 2.5 V, R = 1 kOhm)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0203, 0.0731],
+          "annealing": "24 h and 168 h at 25 C under bias; some recovery in ICCL/ICCH but still far beyond the specification limit",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {"quote": "All (8) parts passed all tests, except ICCL/H, up to 18.5 krads.", "page": 2},
+            {"quote": "The total dose radiation steps were 2.5, 5, 7.5, 10, 13.5 and 18.5 krads. After 18.5 krads, parts were annealed at 25°C for 24 and 168 hours. The dose rate was between 73 - 263 rads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 7.5,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "ICCL (VCC = 6.0 V, VIN = 0.0 V), maximum specification limit 1 uA; all 8 parts failed, readings 1.4 uA to 6.6 uA",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0203, 0.0731],
+          "annealing": "some recovery after 24 h and 168 h at 25 C under bias, but parts remained far beyond the specification limit",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {"quote": "All parts began failing ICCL after 10 krads irradiation (readings ranged from 1.4uA to 6.6uA against the maximum specification limit of 1uA).", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 13.5,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "ICCH (VCC = 6.0 V, VIN = 6.0 V), maximum specification limit 1 uA; all 8 parts failed, readings 1.4 uA to 15.4 uA",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0203, 0.0731],
+          "annealing": "some recovery after 24 h and 168 h at 25 C under bias, but parts remained far beyond the specification limit",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {"quote": "All parts began failing ICCH after 13.5 krads (readings ranged from 1.4uA to 15.4uA against the maximum specification limit of 1uA). Continued degradation in these parameters was observed after 18.5 krads.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "scanned document read visually; Table IV digits (particularly the ICCL/ICCH exponents) are not reliably legible in the scan, so only narrative values are recorded",
+        "possible tension between narrative and Table IV: the narrative says ICCL failed \"after 10 krads irradiation\" with readings of 1.4-6.6 uA, but the Table IV ICCL mean at the 10 krad step appears to be a few hundred nA (within the 1000 nA limit) and only exceeds 1 uA at 13.5 krad; the narrative reading is recorded",
+        "Table IV footnote states \"No reliable VOL1 measurements were made after 20 krads and above\", but the maximum dose in this test was 18.5 krad; the note appears to be carried over from another report",
+        "Table IV omits the post-24-hour annealing measurements (available on request)",
+        "per-step dose rates from Table II are 143, 139, 132, 125, 73 and 263 rad/hour, converted to 0.0203-0.0731 rad(Si)/s; no effective rate is stated",
+        "the report gives no post-irradiation specification limits; the limits are +25 C data-sheet values"
+      ],
+      "notes": "Supply current (ICCL/ICCH) is the only sensitive parameter; functional operation at 10 MHz and all DC/AC parameters held to 18.5 krad(Si), the maximum tested. ISTP control numbers 2017B and 2026B; two control samples (SN 200, 201) and eight radiation samples (SN 202-209)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

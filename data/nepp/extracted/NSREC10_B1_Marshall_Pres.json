@@ -1,0 +1,117 @@
+{
+  "document": {
+    "reference": "NSREC10_B1_Marshall_Pres.pdf",
+    "title": "Mechanisms and Temperature Dependence of Single Event Latchup Observed in a CMOS Readout Integrated Circuit from 16-300 K",
+    "date": "2010-07-20",
+    "document_number": "NSREC10_B1_Marshall_Pres",
+    "authors": ["Cheryl J. Marshall", "Paul W. Marshall", "Raymond L. Ladbury", "Augustyn Waczynski", "Rajan Arora", "Roger D. Foltz", "John D. Cressler", "Duncan M. Kahle", "Dakai Chen", "Gregory S. Delo", "Nathaniel A. Dodds", "Jonathan A. Pellish", "Emily Kan", "Nicholas Boehm", "Robert A. Reed", "Kenneth A. LaBel"],
+    "test_facility": "Texas A&M University (TAMU) cyclotron heavy ion beam with helium cryostat",
+    "modality": "text",
+    "pages": 14
+  },
+  "parts": [
+    {
+      "part_number": "Unknown - ROIC",
+      "manufacturer": "AMI (C5 process)",
+      "function": "Readout Integrated Circuit (ROIC), 4 channels at 500 kHz",
+      "technology": "0.5 um AMI C5 bulk CMOS on lightly doped p-substrate",
+      "lot_date_code": null,
+      "sample_size": 5,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 3.3,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "20 K, Vpd supply (logic portion of readout circuitry); ROIC fully functional during test",
+          "source_quotes": [
+            {"quote": "LETth~3.3 at 20 K, but 15 < LETth < 20 at 300 K", "page": 12},
+            {"quote": "We see a significantly lower SEL threshold at 20 K compared to room temperature.", "page": 14}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 15.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "300 K (room temperature); threshold bracketed between LET 15 and LET 20. 'Saturated' cross section 2-3x higher at 300 K than at 20 K.",
+          "source_quotes": [
+            {"quote": "LETth~3.3 at 20 K, but 15 < LETth < 20 at 300 K", "page": 12},
+            {"quote": "'Saturated' cross section 2-3 X higher at 300 K", "page": 12},
+            {"quote": "'Saturated' cross section is ~2 - 3 higher at 300 K.", "page": 14}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 40.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "20 K, Ar-40 ion with effective LET 40 and projected range Rp ~4-5 um (28 MeV deposited); no hard SEL, only self-recovered high current events. Shallow-range ions do not latch the device.",
+          "source_quotes": [
+            {"quote": "No SEL observed for LETeff = 40 & Rp ~4-5 µm!", "page": 12},
+            {"quote": "Ar-40 ion deposited 28 MeV", "page": 12},
+            {"quote": "Only self-recovered high current events", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 64.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Kr ions at 60 degrees, effective LET 64 MeVcm2/mg, projected range 43 um; hard SEL cross sections comparable at 20 K and 300 K; very modest temperature dependence 200-300 K; SEL behaviour begins at 135 K in the classical regime",
+          "source_quotes": [
+            {"quote": "Kr ions @ 60⁰: LET eff = 64 MeVcm2/mg and Rproj= 43 µm", "page": 11},
+            {"quote": "Cross sections comparable for 20 K & 300 K", "page": 11},
+            {"quote": "Very modest temperature dependence 200-300 K", "page": 11},
+            {"quote": "Data in the 'classical' regime from 100 – 300 K show SEL behaviour beginning at 135 K.", "page": 14}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Conference presentation; cross-section values appear only in plots and are not tabulated, so no cross-section numbers are recorded.",
+        "The 300 K SEL threshold is bracketed (15 < LETth < 20) rather than measured; recorded as bound=between with value_at 15 and the failing side at 20 noted in condition.",
+        "Latchup holding voltages measured: 4.1-5.6 V for T <= 24 K and 1.9-2.8 V for T >= 135 K.",
+        "The presentation also reports 130 nm IBM pnpn test-structure electrical latchup data, which is a test structure rather than a part and is not recorded here."
+      ],
+      "notes": "Five ROICs tested in a helium cryostat at the TAMU beamline. Vpd (logic supply) was the only supply to latch. Self-quenching high current events observed in both temperature transition regions with the same current level (~20 mA) as hard SEL. Similar results reported for a second ROIC on epi from a different vendor."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Part identity is not disclosed in the presentation; the index label 'Unknown - ROIC' is retained as part_number."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

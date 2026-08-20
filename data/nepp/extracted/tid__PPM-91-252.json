@@ -1,0 +1,111 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-252.pdf",
+    "title": "Radiation Report on 54AC161, SMEX Common Buy Part No. 5962-8956101EA",
+    "date": "1991-04-08",
+    "document_number": "PPM-91-252",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC (irradiated under bias); electrical measurements performed off-site at 25C",
+    "modality": "scanned",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "54AC161",
+      "manufacturer": "National Semiconductor Corp",
+      "function": "Synchronous Presettable Binary Counter (5962-8956101EA)",
+      "technology": "CMOS",
+      "lot_date_code": "9036A",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All eight parts, all tests (two functional tests at 1 MHz plus the DC and AC parametric suites); irradiated under bias (Figure 1, VCC = 5.0 V +/-0.5 V, VCC/2 = 2.5 V +/-0.25 V, 1 kohm resistors)",
+          "dose_rate_rad_s": 0.0408,
+          "dose_rate_range_rad_s": [0.0408, 1.389],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 30 krads.", "page": 2},
+            {"quote": "The dose rate was between 0.1 - 5.0 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 2},
+            {"quote": "6) 30 krads irradiation @ 147 rads/hr", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Five of eight parts (S/N 6, 7, 8, 9 and 10); quiescent supply currents ICCH and ICCL (VCC = 5.5 V) exceeded the 160 uA maximum, with readings from 271 uA to 2.5 mA",
+          "dose_rate_rad_s": 0.278,
+          "dose_rate_range_rad_s": [0.0408, 1.389],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "After 50 krads exposure, five parts (SNs 6, 7, 8, 9 and 10) exceeded the specification limits on ICCH and ICCL (readings were in the range of 271 uA to 2.5 mA). However, the parts passed all other tests.", "page": 2},
+            {"quote": "7) 50 krads irradiation @ 1000 rads/hr", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 75.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 75.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Most of the eight parts; large numbers of DC and AC parametric failures, typically 40 out of a total of 60 tests",
+          "dose_rate_rad_s": 0.347,
+          "dose_rate_range_rad_s": [0.0408, 1.389],
+          "annealing": "25C under bias, 24 and 168 hours after the 100 krad step; partial recovery in the DC and AC tests",
+          "source_quotes": [
+            {"quote": "At the next radiation steps of 75 and 100 krads, most of the parts showed a large number of failures in the parametric (DC and AC) tests (typically parts were failing 40 out of a total of 60 tests).", "page": 2},
+            {"quote": "8) 75 krads irradiation @ 1250 rads/hr", "page": 4},
+            {"quote": "On annealing the parts for 24 and 168 hours, parts showed partial recovery in DC and AC tests.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 200.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional tests at 1 MHz (FUNCT 1 at VCC = 2.0 V and FUNCT 2 at VCC = 5.5 V): all parts passed functional testing through 100 krad(Si); parts began to fail functionally on continued irradiation to 200 and 300 krad(Si) cumulative",
+          "dose_rate_rad_s": 1.389,
+          "dose_rate_range_rad_s": [0.0408, 1.389],
+          "annealing": "25C under bias, 24 and 168 hours before the 200 and 300 krad steps",
+          "source_quotes": [
+            {"quote": "However, all parts passed functional tests on irradiation up to 100 krads.", "page": 2},
+            {"quote": "On continued irradiation to 200 and 300 krads, parts began to fail functionally.", "page": 2},
+            {"quote": "12) 200 krads irradiation @ 5000 rads/hr", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "dose rate varies by a factor of 34 across the campaign (147 rad/hr for the 30 krad step, 5000 rad/hr for the 200 krad step); the per-step value is recorded on each entry and the full range in dose_rate_range_rad_s",
+        "the 200 and 300 krad steps were applied AFTER a 24 h and 168 h anneal at 25 C, so those levels are not directly comparable with the pre-anneal steps",
+        "Table IV reports functional results at 200 and 300 krad(Si) as pass/fail counts (appearing as '7P/1F' and '3P/5F' in the scan) but the scan quality does not allow the two functional rows to be assigned with confidence; the narrative statement 'parts began to fail functionally' is used instead",
+        "Table IV note 2 states it presents only selected dose exposures; the 5, 15, 30 and 75 krad columns and the 24 h anneal column are absent from the printed table",
+        "the report gives no measured value for the number of failing parametric tests per part beyond 'typically 40 out of a total of 60'",
+        "the parametric failure at 50 krad(Si) and the functional survival to 100 krad(Si) are per-parameter scopes on the same parts, not independent tolerances"
+      ],
+      "notes": "Ten samples: eight radiation (S/N 3-10) and two controls (S/N 1, 2); 100 parts procured. Dose steps 5, 10, 15, 20, 30, 50, 75 and 100 krad(Si), then 24 h and 168 h anneals at 25 C under bias, then continued irradiation to 200 and 300 krad(Si) cumulative. Table IV shows ICCH rising from 0 uA initially to 11.7 uA at 20 krad, 791 uA at 50 krad and above 1 mA thereafter, against a 160 uA limit; VOL and propagation-delay parameters degrade sharply from 50 krad(Si) onward. Package 16-pin DIP. SMEX Common Buy control number 1655."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Scanned typewritten document read visually. The narrative and Tables I-III are legible; Table IV's cells are heavily shaded and only partially readable, so numeric values were taken from the narrative wherever possible.",
+      "This CMOS part fails parametrically (supply current) at 50 krad(Si) but remains functional to 100 krad(Si); a single 'tolerance' number would be misleading."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

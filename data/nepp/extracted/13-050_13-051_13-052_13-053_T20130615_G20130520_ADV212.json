@@ -1,0 +1,224 @@
+{
+  "document": {
+    "reference": "13-050_13-051_13-052_13-053_T20130615_G20130520_ADV212.pdf",
+    "title": "ADV212 Radiation Testing",
+    "date": "2013-07-22",
+    "document_number": "13-050 / 13-051 / 13-052 / 13-053",
+    "authors": ["Robert A. Gigliuto"],
+    "test_facility": "TID: 60Co facility (GSFC), 20-23 May 2013. SEE: Texas A&M University (TAMU) cyclotron, 15 MeV/amu, 15-16 June 2013",
+    "modality": "text",
+    "pages": 18
+  },
+  "parts": [
+    {
+      "part_number": "ADV212",
+      "manufacturer": "Analog Devices",
+      "function": "Wavescale video compression/decompression CODEC, single-chip JPEG2000 (ISO/IEC 15444-1) CODEC",
+      "technology": "0.18 um CMOS",
+      "lot_date_code": "1216, 1220",
+      "sample_size": 20,
+      "tid": [
+        {
+          "value_krad": 125.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "FUNCTIONALITY. No operational failures up to 125 krad(Si), the maximum dose applied. Devices exposed in a Pb-Al box at room temperature in a functionally biased but NON-OPERATING state. Performance measured at 0, 20, 50, 75, 100 and 125 krad(Si) using the Restore evaluation boards. Ten devices per lot (SN 1-10 for LDC 1216, SN 101-110 for LDC 1220).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "TID Summary\n•   All parts were functional between 50 – 75 Krad(Si).\n•   Observed increase in leakage current after 50 Krad(Si).\n•   No operational failures were observed up to 125 Krad(Si).", "page": 10},
+            {"quote": "Devices under test (DUTs) were exposed in a Pb-Al box to Co60 at room temperature in a functionally biased – but non-operating – state.", "page": 5},
+            {"quote": "Performance measured at 0, 20, 50, 75, 100 and 125 krad(Si).", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "1.5 V rail input current. Onset of increased leakage current after 50 krad(Si). No specification limit is quoted anywhere in the document and no pass/fail criterion is applied to the current, so this is a drift onset, not a failure level. The 1.5 V input current plots (page 8) show device currents departing from a ~0 mA baseline and diverging to 2500-3000 mA (LDC 1216) and up to ~2000 mA (LDC 1220) by 125 krad(Si); several traces also go negative, which is not physical.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Observed increase in leakage current after 50 Krad(Si).", "page": 10},
+            {"quote": "1.5V input current ... Lot 1216 ... 3000.000 ... 0.000 ... -1000.000 ... krad(Si)", "page": 8}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 1.3,
+          "let_threshold_upper_mev_cm2_mg": 2.7,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Latchup threshold bracketed by the SEE summary table: no latchup with N ions at LET 1.3 MeV*cm2/mg, latchup observed with Ne ions at LET 2.7 MeV*cm2/mg. Latchup/high-current events were current limited at 1.5 A against a nominal 380 mA. Recovery required a power-on-reset (POR).",
+          "source_quotes": [
+            {"quote": "SEE Test Summary\n Ion Species  LET [MeV cm2/mg]  Frame Upset  SEFI1  Latchup  Comments\n   N            1.3              Yes        Yes     No     SEFI recoverable by manual software restart\n   Ne           2.7              Yes        Yes     Yes    Latchup/high current condition recoverable, but only by power-on-reset (POR)", "page": 14},
+            {"quote": "Latchup/high current events were current limited at 1.5A (nominal current = 380 mA). It is likely that the high current event would be destructive in nature if not for current limiting.", "page": 14}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.0e-4,
+          "xs_at_let_mev_cm2_mg": 8.3,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEL cross-section at LET 8.3 MeV*cm2/mg (Ar ions), read off the SEL Cross Section vs LET plot on the SEE Test Conclusions slide.",
+          "source_quotes": [
+            {"quote": "ADV212 is extremely sensitive to heavy ion single event effects [chart: SEL Cross Section (cm2) vs LET (MeVcm2/mg), series Data, Fit, 90% CI lower bound, 90% CI upper bound]", "page": 15}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-3,
+          "xs_at_let_mev_cm2_mg": 42.2,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEL cross-section at LET 42.2 MeV*cm2/mg (Ag ions), read off the SEL Cross Section vs LET plot.",
+          "source_quotes": [
+            {"quote": "ADV212 is extremely sensitive to heavy ion single event effects [chart: SEL Cross Section (cm2) vs LET (MeVcm2/mg)]", "page": 15},
+            {"quote": "Ag  42.2  n/o2  n/o2  Yes  Recoverable by POR", "page": 14}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.0e-3,
+          "xs_at_let_mev_cm2_mg": 85.4,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEL cross-section at LET 85.4 MeV*cm2/mg (Au ions), the highest LET tested, read off the SEL Cross Section vs LET plot. The fitted curve is flat between LET ~42 and 85 at approximately 8.5e-3 cm2.",
+          "source_quotes": [
+            {"quote": "ADV212 is extremely sensitive to heavy ion single event effects [chart: SEL Cross Section (cm2) vs LET (MeVcm2/mg), series Data, Fit, 90% CI lower bound, 90% CI upper bound]", "page": 15},
+            {"quote": "Au  85.4  n/o2  n/o2  Yes  Recoverable by POR", "page": 14}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEFIs observed at the lowest LET tested, 1.3 MeV*cm2/mg (N ions), so the SEFI LET threshold is at or below 1.3. Recoverable by manual software restart. At LET 2.7 (Ne) SEFIs were also observed; at LET 8.3, 42.2 and 85.4 SEFIs were 'not observed - overshadowed by latchup', so the SEFI cross-section could not be measured at higher LET.",
+          "source_quotes": [
+            {"quote": "N  1.3  Yes  Yes  No  SEFI recoverable by manual software restart", "page": 14},
+            {"quote": "Observation of SEFIs and Frame Upsets were limited due to overshadowing by latchup.", "page": 14},
+            {"quote": "2 n/o – not observed; overshadowed by latchup", "page": 14}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Frame Upset (video frame corruption), observed at the lowest LET tested, 1.3 MeV*cm2/mg (N ions), and at 2.7 (Ne). Not observed at 8.3, 42.2 or 85.4 because latchup overshadowed it. The frame-upset cross-section and rate were never determined: 'Frame Upset: unknown'.",
+          "source_quotes": [
+            {"quote": "N  1.3  Yes  Yes  No", "page": 14},
+            {"quote": "Frame Upset: unknown", "page": 15}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "TID SUMMARY IS SELF-CONTRADICTORY. Bullet 1 says 'All parts were functional between 50 - 75 Krad(Si)' while bullet 3 says 'No operational failures were observed up to 125 Krad(Si)'. If nothing failed to 125 krad, the 50-75 krad statement is either a leftover from an earlier draft or refers to something other than functionality. The 125 krad no-failure statement is recorded as primary and the 50-75 krad statement is flagged; confidence is low for this reason.",
+        "All SEL cross-sections above are FIGURE-DERIVED, read to 2 significant figures off the log-axis plot on page 15 (axis 1e-5 to 1e-1 cm2). No cross-section table appears in the document.",
+        "The plotted 'Fit' curve lies well ABOVE the data point at LET 42.2 (fit ~8.5e-3 vs data ~2e-3 cm2) while passing through the LET 85.4 point. The fit therefore does not track the data at intermediate LET and its plateau value should not be taken as an observed saturated cross-section. saturated_xs_cm2 is left null on every record for that reason (schema v2.6).",
+        "The document is a PRESENTATION (18 slides), not a formal test report. It states no dose rate, no fluences, no per-run event counts, no ion energies, no bias voltages during SEE testing, and no specification limits for any parameter. Most numbers that a test report would provide are simply absent.",
+        "TID plots (pages 6-9) show 1.5 V input, 3.3 V input, 1.5 V input current and 3.3 V line current per serial number, but no axis crossings or limits are marked and several current traces go NEGATIVE (down to -1000 mA on the 1.5 V rail), which is unphysical and unexplained.",
+        "No dose rate is stated for the 60Co exposure, so ELDRS relevance cannot be assessed and dose_rate fields are null.",
+        "SEFI and Frame Upset cross-sections could not be measured above LET 2.7 because latchup terminated the runs first. The quoted SEFI rate of 8/device-day is explicitly a BOUND derived by assuming the SEL cross-section bounds the SEFI cross-section at high LET, not a measurement: 'based upon the argument that SELs swamp the SEFIs at high LET and bound the cross section there'.",
+        "sample_size = 20 counts the ten devices per lot shown in the TID plots (SN 1-10 for LDC 1216 and SN 101-110 for LDC 1220). The number of devices used in the SEE campaign is never stated; REAG IDs 13-051 and 13-053 designate the SEE tests for the two lots.",
+        "The high-current events may be destructive without external protection: 'It is likely that the high current event would be destructive in nature if not for current limiting.' The Restore design already includes automatic current limiting and recovery per chip.",
+        "No proton testing was performed. Since SEE occurred below LET 10, the report recommends proton testing before use in a proton environment.",
+        "Two REAG IDs are assigned per lot (TID and SEE), and all four appear in the file name: 13-050 (LDC 1216 TID), 13-051 (LDC 1216 SEE), 13-052 (LDC 1220 TID), 13-053 (LDC 1220 SEE). document_number lists all four."
+      ],
+      "notes": "Predicted heavy-ion-only rates at geosynchronous orbit: SEL 0.036 and 0.02 SELs per device-day (two values given, presumably one per lot, though the slide does not say which is which); SEFI 8 per device-day (a bound, see flags); Frame Upset unknown. Ion set at TAMU 15 MeV/amu: N 1.3, Ne 2.7, Ar 8.3, Ag 42.2, Au 85.4 MeV*cm2/mg. The Restore mission would carry 24 ADV212 devices in the VDSU, 16 of them powered at any time. The report's bottom line is that the ADV212 is extremely SEL-sensitive (threshold between LET 1.3 and 2.7) and its use is application dependent, requiring a reliability/latent-damage analysis per NASA best practice NA-GSFC-2005-05."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

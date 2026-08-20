@@ -1,0 +1,71 @@
+{
+  "document": {
+    "reference": "TID/VdG08JUN_2N5157.pdf",
+    "title": "TID Test Report: Total Ionizing Dose Testing of the 2N5157 NPN High-Power Silicon Transistor",
+    "date": "2008-07-21",
+    "document_number": "VdG08JUN_2N5157",
+    "authors": [
+      "Ray Ladbury"
+    ],
+    "test_facility": "Co-60 gamma (1.17 and 1.33 MeV), low dose rate; parts in a Pb/Al box to minimize dose enhancement",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "2N5157",
+      "manufacturer": "Microsemi",
+      "function": "NPN high-power silicon switching transistor (Express Logistics Carrier LVPS application, VCE up to 120 V, VBE switched 0-5 V)",
+      "technology": "Bipolar junction NPN transistor",
+      "lot_date_code": "0742",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Room temperature, DC. Five devices biased at VCE = +125 V, VBE = 0 V and four unbiased (the report does not map DUT numbers to bias state). Dose steps 0, 2, 6, 8, 12, 15, 20, 25, 30, 35, 40, 45, 50 krad(Si). Full parametric suite (ICEO, ICEX, VBE(sat), VCE(sat), hFE at 4 collector currents, VCEO(sus), TON/TOFF) measured at every step.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Room temperature, 168 h after the final dose step",
+          "source_quotes": [
+            {
+              "quote": "All parts passed preradiation functional and parametric tests as well as all tests up to and including 50 krad(Si). As this represents more than 4 times the mission requirement (including margin), these transistors are suitable for their application in ELC. Timing parameters TON and TOFF, breakdown voltages and gains in particular were robust at all dose levels. Device currents for some devices increased by up to a factor of 3 for some devices, but still remained decades below specification values.",
+              "page": 5
+            },
+            {
+              "quote": "Flux:   ~10 mrad(Si)/s.   Dose Levels: 2 krad(Si), 6 krad(Si), 8 krad(Si), 12 krad(Si), 15 krad(Si) 20 and 25 krad(Si); optional 30-50 krad(Si) in 5 krad(Si) steps   Gamma Energies: 1.17 and 1.33 MeV",
+              "page": 2
+            },
+            {
+              "quote": "Power Supply Voltage: VCE= +125 V, VBE=0 V.",
+              "page": 2
+            },
+            {
+              "quote": "The 2N5157 has been irradiated with Co-60 gamma rays up to a level of 50 krad(Si) to determine its suitability for the Express Logistics Carrier. As this dose is a factor of 4 greater than that expected during the mission and as only very minor degradation was seen for the part, the 2N5157 is well suited to its applications for ELC.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Dose rate stated two ways, consistent: '~10 mrad(Si)/s' in the Test Facility section and '<0.05 rads(Si)/sec' in the Introduction. Recorded 0.01 rad(Si)/s.",
+        "Sample-accounting inconsistency: Section II says 5 biased + 4 unbiased + 1 reserve control (10 parts), but the Appendix 1 tables list 2 controls (DUT1--C, DUT2--C) and 8 DUTs (DUT3-DUT10).",
+        "The test plan targeted 25 krad(Si) with an optional extension; the test was actually carried to 50 krad(Si). No failure level was reached.",
+        "The report does not identify which DUTs were biased and which unbiased, so no separate bias-condition TID entries could be emitted."
+      ],
+      "notes": "No functional or parametric failures to 50 krad(Si); every measured parameter stayed inside the MIL-PRF-19500/371 limits with large margin. Largest observed drift is gain: hFE at IC=0.5 A, VCE=5 V fell from 41.2 to 34.7 for the worst part (DUT5, -16%) against a 25 minimum limit; controls (DUT1--C, DUT2--C) were flat. Collector-emitter breakdown voltage was 410 V (400 V minimum) at every dose step for every part. Pass level for the mission was 12 krad(Si)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

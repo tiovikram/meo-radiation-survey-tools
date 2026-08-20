@@ -1,0 +1,113 @@
+{
+  "document": {
+    "reference": "T061803_SN64BCT244.pdf",
+    "title": "Single Event Transient and Destructive Testing of the Texas Instrument SN64BCT244 Buffers/Drivers With 3-State Outputs, Synopsis V1.0",
+    "date": "2003-06-18",
+    "document_number": "T061803_SN64BCT244",
+    "authors": [
+      "Jim Howard",
+      "Chris Palor"
+    ],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "SN64BCT244",
+      "manufacturer": "Texas Instruments",
+      "function": "Buffer/Driver with 3-State Outputs",
+      "technology": "BiCMOS",
+      "lot_date_code": "0144",
+      "sample_size": 4,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 76.2,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 76.2,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "VCC = 5 V, room temperature; Ar (LET 8.57) at 0, 30 and 45 degrees, Cu (20.7) and Xe (53.1) at 0 and 45 degrees, giving effective LETs 8.7, 10, 12.3, 20.7, 29.3, 53.9 and 76.2 MeV-cm2/mg. Latchup monitored by setting the power supply current limit to 80 mA; the limit was never exceeded. Each part was in the beam until a latch event occurred or 1e7 ions/cm2.",
+          "source_quotes": [
+            {
+              "quote": "The two SN64BCT244 Buffers/Drivers were tested to measure the latchup cross section under the above conditions. Each part was place in the beam until a latch event occurred or 107 ions/cm2 –the beam fluence was then recorded. During our experiment, no latchup event occurred, yielding a threshold LET for latchup > 76.2 MeV-cm2/mg.",
+              "page": 4
+            },
+            {
+              "quote": "During the experiment, the SN64BCT244 was tested with the voltage supply to the device set at 5 volts. Latch up for the device under test was monitored by setting the power supply current limit to 80 mA. If at any point the device starts to draw more than 80 mA then the power supply will shut down automatically. The set power supply current limit was never exceeded during testing.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 9.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 4.2e-4,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": 9.0,
+            "w": 30.0,
+            "s": 1.0
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "VCC = 5 V, room temperature, inputs at 5 V; effective LETs 8.7 to 76.2 MeV-cm2/mg from Ar, Cu and Xe at 0/30/45 degrees. Transients monitored via 74LS85 comparators on the buffer outputs. Average cross-section at a given LET = number of transient events / total fluence of all runs at that LET.",
+          "source_quotes": [
+            {
+              "quote": "An average cross section was determined for a given LET as the number of transient events observed divided by the total fluence of all the runs at that LET. The cross section results are presented in Figure 3. A Weibull fit to the data gives an LET threshold for transient of approximately 9 MeV-cm2/mg and a saturation cross section is approximately 4.2 x10-4 cm2.",
+              "page": 4
+            },
+            {
+              "quote": "Figure 3. Transient cross section as a function of the effective LET for the SN64BCT244 Buffers/. The curve shows an approximate threshold of 9 MeV-cm2/mg and a saturation cross section of about 4 x 10-4 cm2.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SEL limiting cross-section 1.0E-07 cm2/device is DERIVED as 1/fluence from the stated per-part run fluence of 1e7 ions/cm2 at the highest effective LET (76.2 MeV-cm2/mg); the document itself quotes no latchup cross-section.",
+        "SET saturated_xs_cm2 = 4.2E-04 cm2 and let_threshold = 9 MeV-cm2/mg are Weibull FIT parameters printed in the Figure 3 legend (sigma_sat = 4.2 x 10-4 cm2, L0 = 9 MeV-cm2/mg, W = 30 MeV-cm/mg2, S = 1.0), not directly measured plateau values. The figure caption rounds the saturation to 'about 4 x 10-4 cm2'.",
+        "Figure 3 legend prints the Weibull width unit as 'MeV-cm/mg2', evidently a typo for MeV-cm2/mg.",
+        "Transient durations were inferred from comparator output amplitude, not measured directly: Fig. 4 example inferred to be <50 ns (comparator output did not fall below 0.8 V); Fig. 5 example inferred to be about 315 ns. These are single-waveform examples, not a characterised distribution, so they are not recorded in set_duration_us.",
+        "Figure 4 caption refers to the 'SN54BCT244W' while the rest of the report tests the SN64BCT244."
+      ],
+      "notes": "Sample size 4 devices per Section II, but the Results section repeatedly refers to 'the two SN64BCT244' actually in the beam (two DUTs per test board); Figure 3 plots DUT #1 through #4. Transients were encountered with all beams. The part is assigned GSFC Category 3 (recommended for some NASA/GSFC spaceflight applications, but requires extensive mitigation techniques or hard failure recovery mode)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

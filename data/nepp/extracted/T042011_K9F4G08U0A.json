@@ -1,0 +1,144 @@
+{
+  "document": {
+    "reference": "T042011_K9F4G08U0A.pdf",
+    "title": "Samsung 4G NAND Flash Memory MAVEN SEE Test Report",
+    "date": "2011-04-20",
+    "document_number": "T042011_K9F4G08U0A",
+    "authors": ["Timothy Oldham", "Jonathan Pellish", "Alvin Boutte"],
+    "test_facility": "Texas A&M University Cyclotron",
+    "modality": "text",
+    "pages": 14
+  },
+  "parts": [
+    {
+      "part_number": "K9F4G08U0A-PCB0",
+      "manufacturer": "Samsung",
+      "function": "4 Gbit NAND Flash memory, 512M x 8 organisation, large blocks (128K x 8, 64 pages/block, page 2112 x 8 including 64 redundant columns), single die SLC; 48-pin TSOP",
+      "technology": "73 nm minimum feature size CMOS NAND Flash, single level cell",
+      "lot_date_code": "0804",
+      "sample_size": 4,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 8.4,
+          "saturated_xs_cm2": 7.5e-11,
+          "xs_basis": "bit",
+          "xs_bound": "limiting",
+          "weibull": {"l0": 2.8, "w": 37.0, "s": 5.0},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Bounding Weibull curve used by the authors for a CREME96 geosynchronous-orbit rate calculation: threshold LET 2.8, width 37, exponent 5, saturation cross section 7.5e-11 (units printed as 'square microns'). The curve BOUNDS all four measured cross-section data sets (static unbiased, static biased, dynamic read, dynamic R/E/W) with margin; it is not a fit to any one of them. 3.3 V nominal supply, room temperature, 0-40 MHz operation. Ne (LET 2.7/2.8-3.9 eff), Ar (8.4/11.8 eff), Kr (30.1/29.3-41 eff).",
+          "source_quotes": [
+            {"quote": "we did one CRÈME96 run for geosynchronous orbit, which is essentially the same as interplanetary space, using the following Weibull parameters: threshold LET=2.8, Width =37, exponent = 5, and saturation cross section = 7.5e-11 square microns. This curve bounds all four of the measured cross sections, with some margin in all cases.", "page": 11},
+            {"quote": "The result was a bit error rate of 6.35e-12 errors/bit-day, which is approximately five orders of magnitude better than a typical volatile memory. For a 4G memory, this is equivalent to 0.025 errors/chip-day", "page": 11},
+            {"quote": "TAMU Ions / Energy per AMU / Energy (MeV) / Approx. LET incident on die surface (MeV•cm2/mg) / Angles / Effective LET: Ne 15 300 2.7 0,45 2.8,3.9 | Ar 15 600 8.4 0,45 8.4,11.8 | Kr 15 1260 30.1 0,45 29.3,41", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "SEFIs observed in static-with-bias, dynamic read and dynamic read/erase/write modes; four SEFIs in 47 beam runs during the MAVEN campaign. The report states the SEFI cross section is typically 3-4 orders of magnitude below the bit-error cross section on shots where SEFIs occur, and that because most shots have no SEFIs the average cross section is much lower than the figures indicate. In static mode the reported cross section is simply one event divided by the total fluence, so it depends on run fluence rather than on the true sensitivity.",
+          "source_quotes": [
+            {"quote": "SEFIs are more difficult to correct, but, as Figs. 4-7 show, the cross section is typically 3-4 orders of magnitude less than the bit error cross section, even on shots where SEFIs occur. However, most shots have no SEFIs. For example, in the MAVEN testing, there were four SEFIs on 47 beam runs. For this reason, the average cross-section is really much lower than the Figures indicate.", "page": 11},
+            {"quote": "There were also two SEFI events, which are indicated in the Figure. In static mode, it is not possible to tell exactly when a SEFI occurs, so the reported cross section is just one event divided by the total fluence.", "page": 7},
+            {"quote": "Based only on the cross-sections in Figs. 4-7, the system SEFI rate, assuming 1000 chips, is estimated to be .0025-.025 events/day, or one event every 40-400 days.", "page": 11}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 29.3,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": 29.3,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "One functional (destructive) failure in the MAVEN campaign, in dynamic Read/Erase/Write mode, at LET approximately 30 MeV*cm2/mg (Kr). The part was fresh on its first beam run; total fluence for the two runs was 1.4e4 Kr ions/cm2. Write current increased abruptly above 50 mA. The authors argue most such failures are actually cumulative-damage driven (Write current creeping from ~17 mA to above 25 mA over many beam runs) rather than single-ion events. No cross section is stated for this event.",
+          "source_quotes": [
+            {"quote": "There was one functional failure in this test mode, which is indicated in Fig. 7 by the red triangle at LET approximately 30 MeV/mg/cm2. The other red triangles indicate failures in previous testing. Although we plot these failures as shown in Fig. 7, which suggests they are due to single ion interactions, there is a clear pattern in most of the data indicating that the failures are actually due to cumulative damage over many beam runs.", "page": 8},
+            {"quote": "The total fluence for both runs was 1.4x104 Kr ions/cm2. ... Therefore, the measured fluence to failure corresponds to about 250,000 chip years in space. In previous tests, there were no functional failures at all at the LET of Kr, and no other DUTS failed at this LET in this test, so the actual failure rate may be much lower.", "page": 9},
+            {"quote": "This is a normal trend—gradually increasing Write current over many beam runs, with functional failure finally occurring soon after the Write current goes above 25 mA. For the DUT used in Fig. 8, the cumulative fluence was more than 1.5x108 ions/cm2, at all LETs.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-04,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Functional (destructive) failure cross section at the LET of Xe, from previous testing of this part number (Xe was NOT used in the MAVEN test). The report gives the range 1e-4 to 1e-5 cm2; 1e-4 is recorded as the upper end of the stated range and 1e-5 is noted in flags. Xe LET is not stated numerically in this report.",
+          "source_quotes": [
+            {"quote": "Most of the functional failures that were observed were in the previous testing of this part, with Xe ions, which were not used in the MAVEN test, at all. The cross section for functional failures is 10-4-10-5 cm2 at the LET of Xe.", "page": 11},
+            {"quote": "At this LET, the flux in interplanetary space is about one ion/cm2 every 125 years, according to the CREME96 input spectrum [3]. Therefore, one would expect a functional failure rate between one every 1.25 million and 12.5 million chip-years in space, which should be manageable.", "page": 11}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 41.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Power supply current monitored by a LabVIEW interface with automatic shutdown on over-current in all modes except the unbiased static tests. No latchup is reported at any LET up to the maximum effective LET tested in this campaign (Kr at 45 degrees, 41 MeV*cm2/mg). 3.3 V supply, room temperature.",
+          "source_quotes": [
+            {"quote": "The devices were monitored for SEUs, errors from individual cells, for SEFIs, errors arising in the control logic, and for destructive events, including latchup, induced by exposing them to a heavy ion beam at the Texas A&M University Cyclotron.", "page": 1},
+            {"quote": "The National Instruments Labview interface monitors the power supply for over-current conditions and shuts down power to the DUT if such conditions are detected.", "page": 4},
+            {"quote": "Kr 15 1260 30.1 0, 45 29.3, 41", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Figures 4-7 y-axis decade labels are duplicated in the rendered PDF (1x10^0, 1x10^0, 1x10^-1, 1x10^-1, ...), so individual data-point cross sections cannot be read off the log axis reliably. Per-point cross sections were therefore NOT extracted from those figures; only values stated in the text are recorded.",
+        "the Weibull saturation cross section 7.5e-11 is printed with units 'square microns', which is dimensionally inconsistent with a per-bit cross section in cm2; recorded as printed with xs_basis 'bit' and xs_bound 'limiting' because the curve is explicitly a bound, not a fit",
+        "the Weibull threshold LET of 2.8 is the bounding-curve parameter; the measured data show no upsets at the lowest effective LET (2.8) and upsets at 8.4, so the true SEU threshold lies between 2.8 and 8.4",
+        "the functional-failure cross section 1e-4 to 1e-5 cm2 at Xe LET is from PREVIOUS testing of the same part number (references 1 and 2), not from this campaign; only the upper end of the stated range is placed in xs_at_let_cm2",
+        "the report's own analysis attributes most functional failures to cumulative damage across many beam runs rather than single-ion destructive events, so treating them as single-event cross sections overstates the per-ion risk",
+        "no SEL was explicitly reported either way; the lower bound is inferred from the absence of any latchup report combined with continuous over-current monitoring"
+      ],
+      "notes": "Test modes: static/unbiased, static biased, dynamic read, dynamic read/erase/write; patterns all 0s, all 1s, checkerboard AA and inverse checkerboard. Nominal 3.3 V was deliberately used rather than -10% because flash retains data at zero volts and reduced voltage would underestimate control-logic error rates. Notable error mode: transient control-logic errors producing multiple bits in error within one block and page, usually separated by 16 or 18 columns, with the same bit position in error across the group. These defeat SEC-DED Hamming correction (one bit per 512 bits) but are transient erroneous reads, not corrupted cells - a re-read always returns correct data. Three pairs of static errors close enough to defeat SEC-DED were seen in 47 beam runs and are attributed to two separate ions striking nearly the same location."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Cross-section data in Figs. 4-7 could not be read off the plots because the y-axis decade labels are duplicated in the rendered PDF; extracting values would have required guessing which decade each gridline represents. All recorded numbers come from the report text.",
+      "Index part name is 'K9F4G08U0A 73nm CMOS'; the full part number in the document is K9F4G08U0A-PCB0."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

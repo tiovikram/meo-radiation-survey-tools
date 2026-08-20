@@ -1,0 +1,107 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-039.pdf",
+    "title": "Radiation Report on AD7885AQ (Analog Devices) (LDC 9827)",
+    "date": "1999-11-30",
+    "document_number": "PPM-99-039",
+    "authors": [
+      "K. Sahu",
+      "S. Kniffin"
+    ],
+    "test_facility": "Co60 gamma ray source (GSFC / Unisys Federal Systems). Parts irradiated and annealed under bias, see Figure 1 bias circuit. Test equipment A540. Test engineer S. Archer-Davies. Project HST/COS.",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "AD7885AQ",
+      "manufacturer": "Analog Devices",
+      "function": "16-Bit High Speed Sampling ADC",
+      "technology": "LCCMOS, 28 Pin DIP",
+      "lot_date_code": "9827",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "ALL PARAMETERS, all six irradiated parts (SN 4, 5, 7, 8, 9, 10), biased per Figure 1. Parameters characterised against the manufacturer's pre-irradiation data sheet limits in Table III: Missing Codes (max 1 code), INL (0-4.91 lsb), DNL (0-4.91 lsb), +Gain_error and -Gain_error (-0.20 to +0.20 %), Iil and Iih (-10 to +10 uA), Voh (min 4.00 V at ISOURCE = 40 uA), Vol (max 400 mV at ISINK = 1.6 mA), Iozl and Iozh (-10 to +10 uA), IDD (max 35 mA), ISS (min -30 mA), Pwr_Consumption (max 320 mW), Conversion Time (max 5.30 us). Test conditions VDD = +5V, VSS = -5V, VREF+S = 3V, AGND = DGND = GND = 0V, fSAMPLE = 166 kHz. Dose levels 2.5, 5.0, 10.0, 20.0, 30.0 and 50.0 krad(Si) cumulative. The test was stopped at 50 krad(Si) with no failure of any kind; the report states 'Radiation sensitive parameters: None.'",
+          "dose_rate_rad_s": 0.06,
+          "dose_rate_range_rad_s": [
+            0.03,
+            0.129
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All parts passed all tests up to 50kRads. After annealing the parts at 25°C for 168 hours, the parts showed no significant change in any parameter.",
+              "page": 1
+            },
+            {
+              "quote": "A radiation evaluation was performed on AD7885AQ 16-Bit High Speed Sampling ADC (Analog Devices) to determine the total dose tolerance of these parts. The total dose testing was performed using a Co60 gamma ray source. During the radiation testing, six parts were irradiated under bias (see Figure 1 for bias configuration) and two parts were used as control samples. The total dose radiation levels were 2.5, 5.0, 10.0, 20.0, 30.0, and 50.0kRads.1 The average dose rate was 0.21kRads/hour (0.06Rads/s).",
+              "page": 1
+            },
+            {
+              "quote": "Average Dose Rate = 50,000 RADS/237 HOURS=211.0 RADS/HOUR=0.06RADS/SEC",
+              "page": 5
+            },
+            {
+              "quote": "        Radiation sensitive parameters: None.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "POST-ANNEAL state of the SAME 50 krad(Si) exposure: after 168 hours of annealing at 25 C under bias, the parts showed no significant change in any parameter and all remained within the Table III limits. This is not an additional dose - it is the annealed condition of the 50 krad(Si) result above, and must not be counted as an independent tolerance.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": "25C under bias, 168 h",
+          "source_quotes": [
+            {
+              "quote": "After annealing the parts for 168 hours at 25°C, the parts showed no significant change in any parameter.",
+              "page": 1
+            },
+            {
+              "quote": "8) 168 HOUR ANNEALING @25°C............................................................................................... 11/19/99\nPOST-168 HOUR ANNEAL ELECTRICAL MEASUREMENT.................................................... 11/26/99",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "CLEAN ALL-PASS RESULT. No parameter left its specification window at any dose level, and the report's own Table IV conclusion is 'Radiation sensitive parameters: None.' The 50 krad(Si) figure is therefore a STOP-OF-TEST level, not a measured tolerance - the part's actual failure level is above 50 krad(Si) and unknown.",
+        "The project requirement for HST/COS is 10 krad(Si) with a Radiation Design Margin of 5 (Table I: 'HST/COS TID Requirement: 10kRads (RDM = 5)'). That is a programme requirement, not a measured or vendor-quoted device level, so no tid[] entry is emitted for it.",
+        "The manufacturer guaranteed no radiation tolerance/hardness for this part, so there is no quoted_heritage level to record.",
+        "The Table III limits are the manufacturer's PRE-irradiation data sheet limits; the manufacturer provided no post-irradiation limits at the time of test. Pass/fail is therefore against unhardened commercial limits.",
+        "DOSE RATE: the six steps ran at 0.156, 0.116, 0.109, 0.152, 0.217 and 0.465 krad(Si)/hour respectively - a 4.3x spread, with the final 50 krad step more than 3x faster than the slowest. Converted to rad(Si)/s these are 0.0433, 0.0322, 0.0303, 0.0422, 0.0603 and 0.129, recorded as the range [0.030, 0.129]. The stated overall average of 0.21 krad/hour = 0.06 rad(Si)/s is recorded in dose_rate_rad_s per schema v2.7 (both a per-step range and a stated effective rate).",
+        "SIGN TYPO in Table IV: Conversion Time at the 30 krad exposure is printed as '-4.93' us. A negative conversion time is impossible and the neighbouring values are 4.94 (20 krad) and 4.92 (50 krad), so this is a stray minus sign. Not corrected; no extracted value depends on it.",
+        "IN-SPEC DRIFTS worth noting even though nothing failed: Conversion Time fell monotonically from 5.06 us initial to 4.92 us at 50 krad and 4.89 us post-anneal (spec max 5.30 us, so drift is AWAY from the limit); Pwr_Consumption fell monotonically 228 -> 222 mW at 50 krad and 221 mW post-anneal (spec max 320 mW); IDD fell 21 -> 20 mA. INL improved slightly from 4.21 to 3.87 lsb (spec max 4.91). None of these approach a limit.",
+        "INL initial mean is 4.21 lsb against a 4.91 lsb limit with a standard deviation of 0.47 lsb, i.e. the part sits close to its INL limit before irradiation. The report does not flag this, and no individual part exceeded the limit at any dose.",
+        "Table IV means and standard deviations were calculated over the six irradiated parts only; the two control samples 'remained constant throughout testing and are not include[d]'.",
+        "Missing Codes is reported as 0 at every level with no standard deviation column populated."
+      ],
+      "notes": "Routine GSFC/Unisys PPM total-dose evaluation for the HST/COS project. Eight parts characterised: SN 4, 5, 7, 8, 9 and 10 irradiated under bias, SN 1 and 2 as controls. All parts passed initial electrical measurements. Radiation schedule ran 11/08/99 to 11/19/99 with the anneal completing 11/26/99; total 50 krad(Si) delivered over 237 hours. Bias circuit (Figure 1): VIN = +5.0V +/-0.5V, VSS = -5.0V +/-0.5V, VREF+ = +3.0V +/-0.3V, VREF- = -3.0V +/-0.3V, R = 2 kOhm 10% 1/2 W. Charge number C00173."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers are 1-based PDF page indices: p1 cover memo + executive summary, p2 GSFC advisory boilerplate, p3 Figure 1 bias circuit, p4 Table I part information, p5 Table II radiation schedule, p6 Table III electrical characteristics/spec limits, p7 Table IV summary of measurements.",
+      "Index claims 1 part; document reports 1 part. Agreement. The index generic part number is 'AD7885'; the tested part is AD7885AQ, recorded under the full part number.",
+      "Only TWO tid[] entries are emitted for fifteen characterised parameters, because every parameter passed at the same level under the same single bias condition. Emitting fifteen identical at_least 50 krad records would create fifteen apparently independent findings from one exposure. The full parameter list and its spec limits are carried in the entry's condition text. The second entry is the post-anneal state of the SAME exposure, not an additional dose - the reducer must not count it separately."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

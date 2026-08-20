@@ -1,0 +1,306 @@
+{
+  "document": {
+    "reference": "Buchner_tns08_LM124.pdf",
+    "title": "The Effects of Low Dose-Rate Ionizing Radiation on the Shapes of Transients in the LM124 Operational Amplifier",
+    "date": "2008-07-11",
+    "document_number": null,
+    "authors": ["Stephen Buchner", "Dale McMorrow", "Nicholas Roche", "Laurent Dusseau", "Ron L. Pease"],
+    "test_facility": "NASA-GSFC Co-60 gamma cell (TID) and Naval Research Laboratory pulsed-laser SEE facility",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "LM124",
+      "manufacturer": null,
+      "function": "Quad operational amplifier (four op-amps on one chip)",
+      "technology": "Linear bipolar",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Open loop gain at 1 kHz, three op-amps in the package (VF, INV gain 10, NINV gain 11); irradiated de-lidded at room temperature with Vdd = +5 V, Vss = -5 V, inputs grounded, outputs floating. Least-squares fit Gain[dB] = 10*exp(-TID/14) + 48, i.e. ~58 dB pristine falling to ~48 dB, against a datasheet minimum of 28 dB.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": "None expected: 'Given the low dose rate, no annealing is expected during the time the part was undergoing testing.'",
+          "source_quotes": [
+            {"quote": "One part was de-lidded and exposed to ionizing radiation in the NASA-GSFC 60Co gamma cell at a dose rate of 10 mrad(Si)/s. During irradiation, the part was held at room temperature and voltages of +5V and -5V were applied to Vdd and Vss, respectively.", "page": 2},
+            {"quote": "Fig. 13. Open loop gain at 1 KHz as a function of TID for the three op-amps tested in the LM124. The minimum specified in the data sheet is 28 dB. The experimental fit is a least squares fit using an exponential decay function [Gain = 10 •exp(-TID/14)+48].", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Slew rate in the VF configuration; decreases with TID and tracks the decrease in the slope of the trailing edges of the SETs. Same exposure as the open-loop-gain entry.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Fig. 12 shows a comparison of the slew rate measured for the device in the VF configuration with the slopes of the trailing edges of a number of SETs originating from different transistors also in the VF configuration. The decrease in the slew rate with TID tracks the decreases in slope of the trailing edges of the SETs.", "page": 5},
+            {"quote": "The open loop gain, measured at 1 KHz, also decreases with TID and has the same dependence on TID as the slew rate.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 150.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "Prior study [ref 2] compared SETs in a pristine LM124 with one exposed to 150 krad(Si) at about 1 rad(Si)/s - not this document's measurement",
+          "dose_rate_rad_s": 1.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The study compared SETs generated at three different locations in a pristine LM124 circuit with those in a circuit exposed to a total ionizing dose (TID) of 150 krad(Si) at a dose rate of about 1 rad(Si)/s.", "page": 1}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "laser_pulse_energy_pj": 4.5,
+          "set_amplitude_volts": -5.0,
+          "set_duration_us": 25.0,
+          "condition": "Pulsed laser on base of Q9 (one of the most sensitive transistors), voltage-follower configuration, pristine device, +/-5 V rails, DC output level 0.13 V. Stated equivalent LET 13.5 MeV.cm2/mg. Amplitude at the -5 V rail (saturation); narrow negative peak < 1 us; straight-line trailing-edge recovery over about 25 us.",
+          "source_quotes": [
+            {"quote": "For transistor Q9 (one of the most sensitive transistors), the energy was 4.5 pJ (equivalent LET = 13.5 MeV.cm2/mg).", "page": 2},
+            {"quote": "Fig. 3 shows that, in the VF configuration, the initial SET has a negative amplitude that is just at saturation (-5V) and the trailing edge exhibits a straight-line recovery over a period of about 25 µs. With increasing dose, both the amplitude and the slope of the trailing edge decrease.", "page": 2},
+            {"quote": "The large amount of charge injected into the base of Q9 drives the SET to the rail at -5.0 V. The SET has a relatively narrow negative peak that is less than 1 µs wide", "page": 6}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "laser_pulse_energy_pj": 4.5,
+          "set_amplitude_volts": null,
+          "set_duration_us": 1.5,
+          "condition": "Pulsed laser on base of Q9, INVERTER configuration (gain 10), DC output level -1.3 V. Narrow negative peak about 1.5 us wide; recovery is straight-line down to about -3.1 V then exponential with RC time constant about 10 us. Equivalent LET 13.5 MeV.cm2/mg.",
+          "source_quotes": [
+            {"quote": "The SETs originating in transistor Q9 in the INV configuration also have a narrow negative peak with a width of about 1.5 µs.", "page": 6},
+            {"quote": "the final recovery is an exponential curve that has an RC time constant of approximately 10 µs. With increasing dose the straight line contribution decreases and more of the recovery consists of an exponential dependence on time.", "page": 3},
+            {"quote": "Fig. 4 clearly shows that the recovery switches from linear to exponential when the SET drops below approximately -3.1 V.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "laser_pulse_energy_pj": 4.5,
+          "set_amplitude_volts": -0.6,
+          "set_duration_us": 10.0,
+          "condition": "Pulsed laser on base of Q9, NON-INVERTER configuration (gain 11), DC output level 1.43 V. Recovery interrupted by a plateau lasting about 10 us; the plateau appears only when the SET amplitude goes below -0.6 V (amplitude field records that plateau-onset amplitude, not a peak amplitude). Plateau duration and voltage depend on TID (Fig. 15). Equivalent LET 13.5 MeV.cm2/mg.",
+          "source_quotes": [
+            {"quote": "For the NINV configuration, the SETs again have narrow negative peaks followed by straight-line recoveries. However, unlike the case of the INV, the recoveries are interrupted by plateaus that last for approximately 10 µs.", "page": 6},
+            {"quote": "The figure clearly shows that the plateau is present as long as the SET has negative amplitude that puts it below -0.6 V. When the amplitude is smaller, the plateau disappears.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "laser_pulse_energy_pj": 34.0,
+          "set_amplitude_volts": null,
+          "set_duration_us": 50.0,
+          "condition": "Pulsed laser on base of Q6, voltage-follower configuration. Bipolar SET with a dominant initial positive component and a smaller negative component whose straight-line recovery lasts about 50 us. With dose the positive component becomes smaller and narrower and the negative component disappears. Q6 is one of the 'remaining transistors' irradiated at 34 pJ, stated equivalent LET 100 MeV.cm2/mg.",
+          "source_quotes": [
+            {"quote": "Fig. 6 shows SETs generated at Q6 for the VF configuration with the light focused on the base region. The SET is bipolar with a dominant initial positive component and a much smaller negative component that has a straight-line recovery over a time interval of approximately 50 µs.", "page": 3},
+            {"quote": "For transistors Q3, Q4 and Q18, the energy was 15 pJ (equivalent LET = 45 MeV.cm2/mg), and for the remaining transistors, the energy was 34 pJ (equivalent LET = 100 MeV.cm2/mg).", "page": 2}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "laser_pulse_energy_pj": 15.0,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "condition": "Pulsed laser on transistor Q4, voltage-follower configuration. Unipolar positive SET with straight-line recovery; amplitude decreases by about 15% after 50 krad(Si). Equivalent LET 45 MeV.cm2/mg.",
+          "source_quotes": [
+            {"quote": "Fig. 9 shows the SETs for transistor Q4 in the VF configuration. The SETs are unipolar with positive amplitude and a straight-line recovery, whose slope decreases with increasing TID.", "page": 4},
+            {"quote": "Note that the amplitude decreases by about 15% after a TID of 50 krads(Si).", "page": 4}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "laser_pulse_energy_pj": 15.0,
+          "set_amplitude_volts": null,
+          "set_duration_us": 8.0,
+          "condition": "Pulsed laser on transistor Q4, INVERTER configuration. Positive-amplitude SET with exponential recovery, RC time constant about 8 us; amplitude increases slightly with TID (opposite to most nodes). Equivalent LET 45 MeV.cm2/mg.",
+          "source_quotes": [
+            {"quote": "Fig. 10 shows the data for transistor Q4 in the INV configuration. The SETs also have positive amplitudes but the trailing edges have an exponential recovery with an RC time constant of about 8 µs. For this case, the amplitude appears to increase slightly with TID rather than to decrease, as seen in most of the other SETs.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "laser_pulse_energy_pj": 15.0,
+          "set_amplitude_volts": null,
+          "set_duration_us": 3.1,
+          "condition": "Pulsed laser on transistor Q4, NON-INVERTER configuration, PRISTINE (0 krad). Exponential recovery time 3.1 us from fitting the trailing edge. Equivalent LET 45 MeV.cm2/mg.",
+          "source_quotes": [
+            {"quote": "by fitting the data with exponentially decaying curves, the recovery times are seen to increase by a factor of three following exposure to a TID of 50 krad(Si) – from 3.1 µs to 9.5 µs.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "laser_pulse_energy_pj": 15.0,
+          "set_amplitude_volts": null,
+          "set_duration_us": 9.5,
+          "condition": "Pulsed laser on transistor Q4, NON-INVERTER configuration, AFTER 50 krad(Si) at 10 mrad(Si)/s. Exponential recovery time 9.5 us (3x the pristine value); amplitude essentially independent of TID. Equivalent LET 45 MeV.cm2/mg.",
+          "source_quotes": [
+            {"quote": "Fig. 11 shows the data for transistor Q4 in the NINV configuration. The SETs are similar to those in the INV configuration in that they have positive amplitudes and exponential recoveries, but the amplitudes appear to be independent of TID. With increasing dose, the trailing edges take longer to recover and, by fitting the data with exponentially decaying curves, the recovery times are seen to increase by a factor of three following exposure to a TID of 50 krad(Si) – from 3.1 µs to 9.5 µs.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "All SETs in this document are PULSED-LASER induced, not heavy-ion induced. The 'equivalent LET' values quoted (13.5, 45, 100 MeV.cm2/mg for 4.5, 15 and 34 pJ) are the authors' laser-to-LET equivalences and are recorded in condition text only; LET fields are left null per schema v2.7.",
+        "No cross sections, no LET thresholds and no SEL/SEB results are reported anywhere in this document - it is a SET-shape study.",
+        "Data were taken at 13 nodes (12 transistors + 1 resistor) in 3 amplifier configurations, i.e. 39 datasets; only Q9, Q6 and Q4 are shown 'because of space limitation'. The unreported nodes (Q3, Q5, Q11, Q13, Q14, Q15, Q16, Q18, Q19, Q20, Q21, R1) have no published numbers.",
+        "Q6 pulse energy is inferred from the rule 'for the remaining transistors, the energy was 34 pJ'; the document does not state Q6's energy explicitly.",
+        "Open-loop-gain values are given only via the fitted curve in Fig. 13 (Gain = 10*exp(-TID/14)+48 dB); no tabulated gain-vs-dose values.",
+        "TID exposure reached 50 krad(Si); the document never reports a level at which the part exceeded manufacturer specification, so no failure level is available."
+      ],
+      "notes": "One de-lidded part was irradiated in steps at 10 mrad(Si)/s to 50 krad(Si); a pristine part was mounted end-on-end in the same socket for direct comparison. Three of four op-amps configured as voltage follower, inverter (gain 10) and non-inverter (gain 11); the fourth unconnected. Main finding: TID-induced bipolar gain loss reduces current-source drive, which slows recharging of the compensation capacitor C1 and so reduces trailing-edge slopes; SET recovery slope tracks slew rate. Worst-case SET amplitude can be assumed to reach the supply rail with width estimated from slew rate."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "This is a mechanism paper (IEEE TNS) rather than a qualification test report; the extractable quantities are SET amplitudes/durations and the TID level reached, not cross sections."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

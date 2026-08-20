@@ -1,0 +1,79 @@
+{
+  "document": {
+    "reference": "tid/PPM-97-026.pdf",
+    "title": "Radiation Report on W48C20 (Advanced Interconnect Technology, Job EV78173, Project part # W48C20-02G) - Revised",
+    "date": "1997-07-14",
+    "document_number": "PPM-97-026 (Revised)",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co-60 gamma ray source (GSFC)",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "W48C20",
+      "manufacturer": "IC Works",
+      "function": "Audio Subsystem Clock Generator (four outputs: 16.934, 24.576, 33.868 and 45.158 MHz)",
+      "technology": "Clock Generator",
+      "lot_date_code": null,
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 150.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "All 13 electrical tests of Table III (ICC, the four output frequencies F1-F4 and their deviations from target, and the four duty factors) against the manufacturer's pre-irradiation data sheet limits. Four parts irradiated under bias per Figure 1 (VDD = 5.0 V +/-0.5 V, outputs loaded to VDD/2 through 2 kohm). All parts passed all tests on irradiation to 150.0 krads with no significant degradation in any parameter.",
+          "dose_rate_rad_s": 0.116,
+          "dose_rate_range_rad_s": [0.0347, 0.174],
+          "annealing": "44 days UNBIASED at 25 C after the 100 krad step, then irradiation continued to 150 krad",
+          "source_quotes": [
+            {"quote": "All parts passed all tests upon irradiation to 150.0 kRads. No significant degradation was noted in any parameter for any of the parts. No duty factor exceeded the maximum specification limit of 55.0% by more than 2.9%.", "page": 1},
+            {"quote": "The total dose radiation levels were 5.0, 10.0, 20.0, 25.0, 50.0, 75.0, 100.0, and 150.0 kRads. The dose rate was between 0.125 and 0.625 kRads/hour (see Table II for radiation schedule).", "page": 1},
+            {"quote": "Effective Dose Rate = 100,000 RADS/10 DAYS = 416.7 RADS/HOUR = 0.116 RADS/SEC. Effective Dose Rate does not include the 150 kRad run due to the length of time between runs.", "page": 5},
+            {"quote": "Radiation-sensitive parameters: None.", "page": 7}
+          ]
+        },
+        {
+          "value_krad": 150.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Supply current ICC (VCC = 5 V +/-0.5 V) against a maximum specification of 50.0 mA. Mean ICC rose from 11.2 mA pre-rad to 11.6 mA at 50 krad, 12.1 mA at 75 krad, 12.8 mA at 100 krad, 18.7 mA after the 44-day unbiased anneal and 19.0 mA at 150 krad - a ~70% increase but always well within the 50 mA limit. The report declares no significant degradation.",
+          "dose_rate_rad_s": 0.116,
+          "dose_rate_range_rad_s": [0.0347, 0.174],
+          "annealing": "44 days unbiased at 25 C: ICC mean INCREASED from 12.8 to 18.7 mA rather than recovering",
+          "source_quotes": [
+            {"quote": "1  ICC  mA  Spec. Lim. min 0.0 max 50.0 | Initial mean 11.2 sd 0.2 | 5.0: 11.2 | 10.0: 11.3 | 20.0: 11.3 | 25.0: 11.5 | 50.0: 11.6 | 75.0: 12.1 | 100.0: 12.8 | Annealing 44days unbiased @25°C: 18.7 | 150.0: 19.0", "page": 7},
+            {"quote": "No significant degradation was noted in any parameter for any of the parts.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "PRE-EXISTING out-of-spec readings: 'All parts passed all tests during initial electrical measurements except for some duty factor readings that were very slightly (<2.9%) above the maximum specification limit.' The duty-factor excursion is therefore present before irradiation and is NOT a radiation effect. Table IV confirms this - e.g. D_16MHZ initial mean 57.2% and D_45MHZ mean rising to 57.2% at 20 krad against a 55.0% maximum.",
+        "APPARENT CONTRADICTION: the narrative states 'All parts passed all tests upon irradiation to 150.0 kRads' while Table IV shows several duty-factor means above the 55.0% maximum limit at multiple dose levels. The report reconciles this by the pre-irradiation footnote and the '<2.9%' qualifier; recorded as a pass with this flag.",
+        "ICC nearly doubled between the 100 krad readout and the 150 krad readout, with most of the increase occurring during the 44-DAY UNBIASED ANNEAL (12.8 -> 18.7 mA) rather than during irradiation. This is an anomalous increase during an anneal and is not discussed in the report.",
+        "Table IV note 4 assigns D_16MHZ the limits 40.0-60.0% while D_24/33/45MHZ use 45.0-55.0%; the narrative's '55.0%' maximum applies only to the latter three.",
+        "Dose rate: both a per-step range (0.125 to 0.625 kRads/hour = 0.0347 to 0.174 rad(Si)/s) and a stated effective rate (0.116 rad(Si)/s over 10 days, excluding the 150 krad run) are given; both fields are populated per the v2.7 addendum.",
+        "Lot date code: 'None Given' in Table I.",
+        "Only the W48C20-02G variant was tested; a W48C20-01G variant exists with a different Pin 7 frequency (14.318 MHz vs 45.158 MHz) and was NOT tested.",
+        "Specification limits used are the manufacturer's pre-irradiation data sheet limits; no post-irradiation limits were provided. Table I footnote: 'No radiation tolerance/hardness was guaranteed by the manufacturer for this part.'",
+        "The 44-day anneal was performed UNBIASED, unlike the irradiation which was under bias; page 5 nevertheless states 'PARTS WERE IRRADIATED AND ANNEALED UNDER BIAS, SEE FIGURE 1', contradicting Table II event 9 which says '44 DAY ANNEALING @25°C, UNBIASED'.",
+        "Document is marked 'Revised' by hand next to the document number."
+      ],
+      "notes": "Quantity tested 5 (4 irradiated, SNs 2-5, plus 1 control, SN 1). Test equipment A540, test engineer J. Fogle. All four output frequencies (16.92, 24.55, 33.84, 45.12 MHz) were completely unchanged from pre-rad through 150 krad(Si) with zero standard deviation at every step - the device is frequency-stable to the resolution of the measurement. Only ICC and the duty factors moved at all."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

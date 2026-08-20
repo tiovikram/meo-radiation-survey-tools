@@ -1,0 +1,945 @@
+{
+  "document": {
+    "reference": "tid/G020802_P3_TID.pdf",
+    "title": "Synopsis V7.0: Total Ionizing Dose Testing of the Intel Pentium III (P3) and AMD K7 Microprocessors",
+    "date": "2002-02-08",
+    "document_number": "G020802_P3_TID",
+    "authors": [
+      "Jim Howard",
+      "Ken LaBel",
+      "Marty Carts",
+      "Ron Stattel",
+      "Charlie Rogers",
+      "Tim Irwin",
+      "Zoran Kahric"
+    ],
+    "test_facility": "Indiana University Cyclotron Facility (IUCF), 198 MeV protons, flux 1e6 to 1e9 protons/cm2/s; and GSFC Radiation Effects Facility (REF) Cobalt-60 gamma cell, dose rate 3 to 10 krad(Si)/day",
+    "modality": "text",
+    "pages": 16
+  },
+  "parts": [
+    {
+      "part_number": "Pentium III",
+      "manufacturer": "Intel",
+      "function": "Microprocessor, rated speeds 550 MHz to 1 GHz, 256 kB on-die L2 cache",
+      "technology": "0.18 um CMOS (the single 550 MHz DUT is 0.25 um)",
+      "lot_date_code": null,
+      "sample_size": 24,
+      "tid": [
+        {
+          "value_krad": 511.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Co-60 gamma at the GSFC Radiation Effects Facility, in-air exposure cell, dose rate 3 to 10 krad(Si)/day (0.035 to 0.116 rad(Si)/s, converted). DUT computer inside a PbAl box with lead-brick shielding of the motherboard, memory and video card; DUT on an extender card with the die facing the source. Monitored: Vcc_core, Vcc_L2 and Vtt supply voltages and currents, on-die temperature diode, instruction timing (FPGA ISA timer card, test H), and functionality via test suite A-H (registers, FPU, cache/memory, threads, instruction stream, MMX, timing). BIASED, rated speed 800 MHz, SC242 package. FUNCTIONAL FAILURE at an approximate dose of 511 krad(Si) - the table marks this row with an asterisk defined as 'Functional Failure Dose'. This is the ONLY failure recorded anywhere in the document.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.035,
+            0.116
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "Several P3 devices, in an unbiased\ncondition, have been exposed to various doses, one in excess of 3700 krads(Si). They\nhave shown little sign of degradation in either supply currents or timing and\nfunctionality testing. Biased testing of one Pentium III DUT did functionally fail after\nexposure to an approximate dose of 511 krads(Si). A replacement part was tested under\nbias, and had exceeded a dose of 573 krads(Si) when it was finally removed.",
+              "page": 16
+            },
+            {
+              "quote": "Facility: Indiana University Cyclotron Facility (IUCF)\nProtons: 198 MeV            Flux: 106 to 109 protons/cm2/s.\nFacility: GSFC Radiation Effects Facility (REF)\nGammas: Cobalt-60           Dose Rates: 3 to 10 krads(Si)/day.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 573.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma at the GSFC Radiation Effects Facility, in-air exposure cell, dose rate 3 to 10 krad(Si)/day (0.035 to 0.116 rad(Si)/s, converted). DUT computer inside a PbAl box with lead-brick shielding of the motherboard, memory and video card; DUT on an extender card with the die facing the source. Monitored: Vcc_core, Vcc_L2 and Vtt supply voltages and currents, on-die temperature diode, instruction timing (FPGA ISA timer card, test H), and functionality via test suite A-H (registers, FPU, cache/memory, threads, instruction stream, MMX, timing). BIASED, rated speed 933 MHz, SC242 package. This was the replacement part for the 800 MHz DUT that failed at 511 krad(Si); it exceeded 573 krad(Si) with no failure and was then removed. Co-60 testing stopped on 8 March 2002 because the GSFC facility shut down for maintenance, so 573 krad is where the run ENDED, not where the part failed.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.035,
+            0.116
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "Several P3 devices, in an unbiased\ncondition, have been exposed to various doses, one in excess of 3700 krads(Si). They\nhave shown little sign of degradation in either supply currents or timing and\nfunctionality testing. Biased testing of one Pentium III DUT did functionally fail after\nexposure to an approximate dose of 511 krads(Si). A replacement part was tested under\nbias, and had exceeded a dose of 573 krads(Si) when it was finally removed.",
+              "page": 16
+            },
+            {
+              "quote": "Total dose testing using the Cobalt-60 source at GSFC was stopped on 3/8/02, due\nto the GSFC Facility shutting down for maintenance.",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "value_krad": 336.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma at the GSFC Radiation Effects Facility, in-air exposure cell, dose rate 3 to 10 krad(Si)/day (0.035 to 0.116 rad(Si)/s, converted). DUT computer inside a PbAl box with lead-brick shielding of the motherboard, memory and video card; DUT on an extender card with the die facing the source. Monitored: Vcc_core, Vcc_L2 and Vtt supply voltages and currents, on-die temperature diode, instruction timing (FPGA ISA timer card, test H), and functionality via test suite A-H (registers, FPU, cache/memory, threads, instruction stream, MMX, timing). UNBIASED (all pins grounded in a four-socket jig inside an identical PbAl box; DUTs removed periodically to an identical DUT computer outside the irradiation area for functionality and timing measurements), rated speed 550 MHz (0.25 um technology - the only 0.25 um DUT in the study). Reached 336.0 krad(Si) with no failure. ",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.035,
+            0.116
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "Several P3 devices, in an unbiased\ncondition, have been exposed to various doses, one in excess of 3700 krads(Si). They\nhave shown little sign of degradation in either supply currents or timing and\nfunctionality testing. Biased testing of one Pentium III DUT did functionally fail after\nexposure to an approximate dose of 511 krads(Si). A replacement part was tested under\nbias, and had exceeded a dose of 573 krads(Si) when it was finally removed.",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "value_krad": 336.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma at the GSFC Radiation Effects Facility, in-air exposure cell, dose rate 3 to 10 krad(Si)/day (0.035 to 0.116 rad(Si)/s, converted). DUT computer inside a PbAl box with lead-brick shielding of the motherboard, memory and video card; DUT on an extender card with the die facing the source. Monitored: Vcc_core, Vcc_L2 and Vtt supply voltages and currents, on-die temperature diode, instruction timing (FPGA ISA timer card, test H), and functionality via test suite A-H (registers, FPU, cache/memory, threads, instruction stream, MMX, timing). UNBIASED (all pins grounded in a four-socket jig inside an identical PbAl box; DUTs removed periodically to an identical DUT computer outside the irradiation area for functionality and timing measurements), rated speed 650 MHz. Reached 336.0 krad(Si) with no failure. ",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.035,
+            0.116
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "Several P3 devices, in an unbiased\ncondition, have been exposed to various doses, one in excess of 3700 krads(Si). They\nhave shown little sign of degradation in either supply currents or timing and\nfunctionality testing. Biased testing of one Pentium III DUT did functionally fail after\nexposure to an approximate dose of 511 krads(Si). A replacement part was tested under\nbias, and had exceeded a dose of 573 krads(Si) when it was finally removed.",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "value_krad": 3700.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma at the GSFC Radiation Effects Facility, in-air exposure cell, dose rate 3 to 10 krad(Si)/day (0.035 to 0.116 rad(Si)/s, converted). DUT computer inside a PbAl box with lead-brick shielding of the motherboard, memory and video card; DUT on an extender card with the die facing the source. Monitored: Vcc_core, Vcc_L2 and Vtt supply voltages and currents, on-die temperature diode, instruction timing (FPGA ISA timer card, test H), and functionality via test suite A-H (registers, FPU, cache/memory, threads, instruction stream, MMX, timing). UNBIASED (all pins grounded in a four-socket jig inside an identical PbAl box; DUTs removed periodically to an identical DUT computer outside the irradiation area for functionality and timing measurements), rated speed 650 MHz. Reached 3700.0 krad(Si) with no failure. This is the highest dose reached anywhere in the study, in excess of 3.7 Mrad(Si), with little sign of degradation in supply currents, timing or functionality. ",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.035,
+            0.116
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "Several P3 devices, in an unbiased\ncondition, have been exposed to various doses, one in excess of 3700 krads(Si). They\nhave shown little sign of degradation in either supply currents or timing and\nfunctionality testing. Biased testing of one Pentium III DUT did functionally fail after\nexposure to an approximate dose of 511 krads(Si). A replacement part was tested under\nbias, and had exceeded a dose of 573 krads(Si) when it was finally removed.",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "value_krad": 336.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma at the GSFC Radiation Effects Facility, in-air exposure cell, dose rate 3 to 10 krad(Si)/day (0.035 to 0.116 rad(Si)/s, converted). DUT computer inside a PbAl box with lead-brick shielding of the motherboard, memory and video card; DUT on an extender card with the die facing the source. Monitored: Vcc_core, Vcc_L2 and Vtt supply voltages and currents, on-die temperature diode, instruction timing (FPGA ISA timer card, test H), and functionality via test suite A-H (registers, FPU, cache/memory, threads, instruction stream, MMX, timing). UNBIASED (all pins grounded in a four-socket jig inside an identical PbAl box; DUTs removed periodically to an identical DUT computer outside the irradiation area for functionality and timing measurements), rated speed 700 MHz. Reached 336.0 krad(Si) with no failure. ",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.035,
+            0.116
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "Several P3 devices, in an unbiased\ncondition, have been exposed to various doses, one in excess of 3700 krads(Si). They\nhave shown little sign of degradation in either supply currents or timing and\nfunctionality testing. Biased testing of one Pentium III DUT did functionally fail after\nexposure to an approximate dose of 511 krads(Si). A replacement part was tested under\nbias, and had exceeded a dose of 573 krads(Si) when it was finally removed.",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "value_krad": 697.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma at the GSFC Radiation Effects Facility, in-air exposure cell, dose rate 3 to 10 krad(Si)/day (0.035 to 0.116 rad(Si)/s, converted). DUT computer inside a PbAl box with lead-brick shielding of the motherboard, memory and video card; DUT on an extender card with the die facing the source. Monitored: Vcc_core, Vcc_L2 and Vtt supply voltages and currents, on-die temperature diode, instruction timing (FPGA ISA timer card, test H), and functionality via test suite A-H (registers, FPU, cache/memory, threads, instruction stream, MMX, timing). UNBIASED (all pins grounded in a four-socket jig inside an identical PbAl box; DUTs removed periodically to an identical DUT computer outside the irradiation area for functionality and timing measurements), rated speed 850 MHz. Reached 697.0 krad(Si) with no failure. ",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.035,
+            0.116
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "Several P3 devices, in an unbiased\ncondition, have been exposed to various doses, one in excess of 3700 krads(Si). They\nhave shown little sign of degradation in either supply currents or timing and\nfunctionality testing. Biased testing of one Pentium III DUT did functionally fail after\nexposure to an approximate dose of 511 krads(Si). A replacement part was tested under\nbias, and had exceeded a dose of 573 krads(Si) when it was finally removed.",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "value_krad": 2100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma at the GSFC Radiation Effects Facility, in-air exposure cell, dose rate 3 to 10 krad(Si)/day (0.035 to 0.116 rad(Si)/s, converted). DUT computer inside a PbAl box with lead-brick shielding of the motherboard, memory and video card; DUT on an extender card with the die facing the source. Monitored: Vcc_core, Vcc_L2 and Vtt supply voltages and currents, on-die temperature diode, instruction timing (FPGA ISA timer card, test H), and functionality via test suite A-H (registers, FPU, cache/memory, threads, instruction stream, MMX, timing). UNBIASED (all pins grounded in a four-socket jig inside an identical PbAl box; DUTs removed periodically to an identical DUT computer outside the irradiation area for functionality and timing measurements), rated speed 933 MHz. Reached 2100.0 krad(Si) with no failure. ",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.035,
+            0.116
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "Several P3 devices, in an unbiased\ncondition, have been exposed to various doses, one in excess of 3700 krads(Si). They\nhave shown little sign of degradation in either supply currents or timing and\nfunctionality testing. Biased testing of one Pentium III DUT did functionally fail after\nexposure to an approximate dose of 511 krads(Si). A replacement part was tested under\nbias, and had exceeded a dose of 573 krads(Si) when it was finally removed.",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "value_krad": 4.9,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 550 MHz (0.25 um technology). Accumulated 4.9 krad(Si) with no functional failure and no change in monitored voltages or currents.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 52.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 650 MHz. Accumulated 52.0 krad(Si) with no functional failure and no change in monitored voltages or currents.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 4.4,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 650 MHz. Accumulated 4.4 krad(Si) with no functional failure and no change in monitored voltages or currents.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 700 MHz. Accumulated 100.0 krad(Si) with no functional failure and no change in monitored voltages or currents.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 5.5,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 700 MHz. Accumulated 5.5 krad(Si) with no functional failure and no change in monitored voltages or currents.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 8.9,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 700 MHz. Accumulated 8.9 krad(Si) with no functional failure and no change in monitored voltages or currents.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 14.3,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 750 MHz. Accumulated 14.3 krad(Si) with no functional failure and no change in monitored voltages or currents.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 0.3,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 850 MHz. Accumulated 0.3 krad(Si) with no functional failure and no change in monitored voltages or currents.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 13.3,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 850 MHz. Accumulated 13.3 krad(Si) with no functional failure and no change in monitored voltages or currents.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 47.5,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 850 MHz. Accumulated 47.5 krad(Si) with no functional failure and no change in monitored voltages or currents.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 16.9,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 933 MHz. Accumulated 16.9 krad(Si) with no functional failure and no change in monitored voltages or currents.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 46.7,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 933 MHz. Accumulated 46.7 krad(Si) with no functional failure and no change in monitored voltages or currents.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 34.4,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 933 MHz. Accumulated 34.4 krad(Si) with no functional failure and no change in monitored voltages or currents.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 45.3,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 1 GHz. Accumulated 45.3 krad(Si) with no functional failure and no change in monitored voltages or currents.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 32.5,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 1 GHz. Accumulated 32.5 krad(Si) with no functional failure and no change in monitored voltages or currents.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 26.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. UNBIASED, rated speed 650 MHz. Accumulated 26.0 krad(Si) with no functional failure and no change in monitored voltages or currents.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                    TABLE IV\n                  Pentium III DEVICE UNDER TEST (DUT) TABLE\n          Device Rated Speed Test Condition    Source     Exposure\n                                                        Levels (krads)\n            P3        800 MHz       Biased      Co-60       *511\n            P3        933 MHz       Biased      Co-60        573\n            P3        550 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60        336\n            P3        650 MHz      Unbiased     Co-60       3700\n            P3        700 MHz      Unbiased     Co-60        336\n            P3        850 MHz      Unbiased     Co-60        697\n            P3        933 MHz      Unbiased     Co-60       2100\n            P3        550 MHz       Biased     Protons       4.9\n            P3        650 MHz       Biased     Protons       52\n            P3        650 MHz       Biased     Protons       4.4\n            P3        700 MHz       Biased     Protons       100\n            P3        700 MHz       Biased     Protons       5.5\n            P3        700 MHz       Biased     Protons       8.9\n            P3        750 MHz       Biased     Protons      14.3\n            P3        850 MHz       Biased     Protons       0.3\n            P3        850 MHz       Biased     Protons      13.3\n           P3         850 MHz       Biased     Protons      47.5\n            P3        933 MHz       Biased     Protons      16.9\n            P3        933 MHz       Biased     Protons      46.7\n            P3        933 MHz       Biased     Protons      34.4\n            P3          1 GHz       Biased     Protons      45.3\n            P3          1 GHz       Biased     Protons      32.5\n            P3        650 MHz      Unbiased    Protons       26\n      * Functional Failure Dose.",
+              "page": 15
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [
+        {
+          "proton_fluence_p_cm2": null,
+          "proton_energy_mev": 198.0,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "Functionality (test suite A-H), supply voltages and currents (Vcc_core, Vcc_L2, Vtt)",
+          "degradation": "None observed. Secondary objective of the proton runs: to determine whether the DUTs would show ACCELERATED DEGRADATION when exposed to a displacement-damage-producing source (the 198 MeV proton beam at IUCF) compared with Co-60 gammas. No proton fluence is stated anywhere in the document - only the flux range 1e6 to 1e9 protons/cm2/s and the resulting doses - so no fluence can be recorded. Outcome: no accelerated degradation was observed; parts passed all functional tests after every proton dose point with no change in supply voltages or currents.",
+          "source_quotes": [
+            {
+              "quote": "A secondary\nobjective was to determine if the DUTS would have accelerated degradation if exposed\nto a displacement damage producing radiation source, such as the proton beam at\nIUCF.",
+              "page": 1
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Facility: Indiana University Cyclotron Facility (IUCF)\nProtons: 198 MeV            Flux: 106 to 109 protons/cm2/s.\nFacility: GSFC Radiation Effects Facility (REF)\nGammas: Cobalt-60           Dose Rates: 3 to 10 krads(Si)/day.",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "confidence": "medium",
+      "flags": [
+        "PROTON TID ROWS ARE INCIDENTAL EXPOSURE. The report states plainly that 'This proton TID testing was done in conjunction with the proton SEE testing', so the 16 proton rows are dose accumulated during SEE runs, not a dedicated TID characterisation. They are recorded with provenance 'incidental' per the schema. They are nevertheless meaningful pass-through levels: functionality and supply currents were checked after every dose point.",
+        "COMBINED DD+TID BEAM: the 16 proton tid[] rows and the single dd[] record describe the SAME exposures. Do not count them as independent findings.",
+        "Only ONE failure exists in the entire document: the biased 800 MHz DUT at approximately 511 krad(Si) under Co-60, marked with an asterisk defined as 'Functional Failure Dose'. Every other number in Tables III and IV is the dose the run happened to reach before it was stopped - by facility shutdown, by beam time, or by the death of a supporting component - NOT a device limit.",
+        "The report notes that motherboards, memory modules and video cards repeatedly lost functionality during the campaign despite lead shielding, so several runs were terminated by support-hardware mortality rather than by the DUT.",
+        "Dose rate for the Co-60 runs is given only as a range, 3 to 10 krad(Si)/day. Converted to 0.035 to 0.116 rad(Si)/s and recorded in dose_rate_range_rad_s; no single effective rate is stated. No dose rate at all is stated for the proton runs.",
+        "TABLE NUMBERING ERROR: both the P3 results table on page 15 and the K7 results table on page 16 are labelled 'TABLE IV'. The text refers to 'Table III for the P3 devices and Table IV for the K7 devices', so the page-15 table should be Table III. Additionally the page-15 results table reuses the heading 'Pentium III DEVICE UNDER TEST (DUT) TABLE' from Table I.",
+        "The 24 tid[] entries are one per DUT row of the results table, i.e. per (rated speed, bias, source) exposure. They are NOT 24 independent tolerance determinations - they are one campaign's worth of individual parts, each stopped at a different dose.",
+        "Rated-speed differences are recorded in condition but the report draws no speed-dependent conclusion; the only technology distinction it makes is that the single 550 MHz DUT is 0.25 um while all others are 0.18 um.",
+        "No parametric timing measurements were made during the proton runs; timing was measured only in the Co-60 runs, via the FPGA ISA timer card (test H), and occasionally on the biased setup with the shutter closed.",
+        "No SEE data in this document - it is the TID companion to the separately reported SEE testing. Heavy-ion results are referenced ('after the poor showing the parts made at the heavy ion facility (see next section)') but the referenced section is not present in this PDF.",
+        "Package markings for all 24 DUTs are listed in Table I but no conventional lot date code is given; the markings encode fab site and date differently.",
+        "No annealing or rebound step is reported for any DUT."
+      ],
+      "notes": "24 DUTs in SC242 (Slot 1) and PGA370 packages, tested June 2000 to January 2002 for the Remote Exploration and Experimentation Project. Each SC242 module was disassembled and reassembled with the heatsink/fan translated away from the card edge to even out the Al thickness in the beam path; a thermal transfer plate carried heat to the fan assembly. Junction temperature monitored via the on-die diode. Test software ran under the Pharlap RTOS with pre-emptive task switching off; tests A-H exercise general-purpose registers, the FPU (data-transfer-bound and operation-bound variants), cache/memory, multithreading, a 16 kB instruction stream, MMX, and CPU-cycle timing against an 8.33 MHz ISA clock. Verdict: extremely TID tolerant - unbiased parts in excess of 3.7 Mrad(Si), biased parts in excess of 500 krad(Si)."
+    },
+    {
+      "part_number": "K7",
+      "manufacturer": "Advanced Micro Devices (AMD)",
+      "function": "Athlon (K7) microprocessor, rated speeds 600 MHz to 1 GHz",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 7,
+      "tid": [
+        {
+          "value_krad": 4.4,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 600 MHz, SC242 package. Accumulated 4.4 krad(Si) with no functional failure and no change in monitored voltages or currents. No on-die temperature diode is available on the K7, so junction temperature was not monitored.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                TABLE IV\n                 AMD K7 DEVICE UNDER TEST (DUT) TABLE\n                                                      Exposure\n          Device Rated Speed Test Condition Source\n                                                    Levels (krads)\n           K7     600 MHz        Biased     Protons      4.4\n           K7     650 MHz        Biased     Protons      3.6\n           K7     700 MHz        Biased     Protons      0.5\n           K7     900 MHz        Biased     Protons      7.2\n           K7       1 GHz        Biased     Protons      3.2\n           K7       1 GHz        Biased     Protons      0.1\n           K7     650 MHz      Unbiased     Protons      100",
+              "page": 16
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 3.6,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 650 MHz, SC242 package. Accumulated 3.6 krad(Si) with no functional failure and no change in monitored voltages or currents. No on-die temperature diode is available on the K7, so junction temperature was not monitored.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                TABLE IV\n                 AMD K7 DEVICE UNDER TEST (DUT) TABLE\n                                                      Exposure\n          Device Rated Speed Test Condition Source\n                                                    Levels (krads)\n           K7     600 MHz        Biased     Protons      4.4\n           K7     650 MHz        Biased     Protons      3.6\n           K7     700 MHz        Biased     Protons      0.5\n           K7     900 MHz        Biased     Protons      7.2\n           K7       1 GHz        Biased     Protons      3.2\n           K7       1 GHz        Biased     Protons      0.1\n           K7     650 MHz      Unbiased     Protons      100",
+              "page": 16
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 0.5,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 700 MHz, SC242 package. Accumulated 0.5 krad(Si) with no functional failure and no change in monitored voltages or currents. No on-die temperature diode is available on the K7, so junction temperature was not monitored.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                TABLE IV\n                 AMD K7 DEVICE UNDER TEST (DUT) TABLE\n                                                      Exposure\n          Device Rated Speed Test Condition Source\n                                                    Levels (krads)\n           K7     600 MHz        Biased     Protons      4.4\n           K7     650 MHz        Biased     Protons      3.6\n           K7     700 MHz        Biased     Protons      0.5\n           K7     900 MHz        Biased     Protons      7.2\n           K7       1 GHz        Biased     Protons      3.2\n           K7       1 GHz        Biased     Protons      0.1\n           K7     650 MHz      Unbiased     Protons      100",
+              "page": 16
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 7.2,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 900 MHz, SC242 package. Accumulated 7.2 krad(Si) with no functional failure and no change in monitored voltages or currents. No on-die temperature diode is available on the K7, so junction temperature was not monitored.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                TABLE IV\n                 AMD K7 DEVICE UNDER TEST (DUT) TABLE\n                                                      Exposure\n          Device Rated Speed Test Condition Source\n                                                    Levels (krads)\n           K7     600 MHz        Biased     Protons      4.4\n           K7     650 MHz        Biased     Protons      3.6\n           K7     700 MHz        Biased     Protons      0.5\n           K7     900 MHz        Biased     Protons      7.2\n           K7       1 GHz        Biased     Protons      3.2\n           K7       1 GHz        Biased     Protons      0.1\n           K7     650 MHz      Unbiased     Protons      100",
+              "page": 16
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 3.2,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 1 GHz, SC242 package. Accumulated 3.2 krad(Si) with no functional failure and no change in monitored voltages or currents. No on-die temperature diode is available on the K7, so junction temperature was not monitored.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                TABLE IV\n                 AMD K7 DEVICE UNDER TEST (DUT) TABLE\n                                                      Exposure\n          Device Rated Speed Test Condition Source\n                                                    Levels (krads)\n           K7     600 MHz        Biased     Protons      4.4\n           K7     650 MHz        Biased     Protons      3.6\n           K7     700 MHz        Biased     Protons      0.5\n           K7     900 MHz        Biased     Protons      7.2\n           K7       1 GHz        Biased     Protons      3.2\n           K7       1 GHz        Biased     Protons      0.1\n           K7     650 MHz      Unbiased     Protons      100",
+              "page": 16
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 0.1,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. BIASED, rated speed 1 GHz, SC242 package. Accumulated 0.1 krad(Si) with no functional failure and no change in monitored voltages or currents. No on-die temperature diode is available on the K7, so junction temperature was not monitored.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                TABLE IV\n                 AMD K7 DEVICE UNDER TEST (DUT) TABLE\n                                                      Exposure\n          Device Rated Speed Test Condition Source\n                                                    Levels (krads)\n           K7     600 MHz        Biased     Protons      4.4\n           K7     650 MHz        Biased     Protons      3.6\n           K7     700 MHz        Biased     Protons      0.5\n           K7     900 MHz        Biased     Protons      7.2\n           K7       1 GHz        Biased     Protons      3.2\n           K7       1 GHz        Biased     Protons      0.1\n           K7     650 MHz      Unbiased     Protons      100",
+              "page": 16
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "198 MeV protons at the Indiana University Cyclotron Facility, flux 1e6 to 1e9 protons/cm2/s. This proton dose was accumulated DURING the proton SEE testing, so it is incidental exposure rather than a dedicated TID characterisation - see flags. After each dose point all parts passed all functional tests and the monitored voltages and currents did not change; no parametric timing measurements were made in the proton runs. UNBIASED, rated speed 650 MHz, SC242 package. Accumulated 100.0 krad(Si) with no functional failure and no change in monitored voltages or currents. No on-die temperature diode is available on the K7, so junction temperature was not monitored.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "                                TABLE IV\n                 AMD K7 DEVICE UNDER TEST (DUT) TABLE\n                                                      Exposure\n          Device Rated Speed Test Condition Source\n                                                    Levels (krads)\n           K7     600 MHz        Biased     Protons      4.4\n           K7     650 MHz        Biased     Protons      3.6\n           K7     700 MHz        Biased     Protons      0.5\n           K7     900 MHz        Biased     Protons      7.2\n           K7       1 GHz        Biased     Protons      3.2\n           K7       1 GHz        Biased     Protons      0.1\n           K7     650 MHz      Unbiased     Protons      100",
+              "page": 16
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Proton testing was carried out at the Indiana University Cyclotron Facility (IUCF) using\n198 MeV protons incident on test structure with fluxes ranging from 106 to 109\nprotons/cm2/sec. This proton TID testing was done in conjunction with the proton SEE\ntesting. Cobalt-60 testing was done at the GSFC Radiation Effects Facility (REF) with\ndose rates ranging from 3 to 10 krads(Si)/day.",
+              "page": 14
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [
+        {
+          "proton_fluence_p_cm2": null,
+          "proton_energy_mev": 198.0,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "Functionality (test suite A-H), supply voltages and currents (Vcc_core, Vcc_L2, Vtt)",
+          "degradation": "None observed. Secondary objective of the proton runs: to determine whether the DUTs would show ACCELERATED DEGRADATION when exposed to a displacement-damage-producing source (the 198 MeV proton beam at IUCF) compared with Co-60 gammas. No proton fluence is stated anywhere in the document - only the flux range 1e6 to 1e9 protons/cm2/s and the resulting doses - so no fluence can be recorded. Outcome: no accelerated degradation was observed; parts passed all functional tests after every proton dose point with no change in supply voltages or currents.",
+          "source_quotes": [
+            {
+              "quote": "A secondary\nobjective was to determine if the DUTS would have accelerated degradation if exposed\nto a displacement damage producing radiation source, such as the proton beam at\nIUCF.",
+              "page": 1
+            },
+            {
+              "quote": "The parts tested at IUCF were exposed to protons in unbiased and biased states and\nexposed to proton doses ranging to approximately 100 krads(Si) with various\nincrements. After each dose point, the all parts passed all functional tests and the\nmonitored voltages and currents did not change. No parametric timing measurements\nwere done in these tests. These tests are expected to be the most sensitive to dose. The\nparts, however, did not degrade in timing sufficiently to fail any of the functional tests\nthat were performed.",
+              "page": 15
+            },
+            {
+              "quote": "Facility: Indiana University Cyclotron Facility (IUCF)\nProtons: 198 MeV            Flux: 106 to 109 protons/cm2/s.\nFacility: GSFC Radiation Effects Facility (REF)\nGammas: Cobalt-60           Dose Rates: 3 to 10 krads(Si)/day.",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "confidence": "low",
+      "flags": [
+        "ALL K7 TID DATA IS INCIDENTAL PROTON EXPOSURE accumulated during proton SEE testing; there is no dedicated K7 TID characterisation in this document. Provenance 'incidental' throughout.",
+        "The report itself qualifies the headline: 'TID hard to greater than 100 krad(Si), BASED ON MINIMAL TEST DATA'. Only one of the seven K7 DUTs (the unbiased 650 MHz part) reached 100 krad; the six biased DUTs reached only 0.1 to 7.2 krad(Si). The >100 krad claim therefore rests on a single unbiased sample. Part confidence set low for this reason.",
+        "The planned Cobalt-60 exposures of the K7, biased and unbiased, were NEVER PERFORMED. The K7 was removed from the study after its poor showing at the heavy-ion facility, so it has no gamma TID data at all and no biased data above 7.2 krad(Si).",
+        "COMBINED DD+TID BEAM: the seven proton tid[] rows and the dd[] record are the same exposures. Do not double count.",
+        "No on-die temperature diode is available on the K7, so junction temperature was not monitored during its irradiations (unlike the P3).",
+        "Technology node is not stated for the K7 anywhere in the document.",
+        "No failure of any kind was observed on any K7 DUT in this TID testing - every entry is a pass-through level where the run stopped.",
+        "TABLE NUMBERING ERROR: the K7 results table on page 16 and the P3 results table on page 15 are both labelled 'TABLE IV'.",
+        "The heavy-ion result that caused the K7's removal from the study is referenced but not contained in this document.",
+        "No annealing step is reported."
+      ],
+      "notes": "Seven DUTs, all SC242 package, package markings AMD-K7600MTR51B / K7650MTR51B / K7700MTR51B / K7900MNR53B / K7100MNR53B with lot strings. Proton exposure at IUCF only. The report's verdict is deliberately hedged: TID hard beyond 100 krad(Si) on minimal data."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "2 parts[] entries emitted, matching the index (Pentium III and K7). 31 tid[] records in total - one per DUT row of the two results tables (24 Pentium III, 7 K7). These are per-sample exposure levels, not independent tolerance determinations, and only ONE of the 31 is a failure (the biased 800 MHz P3 at 511 krad(Si) under Co-60).",
+      "23 of the 31 tid[] records are PROTON exposures accumulated during proton SEE testing and are recorded with provenance 'incidental' on the report's own statement that 'This proton TID testing was done in conjunction with the proton SEE testing'. Only the 8 Cobalt-60 records are provenance 'measured'.",
+      "COMBINED DD+TID: each part's dd[] record covers the same proton exposures as its incidental tid[] rows. No proton fluence is stated anywhere in the document, so the dd[] fluence fields are null by necessity, not by omission.",
+      "Cobalt-60 dose rate is given only as 3 to 10 krad(Si)/day and has been CONVERTED to 0.035-0.116 rad(Si)/s for dose_rate_range_rad_s. The conversion is noted per the schema's units rule.",
+      "Both results tables are labelled 'TABLE IV' in the source; the page-15 Pentium III table should be Table III per the text.",
+      "Page numbers are 1-based PDF page indices (the document has no printed page numbers).",
+      "The document contains no SEE data; it is the TID companion to separately reported SEE testing, and the heavy-ion result that caused the K7's removal from the study is referenced but not included here."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

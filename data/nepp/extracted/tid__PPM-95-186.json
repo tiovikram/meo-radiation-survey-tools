@@ -1,0 +1,88 @@
+{
+  "document": {
+    "reference": "tid/PPM-95-186.pdf",
+    "title": "Radiation Report on: MT5C1008 (AXAF/Gulton)",
+    "date": "1995-11-29",
+    "document_number": "PPM-95-186",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co-60 gamma ray source",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "MT5C1008 (AXAF/Gulton part number 5962-8959817MTA)",
+      "manufacturer": "Micron Technology",
+      "function": "CMOS SRAM",
+      "technology": "CMOS",
+      "lot_date_code": "9421, 9515",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "All four functional tests at 10 MHz (VCC = 4.5 V x1, 5.0 V x2, 5.5 V x1) failed on all four irradiated parts after 15 krad(Si); irradiated under bias per Figure 1 (VCC = 5.0 V +/- 0.5 V, VCC/2 = 2.6 V, READ from address 0AAAA hex)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0417, 0.0806],
+          "annealing": "24 h then a further 72 h (96 h cumulative) at 25 C under bias; no recovery observed",
+          "source_quotes": [
+            {
+              "quote": "All irradiated parts passed all electrical parametric and functional tests up to and including the 10 krad irradiation level.",
+              "page": 1
+            },
+            {
+              "quote": "After the 15 krad irradiation, all four irradiated parts failed all four functional tests.",
+              "page": 1
+            },
+            {
+              "quote": "The dose rate was between 0.15 and 0.29 krads/hour (see Table II for radiation schedule).",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 15.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "DC and AC parametric tests; irradiated under bias. Parts continued to pass all parametric tests at 15 krad(Si) and through 96 h of annealing, despite failing all functional tests.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0417, 0.0806],
+          "annealing": "24 h then a further 72 h (96 h cumulative) at 25 C under bias",
+          "source_quotes": [
+            {
+              "quote": "All irradiated parts continued to pass all other electrical parametric tests.",
+              "page": 1
+            },
+            {
+              "quote": "After annealing for 24 hours at 25°C, all irradiated parts continued to fail all four functional tests, while continuing to pass all electrical parametric tests. After annealing for a total of 96 hours at 25°C, no recovery was observed.",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Part number differs from index: doc = MT5C1008 (Micron Technology), index = NT5C1008.",
+        "Testing stopped at 15 krad(Si), the first level at which functional failure appeared, so the functional failure level is bracketed only as 10 < x <= 15 krad(Si).",
+        "Table II per-step dose rates are 0.15, 0.18, 0.15, 0.16 and 0.29 krad/hour, consistent with the narrative range; converted to 0.0417-0.0806 rad(Si)/s.",
+        "Table IV row 4 (VOL) is labelled with unit mV and spec limits 0.0-400 while Table III gives VOL limits of >0.0 V / <0.4 V; the Table IV values (113-116) are millivolts, consistent.",
+        "Quoted page numbers are PDF page indices."
+      ],
+      "notes": "5 parts total: 4 irradiated (SN 150-153) and 1 control. Radiation levels 2.5, 5, 7.5, 10 and 15 krad(Si), cumulative. Table IV declares the radiation-sensitive parameters to be FUNC1, FUNC2, FUNC3 and FUNC4 (all four functional tests), all showing P through 10 krad(Si) and F at 15 krad(Si) and through both anneal steps. No radiation tolerance/hardness was guaranteed by the manufacturer."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Scanned document read visually. Table IV parametric means were legible but are not tolerance data; only the pass/fail structure and the narrative summary are recorded."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

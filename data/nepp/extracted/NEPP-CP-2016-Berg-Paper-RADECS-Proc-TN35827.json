@@ -1,0 +1,139 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/28343/NEPP-CP-2016-Berg-Paper-RADECS-Proc-TN35827.pdf",
+    "title": "The Effects of Race Conditions when Implementing Single-Source Redundant Clock Trees in Triple Modular Redundant Synchronous Architectures",
+    "date": "2016-10-01",
+    "document_number": "TN35827 (RADECS 2016 Conference Proceedings)",
+    "authors": ["Melanie D. Berg", "Hak S. Kim", "Anthony D. Phan", "Christina M. Seidlick", "Kenneth A. LaBel", "Jonathan A. Pellish", "Michael J. Campola"],
+    "test_facility": "Texas A&M University Cyclotron Institute, room temperature",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "XC7K325T-1FBG900 Kintex K7",
+      "manufacturer": "Xilinx",
+      "function": "Kintex-7 SRAM-based FPGA, 28 nm process; device under test running three versions of the NEPP counter-array design (200 8-bit counters each): no-TMR reference, DTMR and GTMR",
+      "technology": "28 nm SRAM-based FPGA",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-9,
+          "xs_at_let_mev_cm2_mg": 10.0,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Configuration-memory SEU cross section per configuration bit at LET above ~4 MeV.cm2/mg, where the Figure 6 curve has plateaued. The device has roughly 3.3e7 configuration bits, so this corresponds to about 3.3e-2 cm2 per device. Room temperature, TAMU heavy ions.",
+          "source_quotes": [
+            {"quote": "This is because there are roughly 3.3x107 configuration bits with a σSEU of 1.0x10-9cm2/bit (as shown in Fig. 6). It is noted that each design only utilizes a percentage of the configuration bits.", "page": 5},
+            {"quote": "Fig. 6: Heavy-ion data representing configuration SEU cross-section (σSEU) versus linear energy transfer (LET).", "page": 4},
+            {"quote": "There are roughly 3.3x107 configuration bits in the Kintex-7 XC7K325T [8].", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 1.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "design",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "No-TMR counter-array reference design: global (system-level) SEUs first observed at LET 1.8 MeV.cm2/mg, the lowest LET reported. Observed failures were small perturbations, attributed mostly to SETs in low leaf clock-tree buffers rather than configuration upsets. Room temperature.",
+          "source_quotes": [
+            {"quote": "During testing a variety of no-TMR reference designs [6][11], global SEUs are first observed at 1.8MeVcm2/mg. However, the observed system failures were small perturbations.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 1.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "design",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "GTMR (global TMR, redundant clock trees) counter-array design: system failures observed at LET 1.8 MeV.cm2/mg, the lowest LET reported. GTMR mean fluence to failure is about a decade higher than the no-TMR design at this LET, which the authors read as pockets of broken mitigation windows caused by clock skew.",
+          "source_quotes": [
+            {"quote": "Fig. 5 shows GTMR is affected at an LET = 1.8MeVcm2/mg. Hence, it is assumed that due to Tskew, GTMR has broken MWs. Because there is a decade of difference between GTMR and no-TMR MFTF, suggests that not every MW in the GTMR design is broken.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 1.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-6,
+          "xs_at_let_mev_cm2_mg": 1.8,
+          "xs_basis": "design",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "DTMR (distributed TMR, single clock tree) counter-array design: no SEU system failures observed at LET 1.8 MeV.cm2/mg up to a fluence of 1e6 particles/cm2. Limiting cross section 1/1e6 = 1.0E-06 cm2/design derived from the stated run fluence.",
+          "source_quotes": [
+            {"quote": "At LET equal to 1.8MeVcm2/mg, as shown in Fig. 5, no SEU system failures were observed with DTMR counters up to a particle fluence of 1x106cm2/mg.", "page": 4},
+            {"quote": "All MFTF tests were run up to a fluence of 1x106 particles/cm2.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "The configuration-bit cross section 1.0e-9 cm2/bit is quoted in the text as characterising the plateau of Fig. 6 for LET > 4; the exact LET at which it applies is not stated, so xs_at_let_mev_cm2_mg is set to 10 (a point on the plateau) and this is an approximation. Figure 6 shows the plateau running from roughly LET 6 to 41.",
+        "Mean-fluence-to-failure (MFTF) values in Figure 5 were NOT read numerically: the y-axis tick labels are ambiguous in the source PDF (a '1x10^9' label appears between 1x10^6 and 1x10^4, which is inconsistent), so per-LET MFTF numbers cannot be resolved reliably. Only the statements the text makes explicitly are recorded.",
+        "MFTF is the reciprocal of the average SEU cross section per design, per the paper's own definition; consumers wanting design-level cross sections must invert MFTF, which is not extracted here.",
+        "Source text at page 4 writes the DTMR fluence unit as '1x106cm2/mg' - clearly a typo for particles/cm2 (the bullet on the same page gives 'a fluence of 1x106 particles/cm2').",
+        "The thresholds at LET 1.8 for no-TMR and GTMR are upper bounds only because 1.8 is the lowest LET reported; the true thresholds may be lower.",
+        "This is a design-methodology paper: the reported cross sections are design-level (per counter-array design) except the configuration-bit value, and depend on the TMR scheme, not only on the device.",
+        "Index part string is 'XC7K325T-1FBG900 Kintex K7'; the paper writes 'Xilinx Kintex-7 FPGA (XC7K325T-1FBG900)'."
+      ],
+      "notes": "Three designs under analysis on one device: no-TMR reference, DTMR (single clock tree) and GTMR (redundant clock trees), each 200 8-bit counters. Conclusion: GTMR/XTMR is an ineffective and unreliable mitigation solution on large commercial SRAM FPGAs because of uncontrollable clock skew between redundant clock domains; DTMR is recommended instead. Qualitative LET-band findings: at 2 < LET < 4 DTMR and GTMR MFTF are statistically equivalent; at LET > 4 GTMR approaches no-TMR as configuration SEUs dominate; at LET > 10 DTMR also starts to break down toward no-TMR levels as global-route SETs and configuration MBUs increase."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Most of the paper's quantitative content is mitigation-scheme comparison (MFTF vs LET) rather than device parameters; only four extractable SEE records result."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

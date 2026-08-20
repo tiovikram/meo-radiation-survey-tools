@@ -1,0 +1,73 @@
+{
+  "document": {
+    "reference": "G06APR_AD1671_TID.pdf",
+    "title": "Total Dose Test Report: AD1671 12-bit Analog-to-Digital Converter (Analog Devices)",
+    "date": "2006-05-03",
+    "document_number": "G06APR_AD1671_TID",
+    "authors": ["Jim Forney", "Hak Kim", "Stephen Buchner"],
+    "test_facility": "NASA/GSFC gamma (Co60) facility",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "AD1671",
+      "manufacturer": "Analog Devices",
+      "function": "12-bit Analog-to-Digital Converter",
+      "technology": "BiCMOS",
+      "lot_date_code": "0512",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 48.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Eight parts irradiated under bias with gamma rays; one unbiased control (SN 9). Dose levels 5, 10, 15, 20, 30 and 48 krad(Si). Icc, Vout, Iout, bipolar zero error, gain error, INL and DNL all remained within their stated limits through 48 krad(Si).",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Dose Levels (krad (Si))    5, 10, 15, 20, 30, and 48 | Target dose rate (rad (Si)/sec)   0.02", "page": 2},
+            {"quote": "Radiation caused very little changes in the electrical and operational parameters. Noise masked some of the measurements because we did not use printed circuit boards due to time constraints so that their values appear to be out of specification.", "page": 6},
+            {"quote": "Table IV Icc (A) as a Function of Total Dose (Max. = 0.068 A) ... 48 0.053 0.053 0.053 0.052 0.053 0.053 0.053 0.052 0.053", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Under bias. Power Supply Rejection Ratio (+0.25 and -0.25), stated max 4 LSB: DUT#5 and DUT#6 read 5 LSB at 20 krad(Si) (+0.25 column) and DUT#4/DUT#5 read 5 LSB (-0.25 column); by 30 krad(Si) all eight parts read 4-7 LSB (mean 4.875 / 5.6) and at 48 krad(Si) 5-9 LSB (mean 6.0 / 6.8).",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Table VIII Power Supply Rejection Ratio (+0.25) as a Function of Total Dose (Max. = 4 LSB) ... 20 0.000 0.000 0.000 0.000 5.000 5.000 0.000 0.000 1.250 | 30 0.000 4.000 5.000 5.000 7.000 7.000 6.000 5.000 4.875 | 48 5.000 5.000 6.000 6.000 8.000 7.000 6.000 5.000 6.000", "page": 4},
+            {"quote": "Table IX Power Supply Rejection Ratio (-0.25) as a Function of Total Dose (Max. = 4 LSB) ... 20 0 0 0 5 5 0 0 0 1.3 | 30 4 5 5 7 7 6 6 5 5.6 | 48 5 6 6 9 9 7 7 5 6.8", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Contradiction: Tables VIII and IX show Power Supply Rejection Ratio exceeding its stated max of 4 LSB from 20 krad(Si) (2 of 8 parts) and on all 8 parts by 30-48 krad(Si), while the conclusion states 'Radiation caused very little changes' and attributes apparent out-of-spec values to board noise. Both readings recorded; the two tid[] entries are alternative interpretations of the same data set and must not be counted as independent findings.",
+        "Table III (1-bit errors) and Table XIII (DNL, max 1 bit = 2.4 mV) show pre-irradiation values already at or above their stated limits (DNL 2.05-2.46 at 0 krad), which the report attributes to measurement noise from the non-PCB test fixture.",
+        "Table XII (INL) is annotated 'The data in the two shaded areas should be neglected' but the shading is not recoverable from the text layer.",
+        "Table V is labelled '-Icc(A) ... (Negative Sign Missing)' and contains values identical to Table IV.",
+        "Bias voltage during irradiation is not stated numerically."
+      ],
+      "notes": "Nine parts total (8 irradiated, 1 control). The report declares no explicit pass/fail level. The at_least 48 krad(Si) entry reflects the author's conclusion; the failed_at 20 krad(Si) entry reflects the PSRR table read strictly against its printed 4 LSB limit."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

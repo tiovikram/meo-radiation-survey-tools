@@ -1,0 +1,290 @@
+{
+  "document": {
+    "reference": "T091603_CRAM.pdf",
+    "title": "Heavy Ion Testing of the BAE Chalcogenide Nonvolatile Memory Test Chip (CTCV)",
+    "date": "2004-06-07",
+    "document_number": "T091603_CRAM",
+    "authors": ["Timothy Oldham", "Hak Kim", "John Rodgers"],
+    "test_facility": "Texas A&M University cyclotron, 15 MeV/nucleon",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "CTCV chalcogenide technology characterization vehicle test chip",
+      "manufacturer": "BAE Systems",
+      "function": "Chalcogenide (phase change) nonvolatile memory test chip; four 64K-cell arrays, array B single-ended sense (64K bits), array D differential (32K bits)",
+      "technology": "BAE 0.5-micron chalcogenide phase-change",
+      "lot_date_code": "Spring 2002 fabrication; samples w5/mod6 (array B) and 11461 (array D)",
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 367.0,
+          "bound": "characterised_to",
+          "dose_unit": "rad(Si)",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Cumulative dose accumulated by sample w5/mod6/B over heavy-ion SEE runs 1-41 (Au and Xe); no TID characterisation performed",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "41  w5/mod6/B  BAE  65536  3.3  25  625K  Dyn. Write 1  Xe  1176  54.9  92  1.69E+05  9.98E+06  0  2749  2.76E-03  4.20E-08  8.79E+03  3.67E+05", "page": 4},
+            {"quote": "Exposure  Sample  Mfg  # of bits  Vdd  Temp  Freq  Test  Pattern  Ion  E(MeV)  LET(eff)  Range  Flux  Fluence  Angle  Errors  Xsec  Xsec per FF  TID  TID(cum)", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 183.0,
+          "bound": "characterised_to",
+          "dose_unit": "rad(Si)",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Cumulative dose accumulated by sample 11461 (array D) over heavy-ion SEE runs 23-35 (Au); no TID characterisation performed",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "35  11461  BAE  32768  3.3  25  0  Static  1  Au  1695  116  67  6.90E+04  9.99E+06  40  0  0.00E+00  0.00E+00  1.86E+04  1.83E+05", "page": 4}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 116.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 116.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Static tests (pattern written, sample irradiated, stored pattern read afterwards), arrays B and D, Vdd = 3.3 V and 0 V, 25 C, Au and Xe up to effective LET 116",
+          "source_quotes": [
+            {"quote": "There were no unambiguous static errors observed at any point in the testing. In the first set of static tests on Array B of the first sample, no static errors were observed, with Au ions normally incident (LET =89). On Array D of the second sample, no errors were observed at the highest LET (116), where one would most expect them.", "page": 2},
+            {"quote": "A few apparent static upsets were observed, but they were probably due to this noise. For Array D, for example, all the upsets were at lower LET than the tests with no upsets.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 55.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-5,
+          "xs_at_let_mev_cm2_mg": 89.0,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Array B dynamic read, false read of zeroes as ones (cell contents unchanged), Vdd = 3.3 V, 625 kHz, 25 C, Au at LET 89",
+          "source_quotes": [
+            {"quote": "At LET = 89, we observed about 200 false read errors (zeroes read as ones) for each exposure of 107 particles/cm2, but no false reads of ones. At LET = 55, the number of errors was reduced by perhaps 40%. That is, the SET cross-section for false reads is about 2E-5 at LET =89, and about 1.2E-5 at LET = 55. The lowest LET used in this test was 55, so the only conclusion we can draw about the threshold is that it was less than 55.", "page": 2},
+            {"quote": "9 w5/mod6/B BAE 65536 3.3 25 625K Dyn. Read 0 Au 1695 88.6 91 6.02E+04 9.99E+06 0 203 2.03E-05 3.10E-10 1.42E+04 1.03E+05", "page": 4}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 55.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.2e-5,
+          "xs_at_let_mev_cm2_mg": 55.0,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Array B dynamic read, false read of zeroes as ones, Vdd = 3.3 V, 625 kHz, 25 C, Xe at LET 54.9",
+          "source_quotes": [
+            {"quote": "That is, the SET cross-section for false reads is about 2E-5 at LET =89, and about 1.2E-5 at LET = 55.", "page": 2},
+            {"quote": "36  w5/mod6/B  BAE  65536  3.3  25  625K  Dyn. Read 0  Xe  1176  54.9  92  7.47E+04  9.99E+06  0  144  1.44E-05  2.20E-10  8.78E+03  3.23E+05", "page": 4}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 89.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.0e-10,
+          "xs_at_let_mev_cm2_mg": 89.0,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Array B, single false write observed during a read (a one rewritten to a zero), Au LET 89, total fluence at LET >= 89 was 2.2E8 particles",
+          "source_quotes": [
+            {"quote": "We also observed one false write, of a one to a zero, very similar to the BAE result. In this case, the LET was 89, and the total fluence at LET = 89 or greater", "page": 2},
+            {"quote": "was 2.2E8 particles, so the cross-section is about 5E-10, and the threshold LET is 89.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.99e-5,
+          "xs_at_let_mev_cm2_mg": 89.0,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Array B dynamic write, read/write zero errors (zeroes read as ones), Vdd = 3.3 V, 625 kHz, 25 C, Au LET 88.6; runs 11/15/16 gave 1.82E-5, 2.08E-5, 1.99E-5",
+          "source_quotes": [
+            {"quote": "16  w5/mod6/B  BAE  65536  3.3  25  625K  Dyn. Write  0  Au  1695  88.6  91  1.28E+05  1.00E+07  0  199  1.99E-05  3.04E-10  1.42E+04  2.02E+05", "page": 4},
+            {"quote": "At LET = 89, about 80-90 read/write zero (zeroes read as ones) errors were observed for each exposure. At LET = 55, this error rate was reduced by a factor of 2-3.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.48e-5,
+          "xs_at_let_mev_cm2_mg": 54.9,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Array B dynamic write, read/write zero errors (zeroes read as ones), Vdd = 3.3 V, 625 kHz, 25 C, Xe LET 54.9",
+          "source_quotes": [
+            {"quote": "40  w5/mod6/B  BAE  65536  3.3  25  625K  Dyn. Write 0  Xe  1176  54.9  92  1.18E+05  1.00E+07  0  148  1.48E-05  2.26E-10  8.85E+03  3.58E+05", "page": 4}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.7e-6,
+          "xs_at_let_mev_cm2_mg": 88.6,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Array D (differential, 32768 bits, sample 11461) dynamic read of ones, Vdd = 3.3 V, 625 kHz, 25 C, Au LET 88.6; a repeat run at the same condition gave 0 errors",
+          "source_quotes": [
+            {"quote": "30  11461  BAE  32768  3.3  25  625K Dyn. Read  1  Au  1695  88.6  91  6.10E+04  1.00E+07  0  27  2.70E-06  8.24E-11  1.42E+04  1.03E+05", "page": 4},
+            {"quote": "We also observed some read one errors in Array D. In the differential configuration, one cell is written with the data true, and one cell is the data complement.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.01e-4,
+          "xs_at_let_mev_cm2_mg": 88.6,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Array D (sample 11461) dynamic write of ones, Vdd = 3.3 V, 625 kHz, 25 C, Au LET 88.6; 7000 errors dominated by bit 5 (2282 of them)",
+          "source_quotes": [
+            {"quote": "32  11461  BAE  32768  3.3  25  625K Dyn. Write  1  Au  1695  88.6  91  6.51E+04  9.99E+06  0 7000  7.01E-04  2.14E-08  1.42E+04  1.32E+05", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 116.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-8,
+          "xs_at_let_mev_cm2_mg": 116.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Array B, 6E7 particles/cm2 at effective LET 116 (Au at 40 degrees), Vdd = 3.3 V, 25 C",
+          "source_quotes": [
+            {"quote": "No latch-up (SEL) was observed at any point in the testing. The highest LET used in testing was 116, and the total number of particles, at LET = 116, was 6x107/cm2 for array B. Therefore, the maximum SEL cross-section is less than 2E-8 at LET =116.", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "part number differs from index: doc=CTCV chalcogenide test chip (BAE) index='CRAM test chip'",
+        "narrative says 'about 200 false read errors ... for each exposure' but the same paragraph reports the LET=55 reduction as 'perhaps 40%'; table runs 9/10 give 203 and 229 errors (2.03E-5, 2.30E-5), consistent",
+        "narrative says 'At LET = 89, about 80-90 read/write zero errors were observed for each exposure' but Table 1 dynamic-write-zero runs 11/15/16 show 182, 208 and 199 errors; recorded the table value and flagged the disagreement",
+        "narrative false-read cross-section at LET 55 is 1.2E-5 while Table 1 run 36 gives 1.44E-5 for the same condition",
+        "false-write cross-section printed as 'about 5E-10' from 1 event in 2.2E8 particles/cm2; 1/2.2E8 = 4.5E-9, so the printed value appears to be off by about an order of magnitude (or is per-flip-flop/per-bit rather than per device) - recorded as printed",
+        "SEU limiting cross-section 1E-7 derived as 1/fluence from the 1.0E7 particles/cm2 static exposures at LET 116 (runs 17-20, 34-35); derived-from-fluence",
+        "TID column units not labelled in Table 1; verified as rad(Si) by arithmetic (1E7 cm-2 x 88.6 MeV cm2/mg x 1.602E-8 = 1.42E4 rad, matching the tabulated per-run TID)",
+        "runs 2, 8, 12, 22, 26, 33 marked BAD RUN / errors with beam blocked / data file missing and were excluded",
+        "three of sixteen bits per word (bits 5, 9, 12) malfunctioned and produced errors with the beam blocked; the authors delete them from the discussion",
+        "cited heritage: BAE previously observed no upsets under any condition up to LET = 98 (not this document's measurement)"
+      ],
+      "notes": "Engineering samples, not product. Static (non-volatile stored data) response is hard to LET 116; all observed errors are read/write-path transients (false reads, one false write) that do not corrupt the stored cell except in the single false-write case."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

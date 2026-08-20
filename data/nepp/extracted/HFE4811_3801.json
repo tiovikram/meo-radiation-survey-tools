@@ -1,0 +1,183 @@
+{
+  "document": {
+    "reference": "HFE4811_3801.pdf",
+    "title": "Transient SEUs in a Fiber Optic System for Space Applications",
+    "date": null,
+    "document_number": "SEP-6",
+    "authors": ["Ken LaBel", "E. G. Stassinopoulos", "G. J. Brucker"],
+    "test_facility": "Brookhaven National Laboratory Single Event Upset Test Facility (SEUTF) heavy ions; Harvard University proton cyclotron (90, 148, 160 MeV)",
+    "modality": "scanned",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "HFE3801-002",
+      "manufacturer": "Honeywell",
+      "function": "Opto-electric fiber optic receiver (PIN photodiode plus bipolar IC)",
+      "technology": "PIN photodiode + bipolar IC",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 1.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 7.2e-02,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Worst-case DYNAMIC input pattern (100 kHz square wave) at 100 kHz system operating frequency; heavy ions C-12 (LET 1.44), F-19 (3.38), Cl-35 (11.5), Ni-58 (26.6), I-127 (59.7) MeV*cm2/mg; ion beam angle to the DUT was 30 degrees or greater in all cases; data filtered to incident angles <= 45 degrees to remove fiber/potting shielding artefacts (Figure 3). Transient duration about 5 microseconds (half the 10 us square-wave period)",
+          "set_duration_us": 5.0,
+          "source_quotes": [
+            {"quote": "The threshold Linear Energy Transfer (LET) for the receiver was determined to be 1.6 MeV.cm2/mg for the three input signals used in the tests, which were: a continuous high state, a low state, and a 100 kH square wave.", "page": 2},
+            {"quote": "It can be seen that the asymptotic cross section (s_asym) is 7.2 E-2 cm2/device. The low LET ion data were used in Figure 4 to define the threshold LET. These are unfiltered data for the average values of both receiver samples. Although the curves for the three input patterns are not smooth, the threshold appears to be 1.6 MeV.cm2/mg for all three.", "page": 4},
+            {"quote": "Figure 3. Filtered cross sections versus LET of receiver worst case dynamic pattern.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 1.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "STATIC input patterns (continuous high state and continuous low state); same threshold LET of 1.6 MeV*cm2/mg as the dynamic case. Static transients lasted about 6 microseconds; the low-state optical SEU appears as a high TTL signal, the transient response being a high-to-low TTL transition",
+          "set_duration_us": 6.0,
+          "source_quotes": [
+            {"quote": "As shown in Figure 8a and b, both the dynamic and the static test conditions produced transients with durations of about 5 and 6 microseconds, respectively.", "page": 4},
+            {"quote": "The threshold Linear Energy Transfer (LET) for the receiver was determined to be 1.6 MeV.cm2/mg for the three input signals used in the tests, which were: a continuous high state, a low state, and a 100 kH square wave.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 160.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Proton test at Harvard cyclotron, energies 90, 148 and 160 MeV, dynamic square-wave input only, two receiver samples. Upsets were observed and cross-sections plotted in Figure 9, but the numeric values are not tabulated and the log axis of the scanned figure cannot be resolved. A pronounced DECREASE in cross-section at 160 MeV was observed in both samples",
+          "source_quotes": [
+            {"quote": "Protons were provided by the Harvard cyclotron at energies of 90, 148 and 160 MeV. The test procedures were the same as described above. Two samples of the receiver and transmitter were tested. Only the dynamic square wave input was used in the proton tests.", "page": 2},
+            {"quote": "Figure 9 shows a plot of the error cross sections versus proton energy for the two receiver samples and the dynamic test condition. Note the decrease of cross sections for the 160 MeV protons.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "saturated_xs_cm2 7.2e-02 cm2/device is the report's stated asymptotic cross section (s_asym) taken from the filtered Figure 3 curve for the worst-case dynamic pattern; it is a fitted/asymptotic value read alongside a plot, not a tabulated measurement",
+        "No numeric cross-section table appears anywhere in this document; every cross-section is published only as a log-log plot (Figures 2-7, 9, 10). Proton cross-sections from Figures 9 and 10 are NOT extracted because the scanned log axes cannot be resolved",
+        "Raw (unfiltered) cross-section curves show a non-physical saw-tooth shape caused by the optical fiber and hand potting partially shielding the die; only data for incident angles <= 45 degrees were retained after filtering, and the Iodine data were eliminated entirely by that filter",
+        "The receiver was the most sensitive part type in the system and the dynamic mode the worst case",
+        "Predicted error rate of 475 SEUs/device.mission for a 3-year mission (580 km circular orbit, solar maximum, 75 mils Al spherical shielding, heavy ion flux at LET >= 1.6 of 6 particles/cm2.day) is a calculation, not a measurement",
+        "Report asserts 'these are Mrad hard devices and hence the proton irradiation does not impact the SEU results' - a TID heritage claim with no measured number, so no tid[] entry is emitted",
+        "An 'upset' here is defined as a mismatch between transmitted and received signals lasting longer than 13 ns; the report notes these are communication glitches that may or may not be seen as upsets at system level"
+      ],
+      "notes": "Receiver device HFE3801-002 (index lists it as HFE3801). Two samples irradiated with heavy ions at BNL, two samples in the proton test. Effects are transient upsets in a communication link, recorded as SEU."
+    },
+    {
+      "part_number": "HFE4811-013",
+      "manufacturer": "Honeywell",
+      "function": "Electro-optic fiber optic transmitter (GaAlAs LED plus bipolar IC)",
+      "technology": "GaAlAs LED + bipolar IC",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 13.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 3.2e-04,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Worst-case DYNAMIC input pattern (100 kHz square wave); heavy ions C-12 (LET 1.44), F-19 (3.38), Cl-35 (11.5), Ni-58 (26.6), I-127 (59.7) MeV*cm2/mg; ion beam angle 30 degrees or greater, data filtered to incident angles <= 45 degrees (Figure 6). One transmitter sample in the heavy ion test",
+          "source_quotes": [
+            {"quote": "In a similar manner, the unfiltered cross sections for the single transmitter used in the experiment are shown in Figure 5 for the three test patterns. The filtered dynamic s_asym for the transmitter is 3.2 E-4 cm2/device (see Figure 6). The threshold is difficult to define from the available data. More measurements at lower LET values need to be performed. For this work, an approximate threshold of LET = 13 was assumed (see Figure 7).", "page": 4},
+            {"quote": "Figure 6. Filtered cross sections versus LET of transmitter worst case dynamic pattern.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 160.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Proton test at Harvard cyclotron, energies 90, 148 and 160 MeV, dynamic square-wave input only, two transmitter samples. Cross-sections plotted in Figure 10 only; the decrease at 160 MeV is described as VERY steep for this component. Numeric values are not tabulated and the scanned log axis cannot be resolved",
+          "source_quotes": [
+            {"quote": "Figure 10 shows a similar plot for the transmitters (2 samples). However, for this component the decrease for 160 MeV protons was very steep.", "page": 4},
+            {"quote": "Protons were provided by the Harvard cyclotron at energies of 90, 148 and 160 MeV. ... Two samples of the receiver and transmitter were tested. Only the dynamic square wave input was used in the proton tests.", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "saturated_xs_cm2 3.2e-04 cm2/device is the report's stated filtered dynamic asymptotic cross section (s_asym) from Figure 6; a fitted/asymptotic plot value, not a tabulated measurement",
+        "let_threshold_mev_cm2_mg 13.0 is explicitly an ASSUMED approximate threshold - the report states 'The threshold is difficult to define from the available data. More measurements at lower LET values need to be performed.' It is not a measured threshold",
+        "Proton cross-sections from Figure 10 are NOT extracted: log axis unresolvable in the scan",
+        "Predicted error rate of 1.19E-2 errors/device.mission (particle flux 3.39E-2 ions/cm2.day, same orbit and shielding assumptions as the receiver) is a calculation, not a measurement",
+        "Heavy ion test used ONE transmitter sample; the proton test used two"
+      ],
+      "notes": "Transmitter device HFE4811-013. Less sensitive than the receiver; the receiver dominates the system error rate."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "The document reports both devices as parts of one fiber optic system; results for the two are given separately and are recorded as two parts[] entries, matching the index count of 2.",
+      "All cross-section data in this document exist only as scanned log-log plots. The two asymptotic cross-sections quoted in the text were extracted; the per-ion and per-proton-energy points were not, because the scanned axes cannot be read to the required precision."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

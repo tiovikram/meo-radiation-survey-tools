@@ -1,0 +1,302 @@
+{
+  "document": {
+    "reference": "120392.pdf",
+    "title": "Test Report for Heavy Ion Experiment at Brookhaven National Laboratories 12/3/92 (SEP-22): UTMC 32Kx8 SRAM, RS Encoder, Gazelle Hot Rod (SEL), Cypress 22V10 PALs",
+    "date": "1992-12-22",
+    "document_number": "SEP-22",
+    "authors": ["K. A. LaBel"],
+    "test_facility": "Brookhaven National Laboratories (BNL) Single Event Upset Test Facility (SEUTF), Tandem Van de Graaff",
+    "modality": "scanned",
+    "pages": 14
+  },
+  "parts": [
+    {
+      "part_number": "UT71256",
+      "manufacturer": "UTMC",
+      "function": "32Kx8 SRAM",
+      "technology": "Bulk CMOS/EPI, 1.2 micron, with cross-coupled resistors for SEU hardening",
+      "lot_date_code": "wafer lots 16 and 33 (two different resistor values)",
+      "sample_size": 5,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Static cell integrity test (checkerboard 55H written pre-irradiation, read back post-irradiation), 32K addresses, test circuitry at 1.3 MHz, 5.0 V. Each run 1E7 particles/cm2. 69 valid runs at LETs 50 to 120; only 6 SEUs seen in total, and the authors attribute those to a noisy ground line found post-test rather than to real upsets. LETth is defined in this report as the minimum LET to cause an effect at 1E7 particles/cm2.",
+          "source_quotes": [
+            {"quote": "Each test run had a fluence of 1E7 particles per cm2. In 69 test runs with LETs between 50 and 120, 6 SEUs were seen total.", "page": 6},
+            {"quote": "Repeatability of SEUs was impossible. The best guess is that these \"SEUs\" were caused by a noisy ground line discovered post-testing.", "page": 8},
+            {"quote": "Based on this test, LETth for these devices is > 80 with a cross-section per bit of < 3.1E-12 cm2.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": 120.0,
+          "xs_basis": "per bit",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Limiting per-bit cross-section from the same runs: < 3.1E-12 cm2/bit up to the maximum tested LET of 120 MeV-cm2/mg. Individual run cross-sections in the Appendix B log are 0.0000E+00 for every run with zero SEUs and 3.8147E-13 cm2/bit for the isolated single-SEU runs.",
+          "source_quotes": [
+            {"quote": "Based on this test, LETth for these devices is > 80 with a cross-section per bit of < 3.1E-12 cm2. Appendix B is a computer listing of the valid test runs.", "page": 8},
+            {"quote": "75      5       120 1.0000E+07     1         3.8147E-13", "page": 13}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The 3.1E-12 cm2/bit figure is stated as a limiting value (< 3.1E-12), not a measured cross-section; it is recorded with xs_bound 'limiting' and reported in the second see[] record only because the schema has no dedicated limiting heavy-ion cross-section field.",
+        "The 6 observed SEUs are attributed by the authors to a noisy ground line rather than to real radiation events; the individual run cross-sections of 3.8147E-13 cm2/bit are therefore artefacts.",
+        "Report abstract table lists the part as 'UT7156' while the results text says 'UTMC 71256' and the index says 'UT71256'; the correct UTMC 32Kx8 SRAM part number is UT7C1256/UT71256.",
+        "Sample size: five distinct DUT numbers (2, 3, 4, 5) appear in the Appendix B run log, spanning wafer lots 16 and 33; the exact sample count is not stated in the text."
+      ],
+      "notes": "Ions: Ni-58 (271 MeV, LET 26.4), I-127 (323.5 MeV, LET 59.7), Au-197 (342.7 MeV, LET 81.9), with additional LET values obtained by varying angle of incidence. Power supply current monitored throughout each run for latchup. Conclusion: 'UTMC SRAMs - these devices are SEU hard and are recommended for all space mission usage.'"
+    },
+    {
+      "part_number": "RS Encoder",
+      "manufacturer": "UTMC / NASA VLSI Design Center",
+      "function": "Reed-Solomon Data and Command Encoding ASIC",
+      "technology": "Bulk CMOS/EPI (new part on rad hard process)",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 38.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.5e-4,
+          "xs_at_let_mev_cm2_mg": 120.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Full set of test vectors from a pattern generator, test circuitry at 1.0 MHz and 5.0 V, fluence 1E7 particles/cm2 per run, two device samples. LET threshold approximately 38 MeV-cm2/mg (10% threshold approximately 58). The device cross-section does NOT saturate over the tested range: 6.5E-4 cm2 is the maximum measured cross-section, at LET = 120, not a saturated cross-section.",
+          "source_quotes": [
+            {"quote": "The RS Encoder tested well. Fluences were 1E7 particles/cm2 with a 5.0V power supply voltage. Graph 1 is the typical log-linear graph of the raw data for two device samples. Graph 2 is the linear-linear plot of the same data.", "page": 8},
+            {"quote": "LETth is approximately 38 (the 10% threshold is ~58). Graph 2 shows that a maximum device cross-section is not reached. The maximum cross-section (LET=120) is 6.5E-4 cm2.", "page": 8}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "6.5E-4 cm2 is explicitly NOT a saturated cross-section - the report states saturation is not reached - so it is recorded as xs_at_let_cm2 at LET 120 with saturated_xs_cm2 left null.",
+        "LETth of 38 and the 10% threshold of ~58 are stated as approximate, read from Graphs 1 and 2.",
+        "Power supply current was monitored for latchup during the RS Encoder runs but no latchup result is stated, so no SEL record is emitted."
+      ],
+      "notes": "Test organisation: University of New Mexico. Test circuitry included a Built-in-Test (BIT) node for system verification and an external error counter. Graph 1 (log-linear, page 9) shows the raw device cross-section rising from about 1E-7 cm2 near LET 38-40 to about 6E-4 cm2 at LET 115-120. Conclusion: 'UTMC RS Encoder - these devices are fairly SEU hard. They are usable for all LEO missions. Orbits above the geomagnetic cutoff have a finite probability of SEU, however, it is very slight (<1 per 100 years).'"
+    },
+    {
+      "part_number": "PALC22V10C-15DMB / PALC22V10D-15DMB",
+      "manufacturer": "Cypress",
+      "function": "22V10 Programmable Array Logic (PAL)",
+      "technology": "CMOS (bulk CMOS and CMOS EPROM variants)",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 26.4,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Both device types latched up at the initial LET offering of 26.4 (Ni-58 at normal incidence) as soon as the beam was placed on the devices. PALs programmed with typical logic circuits; test inputs from a PC-based Omnilab to the DUT and a reference device with outputs compared for errors; test circuitry at nominally 1.0 MHz. The authors state the SEL LET threshold is much less than 26.",
+          "source_quotes": [
+            {"quote": "The Cypress 22V10 results were interesting. Two device types, PALC22V10C-15DMB (CMOS) and PALC22V10D-15DMB, latched up at the initial LET offering of 26.4 as soon as the beam was placed on these devices.", "page": 8},
+            {"quote": "SEL LETth is << 26. And SEU threshold is presumed to be even lower. Based on the initial result, no further tests were performed on this device.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 26.4,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "After power-resetting the devices, permanent errors were discovered in both types, which the authors describe as akin to SEUs causing reprogramming of the devices. The SEU threshold is presumed to be lower still than the SEL threshold; no cross-section was obtained because testing was stopped after the initial result.",
+          "source_quotes": [
+            {"quote": "After power resetting the devices, permanent errors were discovered in both types (this is akin to SEUs causing reprogramming of the devices). SEL LETth is << 26. And SEU threshold is presumed to be even lower.", "page": 8}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The SEU threshold is 'presumed to be even lower' than the SEL threshold - a presumption, not a measurement; recorded as an upper bound at the only LET tested (26.4).",
+        "No fluence, cross-section or number of events is reported for these two device types; testing was abandoned after the initial latchup."
+      ],
+      "notes": "The document's index part name is '22V10'; three 22V10 variants were tested (bulk CMOS, CMOS EPROM and BiCMOS) with markedly different results, so the two CMOS variants that latched up are kept together in this entry and the BiCMOS PALC22V10C-10 is a separate parts[] entry."
+    },
+    {
+      "part_number": "PALC22V10C-10",
+      "manufacturer": "Cypress",
+      "function": "22V10 Programmable Array Logic (PAL)",
+      "technology": "BiCMOS (bipolar and CMOS)",
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Two of three samples exhibited no SELs or SEUs up to LET 120 with a fluence of 1E7 particles/cm2. The third sample showed sporadic signs of SEL at varying LETs, which the authors attribute to a bad die bond seen post-test on a microscope, caused by delidding for test. PALs programmed with typical logic circuits, test circuitry at nominally 1.0 MHz.",
+          "source_quotes": [
+            {"quote": "However, the PALC22V10C-10 performed much differently. This is a BiCMOS (Bipolar and CMOS) device. Two samples of the device exhibited no SELs or SEUs up to LET values of 120 with a fluence of 1E7 particles/cm2. The third sample showed sporadic signs of SEL at varying LETs, however, this was probably due to a bad die bond (seen post-test on a microscope) from delidding of the device for test purposes.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Two of three samples exhibited no SEUs up to LET 120 with a fluence of 1E7 particles/cm2.",
+          "source_quotes": [
+            {"quote": "Two samples of the device exhibited no SELs or SEUs up to LET values of 120 with a fluence of 1E7 particles/cm2.", "page": 8}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "One of three samples showed sporadic SEL at varying LETs; the authors discount it as a delidding-induced bad die bond. This is a contradiction with the no-SEL result and is recorded here rather than as a separate SEE record."
+      ],
+      "notes": "Conclusion: 'Cypress PALs - PALC22V10C-10 appears usable from SEU concerns. Total dose testing is now recommended.'"
+    },
+    {
+      "part_number": "Hot Rod TX/REC",
+      "manufacturer": "Gazelle",
+      "function": "High-speed communications transmit and receive pair",
+      "technology": "GaAs",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Latchup-only test - the part was tested for latchup only, no functional monitoring. No signs of SEL at LETs up to 120 MeV-cm2/mg.",
+          "source_quotes": [
+            {"quote": "IV.  GAZELLE HOT ROD\\n\\nThis part was tested for latchup only.", "page": 6},
+            {"quote": "These devices exhibited no signs of SEL at LETs up to 120.", "page": 11}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "No fluence per run, sample size or lot code is stated for this part, so no limiting cross-section can be computed."
+      ],
+      "notes": "Conclusion: 'Gazelle Hot Rod - Passed SEL concerns, further SEU testing is required.' No SEU data - the device was not monitored functionally."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 4 parts (22V10, Hot Rod TX/REC, RS Encoder, UT71256); 5 parts[] entries are emitted because the index's single '22V10' covers three distinct Cypress part numbers with contradictory results - the CMOS PALC22V10C-15DMB / PALC22V10D-15DMB (latched up at LET 26.4) and the BiCMOS PALC22V10C-10 (no SEL or SEU to LET 120). Merging them would report a single device as both latchup-prone and latchup-free."
+    ],
+    "parts_claimed_by_index": 4
+  }
+}

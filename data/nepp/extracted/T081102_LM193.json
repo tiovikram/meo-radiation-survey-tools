@@ -1,0 +1,144 @@
+{
+  "document": {
+    "reference": "T081102_LM193.pdf",
+    "title": "Heavy Ion Transient and Latch-up Test Results for the Texas Instruments LM193 (DRAFT, Synopsis V1.0)",
+    "date": "2002-09-30",
+    "document_number": "T081102_LM193",
+    "authors": [
+      "Anthony Sanders",
+      "Jim Howard",
+      "Robert Reed",
+      "Jim Forney"
+    ],
+    "test_facility": "Texas A&M University Single Event Upset Test Facility",
+    "modality": "text",
+    "pages": 14
+  },
+  "parts": [
+    {
+      "part_number": "LM193",
+      "manufacturer": "Texas Instruments",
+      "function": "Dual Differential Comparator",
+      "technology": null,
+      "lot_date_code": "0145",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 98.6,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Room temperature, Vcc = +/-12 V, 2 V differential between inputs; Ne/Ar/Xe, effective LET up to 98.6 (Xe at 60 deg); fluence 1.68E5 to 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "The devices were exposed from a fluence of 1.68 x 105 to 1 x 107 particles/cm2 of the Neon, Argon, and Xenon ions with no single event latchups.",
+              "page": 4
+            },
+            {
+              "quote": "The Texas Instruments LM193 is considered to have an LET threshold for latchup greater than 98.6 MeV-cm2/mg.",
+              "page": 4
+            },
+            {
+              "quote": "In summary, the LM193 is considered to have an LET threshold for latchup greater than 98.6 MeV-cm2/mg.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 2.0,
+          "saturated_xs_cm2": 0.001,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Low output condition (output = 0 V), Vcc = 12 V, V- = 2 V, V+ = 1.5 or 1.8 V; room temperature",
+          "source_quotes": [
+            {
+              "quote": "The top curve, low output conditions, shows the smallest impact. The threshold for events in this condition is approximately 2MeV-cm2/mg and a saturation cross-section of approximately 1 x 10-3 cm2.",
+              "page": 6
+            },
+            {
+              "quote": "For single event transients, the approximate LET threshold for low output is approximately 2MeV-cm2/mg and the device saturation cross section is 1 x 10–3 cm2.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 5.0,
+          "saturated_xs_cm2": 0.0002,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "High output condition (output = 5 V), Vcc = 12 V, V- = 2 V, V+ = 2.1 / 2.3 / 2.5 V; room temperature",
+          "source_quotes": [
+            {
+              "quote": "The bottom curve, high output conditions, shows the largest impact. The threshold for events in this condition is approximately 5MeV-cm2/mg and a saturation cross-section of approximately 2 x 10-4 cm2.",
+              "page": 6
+            },
+            {
+              "quote": "The approximate LET threshold of 5MeV-cm2/mg, and device saturation cross-section of 2 x 10–4 cm2 is seen for the high output conditions.",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Document is marked DRAFT on every page.",
+        "Narrative is internally inconsistent: the low-output condition is described as showing 'the smallest impact' yet is assigned the larger saturation cross-section (1E-3 cm2) and lower threshold (2) than the high-output condition described as 'the largest impact' (2E-4 cm2, threshold 5).",
+        "Table 1 cross-sections do not reach the quoted saturation values consistently: the largest tabulated low-output cross-section is 8.23E-04 cm2 and the largest high-output value is 1.46E-03 cm2, the reverse of the narrative assignment.",
+        "Table 1 (cont.) on page 5 contains a second block of rows all labelled V+ = 2.1 V with different transient counts; the test method lists V+ = 1.5, 1.8, 2.1, 2.3 or 2.5 V, so one of these blocks is most likely V+ = 2.5 V mislabelled.",
+        "Text states Vcc = +/-12 Volts while Table 1 lists Vcc = 12 Volts.",
+        "Authors note possible dosimetry errors around 45 MeV-cm2/mg / 1E-5 cm2 in the low-output curve.",
+        "Results are explicitly application-specific to the MLA project test setup."
+      ],
+      "notes": "Device categorised as Category 2: recommended for NASA/GSFC spaceflight use but may require mitigation. Transient pulse heights up to ~5 V with FWHM widths under ~1.5 us."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

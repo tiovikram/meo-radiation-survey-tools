@@ -1,0 +1,152 @@
+{
+  "document": {
+    "reference": "B030302_LM2651.pdf",
+    "title": "Heavy ion Single Event Effects test of Switching regulator LM2651 from National Semiconductor",
+    "date": "2002-03-21",
+    "document_number": "B030302_LM2651",
+    "authors": [
+      "Christian Poivey",
+      "Zoran Kahric"
+    ],
+    "test_facility": "Brookhaven National Laboratories (BNL) heavy ions, March 2002",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "LM2651MTC-ADJ",
+      "manufacturer": "National Semiconductor",
+      "function": "1.5A high efficiency synchronous switching regulator",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 5.0,
+          "saturated_xs_cm2": 0.00015,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Vin = 10 V, Vout adjusted to 2.5 V; output deviation >500 mV counted as an event; loads of 0 mA, 130 mA (40%) and 210 mA (60%) - part is most sensitive to transients with no load",
+          "source_quotes": [
+            {
+              "quote": "The transient LET threshold is about 5 MeVcm2/mg. The transient cross section at saturation is about 1.5E-04 cm2/device.",
+              "page": 4
+            },
+            {
+              "quote": "As soon as the device output deviates of 500 mV from the nominal output voltage, an output is counted.",
+              "page": 4
+            },
+            {
+              "quote": "Three different load conditions have been investigated: - no load - Iload=130 mA (40% of maximum load) - Iload=210 mA (60% of maximum load)",
+              "page": 4
+            },
+            {
+              "quote": "The part is more sensitive to transients without load, but the functional failures occurred with a load.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 25.0,
+          "saturated_xs_cm2": 2.5e-06,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Destructive part failure; Vin = 10 V, Vout = 2.5 V, under load (130 mA or 210 mA); failure at the bonding of an output power MOSFET on SN1 and SN3",
+          "source_quotes": [
+            {
+              "quote": "The failure LET threshold is about 25 meVcm2/mg. The failure cross section at saturation is about 2.5E-06 cm2/device.",
+              "page": 4
+            },
+            {
+              "quote": "On two parts (SN1 and SN2) the output voltage is at 0 V after the failure. On SN3, the output voltage is equal to +Vin (10V) after the failure.",
+              "page": 4
+            },
+            {
+              "quote": "On SN1 and SN3 the failure occurred at the bonding of one of the output power MOSFET as shown in Figure 4.",
+              "page": 4
+            },
+            {
+              "quote": "The test results show that the switching regulator is sensitive to destructive events. This sensitivity is low.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Output locked at the power supply rail (Vout = 8.2 V), power cycling required to recover; observed in Table 3 at effective LET 26.55 and 37.4-37.55, mostly with no load",
+          "source_quotes": [
+            {
+              "quote": "The part output is locked at the power supply voltage rail (Vout=8.2V), a power cycling is necessary to recover the part functionality.",
+              "page": 4
+            },
+            {
+              "quote": "In some cases, the device output is locked to the power supply voltage rail. When the part is locked a power cycling is necessary to recover functionality.",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The stated SEB failure LET threshold of 25 MeVcm2/mg comes from the Weibull fit in Figure 3; the run table (Table 3) shows failures only at effective LET 37.40, 37.55 and 53.10 - no failure at 26.55 despite many runs there.",
+        "Source text reads '25 meVcm2/mg' (lower-case m); interpreted as MeVcm2/mg.",
+        "Thresholds and saturated cross-sections are given as approximate ('about') fitted values, not tabulated measurements.",
+        "Table 2 lists Cl-35 (LET 11.4), Br-81 (37.4) and Ni-58 (26.6); the run table uses effective LETs 11.40, 17.74, 22.80, 26.55, 37.40, 37.55 and 53.10, implying angled runs not described in Table 2.",
+        "Table 2 lists Ni-58 LET as 26.6 while Table 3 uses 26.55 for normal incidence."
+      ],
+      "notes": "Reported rate estimates for the ST5 GCR solar-minimum worst case: 6E-3 transients/device-day and 2E-7 failures/device-day (2 um sensitive volume assumed). No TID data in this report."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

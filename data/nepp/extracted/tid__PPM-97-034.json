@@ -1,0 +1,91 @@
+{
+  "document": {
+    "reference": "tid/PPM-97-034.pdf",
+    "title": "Radiation Report on AS58C1001SF (SMEX/LITE, Job # ER61243)",
+    "date": "1997-08-05",
+    "document_number": "PPM-97-034",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co60 gamma ray source (GSFC)",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "AS58C1001SF",
+      "manufacturer": "Austin Semiconductor (Hitachi die)",
+      "function": "1 MEG EEPROM",
+      "technology": "CMOS",
+      "lot_date_code": "9646",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(SiO2)",
+          "condition": "FUNCTIONAL tests. All twelve functional tests (READ CHECKERBOARD, WRITE/READ ONES, WRITE/READ ZEROS, WRITE/READ CHECKERBOARD, each at Vcc = 4.5/5.0/5.5 V, f = 1 MHz) passed to and including 100 krad(SiO2) on all parts EXCEPT SN 75, which was anomalous from the start. Irradiated under bias per Figure 1: Vcc = 5.0 +/- 0.25 V, Vcc/2 = 2.5 +/- 0.25 V, all pins resistor-loaded with 10 kohm; read operation Address = 0AAAA, Output = 55.",
+          "dose_rate_rad_s": 0.040,
+          "dose_rate_range_rad_s": [0.0347, 0.1736],
+          "annealing": "265 hours at 25 C under bias after the 100 krad step",
+          "source_quotes": [
+            {"quote": "All parts except SN 75 passed all functional tests up to and including 100 kRads.", "page": 1},
+            {"quote": "The term Rads, as used in this document, means Rads (SiO2). All radiation levels cited are cumulative.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 25.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "dose_unit": "rad(SiO2)",
+          "condition": "Input low-level leakage current IIL, specification -2.0 to +2.0 uA at TSTV = 0.0 V. All parts (except the anomalous SN 75) passed all electrical tests initially and on irradiation up to 25 krad. From the 30 krad step to 100 krad, all parts fell marginally below the -2.0 uA limit, with readings of -2.3 to -4.8 uA.",
+          "dose_rate_rad_s": 0.040,
+          "dose_rate_range_rad_s": [0.0347, 0.1736],
+          "annealing": "265 hours at 25 C under bias; partial recovery, SN 73 returned to pass and the rest read -2.4 to -3.0 uA",
+          "source_quotes": [
+            {"quote": "All parts except SN 75 passed all electrical tests initially and on irradiation up to 25 kRads. No significant degradation was observed in any DC or AC parameter.", "page": 1},
+            {"quote": "After the 30 to 100 kRad irradiations, all parts fell marginally below the specification limit of -2.0uA for IIL with readings in the range of -2.3 to -4.8uA for all. All parts passed all other tests.", "page": 1},
+            {"quote": "The parts were annealed at 25oC for 265 hours and showed some recovery in IIL with SN 73 passing and all other parts in the range of -2.4 to -3.0uA.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(SiO2)",
+          "condition": "All parameters OTHER than IIL: VOL (spec max 0.45 V), VOH (spec min 2.4 V), IIL(res), IIH, IIH(res), IOZL, IOZH, ICC1 (spec max 20 uA), ICC2 (spec max 1000 uA), ICC3 (spec max 15 mA at 1.0 MHz), ICC4 (spec max 50 mA at 5.0 MHz), TACCLH and TACCHL (spec max 200 ns). All passed to 100 krad(SiO2): 'All parts passed all other tests.'",
+          "dose_rate_rad_s": 0.040,
+          "dose_rate_range_rad_s": [0.0347, 0.1736],
+          "annealing": "265 hours at 25 C under bias",
+          "source_quotes": [
+            {"quote": "After the 30 to 100 kRad irradiations, all parts fell marginally below the specification limit of -2.0uA for IIL with readings in the range of -2.3 to -4.8uA for all. All parts passed all other tests.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "DOSE UNIT IS rad(SiO2), NOT rad(Si). The document states explicitly: 'The term Rads, as used in this document, means Rads (SiO2).' No conversion has been applied. Mixing these values into a rad(Si) tolerance column without conversion would be wrong.",
+        "DOSE RATE CONTRADICTION. The narrative says 'The dose rate was between 0.125 and 0.625 kRads/hour (0.035 to 0.174 Rads/s)' but Table II lists per-step rates of 0.06, 0.06, 0.06, 0.12, 0.12, 0.12 and 0.25 kRads/hour - roughly half the narrative values at every step. The narrative range (converted to 0.0347-0.1736 rad/s) is recorded in dose_rate_range_rad_s because it is internally self-consistent; the Table II values are flagged here. The effective dose rate of 0.040 rad/s (100,000 rad / 29 days) from Table II is recorded separately and is consistent with the TABLE rates, not the narrative rates.",
+        "SN 75 is an outlier excluded from the parametric analysis: 'SN 75 failed the IIL test initially and gave erratic readings in both timing parameters as well as functional tests from 10 to 100 kRads.' It appears in the functional half of Table IV for comparison only. sample_size of 5 counts the irradiated parts as listed; effectively only 4 contribute to the parametric results (Table IV note 1 says means were calculated over four parts).",
+        "Table IV shows '4P1F' (four pass, one fail) entries in the functional rows for several Vcc conditions from 15-25 krad onward, which is the excluded SN 75 failing. The narrative's 'all parts except SN 75 passed' is consistent with this.",
+        "The manufacturer guaranteed no radiation tolerance/hardness for this part, and provided no post-irradiation specification limits.",
+        "IIL failure is marginal (worst case -4.8 uA against a -2.0 uA limit) and partially anneals; functionality is unaffected to 100 krad(SiO2). The practical tolerance therefore depends on whether the application can accept input leakage above the data-sheet limit.",
+        "Testing stopped at 100 krad(SiO2), so no upper bound on functional failure is established.",
+        "Table II lists a gap in dates between the 25 krad step (07/03/97) and the 30 krad step (07/15/97) - a twelve-day pause mid-schedule, which is not discussed in the text."
+      ],
+      "notes": "Six parts tested: SNs 70, 71, 72, 73, 75 irradiated; SN 74 control. Total dose levels 5.0, 10.0, 15.0, 25.0, 30.0, 50.0 and 100.0 krad(SiO2). Twelve functional tests were run (READ CHECKERBOARD 1-3, WRITE/READ ONES 4-6, WRITE/READ ZEROS 7-9, WRITE/READ CHECKERBOARD 10-12) at Vcc = 4.5, 5.0 and 5.5 V. The single radiation-sensitive parameter identified by the report is IIL. Package 32-pin flat pack. All tid[] entries describe per-parameter scopes of the same five-device exposure."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

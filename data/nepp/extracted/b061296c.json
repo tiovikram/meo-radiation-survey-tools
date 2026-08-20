@@ -1,0 +1,177 @@
+{
+  "document": {
+    "reference": "b061296c.pdf",
+    "title": "Single Event Effect Test Report on the Analog Devices DAC8800 DAC and the Crystal Semiconductor CS5012A ADC",
+    "date": "1996-06-17",
+    "document_number": "b061296c",
+    "authors": ["Amy K. Moran", "Kenneth A. LaBel"],
+    "test_facility": "Brookhaven National Laboratories (BNL) Single Event Upset Test Facility (SEUTF), twin Tandem Van de Graaff",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "DAC8800",
+      "manufacturer": "Analog Devices",
+      "function": "Octal 8-bit Digital-to-Analog Converter",
+      "technology": null,
+      "lot_date_code": "9351",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No effects of any kind up to LET 80 MeV*cm2/mg; unipolar 12 V supply, Vref 5 V, 2 MHz clock, channel 1/0 V and channel 8/5 V, nominal 25 C, fluence 1e6 p/cm2 per run",
+          "source_quotes": [
+            {"quote": "The DAC8800 was tested up to an LET of 80 MeV*cm2/mg. No effects of any kind were seen. DUT Icc did not change, and SEU triggers were observed, but they may have been noise-induced; further examination is required.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT Icc did not change up to LET 80 MeV*cm2/mg; computer-controlled power supply monitored for SEL; nominal 25 C",
+          "source_quotes": [
+            {"quote": "The DAC8800 was tested up to an LET of 80 MeV*cm2/mg. No effects of any kind were seen. DUT Icc did not change, and SEU triggers were observed, but they may have been noise-induced; further examination is required.", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Report states 'no effects of any kind were seen' but in the same sentence notes SEU triggers WERE observed and may be noise-induced, with further examination required - contradictory, and the report's own summary calls for further testing.",
+        "Ion table tops out at I-127, LET 59.7 at 0 deg; LET 80 must have been reached by tilting the beam, not stated explicitly.",
+        "No cross-section limit derived: no fluence-based limiting cross section is given for the DAC8800 and none is derived here beyond the stated per-run fluence of 1e6 p/cm2."
+      ],
+      "notes": "Null result apart from questionable SEU triggers. Report recommends further testing."
+    },
+    {
+      "part_number": "CS5012A",
+      "manufacturer": "Crystal Semiconductor",
+      "function": "12-bit Analog-to-Digital Converter",
+      "technology": null,
+      "lot_date_code": "9508",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 3.4,
+          "let_threshold_upper_mev_cm2_mg": 4.8,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEU first observed at LET 4.8 MeV*cm2/mg; threshold bracketed between 3.4 and 4.8; bipolar +/-5 V evaluation board, 2 MHz clock, DC input ~4 V (full-scale all-high output), nominal 25 C, fluence 1e6 p/cm2 per run",
+          "source_quotes": [
+            {"quote": "The CS5012A experienced SEU starting at an LET of 4.8 MeV*cm2/mg, with threshold at between 3.4-4.8.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.5e-4,
+          "xs_at_let_mev_cm2_mg": 15.0,
+          "xs_basis": "device",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Highest measured SEU device cross section, read off Fig. 1 at the highest SEU LET point (~15 MeV*cm2/mg); saturation cross section could not be measured because SEL set in first, so the curve is still rising",
+          "source_quotes": [
+            {"quote": "Figure 1 displays SEU cross section data; saturation cross section could not be measured, due to the onset of SEL.", "page": 3},
+            {"quote": "Figure 1: CS5012A Analog-to-Digital Converter SEU test results.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 11.4,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.5e-3,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEL threshold ~11.4 MeV*cm2/mg (report defines SEL LETth as the maximum LET at which no latchup occurs); saturation cross section ~1.5e-3 cm2 from Fig. 2 (SEL data extend to LET ~40); nominal 25 C, +/-5 V evaluation board, 2 MHz clock",
+          "source_quotes": [
+            {"quote": "SEL threshold was ~11.4 MeV*cm2/mg, with a saturation cross section of ~1.5E-3, as seen in Figure 2.", "page": 3},
+            {"quote": "Almost all latchups occurred on the -5V supply, but it is unknown if this is due to the device itself, or to other circuitry on the evaluation board.", "page": 3},
+            {"quote": "Figure 2: CS5012A Analog-to-Digital Converter SEL test results.", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "SEU cross section 2.5e-4 cm2 at LET ~15 read from Fig. 4 (Fig. 1), plot only, 2 significant figures.",
+        "SEL saturation cross section ~1.5e-3 is stated in the text but the Fig. 2 points scatter between ~5e-4 and ~4e-3 over LET 20-40; the highest point (~4e-3 at LET 20) exceeds the quoted saturation value.",
+        "SEL saturation is asserted by the text; Fig. 2 shows large scatter rather than a clean plateau.",
+        "Latchups occurred almost entirely on the -5 V supply and the report cannot exclude the evaluation board rather than the device as the cause.",
+        "Intro defines LETth at a fluence of 1e7 particles/cm2 but the test procedure states a fluence of 1e6 particles/cm2 per run - internal inconsistency."
+      ],
+      "notes": "SEL onset prevented measurement of the SEU saturation cross section. Report recommends the part with caution, with EDAC and power supply monitoring."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 2
+  }
+}

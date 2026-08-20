@@ -1,0 +1,55 @@
+{
+  "document": {
+    "reference": "G07SEP_SMSA2815_TID.pdf",
+    "title": "TID Test Report: SMSA2815S (Interpoint) DC-to-DC Converter",
+    "date": "2007-11-06",
+    "document_number": "G07SEP_SMSA2815_TID",
+    "authors": ["Stephen Buchner", "Christian Poivey", "Jim Forney", "Hak Kim"],
+    "test_facility": "GSFC Co60 gamma source (MIL-STD-883 Test Method 1019.7)",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "SMSA2815S",
+      "manufacturer": "Interpoint",
+      "function": "DC-DC converter, 15 V single output, 16 to 40 V input",
+      "technology": "Hybrid",
+      "lot_date_code": "0615 (2 parts SMSA2815S/OO); 0651 (1 part SMSA2815S/OO); 0651 (1 part SMSA2815/HO from LRO flight lot)",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Biased during irradiation at VIN = 31 V, output current 300 mA, 220 uF output capacitor; room temperature; all parametrics (output voltage 14.85-15.15 V, output current, line regulation, load regulation, input current on/off); 3 irradiated + 1 control",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Room temperature, one week, then re-measured; no change from the 50 krad values",
+          "source_quotes": [
+            {"quote": "The parametric values of all parts remained within specifications up to a TID of 50 krad(Si) following exposure to gamma rays at a dose rate of 20 mrad(Si)/s.", "page": 6},
+            {"quote": "The dose levels were 2, 5, 7, 10, 15, 30, and 50 krad (Si) and exposure was at a dose rate of 20 mrad (Si)/s.", "page": 3},
+            {"quote": "The parts were annealed at room temperature for one week and then re-measured.", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Table I lists Manufacturer as 'Analog Devices' while the report title and Figs. 1-2 say Interpoint; recorded Interpoint",
+        "Table I gives target dose rate 1.2 rad(Si)/min, the text gives 20 mrad(Si)/s - these agree (1.2/60 = 0.02)",
+        "DUT#3 input current (device off) rose from 0.0304 A at 30 krad to 0.0380 A at 50 krad and did not recover on anneal; the report does not call this out and no specification limit exists for that measurement"
+      ],
+      "notes": "Tested for the Lunar Reconnaissance Orbiter (LRO) project. Output voltage, output current, line and load regulation all essentially flat over 0-50 krad(Si)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

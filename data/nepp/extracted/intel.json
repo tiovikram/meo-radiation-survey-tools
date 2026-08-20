@@ -1,0 +1,1148 @@
+{
+  "document": {
+    "reference": "intel.pdf",
+    "title": "Single Event Effect Testing of the Intel 80386 Family and the 80486 Microprocessor",
+    "date": null,
+    "document_number": null,
+    "authors": [
+      "A. Moran",
+      "K. LaBel",
+      "M. Gates",
+      "C. Seidleck",
+      "R. McGraw",
+      "M. Broida",
+      "J. Firer",
+      "S. Sprehn"
+    ],
+    "test_facility": "Brookhaven National Laboratory SEU Test Facility (heavy ion, dual Tandem Van de Graaff); University of California at Davis Cyclotron (protons, 63/38.2/26.6 MeV)",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "MG80386DX-20/B",
+      "manufacturer": "Intel",
+      "function": "32-bit Microprocessor",
+      "technology": "1.0 um CHMOS IV",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 4.14,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Data SEU (miscompare with stored data/address values); protected mode, continuous data write/read/check cycle at 16 MHz derated clock; Vcc 5V +/-5%, 25 C, normal incidence",
+          "source_quotes": [
+            {
+              "quote": "MG80386DX-20/B   SEU - Data/Non-compare: LETth ~ 4.14",
+              "page": 3
+            },
+            {
+              "quote": "Both data and lockup SEUs were first observed at an LET of 4.14. Above LETs of 11.4, devices were tested for SEL only, due to immediate device lockup during the test runs.",
+              "page": 3
+            },
+            {
+              "quote": "For heavy ion tests, the linear energy transfer (LET) threshold (LETth) is defined as the LET in MeV*cm2/mg where SEE is first observed during testing, at fluence 1E6 or 1E7 particles/cm2.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 4.14,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Lockup SEU / single event functional interrupt requiring a reset signal (HW or SW); protected mode, 16 MHz, Vcc 5V +/-5%, 25 C",
+          "source_quotes": [
+            {
+              "quote": "MG80386DX-20/B   SEU - Lockup: LETth ~ 4.14",
+              "page": 3
+            },
+            {
+              "quote": "Both data and lockup SEUs were first observed at an LET of 4.14. Above LETs of 11.4, devices were tested for SEL only, due to immediate device lockup during the test runs.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 37.1,
+          "let_threshold_upper_mev_cm2_mg": 59.9,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Microlatchup (Icc rises above normal operating level but not above device maximum; device halts and requires a power reset). Tested at both 5 V and 5.25 V. A 10-minute dwell test showed the microlatch was NOT destructive - the DUT was fully operational after a reset.",
+          "source_quotes": [
+            {
+              "quote": "MG80386DX-20/B   SEL - Microlatchup: LETth between 37.1 - 59.9",
+              "page": 3
+            },
+            {
+              "quote": "Destructive SEL was not detected during any test run. The LETth for microlatch, however, was noted to be between LETs of 37.1 and 59.9. A dwell test, where the DUT was placed into a microlatch condition and allowed to continue to draw current for a ten minute period, was performed to determine if the microlatch was destructive to the DUT. It was not; the DUT was fully operational after a reset.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Destructive SEL: not detected during any test run. The document states no maximum LET for the 80386 destructive-SEL runs, so no bound can be assigned.",
+          "source_quotes": [
+            {
+              "quote": "MG80386DX-20/B   SEL - Destructive: not detected",
+              "page": 3
+            },
+            {
+              "quote": "Destructive SEL was not detected during any test run.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "part number differs from index: doc=MG80386DX-20/B index=MG80386-20/B",
+        "'LETth' in this document is defined as the LET at which an effect is FIRST OBSERVED at a fluence of 1e6 or 1e7 particles/cm2 - it is a measurement under the authors' definition, not an unbounded threshold.",
+        "Destructive-SEL record carries no bound because the document gives no maximum LET for the 80386 SEL runs; the highest ion available was Au-197 at LET 80.9 and Figure 1's x-axis extends to ~70.",
+        "Above LET 11.4 the device could only be tested for SEL because of immediate lockup, so no SEU cross-section data exists above that LET."
+      ],
+      "notes": "Table 4 and Figure 1 present the data; no numeric cross-sections are tabulated for this device."
+    },
+    {
+      "part_number": "80386DX-25",
+      "manufacturer": "Intel",
+      "function": "32-bit Microprocessor",
+      "technology": "1.0 um CHMOS IV",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 26.2,
+          "let_threshold_upper_mev_cm2_mg": 37.1,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Microlatchup only; tested at both 5 V and 5.25 V, 25 C. This device was tested for SEL only - SEU was not tested.",
+          "source_quotes": [
+            {
+              "quote": "80386DX-25   SEL - Microlatchup: LETth between 26.2 - 37.1; SEL - Destructive: not detected",
+              "page": 3
+            },
+            {
+              "quote": "SEL: This device was tested for SEL only. Microlatch was the only condition detected, with a threshold between LET 26.2 and 37.1. Devices were tested at both 5V and 5.25V. Destructive SEL was not observed on any test run.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Destructive SEL: not observed on any test run. No maximum LET is stated for these runs.",
+          "source_quotes": [
+            {
+              "quote": "Destructive SEL was not observed on any test run.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "SEU was not tested on this device (Table 4 reads 'not tested' for both SEU columns)."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "MG80387-20/B",
+      "manufacturer": "Intel",
+      "function": "Math Coprocessor for the 80386",
+      "technology": "1.0 um CHMOS IV",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 3.38,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Data SEU defined as an incorrect answer from a continuously repeated mathematical operation; Vcc 5V +/-5%, 25 C. A stuck bit (register/data value stuck high or low) was detected twice and was removed both times by a software reset.",
+          "source_quotes": [
+            {
+              "quote": "MG80387-20/B   SEU - Data/Non-compare: LETth 3.38",
+              "page": 3
+            },
+            {
+              "quote": "Data from these devices is presented in Figure 2. Data SEUs were detected starting at an LET of 3.38.",
+              "page": 3
+            },
+            {
+              "quote": "register or data value that remains at a certain logic level (high or low) despite efforts to change the value, was detected twice during the test. This condition was removed both times by a software reset.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 12.0,
+          "let_threshold_upper_mev_cm2_mg": 26.2,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Lockup SEU / single event functional interrupt. Table 4 gives 'between 12 and 26.2'; the narrative says lockup was first observed at LET 26.2. Above LET 37.1 devices were tested for SEL only due to immediate lockup.",
+          "source_quotes": [
+            {
+              "quote": "MG80387-20/B   SEU - Lockup: LETth between 12 and 26.2",
+              "page": 3
+            },
+            {
+              "quote": "Lockup was first observed at an LET of 26.2. Above an LET of 37.1, devices were tested for SEL only, due to immediate lockup during test runs.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 37.1,
+          "let_threshold_upper_mev_cm2_mg": 59.9,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Destructive SEL (Icc increases above the maximum specified for the device). No microlatch SEL was noted for this device.",
+          "source_quotes": [
+            {
+              "quote": "MG80387-20/B   SEL - Microlatchup: not seen; SEL - Destructive: LETth between 37.1 - 59.9",
+              "page": 3
+            },
+            {
+              "quote": "The LETth for destructive SEL is between 37.1 and 59.9. No microlatch SEL was noted.",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Figure 2 plots device cross section (1e-8 to 1e-3 cm2) versus LET (0-70) for Data SEU, Lockup SEU, No SEU Seen, Destructive SEL and No SEL Seen, but the plot symbols are not resolvable to individual numeric cross-section values in the extracted text; no cross sections are recorded.",
+        "LET 12 appears in Table 4 but is not one of the tabulated ion LETs (3.4, 7.79, 20.1, 26.8, 37.2, 59.6, 80.9); it is presumably an angled-beam effective LET."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "MG82380-20/B",
+      "manufacturer": "Intel",
+      "function": "Integrated Peripheral for the 80386 (DMA controller, interrupt controller, interval timer, wait state generator, DRAM refresh controller, system reset logic)",
+      "technology": "1.5 um CHMOS III",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 4.14,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Data SEU defined as incorrect or incomplete DMA data transfers; continuous DMA transfers, Vcc 5V +/-5%, 25 C",
+          "source_quotes": [
+            {
+              "quote": "MG82380-20/B   SEU - Data/Non-compare: LETth 4.14",
+              "page": 3
+            },
+            {
+              "quote": "Data from this device is presented in Figure 3. Data SEUs were first observed at an LET of 4.14.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 3.38,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Lockup SEU / single event functional interrupt. The device experienced lockup at ALL LET values tested, beginning at the lowest tested LET of 3.38, so the threshold is below 3.38. Above LET 11.4 devices were tested for SEL only.",
+          "source_quotes": [
+            {
+              "quote": "MG82380-20/B   SEU - Lockup: LETth < 3.38",
+              "page": 3
+            },
+            {
+              "quote": "This device experienced lockup at all LET values tested, beginning at 3.38. At an LET of 11.4 and above, devices were tested for SEL only, due to immediate lockup during test runs.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 12.2,
+          "let_threshold_upper_mev_cm2_mg": 26.2,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Destructive SEL. The device also experienced a possible microlatch at LET values greater than 26.2.",
+          "source_quotes": [
+            {
+              "quote": "MG82380-20/B   SEL - Destructive: LETth between 12.2 - 26.2",
+              "page": 3
+            },
+            {
+              "quote": "The LETth for destructive SEL was noted to be between LET values of 12.2 and 26.2. The device also experienced a possible microlatch at LET values of greater than 26.2.",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "A possible microlatch at LET > 26.2 is reported only as a possibility and is not recorded as a separate see[] record.",
+        "Table 4's Microlatchup cell for this device is blank."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "82380-16",
+      "manufacturer": "Intel",
+      "function": "Integrated Peripheral for the 80386",
+      "technology": "1.5 um CHMOS III",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 12.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Traditional (destructive) SEL observed at the LOWEST LET tested, 12, so the threshold is below 12. A two-minute dwell test at 850 mA (device maximum specified 300 mA) was performed and the 82380 recovered fully following a power reset - the document notes this was not a statistically reliable test. Microlatch was not seen.",
+          "source_quotes": [
+            {
+              "quote": "82380-16   SEL - Microlatchup: not seen; SEL - Destructive: LETth < 12",
+              "page": 3
+            },
+            {
+              "quote": "This device was tested for SEL only. Traditional latchup was observed at the lowest LET tested of 12. A dwell test was performed, allowing the DUT to operate for two minutes at a high current induced by SEL (850 mA, with specified device maximum of 300 mA). The 82380 recovered fully, following a power reset.",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "SEU was not tested on this device.",
+        "During several test runs the 82380-16 operating current jumped above device rated limits and was cleared completely by a reset pulse (power reset not required); the authors say the device most likely entered an internal test mode and that 'this may also be called a single event functional interrupt (SEFI)'. No LET or cross section is given for that behaviour, so no SEFI record is emitted.",
+        "In another run, following SEL the operating current decreased by ~20 mA in 2 minutes of its own accord with no device failure; the document offers no explanation."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "80486DX-33",
+      "manufacturer": "Intel",
+      "function": "32-bit Microprocessor with integrated 80387 math coprocessor and on-chip cache",
+      "technology": "1.0 um CHMOS IV",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 3.53,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Non-compare SEU with internal cache ENABLED; lock-step comparison of DUT and reference device on data, address and control lines; 'system' worst-case software; Vcc 5V +/-5%, 25 C. Observed at the lowest LET tested (3.53).",
+          "source_quotes": [
+            {
+              "quote": "80486DX-33   SEU - Data/Non-compare: cache on: LETth < 3.53",
+              "page": 3
+            },
+            {
+              "quote": "Non-compare with cache enabled SEUs were observed at the lowest LET tested of 3.53. The LETth appears to be around 3 based on curve fitting. This is illustrated in Figure 4.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 3.83,
+          "let_threshold_upper_mev_cm2_mg": 8.27,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Non-compare SEU with internal cache DISABLED; lock-step comparison; 'system' software; Vcc 5V. Not detected at the lowest LET tested (3.53). The narrative says the threshold 'appears to be around 5-6'.",
+          "source_quotes": [
+            {
+              "quote": "80486DX-33   SEU - Data/Non-compare: cache off: LETth between 3.83 - 8.27",
+              "page": 3
+            },
+            {
+              "quote": "Non-compare with cache disabled SEUs were not detected at the lowest LET tested of 3.53. The LETth is between 3.83 and 8.27, and appears to be around 5-6. Figure 5 presents this data. Lockup was not observed due to test setup limitation. The device was not retested.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 20.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Traditional, DESTRUCTIVE single event latchup starting at LET 20. Both test samples of this device failed after occurrence of SEL; microscope inspection showed holes in the silicon formed by the high-current destructive condition. Icc was removed within 1 second of SEL onset. No microlatch was seen.",
+          "source_quotes": [
+            {
+              "quote": "80486DX-33   SEL - Microlatchup: not seen; SEL - Destructive: LETth ~ 20",
+              "page": 3
+            },
+            {
+              "quote": "Figure 5 also displays the SEL test results. This device entered traditional, destructive single event latchup starting at LET 20. Both test samples of this device failed after occurrence of SEL. Inspection under a microscope shows holes in the silicon formed by the high current destructive condition. Icc was removed after the occurrence of SEL within 1 second.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 4e-10,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "63 MeV protons at UC Davis, nominal Vcc = 5 V, internal cache ENABLED. Proton flux ~1e8 p/cm2/s, fluence 1e10 p/cm2.",
+          "source_quotes": [
+            {
+              "quote": "80486DX-33   Proton Effects, Cache on: 4E-10cm2/device at 63 MeV",
+              "page": 3
+            },
+            {
+              "quote": "Device cross section was 4E-10cm2 with cache enabled and <8E-11cm2 with it disabled.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 8e-11,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "63 MeV protons at UC Davis, nominal Vcc = 5 V, internal cache DISABLED - no SEUs were observed. When Vcc was reduced to 4.75 V a few sporadic errors were detected.",
+          "source_quotes": [
+            {
+              "quote": "80486DX-33   Proton Effects, Cache off: 8E-11cm2/device at 63 MeV",
+              "page": 3
+            },
+            {
+              "quote": "With a nominal Vcc of 5V and the internal device cache disabled, no SEUs were observed. When Vcc was reduced to 4.75V, a few sporadic errors were detected.",
+              "page": 4
+            },
+            {
+              "quote": "Device cross section was 4E-10cm2 with cache enabled and <8E-11cm2 with it disabled.",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "part number differs from index: doc=80486DX-33 index=MG80486DX-33",
+        "Contradiction on the cache-off proton cross section: Table 4 tabulates '8E-11cm2/device at 63 MeV' as a value, while the narrative on page 4 writes '<8E-11cm2 with it disabled' and states no SEUs were observed at nominal Vcc. Recorded as a LIMITING cross section (limiting_proton_xs_cm2) per the narrative.",
+        "Curve fitting in Figure 4 suggests a cache-on SEU LETth of around 3, below the lowest LET tested; recorded as upper_bound 3.53 (the lowest LET actually tested).",
+        "Cache-off lockup was not observed due to a test setup limitation and the device was not retested - so 'no lockup' for cache off is not a result.",
+        "The 80486DX-33 was on the CHMOS IV process, and the document notes that 80386s on the same process showed only microlatchup while the 80387 and 80486DX-33 showed destructive SEL - i.e. the SEL path is design and process dependent."
+      ],
+      "notes": "Table 4 SEU results for the 80486 are 'non-compare' events between the DUT and a synchronously operating reference device."
+    },
+    {
+      "part_number": "80486DX2-66",
+      "manufacturer": "Intel",
+      "function": "32-bit Microprocessor with integrated 80387 math coprocessor, on-chip cache, clock doubler",
+      "technology": "0.8 um CHMOS V",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 35.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "incidental",
+          "condition": "Parametric failure of test samples during 63 MeV proton SEE irradiation; failures occurred over the range 35-80 krad(Si) across samples. None of the samples failed functionally.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "During proton SEE irradiation, test samples failed parametrically at total dose levels of 35-80 kRad(Si). None of the samples failed functionally.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "quoted_heritage",
+          "condition": "Lot 2, Co-60 source, NASA/GSFC. 'Recent total dose testing' cited alongside, not part of the SEE campaign reported here.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Recent total dose testing at NASA/GSFC has been performed on two of the candidate spaceflight lots using a Co-60 source. On lot 2, the data was consistent with the proton total dose results (parametric failure around 30 kRad(Si)).",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "quoted_heritage",
+          "condition": "Lot 3, Co-60 source, NASA/GSFC. Failure appears to be around 20-25 krad(Si) and the FIRST failure for this lot was functional, not parametric.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Lot 3 Co-60 testing has just been performed. Failure appears to be around 20-25 kRad(Si). The first failure this time was functional and not parametric.",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 4.0,
+          "let_threshold_upper_mev_cm2_mg": 7.79,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Non-compare SEU, internal cache ENABLED; lock-step comparison; 'system' software; Vcc 5V +/-5%. Not detected at the lowest tested LET of 4; narrative says the threshold 'would appear to be roughly 5-6'. Lots 1 and 2.",
+          "source_quotes": [
+            {
+              "quote": "80486DX2-66   SEU - Data/Non-compare: cache on or off: LETth between 4 - 7.79",
+              "page": 3
+            },
+            {
+              "quote": "From Figure 6, non-compare with cache enabled SEUs were not detected at the lowest tested LET of 4. The LETth, thus, is between LET values of 4 and 7.79 and would appear to be roughly 5-6.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 4.0,
+          "let_threshold_upper_mev_cm2_mg": 7.79,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Non-compare SEU, internal cache DISABLED; lock-step comparison; 'system' software; Vcc 5V +/-5%. Not observed at the lowest tested LET (4); narrative says the threshold 'appears approximately 5-6'. Lots 1 and 2.",
+          "source_quotes": [
+            {
+              "quote": "80486DX2-66   SEU - Data/Non-compare: cache on or off: LETth between 4 - 7.79",
+              "page": 3
+            },
+            {
+              "quote": "Non-compare with cache disabled SEUs were not observed at the lowest tested LET (4). Hence, the LETth is between 4 and 7.79 and appears approximately 5-6. Figure 7 compares the data results between having the internal cache enabled and disabled.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 11.4,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7e-06,
+          "xs_at_let_mev_cm2_mg": 37.2,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Lockup SEU / single event functional interrupt requiring removal of device power. Device cross section at LET 37.2 was roughly 7e-6 cm2.",
+          "source_quotes": [
+            {
+              "quote": "80486DX2-66   SEU - Lockup: LETth ~ 11.4",
+              "page": 3
+            },
+            {
+              "quote": "Lockup was observed starting at an LET of 11.4. Device cross-section at an LET of 37.2 was roughly 7E-6 cm2.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 20.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0001,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Microlatchup only (no destructive SEL). Lots 1 and 2 microlatched starting at LET 20; the most recent lot (lot 3) did not microlatch until LET 37.2. No device failures were seen following any SEL event.",
+          "source_quotes": [
+            {
+              "quote": "80486DX2-66   SEL - Microlatchup: LETth~ 20; SEL - Destructive: not detected",
+              "page": 3
+            },
+            {
+              "quote": "Two of the three lots (Lots 1 and 2) of the 80486DX2-66s experienced only microlatchup starting at an LET of 20. The most recent test did not observed microlatchup until an LET of 37.2 No destructive SEL was observed up to a maximum tested LET of 90. Cross section at an LET of 80 was < 1E-4 cm2. No device failures were seen following any SEL event.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 90.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Destructive SEL not observed up to the maximum tested LET of 90.",
+          "source_quotes": [
+            {
+              "quote": "No destructive SEL was observed up to a maximum tested LET of 90.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.5e-10,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "63 MeV protons at UC Davis, Vcc 5 V, internal cache ENABLED",
+          "source_quotes": [
+            {
+              "quote": "80486DX2-66   Proton Effects, Cache on: 1.5E-10cm2/device at 63 MeV",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 4e-11,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "63 MeV protons at UC Davis, Vcc 5 V, internal cache DISABLED. A few sporadic errors were observed (but not on every test run) at 63 and 38.2 MeV; no SEUs were detected at 26.6 MeV. Little variance from dropping the supply to 4.75 V.",
+          "source_quotes": [
+            {
+              "quote": "80486DX2-66   Proton Effects, Cache off: 4E-11cm2/device at 63 MeV",
+              "page": 3
+            },
+            {
+              "quote": "With a Vcc of 5V and the internal cache disabled, a few sporadic errors were observed (but not on every test run) at proton energies of 63 and 38.2 MeV, respectively. With the device cache enabled, the device was approximately an order of magnitude more sensitive to proton-induced SEUs. No SEUs were detected at an energy of 26.6 MeV.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "part number differs from index: doc=80486DX2-66 index=MG80486DX2-66",
+        "Devices from THREE separate lots were tested with varying SEE characteristics. Figures 6 and 7 represent lots 1 and 2 only; lot 3 was tested more recently and is discussed for general characteristics only. Microlatch LETth varied between 20 (lots 1, 2) and 37.2 (lot 3) - the recorded value of 20 is the worst case and confidence is set to low because of this lot-to-lot spread.",
+        "The '< 1E-4 cm2 at LET 80' figure appears in the destructive-SEL paragraph but destructive SEL was never observed; it most plausibly bounds the microlatch cross section. Recorded on the microlatch record with xs_bound 'limiting' - the attribution is ambiguous.",
+        "TID: the 35-80 krad(Si) range is recorded as a single value at its LOWER edge (35 krad) with bound failed_at; the upper edge 80 krad is in this flag. This dose was accumulated incidentally during proton SEE runs (provenance: incidental).",
+        "TID: the two Co-60 results (lot 2 ~30 krad parametric, lot 3 ~20-25 krad functional) are attributed to a separate NASA/GSFC total dose campaign cited by this SEE paper, so they are marked quoted_heritage. Lot 3's range is 20-25 krad; the lower edge is recorded.",
+        "Lot-to-lot variance in TID failure MECHANISM (parametric for lot 2, functional for lot 3) is called out by the authors as of future interest."
+      ],
+      "notes": "SEU data for lot 3 is stated to be consistent with lots 1 and 2. Cache-enabled operation increases the cross section at a given LET (more cells active) and lowers LETth for the DX-33."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "The index claims 8 parts and lists 49C460 among them. 49C460 does not appear anywhere in this document. This extraction reports the 7 devices the document actually contains: MG80386DX-20/B, 80386DX-25, MG80387-20/B, MG82380-20/B, 82380-16, 80486DX-33 and 80486DX2-66.",
+      "Three index part numbers differ from the document's: index MG80386-20/B vs doc MG80386DX-20/B; index MG80486DX-33 vs doc 80486DX-33; index MG80486DX2-66 vs doc 80486DX2-66. Document names are used for part_number and the differences are flagged per part.",
+      "Figures 1-9 are cross-section-versus-LET scatter plots whose individual data points are not resolvable from the extracted text layer; no cross sections have been read from them. The only numeric cross sections in the document are the four proton values in Table 4 plus the two heavy-ion values quoted in the 80486DX2-66 narrative.",
+      "No document date is printed; the newest reference cited is an Intel 80486 datasheet dated February 1995."
+    ],
+    "parts_claimed_by_index": 8
+  }
+}

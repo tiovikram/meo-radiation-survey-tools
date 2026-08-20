@@ -1,0 +1,161 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/28453/2016-Campola-NEPP-TR-16-021-16-022-2N2222-2N2907-TID-2016July11-TN41076_v2.pdf",
+    "title": "Total Ionizing Dose Test of Microsemi's Silicon Switching Transistors JANTXV2N2222AUB and 2N2907AUB",
+    "date": "2017-03-02",
+    "document_number": "NEPP-TR-16-021 / NEPP-TR-16-022 (REAG ID 16-021, 16-022)",
+    "authors": ["M. Campola", "B. Freeman", "K. Yau"],
+    "test_facility": "60Co source, low dose rate, MIL-STD-883 Method 1019 compliant",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "2N2222",
+      "manufacturer": "Microsemi",
+      "function": "High speed switching NPN bipolar junction transistor, JANTXV screening",
+      "technology": "BJT (bipolar)",
+      "lot_date_code": "WO072694 / R1523 CDWR",
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 55.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Group 1: 5 samples BIASED (application-specific worst-case flight bias). Forward-current transfer ratios hFE1-hFE5 and collector-emitter saturation voltages VCE(sat1), VCE(sat2) all within the data-sheet ranges of Table 3 through the final 55 krad step; mean values only, KTL 99/90 error bars excluded.",
+          "dose_rate_rad_s": 0.00961,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "In Figure 10a, two of the unbiased BJTs had an output lower than the minimum limit given in Table 3 after receiving 55 krad of radiation. For the second forward-current transfer ratio, both the biased and unbiased cases stayed within the given range.", "page": 9},
+            {"quote": "Twenty devices, ten 2N2222s and ten 2N2907s were irradiated at an average dose rate of 9.61 mrad (Si)/s using a 60Co source.", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 45.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 55.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Group 2: 5 samples UNBIASED (all pins grounded). hFE1 (forward-current transfer ratio 1, IC = 0.1 mA, VCE = 10 V, spec min 50): 2 of 5 unbiased parts read below the minimum limit after 55 krad. Steps were 0, 1, 2, 5, 10, 15, 20, 30, 45, 55 krad(Si), so the last passing step is 45 krad.",
+          "dose_rate_rad_s": 0.00961,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "After 55 krad of radiation, two of the unbiased 2N2222s experienced enough gain degradation so that they no longer were within the range specified by the data sheet.", "page": 11},
+            {"quote": "In Figure 10a, two of the unbiased BJTs had an output lower than the minimum limit given in Table 3 after receiving 55 krad of radiation.", "page": 9}
+          ]
+        },
+        {
+          "value_krad": 45.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "KTL 99/90 one-sided tolerance limit (K = 4.666 for 5 samples) rather than measured means: after 45 krad the error bars for four of the five forward-current transfer ratios fall outside the data-sheet limits. This is a statistical bound on the lot, not an observed part failure.",
+          "dose_rate_rad_s": 0.00961,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "After 45 krad of radiation, the error bars, determined using KTL 99/90 statistics, for four of the forward-current transfer ratios were outside of the limits specified in the data sheet.", "page": 11},
+            {"quote": "Average values for both biased and unbiased cases have been plotted and contain error bars calculated from KTL, the one-sided tolerance limit. The KTL value for five samples with a worst case of 99% and 90% confidence was 4.666.", "page": 6}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Pre-existing out-of-spec parts: one control and one unbiased unit had collector-emitter saturation voltages above the data-sheet maximum BEFORE any irradiation, and a third (biased) unit went out of range at only 850 rad. These are not radiation-induced failures and must not be counted as a 850 rad tolerance.",
+        "Bias dependence is the dominant effect: unbiased parts degrade more than biased parts, consistent with other bipolar devices. Biased and unbiased entries are kept separate and never averaged.",
+        "Measured-mean failures and KTL 99/90 statistical-bound failures give different levels (55 krad vs 45 krad); both are recorded, the KTL one as 'characterised_to' because no part actually failed at 45 krad.",
+        "The document also states a maximum dose rate of 10 mrad(Si)/s alongside the average 9.61 mrad(Si)/s; dose_rate_rad_s uses the stated average.",
+        "Figure cross-references are garbled in the source text ('in Figure 13aFigure 12', 'See Figure 12' where Figure 13b is meant), so per-figure attributions are uncertain.",
+        "Part-number typo throughout the source: section 2.1 heading and Figure 1 caption read '2N222' rather than 2N2222."
+      ],
+      "notes": "This was the radiation lot acceptance test (RLAT) for the lot date code tested. Low dose rate irradiations were performed specifically to determine ELDRS susceptibility. 10 devices irradiated (5 biased, 5 unbiased) plus 2 controls."
+    },
+    {
+      "part_number": "2N2907",
+      "manufacturer": "Microsemi",
+      "function": "Switching PNP bipolar junction transistor, JANSR screening",
+      "technology": "BJT (bipolar)",
+      "lot_date_code": "T1602",
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 55.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Group 3: 5 samples BIASED (application-specific worst-case flight bias, -18 V and -3.1 V nodes per Figure 3). Gain stayed within the Table 3 range up to 55 krad for hFE3, hFE4 and hFE5; both collector-emitter saturation voltages drifted but stayed within limits.",
+          "dose_rate_rad_s": 0.00961,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "With the exception of ratios 1 and 2, the gain of the 2N2907s stayed within the range given in Table 3 up to 55 krad.", "page": 8},
+            {"quote": "In both figures, the five biased units did experience some gain degradation, but these differences were not as significant as in the unbiased case.", "page": 7},
+            {"quote": "While both saturation voltages did experience some drift, they stayed within the limits given in Table 3.", "page": 8}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 45.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Group 4: 5 samples UNBIASED (all pins grounded). Two of the five ceased to output any forward-current transfer ratio after 45 krad; the remaining three ceased to give a gain after 55 krad. Step list 0, 1, 2, 5, 10, 15, 20, 30, 45, 55 krad(Si), so the last passing step is 30 krad. Report notes evidence of bimodality is negligible under 30 krad.",
+          "dose_rate_rad_s": 0.00961,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "After 45 krad of radiation, two of the unbiased 2N2907s ceased to output a forward-current transfer ratio. When radiation was increased, the remaining three unbiased units also ceased to give a gain.", "page": 11},
+            {"quote": "In Figure 6a, the large error bar range was caused by two unbiased BJTs experiencing failure after 45 krad of radiation. In addition, the remaining three units subsequently ceased to function after experiencing 55 krad. In Figure 6b, two unbiased samples did not have a gain at 55 krad. Evidence of bimodality is negligible under 30 k rad.", "page": 7}
+          ]
+        },
+        {
+          "value_krad": 45.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Group 4 unbiased, remaining 3 of 5 samples: ceased to give a gain after 55 krad, i.e. last passing step 45 krad. Recorded separately from the first two failures to preserve the two-stage failure distribution.",
+          "dose_rate_rad_s": 0.00961,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "In addition, the remaining three units subsequently ceased to function after experiencing 55 krad.", "page": 7}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The 2N2907 unbiased failures are FUNCTIONAL (device ceased to produce a gain at all), not merely parametric drift, and are far more severe than the biased case, which passed to 55 krad.",
+        "One of the two 2N2907 control devices became non-operational during testing, so only 23 of 24 transistors are reported.",
+        "The sentence 'With the exception of ratios 1 and 2, the gain of the 2N2907s stayed within the range given in Table 3 up to 55 krad' does not distinguish biased from unbiased; the exception for ratios 1 and 2 is attributed to the unbiased units on the basis of the Figure 6 discussion, hence confidence medium for the biased at_least record.",
+        "The document also states a maximum dose rate of 10 mrad(Si)/s alongside the average 9.61 mrad(Si)/s.",
+        "The 2N2907 is described as JANSR-screened in section 2.1 but the tested part number is plain 2N2907AUB without a JANSR prefix."
+      ],
+      "notes": "This was the radiation lot acceptance test (RLAT) for the lot date code tested. Low dose rate irradiations were performed specifically to determine ELDRS susceptibility. 10 devices irradiated (5 biased, 5 unbiased) plus 2 controls, one of which failed during testing."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "All numeric results are presented as figures (Figs. 6-13) with linear axes; only the narrative pass/fail statements are quotable. Per-dose hFE values were not read off because the plots overlay control, biased-average and unbiased-average traces with KTL error bars and cannot be resolved to 2 significant figures.",
+      "No annealing step is reported for either part."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

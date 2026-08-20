@@ -1,0 +1,96 @@
+{
+  "document": {
+    "reference": "b022497b.pdf",
+    "title": "Heavy Ion Test Summary for the NEC & Toshiba Rambus DRAMs",
+    "date": "1997-05-08",
+    "document_number": null,
+    "authors": ["R. Katz", "A. Feizi"],
+    "test_facility": "Brookhaven National Laboratory (BNL), NY",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "RAMN (NEC RDRAM, 2M x 8)",
+      "manufacturer": "NEC",
+      "function": "Rambus DRAM (RDRAM), 2 Meg x 8 configuration, on a Cirrus Logic ASIC PCI video card",
+      "technology": "Commercial DRAM technology, 3.3 V operation, Rambus Signaling Level (RSL) interface",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 77.3,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Latchup observed with Br ions at LET 77.3 MeVcm2/mg (runs RAMN1R10 at fluence 7.54E+05 and RAMN1R11 at 1.57E+06); no latchup with Cl at LET 24.4 (run RAMN1R1, fluence 5.06E+06). Threshold therefore lies between 24.4 and 77.3 MeVcm2/mg. Powered from a PC power supply through a PCI video card; +5 VDC supply current monitored and recorded; no functional monitoring during irradiation.",
+          "source_quotes": [
+            {"quote": "The latchup test results are summarized in the table below and in the following chart. The Toshiba part showed no evidence of latchup while the NEC part did latch. Post-irradiation testing showed no functional failures in any of the cards.", "page": 2},
+            {"quote": "RAMN1R1  No  24.4  5.06E+06  Cl  NEC | RAMN1R10  Yes  77.3  7.54E+05  Br  NEC | RAMN1R11  Yes  77.3  1.57E+06  Br  NEC", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "the run table lists ion 'Br' against LET 24.4 for run RAMN1R1 as 'Cl'; only three NEC runs are reported so the bracket 24.4 to 77.3 is wide",
+        "no cross sections are reported; the document gives only latch/no-latch outcomes and fluences",
+        "index lists the individual run identifiers (RAMN1R1, RAMN1R10, RAMN1R11) as separate parts; they are runs on the single NEC RDRAM device type and are merged into one parts[] entry"
+      ],
+      "notes": "Quick-look latchup screen only. No functional monitoring was performed during irradiation; only the +5 VDC supply current was monitored. Post-irradiation functional testing showed no functional failures in any card. No SEU data taken."
+    },
+    {
+      "part_number": "RAMT (Toshiba RDRAM, 2M x 8)",
+      "manufacturer": "Toshiba",
+      "function": "Rambus DRAM (RDRAM), 2 Meg x 8 configuration, on a Cirrus Logic ASIC PCI video card",
+      "technology": "Commercial DRAM technology, 3.3 V operation, Rambus Signaling Level (RSL) interface",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 77.3,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "No latchup in five runs: LET 37.9 (RAMT1R1 Cl, RAMT1R10 Br, RAMT1R11 Br) at fluence 5.02E+06 each, and LET 77.3 (RAMT1R12 Br at 5.01E+06, RAMT1R13 Br at 4.94E+06). Powered from a PC power supply through a PCI video card; +5 VDC supply current monitored.",
+          "source_quotes": [
+            {"quote": "The Toshiba part showed no evidence of latchup while the NEC part did latch. Post-irradiation testing showed no functional failures in any of the cards.", "page": 2},
+            {"quote": "RAMT1R1  No  37.9  5.02E+06  Cl  Toshiba | RAMT1R10  No  37.9  5.02E+06  Br  Toshiba | RAMT1R11  No  37.9  5.02E+06  Br  Toshiba | RAMT1R12  No  77.3  5.01E+06  Br  Toshiba | RAMT1R13  No  77.3  4.94E+06  Br  Toshiba", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "the run table pairs LET 37.9 with both Cl (RAMT1R1) and Br (RAMT1R10, RAMT1R11) ions, which is internally inconsistent with the NEC rows where Cl corresponds to LET 24.4; the LET values are recorded as printed",
+        "no limiting cross section is stated, and no cross sections of any kind are reported",
+        "index lists the individual run identifiers (RAMT1R1, RAMT1R10-13) as separate parts; they are runs on the single Toshiba RDRAM device type and are merged into one parts[] entry"
+      ],
+      "notes": "Quick-look latchup screen only, described by the authors as 'an initial, quick-look, at RDRAM technology'. No functional monitoring during irradiation and no SEU data. Post-irradiation functional testing showed no functional failures."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 8 parts (RAMN1R1, RAMN1R10, RAMN1R11, RAMT1R1, RAMT1R10, RAMT1R11, RAMT1R12, RAMT1R13); these are irradiation run identifiers, not distinct part types. Merged into 2 parts[] entries (NEC RDRAM and Toshiba RDRAM) per the compendium merge rule.",
+      "No manufacturer part numbers, lot date codes or sample counts are given in the document."
+    ],
+    "parts_claimed_by_index": 8
+  }
+}

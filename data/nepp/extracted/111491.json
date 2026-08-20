@@ -1,0 +1,285 @@
+{
+  "document": {
+    "reference": "111491.pdf",
+    "title": "Effects and Analysis of Single Event Effects Test Results on Intel's 80386 32-Bit Microprocessor (Draft, Version 1.3, SEP-12)",
+    "date": "1991-11-14",
+    "document_number": "SEP-12",
+    "authors": [
+      "K. LaBel"
+    ],
+    "test_facility": "Brookhaven National Laboratory (BNL) Tandem Van de Graaff accelerator (heavy ions); Harvard Cyclotron Facility (protons)",
+    "modality": "scanned",
+    "pages": 15
+  },
+  "parts": [
+    {
+      "part_number": "80386",
+      "manufacturer": "Intel",
+      "function": "32-bit microprocessor",
+      "technology": "CHMOS IV on EPI substrate",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 7.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ions at BNL Tandem Van de Graaff, IBM Manassas data (1989). IBM defines the LET threshold as a one-order-of-magnitude dropoff from the maximum asymptotic cross section. Chip regions tested: TLB (1632 bits), RAR (128 bits), CR (128 bits), SR (96 bits), plus Instruction Queue, Prefetch Queue and EIP monitored indirectly",
+          "source_quotes": [
+            {
+              "quote": "IBM defines it as being a one order of magnitude dropoff from the maximum asymptotic cross section, while JPL uses a \"no SEUs observed\" definition. For this test data, IBM defined the LET threshold of the 80386 as 7 MeV*cm2/mg.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 2.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ions at BNL Tandem Van de Graaff, JPL data (1991). No upsets at LET 2.5 (132 MeV Oxygen) in all test modes for three devices at 1e7 ions/cm2 each. Chip regions tested: TLB (1632 bits), EAX (32 bits), IDTR (64 bits), GDTR (48 bits), CR3 (32 bits). JPL 'no SEUs observed' threshold definition places the threshold between 2.5 and 4.5",
+          "source_quotes": [
+            {
+              "quote": "The smallest cross sections of each curve in Figure 2 was the value were no upsets were seen (LET value of 2.5). Since no data points lie between LETs of 2.5 and 7, JPL would define the LET threshold as greater than 2.5 based on this test data.",
+              "page": 4
+            },
+            {
+              "quote": "By definition, JPL defines the LET threshold as being between 2.5 and 4.5 based on this data",
+              "page": 5
+            },
+            {
+              "quote": "ALL TEST MODES FOR THREE DEVICES SHOW NO UPSETS WITH 10^7 ions/cm2 EACH (132 MeV O WITH LET = 2.5)",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "cm2/bit, average over the five tested chip areas",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 1.4e-13,
+          "proton_energy_mev": 148.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Protons at the Harvard Cyclotron Facility, JPL data. Energies 148 and 160 MeV, same five chip areas as the heavy-ion tests. Average cross section per bit; no threshold proton energy was sought (the SEU rate calculation later assumed a 30 MeV proton threshold)",
+          "source_quotes": [
+            {
+              "quote": "Two proton energy values were used during testing: 148 and 160 MeV. The average cross section per bit was 1.4 E-13 cm2. No threshold proton energy values were looked for.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ions at BNL, IBM data. Latchup observed but NOT typical SCR-type: localized to an area of the device and self-limiting to a non-destructive current value. Isolated by reducing the beam flux rate. No numeric LET threshold or cross section given in the text (Figure 4 only)",
+          "source_quotes": [
+            {
+              "quote": "IBM, the first to test the device, observed latchup. However, it was not a typical SCR-type latchup, but localized to an area of the device and self-limiting to a non-destructive current value. By reducing the flux rate during testing, it was possible to isolate this phenomena.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 24.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ions at BNL, JPL first series of tests (5/91). No signs of latchup at LET values up to 24",
+          "source_quotes": [
+            {
+              "quote": "JPL did not see any signs of latchup in their first series of tests (5/91) at BNL at LET values up to 24.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 40.0,
+          "saturated_xs_cm2": 6e-05,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ions at BNL, JPL second series (July 1991), high flux rate (an order of magnitude or more above IBM's). Latchup currents 300 to 942 mA against a normal maximum operating current of about 400 mA at 12.5 MHz; JPL deemed this a traditional destructive latchup",
+          "source_quotes": [
+            {
+              "quote": "JPL noted the latchup LET threshold as being very near 40 and maximum device cross section of 6 E-5 cm2.",
+              "page": 6
+            },
+            {
+              "quote": "This data showed currents in the range of 300 to 942 mA (normal maximum operating current for the 80386 at 12.5 MHz is around 400 mA). They, therefore, deemed this a traditional destructive latchup.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 26.6,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ions at BNL, GSFC tests (October 1991) at deliberately low flux (~1e4 particles/cm2/s) to resolve individual latchup events. No latchups seen at LET 26.6",
+          "source_quotes": [
+            {
+              "quote": "From this figure, several things are apparent. First, no latchups were seen at an LET value of 26.6, while a few were seen at an LET of 30. This is consistent with IBM's test results.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 30.0,
+          "saturated_xs_cm2": 6.75e-05,
+          "xs_basis": "cm2/device, at LET 60",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ions at BNL, GSFC tests (October 1991), low flux ~1e4 particles/cm2/s. A few latchups seen at LET 30. Current rose as a step function, one small increase per event; the first current jump was always below the maximum device operating current (460 mA at 16 MHz) and was non-destructive. Maximum cross section reached at LET 60",
+          "source_quotes": [
+            {
+              "quote": "First, no latchups were seen at an LET value of 26.6, while a few were seen at an LET of 30.",
+              "page": 8
+            },
+            {
+              "quote": "The maximum cross section from GSFC results was 6.75 E-5 cm2 per device at an LET of 60.",
+              "page": 8
+            },
+            {
+              "quote": "The first current jump for the 80386 was always less than the maximum device operating current (460 mA at 16 MHz). This first jump is a non-destructive condition.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "This is an ANALYSIS/COMPILATION document, not a primary test report. It collates results from three separate organisations - IBM Manassas (1989), JPL Radiation Effects and Testing Group (1991) and GSFC Flight Data Systems Branch (Oct 1991). The originating organisation is recorded in each record's condition string.",
+        "IBM and JPL use incompatible LET-threshold definitions: IBM = one order of magnitude below the maximum asymptotic cross section (giving 7 MeV-cm2/mg); JPL = highest LET with no SEUs observed (giving >2.5, quoted elsewhere in the document as 'between 2.5 and 4.5'). The two SEU threshold records are therefore not comparable, and the document notes the underlying cross-section data from both labs fit essentially the same curve.",
+        "The three labs disagree on whether the 80386 latchup is destructive. IBM: non-SCR, localized, self-limiting, non-destructive. JPL: traditional destructive latchup (300-942 mA). GSFC: multiple non-destructive latchups at high flux mimic a single traditional destructive latchup, reconciling the two. This contradiction is unresolved in the data itself.",
+        "GSFC's SEL threshold is inconsistent within the document: the text says no latchups at LET 26.6 and a few at LET 30 (threshold between them), Figure 6's handwritten annotation reads LET_th = 26.6, and the SEL rate prediction section uses 'an LET threshold of 26.3'.",
+        "JPL SEL threshold ('very near 40') and GSFC SEL threshold (26.6-30) differ by roughly a factor of 1.5; the document attributes the discrepancy to JPL's order-of-magnitude-higher flux rate.",
+        "The 1.4e-13 cm2/bit proton value is a measured average cross section, stored in limiting_proton_xs_cm2 for lack of a better field; it is not a limiting/saturated value and no proton energy threshold was measured. Only 148 MeV is recorded in proton_energy_mev; 160 MeV was also used.",
+        "All cross-section curves (Figures 2, 3, 4, 6, 7) are scanned plots, several hand-drawn; no per-region numeric cross sections were transcribed.",
+        "Sample size is stated only for the JPL heavy-ion runs (three devices); IBM and GSFC quantities are not given."
+      ],
+      "notes": "Device selected for the Small Explorer Data System (SEDS) and Space Station Freedom (SSF) projects. Predicted SEU rates for the first SMEX mission (82 deg, 550 x 675 km, 3 years, 3845 bits, 100% utilisation): 7.32e-4 heavy-ion upsets/device-day (1 per 3.74 years), 1.196e-3 trapped-proton upsets/device-day (1 per 2.29 years), 1.94 SEUs from 2 anomalously large solar flares; total 4.05 SEUs per mission. Predicted worst-case SEL rate 2.77e-7 latchups/device-day (1 every 9892 years) using LET threshold 26.3 and cross section 6.75e-5 cm2/device. In the SAMPEX configuration the 80386 is in a halt state ~55% of the time, reducing the effective rate."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "No TID and no displacement-damage data in this document; it is a single-event-effects analysis only.",
+      "Table 1 ('Worst Case SEU Rates for RPP Processor Card') lists six further devices - Intel 80387, Intel 82380, IBM 6408 SRAM, SEEQ 28C256 EEPROM, National Semiconductor 54ACxxx logic, UTMC UT1553BCRT and Matra ASICs - but gives only predicted upsets-per-mission and bits-per-device, not measured radiation data. No parts[] entries were emitted for them.",
+      "All numbers here are secondary: they are quoted by the author from IBM, JPL and GSFC test reports listed in the References section (Scott 1989 and 1991 for IBM; JPL interoffice memos 514-E-35-91 and 514-E-200-91; LaBel Draft SEL Test Report Oct 1991)."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

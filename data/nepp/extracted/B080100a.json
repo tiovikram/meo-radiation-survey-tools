@@ -1,0 +1,70 @@
+{
+  "document": {
+    "reference": "B080100a.pdf",
+    "title": "Single Event Transient and Destructive Single Event Effects Testing of the AFL12005SX/CH Advanced Analog Lambda, Inc. DC/DC Converters (Draft Synopsis V1.0)",
+    "date": "2000-08-24",
+    "document_number": null,
+    "authors": ["Jim Howard", "Robert Reed", "Barry Willits", "Jim Forney", "Hak Kim"],
+    "test_facility": "Brookhaven National Laboratory Single Event Effects Test Facility",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "AFL12005SX/CH",
+      "manufacturer": "Advanced Analog Lambda, Inc.",
+      "function": "DC/DC Converter",
+      "technology": null,
+      "lot_date_code": "0006",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 12.0,
+          "saturated_xs_cm2": 1.2e-07,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Destructive event, 113 V input at ~56.4 W load, region #2 (power MOSFETs), Cl ion LET = 12, 20-25 C",
+          "source_quotes": [
+            {"quote": "the device did experience a destructive event when region #2 was exposed under the second set of conditions. That event resulted in the output dropping to zero volts and a loss of functionality that was not recovered after a power cycle.", "page": 2},
+            {"quote": "The only thing that can be said about the LET threshold is that it is less than 12, which could indicate that it might be susceptible to proton induced destructive events.", "page": 2},
+            {"quote": "The calculated cross section for this one event is approximately 1.2 x 10-7 cm2, but since this is on a sample size of one, no statistical significance can be placed on this number.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 12.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "126 V input at ~7.7 W load, all four device regions, Cl ion LET = 12, 20-25 C",
+          "source_quotes": [
+            {"quote": "For the first of the conditions (high voltage and low loading), no single event transients were observed at the output voltage port and no destructive events were observed for any of the four regions.", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": ["cross-section derived from a single destructive event on a sample size of one; authors state it has no statistical significance"],
+      "notes": "Only one ion (Cl, LET 12) was used. Device classified Category 3 (recommended for some NASA/GSFC applications but requires extensive mitigation or hard-failure recovery). Destructive event type not further specified (burnout/gate rupture not distinguished), so effect recorded as generic SEE."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

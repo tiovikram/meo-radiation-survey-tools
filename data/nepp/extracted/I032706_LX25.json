@@ -1,0 +1,307 @@
+{
+  "document": {
+    "reference": "I032706_LX25.pdf",
+    "title": "Xilinx Virtex 4 LX25 Preliminary Test Results (Effects of NASA/GSFC REAG scrubber)",
+    "date": "2006-10",
+    "document_number": "I032706_LX25",
+    "authors": [
+      "Melanie Berg",
+      "Hak Kim",
+      "Christian Poivey",
+      "Mark Friendlich",
+      "Anthony Phan",
+      "Ken LaBel"
+    ],
+    "test_facility": "Texas A&M University Cyclotron SEE Test Facility (25 MeV/amu); Crocker Nuclear Laboratory, UC Davis (63 MeV protons); Indiana University Cyclotron Facility (195 MeV protons)",
+    "modality": "text",
+    "pages": 22
+  },
+  "parts": [
+    {
+      "part_number": "LX25",
+      "manufacturer": "Xilinx",
+      "function": "Virtex-4 LX25 SRAM-based FPGA (tested as shift-register strings with external/internal configuration scrubbing)",
+      "technology": "0.09 um copper CMOS (report text says '0.9nm', an obvious typo)",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 200.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "dose_unit": "rad(Si)",
+          "condition": "Dose accumulated during 63 MeV proton SEU runs at CNL/UC Davis (fluence 7.14e11 p/cm2); stated as 100 to 200 krad(Si) per device. Same exposure as the 63 MeV proton see[] records.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "8.1 Proton dose levels (63 MeV protons) of 100 to 200 krads(Si) per device.",
+              "page": 22
+            }
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "dose_unit": "rad(Si)",
+          "condition": "Dose accumulated during 195 MeV proton SEU runs at IUCF (fluence 1.0e12 p/cm2); stated as 300 krad(Si) per device. Same exposure as the 195 MeV proton see[] records.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "8.2 Proton dose levels (195 MeV protons) of 300 krads(Si) per device",
+              "page": 22
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 55.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "TAMU 25 MeV/amu, Ar and Xe at 0 and 45 degrees, room temperature, 3.3 V I/O and 1.5 V core; each part irradiated until SEL, 1e7 ions/cm2, or a SEFI occurred. No SEL events occurred.",
+          "source_quotes": [
+            {
+              "quote": "During our experiment, no Single Event latchup events occurred, yielding a threshold SEL LET for latchup of > 55 MeV.cm2/mg.",
+              "page": 18
+            },
+            {
+              "quote": "The VIRTEX-4 LX25 devices were tested to measure the Single Event latchup cross section under the above conditions. Each part was placed in the beam until a Single Event latch (SEL) event occurred; 107 ions/cm2 ; or a SEFI occurred - the beam fluence was then recorded.",
+              "page": 18
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 6.65e-16,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "63 MeV protons, CNL/UC Davis, fluence 7.14e11 p/cm2, DUT shift-register configuration 4F4L at worst-case 150 MHz. No SEUs observed at 15 MHz for any string.",
+          "source_quotes": [
+            {
+              "quote": "No SEUs observed at 15 MHz for any string. Few SEUs observed at worst case 150 MHz. SEU Cross-section of 6.65E-16 cm2 per device for 4F4L. A SEU Cross-section of 3.5E-15 cm2 per device for 4F8L has been calculated. There is roughly an order of magnitude confidence level on results (low statistics). There were no SEUs observed on other DUT strings at 150 MHz",
+              "page": 22
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 3.5e-15,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "63 MeV protons, CNL/UC Davis, fluence 7.14e11 p/cm2, DUT shift-register configuration 4F8L at worst-case 150 MHz",
+          "source_quotes": [
+            {
+              "quote": "A SEU Cross-section of 3.5E-15 cm2 per device for 4F8L has been calculated. There is roughly an order of magnitude confidence level on results (low statistics).",
+              "page": 22
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 8.5e-16,
+          "proton_xs_at_energy_mev": 195.0,
+          "proton_energy_mev": 195.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "195 MeV incident protons, IUCF, fluence 1.0e12 p/cm2, DUT shift-register configuration 8F0L at worst-case 150 MHz. No SEUs observed at 18.75 MHz for any string.",
+          "source_quotes": [
+            {
+              "quote": "There were no SEUs observed at 18.75 MHz for any string. Just a few SEUs observed at worst case 150 MHz. A SEU Cross-section of 8.5E-16 cm2 was calculated per device for 8F0L and a SEU Cross-section of 2.8E-16 cm2 was calculated per device for 8F8L",
+              "page": 22
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 2.8e-16,
+          "proton_xs_at_energy_mev": 195.0,
+          "proton_energy_mev": 195.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "195 MeV incident protons, IUCF, fluence 1.0e12 p/cm2, DUT shift-register configuration 8F8L at worst-case 150 MHz",
+          "source_quotes": [
+            {
+              "quote": "A SEU Cross-section of 8.5E-16 cm2 was calculated per device for 8F0L and a SEU Cross-section of 2.8E-16 cm2 was calculated per device for 8F8L",
+              "page": 22
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.5e-3,
+          "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "cm2/device-malfunction",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "TAMU 8/2007, Ar at 0 degrees incidence, LET 5.7, 300-flip-flop shift-register strings, NO SCRUBBING. Error cross section per design malfunction (bursts from configuration hits plus single-point logic errors).",
+          "source_quotes": [
+            {
+              "quote": "Figure 24: External Scrubbing vs. Internal Scrubbing @ 0 degress Incidence",
+              "page": 20
+            },
+            {
+              "quote": "Error Cross-Section per Design Malfunction: Comparison of Scrubbing Techniques: LX25 Shift Registers @ 5.7 LET",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.0e-4,
+          "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "cm2/device-malfunction",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "TAMU 8/2007, Ar at 0 degrees incidence, LET 5.7, 300-flip-flop shift-register strings, EXTERNAL (NASA/GSFC REAG) SCRUBBER. Always recoverable without reset or power cycle.",
+          "source_quotes": [
+            {
+              "quote": "Error Cross-Section per Design Malfunction: Comparison of Scrubbing Techniques: LX25 Shift Registers @ 5.7 LET",
+              "page": 20
+            },
+            {
+              "quote": "although the cross-sections did not have a large difference in value, the external scrubbing was always recoverable without the need for a reset or power cycle (for our DUT design), whereas the internal scrubbing was never recoverable - i.e. faults occurred that were uncorrectable.",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.1e-3,
+          "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "cm2/device-malfunction",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "TAMU 8/2007, Ar at 0 degrees incidence, LET 5.7, 300-flip-flop shift-register strings, INTERNAL (Xilinx self-) SCRUBBING. Never recoverable - uncorrectable faults occurred.",
+          "source_quotes": [
+            {
+              "quote": "Error Cross-Section per Design Malfunction: Comparison of Scrubbing Techniques: LX25 Shift Registers @ 5.7 LET",
+              "page": 20
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "The three LET=5.7 error cross sections are read from the bar chart of Figure 24 (page 20), a 3D bar plot with a linear 0 to 8e-3 axis; 2 significant figures, figure-derived, confidence low",
+        "Contradiction on SEL bound: the text states 'threshold SEL LET for latchup of > 55 MeV.cm2/mg', but Table 2 lists Xe at 45 degrees with an effective LET of 74.5 and the narrative says devices were irradiated with Ar and Xe at 0 and 45 degrees. 55 is recorded as the stated bound",
+        "Sections 6.1 (heavy-ion cross section vs LET) and 6.2 (bit error rate) state 'Data is currently being analyzed' - no heavy-ion SEU cross sections are reported",
+        "Section 9 (proton results 8/2007) states results are still being analyzed",
+        "Proton TID levels (100-200 krad at 63 MeV, 300 krad at 195 MeV) are incidental dose from the SEE runs, not a TID characterisation; same exposure as the corresponding see[] records",
+        "Technology stated as '0.9nm copper CMOS Process Technology' in the report - physically impossible; Virtex-4 is a 90 nm process"
+      ],
+      "notes": "Preliminary report. DUTs were shift-register strings of 10,000 flip-flops (3/2006-8/2006 tests) or 300 flip-flops (8/2007 tests) with varying layers of combinatorial logic; string configurations are named nFmL (n flip-flops, m logic levels). Faults occurred at all LETs at 100 MHz. Error cross section is computed per design malfunction with burst time subtracted, not per bit. Heavy-ion flux 1e4-2e5 p/cm2/s, fluence 1e7 p/cm2."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Much of the report defers results ('Data is currently being analyzed'); the extractable radiation results are the SEL bound, four proton SEU cross sections, incidental proton dose levels, and the three figure-derived scrubbing-comparison cross sections."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

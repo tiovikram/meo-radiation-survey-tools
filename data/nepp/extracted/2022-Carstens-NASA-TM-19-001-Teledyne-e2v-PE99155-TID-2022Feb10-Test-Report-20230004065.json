@@ -1,0 +1,113 @@
+{
+  "document": {
+    "reference": "2022-Carstens-NASA-TM-19-001-Teledyne-e2v-PE99155-TID-2022Feb10-Test-Report-20230004065.pdf",
+    "title": "PE99155 Point-Of-Load Buck Regulator Total Ionizing Dose Test Report",
+    "date": "2022-02-11",
+    "document_number": "NASA/TM-20230004065",
+    "authors": ["Thomas A. Carstens", "Hak S. Kim", "Michael J. Campola", "Edward P. Wilcox"],
+    "test_facility": "Room air gamma ray facility compliant with MIL-STD-883 Method 1019, NIST traceable dosimetry",
+    "modality": "text",
+    "pages": 14
+  },
+  "parts": [
+    {
+      "part_number": "PE99155",
+      "manufacturer": "Teledyne e2v",
+      "function": "Point-of-Load Buck Regulator",
+      "technology": "UltraCMOS",
+      "lot_date_code": "16480, 17213, 17245, 112572",
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 25.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Group 1 (4 parts), UNBIASED during irradiation, dose steps 0/5/10/25 krad(Si). One device (S/N 19B029) met the failure criterion Vout > 1.05 V at start-up, with 3 failures in 200 on/off cycles at the 25 krad(Si) step",
+          "dose_rate_rad_s": 8.33,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "One PE99155 (Date Code: 16480 and S/N: 12B059) in group one failed between the 10 krad(Si) and 25 krad(Si) steps as seen in Table 4. Three failures were recorded for this device for the 200 on/off cycles. The rest of the parts passed up to 25 krad(Si).",
+              "page": 12
+            },
+            {
+              "quote": "16480 19B029 Pass Pass Pass Fail 3",
+              "page": 12
+            },
+            {
+              "quote": "If Vout>1.05V occurs at startup, the unit fails and the oscilloscope triggers. Each failure is recorded during the 200 cycle test.",
+              "page": 11
+            },
+            {
+              "quote": "Group 1 4 Unbiased 500 rad(Si)/min 0, 5, 15, 25",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "value_krad": 25.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Group 1 (4 parts), UNBIASED; the remaining three devices (S/N 20B022, 20B037, 12B059) passed the start-up transient acceptance criterion at every step up to 25 krad(Si) with zero failures in 200 on/off cycles",
+          "dose_rate_rad_s": 8.33,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "The rest of the parts passed up to 25 krad(Si).",
+              "page": 12
+            },
+            {
+              "quote": "16480 20B022 Pass Pass Pass Pass 0\n16480 20B037 Pass Pass Pass Pass 0\n17245 12B059 Pass Pass Pass Pass 0",
+              "page": 12
+            }
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Group 2 (6 parts), UNBIASED during irradiation, dose steps 0/10/15/30 krad(Si); all parts passed the start-up transient acceptance criterion at every step",
+          "dose_rate_rad_s": 8.33,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All PE99155 parts in group two passed up to 30 krad(Si) as seen in Table 5. There are no failures to report for any dose step in group two.",
+              "page": 12
+            },
+            {
+              "quote": "Group 2 6 Unbiased 500 rad(Si)/min 0, 10, 15, 30",
+              "page": 10
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Contradiction: the narrative names the failing device as 'Date Code: 16480 and S/N: 12B059' while Table 4 shows S/N 12B059 (date code 17245) passing all steps and S/N 19B029 (date code 16480) as the only Fail. The date code 16480 is common to both readings, the serial number is not.",
+        "Table 2 lists the Group 1 dose steps as 0, 5, 15, 25 krad(Si) while Table 4 columns are 0, 5, 10, 25 krad(Si) and the narrative says the failure occurred 'between the 10 krad(Si) and 25 krad(Si) steps'. The 10 krad lower edge from Table 4 and the narrative is used.",
+        "The reported failure criterion is an output-voltage magnitude at start-up (Vout > 1.05 V), i.e. a parametric out-of-limit condition, not a loss of function.",
+        "Dose rate converted from 500 rad(Si)/min to 8.33 rad(Si)/s."
+      ],
+      "notes": "Ten parts from four different lots. Application-specific test of start-up voltage transient behaviour only; no other parametric or functional characterisation, and no SEE or displacement-damage data."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

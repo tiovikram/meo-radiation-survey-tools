@@ -1,0 +1,76 @@
+{
+  "document": {
+    "reference": "G06JUL_AD584_TID.pdf",
+    "title": "Test Report: Total Ionizing Dose Testing of the AD584",
+    "date": "2006-12-21",
+    "document_number": "G06JUL_AD584_TID",
+    "authors": ["Stephen Buchner", "Jim Forney"],
+    "test_facility": "NASA-GSFC Co60 gamma source",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "AD584",
+      "manufacturer": "Analog Devices",
+      "function": "Programmable Voltage Reference (configured for 7.5 V output by connecting pins 2 and 3 together; input 15 V)",
+      "technology": "Bipolar",
+      "lot_date_code": "0042A",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 40.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "No load; 15 V applied between pin 8 (V+) and pin 4 (common) during exposure, outputs floating and other pins grounded; parameter scope = output voltage tolerance at Vin=15 V (spec +/-30 mV about 7.500 V) and quiescent/input current (spec 1.0 mA max); dose steps 3.5, 6, 11, 16, 21, 30, 40 krad(Si)",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The AD584 meets all specifications after exposure to total ionizing dose of 40 krad(Si).", "page": 5},
+            {"quote": "Table III gives the output voltage measured for Vin=15 Volts as a function of total ionizing dose. All values are within +/- 30 mV of the nominal 7.500 Volt output with no load.", "page": 4},
+            {"quote": "Devices were exposed to gamma radiation in the NASA-GSFC Co60 source at a dose rate of 20 mrad(Si)/s because the device is bipolar and may exhibit ELDRS.", "page": 3},
+            {"quote": "Dose Levels (krad (Si))   3.5, 6 11, 16, 21, 30, and 40 | Target dose rate (rad (Si)/sec)   0.02", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "With a 1.5 kohm resistive load; parameter scope = maximum change in input current and maximum change in output voltage while Vin was scanned from 15 V to 30 V; dose steps 3.5, 6, 11, 16, 21, 30, 40 krad(Si)",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The AD584 meets all specifications after exposure to total ionizing dose of 40 krad(Si).", "page": 5},
+            {"quote": "Parts were tested with and without a load consisting of a resistor (R=1.5KΩ)", "page": 3},
+            {"quote": "Maximum Change in Output Voltage during Scan of Vin from 15 V to 30 V with 1.5 kohm Load.\nTID DUT1 DUT2 DUT3 DUT4 DUT5 Control Average St. Dev,\n40 4.00E-03 4.00E-03 4.00E-03 6.00E-03 8.00E-03 8.00E-03 5.20E-03 1.79E-03", "page": 5}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Table V (Maximum Change in Output Voltage, no load) row TID=30 krad reads 7.51E+00 for every DUT and 7.50E+00 for the control, i.e. absolute output voltage rather than a delta; all other rows in that table are ~4e-3 to 8e-3 V. Almost certainly a transcription error in the report, not a 7.5 V excursion. Does not change the 40 krad pass conclusion",
+        "Table II is captioned 'AD565 Parametric Characteristics' inside an AD584 report; the parameters listed (output voltage tolerance +/-30 mV, quiescent current 1.0 mA max) are consistent with the AD584 so the caption is taken as a typo",
+        "Test was stopped at 40 krad(Si); the part had not failed, so 40 krad is a pass-through level (at_least), not a tolerance",
+        "Row TID=0 in Tables V, VI and VII repeats the Table IV input-current numbers (2.70E-06 etc.) rather than voltage deltas; pre-rad row appears to be copy-pasted across tables",
+        "Full part number 5962-3812802VGA; index part number is the generic AD584",
+        "Quantity tested = 6 (1 control, serial 1; 5 irradiated, serials 2-6). sample_size records the 5 irradiated units"
+      ],
+      "notes": "Low-dose-rate (ELDRS-aware) Co60 test of a bipolar voltage reference. No failures or out-of-spec drift observed through the highest step. Report describes itself as a 'plan' in section 1 but presents completed results."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

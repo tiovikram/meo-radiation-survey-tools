@@ -1,0 +1,92 @@
+{
+  "document": {
+    "reference": "G06FEB_54ACTQ14_0248A_TID.pdf",
+    "title": "Total Ionizing Dose Test of 54ACTQ14 Quiet Series HEX Inverter with Schmitt Trigger (National Semiconductor)",
+    "date": "2006-11-27",
+    "document_number": "G06FEB_54ACTQ14_0248A_TID",
+    "authors": ["Jim Forney", "Hak Kim", "Stephen Buchner"],
+    "test_facility": "Co60 gamma ray source, NASA Goddard Space Flight Center; MIL-STD-883 Test Method 1019.6",
+    "modality": "text",
+    "pages": 13
+  },
+  "parts": [
+    {
+      "part_number": "54ACTQ14",
+      "manufacturer": "National Semiconductor",
+      "function": "HEX Inverter with Schmitt Trigger (Quiet Series), full part number 5962-9218302MDA",
+      "technology": "CMOS",
+      "lot_date_code": "0248A",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All measured parameters (Delay 1, Delay 2, VOH, VOL, Iin(Lo), Iin(Hi)) on all six inverters of each of six DUTs. Irradiated under bias with Vcc = 5 V, all inputs grounded and all outputs floating (Fig. 2). Dose steps 0, 20, 40, 60, 80, 100 krad(Si). This is the report's own summary statement",
+          "dose_rate_rad_s": 2.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "an unspecified anneal was performed - result tables carry a 'Post Anneal' row for DUTs 3-6, but no anneal time, temperature or bias is stated anywhere in the report",
+          "source_quotes": [
+            {
+              "quote": "All the parametric values were within specifications up to a total ionizing dose of 100 krad (Si).",
+              "page": 13
+            },
+            {
+              "quote": "The total dose testing was performed according to MIL STD 883, Test Method 1019.6 using a Co60 gamma ray source. Six parts were irradiated under bias. No control samples were used. The total dose radiation levels were 0, 20, 40, 60, 80, 100 krad(Si). The target dose rate was approximately 2 rads/s.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 0.0,
+          "bound": "between",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "VOH against the data-sheet minimum of 5.4 V quoted in Section 6. ALTERNATIVE READING of the same data as the at_least 100 krad entry above, not an independent finding. Every DUT reads VOH = 5.62 V at 0 krad and drops to 5.25-5.31 V from the 20 krad step onward, i.e. below the stated 5.4 V minimum, and stays there through 100 krad and the post-anneal measurement. Vcc = 5 V, inputs grounded, outputs floating",
+          "dose_rate_rad_s": 2.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "post-anneal VOH remains 5.247-5.26 V (no recovery); anneal conditions not stated",
+          "source_quotes": [
+            {
+              "quote": "• VOH – (Min = 5.4 V)",
+              "page": 5
+            },
+            {
+              "quote": "TID (krad) Inverter 1 Inverter 2 Inverter 3 Inverter 4 Inverter 5              Inverter 6   Average     St. Dev.\n    0         5.62       5.62       5.62       5.62       5.62                    5.62        5.62        0.00\n    20        5.25       5.25       5.25       5.25       5.31                    5.25        5.26        0.03",
+              "page": 6
+            },
+            {
+              "quote": "All the parametric values were within specifications up to a total ionizing dose of 100 krad (Si).",
+              "page": 13
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "The report's summary ('All the parametric values were within specifications up to a total ionizing dose of 100 krad (Si)') contradicts its own tables when they are compared with the data-sheet limits it lists in Section 6. Both readings are recorded; the summary is primary and the VOH entry is the flagged alternative. They are mutually exclusive interpretations of one data set and must not be counted as two findings",
+        "VOH: stated minimum 5.4 V, but every DUT reads 5.25-5.31 V from 20 krad onward (5.62 V at 0 krad). This is the only spec crossing that is clearly radiation-induced",
+        "VOL: stated maximum 0.1 V, but every reading at every dose INCLUDING 0 krad is 0.165 V. Pre-existing, not radiation-induced - most likely the wrong limit was quoted or VOL was measured at a different load than the data-sheet condition. No tid[] entry raised",
+        "Iin(Lo)/Iin(Hi): stated maximum 1 uA, but individual readings exceed 1 uA at 0 krad as well as at irradiated steps (e.g. DUT#1 Iin-Lo -1.56E-06 A at 0 krad, -3.65E-06 A at 40 krad). The readings are noise-dominated and change sign between steps; pre-existing, so no tid[] entry raised",
+        "Anomalous VOL reading for DUT#1 at the 60 krad step only: 5.184-5.247 V on all six inverters versus 0.165 V at every other dose level including 100 krad. Almost certainly a measurement/setup error, not a real excursion",
+        "Anomalous Delay 1 reading for DUT#2 Inverter 2 at 40 krad: -4.79E-09 s (negative propagation delay), which also corrupts that row's average (4.36E-09 s) and standard deviation (4.49E-09 s)",
+        "Part number mismatch within the document: Table I gives Full Part Number 5962-9218302MDA while the case markings listed in the same table read 'QS 5962-9218301MDA'",
+        "No control samples were used ('Serial Numbers of Control Sample: 0'), so drift cannot be separated from radiation response for the noisy leakage parameters",
+        "Section 5 'Specifications' is a blank page in the text layer (image-only or omitted); the only specification limits available are the six values listed parenthetically in Section 6",
+        "Result tables carry a 'Post Anneal' row for DUTs 3-6 but the report never states the anneal time, temperature or bias, and DUTs 1-2 have no post-anneal row",
+        "Dose rate is given as a target ('approximately 2 rads/s'), not as an achieved or per-step measured rate"
+      ],
+      "notes": "Straightforward step-stress TID test to 100 krad(Si) with six 14-pin flatpack parts, all six inverters measured on each part. Parameters and data-sheet limits as quoted in Section 6: Delay 1 (max 12.5 ns), Delay 2 (max 11.5 ns), VOH (min 5.4 V), VOL (max 0.1 V), Iin(Lo) (max 1 uA), Iin(Hi) (max 1 uA). Delay 1 and Delay 2 stayed near 5-10 ns throughout, well inside their limits; Delay 1 actually decreased slightly with dose while Delay 2 increased slightly."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

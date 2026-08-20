@@ -1,0 +1,89 @@
+{
+  "document": {
+    "reference": "NRL060702_AD7414.pdf",
+    "title": "Laser Single Event Effects Test Results for Analog Devices AD7414 Temperature Sensor",
+    "date": "2002-06-18",
+    "document_number": "NRL060702_AD7414",
+    "authors": ["Scott Kniffin", "Zoran Kahric", "Steven Buchner"],
+    "test_facility": "Naval Research Laboratory Pulsed Laser SEE Test Facility",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "AD7414",
+      "manufacturer": "Analog Devices",
+      "function": "I2C 10-bit digital temperature sensor",
+      "technology": null,
+      "lot_date_code": "0049",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 6.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": 2.0,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Pulsed laser, 590 nm, 1 ps pulse, 25 C ambient in air, non-destructive (recoverable) SEL; several die locations sensitive",
+          "source_quotes": [
+            {"quote": "The DUT was exposed to the laser 6 times. The lowest photodiode amplitude at which SELs were observed was 10mV, which equates to beam energy of 2pJ, which corresponds to an LETEFF ≈ 6 MeV·cm2/mg. Several locations on the die produced SELs.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 60.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Immediately destructive SEL; pulsed laser equivalent LET; latent effects not tested",
+          "source_quotes": [
+            {"quote": "It should be noted that there were no immediately destructive SELs up to an LETEFF ≈ 60 MeV·cm2/mg. Latent effects were not tested for, however the device continues to function.", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Laser test: LET values are laser-equivalent LET (LETeff) inferred from pulse energy, not heavy-ion LET",
+        "SEL was recoverable by power cycling; recorded destructive-SEL immunity as a separate lower_bound record for the same exposure series"
+      ],
+      "notes": "SEL manifested as temperature reading going high (output all 9's) and cessation of I2C transmission; device recovered on power cycling. No cross-section data reported."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

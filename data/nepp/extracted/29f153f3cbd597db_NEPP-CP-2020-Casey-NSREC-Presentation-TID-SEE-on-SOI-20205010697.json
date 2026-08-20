@@ -1,0 +1,105 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/docs/tasks/043a-Scaled-CMOS/NEPP-CP-2020-Casey-NSREC-Presentation-TID-SEE-on-SOI-20205010697.pdf",
+    "title": "Combined Total Ionizing Dose and Single-Event Effects on a 22-nm Fully-Depleted Silicon-on-Insulator Test Vehicle",
+    "date": "2020-12-02",
+    "document_number": "NEPP-CP-2020-Casey / 20205010697",
+    "authors": ["Megan C. Casey", "Landen D. Ryder", "Stefania Esquer", "Rachel M. Brewer", "Scott Stansberry", "Jonathan A. Pellish"],
+    "test_facility": "Gamma Radiation Effects Facility (REF) for TID; Lawrence Berkeley National Laboratory (LBNL) for heavy ions",
+    "modality": "text",
+    "pages": 17
+  },
+  "parts": [
+    {
+      "part_number": "22FDX SRAM-based Line-Monitor Test Vehicle",
+      "manufacturer": "GlobalFoundries",
+      "function": "128-Mb SRAM line monitor test vehicle",
+      "technology": "22 nm fully-depleted SOI (22FDX), planar transistors, high-k gates; SRAM bit-cell array in a p-well with n-well isolation (standard-well NMOS, flipped-well PMOS)",
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 500.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUT 609: array voltage 0.8 V, N-well 0 V, P-well 0 V (nominal wells) during irradiation; 50 krad(Si) dose steps; upset/stuck bits counted on read-back and after rewrite. No pattern dependence observed for this DUT.",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": "none — DUTs stored on dry ice after TID to prevent annealing before transport to LBNL",
+          "source_quotes": [
+            {"quote": "DUT 609  Array Voltage 0.8 V  N-Well Voltage 0 V  P-Well Voltage 0 V  Dose Step Size 50 krad(Si)  Total Dose 500 krad(Si)", "page": 7},
+            {"quote": "DUT 609 shows no pattern dependence, but after 150 krad(Si), DUT 601 has significantly more errors with 00 then FF", "page": 9}
+          ]
+        },
+        {
+          "value_krad": 500.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUT 601: array voltage 0.8 V, N-well +2 V, P-well -2 V (extreme body bias) during irradiation; 50 krad(Si) dose steps. Input pattern dependence (00 worse than FF, AA between) emerged above 150 krad(Si).",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": "none — stored on dry ice after TID",
+          "source_quotes": [
+            {"quote": "DUT 601  0.8 V  2 V  -2 V  50 krad(Si)  500 krad(Si)", "page": 7},
+            {"quote": "At 500 krad(Si), DUT 601 has more than 200x fewer errors than DUT 609 after the initial read and 4133x fewer errors after write/read", "page": 8}
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUT 602: array voltage 0.8 V, N-well +2 V, P-well -2 V (extreme body bias); 50 krad(Si) dose steps; total dose 300 krad(Si). Results for this DUT are covered in the companion paper, not in the presentation.",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "602* 0.8 V  2 V  -2 V  50 krad(Si)  300 krad(Si)", "page": 7},
+            {"quote": "*Full results covered in the paper, but not in this presentation", "page": 7}
+          ]
+        }
+      ],
+      "see": [
+        {"effect": "SEU", "bound": "upper_bound", "let_threshold_mev_cm2_mg": 2.0, "let_threshold_upper_mev_cm2_mg": null, "saturated_xs_cm2": 2.0e-10, "xs_at_let_cm2": null, "xs_at_let_mev_cm2_mg": null, "xs_basis": "bit", "xs_bound": "measured", "weibull": {"l0": null, "w": null, "s": null}, "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null, "bendel": {"a": null, "b": null}, "fom": null, "provenance": "quoted_heritage", "condition": "PREVIOUS SEE testing on devices that were NOT TID-irradiated, nominal conditions; patterns All 0s / All 1s / Checkerboard, no pattern dependence; curve plateaus near 2e-10 cm2/bit above LET ~50 MeV-cm2/mg; lowest LET with observed upsets is ~2 MeV-cm2/mg", "source_quotes": [{"quote": "Previous SEE testing conducted on devices that were not TID-irradiated showed no pattern dependence", "page": 14}, {"quote": "15 M.C. Casey, submitted to IEEE TNS, 2020.", "page": 14}]},
+        {"effect": "SEU", "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null, "saturated_xs_cm2": null, "xs_at_let_cm2": 8.0e-12, "xs_at_let_mev_cm2_mg": 4.0, "xs_basis": "bit", "xs_bound": "measured", "weibull": {"l0": null, "w": null, "s": null}, "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null, "bendel": {"a": null, "b": null}, "fom": null, "provenance": "quoted_heritage", "condition": "Previous (non-TID-irradiated) SEE testing, LET ~4 MeV-cm2/mg, All 0s pattern; read from slide 14 plot", "source_quotes": [{"quote": "Previous SEE testing conducted on devices that were not TID-irradiated showed no pattern dependence  [Cross-Section [cm-2/bit] vs LET plot, slide 14]", "page": 14}]},
+        {"effect": "SEU", "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null, "saturated_xs_cm2": null, "xs_at_let_cm2": 1.0e-10, "xs_at_let_mev_cm2_mg": 15.0, "xs_basis": "bit", "xs_bound": "measured", "weibull": {"l0": null, "w": null, "s": null}, "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null, "bendel": {"a": null, "b": null}, "fom": null, "provenance": "quoted_heritage", "condition": "Previous (non-TID-irradiated) SEE testing, LET ~15 MeV-cm2/mg, All 0s pattern; read from slide 14 plot", "source_quotes": [{"quote": "Previous SEE testing conducted on devices that were not TID-irradiated showed no pattern dependence  [Cross-Section [cm-2/bit] vs LET plot, slide 14]", "page": 14}]},
+        {"effect": "SEU", "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null, "saturated_xs_cm2": null, "xs_at_let_cm2": 2.0e-10, "xs_at_let_mev_cm2_mg": 63.0, "xs_basis": "bit", "xs_bound": "measured", "weibull": {"l0": null, "w": null, "s": null}, "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null, "bendel": {"a": null, "b": null}, "fom": null, "provenance": "quoted_heritage", "condition": "Previous (non-TID-irradiated) SEE testing, highest LET plotted (~63 MeV-cm2/mg), all three patterns coincident; read from slide 14 plot", "source_quotes": [{"quote": "Previous SEE testing conducted on devices that were not TID-irradiated showed no pattern dependence  [Cross-Section [cm-2/bit] vs LET plot, slide 14]", "page": 14}]},
+        {"effect": "SEU", "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null, "saturated_xs_cm2": null, "xs_at_let_cm2": 4.5e-11, "xs_at_let_mev_cm2_mg": 4.5, "xs_basis": "bit", "xs_bound": "measured", "weibull": {"l0": null, "w": null, "s": null}, "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null, "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured", "condition": "COMBINED TID+SEE, DUT 609 (TID-irradiated to 500 krad(Si) at P-well 0 V / N-well 0 V) then heavy-ion tested at P-well = -2 V, N-well = +2 V; LET 4.5 MeV-cm2/mg; all three patterns coincident; read from slide 16 left plot", "source_quotes": [{"quote": "DUT 609  Bias Conditions during Irradiation: P-Well = 0 V and N-Well = 0 V  Bias Conditions during Test: P-Well = -2 V and N-Well = 2 V  [slide 16 left plot]", "page": 16}]},
+        {"effect": "SEU", "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null, "saturated_xs_cm2": null, "xs_at_let_cm2": 7.5e-11, "xs_at_let_mev_cm2_mg": 7.0, "xs_basis": "bit", "xs_bound": "measured", "weibull": {"l0": null, "w": null, "s": null}, "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null, "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured", "condition": "COMBINED TID+SEE, DUT 609 (TID at nominal wells, tested at P-well -2 V / N-well +2 V); LET 7 MeV-cm2/mg; all three patterns coincident; read from slide 16 left plot", "source_quotes": [{"quote": "DUT 609  Bias Conditions during Irradiation: P-Well = 0 V and N-Well = 0 V  Bias Conditions during Test: P-Well = -2 V and N-Well = 2 V  [slide 16 left plot]", "page": 16}]},
+        {"effect": "SEU", "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null, "saturated_xs_cm2": null, "xs_at_let_cm2": 2.5e-10, "xs_at_let_mev_cm2_mg": 25.0, "xs_basis": "bit", "xs_bound": "measured", "weibull": {"l0": null, "w": null, "s": null}, "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null, "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured", "condition": "COMBINED TID+SEE, DUT 609 (TID at nominal wells, tested at P-well -2 V / N-well +2 V); LET 25 MeV-cm2/mg, highest LET plotted; all three patterns within the marker cluster; read from slide 16 left plot", "source_quotes": [{"quote": "DUT 609  Bias Conditions during Irradiation: P-Well = 0 V and N-Well = 0 V  Bias Conditions during Test: P-Well = -2 V and N-Well = 2 V  [slide 16 left plot]", "page": 16}]},
+        {"effect": "SEU", "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null, "saturated_xs_cm2": null, "xs_at_let_cm2": 3.5e-11, "xs_at_let_mev_cm2_mg": 4.5, "xs_basis": "bit", "xs_bound": "measured", "weibull": {"l0": null, "w": null, "s": null}, "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null, "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured", "condition": "COMBINED TID+SEE, DUT 601 (TID-irradiated to 500 krad(Si) at P-well -2 V / N-well +2 V, tested at the same extreme bias); LET 4.5 MeV-cm2/mg, All Zeroes pattern; All Ones reads ~2.3e-11, Logical Checkerboard ~3.3e-11; read from slide 16 right plot", "source_quotes": [{"quote": "DUT 601  Bias Conditions during Irradiation: P-Well = -2 V and N-Well = 2 V  Bias Conditions during Test: P-Well = -2 V and N-Well = 2 V  [slide 16 right plot]", "page": 16}, {"quote": "Same pattern dependence observed in DUT 601 TID data also becomes apparent in the cross-section curves", "page": 16}]},
+        {"effect": "SEU", "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null, "saturated_xs_cm2": null, "xs_at_let_cm2": 8.5e-11, "xs_at_let_mev_cm2_mg": 7.0, "xs_basis": "bit", "xs_bound": "measured", "weibull": {"l0": null, "w": null, "s": null}, "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null, "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured", "condition": "COMBINED TID+SEE, DUT 601 (extreme bias during both irradiation and test); LET 7 MeV-cm2/mg, All Zeroes pattern; Logical Checkerboard ~7.5e-11, All Ones ~5.5e-11; read from slide 16 right plot", "source_quotes": [{"quote": "DUT 601  Bias Conditions during Irradiation: P-Well = -2 V and N-Well = 2 V  Bias Conditions during Test: P-Well = -2 V and N-Well = 2 V  [slide 16 right plot]", "page": 16}]},
+        {"effect": "SEU", "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null, "saturated_xs_cm2": null, "xs_at_let_cm2": 1.1e-10, "xs_at_let_mev_cm2_mg": 25.0, "xs_basis": "bit", "xs_bound": "measured", "weibull": {"l0": null, "w": null, "s": null}, "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null, "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured", "condition": "COMBINED TID+SEE, DUT 601 (extreme bias during both irradiation and test); LET 25 MeV-cm2/mg, highest LET plotted, All Zeroes pattern; Logical Checkerboard ~1.05e-10, All Ones ~8.5e-11; read from slide 16 right plot", "source_quotes": [{"quote": "DUT 601  Bias Conditions during Irradiation: P-Well = -2 V and N-Well = 2 V  Bias Conditions during Test: P-Well = -2 V and N-Well = 2 V  [slide 16 right plot]", "page": 16}]}
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "all cross sections are read from plots (slides 14 and 16); no numeric tables appear in the deck. 2 significant figures, log axes.",
+        "the y-axis on slide 16 is labelled 'Cross-Section [cm2]' while slide 14 is labelled 'Cross-Section [cm-2/bit]'. The slide-16 magnitudes match the per-bit scale, so xs_basis 'bit' is assumed for both; this is an inference, not a stated basis.",
+        "INTERNAL CONTRADICTION on slide 8: the bullet 'More upset bits in DUT 601 than in DUT 609 across all doses' is directly contradicted by the following bullet 'At 500 krad(Si), DUT 601 has more than 200x fewer errors than DUT 609 after the initial read and 4133x fewer errors after write/read'. Slide 12 also states 'DUT 601 has a greater number of upset bits than DUT 609'. The conclusions slide favours the reading that extreme well bias REDUCES stuck bits. Recorded as a contradiction; no numeric upset count is extracted.",
+        "the combined-effects data taken with NOMINAL well bias (slide 15) yields negative cross sections (up to about -1.6e-10 cm2) because roughly half the bits were already upset by the gamma dose and heavy-ion strikes corrected them; those points are physically uninterpretable and are NOT recorded",
+        "no dose rate, ion species, flux, fluence or TID facility name is given anywhere in the deck",
+        "p-well bias effect quoted qualitatively: from 0 V to -2 V at 500 krad(Si), ~2300x fewer upset bits in DUT 601 and over 34,000x fewer in DUT 609. N-well voltage (0 to +2 V) had no effect on error count.",
+        "upset-bit counts vs dose are plotted on slides 8-12 but at a resolution and with a multi-curve overlay that could not be read reliably; only the total-dose levels are recorded in tid[]",
+        "the 'previous SEE testing' records (slide 14) are from a companion submission (M.C. Casey, IEEE TNS 2020) on non-TID-irradiated parts and are tagged quoted_heritage — they are not this document's measurement"
+      ],
+      "notes": "Three DUTs of a 128-Mb SRAM line monitor in GlobalFoundries 22FDX. Nominal supply 0.8 V (technology supports 0.4-1.08 V). Bit-cell array transistors all in a p-well with the n-well used only for isolation, so n-well bias was expected — and observed — to have no effect. Post-irradiation sweeps: array voltage 0.7-1.08 V, p-well 0 to -2 V, n-well 0 to +2 V, both wells together, input pattern 00/FF/AA, and retention voltage. After TID the parts were stored on dry ice and shipped to LBNL for heavy-ion irradiation, so the two exposures are sequential on the same parts."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Conference presentation; all numeric SEE data is figure-derived and the TID upset counts are not extractable at the published plot resolution.",
+      "Slide 8 contains a self-contradictory pair of bullets about which DUT had more upset bits; recorded in flags rather than resolved."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

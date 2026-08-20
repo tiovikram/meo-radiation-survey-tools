@@ -1,0 +1,107 @@
+{
+  "document": {
+    "reference": "T080805_Gflx_Qchip.pdf",
+    "title": "Heavy ion SEE test of Gflx process from LSI Logic (Synopsis V1.0)",
+    "date": "2005-11-30",
+    "document_number": "T080805_Gflx_Qchip",
+    "authors": ["Christian Poivey", "Hak Kim", "Jim Forney", "Melanie Berg"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "L9A0443",
+      "manufacturer": "LSI Logic",
+      "function": "Gflx logic chip test vehicle: 384 64-bit ALUs and 4 process monitors in 6 ALU_64_HD modules, tested in scan mode as 6 chains of 200 flip-flops",
+      "technology": "0.11 um CMOS bulk (Gflx standard) plus two radiation-hardened splits with a buried layer",
+      "lot_date_code": "G 0528",
+      "sample_size": 6,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 107.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 107.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature, core 1.2V / I/O 3.3V, 2 and 16 MHz; all three process splits (standard bulk, buried layer 1, buried layer 2); no SEL and no micro-latchup",
+          "source_quotes": [
+            {"quote": "No SEL or micro latchup were observed on the three processes up to the maximum tested LET of 107 MeVcm2/mg.", "page": 5},
+            {"quote": "For destructive and functional event testing, all tests were run to 1 x 107 p/cm2 or until destructive or functional events occurred.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 2.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2.0e-7,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per flip-flop",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Scan mode, 6 chains of 200 flip-flops, patterns all0 / all1 / alternate / double alternate, 2 and 16 MHz, core 1.2V, room temperature; averaged over samples and over all three process splits",
+          "source_quotes": [
+            {"quote": "Figure 2 shows the SEU cross-section curves. No significant difference can be seen between the three processes. LET threshold is about 2 MeVcm2/mg and saturated cross section is about 2 x 10-7 cm2/flip-flop.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-5,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Burst errors (up to 200 successive output bits in error) caused by SETs on flip-flop set/reset/enable/clock inputs; lowest LET at which burst errors occurred was 8.8 (Ar); the quoted cross section is the maximum measured, LET not stated",
+          "source_quotes": [
+            {"quote": "All test samples from all processes showed burst errors where a large number, up to 200, of successive output bits were in error. The lowest LET for which burst errors occurred is 8.8 meVcm2/mg and the maximum measured burst error cross section is about 1 10-5 cm2/device. The causes for these burst errors are Single Event transients (SET) in the flip-flops set, reset, enable or clock inputs.", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "the document tests three process splits of one test vehicle (standard bulk SN 1,2; buried layer 1 \"Dose 5\" SN 33,36; buried layer 2 \"Dose 1\" SN 16,17) but presents results averaged across them, stating no significant difference; merged into a single parts[] entry",
+        "maximum tested LET of 107 MeV cm2/mg exceeds the highest normal-incidence ion LET in Table 2 (Xe, 53.9), so 107 is an effective LET at angle; the document does not state the angle",
+        "SEL limiting cross section 1e-7 cm2/device derived from the stated zero-event run fluence of 1e7 p/cm2, not printed in the document",
+        "SEU threshold (~2) and saturated cross section (~2e-7 cm2/flip-flop) are stated as approximations tied to Figure 2; only one significant figure is available",
+        "the LET at which the maximum burst-error cross section of ~1e-5 cm2/device was measured is not stated",
+        "the report notes SRAM test devices on the bulk process were sensitive to micro-latchup; those SRAM devices are not the subject of this report and no data are given",
+        "the burst-error LET is printed as \"8.8 meVcm2/mg\" (typo for MeV cm2/mg)",
+        "index part label is \"G FLX Logic Chip Test Vehicle\"; document part number is L9A0443 (package code I735, design file L9A0492)"
+      ],
+      "notes": "SEU fluence per run was 1e6 p/cm2 or until at least 400 SEU occurred; destructive/functional runs went to 1e7 p/cm2. SEL detection thresholds were 500 mA core / 40 mA I/O against nominal 380 mA core / 20 mA I/O at 16 MHz. Little part-to-part variation and little dependence on test frequency or pattern."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": ["Index claims 1 part; the document covers three process variants of a single test vehicle, merged into one parts[] entry because all results are reported as averages across the variants."],
+    "parts_claimed_by_index": 1
+  }
+}

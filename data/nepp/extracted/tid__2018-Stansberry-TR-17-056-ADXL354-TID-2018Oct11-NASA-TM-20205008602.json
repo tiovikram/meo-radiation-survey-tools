@@ -1,0 +1,75 @@
+{
+  "document": {
+    "reference": "tid/2018-Stansberry-TR-17-056-ADXL354-TID-2018Oct11-NASA-TM-20205008602.pdf",
+    "title": "Analog Devices ADXL354 Low Noise, Low Drift, Low Power, 3-Axis MEMS Accelerometer Total Ionizing Dose Characterization Test Report",
+    "date": "2018-10-16",
+    "document_number": "NASA/TM-20205008602 (REAG# 17-056)",
+    "authors": ["Michael Campola", "Scott Stansberry"],
+    "test_facility": "Room-air gamma (Co-60) source, MIL-STD-883 Method 1019 Condition A, NIST-traceable dosimetry (NASA GSFC)",
+    "modality": "text",
+    "pages": 10
+  },
+  "parts": [
+    {
+      "part_number": "ADXL354",
+      "manufacturer": "Analog Devices",
+      "function": "Low noise, low drift, low power 3-axis MEMS accelerometer",
+      "technology": "MEMS accelerometer with integrated LDO regulators",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Internal LDO regulator outputs V1P8DIG and V1P8ANA, spec 1.62 to 1.98 V. Both devices read exactly 1.8 V at 0, 1, 5, 10, 15 and 20 krad(Si). At 30 krad(Si) Device 6 read V1P8DIG = 3.3 V / V1P8ANA = 0.2 V and Device 7 read 3.3 V / 3.3 V. At 40 krad(Si) all four rails collapsed below spec (1.4, 0.29, 0.03, 0.28 V). Parts biased during irradiation, ambient laboratory temperature, 14-LCC package on a daughter card in a ZIF-24 socket.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "After run 6, changes were seen in the self-test differential voltages (not recorded) and the LDO outputs which were probed with a handheld DMM. The internal LDO regulators failed between 20 and 30krad(Si).", "page": 9},
+            {"quote": "RUN 5 | 20 | 1.8 1.8 1.8 1.8 | 1.62 1.98\n  6 | 30 | 3.3 0.2 3.3 3.3 | 1.62 1.98\n  7 | 40 | 1.4 0.29 0.03 0.28 | 1.62 1.98", "page": 9},
+            {"quote": "Integrated LDOs were also observed to have deviated to the supply voltage, 3.3V from their specified voltage range after 30 krad(Si). After an additional 10 krad(Si) dose to 40 krad(Si) total, the voltages dropped well below the specified voltage range (see Table 2).", "page": 10}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Self-test differential output voltages of XOUT, YOUT and ZOUT, measured with ST1 = 3.3 V and ST2 at 0 V and 3.3 V respectively (test mode). Self-test voltages remained nominal at 10, 15 and 20 krad(Si) and deviated from nominal at 30 krad(Si); the change was interpreted as failure against the ADXL354/ADXL355 datasheet limits. Parts biased during irradiation, ambient laboratory temperature.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The device performance was similar until 30krad(Si) at which point the self-test output voltages changed. This was interpreted as a failure.", "page": 10},
+            {"quote": "This was an exploratory run to see what would happen with the devices. Pins ST1 and ST2 were driven and the outputs monitored. They began to change after 20krad(Si) which was considered a failure. The parameter limits are defined as those listed in the ADXL354/ADXL355 datasheet. DC parameters thresholds were exceeded after run 6.", "page": 10},
+            {"quote": "3   10   Self-test voltages remain nominal\n4   15   Self-test voltages remain nominal\n5   20   Self-test voltages remain nominal", "page": 8}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "part number differs from index: doc = ADXL354 (Analog Devices generic), index = ADXL354BEZ-RL7CT-ND (a distributor ordering number)",
+        "the self-test differential voltages that were 'considered a failure' were NOT recorded - only the LDO rail voltages are tabulated, so the self-test failure level rests on the narrative alone",
+        "Run 1 (1 krad(Si)) note says 'Device 7 failed self-test' but Run 2 explains this was a test-setup artifact (missing bias supply when testing outside the chamber), rectified for following levels. It is NOT a radiation failure and no TID entry is emitted for it.",
+        "no annealing or rebound step was performed; the test stopped at 40 krad(Si)",
+        "commercial parts, no lot date code available (Table 1 gives LDC 'n/a')",
+        "only two samples; the report calls the campaign 'an exploratory run'"
+      ],
+      "notes": "Step-stress levels 0, 1, 5, 10, 15, 20, 30, 40 krad(Si) at 50 rad(Si)/s (0.5 Gy(Si)/s), MIL-STD-883K Paragraph 3.6.1 Condition A. Both failure modes (LDO rails and self-test outputs) appear at the same step and are per-parameter views of the same exposure sequence, not two independent tolerances."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "document": {
+    "reference": "tid/PPM-93-063.pdf",
+    "title": "Radiation Report on: FAST/MU3 Part No. OW628128CD (128Kx8 RAM), Control No. 7867",
+    "date": "1993-06-16",
+    "document_number": "PPM-93-063",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray source",
+    "modality": "scanned",
+    "pages": 10
+  },
+  "parts": [
+    {
+      "part_number": "OW628128CD",
+      "manufacturer": "Hitachi (Omniwave packaging)",
+      "function": "128K x 8 CMOS RAM",
+      "technology": "CMOS",
+      "lot_date_code": "9049",
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Simple functional tests (Read/Write Ones, Zeroes and Checkerboard) at both 1 MHz and 10 MHz, Vcc = 5.00 VDC; irradiated and annealed under bias per Figure 1 (Vcc = +5.0 VDC +/-10%, Vcc/2 = +2.5 VDC)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0197, 0.0789],
+          "annealing": "96 h after 5 krad; 120 h after 10 krad; 96/336/504 h cumulative after 25 krad; 264 h after 100 krad, all at 25 C under bias",
+          "source_quotes": [
+            {"quote": "There were no Read/Write Ones and Zeroes failures during the entire radiation evaluation up to 100 krads exposure.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All measured DC parameters except IIL (VOH, VOL, IIH, IOH, IOL, ISBH, ISBL, ISB1H, ISB1L and ICCD) stayed within the manufacturer's pre-irradiation specification limits through 100 krad and all annealing steps",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0197, 0.0789],
+          "annealing": "264 h at 25 C after the 100 krad step",
+          "source_quotes": [
+            {"quote": "Table VI provides mean and standard deviation values for each parameter (VOH, VOL, IIH, IIL, IOH, IOL, ISBH, ISBL, ISB1H, ISB1L AND ICCD) after different irradiation exposures and annealing steps. All parts stayed within the specification limits for all parameters except IIL.", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 15.0,
+          "bound": "between",
+          "failed_at_krad": 25.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "IIL (input low current, spec limits -5.00 to 0 uA, Vil = 0, Vih = 5.5 V, VTST = 0 V): all parts exceeded the -5.0 uA limit after the 25 and 50 krad exposures, with typical readings between -5.0 uA and -10 uA. All parts recovered to within specification after 240 hours of annealing",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0197, 0.0789],
+          "annealing": "recovered to within specification after 240 hours at 25 C",
+          "source_quotes": [
+            {"quote": "All parts exceeded the specification limit of -5.0 µA after 25 and 50 krads exposure, with typical readings between -5.0 µA and -10 µA. However, all parts recovered to within specification limits after annealing for 240 hours.", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 5.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Complex (pattern-sensitive) functional tests at 10 MHz, first failures at the post-5 krad measurement: March 7P/1F, Sliding Diagonal 7P/1F, Row Galpat 5P/3F, Column Galpat 5P/3F out of 8 irradiated parts. Failures were intermittent and most parts recovered on annealing at 25 C for 96 to 504 hours",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0197, 0.0789],
+          "annealing": "most parts showed recovery in functional tests after 96 to 504 hours at 25 C",
+          "source_quotes": [
+            {"quote": "There were intermittent failures in complex functional tests, such as March, Ping Pong, etc., after the 5, 10, 15, 25, 50, 75 and 100 krad irradiations. The results of the functional testing are shown in detail in Table V. However, when the parts were annealed at 25°C for intervals varying from 96 to 504 hours, most of the parts showed recovery in functional tests.", "page": 2},
+            {"quote": "The intermittent failures in complex functional test patterns, such as March, Ping Pong, etc., could be due to an increase in ambient temperature of the ATE Lab beyond the operating specifications of the equipment for a short interval of time. However, it is also possible that some parts indeed failed these tests at intermediate radiation exposures, but recovered on annealing @ 25°C for intervals ranging from 96-504 hours, depending upon the total dose level.", "page": 8}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Contradiction: the narrative says 'All parts exceeded the specification limit of -5.0 uA after 25 and 50 krads exposure, with typical readings between -5.0 uA and -10 uA', but the Table VI IIL means are -1.6 uA (sd 2.5) at 25 krad and -2.3 uA (sd 3.6) at 50 krad, which do not exceed the limit on average. Recorded the narrative value; the table means are the disagreeing value",
+        "Contradiction on dose rate: the summary says 'The dose rate was between 0.24 and 1.82 krads/hour', but Table II lists per-step rates of 0.12, 0.071 and 0.284 krads/hour. dose_rate_range_rad_s [0.0197, 0.0789] rad/s is converted from the Table II range 0.071-0.284 krad/hour; the summary's 0.24-1.82 krad/hour is the disagreeing value",
+        "Contradiction on annealing durations: the summary says the parts were annealed 96, 120, 540 and 264 hours after the 5, 10, 25 and 100 krad steps, but Table II lists 96, 120, then cumulative 96/336/504, then 264 hours - '540' does not appear in Table II",
+        "The 240-hour anneal cited for IIL recovery does not correspond to any annealing step in Table II (which lists 96, 120, 336, 504 and 264 hours)",
+        "Scanned document; some digits in Table VI are hard to resolve. Table VI dose columns are 0, 10, 15, 25 krad, 504 h anneal, 50, 100 krad, 264 h anneal - the 5 and 75 krad steps are omitted from Table VI",
+        "Table I gives the Part Number as OW62128CD and the Generic Part Number as OW62128CD while the memorandum header and all table titles read OW628128CD; index says OW628128CD",
+        "Complex-functional-test failures are described by the authors as possibly an ATE-temperature artefact rather than radiation damage, so the 5 krad functional failure level is uncertain",
+        "Manufacturer guaranteed no radiation tolerance/hardness for this part; specification limits are pre-irradiation datasheet limits only"
+      ],
+      "notes": "Eight parts irradiated (SNs 353-360), two controls (SNs 351, 352). Dose steps 5, 10, 15, 25, 50, 75, 100 krad(Si) with interleaved 25 C anneals. Entries are per-parameter / per-test-population and share one irradiation sequence; they are not independent tolerances."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

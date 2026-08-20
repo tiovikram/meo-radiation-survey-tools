@@ -1,0 +1,88 @@
+{
+  "document": {
+    "reference": "G04SEP_OP27A_TID.pdf",
+    "title": "Radiation Report on OP27A (LDC 9347 and 9407)",
+    "date": "2004-09",
+    "document_number": "G04SEP_OP27A_TID",
+    "authors": [],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "OP27A",
+      "manufacturer": "Analog Devices (PMI)",
+      "function": "Operational Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "9347 and 9407",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 40.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Biased irradiation; +Ib and -Ib vs specification limit of +/-40 nA. All parts passed all tests up to 30 krad(Si); at 40 krad(Si) SNs 1144, 341, 1332 exceeded +Ib limit (62, 70, 41 nA) and SNs 1144, 341 exceeded -Ib limit (64, 69 nA)",
+          "dose_rate_rad_s": 0.17,
+          "dose_rate_range_rad_s": [0.039, 2.39],
+          "annealing": "25 C under bias, 168 hours; significant recovery, two parts returned within the +/-40 nA Ib limits",
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 30krads(Si). Some degradation was seen in a few parts in +Ib and -Ib at 40krads(Si).", "page": 1},
+            {"quote": "After the 40krad(Si) run, SNs 1144, 341, and 1332 exceeded the specification limit of 40nA for +Ib with readings of 62, 70 and 41nA respectively and SNs 1144 and 341 exceeded the specification limit of 40nA for -Ib with readings of 64 and 69nA.", "page": 1},
+            {"quote": "Average Dose Rate = 100,000RADS(Si)/166 HOURS=602RADS(Si)/HOUR=0.17RADS(Si)/SEC", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Biased irradiation; functional operation. Devices never failed functionally through the full 100 krad(Si) exposure",
+          "dose_rate_rad_s": 0.17,
+          "dose_rate_range_rad_s": [0.039, 2.39],
+          "annealing": "25 C under bias, 168 hours",
+          "source_quotes": [
+            {"quote": "Significant parametric degradation was seen in all parts in those parameters from 50 to 100krads(Si). It is worthy of note that the devices never failed functionally.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Biased irradiation; Ios, Vos, Vo+, Vo-, Pd. All parts passed all tests other than +Ib/-Ib at every level up to 100 krad(Si)",
+          "dose_rate_rad_s": 0.17,
+          "dose_rate_range_rad_s": [0.039, 2.39],
+          "annealing": "25 C under bias, 168 hours",
+          "source_quotes": [
+            {"quote": "Radiation sensitive parameters: +Ib, -Ib", "page": 5},
+            {"quote": "After the 100krad(Si) run, all devices exceeded the specification limit for +Ib and -Ib with readings in the range of 190 to 316nA.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Contradiction in serial numbers: the executive summary lists radiation samples as SN 1332, 1444, 219, 220, 341, but the 40 krad(Si) result names 'SNs 1144, 341, and 1332'. SN 1144 does not appear in the sample list; likely a typo for 1444.",
+        "Contradiction in dose rate: the summary states an average dose rate of 0.602 krad(Si)/hour (0.17 rad(Si)/s), but Table II lists per-step rates from 0.14 to 8.6 krad(Si)/hour. Both are recorded (dose_rate_rad_s = stated effective; dose_rate_range_rad_s = per-step range converted to rad/s).",
+        "An unintended unbiased 10 krad(Si) irradiation occurred during the 60 krad step (power supply plug kicked out); the report states this dose does not add to the overall total biased dose.",
+        "Table note (2): 'No specification limits were given at the time of testing. Parameters selected by the project and tested according to the needs of the flight configuration.' The +/-40 nA Ib limit used for pass/fail is from Table III.",
+        "SET TID Requirement stated as 'Up to 100krads(Si)'; manufacturer guaranteed no radiation tolerance/hardness."
+      ],
+      "notes": "Radiation-sensitive parameters were +Ib and -Ib only. Post-anneal (168 h at 25 C) Ib means recovered to 66.6/68.6 nA from 257.2/260.4 nA at 100 krad(Si)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

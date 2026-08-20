@@ -1,0 +1,113 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/28629/NEPP-TR-2017-Wyrwas-17-039-GTX1050-2017Apr-TN45745.pdf",
+    "title": "Proton Testing of nVidia GTX 1050 GPU",
+    "date": "2017-04-09",
+    "document_number": "NEPP-TR-2017-Wyrwas-17-039-GTX1050-2017Apr-TN45745 (REAG ID 17-039)",
+    "authors": ["E. J. Wyrwas"],
+    "test_facility": "Massachusetts General Hospital Francis H. Burr Proton Therapy Center, 200 MeV protons",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "02G-P4-6152-KR",
+      "manufacturer": "nVidia (board by EVGA)",
+      "function": "GeForce GTX 1050 SC GAMING graphics coprocessor on a PCIe x16 carrier board, 2 GB GDDR5. The GPU die itself is the DUT; the board model is EVGA 02G-P4-6152-KR.",
+      "technology": "14 nm CMOS, flip-chip BGA",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 27.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated across the 29 tabulated proton runs (Table 4 lists a per-run dose ranging from 304 to 1983 rad(Si); the sum is 27,048 rad(Si) = 27.0 krad(Si)). This is dose deposited during SEE runs, NOT a TID characterisation - no parametric measurements, no bias-during-irradiation control, no pass/fail limits, and no dose rate are reported. The GPU was still recoverable at the end of testing.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {"quote": "   Run#       Test Mode        flux    Effective Fluence    Dose rad (Si)   #SEFI   upsets\n       1      Dynamic       2.93E+08     1.00E+10                  581.68", "page": 8},
+            {"quote": "      21       Shared       2.97E+08     3.42E+10                 1983.00    1               BSOD", "page": 8},
+            {"quote": "It is also worth noting that upon power cycling the device, the device behaved normally. Further, no drift in temperature was noted other than a negligible increase due to computational loading.", "page": 7}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (whole GPU)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 3.0e-11,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "System halt requiring a power reset (Windows BSOD), 200 MeV protons at MGH. 14 SEFI events flagged in the Table 4 #SEFI column (Table 3 says 13 system halts - see flags) over a summed effective fluence of 4.66E11 protons/cm2 across 29 runs. Test payloads: L1 cache, shared memory, dynamic control logic (NSWC/GSFC codes) and Furmark graphics/texture memory, plus one idle run. Flux 2.3E8 to 3.1E8 p/cm2/s. The DUT computer motherboard was shielded with lead and Lucite bricks so that halts could be attributed to the GPU.",
+          "source_quotes": [
+            {"quote": "Table 3: Upset Type Occurrence\n                    Event                                                           Occurrence\n                    System Halt, Power Reset                                        13\n                    Pixel Artifacts                                                 6\n                    DUT unresponsive at test initiation                             2\n                    No noticeable events or system latency noticeable               9", "page": 7},
+            {"quote": "      15          L1        2.97E+08     2.85E+10                 1652.50    1               BSOD\n      16       Shared       2.93E+08     2.85E+10                 1652.50    1               BSOD", "page": 8},
+            {"quote": "Because the device was recoverable upon a power cycle of the computer system (CPU, mainboard and GPU), its use in a radiative environment may be possible given a hardware or software watchdog routine to detect an error and reset the device.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (whole GPU)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.9e-11,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Non-halting upsets (Table 4 'upsets' column): 9 events over a summed effective fluence of 4.66E11 protons/cm2 across 29 runs. Six of the runs with a recorded event manifested as visible pixel artifacts on the display (Fig. 4); the rest were data upsets in the L1/shared-memory test payloads. Note that one run (27) recorded an upset while the GPU was IDLE.",
+          "source_quotes": [
+            {"quote": "      24      Furmark       2.61E+08     1.00E+10                  581.68             1       pixel\n      25      Furmark       2.53E+08     7.30E+09                  423.04             1       pixel\n      26      Furmark       3.08E+08     1.37E+10                  793.20             1       pixel\n      27         Idle       2.87E+08     8.44E+09                  489.14             1", "page": 8},
+            {"quote": "Figure 4: \"Eyes in the Room\" View of Graphics Artifacts during Irradiation", "page": 7}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Both proton cross-sections are DERIVED by the extractor - the report publishes NO cross-sections at all. They are event count divided by the sum of the 29 tabulated 'Effective Fluence' values (4.66E11 p/cm2). Whether summing per-run fluences across a device that was power-cycled between runs is the right denominator is not addressed by the report.",
+        "Event counts disagree between Table 3 and Table 4. Table 3 says 13 'System Halt, Power Reset' but the Table 4 #SEFI column carries 14 marks (runs 2, 4, 7, 13, 14, 15, 16, 17, 18, 20, 21, 23, 28, 29). Table 3 says 6 'Pixel Artifacts' but the Table 4 'upsets' column carries 9 marks (runs 3, 6, 9, 10, 12, 24, 25, 26, 27) while only 6 runs are annotated 'pixel' in the Crash Condition column. The Table 4 counts are used here; the Table 3 counts are the alternative.",
+        "Run 12 is annotated with a BSOD crash condition but is marked in the 'upsets' column rather than the '#SEFI' column - the classification of that event is ambiguous.",
+        "Runs 22 and 30 are marked 'DOA' (DUT unresponsive at test initiation). Run 30 has no flux, fluence or dose recorded at all, so it contributes nothing to the fluence denominator, and run 22's 9.80E9 fluence is included even though the device was already unresponsive when it began.",
+        "The TID accumulated during the campaign (~27 krad(Si)) is confounded with the SEE results: later runs were on a part that had already absorbed tens of krad, so the SEFI/upset rates are not necessarily stationary across the run sequence. The report does not check for a trend.",
+        "The report explicitly calls this 'a very partial test vector' whose primary purpose was to prove out the new arbitration/monitoring setup, and the test vectors targeted only one memory structure at a time (L1, shared, registers, control logic). No error-rate prediction, no per-structure cross-section, and no bit-level upset counting are provided.",
+        "'Upsets' are counted at the application level (a failed computation or a visible pixel artifact), not as bit flips in an addressable memory, so the derived cross-section is a system-level observable and cannot be scaled by memory size.",
+        "Only one device was tested, so there is no lot or part-to-part variability information.",
+        "No heavy-ion testing, so there is no LET threshold and no SEL screen - a notable gap for a COTS 14 nm part.",
+        "The GPU carrier board was irradiated from the backside through the PCB; the report notes the surrounding computer was shielded with lead and Lucite but does not quantify the resulting proton energy degradation at the die.",
+        "Part number recorded as the EVGA board model 02G-P4-6152-KR to match the index; the GPU itself is an nVidia GTX 1050."
+      ],
+      "notes": "Baseline COTS survey - no prior radiation data existed for this part. Thirty runs at 200 MeV; the dominant failure signature is a system halt (Windows blue screen) requiring a full power cycle of CPU, mainboard and GPU, which always restored normal operation. Pixel artifacts appeared during Furmark graphics/texture runs and are visible but non-fatal. The author's practical conclusion is that the part may be usable in a radiation environment provided a hardware or software watchdog detects the hang and resets the device. Test control used a remote arbiter laptop over a closed network with an IP camera as a redundant 'eyes-in-the-room' observer to avoid counting network dropouts as device errors."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

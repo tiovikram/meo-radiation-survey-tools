@@ -1,0 +1,98 @@
+{
+  "document": {
+    "reference": "2018-Stansberry-TR-17-056-ADXL354-Provision2018Aug14-LBNL2018Jun25-SEE-20205002089.pdf",
+    "title": "Single Event Effect Testing of the Analog Devices ADXL354 3-Axis MEMS Accelerometer",
+    "date": "2018-08-24",
+    "document_number": "REAG 17-056 / NASA 20205002089",
+    "authors": ["S. Stansberry", "M. Campola"],
+    "test_facility": "Lawrence Berkeley National Laboratory (LBNL) 10 MeV/amu cocktail (heavy ion); Provision Therapy, Knoxville TN, 200 MeV research beam line (proton)",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "ADXL354",
+      "manufacturer": "Analog Devices",
+      "function": "3-axis MEMS accelerometer, analog output, selectable +/-2g or +/-4g",
+      "technology": "CMOS 3.3 V (180 nm CMOS die plus MEMS die)",
+      "lot_date_code": "1636 (wafer 586358)",
+      "sample_size": 12,
+      "tid": [
+        {
+          "value_krad": 5.92,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated during 200 MeV proton SEE runs at Provision (9 runs of 1.13E10 cm-2 per device, DUTs 6 and 7); room temperature, +3.3 V. Not a TID characterisation.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Both devices were monitored for current upset while being irradiated in 9 dosages up to a total dose of about 6 krad(Si). No upsets were seen.", "page": 10},
+            {"quote": "138    6      p+       200      0.00363    0.32      0.31        1.09E+08     1.13E+10   104    6.58E+02    5.92E+03", "page": 10}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 9.74,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Heavy ion, LBNL 10 MeV/amu; room temperature, +3.3 V. Supply-current steps observed down to the lowest LET tested (Ar, 9.74 MeV-cm2/mg, normal incidence, run 10). Steps ranged 5 mA to 110 mA and always cleared with a power cycle.",
+          "source_quotes": [
+            {"quote": "10        10         Ar       0          9.74         130     74.0E+3         23.6E+6     1           6.4", "page": 9},
+            {"quote": "Step changes in supply current was seen in varying amounts from 5 mA up to 110 mA during testing at LBNL.", "page": 10},
+            {"quote": "This was interpreted as a single-event latch up and not a dielectric rupture as the device current returns to nominal after cycling the power.", "page": 10},
+            {"quote": "All step changes could be resolved with power cycling. These latch ups prevented calculating a meaningful SEE cross section.", "page": 11}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "200 MeV protons at Provision, DUTs 6 and 7 (unmodified parts), 9 runs of 1.13E10 cm-2 each (about 1.02E11 cm-2 per device); no supply-current change and no upsets observed. Supply current stayed at 0.30-0.36 mA.",
+          "source_quotes": [
+            {"quote": "Both devices were monitored for current upset while being irradiated in 9 dosages up to a total dose of about 6 krad(Si). No upsets were seen.", "page": 10},
+            {"quote": "Proton tests at Provision did not show a similar supply current change, possibly due to the effective LET being much less than the LETs at LBNL.", "page": 11}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "No SEE cross section could be computed: the document states 'These latch ups prevented calculating a meaningful SEE cross section.'",
+        "The heavy-ion SEL result is an upper bound only: current steps were seen at the lowest LET run (Ar, 9.74), so the true threshold lies below that and was never bracketed.",
+        "Limiting proton cross section is not stated by the document and was not computed here; the per-device proton fluence (~1.02E11 cm-2) is recorded in the condition instead.",
+        "Table 1 lists 'Part Technology: SDRAM / CMOS 3.3V' for a MEMS accelerometer; SDRAM is evidently a template error.",
+        "Runs 1-13 (June) were taken with the MEMS die masking >80% of the CMOS die; runs 14-44 (August) were taken with the MEMS chip removed. Current steps were generally larger unmasked, so the two run groups are not directly comparable.",
+        "Run 28 lists a current increase of '23113' mA, evidently a mis-merged pair of values (23 and 113); not used.",
+        "SEU/SET/SEFI: the introduction says the part was characterised for SEU and monitored for SET and SEFI, but no SEU, SET or SEFI results are reported anywhere in the document."
+      ],
+      "notes": "20 chips acquired, 8 destroyed in preparation, 12 serialized and tested: SNs 1-5 delidded with MEMS removed (heavy ion at LBNL 6/25/2018), SNs 6-7 unmodified (protons 8/14/2018 and later TID), SNs 8-9 delidded controls, SNs 10-12 unmodified controls. Ions used at 0 deg / 60 deg LET: Ar 9.74/19.48, Cu 21.17/42.34, Y 34.73/69.46, Ag 48.15/96.3, Xe 58.78/117.56, Au 85.76/171.52. Highest effective LET run was Au at 30 deg, 99.03. Bench photoflash test on two delidded controls with MEMS intact produced an immediate, repeatable 110 mA current step that persisted until power cycling. Device tested via its electrostatic self-test mode; nominal supply current < 1 mA."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index part string is 'ADXL354BEZ-RL7CT-ND' (a distributor ordering code); the document identifies the part as ADXL354 / ADXL354BEZ family, REAG ID 17-056."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "document": {
+    "reference": "2020-Wilcox-TR-20-006-Avalanche-ASV016204-TID-20205000788.pdf",
+    "title": "Avalanche ASV016204 (Pre-Production Samples) 40nm MRAM Total Ionizing Dose Test Report",
+    "date": "2020-02-27",
+    "document_number": "TR-20-006",
+    "authors": ["Ted Wilcox"],
+    "test_facility": "Room air source gamma ray facility (NASA GSFC), MIL-STD-883 Method 1019 compliant, NIST-traceable dosimetry",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "ASV016204",
+      "manufacturer": "Avalanche Technology",
+      "function": "16 Mb serial non-volatile memory (STT-MRAM, perpendicular magnetic tunnel junction)",
+      "technology": "CMOS, 40 nm",
+      "lot_date_code": "1819",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 1000.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Group 1: 3 parts unbiased during irradiation. Steps 0, 50, 100, 300, 500, 1000 krad(Si). Memory reads/writes (0xAA / 0x55 checkerboard) and write/read/standby/deep-power-down supply currents; no bit errors, no functional failures, no current change.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "No notable changes were observed to the electrical parameters tested up to at least 1 Mrad(Si) of total ionizing dose. No memory errors were induced during irradiation, nor were any reading or writing functional failures noted.", "page": 9},
+            {"quote": "Group   Qty    Bias           Dose Rate                 Exposure Level Steps (krad(Si))\n1       3      Unbiased       50 rad(Si)/sec         0, 50, 100, 300, 500, 1000", "page": 5},
+            {"quote": "The memory was first read to detect any bit errors that occurred during the actual irradiation. None were ever recorded. Then, the memory was written three times with a set of alternating checkerboard patterns to ensure that each bit could be written and read in both a 0 and 1 state. No memory errors were ever recorded.", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 1000.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Group 2: 3 parts biased at 3.3 V (standby configuration) during irradiation. Steps 0, 50, 100, 300, 500, 1000 krad(Si). Memory reads/writes and supply currents; no bit errors, no functional failures, no current change.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Group   Qty    Bias           Dose Rate                 Exposure Level Steps (krad(Si))\n2       3      Biased at 3.3 V   50 rad(Si)/sec      0, 50, 100, 300, 500, 1000", "page": 5},
+            {"quote": "Three parts were actively biased (in a standby configuration) and three parts were grounded during irradiation.", "page": 5},
+            {"quote": "No notable changes were observed to the electrical parameters tested up to at least 1 Mrad(Si) of total ionizing dose.", "page": 9}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "High dose rate (50 rad(Si)/s) only; no low-dose-rate / ELDRS assessment was performed.",
+        "Pre-production samples against a preliminary datasheet (Rev. 0.2): Iwrite and Iread maximum limits are listed as TBD in Table 3, so those parameters have no pass/fail limit and the result for them is characterisation of change rather than a specification pass.",
+        "1000 krad(Si) is the highest level applied and no failure occurred, so this is a floor and not a measured tolerance.",
+        "Timing parameters and maximum read/write speed were not evaluated; the 1 Mrad result covers only the parameters listed in Table 3 plus memory functionality.",
+        "Supply-current results (Figs. 3-6) are presented only as plots with no tabulated pre/post values; no numeric drift is extractable."
+      ],
+      "notes": "SOIC-16 package, additional case markings FLB02-1W24. All six parts irradiated; none reserved as a control. Test procedures per MIL-STD-883 Method 1019 Condition A, ambient laboratory temperature. Standby current spec 150 uA typ / 280 uA max, deep power down 1 uA typ / 7 uA max (both max at 85 C)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

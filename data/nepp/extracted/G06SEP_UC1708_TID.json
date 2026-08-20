@@ -1,0 +1,117 @@
+{
+  "document": {
+    "reference": "G06SEP_UC1708_TID.pdf",
+    "title": "TEST REPORT: Radiation Evaluation of UC1708 Non-Inverting Power Driver",
+    "date": "2006-12-18",
+    "document_number": "G06SEP_UC1708_TID",
+    "authors": ["Stephen Buchner", "Anthony Phan"],
+    "test_facility": "NASA-GSFC Co60 source, MIL-STD-883 Method 1019.6",
+    "modality": "text",
+    "pages": 14
+  },
+  "parts": [
+    {
+      "part_number": "UC1708",
+      "manufacturer": "Texas Instruments",
+      "function": "Dual non-inverting power driver",
+      "technology": "CMOS",
+      "lot_date_code": "0224B",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 40.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Irradiated under bias: VIN = 35 V, outputs floating, inputs grounded. Document's own overall pass declaration across all electrical parametric specifications for all four DUTs (both channels). Dose steps 0, 5, 10, 15, 20, 30, 40 krad(Si).",
+          "dose_rate_rad_s": 2.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Post-anneal measurement reported; anneal time/temperature/bias not stated in the document",
+          "source_quotes": [
+            {"quote": "All parts passed all electrical parametric specifications up to 40 krads.", "page": 14},
+            {"quote": "Four devices were exposed under electrical bias to gamma rays from the NASA-GSFC Co60 source per MIL-STD-883 Method 1019.6. One device will be used as a control. The parts were biased as follows: Supply Voltage (Vin )= 35V, outputs were left floating and inputs were grounded.", "page": 3},
+            {"quote": "Dose Levels (krad (Si))     0, 5, 10, 15, 20, 30, and 40\nTarget dose rate (rad (Si)/min)    2 rad(Si)/second", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 25.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input current IIN / high-output saturation voltage VHSAT / high-output supply current ICCH transition, DUT1 channel B (first occurrence, at 25 krad(Si), VCC = 10, 15 and 20 V). IIN jumps from ~1.6e-10 A to ~2.6e-05 A (five orders of magnitude), VHSAT from ~1.52 V to 10.8 / 15.8 / 20.8 V (i.e. clamps to VCC), and ICCH inverts sign from +1.51e-02 A to -1.42e-02 A.",
+          "dose_rate_rad_s": 2.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Recovers to pre-irradiation values after anneal for DUT1B, DUT1A and DUT4 channels; does NOT recover for DUT2 (both channels) or DUT3 (both channels)",
+          "source_quotes": [
+            {"quote": " 25       1.00E+01 2.63E-05 1.08E+01 -1.42E-02   3.20E-01 1.00E+01 -5.10E-04   1.71E-02\n          1.50E+01 2.55E-05 1.58E+01 -1.34E-02   3.17E-01 1.50E+01 -5.12E-04   1.75E-02\n          2.00E+01 2.50E-05 2.08E+01 -1.26E-02   3.15E-01 2.00E+01 -5.14E-04   1.80E-02", "page": 5},
+            {"quote": "Table IV\n      Iin, VHsat and ICCH for DUT1 Channel B for High and Low Outputs", "page": 5},
+            {"quote": " 20       1.00E+01 1.58E-10 1.52E+00 1.51E-02    3.17E-01 1.00E+01 -5.12E-04   1.74E-02", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Same IIN / VHSAT / ICCH transition as the 25 krad entry, first occurring at 30 krad(Si) for DUT2 channel A, DUT2 channel B, DUT3 channel A, DUT3 channel B and DUT4 channel B, and (partially, VHSAT only) for DUT1 channel A. Transition is not recovered by the anneal for DUT2 and DUT3.",
+          "dose_rate_rad_s": 2.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "DUT2A/2B and DUT3A/3B remain in the transitioned state after anneal (IIN ~2.4e-05 A, VHSAT 10.8/15.8/20.8 V, ICCH negative); DUT4B recovers",
+          "source_quotes": [
+            {"quote": " 30       1.00E+01 2.28E-05 1.08E+01 -1.56E-02   3.19E-01 1.00E+01 -4.97E-04   1.70E-02\n          1.50E+01 2.21E-05 1.58E+01 -1.48E-02   3.16E-01 1.50E+01 -5.00E-04   1.75E-02\n          2.00E+01 2.16E-05 2.08E+01 -1.42E-02   3.13E-01 2.00E+01 -5.01E-04   1.79E-02", "page": 6},
+            {"quote": "Anneal    1.00E+01 2.39E-05 1.08E+01 -1.70E-02   3.22E-01 1.00E+01 -4.95E-04   1.66E-02\n          1.50E+01 2.31E-05 1.58E+01 -1.63E-02   3.19E-01 1.50E+01 -4.98E-04   1.72E-02\n          2.00E+01 2.26E-05 2.08E+01 -1.56E-02   3.16E-01 2.00E+01 -4.99E-04   1.76E-02", "page": 6},
+            {"quote": "Table V\n      Iin, VHsat and ICCH for DUT2 Channel A for High and Low Outputs", "page": 6},
+            {"quote": " 30       1.00E+01 2.29E-05 1.08E+01 -1.43E-02   3.17E-01 1.00E+01 -5.05E-04   1.73E-02", "page": 8}
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Rise time (8 channels of 4 DUTs): average increases monotonically from 30.91 ns pre-irradiation to 36.72 ns at 40 krad(Si), an 18.8 % increase. Rise time delay increases from 27.19 ns to 29.00 ns. Fall time decreases from 11.39 ns to 10.50 ns and fall time delay from 20.31 ns to 18.94 ns. Rise time only partially recovers on anneal (34.25 ns average).",
+          "dose_rate_rad_s": 2.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Post-anneal rise-time average 34.25 ns (partial recovery; DUT2 and DUT3 channel B remain elevated at 37.32 and 39.20 ns)",
+          "source_quotes": [
+            {"quote": "     0         30.87   32.00   31.10   32.06     30.07     31.80      29.30   30.10    30.91      1.02", "page": 12},
+            {"quote": "     40        34.08   36.10   38.33   39.87     37.09     39.66      33.10   35.50    36.72      2.49", "page": 12},
+            {"quote": "Table XII\n              Rise Time (ns) as a function of Total Ionizing Dose for four parts.", "page": 12},
+            {"quote": "Post Anneal    31.23   32.21   37.32   40.10     31.18     39.20      30.50   32.22    34.25      3.95", "page": 12}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "CONTRADICTION: the conclusion states 'All parts passed all electrical parametric specifications up to 40 krads', but Tables III-X show an abrupt, large parametric transition on every DUT at 25-40 krad(Si): input current rises ~5 orders of magnitude (from ~2e-10 A to ~2.5e-05 A), VHSAT clamps to VCC (10.8/15.8/20.8 V instead of ~1.5 V), and ICCH inverts sign. The document declares a pass, so 40 krad at_least is recorded as the primary value with confidence low; the 25 and 30 krad characterised_to entries record the transition as the alternative reading of the SAME data and must not be counted as independent findings.",
+        "No specification limits are given anywhere in the document (Table II 'Switching Characteristics' renders as an empty/graphical page), so no pass/fail limit can be verified against the tabulated data. This is why the drift entries use characterised_to rather than failed_at.",
+        "Onset dose of the IIN/VHSAT/ICCH transition differs per DUT and per channel: DUT1B at 25 krad; DUT2A, DUT2B, DUT3A, DUT3B, DUT4B at 30 krad; DUT1A partially at 30 krad (VHSAT drops to 1.05-1.31 V) then fully at 40 krad for VCC=10 V only; DUT4A at 40 krad for VCC=10 V only.",
+        "The transition is intermittent across VCC settings within one dose point (e.g. DUT1B at 30 krad shows the transition at VCC=10 and 15 V but not at 20 V; DUT3A at 30 krad shows it at 10 and 15 V but not 20 V), which is not explained in the document.",
+        "Anneal is inconsistent: DUT1 and DUT4 recover to pre-irradiation IIN/VHSAT/ICCH values while DUT2 and DUT3 do not. Anneal time, temperature and bias are not stated.",
+        "Dose-rate label is internally contradictory: Table I reads 'Target dose rate (rad (Si)/min)    2 rad(Si)/second'. The value 2 rad(Si)/s is recorded; if the /min label is correct the true rate is 0.033 rad(Si)/s.",
+        "Table XIV's last row is labelled '41' where every other table labels it 'Post Anneal'; treated as a typo for the post-anneal measurement.",
+        "Table XIV title contains typos: 'Fall Time (ns) as a Function of Fotal Ionzing Dose'.",
+        "Table II (Switching Characteristics) and Fig. 1 carry no extractable text; the setup details and any spec limits they contain are unavailable.",
+        "Part technology is given as CMOS in Table I; the UC1708 is normally a bipolar/BiCMOS driver. Recorded as printed."
+      ],
+      "notes": "Full part number 5962-0051401VPA, DIL 8-pin package. 5 devices: 4 irradiated (#1-#4), #5 control. Each DUT has two channels (A and B) measured separately; measurements taken at VCC = 10, 15 and 20 V at every dose point. Per the schema's parameter-scope note, the tid[] entries here are per-parameter (overall pass, IIN/VHSAT/ICCH transition, switching times) and must be grouped by condition before summarising. Low-output-side parameters (IIN low, ICCL, VOUT) are stable to 40 krad(Si) across all DUTs."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "The document's stated conclusion and its own tabulated data are in direct conflict; both readings are recorded and cross-referenced in flags."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

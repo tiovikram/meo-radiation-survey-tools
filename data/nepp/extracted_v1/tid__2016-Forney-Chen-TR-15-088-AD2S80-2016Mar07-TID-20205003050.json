@@ -1,0 +1,81 @@
+{
+  "document": {
+    "reference": "tid/2016-Forney-Chen-TR-15-088-AD2S80-2016Mar07-TID-20205003050.pdf",
+    "title": "Total Ionizing Dose Test Report for the AD2S80A Resolver-to-Digital Converter",
+    "date": "2016-05-04",
+    "document_number": "TR-15-088",
+    "authors": [
+      "Dakai Chen",
+      "James Forney"
+    ],
+    "test_facility": "Room air Co-60 gamma ray facility (MIL-STD-883-H TM 1019.8); Pb/Al filter box, air ionization probe dosimetry",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "AD2S80A",
+      "manufacturer": "Analog Devices, Inc.",
+      "function": "Resolver-to-digital converter",
+      "technology": "BiCMOS II",
+      "lot_date_code": "1452",
+      "sample_size": 20,
+      "tid": [
+        {
+          "value_krad": 18.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "condition": "High dose rate (50 rad(Si)/s), BIASED (+VS=12 V, -VS=-12 V, +VI=5 V); 5 samples. Functional failure.",
+          "dose_rate_rad_s": 50.0,
+          "annealing": "Annealed under bias at room temperature; after 940 h the failed devices recovered functionality and supply currents returned to pre-irradiation levels.",
+          "source_quote": "The parts irradiated under bias at high dose rate failed functionally between 18 and 30 krad(Si). The unbiased parts irradiated at high dose rate survived up to 30 krad(Si) which is the highest tested total dose.",
+          "page": 4
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "condition": "High dose rate (50 rad(Si)/s), UNBIASED (all pins grounded); 5 samples. Survived to highest tested dose.",
+          "dose_rate_rad_s": 50.0,
+          "annealing": "Annealed under bias at room temperature for 940 h (high-dose-rate group).",
+          "source_quote": "The parts irradiated under bias at high dose rate failed functionally between 18 and 30 krad(Si). The unbiased parts irradiated at high dose rate survived up to 30 krad(Si) which is the highest tested total dose.",
+          "page": 4
+        },
+        {
+          "value_krad": 12.0,
+          "bound": "between",
+          "failed_at_krad": 18.0,
+          "condition": "Low dose rate (10 mrad(Si)/s = 0.01 rad(Si)/s), BIASED; 5 samples. One of the five failed functionally; the other four survived to 30 krad(Si).",
+          "dose_rate_rad_s": 0.01,
+          "annealing": null,
+          "source_quote": "All except for one part irradiated at low dose rate survived up to 30 krad(Si). One part irradiated under bias at low dose rate failed between 12 and 18 krad(Si).",
+          "page": 4
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "condition": "Low dose rate (10 mrad(Si)/s = 0.01 rad(Si)/s), UNBIASED (all pins grounded); 5 samples. Survived to highest tested dose.",
+          "dose_rate_rad_s": 0.01,
+          "annealing": null,
+          "source_quote": "All except for one part irradiated at low dose rate survived up to 30 krad(Si). One part irradiated under bias at low dose rate failed between 12 and 18 krad(Si).",
+          "page": 4
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "notes": "Sample_size 20 is the total quantity tested (Table I); it splits 10 at low dose rate and 10 at high dose rate, 5 biased / 5 unbiased at each rate. The four tid[] entries therefore cover 5 samples each. Index spells the part 'AD2S80'; the document consistently says 'AD2S80A'. DLA drawing 5962-9096201MQA. Dose steps: 3, 6, 9, 12, 18, 30 krad(Si)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Internal inconsistency on the low-dose-rate biased failure: the Results text (p.4) says the part 'failed between 12 and 18 krad(Si)', while p.5 and the Figure 6 caption say it 'failed after 18 krad(Si)'. The p.4 Results sentence (between 12 and 18) was used; the alternative reading would be at_least 18 / failed above 18.",
+      "Similar tension for the high-dose-rate biased group: Results (p.4) says 'failed functionally between 18 and 30 krad(Si)' while p.5 and the Figure 5 caption say failure occurred 'after 30 krad(Si)'. The p.4 Results sentence was used.",
+      "Table I 'Test Equipment' is 'TBD'.",
+      "Document part number AD2S80A differs from the index spelling AD2S80."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

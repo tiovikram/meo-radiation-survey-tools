@@ -1,0 +1,214 @@
+{
+  "document": {
+    "reference": "T120202_AD7664.pdf",
+    "title": "Synopsis V1.0 (DRAFT): Single Event Latchup Testing of the AD7664 Analog Devices Analog to Digital Converter",
+    "date": "2002-12-02",
+    "document_number": "T120202_AD7664",
+    "authors": [
+      "Jim Howard",
+      "Marty Carts",
+      "Hak Kim"
+    ],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility; flux 1.2e1 to 1.2e5 particles/cm2/s; room temperature",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "AD7664",
+      "manufacturer": "Analog Devices",
+      "function": "16-bit analog to digital converter",
+      "technology": null,
+      "lot_date_code": "0110",
+      "sample_size": 12,
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 7.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.2e-3,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; at each LET the cross section is the number of latchup events (one per run, as every run led to a latchup) divided by the total fluence of all runs at that LET, averaged over four DUTs",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": 7.0,
+            "w": 35.0,
+            "s": 3.0
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "Weibull fit to the generic test setup data, room temperature, Avdd = Dvdd = Ovdd = 5 V, 'Warp' mode at 500 kHz conversion rate, parallel data interface, straight binary mode, 1 V DC analog input. Effective LETs 8.69 to 53.9 MeV*cm2/mg from Ar (496, 385, 269 and 155 MeV, giving 8.69, 10.0, 12.0 and 15.0), Kr (912 and 523 MeV, giving 29.3 and 35) and Xe (1291 MeV, 53.9). Latchup protection thresholds were set just above nominal operating values so that power was removed before damage; at least three runs were performed at each LET across four DUTs, and every run produced a latchup event.",
+          "source_quotes": [
+            {
+              "quote": "The cross section results are presented in Figure 4. A Weibul fit to the data gives an LET threshold for latchup of approximately 7 MeV-cm2/mg and a saturation cross section is approximately 1.2 x 10-3 cm2.",
+              "page": 5
+            },
+            {
+              "quote": "Figure 4. Latchup cross section as a function of the effective LET for the AD7664 Analog to Digital Converter. The curve shows an approximate threshold of 7 MeV-cm2/mg and a saturation cross section of greater that 10-3 cm2. The error bars represent 3 sigma deviation based on the number of observed events.",
+              "page": 6
+            },
+            {
+              "quote": "                                                                        Weibul fit to Generic Setup\n                                     10                                  ssat = 1.2 x 10-3 cm2\n                                                                                     2\n                                                                        Lo = 7 MeV-cm /mg\n                                                                                         2\n                                                                        W = 35 MeV-cm /mg\n                                                                        S=3",
+              "page": 6
+            },
+            {
+              "quote": "Considering the cross section data in Figure 4, the AD7664 Analog Devices Analog to Digital Converter is considered to have an LET threshold for latchup of approximately 7 MeV-cm2/mg. If the power supply providing the control lines is current limited to 200 mA or less, all observed latchups were non-destructive. However, if the control line power is not limited, latchup events will be destructive. For both types of latchup events, the saturation cross section is approximately 1.2 x 10-3 cm2.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.69,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "EMPIRICAL upper bound on the SEL threshold, as distinct from the Weibull fit parameter. The lowest LET actually tested was 8.69 MeV*cm2/mg (496 MeV Ar at normal incidence), and 'every run led to a latchup event' at every LET in Table I, so latchup was observed at 8.69 and the true threshold is at or below that value. The 7 MeV*cm2/mg figure quoted throughout the report is an extrapolated Weibull L0, not a measured no-event level - no LET below 8.69 was tested.",
+          "source_quotes": [
+            {
+              "quote": "                           Ion         Energy         LET\n                                       (MeV)       (MeVcm2/mg)\n                           Ar            496           8.69",
+              "page": 1
+            },
+            {
+              "quote": "An average cross section was determined for a given LET as the number of latchup events observed (number of runs at that LET as every run led to a latchup event) divided by the total fluence of all the runs at that LET.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 7.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.2e-3,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device, IMPACT flight-configuration setup, two LET points only",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "DESTRUCTIVE LATCHUP CONDITION. Five DUTs mounted in the flight configuration of the STEREO IMPACT instrument, with the instrument's own latchup protection circuit; control line power limited to less than 10 mA. Each device was placed in the beam five times at the two highest LET undegraded ion beams (Kr 912 MeV, LET 29.3 and Xe 1291 MeV, LET 53.9). In every case the protection circuitry tripped, power was removed, and the instrument resumed normal operation on power restoration. Cross sections at these two points (plotted as blue squares in Figure 4) agree well with the generic-setup data and the Weibull fit.",
+          "source_quotes": [
+            {
+              "quote": "In every case where a latchup occurred, the latchup protection circuitry tripped and the power was removed from the instrument. Also in every case, when power was restored, the instrument resumed normal operations. ... In the same manner as the first stage of the testing, described above, a cross section was calculated for the two LET points run. These are also plotted in Figure 4 as blue squares. The agreement with the stage one data points and the Weibul fit is very good.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "DESTRUCTIVITY AS A FUNCTION OF EXTERNAL CURRENT LIMITING - the key result of the second test phase, which has no numeric LET or cross-section slot. Six devices were tested with an 850 mA trip point on the analog and digital supplies and various current limits on the CONTROL LINE supply (smallest 300 mA); all six experienced a destructive event. When the control line supply was limited to 200 mA or below, latchup current rose to 600-700 mA and the event was non-destructive (at least not immediately; latent damage was not investigated). Largest observed digital supply current approximately 100 mA and analog supply current approximately 700 mA. Latchup current rise time approximately 200 ns; the latchup protection circuit took approximately 150 us to actually remove power after the trip.",
+          "source_quotes": [
+            {
+              "quote": "Six devices were tested with the 850 mA trip on the analog and digital supplies and various current limits on the control line supply (with the smallest being 300 mA). All six devices experienced a destructive event. Therefore, the conclusion can be drawn that if the control line supply is not limited to 200 mA or below, latchup events will be destructive. Otherwise, the latchup current will rise to levels of 600 – 700 mA and the event will not be destructive (at least not immediately as there may be latent damage that will be discussed later).",
+              "page": 7
+            },
+            {
+              "quote": "Figure 6. Sample short-time latchup signature showing the rise time to be on the order of 200 nsec.",
+              "page": 7
+            },
+            {
+              "quote": "Figure 7. Latchup current signature showing a secondary latch causing the current to rise a second time. The part was non-functional after this latchup.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "tid": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Contradiction between the text and the figure caption on the saturation cross section: the narrative and summary both state 'approximately 1.2 x 10-3 cm2', while the Figure 4 caption says 'a saturation cross section of greater that 10-3 cm2'. Recorded as 1.2e-3 (stated twice in the text and in the fit annotation); the caption wording is flagged. Because the highest LET tested was 53.9 MeV*cm2/mg and 1.2e-3 is the Weibull sigma_0 fit parameter rather than a demonstrated plateau, an auditor should treat it as a fit value, not an observed saturated cross section.",
+        "The 7 MeV*cm2/mg LET threshold is an EXTRAPOLATED Weibull parameter, not a measured no-event level. The lowest LET tested was 8.69 MeV*cm2/mg, at which latchups occurred. A separate upper_bound record captures the empirical fact.",
+        "The document is marked DRAFT on its first page.",
+        "No per-LET cross-section values could be read off Figure 4: the figure is rendered in the PDF as an axis frame with the Weibull annotation text but without resolvable data markers, and the log y-axis spans 1e-7 to 1e-2 over the plot height. Per the schema, no figure-derived per-LET values are invented.",
+        "Author affiliation numbering in the byline is inconsistent: all three authors are tagged '1' (Jackson and Tull) but a second affiliation (Raytheon ITSS) is listed with no author attached to it.",
+        "Proton sensitivity was NOT tested. The report notes that for an LETth of 10 or less the possibility of proton-induced events exists and that this is not addressed, and that the part would move from Category 3 to Category 4 if proton testing showed high sensitivity.",
+        "Latent damage was NOT investigated. The report explicitly recommends this be done before flight use.",
+        "The measured latchup current is stated to be higher than any protection-circuit trip point because of the approximately 150 us delay in the protection circuit; the report warns that actual device current will be substantially higher than the trip setting."
+      ],
+      "notes": "Twelve devices from date code 0110 were tested; four were used for the cross-section measurement, seven for the current-signature measurement, and five in the STEREO IMPACT flight configuration (counts overlap). Test conducted in three phases: (1) latchup cross section vs LET with protection thresholds set just above nominal, (2) latchup current signature with protection thresholds raised progressively to 850 mA to find the destructive level, and (3) the IMPACT instrument's own latchup protection scheme. Configuration: Warp mode 500 kHz conversion rate, parallel data interface, straight binary, 1 V DC analog input, separate 5 V supplies for Avdd and Dvdd/Ovdd, 1 ohm shunt resistors, hardware current limit 2 A, shutoff in approximately 50 us. GSFC categorisation: Category 3 (recommended for some spaceflight applications but requires extensive mitigation or hard failure recovery mode). A 'shoulder region' in the current transient after the trip is attributed to control-logic current draw sagging the protection circuit supply; the report recommends splitting the control-line power from the protection-circuit power in future testing."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers are 1-based PDF page indices. The document has no printed page numbers.",
+      "Four see[] records are emitted for the single part: the Weibull-fit result, the empirical upper bound on the threshold, the IMPACT flight-configuration result, and the destructivity-vs-current-limit result. They are NOT four independent findings - the first and third describe the same latchup population measured in two setups."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

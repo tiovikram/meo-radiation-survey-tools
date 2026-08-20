@@ -1,0 +1,65 @@
+{
+  "document": {
+    "reference": "G06JUL_TL431_TID.pdf",
+    "title": "Total Ionizing Dose Test of TL431 Programmable Shunt Regulator from Texas Instruments",
+    "date": "2006-11-16",
+    "document_number": "G06JUL_TL431_TID",
+    "authors": ["Stephen Buchner", "Jim Forney", "Hak Kim"],
+    "test_facility": "Co60 gamma ray source, NASA Goddard Space Flight Center",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "TL431",
+      "manufacturer": "Texas Instruments",
+      "function": "Programmable Shunt Regulator",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "5 parts irradiated under bias (1 control), Vin = 25 V, test circuit R = 180 ohm, R1 = 10 kohm, R2 = 6.8 kohm; parameters VKA, Iin, Vref and Iref all showed negligible change. Dose steps 5, 10, 15, 18.5, 21, 30, 40, 50 krad(Si).",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "The TL431 showed negligible changes in VKA, Vref, Iref and Iin up to a total dose of 50 krad(Si).",
+              "page": 5
+            },
+            {
+              "quote": "The total dose testing was performed using a Co60 gamma ray source. Five parts were irradiated under bias. One part was used as a control sample. The total dose radiation levels were 5, 10, 15, 18.5, 21, 30, 40 and 50 krad(Si). The target dose rate was approximately 20 mrads/sec.",
+              "page": 2
+            },
+            {
+              "quote": "Table II VKA (Volts) as a Function of Total Dose For Vin=25V. ... 0  5.76 5.70 5.75 5.79 5.75 5.74 5.75 3.21E-02 ... 50  5.73 5.70 5.74 5.79 5.75 5.74 5.74 3.21E-02",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "no manufacturer specification limits were applied - the report reports parametric stability only, with no pass/fail criteria; 'at_least' is used because the document explicitly declares the changes negligible through the highest level tested",
+        "lot date code not available: parts were delivered as bare die and packaged at NASA-GSFC in TO5 cans for this test",
+        "dose rate is stated as a target ('approximately 20 mrads/sec'), not a measured rate",
+        "measured drift over 0 to 50 krad(Si) is within the part-to-part spread: VKA average 5.75 -> 5.74 V, Vref average 2.4134 -> 2.4043 V, Iin average 5.000e-2 -> 4.999e-2 A, Iref 1.906e-3 -> 1.906e-3 A",
+        "control-sample readings are missing (NA) at the 15 and 18.5 krad steps; Iref is NA for all devices at 0 krad"
+      ],
+      "notes": "Iref is calculated from the test-circuit equation of Fig. 1, not measured directly. Resistor values were chosen to match the intended application, so the results are application-specific."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "document": {
+    "reference": "T062507_FM22L16.pdf",
+    "title": "Test Report V1.0 - Single Event Effects (SEE) Testing of the FM22L16 Ferroelectric Random Access Memory (FRAM)",
+    "date": "2008-01-14",
+    "document_number": "T062507_FM22L16",
+    "authors": ["Michael Campola", "Jim Howard", "Hak Kim", "Anthony Phan", "Steve Buchner"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "FM22L16",
+      "manufacturer": "Ramtron International Corporation",
+      "function": "262,144 x 16 bit Ferroelectric RAM (FRAM), pseudo-SRAM interface",
+      "technology": "Ferroelectric process + silicon-gate CMOS",
+      "lot_date_code": "0645",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 28.9,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "DUT 1, dose accumulated during heavy-ion SEE runs (3.0 V and 3.3 V test voltages, 37 runs); no failure reported",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Total Dose to part:            28.9 krads            21.0 krads\n                        Comments                      N/A                Part Failed", "page": 7}
+          ]
+        },
+        {
+          "value_krad": 21.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "functional",
+          "provenance": "incidental",
+          "condition": "DUT 2, dose accumulated during heavy-ion SEE runs (3.3 V and 3.6 V test voltages, 25 runs); part failed",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Total Dose to part:            28.9 krads            21.0 krads\n                        Comments                      N/A                Part Failed", "page": 7},
+            {"quote": "Testing was not done up to 47.3 MeV-cm2/mg (Xenon at normal incidence) for both parts; one part failed at lower LET and the other was tested through 73.6 MeV-cm2/mg.", "page": 9}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.7,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static memory read errors, room temperature, 3.0/3.3/3.6 V; upsets seen at the LOWEST LET tested (Ne, 2.7 MeV-cm2/mg), so the true threshold lies at or below 2.7",
+          "source_quotes": [
+            {"quote": "Occurrence:       Lowest LET where            Highest LET where events\n                                events were observed:           were not observed:\n             Static Memory        2.7 MeV.cm2/mg                19.8 MeV.cm2/mg", "page": 7},
+            {"quote": "Testing was done across the Linear Energy Transfer (LET) range from threshold 2.7 MeV-cm2/mg through 19.8 MeV-cm2/mg, Cu at normal incidence, over a statistically significant number of runs.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.7,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEFI = unable to write pattern after a beam run; recovered by power cycle. Seen at lowest LET tested (2.7); 34 SEFI events total across DUT1 (19) and DUT2 (15).",
+          "source_quotes": [
+            {"quote": "SEFI events:         2.7 MeV.cm2/mg               73.6 MeV.cm2/mg", "page": 7},
+            {"quote": "SEFI events – unable to write pattern after completion of beam run. One or more errors read during attempted verification of a pattern (no beam applied during write or verification). These errors were no longer prevalent after a power cycle.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 73.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT 1 only, dynamic mode, high source voltage 3.6 V, LET 28.1 to 73.6, minimum fluence 2e6 ions/cm2 per LET, 7 runs; no SEL occurred",
+          "source_quotes": [
+            {"quote": "DUT Number:                        1\n                              Test Voltages:                   3.6V\n                              Number of runs:                         7\n...\n                             Total Dose to part:                  2.4 krads\n                                 Comments                     No SEL occurred", "page": 7},
+            {"quote": "Testing was not extensive enough to determine susceptibility to SEL.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.5e-6,
+          "xs_at_let_mev_cm2_mg": 2.7,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Part #1 (DUT1), Ne at normal incidence; read from Figure 8",
+          "source_quotes": [
+            {"quote": "Figure 8: Cross section of the TI FRAM device shown with +/- one standard deviation bars. For the first two LET the two parts are within a standard deviation.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.2e-5,
+          "xs_at_let_mev_cm2_mg": 8.4,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Part #1 (DUT1), Ar at normal incidence; read from Figure 8",
+          "source_quotes": [
+            {"quote": "Figure 8: Cross section of the TI FRAM device shown with +/- one standard deviation bars. For the first two LET the two parts are within a standard deviation.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-5,
+          "xs_at_let_mev_cm2_mg": 19.8,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Part #1 (DUT1), Cu at normal incidence; read from Figure 8. Error bar spans roughly 2e-5 to 9e-5.",
+          "source_quotes": [
+            {"quote": "Figure 8: Cross section of the TI FRAM device shown with +/- one standard deviation bars. For the first two LET the two parts are within a standard deviation.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-4,
+          "xs_at_let_mev_cm2_mg": 28.1,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Part #1 (DUT1), Kr at normal incidence; read from Figure 8",
+          "source_quotes": [
+            {"quote": "Figure 8: Cross section of the TI FRAM device shown with +/- one standard deviation bars. For the first two LET the two parts are within a standard deviation.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-4,
+          "xs_at_let_mev_cm2_mg": 41.9,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Part #1 (DUT1), Kr at 45 deg; read from Figure 8. Highest cross section observed.",
+          "source_quotes": [
+            {"quote": "Figure 8: Cross section of the TI FRAM device shown with +/- one standard deviation bars. For the first two LET the two parts are within a standard deviation.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.1e-4,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Part #1 (DUT1), Xe at normal incidence; read from Figure 8. Cross section is LOWER than at 41.9 - the curve does not plateau.",
+          "source_quotes": [
+            {"quote": "Figure 8: Cross section of the TI FRAM device shown with +/- one standard deviation bars. For the first two LET the two parts are within a standard deviation.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.0e-6,
+          "xs_at_let_mev_cm2_mg": 2.7,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Part #2 (DUT2, the part that later failed), Ne at normal incidence, 3.3/3.6 V; read from Figure 8",
+          "source_quotes": [
+            {"quote": "Figure 8: Cross section of the TI FRAM device shown with +/- one standard deviation bars. For the first two LET the two parts are within a standard deviation.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-5,
+          "xs_at_let_mev_cm2_mg": 8.4,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Part #2 (DUT2), Ar at normal incidence, 3.3/3.6 V; read from Figure 8",
+          "source_quotes": [
+            {"quote": "Figure 8: Cross section of the TI FRAM device shown with +/- one standard deviation bars. For the first two LET the two parts are within a standard deviation.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.0e-7,
+          "xs_at_let_mev_cm2_mg": 19.8,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Part #2 (DUT2), Cu at normal incidence, 3.3/3.6 V; read from Figure 8. Two decades below Part #1 at the same LET; DUT2 subsequently failed.",
+          "source_quotes": [
+            {"quote": "Figure 8: Cross section of the TI FRAM device shown with +/- one standard deviation bars. For the first two LET the two parts are within a standard deviation.", "page": 8}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "All xs_at_let_cm2 values are READ FROM FIGURE 8 (log axis, plot only, 2 significant figures). Confidence low.",
+        "saturated_xs_cm2 is deliberately left null: the Figure 8 curve rises to 2.0e-4 at LET 41.9 and then FALLS to 1.1e-4 at 53.9 - no plateau was observed.",
+        "Part #1 and Part #2 disagree strongly at LET 19.8 (2.0e-5 vs 6.0e-7 cm2/device); Part #2 failed during the campaign at 21.0 krad(Si) accumulated dose. The document does not reconcile the two.",
+        "The report repeatedly calls the device a 'TI FRAM' (Figure 8 title, Section V) although Section II identifies Ramtron International as the designer/manufacturer.",
+        "The Testing section says a minimum fluence of 5e6 ions/cm2 per LET, while the Test Facility section says minimum fluence achieved per part was 6e7 ions/cm2 - these do not agree.",
+        "Total-dose values are INCIDENTAL (accumulated during SEE runs), not a TID characterisation. DUT2's 21.0 krad failure has no isolated dose step or spec limit behind it.",
+        "SEL was investigated on one part only (DUT1) at 3.6 V; the report itself states the testing was not extensive enough to determine SEL susceptibility."
+      ],
+      "notes": "Three error classes were reported: static memory read errors (SEU), dynamic roll-over errors (repeated reads of the same corrupted address, also SEU) and SEFI. No more than 10% of memory cells upset in any one run; no pattern sensitivity. Dynamic roll-over errors were observed at all LETs above 2.7. Requirements not met: checkerboard/reverse-checkerboard patterns were skipped, and only one part was tested above 47.3 MeV-cm2/mg."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

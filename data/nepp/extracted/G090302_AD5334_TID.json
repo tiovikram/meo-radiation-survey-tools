@@ -1,0 +1,56 @@
+{
+  "document": {
+    "reference": "G090302_AD5334_TID.pdf",
+    "title": "Synopsis V1.0: Co-60 Total Ionizing Dose (TID) Testing of the Analog Devices AD5334 Digital to Analog Converter (DAC)",
+    "date": "2002-09-30",
+    "document_number": null,
+    "authors": ["Jim Howard", "Hak Kim"],
+    "test_facility": "GSFC Co-60 Radiation Effects Facility",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "AD5334",
+      "manufacturer": "Analog Devices",
+      "function": "Quad 8-bit Digital to Analog Converter",
+      "technology": null,
+      "lot_date_code": "0011",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 15.0,
+          "bound": "between",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Biased and operating, Vdd = 5 V, Vref = 1.23 V, room temperature. Parameters deviate from nominal at ~15 krad(Si); by 20 krad(Si) DNL and INL have degraded beyond the 8-bit performance of the DAC and the transfer curve loses monotonicity.",
+          "dose_rate_rad_s": 0.111,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": "100 C for approximately 1 week after the 50 krad(Si) exposure - recovery of all parameters minimal; the transfer curve after anneal is essentially the 50 krad(Si) curve",
+          "source_quotes": [
+            {"quote": "Based on this data, the AD5334 parametrically changes between 15 and 20 krads(Si) to the point of non-performance. Therefore, the AD5334 is qualified to 15 krads(Si) under the bias conditions used in this testing.", "page": 4},
+            {"quote": "From the data plotted in Figure 3 through Figure 8 it can be seen that the parameters begin to deviate from the nominal values in Table I at approximately 15 krads(Si). By 20 krads(Si), all the parameters (except the input current) have begun to degrade significantly. In fact the DNL and INL have degraded beyond the 8-bit performance of the DAC.", "page": 4},
+            {"quote": "Dose Rate: approximately 400 rads(Si)/hour", "page": 1},
+            {"quote": "However, once 20 krads(Si) is reached (Figure 11), the device has lost montonicity over the majority of the range of the input.", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Dose rate converted from the stated 400 rad(Si)/hour to 0.111 rad(Si)/s.",
+        "Pre-irradiation measurements of DNL, INL, gain error and offset error were already outside data-sheet specification because of test-setup and laboratory noise; the authors treat Table I as a sensitivity 'floor' rather than a spec-limit comparison, so the 15 krad(Si) level is a deviation-from-baseline level, not a spec-limit crossing.",
+        "Loss of monotonicity at 20 krad(Si) is arguably a functional failure of a DAC; recorded as parametric because the report frames it as parametric change 'to the point of non-performance'."
+      ],
+      "notes": "Five devices (DUT69, 70, 71, 72, 74), each with 4 channels; the 20 per-channel maxima were averaged. Characterization points at ~2.5, 5, 7.5, 10, 15, 20, 30, 40 and 50 krad(Si). Pre-rad baselines: DNL 0.72 +/- 0.42 LSB, INL 2.3 +/- 1.9 LSB, gain error -0.07 +/- 0.2 %FS, offset error -0.6 +/- 1.0 %FS, supply current 415 +/- 31 uA, input current 0.5 +/- 0.01 uA. Anneal produced no recovery, so no benefit is expected from lower space dose rates."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

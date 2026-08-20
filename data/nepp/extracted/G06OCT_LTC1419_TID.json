@@ -1,0 +1,75 @@
+{
+  "document": {
+    "reference": "G06OCT_LTC1419_TID.pdf",
+    "title": "Test Report: LTC1419 Total Ionizing Dose",
+    "date": "2006-12-11",
+    "document_number": "G06OCT_LTC1419_TID",
+    "authors": ["Anthony Phan", "Stephen Buchner"],
+    "test_facility": "Co-60 gamma cell at NASA-GSFC",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "LTC1419",
+      "manufacturer": "Linear Technology",
+      "function": "14-bit, 800 ksps sampling ADC with shutdown (full part number LTC1419AISW, 28-pin SW package)",
+      "technology": "CMOS",
+      "lot_date_code": "0118",
+      "sample_size": 9,
+      "tid": [
+        {
+          "value_krad": 40.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Testing at 500 kHz, VDD = 5.25 V. Irradiation bias Vdd = 5 V, Vss = -5 V, outputs floating, inputs grounded. Dose levels 0, 10, 20, 30, 40 krad(Si). Out-of-spec parameters were FULLSCALE dc_error (-60 < X < 60) and PDIS nap_current (X < 12 mW); at 40 krad every one of the 9 DUTs failed PDIS nap_current.",
+          "dose_rate_rad_s": 10.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "1 week at room temperature under bias; FULLSCALE dc_error and PDIS nap_current failures persisted",
+          "source_quotes": [
+            {"quote": "Dose Levels (krad (Si))     0, 10, 20, 30 and 40", "page": 2},
+            {"quote": "During irradiation, Vdd = 5V and Vss = -5V, the outputs were left floating and the inputs were grounded. The part was exposed to gamma radiation in a Co60 cell at NASA-GSFC at a dose rate of approximately 10 rads/s.", "page": 3},
+            {"quote": "Table VIII.\n              Results of Parametric Tests for 40 krad(Si)\n40 krad     500 kHz, 5.25 V ... 2      FULLSCALE dc_error   -60<X<60         65.85             65.48                          Failed\n          PDIS nap_current     X<12 mw                            12.32                          Failed", "page": 7},
+            {"quote": "Some parametric values for some parts were out of specification even before exposure to ionizing radiation. Some of the results lacked consistency as evidenced by the fact that their values were out of specification at low doses and within specification at higher doses. These results should be carefully vetted before a decision is made to use them for space applications.", "page": 8}
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Testing at 500 kHz, VDD = 4.75 V. At 40 krad(Si) only DUT 2 was out of spec (FULLSCALE dc_error 62.37 / 61.75 against a -60 to 60 limit); the other 8 DUTs passed. DUT 2, 3, 4, 6, 9 and 10 had already failed FULLSCALE dc_error at 10 krad(Si) at this supply voltage, and several of them passed again at 20-40 krad(Si).",
+          "dose_rate_rad_s": 10.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "1 week at room temperature under bias; DUT 2, 4, 6 and 9 out of spec on FULLSCALE dc_error post-anneal",
+          "source_quotes": [
+            {"quote": "40 krad     500 kHz, 4.75 V                     Test 1 Test 2             Test 3       Test 4\n DUT #        Parameter         Specification   Value    Value              Value        Value   Decision\n   2      FULLSCALE dc_error   -60<X<60         62.37             61.75                          Failed\n   3                                                                                             Passed", "page": 7},
+            {"quote": "In some cases the part failed on its first few measurements, but then passed. In other cases, it passed its first measurement and then failed. This made it very difficult to judge whether the part had actually failed.", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Dose rate is contradictory: Table 1 gives 'Target dose rate (rad (Si)/sec) 2' while Section 3 states 'a dose rate of approximately 10 rads/s'. The 10 rad/s narrative value is recorded; the 2 rad/s target is the alternative.",
+        "No pass/fail TID tolerance can be assigned: several DUTs were already out of specification at 0 krad(Si) (DUT 3, 7 and 10 failed FULLSCALE dc_error and/or PDIS nap_current pre-irradiation), so 'characterised_to 40 krad' is used rather than at_least/failed_at.",
+        "Results are non-monotonic - DUTs that failed at 10 krad(Si) pass at 20-40 krad(Si) and vice versa. The report itself says the results lack consistency.",
+        "Table VI (20 krad) and Table VII (30 krad) contain byte-for-byte identical data at both 5.25 V and 4.75 V. This is almost certainly a duplication error in the report; the 30 krad results may not be genuine independent measurements.",
+        "Table V (10 krad, 5.25 V) DUT 7 row lists 'FULLSCALE dc_error' against specification 'X<12 mw' and leaves the PDIS row's specification blank - the two specification cells appear transposed.",
+        "Post-anneal Table IX shows DUT 3 MISCOD 14 readings of 4146 and 8191 with INL/DNL of ~1388-1459 (against limits of 1.25 / 1.0), recorded by the report as 'Uncertain' - probably a tester/communication fault rather than a device response.",
+        "Table IX post-anneal 4.75 V row for DUT 6 lists specification '-60<X<61' where every other row reads '-60<X<60' - apparent typo.",
+        "Table II records FULLSCALE dc_error 81.8 against the -60 to 60 limit as 'Failed' but the sample-output table is labelled only an illustration of tester output."
+      ],
+      "notes": "Parametric and functional testing on a Teradyne A540 tester, repeated after each dose to 40 krad(Si), then a 1-week room-temperature anneal under bias. 8 irradiated samples (S/N 2, 3, 6, 7, 9, 10, 12, 13) plus one control (S/N 4) - note S/N 4 is listed as the control yet appears in the irradiated results tables. Measurements at 5.25 V and 4.75 V (one at 5.00 V). The only parameters that ever went out of specification were FULLSCALE dc_error, PDIS nap_current, and occasionally INL/DNL. No SEE or displacement damage testing in this document."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

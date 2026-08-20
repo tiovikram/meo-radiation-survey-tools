@@ -1,0 +1,740 @@
+{
+  "document": {
+    "reference": "D013102_AD8151.pdf",
+    "title": "Proton Testing of the AD8151 Cross-Point Switch",
+    "date": "2002-01-31",
+    "document_number": "D013102_AD8151",
+    "authors": [
+      "P. W. Marshall",
+      "M. Carts",
+      "S. Buchner"
+    ],
+    "test_facility": "Crocker Nuclear Laboratory (UC Davis), 63 MeV protons",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "AD8151",
+      "manufacturer": "Analog Devices Inc.",
+      "function": "33 x 17 digital crosspoint switch, 3.2 Gb/s per port",
+      "technology": "CMOS/TTL, differential I/O supporting ECL/PECL levels",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 70.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 70.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Most demanding configuration: signal routed 5 times through the switch at a 3.2 Gbps data rate. Dose delivered by 63 MeV protons at Crocker Nuclear Laboratory during the SEE runs. Reducing the path length from 5 to 4 passes restored error-free operation at this dose, so the failure is configuration-dependent, not an absolute functional failure of the part.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": "None attempted. 'No attempt was made to see whether part of the TID damage annealed with time.'",
+          "source_quotes": [
+            {
+              "quote": "The other manifestation of TID is through the limiting of the signal’s path length through the switch for error-free operation. After a TID of about 70 krad(Si) the switch no longer operated properly with a configuration of 5 paths and a data rate of 3.2 Gbps. However, when the path length was reduced from 5 to 4 passes through the switch, error-free operation resulted.",
+              "page": 6
+            },
+            {
+              "quote": "Degradation in the performance of the switch was noticed at about 70 krad(Si) and the operating current increased with dose up to 168 krad(Si).",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "value_krad": 114.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 114.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "5 paths through the switch, 3.2 Gbps. Error-free operation was recoverable by re-adjusting the BERT read-window delay, and the delay then continued to drift with dose and needed repeated adjustment - i.e. a timing-margin (parametric) failure rather than loss of function.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": "None attempted.",
+          "source_quotes": [
+            {
+              "quote": "After a TID of 114 Krad(Si) (run#14) the part could not be operated error free. To rectify the problem, the delay in the window (time during which data is read by BERT) was adjusted and error-free operation in the absence of radiation was re-established. The delay continued to drift with dose and required repeated adjustment. No attempt was made to see whether part of the TID damage annealed with time.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "value_krad": 168.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Comparable-configuration runs (1-path, marked * in Table II). Supply current I_Vee rose monotonically with dose; the part was still operating at the highest dose reached, 168 krad(Si), but with reduced performance requiring repeated read-window delay adjustment. The document states no specification limit for I_Vee and declares no pass/fail criterion, so this is a characterisation endpoint, not a demonstrated tolerance.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": "None attempted.",
+          "source_quotes": [
+            {
+              "quote": "Table II. Summary of TID data.\n                      Run       I_Vee(mA)          TID (rads(Si))\n                        1             77*            1.35E+03\n                        2             77*            1.48E+04\n                        3             158            2.83E+04\n                        4             165            4.18E+04\n                        5             88*            5.53E+04\n                        6             99*            6.88E+04",
+              "page": 5
+            },
+            {
+              "quote": "                       13             224            1.27E+05\n                       14            143*            1.41E+05\n                       15            146*            1.54E+05\n                       16            160*            1.68E+05",
+              "page": 5
+            },
+            {
+              "quote": "As a result, I_Vee could only be plotted as a function of TID for those configurations that were the same (denoted by * in the table). The leakage current I_Vee depends on the number of paths activated but not on the data rate.",
+              "page": 5
+            },
+            {
+              "quote": "At that level of TID the part still operated, but with reduced performance as evidenced by repeated adjustment of the delay in the window to obtain error-free operation in the absence of radiation.",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total errors divided by fluence)",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Run 1: 1 path through the switch, 1000 MHz (1.00 Gbps) data rate, fluence 1.00e+10 p/cm2, 63 MeV protons. Zero errors recorded; the table prints the cross section as 0.00E+00, i.e. a no-event limit at this fluence, not a measured cross section.",
+          "source_quotes": [
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n  1      1     1.00E+10        1,000         0         0        0          0    0.00E+00",
+              "page": 4
+            },
+            {
+              "quote": "The table shows that:\n• Except for the first run, each run was stopped either when the fluence reached\n   1.00+E11 particles/cm2 or when a SEFI occurred. The last column is the cross-section\n   for the total number of errors listed in column 6.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total errors divided by fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 2.3e-10,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Run 2: 1 path through the switch, 1000 MHz (1.00 Gbps) data rate, fluence 1.00e+11 p/cm2, 63 MeV protons. 23 total errors, 0 bursts, 6 events.",
+          "source_quotes": [
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n  2      1     1.00E+11        1,000         0        23        0          6    2.30E-10",
+              "page": 4
+            },
+            {
+              "quote": "The table shows that:\n• Except for the first run, each run was stopped either when the fluence reached\n   1.00+E11 particles/cm2 or when a SEFI occurred. The last column is the cross-section\n   for the total number of errors listed in column 6.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total errors divided by fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 5.6e-10,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Run 3: 5 paths through the switch, 1000 MHz (1.00 Gbps) data rate, fluence 1.00e+11 p/cm2, 63 MeV protons. 56 total errors, 0 bursts, 0 events.",
+          "source_quotes": [
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n  3      5     1.00E+11        1,000         0        56        0          0    5.60E-10",
+              "page": 4
+            },
+            {
+              "quote": "The table shows that:\n• Except for the first run, each run was stopped either when the fluence reached\n   1.00+E11 particles/cm2 or when a SEFI occurred. The last column is the cross-section\n   for the total number of errors listed in column 6.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total errors divided by fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 2.1e-10,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Run 4: 5 paths through the switch, 1000 MHz (1.00 Gbps) data rate, fluence 1.00e+11 p/cm2, 63 MeV protons. 21 total errors, 5 bursts, 13 events.",
+          "source_quotes": [
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n  4      5     1.00E+11        1,000         0        21        5         13    2.10E-10",
+              "page": 4
+            },
+            {
+              "quote": "The table shows that:\n• Except for the first run, each run was stopped either when the fluence reached\n   1.00+E11 particles/cm2 or when a SEFI occurred. The last column is the cross-section\n   for the total number of errors listed in column 6.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total errors divided by fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 2.7e-10,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Run 5: 1 path through the switch, 1000 MHz (1.00 Gbps) data rate, fluence 1.00e+11 p/cm2, 63 MeV protons. 27 total errors, 5 bursts, 12 events.",
+          "source_quotes": [
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n  5      1     1.00E+11        1,000         0        27        5         12    2.70E-10",
+              "page": 4
+            },
+            {
+              "quote": "The table shows that:\n• Except for the first run, each run was stopped either when the fluence reached\n   1.00+E11 particles/cm2 or when a SEFI occurred. The last column is the cross-section\n   for the total number of errors listed in column 6.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total errors divided by fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.08e-09,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Run 6: 1 path through the switch, 3200 MHz (3.20 Gbps) data rate, fluence 1.00e+11 p/cm2, 63 MeV protons. 108 total errors, 7 bursts, 13 events. One loss of synchronisation (SEFI) also occurred in this run.",
+          "source_quotes": [
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n  6      1     1.00E+11        3,200         1       108        7         13    1.08E-09",
+              "page": 4
+            },
+            {
+              "quote": "The table shows that:\n• Except for the first run, each run was stopped either when the fluence reached\n   1.00+E11 particles/cm2 or when a SEFI occurred. The last column is the cross-section\n   for the total number of errors listed in column 6.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total errors divided by fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Run 7: 4 paths through the switch, 3.2 Gbps data rate, fluence 4.98e10 p/cm2, 63 MeV protons. INVALID RUN - the document marks every result column 'X' and states the results are invalid because errors continued after the beam was turned off, due to accumulated TID.",
+          "source_quotes": [
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n  7      4     4.98E+10        3,200         0        X        X          X         X",
+              "page": 4
+            },
+            {
+              "quote": "The table shows that:\n• Except for the first run, each run was stopped either when the fluence reached\n   1.00+E11 particles/cm2 or when a SEFI occurred. The last column is the cross-section\n   for the total number of errors listed in column 6.",
+              "page": 5
+            },
+            {
+              "quote": "During run #7 errors occurred after the beam was turned off due to TID so the results are invalid.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total errors divided by fluence)",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Run 8: 1 path through the switch, 320 MHz (0.32 Gbps) data rate, fluence 3.38e+10 p/cm2, 63 MeV protons. Zero errors recorded; the table prints the cross section as 0.00E+00, i.e. a no-event limit at this fluence, not a measured cross section. One loss of synchronisation (SEFI) did occur in this run.",
+          "source_quotes": [
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n  8      1     3.38E+10         320          1         0        0          1    0.00E+00",
+              "page": 4
+            },
+            {
+              "quote": "The table shows that:\n• Except for the first run, each run was stopped either when the fluence reached\n   1.00+E11 particles/cm2 or when a SEFI occurred. The last column is the cross-section\n   for the total number of errors listed in column 6.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total errors divided by fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 4e-11,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Run 9: 1 path through the switch, 320 MHz (0.32 Gbps) data rate, fluence 1.00e+11 p/cm2, 63 MeV protons. 4 total errors, 0 bursts, 4 events.",
+          "source_quotes": [
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n  9      1     1.00E+11         320          0         4        0          4    4.00E-11",
+              "page": 4
+            },
+            {
+              "quote": "The table shows that:\n• Except for the first run, each run was stopped either when the fluence reached\n   1.00+E11 particles/cm2 or when a SEFI occurred. The last column is the cross-section\n   for the total number of errors listed in column 6.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total errors divided by fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1e-10,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Run 10: 5 paths through the switch, 3200 MHz (3.20 Gbps) data rate, fluence 1.00e+11 p/cm2, 63 MeV protons. 10 total errors, 1 burst, 8 events.",
+          "source_quotes": [
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n 10      5     1.00E+11        3,200         0        10        1          8    1.00E-10",
+              "page": 4
+            },
+            {
+              "quote": "The table shows that:\n• Except for the first run, each run was stopped either when the fluence reached\n   1.00+E11 particles/cm2 or when a SEFI occurred. The last column is the cross-section\n   for the total number of errors listed in column 6.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total errors divided by fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.94e-10,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Run 11: 5 paths through the switch, 1600 MHz (1.60 Gbps) data rate, fluence 3.60e+10 p/cm2, 63 MeV protons. 7 total errors, 0 bursts, 8 events. One loss of synchronisation (SEFI) also occurred in this run.",
+          "source_quotes": [
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n 11      5     3.60E+10        1,600         1         7        0          8    1.94E-10",
+              "page": 4
+            },
+            {
+              "quote": "The table shows that:\n• Except for the first run, each run was stopped either when the fluence reached\n   1.00+E11 particles/cm2 or when a SEFI occurred. The last column is the cross-section\n   for the total number of errors listed in column 6.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total errors divided by fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 6.25e-10,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Run 12: 5 paths through the switch, 3200 MHz (3.20 Gbps) data rate, fluence 1.76e+10 p/cm2, 63 MeV protons. 11 total errors, 2 bursts, 7 events. One loss of synchronisation (SEFI) also occurred in this run.",
+          "source_quotes": [
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n 12      5     1.76E+10        3,200         1        11        2          7    6.25E-10",
+              "page": 4
+            },
+            {
+              "quote": "The table shows that:\n• Except for the first run, each run was stopped either when the fluence reached\n   1.00+E11 particles/cm2 or when a SEFI occurred. The last column is the cross-section\n   for the total number of errors listed in column 6.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total errors divided by fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 8.4e-10,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Run 13: 5 paths through the switch, 3200 MHz (3.20 Gbps) data rate, fluence 1.00e+11 p/cm2, 63 MeV protons. 84 total errors, 14 bursts, 35 events.",
+          "source_quotes": [
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n 13      5     1.00E+11        3,200         0        84       14         35    8.40E-10",
+              "page": 4
+            },
+            {
+              "quote": "The table shows that:\n• Except for the first run, each run was stopped either when the fluence reached\n   1.00+E11 particles/cm2 or when a SEFI occurred. The last column is the cross-section\n   for the total number of errors listed in column 6.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total errors divided by fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 2.1e-10,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Run 14: 5 paths through the switch, 3200 MHz (3.20 Gbps) data rate, fluence 1.00e+11 p/cm2, 63 MeV protons. 21 total errors, 4 bursts, 13 events.",
+          "source_quotes": [
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n 14      5     1.00E+11        3,200         0        21        4         13    2.10E-10",
+              "page": 4
+            },
+            {
+              "quote": "The table shows that:\n• Except for the first run, each run was stopped either when the fluence reached\n   1.00+E11 particles/cm2 or when a SEFI occurred. The last column is the cross-section\n   for the total number of errors listed in column 6.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total errors divided by fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 3.6e-10,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Run 15: 5 paths through the switch, 3200 MHz (3.20 Gbps) data rate, fluence 1.00e+11 p/cm2, 63 MeV protons. 36 total errors, 5 bursts, 23 events. One loss of synchronisation (SEFI) also occurred in this run.",
+          "source_quotes": [
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n 15      5     1.00E+11        3,200         1        36        5         23    3.60E-10",
+              "page": 4
+            },
+            {
+              "quote": "The table shows that:\n• Except for the first run, each run was stopped either when the fluence reached\n   1.00+E11 particles/cm2 or when a SEFI occurred. The last column is the cross-section\n   for the total number of errors listed in column 6.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total errors divided by fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 4.7e-10,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Run 16: 5 paths through the switch, 3200 MHz (3.20 Gbps) data rate, fluence 1.00e+11 p/cm2, 63 MeV protons. 47 total errors, 6 bursts, 23 events.",
+          "source_quotes": [
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n 16      5     1.00E+11        3,200         0        47        6         23    4.70E-10",
+              "page": 4
+            },
+            {
+              "quote": "The table shows that:\n• Except for the first run, each run was stopped either when the fluence reached\n   1.00+E11 particles/cm2 or when a SEFI occurred. The last column is the cross-section\n   for the total number of errors listed in column 6.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Loss of synchronisation (LOS), which the document classifies as a SEFI. Five LOS events occurred in total, one each in runs 6, 8, 11, 12 and 15 (all 63 MeV protons; run fluences 1.00e11, 3.38e10, 3.60e10, 1.76e10 and 1.00e11 p/cm2 respectively). The document tabulates LOS counts but never converts them to a SEFI cross section, so no cross section is recorded here.",
+          "source_quotes": [
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n  6      1     1.00E+11        3,200         1       108        7         13    1.08E-09",
+              "page": 4
+            },
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n  8      1     3.38E+10         320          1         0        0          1    0.00E+00",
+              "page": 4
+            },
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n 11      5     3.60E+10        1,600         1         7        0          8    1.94E-10",
+              "page": 4
+            },
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n 12      5     1.76E+10        3,200         1        11        2          7    6.25E-10",
+              "page": 4
+            },
+            {
+              "quote": "Table I. Summary of SEE data.\nRun Paths Fluence Data Rate LOS                    Errors     Bursts   Events    s SEE\n #             (cm-2)      (MHz)                                                  (cm2)\n 15      5     1.00E+11        3,200         1        36        5         23    3.60E-10",
+              "page": 4
+            },
+            {
+              "quote": "“LOS” is the number of losses of synchronization, each loss being equivalent to a SEFI. “Errors” are the total number of errors detected by the BERT. “Burst” is a series of SETs associated with a single event. “Events” is the sum of the number of bursts and the number of singles.",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Run-number contradiction: the narrative attributes the 114 krad(Si) failure to 'run#14', but Table II gives run 14 a dose of 1.41E+05 rad(Si) (141 krad) and run 12 a dose of 1.14E+05 rad(Si) (114 krad). The dose 114 krad(Si) is recorded, since it appears in both the narrative and the table; the run attribution is unreliable.",
+        "Run-number contradiction in the SEE discussion: the text says 'the cross-section increases from 4.0E-11 cm2 at 320 MHz (run #6) to 1.08E-9 cm2 at 3200 MHz (run #9)', but Table I assigns 4.00E-11 at 320 MHz to run 9 and 1.08E-09 at 3200 MHz to run 6. The run numbers are transposed in the narrative; the cross sections and data rates themselves agree with the table and are recorded from the table.",
+        "Bit-error-rate sentence is garbled and internally inconsistent: 'For run # there were 23 errors and the total amount of data sent was 109 bps multiplied by 117 seconds which is a bit error-rate of 1.97x10-10 bit errors per second.' Run number missing, '109 bps' is a mangled 1e9 bps, and the stated result is a rate per second rather than per bit. No BER value extracted.",
+        "Table I run 3 is internally inconsistent: 56 errors and 0 bursts but 0 events, while the definition given makes events = bursts + singles + LOS, which should be 56 for that row. Recorded as printed.",
+        "Run 7 is explicitly invalid (all result columns printed as 'X'); errors continued after beam-off because of accumulated TID. Recorded as a null-valued record so the run is not silently lost.",
+        "Runs 1 and 8 recorded zero errors; their tabulated 0.00E+00 cross sections are no-event limits, recorded with xs_bound 'limiting' and a null cross section rather than a spurious zero.",
+        "TID dose was accumulated during the 63 MeV proton SEE runs rather than in a separate gamma exposure. Provenance is nonetheless 'measured', not 'incidental', because TID assessment was a stated aim of the test and the document devotes a dedicated section (4b), a data table (Table II) and a figure (Fig. 3) to it.",
+        "No dose rate is stated anywhere; only proton flux ranges implied by run durations, which are not given either.",
+        "n = 1. A single part was tested.",
+        "TID-vs-current data could only be compared within identical switch configurations (marked * in Table II) because I_Vee also depends on the number of active paths; the unstarred rows mix configuration effects with radiation effects and were not used as tolerance points."
+      ],
+      "notes": "Single part on a manufacturer-supplied evaluation board. SEE detected with a bit error-rate tester: data errors classified as SETs, losses of synchronisation classified as SEFIs. Two matrix configurations were used, 1 path and 5 paths (plus one 4-path run), at data rates of 0.32, 1.0, 1.6 and 3.2 Gbps. Error cross section rises with data rate (4.0e-11 cm2 at 320 MHz to 1.08e-9 cm2 at 3200 MHz for the 1-path configuration) but shows little dependence on path length. I_Vee for the comparable 1-path configuration rose from 77 mA at 1.35 krad(Si) to 160 mA at 168 krad(Si). The origin of the losses of synchronisation could not be localised because the evaluation board's drivers were unidirectional and the latch read-back feature was unusable."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "One see[] record is emitted per irradiation run (16 runs) plus one aggregate SEFI record, because each run is a distinct condition (path count, data rate, fluence) and the schema forbids collapsing conditions.",
+      "All cross sections are 63 MeV proton cross sections and are recorded in proton_xs_cm2 with proton_xs_at_energy_mev per the v2.2 addendum; none are heavy-ion or saturated cross sections.",
+      "Two run-number transpositions between narrative and tables are flagged; in both cases the tabulated values were taken as primary.",
+      "Page numbers are 1-based PDF page indices."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

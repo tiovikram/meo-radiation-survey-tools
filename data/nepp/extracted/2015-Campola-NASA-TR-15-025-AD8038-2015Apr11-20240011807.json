@@ -1,0 +1,81 @@
+{
+  "document": {
+    "reference": "2015-Campola-NASA-TR-15-025-AD8038-2015Apr11-20240011807.pdf",
+    "title": "Single Event Effect Testing of the Analog Devices AD8038 Low Power, 350 MHz Voltage Feedback Amplifiers",
+    "date": "2015-08-05",
+    "document_number": "NASA/TM-20240011807 (REAG 15-025)",
+    "authors": ["Michael J. Campola", "Megan C. Casey", "Edward P. Wilcox", "Hak S. Kim"],
+    "test_facility": "Texas A&M University Cyclotron Facility (TAMU), 15 MeV/amu tune",
+    "modality": "text",
+    "pages": 14
+  },
+  "parts": [
+    {
+      "part_number": "AD8038",
+      "manufacturer": "Analog Devices",
+      "function": "Low power, 350 MHz voltage feedback operational amplifier",
+      "technology": "XFCB",
+      "lot_date_code": "JX676",
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 34.9,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose deposited by the Au beam during SEL runs 1-5 on DUT #1 (5 runs x 6.97 krad per the run-log Dose column). Functionality was retained; this is not a TID characterisation.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Dose(rad)  6.97E+03  7.00E+03  6.98E+03  6.99E+03  6.95E+03  6.94E+03  6.95E+03  6.96E+03  6.97E+03", "page": 13},
+            {"quote": "The functionality of the AD8038 was retained through all testing and no destructive single event effects were recorded for the LET tested. Degradation testing of the device due to Total Ionizing Dose was not explored and these results do not qualify as a lot specific test.", "page": 12}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 87.1,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-07,
+          "xs_at_let_mev_cm2_mg": 87.1,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Room temperature, Au ion at 15 MeV/amu tune, normal incidence, effective LET 87.1 MeVcm2/mg, in-air, 50 mm air gap. Nine runs across 3 DUTs at supply 5, 7, 9 and 12 V with sine inputs 0-4 V and -5 to +5 V; ~5.0E6 ions/cm2 per run, zero events in every run. SEL criterion: supply current twice the standby current.",
+          "source_quotes": [
+            {"quote": "There were no destructive single event effects capture during the testing.", "page": 12},
+            {"quote": "Fluence: SEL irradiations were continued until either latch-up was observed or a fluence of 107 ions/cm2/s was reached. SEL was assumed to occur if a current twice the magnitude of the stand-by current was observed during irradiation.", "page": 11},
+            {"quote": "Number_of_events  0 0 0 0 0 0 0 0 0 ... Eff._fluence(ions/cm2) 5.00E+06 5.02E+06 5.00E+06 5.01E+06 4.98E+06 4.98E+06 4.98E+06 4.99E+06 4.99E+06", "page": 13},
+            {"quote": "Ion  LET (MeV-cm2/mg)*  Range (um)*   Au  87  ~155  *at 50mm air-gap", "page": 11}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Limiting cross section 2.0e-7 cm2 is computed as 1/(5.0e6 ions/cm2), the per-run effective fluence; the report itself quotes no cross section.",
+        "Cumulative incidental dose of 34.9 krad(Si) for DUT #1 is a sum of the five run-log Dose entries, not a number printed in the report.",
+        "Test-method text says irradiation continued to a fluence of '107 ions/cm2/s' (i.e. 1E7, with the wrong unit); the run log shows each run actually stopped at ~5E6 ions/cm2.",
+        "Ion table on the Test Facility page gives LET 87 and range ~155 um; the run log gives nominal/effective LET 87.1 and range 106.1 um. Run-log values used.",
+        "Only one ion (Au) was used, so no LET threshold curve or saturated cross section exists. Only SEL/destructive effects were screened; SET and SEU were not measured."
+      ],
+      "notes": "Parts were de-encapsulated by acid etch and mounted on daughter cards. Test voltages +/-15 V per the Test Description, but the run log lists supply values of 5, 7, 9 and 12 V. Beam energy 10.2 MeV/amu (2006 MeV) at the DUT. Report explicitly states these results do not qualify as a lot-specific test."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

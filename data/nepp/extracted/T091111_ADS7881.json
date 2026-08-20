@@ -1,0 +1,187 @@
+{
+  "document": {
+    "reference": "T091111_ADS7881.pdf",
+    "title": "Single-Event Latchup Testing of the Texas Instruments ADS7881 12-bit SAR ADC",
+    "date": "2011-09-11",
+    "document_number": "T091111_ADS7881",
+    "authors": [
+      "J. A. Pellish",
+      "H. S. Kim",
+      "A. M. Phan",
+      "A. J. Boutte"
+    ],
+    "test_facility": "Texas A&M University Radiation Effects Facility, 15 MeV/amu tune (40Ar 516 MeV, 84Kr 1032 MeV, 181Ta 2076 MeV)",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "ADS7881",
+      "manufacturer": "Texas Instruments",
+      "function": "12-bit 4 MS/s successive-approximation-register ADC with 2.5 V internal reference, pseudo-differential input, 12-bit parallel interface, 48-pin TQFP (flight part ADS7881IPFBT)",
+      "technology": "Bulk CMOS",
+      "lot_date_code": "1010",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 1.93,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Maximum per-run dose logged in the run appendix (run 44, 45 deg Ar, 1.93e3 rad(Si)); most runs deposited 1e0 to 1.7e3 rad(Si). Not a TID characterisation; no TID measurements were made and doses were not accumulated per part in the report.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "44   N/A   N/A   Static            DC   Static   N/A   60   45   90   Ar   12.9   8.5   12   183   130   171.00 1.93E+03 8.27E+04 1.41E+07 1.00E+07  1.00E-07",
+              "page": 10
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 6.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 0.00014,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": 6.0,
+            "w": 20.9,
+            "s": 2.7
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Four-parameter Weibull fit to all current-spike and current-drop (functional-interrupt) events over 25, 40, 50 and 60 C, 15 MeV/amu Ar/Kr/Ta, VA = VBD = +5 Vdc, static and dynamic modes. Curve plateaus by LET ~40, so sigma_sat is a genuine saturation.",
+          "source_quotes": [
+            {
+              "quote": "Figure 6: Cross section plot showing the results of heavy ion testing. All points are indicative of either current-spike or current-drop events. Each symbol is only one data point, so the Poisson errors are quite large. It is important to note that we did not observe these type of events at 25 \u00b0C, so the room temperature rates are quite a bit lower due to the higher LET threshold. A four-parameter Weibull fit was completed and the parameters are displayed in the lower right.",
+              "page": 7
+            },
+            {
+              "quote": "LETth = 6 MeV-cm2/mg | Shape = 2.7 | Width = 20.9 MeV-cm2/mg | sigma_sat = 1.4x10-4",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Lowest LET at which current-spike/current-drop events were logged: 40Ar at effective LET 8.3-8.8 MeV*cm2/mg, 40-60 C (run log runs 1-6, 39-42); the Weibull fit places the onset at 6 MeV*cm2/mg.",
+          "source_quotes": [
+            {
+              "quote": "39    N/A   N/A   Static  DC   Static   N/A    60   0   0    Ar    13.3   8.3   8.3   192   192   17.65   1.91E+02 8.13E+04 1.43E+06 1.43E+06  6.99E-07",
+              "page": 10
+            },
+            {
+              "quote": "Ion Energy (MeV) Range in Silicon Silicon LET (MeV cm2/mg) | 40Ar    516          183                     8.5 | 84Kr   1032          134                     28 | 181Ta   2076          119                     77",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 77.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.5e-06,
+          "xs_at_let_mev_cm2_mg": 77.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Destructive single-event latchup: none observed up to 181Ta at LET 77 MeV*cm2/mg, 25 and 60 C, with the power-supply compliance limit raised to ~200 mA. Post-irradiation parametric (DC and AC) characterization confirmed all parts within datasheet specifications. Limiting cross-section is 1/fluence for the longest Ta run (run 55, fluence 2.88e5 cm-2).",
+          "source_quotes": [
+            {
+              "quote": "During testing, we observed both current-drop and current-spike events; no destructive events observed. This was confirmed after testing by using a parametric analysis test set to check both DC and AC functionality. All parts tested within datasheet specifications.",
+              "page": 5
+            },
+            {
+              "quote": "Extensive post-irradiation characterization of these parts indicates that none were permanently damaged by this testing.",
+              "page": 8
+            },
+            {
+              "quote": "55   N/A   N/A   Static            DC   Static   N/A   60   0    0    Ta   11.5   77    77   119   119   240.00 3.56E+02 1.20E+03 2.88E+05 2.88E+05  3.47E-06",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Weibull parameters and sigma_sat = 1.4e-4 cm2/device are read from the annotation on Fig. 6, plot only; confidence low.",
+        "Contradiction: the Fig. 6 caption states 'we did not observe these type of events at 25 C', yet the plot shows filled black 25 C symbols (including the highest-cross-section cluster near LET 28) and the run log lists 25/26 C runs with events (runs 7, 8, 13-17, 22, 24, 32-38).",
+        "Fig. 6 combines closed symbols (this 09/2011 campaign) with open symbols from a prior 11/2010 campaign; the Weibull fit therefore mixes this document's measurements with earlier data.",
+        "The run-log column is headed 'SEL XSEC' but every entry equals 1/(effective fluence) for that run, i.e. it is a per-run limiting value, not a measured latchup cross-section; the report separately states no destructive events occurred. These values are not recorded as measurements.",
+        "The reported events are non-destructive current-spike (sustained high-current state) and current-drop events that suspend BUSY; classifying them as SEFI vs micro-latchup is ambiguous in the document, which alternately calls them SEL-like.",
+        "Table 1 lists the package as '48-lead TQFP (SOIC)' while the text says 48-pin TQFP.",
+        "Ion LETs differ slightly between Table II (8.5, 28, 77) and the run log (8.3-8.8, 28-28.8, 77)."
+      ],
+      "notes": "5 parts provided, 4 irradiated. Current-spike events drive VA to a sustained high-current state (~12 mA, below the 22 mA maximum) that PWD/RST cannot clear; recovery requires a warm start (VA power cycle plus a tw6 pulse) or a cold start (cycle VA and VBD). Current-drop events are cleared by a tw6 PWD/RST pulse. Lot recommended with reservations, contingent on current-limiting, power cycling and reset capability. Table I of the report gives CREME96 rates derived from the Weibull fit (GCR background 1.28e-5 /device-day nominal, 3.52e-5 /device-day hot)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

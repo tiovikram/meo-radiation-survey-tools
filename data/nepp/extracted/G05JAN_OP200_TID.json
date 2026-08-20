@@ -1,0 +1,94 @@
+{
+  "document": {
+    "reference": "G05JAN_OP200_TID.pdf",
+    "title": "Radiation Report on OP200AZMDA (DC: 2C0347G)",
+    "date": "2005-01-05",
+    "document_number": "G05JAN_OP200_TID",
+    "authors": ["C. Palor", "A. Pham"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "OP200AZMDA",
+      "manufacturer": "Analog Devices",
+      "function": "Dual Low Offset, Low Power Operational Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "2C0347G",
+      "sample_size": 5,
+
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parametric tests (Table III: +IB, -IB, IIO, +VIO, VSWING) at VS = +/-15 V, TA = 25 C, VCM = 0 V; irradiated under bias per Figure 1",
+          "dose_rate_rad_s": 0.0628,
+          "dose_rate_range_rad_s": [0.0817, 1.9],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All parts passed all parametric tests up to and including 5krad(Si).", "page": 1},
+            {"quote": "The total dose radiation levels were 1, 5, 10, 15, and 20kRads(Si). The average dose rate was 3.77 rads(Si)/min.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 5.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input Offset Current IIO vs manufacturer's 1 nA datasheet limit; VS = +/-15 V, TA = 25 C, VCM = 0 V, biased irradiation. Mean IIO = 0.61 nA at 5 krad, 1.58 nA at 10 krad (exceeded by an average of 1.8 nA per narrative).",
+          "dose_rate_rad_s": 0.0628,
+          "dose_rate_range_rad_s": [0.0817, 1.9],
+          "annealing": "168 h at 25 C under bias after 20 krad(Si): mean IIO recovered to 2.02 nA, still above the 1 nA limit",
+          "source_quotes": [
+            {"quote": "At 10krad(Si) all devices exceeded the manufacturer’s maximum datasheet limit of 1nA for input offset current by an average of 1.8nA.", "page": 1},
+            {"quote": "3     Input Offset Current IIO              VS = ±15 V, TA = 25C, VCM = 0 V    A      --       1.00       -0.03         0.02      0.13        0.06     0.61        0.09      1.58        0.22     2.80        0.33     4.72        0.56     2.02        0.30", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Bias current (IB) vs manufacturer's specified 2 nA maximum; VS = +/-15 V, TA = 25 C, VCM = 0 V, biased irradiation. Narrative places the exceedance at 20 krad(Si) by an average of 0.73 nA.",
+          "dose_rate_rad_s": 0.0628,
+          "dose_rate_range_rad_s": [0.0817, 1.9],
+          "annealing": "168 h at 25 C under bias; narrative states all devices recovered",
+          "source_quotes": [
+            {"quote": "All devices exceeded the manufacturers specified maximum of 2nA at 20krad(Si), by an average of 0.73 nA. All devices recovered after a 168 hour biased room temperature anneal.", "page": 1},
+            {"quote": "2     Bias Current           -IB            VS = ±15 V, TA = 25C, VCM = 0 V   nA      --       2.00       -0.11         0.06     -0.42        0.12    -1.39        0.09     -2.17        0.22    -2.51        0.15    -1.99        0.34    -1.83 1.31E-01", "page": 4}
+          ]
+        }
+      ],
+
+      "see": [],
+      "dd": [],
+
+      "confidence": "low",
+      "flags": [
+        "part number differs from index: doc = OP200AZMDA / generic AMP200 / full 5962-8859301MPA, index = OP200",
+        "narrative vs Table III contradiction on bias current: narrative says all devices exceeded the 2 nA maximum at 20 krad(Si) by an average of 0.73 nA, but Table III shows mean -IB = -2.17 nA already at 10 krad(Si) and -2.51 nA at 15 krad(Si), while at 20 krad(Si) the mean is -1.99 nA (inside the limit). Narrative recorded as the primary value.",
+        "narrative claims 'All devices recovered after a 168 hour biased room temperature anneal', but Table III post-anneal mean IIO = 2.02 nA still exceeds the 1 nA limit.",
+        "Table III units error in source: Input Offset Current IIO column is labelled 'A' but the values and the 1.00 spec limit are clearly nA.",
+        "dose rate inconsistency: stated average 3.77 rads(Si)/min does not follow from the per-step rates listed in Table II (14, 93, 4.9, 114, 114 rads(Si)/min). Both recorded: dose_rate_rad_s = 3.77/60 = 0.0628 rad(Si)/s; dose_rate_range_rad_s = [4.9, 114] rads/min converted to [0.0817, 1.9] rad(Si)/s.",
+        "duplicated/contradictory boilerplate on page 1: one paragraph says device 'C' was the control sample, the next says device number 6 was the control. Table I leaves the control serial number blank.",
+        "control sample was only characterised pre-irradiation (test engineer oversight), so drift is uncorrected for measurement-system offsets.",
+        "Input Offset Voltage +VIO spec max is 75 uV but measured means are negative (-70 to -10 uV); sign convention unclear."
+      ],
+      "notes": "Co-60 total dose only; no SEE or displacement damage data. Six samples characterised, five irradiated under bias (SNs 1-5). Manufacturer guaranteed no radiation tolerance/hardness. Steps: 1, 5, 10, 15, 20 krad(Si), then 168 h biased 25 C anneal. Per the schema's parameter-scope note, the tid[] entries above are per-parameter within a single irradiation sequence, not independent tolerances - group by condition before summarising."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "document": {
+    "reference": "2022-Ryder-Landen-NASA-TM-21-029-C30665L-CD3740-2022May-20230008953.pdf",
+    "title": "C30665L CD3740 Displacement Damage and Total Ionizing Dose Test Report (NASA/TM-20230008953)",
+    "date": "2022-05-20",
+    "document_number": "NASA/TM-20230008953",
+    "authors": ["Landen D. Ryder", "Jean-Marie Lauenstein", "Marc J. Matyseck"],
+    "test_facility": "Crocker Nuclear Lab, University of California - Davis, 63 MeV protons",
+    "modality": "text",
+    "pages": 16
+  },
+  "parts": [
+    {
+      "part_number": "C30665L CD3740",
+      "manufacturer": "Excelitas",
+      "function": "InGaAs PIN photodiode (custom, based on C30665EH), 3 mm diameter active area, for a LIDAR system",
+      "technology": "InGaAs PIN photodiode in QP-QFN28 non-hermetic open-cavity package with temporary window",
+      "lot_date_code": "05/21/20",
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "63 MeV protons, 7 V reverse bias during irradiation, room temperature (22.2 degC), 37% humidity. Equivalent TID steps 0, 0.8, 2.53, 7.54, 17.6, 25.1, 45.1, 100 krad(Si). No mission failure criteria applied.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Measurements taken at least 15 minutes after irradiation to allow short-term annealing of defects",
+          "source_quotes": [
+            {"quote": "Given the preliminary nature of these tests, failure criteria from a mission-perspective were not\nconsidered.", "page": 6},
+            {"quote": "         1                       7V\n               (SN3, SN9)                     0, 0.6, 1.9, 5.7, 13.2,     0, 0.8, 2.53, 7.54, 17.6,\n                                              18.9, 34.0, 75.4              25.1, 45.1, 100", "page": 6},
+            {"quote": "Preliminary displacement damage and total ionizing dose measurements were performed with 63\nMeV protons for a custom packaged InGaAs photodiode. Electrical capacitance measurements\nwere performed to and showed minimal degradation up 1 MHz and optical photodiode linearity\nmeasurements showed ~20% decrease in responsivity at a dose of 100 krad (Si).", "page": 11}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [
+        {
+          "proton_fluence_p_cm2": 7.54e11,
+          "proton_energy_mev": 63.0,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "Responsivity (normalized to pre-irradiation), 1550 nm, 0 V bias, optical input up to ~60 nW",
+          "degradation": "Approximately -20% drop from the pre-radiation measurement at the highest fluence (equivalent to 100 krad(Si))",
+          "source_quotes": [
+            {"quote": "Based on the\nbaseline measurements, irradiated devices experienced an approximate -20% drop in responsivity\nfrom the pre-radiation measurements at a total ionizing dose of 100 krad(Si).", "page": 6},
+            {"quote": "Four engineering test units from the flight lot of C30665L CD3740 were selected for\n    displacement damage and total ionizing dose testing via 63 MeV proton irradiation.", "page": 3}
+          ]
+        },
+        {
+          "proton_fluence_p_cm2": 7.54e11,
+          "proton_energy_mev": 63.0,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "Junction capacitance (measured at 100 kHz and 1 MHz, 7 V and 10 V reverse bias; includes parasitic capacitance of connectors, cabling, soldering and test boards)",
+          "degradation": "Approximately -3 pF shift at the highest fluence (equivalent to 100 krad(Si)); control device remained constant",
+          "source_quotes": [
+            {"quote": "While the control sample remains constant, there is a small\ndependence on dose for the irradiated devices for all measurement conditions. For reference a total\nionizing dose of 100 krads (Si) resulted in a capacitance shift of approximately -3pf.", "page": 6}
+          ]
+        }
+      ],
+      "confidence": "medium",
+      "flags": [
+        "same exposure as dd[0] and dd[1] - the 63 MeV proton run is simultaneously a dose and a fluence; the tid[] entry and both dd[] entries describe one measurement campaign and must not be counted as independent findings.",
+        "Fluence-to-dose mapping is taken from Table 3 (7.54E+11 p/cm2 <-> 100 krad(Si)); the document tabulates fluence in units of 1E10 #/cm2.",
+        "No pass/fail criteria were defined, so no TID tolerance can be asserted - bound is characterised_to.",
+        "Responsivity data show measurement scatter the authors attribute to a lack of temperature control during optical measurements; the control device shows variability too.",
+        "Four units were brought for test; the BNC-connector board device was non-functional on test day and was neither irradiated nor measured, leaving 2 irradiated (SN3, SN9) plus 1 control.",
+        "Manufacturer reference values (Table 4): responsivity min 0.85 A/W at 0 V, 1550 nm; capacitance max 250 pF at 10 V (manufacturer) / 7 V."
+      ],
+      "notes": "Preliminary characterisation only. Capacitance showed minimal degradation up to 1 MHz; responsivity dropped about 20% at 100 krad(Si) / 7.54e11 p/cm2. SRIM calculations confirmed the temporary package window minimally attenuated the proton beam."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

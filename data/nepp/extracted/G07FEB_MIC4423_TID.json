@@ -1,0 +1,75 @@
+{
+  "document": {
+    "reference": "G07FEB_MIC4423_TID.pdf",
+    "title": "MIC4423 TID TEST REPORT V2 - Dual 3A-Peak Low-Side MOSFET Driver from Micrel",
+    "date": "2007-04-27",
+    "document_number": null,
+    "authors": ["Anthony B. Sanders", "James D. Forney"],
+    "test_facility": "GSFC Co-60 source, MIL-STD-883 Method 1019.6",
+    "modality": "text",
+    "pages": 13
+  },
+  "parts": [
+    {
+      "part_number": "MIC4423BM",
+      "manufacturer": "Micrel",
+      "function": "Dual 3A-Peak Low-Side MOSFET Driver",
+      "technology": "Bipolar/CMOS/DMOS",
+      "lot_date_code": "0513",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Supply current (IS at VIN = 3 V and VIN = 0 V, both inputs) and output saturation voltage (VOH/VOL). Biased during irradiation with Vcc = 5 V and the output voltage at 5 V. Dose levels 5, 10, 15, 20, 30 krad(Si). Highest level irradiated 30 krad(Si).",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The MIC4423 meets all specifications for supply current and output saturation voltage up to a TID of 30krad (Si).", "page": 13},
+            {"quote": "The dose levels were 5,10,15,20, and 30(Si), at a dose rate of approximately 0.02 rad (Si)/sec.  At each dose level the devices were characterized by using a parametric analyzer to measure device specifications.  During exposure to the gamma rays, the devices were biased with Vcc at 5V and the output voltage at 5V.", "page": 2},
+            {"quote": "Dose Levels (krad (Si))       5,10,15,20,and 30\n\n             Target dose rate (rad (Si)/sec)      0.02 rads/sec", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Switching parameters (rise, fall and input-to-output delay times) and output resistance (Lo Ro, Hi Ro). Table III gives per-DUT values at every level but the report states no specification limits for these parameters and makes no pass/fail claim about them. Rise time fell from ~32-42 ns pre-rad to ~26-29 ns at 30 krad; fall time from ~32 ns to ~26-28 ns; input-fall-to-output-fall delay rose from ~39-45 ns to ~44-45 ns; Lo Ro stayed ~1.9-2.2 ohms and Hi Ro ~2.0-2.4 ohms. The unirradiated CONTROL device tracks the same trends, so these shifts are not attributable to dose.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Table III shows the measurements for various characteristics for devices under test and a control device up to 30krads.", "page": 6},
+            {"quote": "Fall =           Fall =            Fall =        Fall =           Fall =        Fall =\n30.380000ns       32.000000ns              32.000000ns    32.000000ns    32.000000ns       32.000000 ns", "page": 6},
+            {"quote": "Fall =       Fall =       Fall =      Fall =       Fall =      Fall =\n27.000000ns   27.000000ns    27.000000ns    27.000000ns    26.000000ns    27.000000ns", "page": 9}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "VOH/VOL COLUMNS APPEAR SWAPPED between exposure levels: in the PRE-RAD table Voh = ~17.97 V and Vol = ~0.00003 V, but at 20 krad and 30 krad Voh = ~0.00-0.01 V and Vol = ~17.97 V for every DUT INCLUDING the control. A genuine radiation effect could not invert the control device; this is a labelling/transcription swap. The conclusion nevertheless declares output saturation voltage in spec to 30 krad.",
+        "the CONTROL device drifts as much as the irradiated DUTs (e.g. Ic @ 3 V in: 0.0014 A pre-rad, 0.0014 A at 5 krad, 0.00036 A at 20 krad, 0.00039 A at 30 krad), indicating measurement-setup changes between levels rather than radiation response. Confidence reduced accordingly.",
+        "at the 5 krad step every device including the control reports the identical values Ic @ 3 V in = 0.0014 A and Ic @ 0 V in = 0.0009 A, which is implausible as an independent measurement of six devices",
+        "no specification LIMIT values are reproduced in the extracted text - Table II (MIC4423 Electrical Characteristics) is an image with no text layer, so the pass claim cannot be independently checked against numbers in this document",
+        "output measurements read ~17.97 V (an 18 V supply) while the stated irradiation bias is Vcc = 5 V; the characterisation supply differs from the irradiation bias and the characterisation Vcc is not stated in the text",
+        "quantity tested listed as 5 with control SN 1 and radiation samples SN 2-6, but the text says 'There were six devices. Five devices were exposed ... one device was used as a control'"
+      ],
+      "notes": "Tested for the Lunar Orbiter Laser Altimeter (LOLA) instrument. Parameters measured per Table II: input current IIN, VIH/VIL, VOH/VOL, supply current IS at VIN = 3 V and 0 V, rise/fall/delay times, output resistance RO. The report's only pass/fail claim covers supply current and output saturation voltage."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

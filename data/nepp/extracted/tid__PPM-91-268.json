@@ -1,0 +1,74 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-268.pdf",
+    "title": "Radiation Report on LM160, ISTP Non-Common Buy Part No. 5962-8767401CA",
+    "date": "1991-04-15",
+    "document_number": "PPM-91-268",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "LM160",
+      "manufacturer": "National Semiconductor Corp.",
+      "function": "Voltage Comparator",
+      "technology": "Bipolar",
+      "lot_date_code": "8918",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 263.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "All electrical parameters in Table III (+I1, -I1, VOS, VSAT, +VOUT, IOS, IB+/-, IBIAS). All eight irradiated parts passed all tests to 263 krad(Si). Irradiated under bias per Figure 1: +/-5 Vdc +/- 0.5 Vdc supplies, RL1 = 820 ohm, RL2 = 7.5 kohm, two 4.7 kohm dividers.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.694, 1.389],
+          "annealing": "25 C under bias for 24 and 168 hours after the 100 krad step, after which irradiation was continued to 200 and 263 krad",
+          "source_quotes": [
+            {"quote": "All (8) parts passed all tests on irradiation up to 263 krads.", "page": 2},
+            {"quote": "The dose rate was between 2.5 - 5.0 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 2},
+            {"quote": "After 100 krads, parts were annealed at 25°C for 24 and 168 hours, and then the irradiation was continued to 200 and 263 krads (cumulative).", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 263.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "IOS (input offset current, spec +/- 3.0 uA, at +VCC = 5 V / -VCC = -5 V). The only parameter showing significant drift: the mean over the eight parts moved from an initial 0.2 uA to -2.5 uA at 263 krad, i.e. to 83% of the specification limit without exceeding it.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.694, 1.389],
+          "annealing": "25 C under bias, 24 and 168 hours after the 100 krad step",
+          "source_quotes": [
+            {"quote": "Also, all parameters stayed well within the specification limits up to 263 krads except for IOS. The mean value of IOS over the eight irradiated parts had deteriorated from an initial 0.2 uA to -2.5 uA at 263 krads (the maximum specification limit for IOS is +/- 3.0 uA).", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "The final accumulated dose was 262.5 krad, not the 263 krad quoted in the narrative and column headers, and not the 300 krad originally scheduled: 'The final accumulated dose was scheduled to be 300 krads; however, a power failure at the radiation facility caused the final accumulated dose to be 262.5 krads.' The rounded value 263 is recorded as printed.",
+        "Dose rate is given only as a range (2.5-5.0 krad/hour = 0.694-1.389 rad(Si)/s); Table II shows 2500 rad/hr for the 50 and 100 krad steps and 5000 rad/hr for the 200 and 263 krad steps. No effective dose rate is stated, so dose_rate_rad_s is left null per schema.",
+        "This is a HIGH dose rate test (0.69-1.39 rad(Si)/s) on a bipolar part; ELDRS effects would not be captured.",
+        "IOS drifted through zero and changed sign (0.2 uA -> -2.5 uA), so the drift magnitude is 2.7 uA against a 3.0 uA limit - the part is close to failure at 263 krad even though it passes.",
+        "Annealing was interposed mid-schedule (after 100 krad) and irradiation then resumed, so the 200 and 263 krad points are not a clean uninterrupted step-stress.",
+        "Scan quality is poor; Table IV values were read from a low-contrast scan, though the narrative independently states the headline result.",
+        "The document is dated April 15, 1991 and the irradiation schedule runs 03/11/91 to 03/23/91, consistent with the PPM-91 document number."
+      ],
+      "notes": "Ten parts tested: SNs 54, 55, 57, 58, 60, 62, 65, 67 irradiated; SNs 50 and 52 control. 18 parts procured. Package 14-pin DIP. All electrical measurements performed off-site at 25 C. A pass to 263 krad(Si) with only IOS approaching its limit makes this an unusually hard bipolar comparator."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

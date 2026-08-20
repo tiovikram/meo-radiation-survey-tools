@@ -1,0 +1,60 @@
+{
+  "document": {
+    "reference": "SEESYM02_Buchner_LM119.pdf",
+    "title": "Characterization of Single-Event Transients in the LM119 Voltage Comparator",
+    "date": "2002-04-24",
+    "document_number": "SEESYM02_Buchner_LM119",
+    "authors": ["S. Buchner", "D. McMorrow", "R. Pease", "M. Maher", "R. Koga", "A. Sternberg", "L. Massengill"],
+    "test_facility": "Heavy ion (facility not named), pulsed laser (NRL), ion microprobe, and SPICE/device modeling",
+    "modality": "text",
+    "pages": 20
+  },
+  "parts": [
+    {
+      "part_number": "LM119",
+      "manufacturer": "National Semiconductor",
+      "function": "Voltage Comparator",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Heavy ion, Vdd = 5 V, Vss = -5 V, R = 1.7 kohm, differential input voltages of +4.5, +2.5, +0.12, -0.2, -1.0 and -5 V (Figures on pages 15, 18, 19). Separate heritage data set at Vdd = +15 V, Vss = -15 V (Koga et al. 1997, page 5)",
+          "source_quotes": [
+            {"quote": "SETs have been observed in – Voltage comparators (LM111, LM119, LM139)", "page": 3},
+            {"quote": "Heavy Ion Results LM119 ... Vdd=5V Vss=-5V R=1.7 K?", "page": 15},
+            {"quote": "Testing under limited set of conditions - results may not be applicable to another application", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "No numeric cross-section, LET threshold, or Weibull parameter appears anywhere in the text of this presentation. All heavy-ion results are figures only (cross-section vs LET, pages 5, 15, 18, 19), with axis ranges of roughly 1E-5 to 1E-2 cm2 over LET 0-60 MeVcm2/mg. Per the no-quote-no-number rule, no values are reported.",
+        "The heavy-ion data on page 5 (Vdd = +15 V, Vss = -15 V, differential input voltages 0.05, 1.3, 2.0 V) is attributed to Koga et al. 1997 and is quoted heritage, not measured in this work.",
+        "Pulsed-laser results table (page 14) gives numbers per transistor for DeltaV = +/-60 mV (e.g. Q10: 33 and 7) but the units are never stated in the document; they are not extracted.",
+        "SET amplitude vs differential input voltage figures (pages 16, 17) show amplitudes up to ~4.5 V but no tabulated values."
+      ],
+      "notes": "Methodology presentation: the point of the work is that heavy-ion testing of every operating condition is impractical for linear parts, so pulsed-laser and SPICE modeling are used to fill the parameter space. Transistor-level sensitivity map (page 13) lists which of Q1-Q22 produce SETs for positive and negative differential input voltage, by laser and by modeling; sensitive nodes identified include Q2, Q6, Q10, Q11, Q15. SET amplitude depends strongly on differential input voltage and on power supply, output load and input voltages."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Conference presentation with figure-only quantitative data; a part entry is emitted to record that the LM119 is SET-sensitive, but no numeric SEE parameters could be extracted with verbatim source quotes."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "document": {
+    "reference": "T022204_Motorola.pdf",
+    "title": "Heavy Ion Testing of the Motorola Nano-crystal Nonvolatile Memory",
+    "date": "2004-06-07",
+    "document_number": null,
+    "authors": ["Timothy Oldham", "Hak Kim", "Suhail Mohammed"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/nucleon tune",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "Si Nano-Crystal Test Chip",
+      "manufacturer": "Motorola",
+      "function": "4M (512K x 8) nonvolatile memory, engineering sample",
+      "technology": "Si nano-crystal NVM, 90 nm node",
+      "lot_date_code": null,
+      "sample_size": 5,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.2e-12,
+          "xs_at_let_mev_cm2_mg": 53.8,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static and dynamic read, all-zeroes pattern; read mode VG ~3.3 V, VD 2.2 V; 1e7 ions/cm2 per exposure; observed cross-section stated as ~0.01 x geometric gate cross-section",
+          "source_quotes": [
+            {"quote": "Therefore, the observed cross section is about 0.01 times the geometric gate cross-section, or 1.2x10-12 cm2/bit. The results in Fig. 1 do not indicate saturation of the cross-section with LET yet.", "page": 3},
+            {"quote": "For the read tests illustrated in Fig. 1, the maximum bit error count was slightly more than 4000, for 107 particles/cm2.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 53.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-8,
+          "xs_at_let_mev_cm2_mg": 53.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Highest LET 53 MeV/mg/cm2 (Xe), 5e7 ions/cm2 total at that LET",
+          "source_quotes": [
+            {"quote": "No latchup (SEL) was observed at any point in the testing. The highest LET was 53, and the total number of ions incident at that LET was 5x107/cm2. Therefore, the maximum latchup cross-section is on the order of 2x10-8 cm2.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Bit-error counts vs LET are published only as Fig. 1 (log axis, three LET points 8.7 / 29 / 53); per-LET cross-sections were not read off because the log axis cannot be resolved to 2 significant figures.",
+        "The 1.2e-12 cm2/bit value is the author's own estimate derived from array area and active-gate-area fraction estimated from a SEM picture, not a direct fluence-normalised measurement.",
+        "Text notes the cross-section had NOT saturated at the highest LET tested, so saturated_xs_cm2 is deliberately left null.",
+        "About 7000 combined bit errors but only about 5000 word address errors at LET = 53; ~40% of words with one error had a second error, mechanism unexplained.",
+        "SEL latchup cross-section 2e-8 cm2 is the authors' own 1/fluence limit.",
+        "Program and erase mode testing was not performed; only static and dynamic read were tested."
+      ],
+      "notes": "Text describes both 'Si nano-crystal' and 'floating gate' test chips as separate device types built in the same Motorola 90 nm technology; they are emitted as two parts[] entries here."
+    },
+    {
+      "part_number": "Floating Gate",
+      "manufacturer": "Motorola",
+      "function": "4M (512K x 8) nonvolatile memory, engineering sample, floating-gate cell",
+      "technology": "Floating gate NVM, 90 nm node",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 29.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.0e-8,
+          "xs_at_let_mev_cm2_mg": 29.3,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Read mode, VG = 5.5 V, VD = 4 V; checkerboard pattern so only half the bits were in the zero (radiation-sensitive) state; only one part tested",
+          "source_quotes": [
+            {"quote": "For the floating gate technology, only one part was tested, and no errors were observed, at LET = 29.3. The pattern was checkerboard, so only half the bits were in the zero state. Total particle count was 2x107 ions/cm2.", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Limiting cross-section 5e-8 cm2/device derived as 1/fluence from the stated 2e7 ions/cm2 zero-event run (v2.7 rule); the report states no cross-section for this part.",
+        "Only one sample tested and only at LET 29.3."
+      ],
+      "notes": null
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index lists 3 parts ('Floating Gate', 'Si Nano-Crystal Test Chip', 'Si-Nano NVMs'). The document describes only 2 distinct devices: the Si nano-crystal NVM (index names it twice, as 'Si Nano-Crystal Test Chip' and 'Si-Nano NVMs') and the floating-gate NVM. Merged count is 2."
+    ],
+    "parts_claimed_by_index": 3
+  }
+}

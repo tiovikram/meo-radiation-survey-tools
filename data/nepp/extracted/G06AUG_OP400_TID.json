@@ -1,0 +1,101 @@
+{
+  "document": {
+    "reference": "G06AUG_OP400_TID.pdf",
+    "title": "Test Report: Total Ionizing Dose Test of OP400",
+    "date": "2006-10-11",
+    "document_number": "G06AUG_OP400_TID",
+    "authors": ["Jim Forney", "Stephen Buchner"],
+    "test_facility": "Co60 gamma cell, NASA-GSFC",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "OP400",
+      "manufacturer": "Analog Devices",
+      "function": "Quad Low Offset, Low Power Operational Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "0349F",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 6.0,
+          "bound": "between",
+          "failed_at_krad": 11.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Positive input bias current Iin(+), spec 3 nA per channel; voltage-follower bias V+ = 15V, V- = -15V, inputs grounded, outputs floating; channels A and B only",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "The input bias current went out of specification between 6 and 11 krad(Si).",
+              "page": 4
+            },
+            {
+              "quote": "Table III Positive Input Bias Current as a function of Total Ionizing Dose (Specified as 3 nA per channel) ... 6    3.09E-09   2.93E-09   3.12E-09   2.84E-09    2.83E-09   2.75E-09   2.79E-09   2.69E-09     2.88E-09 ... 11    5.25E-09   4.89E-09   5.05E-09   4.81E-09    4.82E-09   4.44E-09   4.68E-09   4.36E-09     4.79E-09",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Input offset voltage Voffset, spec 1.5E-04 V; voltage-follower bias V+ = 15V, V- = -15V",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "The bias current and input offset voltage remained within specifications up to 50 krad(Si).",
+              "page": 4
+            },
+            {
+              "quote": "Table IV Input Offset Voltage as a Function of Total Ionizing Dose (Specified as 1.5E-04) ... 50    2.61E-05      -1.10E-05      6.24E-05    -5.41E-05         -3.04E-05     -1.20E-04        -4.78E-05    -1.09E-04",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Positive supply current ISS, spec 2.9 mA for a total of four amplifiers; voltage-follower bias V+ = 15V, V- = -15V",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "Table II Positive Supply Current as a function of Total Ionizing Dose (Specified as 2.9 mA for a total of four Amplifiers) ... 50    4.52E-04   5.03E-04   4.73E-04   6.80E-04   4.41E-04   5.68E-04   6.28E-04   5.69E-04   5.39E-04   8.65E-05",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Conclusions contradict themselves: 'The bias current and input offset voltage remained within specifications up to 50 krad(Si)' followed immediately by 'The input bias current went out of specification between 6 and 11 krad(Si).' Table III confirms the second statement (spec 3 nA, readings 2.7-3.1 nA at 6 krad rising to 4.4-5.3 nA at 11 krad), so the 6-11 krad failure is recorded as primary.",
+        "Dose rate converted: 20 mrad(Si)/s = 0.02 rad(Si)/s.",
+        "Dose levels listed as 0, 3.6, 6, 11, 16, 21, 40, 50 krad(Si) in Table 1 but the results tables use 3.5 and 15 for two of those steps; minor internal inconsistency.",
+        "Low dose rate (~20 mrad/s) chosen specifically to check for ELDRS; no high-dose-rate comparison arm was run, so no ELDRS ratio is reported."
+      ],
+      "notes": "Only two of the four amplifier channels (A and B) were characterised. 4 radiation samples (SN 1-4), 1 control (SN 5)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

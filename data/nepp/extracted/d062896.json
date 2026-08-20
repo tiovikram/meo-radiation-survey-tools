@@ -1,0 +1,698 @@
+{
+ "document": {
+  "reference": "d062896.pdf",
+  "title": "Single Event Test Methodology and Test Results of Commercial Gigabit per Second Fiber Channel Hardware",
+  "date": "1996-06-28",
+  "document_number": "d062896",
+  "authors": [
+   "M. A. Carts",
+   "P. W. Marshall",
+   "C. J. Marshall",
+   "K. A. LaBel",
+   "M. Flanegan",
+   "J. Bretthauer"
+  ],
+  "test_facility": "University of California, Davis, Crocker Laboratory Cyclotron Facility, 63 MeV protons",
+  "modality": "scanned",
+  "pages": 7
+ },
+ "parts": [
+  {
+   "part_number": "ATTDA204B",
+   "manufacturer": "AT&T",
+   "function": "Fiber Channel receiver IC; performs byte alignment, clock recovery and 8B10B decoding at 1.0625 Gbps (FC-1 and some FC-0)",
+   "technology": "Silicon bipolar",
+   "lot_date_code": null,
+   "sample_size": 2,
+   "tid": [],
+   "see": [
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": "device",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": 5.1e-07,
+     "proton_xs_at_energy_mev": 63.0,
+     "proton_energy_mev": 63.0,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "Bit errors, 8B10B encoding ENABLED; 63 MeV protons at UC Davis Crocker Laboratory Cyclotron. Bit errors usually arrive in bursts (strings of consecutive errors, sometimes numbering in the hundreds), so this cross section counts individual lost bits rather than events",
+     "source_quotes": [
+      {
+       "quote": "Table 1. AT&T Cross sections for 63 MeV proton irradiations for various error types.   Cross-section (cm2) | Rx- 8B10Bon | Rx- 8B10B off | Tx- 8B10B on | Tx- 8B10B off   Bit Error σ  5.1 E-07  3.4 E-07  7.4 E-07  1.2 E-06   Error Event σ  1.6 E-08  1.0 E-08  4.3 E-09  4.8 E-09   LOS w/ WDSYNCEN σ  1.0 E-08  n/a  n/a  n/a   LOS w/ Chip Reset σ  3.9 E-09  3.8 E-09  4.7 E-10  n/a",
+       "page": 5
+      },
+      {
+       "quote": "Table 1 shows a compilation of 97 test runs on two samples of the receiver and two samples of the transmitter, with data from both receivers tested and from both transmitters tested combined in the table. Error cross section is calculated here as the total errors accumulated divided by the 63 MeV proton fluence.",
+       "page": 5
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": "device",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": 3.4e-07,
+     "proton_xs_at_energy_mev": 63.0,
+     "proton_energy_mev": 63.0,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "Bit errors, 8B10B encoding DISABLED; 63 MeV protons",
+     "source_quotes": [
+      {
+       "quote": "Table 1. AT&T Cross sections for 63 MeV proton irradiations for various error types.   Cross-section (cm2) | Rx- 8B10Bon | Rx- 8B10B off | Tx- 8B10B on | Tx- 8B10B off   Bit Error σ  5.1 E-07  3.4 E-07  7.4 E-07  1.2 E-06   Error Event σ  1.6 E-08  1.0 E-08  4.3 E-09  4.8 E-09   LOS w/ WDSYNCEN σ  1.0 E-08  n/a  n/a  n/a   LOS w/ Chip Reset σ  3.9 E-09  3.8 E-09  4.7 E-10  n/a",
+       "page": 5
+      }
+     ]
+    },
+    {
+     "effect": "SEE",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": "device",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": 1.6e-08,
+     "proton_xs_at_energy_mev": 63.0,
+     "proton_energy_mev": 63.0,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "Error events of any type (a burst of any number of bit errors counts as one event), 8B10B ENABLED; this is the cross section of interest for applications using block retransmit",
+     "source_quotes": [
+      {
+       "quote": "Table 1. AT&T Cross sections for 63 MeV proton irradiations for various error types.   Cross-section (cm2) | Rx- 8B10Bon | Rx- 8B10B off | Tx- 8B10B on | Tx- 8B10B off   Bit Error σ  5.1 E-07  3.4 E-07  7.4 E-07  1.2 E-06   Error Event σ  1.6 E-08  1.0 E-08  4.3 E-09  4.8 E-09   LOS w/ WDSYNCEN σ  1.0 E-08  n/a  n/a  n/a   LOS w/ Chip Reset σ  3.9 E-09  3.8 E-09  4.7 E-10  n/a",
+       "page": 5
+      },
+      {
+       "quote": "Table 1 shows a compilation of 97 test runs on two samples of the receiver and two samples of the transmitter, with data from both receivers tested and from both transmitters tested combined in the table. Error cross section is calculated here as the total errors accumulated divided by the 63 MeV proton fluence.",
+       "page": 5
+      }
+     ]
+    },
+    {
+     "effect": "SEE",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": "device",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": 1e-08,
+     "proton_xs_at_energy_mev": 63.0,
+     "proton_energy_mev": 63.0,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "Error events of any type, 8B10B DISABLED",
+     "source_quotes": [
+      {
+       "quote": "Table 1. AT&T Cross sections for 63 MeV proton irradiations for various error types.   Cross-section (cm2) | Rx- 8B10Bon | Rx- 8B10B off | Tx- 8B10B on | Tx- 8B10B off   Bit Error σ  5.1 E-07  3.4 E-07  7.4 E-07  1.2 E-06   Error Event σ  1.6 E-08  1.0 E-08  4.3 E-09  4.8 E-09   LOS w/ WDSYNCEN σ  1.0 E-08  n/a  n/a  n/a   LOS w/ Chip Reset σ  3.9 E-09  3.8 E-09  4.7 E-10  n/a",
+       "page": 5
+      }
+     ]
+    },
+    {
+     "effect": "SEFI",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": "device",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": 1e-08,
+     "proton_xs_at_energy_mev": 63.0,
+     "proton_energy_mev": 63.0,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "Loss of synchronisation (LOS) recovered by toggling the word synchronisation enable control signal (WDSYNCEN) to reinitiate word synchronisation, 8B10B ENABLED",
+     "source_quotes": [
+      {
+       "quote": "Table 1. AT&T Cross sections for 63 MeV proton irradiations for various error types.   Cross-section (cm2) | Rx- 8B10Bon | Rx- 8B10B off | Tx- 8B10B on | Tx- 8B10B off   Bit Error σ  5.1 E-07  3.4 E-07  7.4 E-07  1.2 E-06   Error Event σ  1.6 E-08  1.0 E-08  4.3 E-09  4.8 E-09   LOS w/ WDSYNCEN σ  1.0 E-08  n/a  n/a  n/a   LOS w/ Chip Reset σ  3.9 E-09  3.8 E-09  4.7 E-10  n/a",
+       "page": 5
+      }
+     ]
+    },
+    {
+     "effect": "SEFI",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": "device",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": 3.9e-09,
+     "proton_xs_at_energy_mev": 63.0,
+     "proton_energy_mev": 63.0,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "Loss of synchronisation requiring a full chip reset (toggling the chip reset line followed by WDSYNCEN) to restore operation - the most severe recoverable error type, 8B10B ENABLED. Complete power-down resets were never needed",
+     "source_quotes": [
+      {
+       "quote": "Table 1. AT&T Cross sections for 63 MeV proton irradiations for various error types.   Cross-section (cm2) | Rx- 8B10Bon | Rx- 8B10B off | Tx- 8B10B on | Tx- 8B10B off   Bit Error σ  5.1 E-07  3.4 E-07  7.4 E-07  1.2 E-06   Error Event σ  1.6 E-08  1.0 E-08  4.3 E-09  4.8 E-09   LOS w/ WDSYNCEN σ  1.0 E-08  n/a  n/a  n/a   LOS w/ Chip Reset σ  3.9 E-09  3.8 E-09  4.7 E-10  n/a",
+       "page": 5
+      }
+     ]
+    },
+    {
+     "effect": "SEFI",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": "device",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": 3.8e-09,
+     "proton_xs_at_energy_mev": 63.0,
+     "proton_energy_mev": 63.0,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "Loss of synchronisation requiring a chip reset, 8B10B DISABLED. With 8B10B disabled the LOS error always required a reset",
+     "source_quotes": [
+      {
+       "quote": "Table 1. AT&T Cross sections for 63 MeV proton irradiations for various error types.   Cross-section (cm2) | Rx- 8B10Bon | Rx- 8B10B off | Tx- 8B10B on | Tx- 8B10B off   Bit Error σ  5.1 E-07  3.4 E-07  7.4 E-07  1.2 E-06   Error Event σ  1.6 E-08  1.0 E-08  4.3 E-09  4.8 E-09   LOS w/ WDSYNCEN σ  1.0 E-08  n/a  n/a  n/a   LOS w/ Chip Reset σ  3.9 E-09  3.8 E-09  4.7 E-10  n/a",
+       "page": 5
+      }
+     ]
+    }
+   ],
+   "dd": [],
+   "confidence": "high",
+   "flags": [
+    "Table 1 pools the results from both receiver samples and, in the transmitter columns, both transmitter samples across 97 test runs; per-sample values are not published",
+    "bit-error and error-event cross sections are different quantities from the same runs: bit errors count individual lost bits, error events count bursts as one. They must not be summed or compared directly",
+    "the third LOS sub-type identified in the text (LOS indicated by WDSYNC but not corroborated by the bit error rate tester, i.e. no real LOS) has no cross section in Table 1",
+    "n/a entries in Table 1 mean the error type did not occur or was not applicable in that configuration, not that the cross section is zero",
+    "no total dose testing was performed on the AT&T parts in this work",
+    "the authors call the AT&T cross sections 'surprisingly large for proton-induced SEEs' and attribute the high bit-error rate partly to a low noise-margin design using single-ended rather than differential PECL between functional blocks"
+   ],
+   "notes": "On-orbit projection given by the authors for a 1100 km circular, 63 degree inclination orbit: error events daily and chip resets about once every four days. Conclusion: with appropriate system level hardening the AT&T chip set could be suitable for some flight applications."
+  },
+  {
+   "part_number": "ATTDA215B",
+   "manufacturer": "AT&T",
+   "function": "Fiber Channel transmitter IC; 8B10B encoding, 20:1 parallel-to-serial conversion and laser control at 1.0625 Gbps",
+   "technology": "Silicon bipolar",
+   "lot_date_code": null,
+   "sample_size": 2,
+   "tid": [],
+   "see": [
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": "device",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": 7.4e-07,
+     "proton_xs_at_energy_mev": 63.0,
+     "proton_energy_mev": 63.0,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "Bit errors, 8B10B encoding ENABLED; 63 MeV protons",
+     "source_quotes": [
+      {
+       "quote": "Table 1. AT&T Cross sections for 63 MeV proton irradiations for various error types.   Cross-section (cm2) | Rx- 8B10Bon | Rx- 8B10B off | Tx- 8B10B on | Tx- 8B10B off   Bit Error σ  5.1 E-07  3.4 E-07  7.4 E-07  1.2 E-06   Error Event σ  1.6 E-08  1.0 E-08  4.3 E-09  4.8 E-09   LOS w/ WDSYNCEN σ  1.0 E-08  n/a  n/a  n/a   LOS w/ Chip Reset σ  3.9 E-09  3.8 E-09  4.7 E-10  n/a",
+       "page": 5
+      },
+      {
+       "quote": "Table 1 shows a compilation of 97 test runs on two samples of the receiver and two samples of the transmitter, with data from both receivers tested and from both transmitters tested combined in the table. Error cross section is calculated here as the total errors accumulated divided by the 63 MeV proton fluence.",
+       "page": 5
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": "device",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": 1.2e-06,
+     "proton_xs_at_energy_mev": 63.0,
+     "proton_energy_mev": 63.0,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "Bit errors, 8B10B encoding DISABLED; 63 MeV protons - the largest cross section in the table",
+     "source_quotes": [
+      {
+       "quote": "Table 1. AT&T Cross sections for 63 MeV proton irradiations for various error types.   Cross-section (cm2) | Rx- 8B10Bon | Rx- 8B10B off | Tx- 8B10B on | Tx- 8B10B off   Bit Error σ  5.1 E-07  3.4 E-07  7.4 E-07  1.2 E-06   Error Event σ  1.6 E-08  1.0 E-08  4.3 E-09  4.8 E-09   LOS w/ WDSYNCEN σ  1.0 E-08  n/a  n/a  n/a   LOS w/ Chip Reset σ  3.9 E-09  3.8 E-09  4.7 E-10  n/a",
+       "page": 5
+      }
+     ]
+    },
+    {
+     "effect": "SEE",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": "device",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": 4.3e-09,
+     "proton_xs_at_energy_mev": 63.0,
+     "proton_energy_mev": 63.0,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "Error events of any type, 8B10B ENABLED",
+     "source_quotes": [
+      {
+       "quote": "Table 1. AT&T Cross sections for 63 MeV proton irradiations for various error types.   Cross-section (cm2) | Rx- 8B10Bon | Rx- 8B10B off | Tx- 8B10B on | Tx- 8B10B off   Bit Error σ  5.1 E-07  3.4 E-07  7.4 E-07  1.2 E-06   Error Event σ  1.6 E-08  1.0 E-08  4.3 E-09  4.8 E-09   LOS w/ WDSYNCEN σ  1.0 E-08  n/a  n/a  n/a   LOS w/ Chip Reset σ  3.9 E-09  3.8 E-09  4.7 E-10  n/a",
+       "page": 5
+      }
+     ]
+    },
+    {
+     "effect": "SEE",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": "device",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": 4.8e-09,
+     "proton_xs_at_energy_mev": 63.0,
+     "proton_energy_mev": 63.0,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "Error events of any type, 8B10B DISABLED",
+     "source_quotes": [
+      {
+       "quote": "Table 1. AT&T Cross sections for 63 MeV proton irradiations for various error types.   Cross-section (cm2) | Rx- 8B10Bon | Rx- 8B10B off | Tx- 8B10B on | Tx- 8B10B off   Bit Error σ  5.1 E-07  3.4 E-07  7.4 E-07  1.2 E-06   Error Event σ  1.6 E-08  1.0 E-08  4.3 E-09  4.8 E-09   LOS w/ WDSYNCEN σ  1.0 E-08  n/a  n/a  n/a   LOS w/ Chip Reset σ  3.9 E-09  3.8 E-09  4.7 E-10  n/a",
+       "page": 5
+      }
+     ]
+    },
+    {
+     "effect": "SEFI",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": "device",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": 4.7e-10,
+     "proton_xs_at_energy_mev": 63.0,
+     "proton_energy_mev": 63.0,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "Loss of synchronisation requiring a chip reset, 8B10B ENABLED",
+     "source_quotes": [
+      {
+       "quote": "Table 1. AT&T Cross sections for 63 MeV proton irradiations for various error types.   Cross-section (cm2) | Rx- 8B10Bon | Rx- 8B10B off | Tx- 8B10B on | Tx- 8B10B off   Bit Error σ  5.1 E-07  3.4 E-07  7.4 E-07  1.2 E-06   Error Event σ  1.6 E-08  1.0 E-08  4.3 E-09  4.8 E-09   LOS w/ WDSYNCEN σ  1.0 E-08  n/a  n/a  n/a   LOS w/ Chip Reset σ  3.9 E-09  3.8 E-09  4.7 E-10  n/a",
+       "page": 5
+      }
+     ]
+    }
+   ],
+   "dd": [],
+   "confidence": "high",
+   "flags": [
+    "Table 1 pools both transmitter samples over the 97 test runs",
+    "the transmitter's bit-error cross section is HIGHER with 8B10B disabled (1.2E-6) than enabled (7.4E-7), the opposite of the receiver, which the paper does not explain",
+    "no LOS w/ WDSYNCEN cross section applies to the transmitter (n/a in Table 1)",
+    "no total dose testing was performed on the AT&T parts in this work"
+   ],
+   "notes": null
+  },
+  {
+   "part_number": "2706R",
+   "manufacturer": "Force, Inc.",
+   "function": "1310 nm fiber optic Fiber Channel receiver module, InGaAs PIN, differential PECL outputs and CMOS flag output; supports FC-0 data rates 133, 266 and 531 Mbps and the 125 Mbps FDDI rate; MIL-STD-883 qualified",
+   "technology": "InGaAs PIN photodiode receiver module",
+   "lot_date_code": null,
+   "sample_size": null,
+   "tid": [
+    {
+     "value_krad": 25.0,
+     "bound": "at_least",
+     "dose_unit": "rad(Si)",
+     "failed_at_krad": null,
+     "failure_mode": null,
+     "provenance": "measured",
+     "condition": "No TID-related degradation to about 25 krad(Si); testing terminated at that point not because the receiver failed but because the companion transmitter module lost functionality. Dose accumulated during 63 MeV proton irradiation, so the same exposure is also the SEE run",
+     "dose_rate_rad_s": null,
+     "dose_rate_range_rad_s": null,
+     "annealing": null,
+     "source_quotes": [
+      {
+       "quote": "The receiver module showed no total ionizing dose (TID) related degradation to about 25 krad(Si) where testing terminated due to loss of transmitter module functionality. The receiver module σ was about 2.6E-11 cm2, based on only 24 errors. Because the no element of the Force link (as opposed to the AT&T link) has memory of previous bits, no loss-of-link events were expected and none were observed. No statistically significant dependence of the cross section (σ) with data rate or with angle of particle incidence was observed.",
+       "page": 6
+      },
+      {
+       "quote": "Table 2. Force cross section and TID results   | Transmitter | Receiver   Device σ (cm2)  <7.5 E-11  2.6 E-11   TID Limit (krad(Si))  <14  >25",
+       "page": 6
+      }
+     ]
+    }
+   ],
+   "see": [
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": "device",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": 2.6e-11,
+     "proton_xs_at_energy_mev": 63.0,
+     "proton_energy_mev": 63.0,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "63 MeV protons at UC Davis, alternating irradiations of receiver and transmitter; based on only 24 observed errors. No loss-of-link events were expected (no element of the Force link has memory of previous bits) and none occurred. No statistically significant dependence of cross section on data rate or angle of incidence",
+     "source_quotes": [
+      {
+       "quote": "The receiver module showed no total ionizing dose (TID) related degradation to about 25 krad(Si) where testing terminated due to loss of transmitter module functionality. The receiver module σ was about 2.6E-11 cm2, based on only 24 errors. Because the no element of the Force link (as opposed to the AT&T link) has memory of previous bits, no loss-of-link events were expected and none were observed. No statistically significant dependence of the cross section (σ) with data rate or with angle of particle incidence was observed.",
+       "page": 6
+      },
+      {
+       "quote": "Table 2. Force cross section and TID results   | Transmitter | Receiver   Device σ (cm2)  <7.5 E-11  2.6 E-11   TID Limit (krad(Si))  <14  >25",
+       "page": 6
+      }
+     ]
+    }
+   ],
+   "dd": [],
+   "confidence": "high",
+   "flags": [
+    "the 25 krad(Si) figure is a pass-through level, not a tolerance: the run stopped because the transmitter failed, so the receiver's real limit is unknown and higher",
+    "the receiver cross section rests on only 24 errors",
+    "the TID exposure and the SEE exposure are the SAME 63 MeV proton runs - the tid[] and see[] records here describe one exposure and must not be counted as two independent findings",
+    "the document names the module set only as the Force '2706 series'; the specific suffixes 2706R (receiver) and 2706T (transmitter) come from the index, not from the paper text",
+    "number of Force samples is not stated; the paper notes 'the Force data is limited by the scarcity of test devices'"
+   ],
+   "notes": null
+  },
+  {
+   "part_number": "2706T",
+   "manufacturer": "Force, Inc.",
+   "function": "1310 nm single mode InGaAsP fiber optic Fiber Channel transmitter module, differential PECL inputs; supports FC-0 data rates 133, 266 and 531 Mbps and the 125 Mbps FDDI rate; MIL-STD-883 qualified",
+   "technology": "InGaAsP single mode laser transmitter module",
+   "lot_date_code": null,
+   "sample_size": null,
+   "tid": [
+    {
+     "value_krad": 14.0,
+     "bound": "failed_at",
+     "dose_unit": "rad(Si)",
+     "failed_at_krad": null,
+     "failure_mode": "functional",
+     "provenance": "measured",
+     "condition": "First test campaign: no TID response at all until an abrupt failure at about 14 krad(Si) with link failure and excessive current draw. Power cycling restored neither link operation nor normal current draw. Dose accumulated during 63 MeV proton irradiation",
+     "dose_rate_rad_s": null,
+     "dose_rate_range_rad_s": null,
+     "annealing": null,
+     "source_quotes": [
+      {
+       "quote": "The transmitter module showed no TID response until it abruptly failed at about 14 krad(Si) with link failure and excessive current draw. This suggests some form of SEU-induced failure instead of TID failure, but lack of sufficient samples for additional testing as well as lack of access to post-mortem analysis of the failed parts and detailed knowledge of these proprietary designs precludes more definitive judgement. Power cycling did not restore either link operation or normal current draw.",
+       "page": 6
+      },
+      {
+       "quote": "Table 2. Force cross section and TID results   | Transmitter | Receiver   Device σ (cm2)  <7.5 E-11  2.6 E-11   TID Limit (krad(Si))  <14  >25",
+       "page": 6
+      }
+     ]
+    },
+    {
+     "value_krad": 3.4,
+     "bound": "failed_at",
+     "dose_unit": "rad(Si)",
+     "failed_at_krad": null,
+     "failure_mode": "functional",
+     "provenance": "measured",
+     "condition": "Second test campaign on the SAME transmitter after repair: identical abrupt failure at about 3.4 krad(Si). The authors suggest the lower level reflects accumulated damage from the first test",
+     "dose_rate_rad_s": null,
+     "dose_rate_range_rad_s": null,
+     "annealing": null,
+     "source_quotes": [
+      {
+       "quote": "The same transmitter was repaired and failed again in the same way at about 3.4 krad(Si). The lower tolerance for dose during the second set of tests may be an indication of accumulated damage from the first test.",
+       "page": 6
+      },
+      {
+       "quote": "Table 2. Force cross section and TID results   | Transmitter | Receiver   Device σ (cm2)  <7.5 E-11  2.6 E-11   TID Limit (krad(Si))  <14  >25",
+       "page": 6
+      }
+     ]
+    }
+   ],
+   "see": [
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": "device",
+     "xs_bound": "limiting",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": 7.5e-11,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": 63.0,
+     "proton_energy_mev": 63.0,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No bit errors observed over a 63 MeV proton fluence of 1.3E11 cm-2, giving a limiting cross section below 7.5E-11 cm2",
+     "source_quotes": [
+      {
+       "quote": "With no errors observed for a fluence of 1.3E11 cm-2, a limiting transmitter σ was computed to be less than 7.5E-11 cm2.",
+       "page": 6
+      },
+      {
+       "quote": "Table 2. Force cross section and TID results   | Transmitter | Receiver   Device σ (cm2)  <7.5 E-11  2.6 E-11   TID Limit (krad(Si))  <14  >25",
+       "page": 6
+      }
+     ]
+    },
+    {
+     "effect": "SEE",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": "device",
+     "xs_bound": null,
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": 63.0,
+     "proton_energy_mev": 63.0,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "Abrupt, unrecoverable link failure with excessive current draw. The authors state this is most likely an SEU-induced (destructive single-event) failure rather than a TID failure, but could not confirm it: too few samples, no post-mortem access, and proprietary designs. Recorded as an alternative reading of the same observation held in tid[]",
+     "source_quotes": [
+      {
+       "quote": "The transmitter module showed no TID response until it abruptly failed at about 14 krad(Si) with link failure and excessive current draw. This suggests some form of SEU-induced failure instead of TID failure, but lack of sufficient samples for additional testing as well as lack of access to post-mortem analysis of the failed parts and detailed knowledge of these proprietary designs precludes more definitive judgement. Power cycling did not restore either link operation or normal current draw.",
+       "page": 6
+      }
+     ]
+    }
+   ],
+   "dd": [],
+   "confidence": "low",
+   "flags": [
+    "mutually exclusive readings: the 14 krad(Si) and 3.4 krad(Si) failures are recorded as TID functional failures AND as a possible destructive single-event failure in see[]. The paper explicitly says it cannot distinguish the two. These are alternative interpretations of ONE observation and must not be counted as two independent findings",
+    "the two TID failure levels come from the SAME physical transmitter, repaired between campaigns, so they are not two independent samples; the second, lower level may reflect residual damage",
+    "the Table 2 TID limit is printed as '<14' for the transmitter, i.e. an upper bound on the tolerance, while the narrative says the failure occurred 'at about 14 krad(Si)'",
+    "the limiting cross section 7.5E-11 is a computed no-event limit from a 1.3E11 cm-2 fluence, not a measurement",
+    "the document names the module set only as the Force '2706 series'; the suffix 2706T comes from the index",
+    "number of Force samples is not stated"
+   ],
+   "notes": "Conclusion: 'The Force module set, due to its propensity for abrupt failure, cannot be recommended for flight applications without further investigation and remediation. Thus, no estimation of on-orbit bit error rate is given for the Force devices.'"
+  }
+ ],
+ "extraction": {
+  "status": "ok",
+  "warnings": [
+   "The index claims two parts (2706R and 2706T). The paper evaluates TWO device sets, i.e. four devices: the Force Inc. 2706-series fiber optic transmitter and receiver modules AND the AT&T ATTDA204B receiver / ATTDA215B transmitter integrated circuits. Roster built from Section III (DUT Descriptions) and cross-checked against Table 1 (AT&T, four configurations) and Table 2 (Force, two devices). Four parts[] entries are emitted.",
+   "The AT&T results are proton SEE only (no TID); the Force results include both a proton cross section and a TID limit from the same exposures.",
+   "Document date inferred from the filename d062896 (28 June 1996), consistent with the 1996 references cited."
+  ],
+  "parts_claimed_by_index": 2
+ }
+}

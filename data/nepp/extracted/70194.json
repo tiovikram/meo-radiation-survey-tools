@@ -1,0 +1,453 @@
+{
+  "document": {
+    "reference": "70194.pdf",
+    "title": "Test Report for Heavy Ion Tests at BNL 6/30-7/1/94",
+    "date": "1994-07-01",
+    "document_number": "70194",
+    "authors": ["C. M. Seidleck", "K. A. LaBel"],
+    "test_facility": "Brookhaven National Laboratory (BNL) Single Event Upset Test Facility (SEUTF), dual Tandem Van de Graaff, 1 July 1994; ions Cl 211 MeV (LET 11.4), Ni 263.2 MeV (LET 26.4), I 320 MeV (LET 59.6) at normal incidence, higher effective LET by tilting; nominal 25 C",
+    "modality": "scanned",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "7203L40DB",
+      "manufacturer": "IDT",
+      "function": "9 x 2048 FIFO",
+      "technology": "Bulk",
+      "lot_date_code": "3BC9334BP",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 3.4,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.5e-3,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Bit pattern sent from the VXI test system, compared by a FIFO interface board; all noncompares logged as SEUs. Test circuitry at 20 MHz, 5 V supply, 13 mA operating current, nominal 25 C. LETth defined as the minimum LET causing an effect at a fluence of 1e7 particles/cm2. Value is approximate ('~3.4') from Figure 4; the 5.5E-03 figure is the maximum cross section observed, not a demonstrated saturation.",
+          "source_quotes": [
+            {"quote": "Figure 4 shows the cross sections per bit versus the LET value for all DUTs. As shown, the SEU LETth was ~3.4 with a maximum cross section of 5.5E-03. The SEL LETth was between 15-22.", "page": 3},
+            {"quote": "SEU LETth is defined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2.", "page": 2},
+            {"quote": "IDT 7203 FIFO Bulk (9 x 2048) ... Cross Section (cm**2/bit) ... LET (MeV*cm**2/mg)  FIGURE 4", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 15.0,
+          "let_threshold_upper_mev_cm2_mg": 22.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Latchup monitored with a trip at current equal to or exceeding 120 mA (operating current 13 mA), 5 V supply, 20 MHz. SEL threshold bracketed between LET 15 and 22. SEL LETth defined as the maximum LET at which no latchup occurs at a fluence of 1e7 particles/cm2.",
+          "source_quotes": [
+            {"quote": "The SEL LETth was between 15-22.", "page": 3},
+            {"quote": "The 7203L40DB is not recommended for use in a space application due to its SEU sensitivity combined with its low threshold for latchup (15-22).", "page": 4},
+            {"quote": "The devices were also monitored for latchup (current equal to or exceeding 120mA).", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "UNIT AMBIGUITY: the narrative gives 'a maximum cross section of 5.5E-03' with no units while Figure 4's y-axis is cm^2/BIT and tops out at 1.00E-06. 5.5E-03 cm2 is only consistent with the plot if it is a per-DEVICE value (18,432 bits x ~3E-07 cm2/bit = ~5.5E-03 cm2). Recorded as xs_basis 'device' on that reasoning; the source does not state it.",
+        "The LET at which the maximum cross section was measured is not stated; the highest points in Figure 4 lie around LET 15-18. xs_at_let_mev_cm2_mg left null.",
+        "Saturation was not demonstrated - the value is described as a 'maximum cross section', not a saturation cross section, so saturated_xs_cm2 is left null.",
+        "The SEU threshold ~3.4 is below the lowest primary-ion LET (Cl at 11.4); the low-LET points in Figure 4 must come from tilting or degraded beams and the value is approximate.",
+        "Regular current fluctuations of +/-1 mA were observed during irradiation - noted but not characterised.",
+        "Document part number is 7203L40DB (Figure 4 titles it 'IDT 7203 FIFO Bulk')."
+      ],
+      "notes": "Two samples (FIFO2 and FIFO4 in Figure 4). Report recommends against space use because of the combination of SEU sensitivity and a low latchup threshold."
+    },
+    {
+      "part_number": "LM139A",
+      "manufacturer": "PMI/NSC",
+      "function": "Quad Voltage Comparator",
+      "technology": "Bipolar",
+      "lot_date_code": "9412",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Latchup test only. +8 V supply, 0.6 mA operating current, +5 V square wave input, latchup trip current 2 mA, nominal 25 C. SEL immune for effective LETs up to 80 MeV.cm2/mg. Limiting cross section 1/1e7 = 1.0E-07 cm2/device derived from the fluence used in the report's own LETth definition.",
+          "source_quotes": [
+            {"quote": "This device was tested for latchup only. At +8V with an operating current of 0.6mA, the DUT was input with a +5V square wave. Latchup current was 2mA.\n\nThis device was found to be SEL immune for LETs up to 80.", "page": 3},
+            {"quote": "The LM139A and LM124 were shown to be SEL immune for LETs up to and greater than 80 and are recommended for a space application from a latchup standpoint.", "page": 4},
+            {"quote": "SEL LETth is defined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SEU was NOT tested for this device ('tested for latchup only'), so the absence of an SEU record means untested, not immune.",
+        "The limiting cross section 1.0E-07 cm2 is DERIVED from the 1e7 particles/cm2 fluence in the report's LETth definition; the per-run fluence for this device is not separately stated.",
+        "The summary says 'SEL immune for LETs up to and greater than 80' - the 'and greater than' is not supported by any stated LET above 80 in the results section.",
+        "Manufacturer listed as 'PMI/NSC' in the sample table - ambiguous between the two."
+      ],
+      "notes": "Recommended for space application from a latchup standpoint. Delidded to accommodate beam penetration limits."
+    },
+    {
+      "part_number": "OP07AJ",
+      "manufacturer": "PMI",
+      "function": "Operational Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "9345",
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 60.9,
+          "bound": "failed_at",
+          "failed_at_krad": 60.9,
+          "failure_mode": "functional",
+          "provenance": "incidental",
+          "dose_unit": "rad(Si)",
+          "condition": "Sample OP07-3: supply current ICC collapsed from 0.94 mA at 52.8 krad(Si) to 0.01 mA at 60.9 krad(Si), dose accumulated during the heavy-ion SEE runs. The report attributes the loss of function at an LET of 50 to possible TID rather than to a single event. NOT a TID characterisation - no dose rate, no bias control, no parametric limits.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Icc (in mA)  TID (KRad(Si))  |  1.23  40  |  0.96  46.4  |  0.94  52.8  |  0.01  60.9  |  0.89  68.9   -- OP07-3", "page": 4},
+            {"quote": "Although latchup was not seen, both samples of the device were no longer functional during testing at an LET of 50. During irradiation, current decreases were observed which could be a result of Total Ionizing Dose (TID). This is illustrated in the following tables labeled OP07-3 and OP07-4 respectively.", "page": 3},
+            {"quote": "However, the fact that the device samples ceased functioning at an LET of 50 could be a result of TID.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 86.6,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "incidental",
+          "dose_unit": "rad(Si)",
+          "condition": "Sample OP07-4: supply current ICC fell monotonically from 1.13 mA at 6 krad(Si) to 1.11 at 27.7, 1.02 at 56, 1.00 at 63.3, 0.89 at 78.6 and 0.78 mA at 86.6 krad(Si) - dose accumulated during the SEE runs. No specification limits are stated. NOT a TID characterisation.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Icc (in mA)  TID (KRad(Si))  |  1.13  6  |  1.11  27.7  |  1.02  56  |  1.00  63.3  |  0.89  78.6  |  0.78  86.6   -- OP07-4", "page": 4},
+            {"quote": "During irradiation, current decreases were observed which could be a result of Total Ionizing Dose (TID).", "page": 3}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 11.5,
+          "let_threshold_upper_mev_cm2_mg": 13.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Operated in-step with a reference device; input a +5 V peak-to-peak sine wave, 1 mA operating current, output compared at 10 kHz with +/-1 V allowed for circuit noise; all DUTs configured inverting with a gain of 2. SEU threshold bracketed between LET 11.5 and 13 from Figure 5.",
+          "source_quotes": [
+            {"quote": "Figure 5 shows the SEU cross section per device versus the LET value for all DUTs. As shown, the SEU LETth was between 11.5-13.", "page": 3},
+            {"quote": "This device was tested for SEU and SEL. Operated in-step with a reference device, input was a +5V peak to peak sine wave with an operating current of 1mA. Output was compared at 10khz with +/- 1V allowed for circuit noise. The devices were monitored for latchup (3mA).", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.0e-4,
+          "xs_at_let_mev_cm2_mg": 52.0,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Highest SEU cross section plotted in Figure 5, at an effective LET of about 52 MeV.cm2/mg (sample OP07-9). Read off the log-axis plot; the curve is still rising at the highest LET shown.",
+          "source_quotes": [
+            {"quote": "OP07 Operational Amplifier ... Cross Section (cm**2/device) ... LET (MeV*cm**2/mg)   FIGURE 5", "page": 9},
+            {"quote": "Figure 5 shows the SEU cross section per device versus the LET value for all DUTs.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 50.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Latchup monitored with a 3 mA trip. No latchup was seen at any tested LET; testing effectively ended at LET 50 when both samples ceased functioning. Recorded as a bound at 50, the highest LET tested per Figure 5 with a functioning part (data points extend to about 52).",
+          "source_quotes": [
+            {"quote": "Although latchup was not seen, both samples of the device were no longer functional during testing at an LET of 50.", "page": 3},
+            {"quote": "The devices were monitored for latchup (3mA).", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "MUTUALLY EXCLUSIVE READINGS: the loss of function of both samples at LET 50 can be read either as a single-event effect or as an accumulated-TID failure. The report itself proposes the TID explanation. Both readings are recorded (see[] SEL lower bound at 50, and tid[] failed_at 60.9 krad for OP07-3) and they must NOT be counted as two independent findings.",
+        "APPARENT DATA ERROR: the OP07-3 table lists ICC = 0.01 mA at 60.9 krad(Si) followed by 0.89 mA at 68.9 krad(Si). A recovery from 0.01 to 0.89 mA is implausible; the 0.01 entry is either the failure point or a transcription error in the scanned table. Recorded as printed.",
+        "The 5.0e-4 cm2 cross section at LET ~52 was read off Figure 5 (log axis, plot only); 2 significant figures at best.",
+        "The report gives no numeric maximum cross section for the OP07AJ in the narrative, unlike the other devices.",
+        "The two TID entries have provenance 'incidental' - dose accumulated during SEE runs, with no dose rate, bias control or spec limits. They are NOT a TID tolerance.",
+        "Figure 5 legend names samples OP07-9 and OP07-5, while the ICC tables are labelled OP07-3 and OP07-4 - four different sample identifiers for a device the text says had two samples.",
+        "Scanned document."
+      ],
+      "notes": "Report concludes the OP07AJ could have space application use with some moderate form of EDAC from an SEE standpoint, with the caveat about the possible TID-induced cessation of function."
+    },
+    {
+      "part_number": "AD524",
+      "manufacturer": "Analog Devices",
+      "function": "Instrumentation/Operational Amplifier (titled 'AD524 Operational Amplifier' in Figure 6)",
+      "technology": "Bipolar",
+      "lot_date_code": "9344",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 11.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-3,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Operated in-step with a reference device; input a +5 V peak-to-peak sine wave, 3.6 mA operating current, output compared at 10 kHz with +/-1 V allowed for circuit noise; inverting, gain of 2, nominal 25 C. SEU LETth experimentally ~11.5 with a maximum cross section of 1.0E-03 cm2/device (Figure 6, highest points near LET 80).",
+          "source_quotes": [
+            {"quote": "Figure 6 shows the SEU cross section per device versus the LET value for all DUTs. The SEU LETth was experimentally found to be ~11.5 with a maximum cross section of 1.0E-03. No SEL was observed for LETs up to 80.", "page": 4},
+            {"quote": "AD524 Operational Amplifier ... Cross Section (cm**2/device) ... LET (MeV*cm**2/mg)   FIGURE 6", "page": 10}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Latchup monitored with a 5 mA trip. No SEL observed for effective LETs up to 80 MeV.cm2/mg. Limiting cross section 1/1e7 = 1.0E-07 cm2/device derived from the fluence in the report's LETth definition.",
+          "source_quotes": [
+            {"quote": "No SEL was observed for LETs up to 80.", "page": 4},
+            {"quote": "The AD524, although fairly sensitive to SEUs, was latchup resistant and could be used in an application with some form of Error Detection and Correction (EDAC).", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The LET at which the 1.0E-03 cm2 maximum cross section was measured is not stated; Figure 6's highest points sit around LET 60-80 and reach roughly 1.5E-03. xs_at_let_mev_cm2_mg left null.",
+        "Saturation was not demonstrated - the text calls it a 'maximum cross section'; saturated_xs_cm2 is left null.",
+        "The SEL limiting cross section 1.0E-07 cm2 is DERIVED from the 1e7 particles/cm2 fluence in the report's LETth definition, not printed.",
+        "Figure 6 legend shows three samples (AD524-6, AD524-7, AD524-8); the text does not state a sample count.",
+        "Figure 6 titles the AD524 an 'Operational Amplifier'; it is more commonly an instrumentation amplifier."
+      ],
+      "notes": "Recommended for use with EDAC. Delidded for beam penetration."
+    },
+    {
+      "part_number": "LM108AH",
+      "manufacturer": "PMI",
+      "function": "Operational Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "883C/H3A93128",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 24.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.0e-4,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Operated in-step with a reference device, supplied with +8 V and -8 V, 0.3 mA operating current, inverting with a gain of 2, nominal 25 C. SEU LETth ~24 with a maximum cross section of 5.0E-04 cm2/device (Figure 7, highest points near LET 60).",
+          "source_quotes": [
+            {"quote": "Figure 7 shows the SEU cross section per device versus the LET value for all DUTs. The SEU LETth was ~24, with a maximum cross section of 5.0E-04. The SEL LETth was ~60.", "page": 4},
+            {"quote": "Tested for SEU and SEL, this device was operated in-step with a reference device. The device was supplied with +8 V and -8 V with an operating current of 0.3mA. Latchup current was set at 0.6mA.", "page": 4},
+            {"quote": "LM108AH Operational Amplifier ... Cross Section (cm**2/device) ... LET (MeV*cm**2/mg)   FIGURE 7", "page": 11}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 60.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Latchup trip current set at 0.6 mA (operating current 0.3 mA), +8/-8 V supplies. SEL LETth ~60. IMPORTANT: only ONE of the two samples actually latched; the other sample simply stopped functioning at LET 60.",
+          "source_quotes": [
+            {"quote": "The SEL LETth was ~60. Note that only one sample of this device saw latchup, the other sample simply stopped functioning during testing at an LET of 60.", "page": 4},
+            {"quote": "The LM108, although fairly resistant to SEUs, saw latchup at an LET of 60 and is recommended for use with caution.", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "MUTUALLY EXCLUSIVE READINGS: at LET 60 one sample latched up and the other 'simply stopped functioning'. The second sample's failure could be a latchup that did not trip the 0.6 mA limit, a different single-event mechanism, or an accumulated-dose failure (compare the OP07AJ, which the report attributes to TID). The SEL record covers only the sample that actually latched.",
+        "The SEL threshold is based on N = 1 latching sample.",
+        "The LET at which the 5.0E-04 cm2 maximum cross section was measured is not stated; Figure 7's highest points sit near LET 60. xs_at_let_mev_cm2_mg left null.",
+        "Saturation was not demonstrated - 'maximum cross section', so saturated_xs_cm2 is left null.",
+        "Text refers to the device as both LM108AH and LM108."
+      ],
+      "notes": "Recommended for use with caution. Figure 7 legend shows samples LM108AH-11 and LM108AH-12."
+    },
+    {
+      "part_number": "LM124",
+      "manufacturer": "NSC",
+      "function": "Quad Operational Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "B9412AD",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 90.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 90.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Latchup test only. +5 V supply, 0.7 mA operating current, latchup trip current 1.2 mA, nominal 25 C. Latchup immune for effective LETs up to 90 MeV.cm2/mg. Limiting cross section 1/1e7 = 1.0E-07 cm2/device derived from the fluence in the report's LETth definition.",
+          "source_quotes": [
+            {"quote": "This device was tested for latchup only. The device was supplied with +5V, and had an operating current of 0.7mA. A latchup current of 1.2mA was set.\n\nThis device was found to be latchup immune for LETs up to 90. During irradiation, small decreases in current were observed.", "page": 4},
+            {"quote": "The LM139A and LM124 were shown to be SEL immune for LETs up to and greater than 80 and are recommended for a space application from a latchup standpoint.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SEU was NOT tested for this device ('tested for latchup only'); the absence of an SEU record means untested, not immune.",
+        "CONTRADICTION: the results section states latchup immunity 'for LETs up to 90' while the summary groups the LM124 with the LM139A as 'SEL immune for LETs up to and greater than 80'. The results-section value (90) is recorded.",
+        "Small decreases in supply current were observed during irradiation, consistent with accumulated dose, but no ICC-vs-dose data is given for this part (unlike the OP07AJ), so no tid[] entry is emitted.",
+        "The limiting cross section 1.0E-07 cm2 is DERIVED from the 1e7 particles/cm2 fluence in the report's LETth definition, not printed."
+      ],
+      "notes": "Recommended for space application from a latchup standpoint."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 6 parts and the document reports data for exactly 6 devices - counts agree.",
+      "Sample sizes are mostly not stated; the report says only 'Two to three samples are typically used for testing to gain statistical validity'. Where a figure legend names distinct samples, that count is used.",
+      "Two devices (LM139A, LM124) were tested for latchup only and have no SEU data.",
+      "Scanned document with no text layer; all values were read visually from the report pages and figure plots."
+    ],
+    "parts_claimed_by_index": 6
+  }
+}

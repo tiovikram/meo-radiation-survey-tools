@@ -1,0 +1,651 @@
+{
+  "document": {
+    "reference": "T052207_Hynix_Micron_Samsung.pdf",
+    "title": "Synopsis V1.0: HI SEE Test Report for the Hynix, Micron, and Samsung 4Gbit NAND Flash Memories",
+    "date": "2007-10-29",
+    "document_number": "T052207_Hynix_Micron_Samsung",
+    "authors": [
+      "Tim Oldham",
+      "Christian Poivey",
+      "Steven Buchner",
+      "Hak Kim",
+      "Mark Friendlich",
+      "Melanie Berg"
+    ],
+    "test_facility": "Texas A&M University Cyclotron; 15 MeV/amu ions Ne 300 MeV (LET 2.7), Ar 600 MeV (8.4), Cu 945 MeV (21), Kr 1260 MeV (30.1 at 0 deg / 42.1 at 45 deg), Xe 1965 MeV (54.8) MeV*cm2/mg on die; flux 5e3 to 1e5 particles/cm2/s; fluence 1e3 to 1e8 p/cm2",
+    "modality": "text",
+    "pages": 12
+  },
+  "parts": [
+    {
+      "part_number": "MT29F4G08AAAWP",
+      "manufacturer": "Micron",
+      "function": "4 Gbit SLC NAND Flash memory, single die",
+      "technology": "63 nm CMOS NAND Flash, single-level cell",
+      "lot_date_code": "0628",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 75.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(SiO2)",
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "PRIOR total dose testing cited by this report, not performed here: the part survived above 75 krad(SiO2) at HIGH DOSE RATE. The report notes the part would be expected to do better at the low dose rates encountered in space, and recommends additional low-dose-rate TID testing. No dose steps, bias conditions, failure mode or parameter are given.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "These parts had all been tested previously for total dose (TID) response, with the Samsung part\nsurviving above 100 krad (SiO2), Micron surviving above 75 krad (SiO2), and Hynix surviving above 30\nkrad (SiO2). These results were all obtained at high dose rate, and the parts would be expected to do\neven better at the dose rates encountered in space.",
+              "page": 11
+            },
+            {
+              "quote": "In prior TID testing, these devices showed some promise for applications with moderate dose levels.\nAdditional TID testing is recommended to fully characterize TID degradation, especially at low dose\nrates characteristic of space environments.",
+              "page": 12
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 9.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 5.5e-12,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": 9.0,
+            "w": 49.0,
+            "s": 5.0
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature for SEU; power supply 3.3 V and 3.0 V (3.3-10%) for SEU; operating frequency 0-30 MHz (max device clock 40 MHz, used for dynamic testing); flux 5e3 to 1e5 particles/cm2/s; fluence 1e3 to 1e8 p/cm2 or until a destructive or functional event. 48-pin TSOP with the topside plastic dissolved to expose the die. STATIC bit-error Weibull fit for the Micron 4 Gbit NAND, from Table 2: threshold LET 9, width 49, exponent 5, saturation 5.5e-12 cm2/bit. The corresponding CREME 96 geosynchronous solar-minimum error rate is 3.6e-17 errors/bit-day, computed WITHOUT error correction. Bit errors here are single bits flipped normally from zero to one; page and block errors are counted separately as SEFIs.",
+          "source_quotes": [
+            {
+              "quote": "    Table 2. Weibull parameters and calculated error rates for geosynchronous orbit at solar minimum\n                                                        Hynix     Micron Samsung\n                                                        4G        4G        4G\n                         Threshold (LET)                1         9         3.5\n                         Width (LET)                    29        49        30\n                         Exponent                       4         5         5\n                         Saturation (cm2/bit)           5e-11     5.5e-12 4.5e-11\n                         Geosynch. error rate (e/b-d) 2.3e-12 3.6e-17 3.7e-13",
+              "page": 7
+            },
+            {
+              "quote": "In Table 2, we show Weibull parameters for the static bit error cross-section along with the Cr\u00e8me\n96 calculated error rate for geosynchronous orbit at solar minimum. Although there is some difference\nin response between manufacturers, they all have excellent results compared to advanced volatile\ncommercial memories, which rarely achieve error rates better than 1e-9 errors/bit-day.",
+              "page": 7
+            },
+            {
+              "quote": "                                 Table I: Ions/Energies and LET for this test\n\n            TAMU        Energy/         Energy      Approx. LET on                   Effective\n                                                                           Angle\n             Ions        AMU            (MeV)      die (MeV\u2022cm2/mg)                    LET\n\n              Ne            15            300               2.7                 0        2.7\n\n              Ar            15            600               8.4                 0        8.4\n\n              Cu            15            945               21                  0        21\n\n              Kr            15           1260              30.1             0,45     30.1, 42.1\n\n              Xe            15           1965              54.8                 0       54.8",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0003,
+          "xs_at_let_mev_cm2_mg": 8.7,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature for SEU; power supply 3.3 V and 3.0 V (3.3-10%) for SEU; operating frequency 0-30 MHz (max device clock 40 MHz, used for dynamic testing); flux 5e3 to 1e5 particles/cm2/s; fluence 1e3 to 1e8 p/cm2 or until a destructive or functional event. 48-pin TSOP with the topside plastic dissolved to expose the die. DERIVED SEFI cross section, DYNAMIC modes, Ar ions. Eight consecutive Micron exposures at Ar (the lowest LET ion used on this part, quoted as LET 8.7 in the narrative and 8.4 in Table I), fluences 1e3 to 1e4 ions/cm2, produced a SEFI on seven of the eight; the one clean shot was the 1e4 particles/cm2 exposure. The report concludes a SEFI occurs on average every few thousand incident particles at this LET or higher, which corresponds to a per-device cross section of order 3e-4 cm2. The report itself notes the actual interval is probably a few times greater, so this value is an upper-ish order-of-magnitude estimate.",
+          "source_quotes": [
+            {
+              "quote": "For example, there was one point in the\ntest where there were eight consecutive exposure of the Micron part with Ar ions (LET=8.7), which was\nthe lowest LET ion used in the Micron testing. Fluence on these exposures varied from 103 to 104\nions/cm2. There was a SEFI on seven of the eight exposures. Fluence was 104 particle/cm2 on the one\nshot with no SEFI. Therefore, one can conclude that a SEFI occurs, on the average, every few thousand\nincident particles at this LET or higher.",
+              "page": 7
+            },
+            {
+              "quote": "According to the Cr\u00e8me 96 input spectrum, the flux at LET = 9\nor greater is 1.9x10-5 particles/cm2-sec. If the interval between SEFIs is about one thousand particles,\nthis is equivalent to a SEFI every one-to-two-years. Probably, the actual interval is a few times greater.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 21.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature for SEU; power supply 3.3 V and 3.0 V (3.3-10%) for SEU; operating frequency 0-30 MHz (max device clock 40 MHz, used for dynamic testing); flux 5e3 to 1e5 particles/cm2/s; fluence 1e3 to 1e8 p/cm2 or until a destructive or functional event. 48-pin TSOP with the topside plastic dissolved to expose the die. DYNAMIC READ mode. At the higher LETs (Cu 21, Kr 30.1/42.1 and Xe 54.8 MeV*cm2/mg) SEFIs were observed on ALL shots for the Micron part, which made counting transient read errors impossible. The threshold is therefore at or below the lowest of these, 21 MeV*cm2/mg - and in fact below it, since SEFIs also occurred at Ar. SEFIs recorded here are page errors, block errors, multi-page/multi-block errors, and watchdog errors where the DUT stopped responding to commands.",
+          "source_quotes": [
+            {
+              "quote": "At higher LETs (Cu, Kr, and Xe ions), SEFIs were observed on all shots for the Micron part,\nand many shots for Hynix parts, which made it difficult to count the transient errors\u2014if the DUT stops\nresponding to commands, it is hard to say what errors were not counted.",
+              "page": 6
+            },
+            {
+              "quote": "As a practical matter, most of the SEFIs recorded here are either page\nerrors or block errors, although some involve multiple pages or multiple blocks. Some are also\nwatchdog errors, where the DUT simply stopped responding to commands.",
+              "page": 5
+            },
+            {
+              "quote": "                                 Table I: Ions/Energies and LET for this test\n\n            TAMU        Energy/         Energy      Approx. LET on                   Effective\n                                                                           Angle\n             Ions        AMU            (MeV)      die (MeV\u2022cm2/mg)                    LET\n\n              Ne            15            300               2.7                 0        2.7\n\n              Ar            15            600               8.4                 0        8.4\n\n              Cu            15            945               21                  0        21\n\n              Kr            15           1260              30.1             0,45     30.1, 42.1\n\n              Xe            15           1965              54.8                 0       54.8",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 8.4,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature for SEU; power supply 3.3 V and 3.0 V (3.3-10%) for SEU; operating frequency 0-30 MHz (max device clock 40 MHz, used for dynamic testing); flux 5e3 to 1e5 particles/cm2/s; fluence 1e3 to 1e8 p/cm2 or until a destructive or functional event. 48-pin TSOP with the topside plastic dissolved to expose the die. STATIC bit errors: for Ne (LET 2.7) and Ar (LET 8.4, quoted as 'up to 9.74' in the narrative) there were NO static bit errors at any LET after the beam was turned off. Transient read errors WERE seen at these LETs in dynamic read mode and are attributed to noise in the read circuit, not to stored-charge loss. Note this contradicts the Table 2 Weibull threshold of 9 for the Micron part only loosely - the two are consistent within the LET ambiguity.",
+          "source_quotes": [
+            {
+              "quote": "For Ne and Ar ions (LET up to 9.74), there were no static bit errors at any LET, detected after the beam was turned off. There were\ntransient read errors, as shown in Fig. 6, at these LETs, which are thought to be due to noise in the read\ncircuit.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 54.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "NO LATCHUP with any incident ion, up to the highest LET used, Xe at 54.8 MeV*cm2/mg (effective LET 42.1 was also reached with Kr at 45 deg). Latchup testing at 70 C and 3.6 V - the maximum rated temperature and voltage for these parts - with a strip heater under the package and conducting grease for thermal contact. High-voltage dynamic test modes were emphasised as most likely to latch, but all test modes were checked at least briefly. Supply current was monitored throughout; current increases were seen on nearly every shot but were bus contention that self-corrected, with no high-current condition ever requiring a power cycle. Latchup testing was performed on the Micron part in this campaign.",
+          "source_quotes": [
+            {
+              "quote": "The Micron and Hynix parts were tested for SEL, Single Event Latchup, along with the Micron 4G,\nwhich had been tested previously for other SEE. Latchup testing was done at 70\u00b0 C, and 3.6 V, which\nare the maximum rated operating voltage and temperature for all of these parts. Heating was\naccomplished with a strip heater inserted under the chip package in the test socket. Thermal contact was\nachieved with conducting grease. No latchup was observed for any part with any incident ion. Power\nsupply current was monitored throughout the test, and some current increase was observed on nearly\nevery shot. Many of these events were bus contention, where the DUT corrected itself during the\nexposure, without operator intervention. There was no case of a high current condition, requiring a\npower cycle to restore normal operation, which would have been the signature of a true latchup.",
+              "page": 6
+            },
+            {
+              "quote": "                                 Table I: Ions/Energies and LET for this test\n\n            TAMU        Energy/         Energy      Approx. LET on                   Effective\n                                                                           Angle\n             Ions        AMU            (MeV)      die (MeV\u2022cm2/mg)                    LET\n\n              Ne            15            300               2.7                 0        2.7\n\n              Ar            15            600               8.4                 0        8.4\n\n              Cu            15            945               21                  0        21\n\n              Kr            15           1260              30.1             0,45     30.1, 42.1\n\n              Xe            15           1965              54.8                 0       54.8",
+              "page": 2
+            },
+            {
+              "quote": "None of the\nparts suffered from latchup, which is an important advantage.",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "LET CONTRADICTION for the Ar ion. Table I gives Ar (15 MeV/amu, 600 MeV) an approximate on-die LET of 8.4 MeV*cm2/mg, but the results narrative uses 9.74 twice ('For Ne and Ar ions (LET up to 9.74)', 'almost every shot with LET at or above 9.74 (Ar)') and 8.7 once ('Ar ions (LET=8.7)'). Three different numbers for the same ion. Table I's 8.4 is used where a table value is needed; the narrative values are quoted verbatim where they appear.",
+        "Figures 4 through 9 (static, dynamic-read, dynamic R/W and dynamic R/E/W cross sections per manufacturer, and the power histories) are embedded images. Only the axis labels of Fig. 4 survive in the text layer (cross section 1e-8 to 1e-20 cm2/bit against effective LET 0-70); NO data points could be read from any figure. The Table 2 Weibull parameters are therefore the only numeric cross-section information in the document.",
+        "Cross sections in Table 2 are PER BIT. SEFI cross sections, where discussed, are per device. Do not mix them.",
+        "SEFI statistics are explicitly poor throughout: 'the number of SEFI events is small in any case', 'relatively few SEFIs observed, which means the statistics are not very good for any of the modes'. The report cautions that if the DUT stops responding, events may be missed entirely, and that page/block errors at consecutive addresses were counted as one event while widely separated ones were counted as independent - an assumption, not a measurement.",
+        "No fluence is reported per exposure except for the Micron Ar sequence (1e3 to 1e4 ions/cm2) and the angular runs (2000-5000 particles/cm2), so no limiting cross sections could be derived for the no-event conditions.",
+        "TID values in this document are PRIOR results merely cited in the Recommendations section, in rad(SiO2), obtained at high dose rate, with no dose steps, bias, parameter or failure mode given. They are recorded with provenance 'quoted_heritage' and must not be treated as this document's measurements.",
+        "The report notes that for commercial devices a common lot date code is no guarantee of a common wafer diffusion lot or even fabrication facility.",
+        "Best static single-bit-error response of the three parts (saturation 5.5e-12 cm2/bit, GEO rate 3.6e-17 errors/bit-day) but the WORST SEFI rate - the report stresses that for space applications the SEFI rate matters more than the bit error rate.",
+        "The 3e-4 cm2/device SEFI cross section is DERIVED from the report's own 'every few thousand incident particles' statement, not tabulated. It is an order-of-magnitude figure only and the report says the true interval is probably a few times longer (which would lower the cross section).",
+        "The sentence introducing the SEL testing reads 'The Micron and Hynix parts were tested for SEL ... along with the Micron 4G, which had been tested previously for other SEE'. The second 'Micron' must be a typo for Samsung, since section II says the Samsung parts were the ones tested previously and needed primarily SEL work.",
+        "Dynamic R/E/W mode produced many page and block errors on almost every shot at LET at or above the Ar value, making it impossible to determine static or transient single-bit errors in that mode at all."
+      ],
+      "notes": "Five samples. Test patterns all-0s, all-1s, checkerboard and inverse checkerboard; checkerboard (AA) used for most testing because control-circuit errors produce both polarities and one-to-zero errors indicate control-circuit origin. Six bias/operating conditions were exercised: static unbiased, static biased, dynamic read, dynamic read/write, dynamic read/erase/write, and latchup at 70 C / 3.6 V. Dynamic R/W produced fewer errors than dynamic read because zero-to-one errors are rewritten as they occur; the expected extra control-circuit errors from high-voltage write operations did not materialise, attributed to the very low write duty cycle."
+    },
+    {
+      "part_number": "HY27UF084G2M",
+      "manufacturer": "Hynix",
+      "function": "4 Gbit SLC NAND Flash memory, single die",
+      "technology": "63 nm CMOS NAND Flash, single-level cell",
+      "lot_date_code": "0636",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(SiO2)",
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "PRIOR total dose testing cited by this report, not performed here: the part survived above 30 krad(SiO2) at HIGH DOSE RATE - the lowest of the three manufacturers. No dose steps, bias conditions, failure mode or parameter are given. Additional low-dose-rate TID testing is recommended.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "These parts had all been tested previously for total dose (TID) response, with the Samsung part\nsurviving above 100 krad (SiO2), Micron surviving above 75 krad (SiO2), and Hynix surviving above 30\nkrad (SiO2). These results were all obtained at high dose rate, and the parts would be expected to do\neven better at the dose rates encountered in space.",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 1.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 5e-11,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": 1.0,
+            "w": 29.0,
+            "s": 4.0
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature for SEU; power supply 3.3 V and 3.0 V (3.3-10%) for SEU; operating frequency 0-30 MHz (max device clock 40 MHz, used for dynamic testing); flux 5e3 to 1e5 particles/cm2/s; fluence 1e3 to 1e8 p/cm2 or until a destructive or functional event. 48-pin TSOP with the topside plastic dissolved to expose the die. STATIC bit-error Weibull fit for the Hynix 4 Gbit NAND, from Table 2: threshold LET 1, width 29, exponent 4, saturation 5e-11 cm2/bit. The corresponding CREME 96 geosynchronous solar-minimum error rate is 2.3e-12 errors/bit-day, computed WITHOUT error correction. Bit errors here are single bits flipped normally from zero to one; page and block errors are counted separately as SEFIs.",
+          "source_quotes": [
+            {
+              "quote": "    Table 2. Weibull parameters and calculated error rates for geosynchronous orbit at solar minimum\n                                                        Hynix     Micron Samsung\n                                                        4G        4G        4G\n                         Threshold (LET)                1         9         3.5\n                         Width (LET)                    29        49        30\n                         Exponent                       4         5         5\n                         Saturation (cm2/bit)           5e-11     5.5e-12 4.5e-11\n                         Geosynch. error rate (e/b-d) 2.3e-12 3.6e-17 3.7e-13",
+              "page": 7
+            },
+            {
+              "quote": "In Table 2, we show Weibull parameters for the static bit error cross-section along with the Cr\u00e8me\n96 calculated error rate for geosynchronous orbit at solar minimum. Although there is some difference\nin response between manufacturers, they all have excellent results compared to advanced volatile\ncommercial memories, which rarely achieve error rates better than 1e-9 errors/bit-day.",
+              "page": 7
+            },
+            {
+              "quote": "                                 Table I: Ions/Energies and LET for this test\n\n            TAMU        Energy/         Energy      Approx. LET on                   Effective\n                                                                           Angle\n             Ions        AMU            (MeV)      die (MeV\u2022cm2/mg)                    LET\n\n              Ne            15            300               2.7                 0        2.7\n\n              Ar            15            600               8.4                 0        8.4\n\n              Cu            15            945               21                  0        21\n\n              Kr            15           1260              30.1             0,45     30.1, 42.1\n\n              Xe            15           1965              54.8                 0       54.8",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 21.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature for SEU; power supply 3.3 V and 3.0 V (3.3-10%) for SEU; operating frequency 0-30 MHz (max device clock 40 MHz, used for dynamic testing); flux 5e3 to 1e5 particles/cm2/s; fluence 1e3 to 1e8 p/cm2 or until a destructive or functional event. 48-pin TSOP with the topside plastic dissolved to expose the die. DYNAMIC READ mode. SEFIs were observed on MANY shots (not all, unlike Micron) at the higher LETs - Cu 21, Kr 30.1/42.1, Xe 54.8 MeV*cm2/mg - making transient error counting difficult. The report places the Hynix SEFI rate as INTERMEDIATE between Micron (worst) and Samsung (best, at least two orders of magnitude lower than Micron). No numeric SEFI cross section is given for Hynix.",
+          "source_quotes": [
+            {
+              "quote": "At higher LETs (Cu, Kr, and Xe ions), SEFIs were observed on all shots for the Micron part,\nand many shots for Hynix parts, which made it difficult to count the transient errors",
+              "page": 6
+            },
+            {
+              "quote": "But the SEFI rate for the\nSamsung part is much lower, at least two orders of magnitude. The Hynix SEFI rate is intermediate.",
+              "page": 7
+            },
+            {
+              "quote": "                                 Table I: Ions/Energies and LET for this test\n\n            TAMU        Energy/         Energy      Approx. LET on                   Effective\n                                                                           Angle\n             Ions        AMU            (MeV)      die (MeV\u2022cm2/mg)                    LET\n\n              Ne            15            300               2.7                 0        2.7\n\n              Ar            15            600               8.4                 0        8.4\n\n              Cu            15            945               21                  0        21\n\n              Kr            15           1260              30.1             0,45     30.1, 42.1\n\n              Xe            15           1965              54.8                 0       54.8",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 54.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "NO LATCHUP with any incident ion, up to the highest LET used, Xe at 54.8 MeV*cm2/mg (effective LET 42.1 was also reached with Kr at 45 deg). Latchup testing at 70 C and 3.6 V - the maximum rated temperature and voltage for these parts - with a strip heater under the package and conducting grease for thermal contact. High-voltage dynamic test modes were emphasised as most likely to latch, but all test modes were checked at least briefly. Supply current was monitored throughout; current increases were seen on nearly every shot but were bus contention that self-corrected, with no high-current condition ever requiring a power cycle. Latchup testing was performed on the Hynix part in this campaign.",
+          "source_quotes": [
+            {
+              "quote": "The Micron and Hynix parts were tested for SEL, Single Event Latchup, along with the Micron 4G,\nwhich had been tested previously for other SEE. Latchup testing was done at 70\u00b0 C, and 3.6 V, which\nare the maximum rated operating voltage and temperature for all of these parts. Heating was\naccomplished with a strip heater inserted under the chip package in the test socket. Thermal contact was\nachieved with conducting grease. No latchup was observed for any part with any incident ion. Power\nsupply current was monitored throughout the test, and some current increase was observed on nearly\nevery shot. Many of these events were bus contention, where the DUT corrected itself during the\nexposure, without operator intervention. There was no case of a high current condition, requiring a\npower cycle to restore normal operation, which would have been the signature of a true latchup.",
+              "page": 6
+            },
+            {
+              "quote": "                                 Table I: Ions/Energies and LET for this test\n\n            TAMU        Energy/         Energy      Approx. LET on                   Effective\n                                                                           Angle\n             Ions        AMU            (MeV)      die (MeV\u2022cm2/mg)                    LET\n\n              Ne            15            300               2.7                 0        2.7\n\n              Ar            15            600               8.4                 0        8.4\n\n              Cu            15            945               21                  0        21\n\n              Kr            15           1260              30.1             0,45     30.1, 42.1\n\n              Xe            15           1965              54.8                 0       54.8",
+              "page": 2
+            },
+            {
+              "quote": "None of the\nparts suffered from latchup, which is an important advantage.",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "LET CONTRADICTION for the Ar ion. Table I gives Ar (15 MeV/amu, 600 MeV) an approximate on-die LET of 8.4 MeV*cm2/mg, but the results narrative uses 9.74 twice ('For Ne and Ar ions (LET up to 9.74)', 'almost every shot with LET at or above 9.74 (Ar)') and 8.7 once ('Ar ions (LET=8.7)'). Three different numbers for the same ion. Table I's 8.4 is used where a table value is needed; the narrative values are quoted verbatim where they appear.",
+        "Figures 4 through 9 (static, dynamic-read, dynamic R/W and dynamic R/E/W cross sections per manufacturer, and the power histories) are embedded images. Only the axis labels of Fig. 4 survive in the text layer (cross section 1e-8 to 1e-20 cm2/bit against effective LET 0-70); NO data points could be read from any figure. The Table 2 Weibull parameters are therefore the only numeric cross-section information in the document.",
+        "Cross sections in Table 2 are PER BIT. SEFI cross sections, where discussed, are per device. Do not mix them.",
+        "SEFI statistics are explicitly poor throughout: 'the number of SEFI events is small in any case', 'relatively few SEFIs observed, which means the statistics are not very good for any of the modes'. The report cautions that if the DUT stops responding, events may be missed entirely, and that page/block errors at consecutive addresses were counted as one event while widely separated ones were counted as independent - an assumption, not a measurement.",
+        "No fluence is reported per exposure except for the Micron Ar sequence (1e3 to 1e4 ions/cm2) and the angular runs (2000-5000 particles/cm2), so no limiting cross sections could be derived for the no-event conditions.",
+        "TID values in this document are PRIOR results merely cited in the Recommendations section, in rad(SiO2), obtained at high dose rate, with no dose steps, bias, parameter or failure mode given. They are recorded with provenance 'quoted_heritage' and must not be treated as this document's measurements.",
+        "The report notes that for commercial devices a common lot date code is no guarantee of a common wafer diffusion lot or even fabrication facility.",
+        "Highest bit error rate of the three (2.3e-12 errors/bit-day, about three errors per year for a 4 Gbit device without error correction) and the lowest prior TID capability (above 30 krad(SiO2)). Still far better than advanced volatile commercial memories, which the report says rarely beat 1e-9 errors/bit-day.",
+        "The Weibull threshold of LET 1 MeV*cm2/mg is BELOW the lowest ion used (Ne at 2.7), so it is an extrapolation of the fit, not a measured threshold.",
+        "No numeric SEFI cross section is given for the Hynix part - only the qualitative ranking 'intermediate'."
+      ],
+      "notes": "Five samples; had not been tested previously, so was characterised completely in this campaign. Same six bias/operating conditions as the Micron part."
+    },
+    {
+      "part_number": "K9F4G08U0A",
+      "manufacturer": "Samsung",
+      "function": "4 Gbit SLC NAND Flash memory, single die",
+      "technology": "63 nm CMOS NAND Flash, single-level cell",
+      "lot_date_code": "0625",
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(SiO2)",
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "PRIOR total dose testing cited by this report, not performed here: the part survived above 100 krad(SiO2) at HIGH DOSE RATE - the best of the three manufacturers. No dose steps, bias conditions, failure mode or parameter are given.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "These parts had all been tested previously for total dose (TID) response, with the Samsung part\nsurviving above 100 krad (SiO2), Micron surviving above 75 krad (SiO2), and Hynix surviving above 30\nkrad (SiO2). These results were all obtained at high dose rate, and the parts would be expected to do\neven better at the dose rates encountered in space.",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 3.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 4.5e-11,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": 3.5,
+            "w": 30.0,
+            "s": 5.0
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature for SEU; power supply 3.3 V and 3.0 V (3.3-10%) for SEU; operating frequency 0-30 MHz (max device clock 40 MHz, used for dynamic testing); flux 5e3 to 1e5 particles/cm2/s; fluence 1e3 to 1e8 p/cm2 or until a destructive or functional event. 48-pin TSOP with the topside plastic dissolved to expose the die. STATIC bit-error Weibull fit for the Samsung 4 Gbit NAND, from Table 2: threshold LET 3.5, width 30, exponent 5, saturation 4.5e-11 cm2/bit. The corresponding CREME 96 geosynchronous solar-minimum error rate is 3.7e-13 errors/bit-day, computed WITHOUT error correction. Bit errors here are single bits flipped normally from zero to one; page and block errors are counted separately as SEFIs.",
+          "source_quotes": [
+            {
+              "quote": "    Table 2. Weibull parameters and calculated error rates for geosynchronous orbit at solar minimum\n                                                        Hynix     Micron Samsung\n                                                        4G        4G        4G\n                         Threshold (LET)                1         9         3.5\n                         Width (LET)                    29        49        30\n                         Exponent                       4         5         5\n                         Saturation (cm2/bit)           5e-11     5.5e-12 4.5e-11\n                         Geosynch. error rate (e/b-d) 2.3e-12 3.6e-17 3.7e-13",
+              "page": 7
+            },
+            {
+              "quote": "In Table 2, we show Weibull parameters for the static bit error cross-section along with the Cr\u00e8me\n96 calculated error rate for geosynchronous orbit at solar minimum. Although there is some difference\nin response between manufacturers, they all have excellent results compared to advanced volatile\ncommercial memories, which rarely achieve error rates better than 1e-9 errors/bit-day.",
+              "page": 7
+            },
+            {
+              "quote": "                                 Table I: Ions/Energies and LET for this test\n\n            TAMU        Energy/         Energy      Approx. LET on                   Effective\n                                                                           Angle\n             Ions        AMU            (MeV)      die (MeV\u2022cm2/mg)                    LET\n\n              Ne            15            300               2.7                 0        2.7\n\n              Ar            15            600               8.4                 0        8.4\n\n              Cu            15            945               21                  0        21\n\n              Kr            15           1260              30.1             0,45     30.1, 42.1\n\n              Xe            15           1965              54.8                 0       54.8",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 54.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "NO LATCHUP with any incident ion, up to the highest LET used, Xe at 54.8 MeV*cm2/mg (effective LET 42.1 was also reached with Kr at 45 deg). Latchup testing at 70 C and 3.6 V - the maximum rated temperature and voltage for these parts - with a strip heater under the package and conducting grease for thermal contact. High-voltage dynamic test modes were emphasised as most likely to latch, but all test modes were checked at least briefly. Supply current was monitored throughout; current increases were seen on nearly every shot but were bus contention that self-corrected, with no high-current condition ever requiring a power cycle. The Samsung part had been tested previously for other SEE, so this campaign was primarily its SEL characterisation.",
+          "source_quotes": [
+            {
+              "quote": "The Micron and Hynix parts were tested for SEL, Single Event Latchup, along with the Micron 4G,\nwhich had been tested previously for other SEE. Latchup testing was done at 70\u00b0 C, and 3.6 V, which\nare the maximum rated operating voltage and temperature for all of these parts. Heating was\naccomplished with a strip heater inserted under the chip package in the test socket. Thermal contact was\nachieved with conducting grease. No latchup was observed for any part with any incident ion. Power\nsupply current was monitored throughout the test, and some current increase was observed on nearly\nevery shot. Many of these events were bus contention, where the DUT corrected itself during the\nexposure, without operator intervention. There was no case of a high current condition, requiring a\npower cycle to restore normal operation, which would have been the signature of a true latchup.",
+              "page": 6
+            },
+            {
+              "quote": "                                 Table I: Ions/Energies and LET for this test\n\n            TAMU        Energy/         Energy      Approx. LET on                   Effective\n                                                                           Angle\n             Ions        AMU            (MeV)      die (MeV\u2022cm2/mg)                    LET\n\n              Ne            15            300               2.7                 0        2.7\n\n              Ar            15            600               8.4                 0        8.4\n\n              Cu            15            945               21                  0        21\n\n              Kr            15           1260              30.1             0,45     30.1, 42.1\n\n              Xe            15           1965              54.8                 0       54.8",
+              "page": 2
+            },
+            {
+              "quote": "None of the\nparts suffered from latchup, which is an important advantage.",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature for SEU; power supply 3.3 V and 3.0 V (3.3-10%) for SEU; operating frequency 0-30 MHz (max device clock 40 MHz, used for dynamic testing); flux 5e3 to 1e5 particles/cm2/s; fluence 1e3 to 1e8 p/cm2 or until a destructive or functional event. 48-pin TSOP with the topside plastic dissolved to expose the die. ANGULAR EXPERIMENT, STATIC mode, Kr ions at 45 deg incidence (effective LET 42.1 MeV*cm2/mg), two axes only ('north' and 'east'; the planned south and west runs were dropped for lack of beam time). The 45 deg EAST-axis static cross section was virtually IDENTICAL to normal incidence; the 45 deg NORTH-axis cross section was about a FACTOR OF THREE LOWER. One exposure per condition, total fluence 2000-5000 incident particles/cm2 each. No numeric cross sections are given, only these ratios.",
+          "source_quotes": [
+            {
+              "quote": "In the static mode, the measured cross-section for 45 degree exposures along the east axis are virtually identical with cross sections for",
+              "page": 6
+            },
+            {
+              "quote": "normal incidence. For 45 degree incidence along the north axis, the measured cross-section is about a\nfactor of three lower. There was only one exposure at each test condition, with total fluence in the range\nof 2000-5000 incident particles/cm2 on each exposure.",
+              "page": 7
+            },
+            {
+              "quote": "In this set of experiments, we have included an initial attempt to look at angular effects, which\n         may include multiple bits grazed by the same ion, and other effects due to charge sharing by\n         multiple nodes in the control logic. This test was done with (only) the Samsung 4G, Kr ions,\n         at 45 degrees.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 42.1,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature for SEU; power supply 3.3 V and 3.0 V (3.3-10%) for SEU; operating frequency 0-30 MHz (max device clock 40 MHz, used for dynamic testing); flux 5e3 to 1e5 particles/cm2/s; fluence 1e3 to 1e8 p/cm2 or until a destructive or functional event. 48-pin TSOP with the topside plastic dissolved to expose the die. ANGULAR EXPERIMENT: five exposures at 45 deg incidence (Kr, effective LET 42.1 MeV*cm2/mg), including dynamic test modes, with NO SEFIs observed on any of them. Statistical confidence is explicitly limited. The report concludes there is no indication of an increased SEFI rate at high angles. Separately, the Samsung SEFI rate is at least two orders of magnitude below the Micron part's.",
+          "source_quotes": [
+            {
+              "quote": "There were a total of five exposures at 45\ndegrees, including dynamic test modes, with no SEFIs observed on any of them. Statistical confidence\nis limited, but there may be an angular effect on the static bit error rate. There is no indication of an\nincreased SEFI rate at high angles.",
+              "page": 7
+            },
+            {
+              "quote": "But the SEFI rate for the\nSamsung part is much lower, at least two orders of magnitude.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "LET CONTRADICTION for the Ar ion. Table I gives Ar (15 MeV/amu, 600 MeV) an approximate on-die LET of 8.4 MeV*cm2/mg, but the results narrative uses 9.74 twice ('For Ne and Ar ions (LET up to 9.74)', 'almost every shot with LET at or above 9.74 (Ar)') and 8.7 once ('Ar ions (LET=8.7)'). Three different numbers for the same ion. Table I's 8.4 is used where a table value is needed; the narrative values are quoted verbatim where they appear.",
+        "Figures 4 through 9 (static, dynamic-read, dynamic R/W and dynamic R/E/W cross sections per manufacturer, and the power histories) are embedded images. Only the axis labels of Fig. 4 survive in the text layer (cross section 1e-8 to 1e-20 cm2/bit against effective LET 0-70); NO data points could be read from any figure. The Table 2 Weibull parameters are therefore the only numeric cross-section information in the document.",
+        "Cross sections in Table 2 are PER BIT. SEFI cross sections, where discussed, are per device. Do not mix them.",
+        "SEFI statistics are explicitly poor throughout: 'the number of SEFI events is small in any case', 'relatively few SEFIs observed, which means the statistics are not very good for any of the modes'. The report cautions that if the DUT stops responding, events may be missed entirely, and that page/block errors at consecutive addresses were counted as one event while widely separated ones were counted as independent - an assumption, not a measurement.",
+        "No fluence is reported per exposure except for the Micron Ar sequence (1e3 to 1e4 ions/cm2) and the angular runs (2000-5000 particles/cm2), so no limiting cross sections could be derived for the no-event conditions.",
+        "TID values in this document are PRIOR results merely cited in the Recommendations section, in rad(SiO2), obtained at high dose rate, with no dose steps, bias, parameter or failure mode given. They are recorded with provenance 'quoted_heritage' and must not be treated as this document's measurements.",
+        "The report notes that for commercial devices a common lot date code is no guarantee of a common wafer diffusion lot or even fabrication facility.",
+        "NOT LISTED IN THE INDEX. The index claims 2 parts (Micron MT29F4G08AAAWP and Hynix HY27UF084G2M) and omits the Samsung K9F4G08U0A, which this document names in its title, tests with two samples, includes in Table 2 and in the SEL and angular experiments. Emitted anyway.",
+        "Only TWO samples, and the report states most Samsung SEE characterisation was done in a PREVIOUS campaign that is not described here. The Table 2 Weibull parameters for Samsung may therefore rest partly on data not presented in this document.",
+        "The angular experiment is explicitly preliminary: 'only a few shots were taken, because we were running out of beam time', 'it is not possible to draw any conclusion with a high level of statistical confidence'. Only two of the four planned axes were run and each condition got a single exposure. The factor-of-three north/east asymmetry is suggestive only.",
+        "No numeric cross sections are given for the angular runs - only ratios against normal incidence.",
+        "Best SEFI rate of the three parts by a wide margin, which the report treats as the decisive figure of merit for space use."
+      ],
+      "notes": "Two samples, LDC 0625. Used for the SEL characterisation and for the preliminary angular-effects experiment with Kr at 45 deg along 'north' and 'east' axes. The report cites Cellere et al., IEEE TNS vol. 54 no. 6 pp. 2371-2378, 2007 as showing angular effects in a flash memory array."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "PART COUNT DISAGREES WITH THE INDEX: 3 parts[] entries emitted against 2 claimed. The index omits the Samsung K9F4G08U0A (LDC 0625, two samples), which is named in the document's title, in section II, in Table 2 and in the SEL and angular experiments.",
+      "Test dates were 22 May and 12 August 2007 (two campaigns); the report is dated 29 October 2007. The document number encodes only the May date.",
+      "All TID numbers in this document are prior-campaign values cited in the Recommendations, in rad(SiO2) at high dose rate, recorded with provenance 'quoted_heritage'. This document performed no TID testing.",
+      "Every cross-section figure (Figs. 4-9) is an embedded image; the only extractable numeric SEE data is Table 2 (Weibull fits per bit) plus the Micron Ar SEFI statistics. One SEFI cross section (3e-4 cm2/device for Micron at Ar) is DERIVED from the report's stated 'a SEFI every few thousand incident particles' and is flagged as such.",
+      "The Ar ion LET is quoted three different ways in the document (8.4 in Table I, 8.7 and 9.74 in the narrative); flagged on every part.",
+      "Page numbers are 1-based PDF page indices and match the printed footer numbers 1-12."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

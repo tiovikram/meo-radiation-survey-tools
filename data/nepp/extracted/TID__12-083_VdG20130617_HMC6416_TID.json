@@ -1,0 +1,91 @@
+{
+  "document": {
+    "reference": "TID/12-083_VdG20130617_HMC6416_TID.pdf",
+    "title": "Total Ionizing Dose Test Report: Hittite Microwave HMC6416USLC3 10 GHz Comparator",
+    "date": "2013-07-11",
+    "document_number": "12-083",
+    "authors": ["T. Wilcox", "M. Campola"],
+    "test_facility": "NASA Goddard Space Flight Center Radiation Effects Facility (REF) 60Co chamber",
+    "modality": "text",
+    "pages": 12
+  },
+  "parts": [
+    {
+      "part_number": "HMC6416USLC3",
+      "manufacturer": "Hittite Microwave",
+      "function": "Latched comparator, ultrafast, 10 Gbps operation, reduced-swing CML outputs with latch inputs and programmable hysteresis",
+      "technology": "SiGe",
+      "lot_date_code": "271",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "FUNCTIONALITY. All four irradiated devices passed functionality testing at the total dose of 20 krad(Si). Irradiated with ALL PINS GROUNDED (unbiased) at a low dose rate of 10 mrad(Si)/s. Two additional devices held as unirradiated controls. This test served as the radiation lot acceptance test (RLAT) for LDC 271.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All four parts passed functionality testing at the total dose of 20 krad(Si).", "page": 8},
+            {"quote": "Four devices, mounted on individual, custom PCBs, and with all pins grounded, were irradiated at a rate of 10 mrad(Si)/s in the GSFC Radiation Effects Facility. Two devices were retained as control and were not irradiated.", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "PARAMETRIC tests with manufacturer-defined limits: Output HIGH Voltage (spec -10 to 0 mV, measured -5 to -8 mV), Output LOW Voltage (spec -420 to -380 mV, measured -380 to -420 mV) and Differential Swing (spec 380-410 mV, measured ~400 mV) - all PASS at 20 krad(Si). Measured at TA = 25 C with a differential square wave input switching 0 V to -500 mV at 800 MHz, Vee = -3 V, Vcc = 3.3 V.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Table 3. Summary of radiation test results to 20 krad(Si).\nOutput HIGH Voltage               PASS                               Around -5 to -8 mV\nOutput LOW Voltage                PASS                               Ranges from -380 to -420 mV\nDifferential Swing                PASS                               Around 400 mV", "page": 8},
+            {"quote": "All parameters showed no signs of change after 20 krad(Si) irradiation. Those parameters measurable within manufactor-defined ranges pre-radiation remained so.", "page": 8}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "PARAMETERS WITH NO MANUFACTURER MIN/MAX LIMIT, characterised only for drift to 20 krad(Si) with no pass/fail applied: Negative Power Supply Current (consistently around -23 mA against a typical of 24 mA), Positive Power Supply Current (stable at 7 mA against a typical of 9 mA), Propagation Delay (no change in overall delay; absolute magnitude meaningless because signal and marker path lengths were not balanced), Output Rise Time (stable at 36-38 ps against a typical of 27 ps), Output Fall Time (stable at 34-35 ps against a typical of 18 ps), Input Bias Current (stable around 17 uA against a typical of 15 uA), Input Offset Voltage (always within +/- 5 mV) and Input Offset Current (consistently < 1 uA at 50% output). Every one showed NO CHANGE with radiation.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Those parameters without manufacturer-defined maximum or minimum values showed no change from their pre-radiation values.", "page": 8},
+            {"quote": "Negative Power Supply Current     No change with radiation           Consistently around -23mA\nPositive Power Supply Current     No change with radiation           Measurement resolution limited to 1 significant digit, stable at 7mA.\nPropagation Delay                 No change with radiation           No changes noted in overall delay\nOutput Rise Time                  No change with radiation           Stable at 36-38 ps (limited by measurement system)\nOutput Fall Time                  No change with radiation           Stable at 34-35 ps (limited by measurement system)\nInput Bias Current                No change with radiation           Average bias current during voltage sweep from +30mV to -30mV. Stable around 17uA.", "page": 8}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "TESTED UNBIASED. All pins were grounded during irradiation. For most technologies grounded-pin irradiation is not the worst case, so 20 krad(Si) here is not a worst-case-bias tolerance.",
+        "The test stopped at 20 krad(Si) with no failures, so this is a lower bound only. No upper limit on the device's tolerance is established anywhere in the document.",
+        "Rise and fall time measurements are instrument-limited, not device-limited: measured 36-38 ps and 34-35 ps against data-sheet typicals of 27 ps and 18 ps. The report says outright 'Equipment did not allow measurement down to the typical value'. A radiation-induced degradation smaller than the measurement floor would have been invisible.",
+        "Positive supply current resolution was 'limited to 1 significant digit', so small radiation-induced current changes could not have been detected.",
+        "Propagation delay was measured only relative to an unmatched marker pulse: 'The actual magnitude of this delay measurement is therefore meaningless.' Only the relative change is meaningful, and there was none.",
+        "ALL DATASHEET SPECIFICATIONS ARE FOR A DIFFERENT PART. The report states: 'Note that all datasheet information was obtained from the commercially-available Hittite HMC675LC3C datasheet' because no HMC6416USLC3 datasheet was available. Table 2's limits, Figure 1's pinout and the device description all describe the HMC675LC3C. Pass/fail judgements are therefore made against a surrogate part's specification.",
+        "The report explicitly limits its own scope: 'This recommendation does not extend beyond these total ionizing dose results.' No SEE data of any kind.",
+        "Wafer lot field in Table 1 is blank."
+      ],
+      "notes": "Six devices total, four irradiated and two controls, each mounted on an individual custom high-speed PCB with 50-ohm controlled-impedance transmission lines (Rogers-4350 top dielectric over FR-4). Additional case markings QV76, ceramic QFN-16 package. Instrumentation: Tektronix DSA72004 20 GHz / 50 GS/s oscilloscope, Tektronix AWG7082C 8 GS/s arbitrary waveform generator, Keithley 2400 sourcemeter for Vee, Agilent three-channel supply for Vcc, Keithley 4200 SCS for DC parameters. Conclusion recommends the part for NASA/GSFC spaceflight use subject to derating. A clean null result: no measurable TID response at all to 20 krad(Si) at 10 mrad(Si)/s."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

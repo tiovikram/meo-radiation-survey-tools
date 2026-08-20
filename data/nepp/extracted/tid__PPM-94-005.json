@@ -1,0 +1,105 @@
+{
+  "document": {
+    "reference": "tid/PPM-94-005.pdf",
+    "title": "Radiation Report on GPEP/PPL Part No. A1020B, Control No. 8989",
+    "date": "1994-03-16",
+    "document_number": "PPM-94-005",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray source",
+    "modality": "scanned",
+    "pages": 12
+  },
+  "parts": [
+    {
+      "part_number": "A1020B",
+      "manufacturer": "Actel",
+      "function": "Gate Array (FPGA)",
+      "technology": "CMOS",
+      "lot_date_code": "9315",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated and annealed under bias. ICCH and ICCL vs the 25 mA maximum specification limit. All four irradiated parts passed all parametric (DC and AC) tests up to and including 30 krad; at 50 krad all four exceeded the 25 mA limit for both ICCH and ICCL",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.036, 0.139],
+          "annealing": "25 C under bias: 24, 192 and 264 h after 50 krad; 168 h after 75 krad; 168 h after 100 krad; 168 h at 25 C and 168 h at 100 C after 200 krad. In most cases parts showed significant decrease in ICCH and ICCL on annealing at 25 C",
+          "source_quotes": [
+            {"quote": "All irradiated parts passed all parametric (DC and AC) tests up to and including the 30 krad level. At the 50 krad level, all four irradiated parts exceeded the maximum specification limit of 25 mA for ICCH and ICCL. ICCH and ICCL failures continued to be observed throughout almost all of the subsequent irradiation and annealing steps.", "page": 1},
+            {"quote": "The dose rate was between 0.13 and 0.50 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 75.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 100.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional tests at Vcc = 4.5 V (three tests at 1 MHz and three at 5 MHz). All parts passed through 75 krad; at 100 krad S/N 3, 4 and 6 failed functional tests #1 and #4 at Vcc = 4.5 V",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.036, 0.139],
+          "annealing": "168 h at 25 C under bias after the 100 krad step: all four irradiated parts passed all functional tests again and continued to pass through 200 krad",
+          "source_quotes": [
+            {"quote": "All irradiated parts passed all functional tests throughout all irradiation steps up to and including the 75 krad level. At the 100 krad level, S/N's 3, 4 and 6 failed functional tests #'s 1 and 4, both of which are at Vcc = 4.5 V, and S/N 5 failed functional tests #'s 1, 4 and 5, which is at Vcc = 5.0 V.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 75.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 100.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional test #5 at Vcc = 5.0 V. S/N 5 failed functional test #5 at 100 krad (in addition to tests #1 and #4)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.036, 0.139],
+          "annealing": "168 h at 25 C under bias: all four irradiated parts recovered and passed all functional tests through 200 krad",
+          "source_quotes": [
+            {"quote": "At the 100 krad level, S/N's 3, 4 and 6 failed functional tests #'s 1 and 4, both of which are at Vcc = 4.5 V, and S/N 5 failed functional tests #'s 1, 4 and 5, which is at Vcc = 5.0 V.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 200.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional tests after the 168 h / 25 C anneal that followed the 100 krad step: all four irradiated parts passed all functional tests through the remaining irradiation steps to 200 krad (107, 125, 150, 200 krad)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.036, 0.139],
+          "annealing": "168 h at 25 C then 168 h at 100 C after 200 krad; no rebound effects observed",
+          "source_quotes": [
+            {"quote": "After annealing for 168 hours at 25°C, all four irradiated parts passed all functional tests and continued to pass all functional tests throughout all remaining irradiation steps up to 200 krads.", "page": 1},
+            {"quote": "After annealing for 168 hours at 100°C after the 200 krad irradiation, no rebound effects were observed.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Part number differs from index: doc=A1020B index=1020B (leading 'A' dropped in the index).",
+        "The functional recovery at 100 krad after a 168 h room-temperature anneal, followed by continued passing to 200 krad, means the 100 krad functional failure is not a permanent tolerance limit. Both the failure and the post-anneal at_least 200 krad result are recorded as separate tid[] entries covering the same part.",
+        "Dose rate range converted from the stated 0.13-0.50 krads/hour to 0.036-0.139 rad(Si)/s. Table II per-step rates span 0.13 to 0.50 krads/hour, consistent with the narrative.",
+        "Several Table II dates are internally inconsistent (e.g. '24-HOUR ANNEALING @25C  11/22/93' followed by 'POST-24 HOUR ANNEAL ELECTRICAL MEASUREMENT  11/23/94' - a year typo repeated for several steps).",
+        "No radiation tolerance/hardness was guaranteed by the manufacturer for this part.",
+        "Cumulative dose levels: 2.5, 5, 7.5, 10, 15, 20, 30, 50 krad, then 75, 100, 107, 125, 150, 200 krad with interposed anneals."
+      ],
+      "notes": "Six parts tested: S/N 1 and 2 controls, S/N 3, 4, 5 and 6 irradiated. Electrical tests were six functional tests - three at 1 MHz and three at 5 MHz, each at Vcc = 4.5, 5.0 and 5.5 V. 84-pin CPGA package."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Scanned document read visually; pages 1-6 of 12 were read (summary, Table I part information, Table II radiation schedule). Tables III (spec limits) and IV (per-parameter means) and Figures 1-3 (bias circuit, ICCH/ICCL vs dose) were not read - they contain per-parameter statistics that would add no new tolerance levels."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

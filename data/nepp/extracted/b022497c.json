@@ -1,0 +1,204 @@
+{
+  "document": {
+    "reference": "b022497c.pdf",
+    "title": "Preliminary Evaluation of the Chip Express QYH580",
+    "date": "1997-02",
+    "document_number": null,
+    "authors": ["R. Katz"],
+    "test_facility": "Brookhaven National Laboratory (heavy ion); NASA/GSFC Co-60 (total dose); NASA/GSFC (DPA)",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "QYH580",
+      "manufacturer": "Chip Express (fabricated by Yamaha)",
+      "function": "Laser Programmable Gate Array (LPGA), QYH500 family, up to 60,000 usable gate-array gates; configured pin-compatible with an Actel A1280A",
+      "technology": "0.8 um bulk CMOS, channeled gate array",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "One device, statically biased VCC = 5.0 VDC with all inputs terminated to ground; functional tests plus three ICC measurements (standby, clock on, dynamic with all elements toggling at ~500 kHz) at each 5 krad step",
+          "dose_rate_rad_s": 0.058,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Biased at VCC = 5.0 VDC, room temperature",
+          "source_quotes": [
+            {"quote": "No functional failures were detected and a plot of ICC vs. radiation and annealing is given below. Testing proceeded to 20 krads (Si). All annealing was biased at VCC = 5.0VDC and was at room temperature.", "page": 3},
+            {"quote": "The dose rate was 5 krads (Si) / day or 0.058 rads (Si) per second. Functional tests were run at each radiation step of 5 krads (Si) as were three device current parameters: standby (the entire chip static), clock on (measuring the clock distribution network), and dynamic, with all elements toggling at approximately 500 kHz.", "page": 2}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 40.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "One device; VCC in the standard 5.0 VDC +/- 10% range (4.5, 5.0, 5.5 V points shown in Figure 2); nominal fluence 1e7 ions/cm2 per run; Ni, Br and Cl ions at angle",
+          "source_quotes": [
+            {"quote": "SEU performance was very good with upsets first detected near LET = 40 MeV/mg/cm2with a very small cross-section; the SEU performance is also summarized in a chart below.", "page": 3},
+            {"quote": "Nominal fluence for each run was 1x107 ions/cm2. All runs were performed with VCC in the standard 5.0 VDC ± 10% range; future testing will evaluate the device at 3.3 VDC ±10%.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-9,
+          "xs_at_let_mev_cm2_mg": 60.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Highest SEU cross section on Figure 2, at the highest effective LET plotted (~60), VCC = 5.0 V, Bromine at angle. Read from the figure.",
+          "source_quotes": [
+            {"quote": "Figure 2: QYH500 SEU cross section vs LET.", "page": 4},
+            {"quote": "Points at the graphs on the 1x10-10 line indicate that no SEE was detected for that run.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.0e-7,
+          "xs_at_let_mev_cm2_mg": 67.1,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "VCC = 5.0 V, effective LET 67.1 (Figure 3 legend entry '5.0 V/67.1'); nominal fluence 1e7 ions/cm2 per run. Cross section read from the figure.",
+          "source_quotes": [
+            {"quote": "Figure 3: QYH500 SEL cross section vs LET.", "page": 4},
+            {"quote": "No functional failures were observed during testing. Latchup was detected at relatively high LETs and is summarized in the chart below.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.0e-5,
+          "xs_at_let_mev_cm2_mg": 77.3,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "VCC = 5.0 V, effective LET 77.3 (Figure 3 legend entry '5.0V/77.3'); nominal fluence 1e7 ions/cm2 per run. Highest SEL cross section observed. Read from the figure.",
+          "source_quotes": [
+            {"quote": "Figure 3: QYH500 SEL cross section vs LET.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.3e-5,
+          "xs_at_let_mev_cm2_mg": 59.7,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "VCC = 5.5 V (upper end of the 5.0 V +/- 10% range), effective LET 59.7 (Figure 3 legend entry '5.5V/59.7'); nominal fluence 1e7 ions/cm2 per run. Read from the figure.",
+          "source_quotes": [
+            {"quote": "Figure 3: QYH500 SEL cross section vs LET.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 59.7,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 59.7,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No-latch runs at effective LET 37.9, 54.1 and 59.7 (Figure 3 legend entries 'No Latch/37.9', 'No Latch/54.1', 'No Latch/59.7'), plotted on the 1e-10 no-event line; nominal fluence 1e7 ions/cm2 per run. VCC not stated for these runs.",
+          "source_quotes": [
+            {"quote": "Figure 3: QYH500 SEL cross section vs LET.", "page": 4},
+            {"quote": "Points at the graphs on the 1x10-10 line indicate that no SEE was detected for that run.", "page": 3},
+            {"quote": "Nominal fluence for each run was 1x107 ions/cm2.", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "All cross sections are READ FROM FIGURES 2 and 3 (log y-axes, plots only), 2 significant figures. Confidence low throughout.",
+        "SEL is BIAS DEPENDENT and the figure contains a direct contradiction at one LET: legend entry '5.5V/59.7' shows latchup at effective LET 59.7 while 'No Latch/59.7' shows a clean run at the same LET. VCC is not stated for the no-latch runs. Both are recorded; the no-latch record is a limiting bound, the 5.5 V record is a measurement.",
+        "The limiting cross section 1.0e-7 cm2 for the no-latch runs is DERIVED as 1/fluence from the stated nominal 1e7 ions/cm2 per run; the 1e-10 plotted position is a plotting convention for zero events, not a measured value, and must not be used as a cross section.",
+        "The SEU cross section 2.0e-9 cm2 at LET ~60 is the topmost point on Figure 2; the LET is read from the x-axis (Figure 2 legend gives angle codes, not effective LETs, for the Bromine points) and is the least reliable number in this record.",
+        "Figure 1 is captioned 'QYH500 TID testing' but the plot rendered is a cross-section-vs-LET latchup chart, not the ICC-versus-dose plot the text describes ('a plot of ICC vs. radiation and annealing is given below'). The TID figure appears to be misplaced or duplicated from Figure 3.",
+        "Only ONE device was used for heavy-ion testing and ONE for TID; the report itself calls the evaluation preliminary.",
+        "SEU threshold 'near LET = 40' is stated in prose; Figure 2 shows zero-error runs at lower LETs but their exact values are not resolvable, so no lower bracket edge is recorded."
+      ],
+      "notes": "The QYH500 is a channeled gate array 'programmed' by laser-opening pre-placed metal routing segments (opposite of antifuse FPGA programming); unused segments are left floating. Test devices were unpassivated LPGA prototypes; 883-qualified parts use a one-mask process and are passivated. The good SEU performance is attributed to the high capacitance of the pre-laid metal routing segments, similar to Actel C-Module flip-flops. TID and SEE were each done on a single device; the sample_size field reflects the heavy-ion sample. Destructive physical analysis on unprogrammed QYH500 and CX2000 devices found no obvious defects."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "The document also discusses the Chip Express CX2000 series (0.6 um epi, Tower Semiconductor) but reports NO radiation data for it - only a DPA photograph and a statement that it will be evaluated in future tests. No parts[] entry was created for it."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

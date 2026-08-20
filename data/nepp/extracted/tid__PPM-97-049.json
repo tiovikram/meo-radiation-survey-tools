@@ -1,0 +1,101 @@
+{
+  "document": {
+    "reference": "tid/PPM-97-049.pdf",
+    "title": "Radiation Report on: 2N2880 (GOES I-M, Job # M78294)",
+    "date": "1997-10-16",
+    "document_number": "PPM-97-049",
+    "authors": [
+      "K. Sahu"
+    ],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 14
+  },
+  "parts": [
+    {
+      "part_number": "2N2880",
+      "manufacturer": "Solitron",
+      "function": "Transistor",
+      "technology": "Hybrid Transistor",
+      "lot_date_code": "9644",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "all parametric tests of Table III for 7 of 8 irradiated parts; irradiated under bias through a 22 kohm resistor",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.295,
+          "dose_rate_range_rad_s": null,
+          "annealing": "72 h and 240 h at 25C under bias; some recovery in HFE and storage time at 72 h, no significant additional recovery at 240 h",
+          "source_quotes": [
+            {
+              "quote": "All parts passed all tests except SN 4 for HFE6. It fell marginally below the specification limit of 40 with a reading of 39 at 50 kRads and remained at 39 through annealing.",
+              "page": 1
+            },
+            {
+              "quote": "The total dose radiation levels were 25.0, 50.0, 75.0, and 100.0 kRads.* The dose rate was 1.062 kRads/hour (0.17 Rads/s). See Table II for the radiation schedule and effective dose rate calculation.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 25.0,
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "HFE6 (VCE = 2 V, IC = 1 A, pulse width 300 us; spec min 40); S/N 4 only, reading 39",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.295,
+          "dose_rate_range_rad_s": null,
+          "annealing": "72 h and 240 h at 25C: SN 4 remained at 39, i.e. no recovery of HFE6",
+          "source_quotes": [
+            {
+              "quote": "All parts passed all tests except SN 4 for HFE6. It fell marginally below the specification limit of 40 with a reading of 39 at 50 kRads and remained at 39 through annealing.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "HFE2 (VCC=5V, IC=100mA), HFE3 (VCC=2V, IC=100mA), HFE6 (VCC=2V, IC=1A) and storage time; significant gain degradation and storage-time increase from 25 krad onward, but within specification limits for 7 of 8 parts",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.295,
+          "dose_rate_range_rad_s": null,
+          "annealing": "72 h and 240 h at 25C under bias; some recovery in HFE and storage time at 72 h, no significant additional recovery at 240 h",
+          "source_quotes": [
+            {
+              "quote": "After the 25.0, 50.0, 75.0, and 100 kRad irradiations, all parts showed a significant decrease in HFE2 (VCC=5V, IC=100mA), HFE3 (VCC=2V, IC=100mA) and HFE6 (VCC=2V, IC=1A). All parts also showed a significant increase in storage time. No significant change was noted in any of the parametric tests.",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Arithmetic inconsistent: the document writes '1.062 kRads/hour (0.17 Rads/s)'. 1.062 krad/hour is 0.295 rad/s, not 0.17 rad/s. dose_rate_rad_s recorded as 0.295 (converted from the primary printed 1.062 krad/hour).",
+        "A separate effective dose rate is also stated: 'Effective Dose Rate = 100,000 RADS/5 DAYS=833.3 RADS/HOUR=0.231 RADS/SEC' (page 5), which accounts for the interim-annealing step.",
+        "The narrative says 'No significant change was noted in any of the parametric tests' in the same paragraph that reports significant HFE and storage-time degradation - internally contradictory wording.",
+        "S/N 9 and 10 had significantly higher HFE2/HFE3 pre-rad and showed significant storage-time degradation after each step, suggesting a different doping profile.",
+        "Table I lists 'Serial Numbers of Radiation Samples: 363, 364, 365, 366, 367, 368, 369, and 370' while the narrative names SN's 3-10; the failing part is called SN 4.",
+        "Manufacturer guaranteed no radiation tolerance/hardness for this part."
+      ],
+      "notes": "Single marginal parametric failure (HFE6 = 39 vs spec min 40) on one part at 50 krad; all other parts pass to 100 krad. Gain and storage-time drift are large but in-spec."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

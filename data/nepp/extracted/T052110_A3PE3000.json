@@ -1,0 +1,2194 @@
+{
+ "document": {
+  "reference": "T052110_A3PE3000.pdf",
+  "title": "Actel ProASIC Field Programmable Gate Array Single Event Effects (SEE) High-Speed Test - Phase I",
+  "date": "2010-12-01",
+  "document_number": "T052110_A3PE3000",
+  "authors": [
+   "Melanie Berg",
+   "Hak Kim",
+   "Mark Friendlich",
+   "Chris Perez",
+   "Christina Seidlick",
+   "Ken LaBel"
+  ],
+  "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune",
+  "modality": "text",
+  "pages": 77
+ },
+ "parts": [
+  {
+   "part_number": "A3PE3000",
+   "manufacturer": "Actel (Microsemi)",
+   "function": "ProASIC3E flash-based FPGA; test designs were windowed shift registers (6 chains with 0 to 20 combinatorial logic levels between DFFs), a 100-counter 24-bit counter array, and a 242-element Hamming Code 3 finite state machine array, each built unmitigated, with LTMR and with DTMR",
+   "technology": "0.13 um, 7-level metal CMOS with flash configuration",
+   "lot_date_code": "PQG208 0832 (device marking ProASIC3E / APE3000 / QHJ3T)",
+   "sample_size": 11,
+   "tid": [
+    {
+     "value_krad": 5000.0,
+     "bound": "failed_at",
+     "dose_unit": "rad(Si)",
+     "failed_at_krad": null,
+     "failure_mode": "functional",
+     "provenance": "incidental",
+     "condition": "Dose accumulated over 3 to 7 heavy-ion runs at Xe LET 53 during the May 2010 trip; the device stayed fully operational but its flash reprogramming circuitry failed, and the aborted erase cycle then left the device non-functional. Not a TID characterisation - no dose-rate or parametric monitoring was done",
+     "dose_rate_rad_s": null,
+     "dose_rate_range_rad_s": null,
+     "annealing": "REAG was investigating whether the effect anneals; devices that would not accept one design sometimes accepted another",
+     "source_quotes": [
+      {
+       "quote": "Some devices have not been able to be reprogrammed after being exposed to heavy ions with LET >53MeV*cm2/mg. If the device is expected to be re-programmed within a mission, then this can be considered as a destructive event. The LETth of this event has not been determined at this time. More testing is required to find LETth. It is important to note that if the device does not require reprogramming, no destructive behavior was observed at high LET values prior to expected dose limitations (10Mrad). No reprogramming issues were observed for LET values <28MeV*cm2/mg.",
+       "page": 76
+      },
+      {
+       "quote": "Tests started at high LET values (Xe = 53 MeV*cm2/mg). At these LET values, we found that we would not be able to reprogram the devices after approximately 3 to 7 test runs (about 5Mrads).",
+       "page": 40
+      }
+     ]
+    },
+    {
+     "value_krad": 10000.0,
+     "bound": "characterised_to",
+     "dose_unit": "rad(Si)",
+     "failed_at_krad": null,
+     "failure_mode": null,
+     "provenance": "quoted_heritage",
+     "condition": "Self-imposed per-device dose ceiling used to plan the campaign, attributed to the ProASIC device's known total dose behaviour; not measured in this work",
+     "dose_rate_rad_s": null,
+     "dose_rate_range_rad_s": null,
+     "annealing": null,
+     "source_quotes": [
+      {
+       "quote": "It is important to note that it has been shown that the ProASIC device has a low tolerance to Total Dose. Hence it was necessary to not exceed 10Mrad per device during testing.",
+       "page": 40
+      }
+     ]
+    }
+   ],
+   "see": [
+    {
+     "effect": "SEL",
+     "bound": "lower_bound",
+     "let_threshold_mev_cm2_mg": 106.0,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 1e-06,
+     "xs_at_let_mev_cm2_mg": 106.0,
+     "xs_basis": "device",
+     "xs_bound": "limiting",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "Ar, Kr and Xe at 0, 45 and 60 degrees (highest effective LET 106, Xe at 60 degrees), room temperature, 3.3 V I/O and 1.5 V core, 15-160 MHz operation; each part run to 1E6 ions/cm2 or until latchup",
+     "source_quotes": [
+      {
+       "quote": "The PROASIC devices were monitored for Single Event latchup under the above conditions. Each part was placed in the beam until a Single Event latch (SEL) event occurred or 106 ions/cm2 – the beam fluence was then recorded. During our experiment, no Single Event latchup events occurred, yielding a threshold SEL LET for latchup of > 106 MeV•cm2/mg.",
+       "page": 40
+      },
+      {
+       "quote": "Ion Energy (MEV/Nucleon) | LET 0° | LET 45° | LET 60°   Ne 15: 2,8 / 5.6   Ar 15: 8.5 / 12.6   Cu 15: 20.3   Kr 15: 28.7 / 40.73 / 57.6   Xe 15: 52.7 / 75.09 / 106",
+       "page": 39
+      }
+     ]
+    },
+    {
+     "effect": "SEE",
+     "bound": "between",
+     "let_threshold_mev_cm2_mg": 28.0,
+     "let_threshold_upper_mev_cm2_mg": 53.0,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": null,
+     "xs_bound": null,
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "Destructive-equivalent failure of the flash reprogramming circuitry: after roughly 3 to 7 runs at Xe LET 53 (about 5 Mrad accumulated) devices could no longer be reprogrammed, and because of the configuration flash erase cycle they were then non-functional. No reprogramming issues below LET 28. Devices were fully operational before the reprogramming attempt and reprogramming was only attempted with the beam off",
+     "source_quotes": [
+      {
+       "quote": "Some devices have not been able to be reprogrammed after being exposed to heavy ions with LET >53MeV*cm2/mg. If the device is expected to be re-programmed within a mission, then this can be considered as a destructive event. The LETth of this event has not been determined at this time. More testing is required to find LETth. It is important to note that if the device does not require reprogramming, no destructive behavior was observed at high LET values prior to expected dose limitations (10Mrad). No reprogramming issues were observed for LET values <28MeV*cm2/mg.",
+       "page": 76
+      },
+      {
+       "quote": "Tests started at high LET values (Xe = 53 MeV*cm2/mg). At these LET values, we found that we would not be able to reprogram the devices after approximately 3 to 7 test runs (about 5Mrads).",
+       "page": 40
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": "upper_bound",
+     "let_threshold_mev_cm2_mg": 2.8,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 1e-09,
+     "xs_at_let_mev_cm2_mg": 2.8,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 2.4e-09,
+     "xs_at_let_mev_cm2_mg": 2.8,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (1) (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 1.3e-09,
+     "xs_at_let_mev_cm2_mg": 2.8,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 BUFF (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 1.3e-09,
+     "xs_at_let_mev_cm2_mg": 2.8,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 INV (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 5e-09,
+     "xs_at_let_mev_cm2_mg": 4.0,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 9e-09,
+     "xs_at_let_mev_cm2_mg": 4.0,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (1) (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 3.5e-09,
+     "xs_at_let_mev_cm2_mg": 4.0,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 BUFF (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 3.5e-09,
+     "xs_at_let_mev_cm2_mg": 4.0,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 INV (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 3e-08,
+     "xs_at_let_mev_cm2_mg": 8.6,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 3e-08,
+     "xs_at_let_mev_cm2_mg": 8.6,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (1) (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 2.9e-08,
+     "xs_at_let_mev_cm2_mg": 8.6,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 BUFF (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 2.7e-08,
+     "xs_at_let_mev_cm2_mg": 8.6,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 INV (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 4.5e-08,
+     "xs_at_let_mev_cm2_mg": 12.2,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 3.4e-08,
+     "xs_at_let_mev_cm2_mg": 12.2,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (1) (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 3.2e-08,
+     "xs_at_let_mev_cm2_mg": 12.2,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 BUFF (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 2.2e-08,
+     "xs_at_let_mev_cm2_mg": 12.2,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 INV (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 1.4e-07,
+     "xs_at_let_mev_cm2_mg": 20.3,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 1.2e-07,
+     "xs_at_let_mev_cm2_mg": 20.3,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (1) (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 9e-08,
+     "xs_at_let_mev_cm2_mg": 20.3,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 BUFF (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 7e-08,
+     "xs_at_let_mev_cm2_mg": 20.3,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 INV (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 1.9e-07,
+     "xs_at_let_mev_cm2_mg": 28.7,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 2.3e-07,
+     "xs_at_let_mev_cm2_mg": 28.7,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (1) (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 1.4e-07,
+     "xs_at_let_mev_cm2_mg": 28.7,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 BUFF (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 1.3e-07,
+     "xs_at_let_mev_cm2_mg": 28.7,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "No-TMR (unmitigated) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 INV (N = number of combinatorial logic levels between DFFs); read from Figure 27",
+     "source_quotes": [
+      {
+       "quote": "Figure 27: No-TMR Log-linear curves at 100MHz for N=0 and N=8 Strings",
+       "page": 41
+      },
+      {
+       "quote": "No TMR 100MHz WSR Strings ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... N=8 BUFF / N=8 INV / N=0 / N=0 (1)",
+       "page": 41
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": "measured",
+     "let_threshold_mev_cm2_mg": 8.6,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 5.5e-09,
+     "xs_at_let_mev_cm2_mg": 8.6,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 BUF; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 3.2e-09,
+     "xs_at_let_mev_cm2_mg": 8.6,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 INV; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 1.4e-09,
+     "xs_at_let_mev_cm2_mg": 8.6,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=0; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 2.3e-09,
+     "xs_at_let_mev_cm2_mg": 8.6,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (second chain); read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 8e-09,
+     "xs_at_let_mev_cm2_mg": 12.2,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 BUF; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 6e-09,
+     "xs_at_let_mev_cm2_mg": 12.2,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 INV; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 2.5e-09,
+     "xs_at_let_mev_cm2_mg": 12.2,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=0; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 2.5e-09,
+     "xs_at_let_mev_cm2_mg": 12.2,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (second chain); read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 4e-08,
+     "xs_at_let_mev_cm2_mg": 20.3,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 BUF; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 2.1e-08,
+     "xs_at_let_mev_cm2_mg": 20.3,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 INV; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 2.5e-09,
+     "xs_at_let_mev_cm2_mg": 20.3,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=0; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 2.5e-09,
+     "xs_at_let_mev_cm2_mg": 20.3,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (second chain); read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 5.5e-08,
+     "xs_at_let_mev_cm2_mg": 28.7,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 BUF; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 3.2e-08,
+     "xs_at_let_mev_cm2_mg": 28.7,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 INV; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 1.2e-08,
+     "xs_at_let_mev_cm2_mg": 28.7,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=0; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 8.5e-09,
+     "xs_at_let_mev_cm2_mg": 28.7,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (second chain); read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 3.7e-07,
+     "xs_at_let_mev_cm2_mg": 53.1,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 BUF; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 1.7e-07,
+     "xs_at_let_mev_cm2_mg": 53.1,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 INV; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 4.3e-08,
+     "xs_at_let_mev_cm2_mg": 53.1,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=0; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 4.3e-08,
+     "xs_at_let_mev_cm2_mg": 53.1,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (second chain); read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 2.8e-07,
+     "xs_at_let_mev_cm2_mg": 75.1,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 BUF; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 2.6e-07,
+     "xs_at_let_mev_cm2_mg": 75.1,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 INV; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 1.3e-07,
+     "xs_at_let_mev_cm2_mg": 75.1,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=0; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 1e-07,
+     "xs_at_let_mev_cm2_mg": 75.1,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (second chain); read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 6.3e-07,
+     "xs_at_let_mev_cm2_mg": 106.0,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 BUF; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 4.7e-07,
+     "xs_at_let_mev_cm2_mg": 106.0,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=8 INV; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 2.4e-07,
+     "xs_at_let_mev_cm2_mg": 106.0,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=0; read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": null,
+     "let_threshold_mev_cm2_mg": null,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": 1.8e-07,
+     "xs_at_let_mev_cm2_mg": 106.0,
+     "xs_basis": "bit",
+     "xs_bound": "measured",
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "LTMR (local triple modular redundancy on the DFFs) windowed shift register, 100 MHz, checkerboard pattern, chain N=0 (second chain); read from Figure 33",
+     "source_quotes": [
+      {
+       "quote": "Figure 33: 100MHz Checkerboard pattern LTMR SEU Cross Sections per LET. WSR N=0 and N=8 Chains are shown.",
+       "page": 46
+      },
+      {
+       "quote": "100MHz WSR LTMR SEU Cross Sections: N=0 and N=8 Chains ... SEU Cross Section (cm2/bit) ... LET MeV*cm2/mg ... WSR N=8 BUF / WSR N=8 INV / WSR N=0 / WSR N=0",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": "measured",
+     "let_threshold_mev_cm2_mg": 20.0,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": null,
+     "xs_bound": null,
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "DTMR (distributed TMR, all functional logic triplicated except global clock and reset routes), windowed shift registers and counters; dominated by global-route SEFIs at all LETs, no frequency dependence, data-pattern dependence conditional on reset and enable state",
+     "source_quotes": [
+      {
+       "quote": "No-TMR | LTMR | DTMR    LETTH: 2.8MeV*cm2/mg | 8.6MeV*cm2/mg | 20MeV*cm2/mg    Frequency Dependency: No | Yes | No    P(fs) @ Low LET: PSEUDFF | PSET->SEU | PSEFI    P(fs) @ High LET: PSEUDFF+PSEFI | PSEFI | PSEFI",
+       "page": 76
+      }
+     ]
+    },
+    {
+     "effect": "SEU",
+     "bound": "upper_bound",
+     "let_threshold_mev_cm2_mg": 2.8,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": null,
+     "xs_bound": null,
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "Hamming Code 3 finite state machine (H3FSM) array, 242 five-bit state machines, 80 MHz; LETth unchanged from the unmitigated case, cross section only slightly reduced. Frequency effects present (80 MHz notably worse than 8 MHz)",
+     "source_quotes": [
+      {
+       "quote": "Although the H3FSM slightly reduced the overall SEU cross section versus No-TMR, it did not affect LETTH. LETTH = 2.8MeVcm2/mg for No-TMR and H3FSM. The reason is because the circuitry used to mask and correct PSEUDFF and PSET->SEU was large enough to have its own significant PSET->SEU. Due to the complexity of the H3FSM and lack of impact to SEU reduction, the H3FSM as currently implemented [4] is not a recommended means of mitigation for the ProASIC device.",
+       "page": 77
+      }
+     ]
+    },
+    {
+     "effect": "SEFI",
+     "bound": "lower_bound",
+     "let_threshold_mev_cm2_mg": 28.7,
+     "let_threshold_upper_mev_cm2_mg": null,
+     "saturated_xs_cm2": null,
+     "xs_at_let_cm2": null,
+     "xs_at_let_mev_cm2_mg": null,
+     "xs_basis": null,
+     "xs_bound": null,
+     "weibull": {
+      "l0": null,
+      "w": null,
+      "s": null
+     },
+     "limiting_proton_xs_cm2": null,
+     "proton_xs_cm2": null,
+     "proton_xs_at_energy_mev": null,
+     "proton_energy_mev": null,
+     "bendel": {
+      "a": null,
+      "b": null
+     },
+     "fom": null,
+     "provenance": "measured",
+     "condition": "Global-route (clock, reset, global enable) upsets producing multi-cycle error bursts; identified by the authors as the dominant error source at high LET for every mitigation scheme and the sole source for DTMR",
+     "source_quotes": [
+      {
+       "quote": "PSEFI at high LET values. Upsets are not frequency dependent. Upsets are from global routes (e.g. Clock, Reset, and global Enables). Hence, the usage of global routes will drive the upset rate of the design.",
+       "page": 76
+      }
+     ]
+    }
+   ],
+   "dd": [],
+   "confidence": "low",
+   "flags": [
+    "all cross sections are read off the log-linear plots in Figures 27 and 33 (2 significant figures); the report publishes no run tables",
+    "contradiction: Section 8 says 'All tests were run to 1 x 107 p/cm2 or until destructive or functional events occurred' while the SEL paragraph on the next page says each part was run 'until a Single Event latch (SEL) event occurred or 106 ions/cm2'. The SEL limiting cross section uses the smaller (1E6) figure, which is the conservative reading",
+    "the printed SEL threshold '> 106 MeV*cm2/mg' matches the Xe 60-degree effective LET in Table 22, so it is a real effective-LET bound and not a typo for 10.6",
+    "Table 22 prints the Ne normal-incidence LET as '2,8' (comma for decimal point); read as 2.8",
+    "the LTMR LETth of 8.6 is the lowest LET at which upsets were observed; no upsets were seen at 2.8 or 3.9, so the true threshold lies between 3.9 and 8.6. Recorded as the document states it",
+    "mutually exclusive readings: the reprogramming failures at LET > 53 are confounded with roughly 5 Mrad of accumulated dose from the same runs. They are recorded both as a bracketed destructive SEE (28 < LETth < 53) and as an incidental TID failure at 5 Mrad; these are alternative readings of ONE observation and must not be counted twice",
+    "the authors call this a preliminary report: fluence per run was deliberately kept low to conserve the 11 devices against the 10 Mrad ceiling, which limits the ability to see upsets at low LET or low frequency",
+    "self-inconsistent figure cross-references throughout section 9 (text cites Figure 35 where Figure 27 is meant, etc.)",
+    "no reprogramming issue was reproduced back at the REAG lab after the second (low LET) trip",
+    "the DTMR and H3FSM records carry no cross section: those figures are per-bit-bin bar charts whose y axes are unlabelled in the extracted text and were not read"
+   ],
+   "notes": "Summary of mitigation effectiveness (conclusions table, page 76): No-TMR LETth 2.8, no frequency or data-pattern dependence, dominated by DFF upsets at low LET and DFF+SEFI at high LET. LTMR LETth 8.6, frequency and data-pattern dependent, dominated by SET-to-SEU at low LET and SEFI at high LET, giving about a 15x cross-section reduction for N=0 chains. DTMR LETth 20, no frequency dependence, dominated by global-route SEFIs throughout. H3FSM did not raise LETth above the unmitigated 2.8 and is explicitly not recommended for this device."
+  }
+ ],
+ "extraction": {
+  "status": "ok",
+  "warnings": [
+   "The index lists two parts, A3PE3000 and A3PE3000L. The report identifies one device type only: device markings 'ProASIC3E / APE3000 / PQG208 0832 / QHJ3T', 11 devices, all the same lot. No 'L' (low power) variant is mentioned anywhere, so a single parts[] entry is emitted.",
+   "Test dates were 5/2010 and 8/2010; the report is dated 12/2010 and is explicitly labelled Phase I / preliminary.",
+   "Almost all numeric SEE results in this report exist only as plots; the extracted cross sections cover the two headline figures (No-TMR and LTMR windowed shift registers at 100 MHz). The counter-array, DTMR and H3FSM bar charts were left unread rather than guessed."
+  ],
+  "parts_claimed_by_index": 2
+ }
+}

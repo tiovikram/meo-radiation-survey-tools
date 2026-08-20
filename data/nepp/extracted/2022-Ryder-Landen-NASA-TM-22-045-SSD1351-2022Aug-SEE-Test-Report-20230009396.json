@@ -1,0 +1,93 @@
+{
+  "document": {
+    "reference": "2022-Ryder-Landen-NASA-TM-22-045-SSD1351-2022Aug-SEE-Test-Report-20230009396.pdf",
+    "title": "SSD1351 OLED Display Driver Single Event Effects Test Report (NASA/TM-20230009396)",
+    "date": "2023-06-25",
+    "document_number": "NASA/TM-20230009396 (REAG ID 22-045)",
+    "authors": ["Landen D. Ryder", "Edward J. Wyrwas"],
+    "test_facility": "Lawrence Berkeley National Laboratory 88-inch Cyclotron, 16 MeV/amu ion cocktail",
+    "modality": "text",
+    "pages": 16
+  },
+  "parts": [
+    {
+      "part_number": "SSD1351",
+      "manufacturer": "Solomon Systech",
+      "function": "Electronic display driver IC - 128 RGB x 128 dot matrix OLED/PLED segment/common driver with controller, 384 segments and 128 commons, includes display-control RAM",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.2,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Sustained visual distortion requiring a power cycle to clear. Room temperature, in air (not in vacuum), Vin 5 V with 250 mA compliance, test image of rotating colour bars, driver IC backside exposed at normal incidence, monitored by USB camera. Ions N/O/Cl/Cu/Kr/Xe at 234/277/540/1007/1226/1955 MeV, surface incident LETs 1.2/1.5/6.6/16.5/25.0/49.3 MeV*cm2/mg, angles 0 and 30 degrees. Errors were observed even at the lowest surface LET of 1.2.",
+          "source_quotes": [
+            {"quote": "It should be noted that even at the lowest surface LET there was variety of visual SEE signatures observed during irradiation (Fig. 9 - 10), and with regularity, that would imply the collective onset LET for these errors would be less than the minimum LET used during this these tests.", "page": 8},
+            {"quote": "Ions N, O, Cl, Cu, Kr, Xe / Energy (MeV) 234, 277, 540, 1007, 1226, 1955 / Angles 0, 30 / Surface Incident LET (MeV*cm2/mg) 1.2, 1.5, 6.6, 16.5, 25.0, 49.3", "page": 6},
+            {"quote": "During irradiation, temporary visual fluctuations were observed but the display continued to be irradiated until a sustained error signature was observed and a test run was only stopped when a persistent SEFI signature was observed and required a power cycle to clear the state.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 49.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DESTRUCTIVE high current state that persisted through power cycling, observed on one of the two drivers at a surface LET of 49.3 MeV*cm2/mg (Xe, 1955 MeV). Room temperature, Vin 5 V with 250 mA compliance.",
+          "source_quotes": [
+            {"quote": "Additionally, one driver was placed into a destructive high current state that persisted through power cycling at a surface LET of 49.3 MeV*cm2/mg and underscores the necessity of additional heavy ion screening for destructive single events testing prior to operational use.", "page": 10}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "NO FLUENCES OR CROSS SECTIONS ARE REPORTED anywhere in this document. Each run was stopped at the first sustained SEFI signature rather than run to a fixed fluence, so no cross section can be computed or bounded. This is a stated 'proof of concept' for in-situ visual monitoring, not a rate-characterisation test.",
+        "The SEFI record is an upper bound at the LOWEST LET tested (1.2). The authors state the collective onset LET is below the minimum LET used, and note the SEFI signatures at such low LETs imply protons could contribute significantly to the error rate.",
+        "The destructive SEL record is an upper bound at the observed LET (49.3), which is also the highest LET tested; it was seen on only ONE of the two drivers.",
+        "Two DUTs only; the test was in air, not vacuum, and the ion energies are for a 16 MeV/amu cocktail with surface-incident LETs quoted (die thickness was an unknown and drove the ion selection).",
+        "Table 5 is captioned 'Test Conditions' but actually maps error signatures to the driver's command-set registers - a caption error (Table 3 is also 'Test Conditions').",
+        "Table 4 lists a power supply entry as 'Need to Get' - an unfilled template field.",
+        "Red safety lights had to remain on during irradiation, which degraded camera image quality and, the authors note, would mask some error signatures that similarly degrade display quality - a known sensitivity limitation of the visual detection method.",
+        "The irradiated device is the driver IC on an Adafruit product ID 1431 1.5-inch 128x128 RGB OLED breakout board; only the display board was in the beam, not the Arduino controller."
+      ],
+      "notes": "Error signatures were localised to command-set registers by a manual fault-injection process: Overall Brightness -> Master Contrast Current Control; Changing Color Mixing -> Set Contrast Current for Color A/B/C; Inverted Colors -> Set Display Mode; Scrolling Direction of Color Bars -> Horizontal Scroll; Speed of Scrolling Color Bars -> Set Front Clock Divider; Loss of Screen Segment -> Set Multiplex Ratio or Set Display Offset; White Screen -> Set Display Mode; Black Screen -> Set Display Mode or Set Sleep Mode; Static Image -> Set Command Lock. The authors note this suggests mitigation by periodically rewriting configuration registers during operation."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "No cross sections, fluences, fluxes or event counts are reported in this document, so no xs or bounded-rate data could be extracted. Only the two LET bounds above are recoverable."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

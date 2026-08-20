@@ -1,0 +1,103 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-015.pdf",
+    "title": "Radiation Report on AMP-01A (Analog Devices) (LDC 9818)",
+    "date": "1999-01-19",
+    "document_number": "PPM-99-015",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "AMP-01A",
+      "manufacturer": "Analog Devices",
+      "function": "Low Noise Precision Instrumentation Amplifier (Table I lists 'High Precision Voltage Reference')",
+      "technology": "Bipolar",
+      "lot_date_code": "9818",
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "at_least",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "8 parts (SN 13-20) irradiated under bias, +/-18V supplies, RS = 10 kohm; output offset voltage Voos vs 3.0 mV spec limit - passed all tests to 5 krad, five parts read 5.1 to 8.8 mV at 10 krad",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": [0.012, 0.163],
+          "annealing": "288 h at 25C under bias after 10 krad; modest Voos recovery to 3.29-6.19 mV",
+          "source_quotes": [
+            {
+              "quote": "All parts passed all tests initially and upon irradiation to 5kRads. After the 10 and 15kRad irradiations, most parts showed marginal degradation in Voos.",
+              "page": 1
+            },
+            {
+              "quote": "After the 10kRad irradiation, five parts marginally exceeded the specification limit of 3.0mV for Voos with readings in the range of 5.1 to 8.8mV. All parts passed all other tests.",
+              "page": 1
+            },
+            {
+              "quote": "The dose rate was 0.060kRads/hour (0.02Rads/s).",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Gain_err_100x vs 0.60% spec limit; seven of eight parts read 0.68 to 1.90% at 20 krad (all parts passed Gain_err_100x through 15 krad)",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": [0.012, 0.163],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "After the 20kRad irradiation, all parts exceeded the specification limit for Voos with readings in the range of 5.4 to 27.4mV. Seven parts exceeded the specification limit of 0.60% for Gain_err_100x with readings in the range of 0.68 to 1.90%. All parts passed all other tests.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Gain_err_1x vs 0.60% spec limit; two parts marginally exceeded at 0.92 and 1.00%. Highest level tested. Voos out of spec on all parts (5.7 to 65 mV).",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": [0.012, 0.163],
+          "annealing": "168 h at 25C under bias; significant recovery in Gain_err_1x and Gain_err_100x (only one part left at 0.62%), Voos still out of spec at 3.6-32.1 mV",
+          "source_quotes": [
+            {
+              "quote": "After the 50kRad irradiation, all parts exceeded the specification limit for Voos with readings in the range of 5.7 to 65mV. Two parts marginally exceeded the specification limit of 0.60% for Gain_err_1x with readings of 0.92 and 1.00%. Six parts exceeded the specification limit for Gain_err_100x with readings in the range of 0.73 to 1.63%. All parts passed all other tests.",
+              "page": 2
+            },
+            {
+              "quote": "After annealing the parts for 168 hours at 25°C, the parts showed significant recovery in Gain_err_1x and Gain_err_100x with only one part marginally exceeding the specification limit for Gain_err_100x with a reading of 0.62%.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Table I gives Part Function as 'High Precision Voltage Reference' while the narrative and part type (AMP-01A) describe a Low Noise Precision Instrumentation Amplifier",
+        "dose_rate_range_rad_s derived from the per-step rates in Table II (0.044 to 0.588 kRads/hour); the stated overall/effective rate is 0.060 kRads/hour = 0.02 Rads/s - unit conversion applied",
+        "Table II dates for steps 7-10 are printed as 01/05/98 through 01/19/98 (should be 1999); typographical error in the source",
+        "manufacturer guaranteed no radiation tolerance/hardness; spec limits are pre-irradiation data sheet limits",
+        "Vios mean shifts from -19 uV to +32 uV between the 10 krad and 288 h anneal columns of Table IV, which the narrative does not discuss"
+      ],
+      "notes": "Per-parameter failure levels: Voos first out of spec at 10 krad, Gain_err_100x at 20 krad, Gain_err_1x at 50 krad. Entries are per-parameter, scope stated in condition."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

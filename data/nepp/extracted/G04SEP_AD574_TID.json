@@ -1,0 +1,74 @@
+{
+  "document": {
+    "reference": "G04SEP_AD574_TID.pdf",
+    "title": "Radiation Report on AD574 (LDC 9245, 9248 and 9442)",
+    "date": "2004-10-07",
+    "document_number": "G04SEP_AD574_TID",
+    "authors": ["J. Forney"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "AD574",
+      "manufacturer": "Analog Devices",
+      "function": "12-Bit A/D Converter",
+      "technology": "Bipolar",
+      "lot_date_code": "9245, 9248, 9442",
+      "sample_size": 7,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "INL (integral nonlinearity), project-defined spec limits -0.9 to +1.0 lsb; parts irradiated under bias; 7 samples across LDC 9245/9248/9442; INL at or near the 1 lsb limit already at 20 krad(Si), exceeds it from 30 krad(Si) and degrades to ~3.5 lsb at 100 krad(Si)",
+          "dose_rate_rad_s": 0.17,
+          "dose_rate_range_rad_s": [0.039, 2.11],
+          "annealing": "168 h at 25 C under bias after the 100 krad(Si) step: DUT 1 (LDC 9245) significant additional INL degradation, DUT 2 (9245) and both 9248 devices modest additional degradation, 9442 devices slight improvement",
+          "source_quotes": [
+            {"quote": "All parts were at or near the specification limit of 1lsb for INL at 20krads(Si). From 30krads(Si) onwards, the devices fail INL (greater than 1lsb at 30krads(Si) and worsening from there).", "page": 1},
+            {"quote": "All parts effectively passed all tests up to 20.0krads(Si). INL is at or near the specification limit of 1lsb even at this dose.", "page": 1},
+            {"quote": "From 30krads(Si) to 100krads(Si), the parts all degrade in INL slowly increasing to ~3.5lsb at 100krads(Si). DUT 6 also looses linearity at the 0 intercept from 30krads(Si) to 100krads(Si).", "page": 1},
+            {"quote": "Average Dose Rate = 100,000RADS(Si)/166 HOURS=602RADS(Si)/HOUR=0.17RADS(Si)/SEC", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Supply currents Ilogic (spec 1-40 mA), Icc (1-16 mA) and Iee (1-30 mA); no degradation through 100 krad(Si) and through the 168 h / 25 C anneal; parts irradiated under bias",
+          "dose_rate_rad_s": 0.17,
+          "dose_rate_range_rad_s": [0.039, 2.11],
+          "annealing": "168 h at 25 C under bias; no significant change in any parameter other than INL",
+          "source_quotes": [
+            {"quote": "No other parameters showed any degradation during testing.", "page": 1},
+            {"quote": "1     Ilogic                    mA       1          40           22.4       0.25 ... 21.7   0.25         21.7   0.25        22.5   0.31", "page": 5},
+            {"quote": "Radiation sensitive parameters: INL", "page": 5}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "dose_rate_range_rad_s converted from the per-step schedule (0.14 to 7.6 krad(Si)/hour = 0.039 to 2.11 rad(Si)/s); dose_rate_rad_s 0.17 is the document's stated average over the whole campaign.",
+        "INL was calculated by hand due to a test configuration issue and Table IV notes the INL numbers are approximate/qualitative.",
+        "Table IV note (1) says the mean/sd were calculated 'over the five parts irradiated' while Table I states 7 radiation samples were tested; sample_size recorded as 7 per Table I.",
+        "Part number on devices is JM38510/14001BXA; Table I gives SET plastic part number as JM3815/14001BXA (apparent typo)."
+      ],
+      "notes": "No manufacturer specification limits existed at time of test; the limits in Table III were set by the project. Manufacturer guaranteed no radiation tolerance/hardness. Project TID requirement was 100 krad(Si), which the part does not meet for INL."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

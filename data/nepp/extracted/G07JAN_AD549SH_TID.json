@@ -1,0 +1,78 @@
+{
+  "document": {
+    "reference": "G07JAN_AD549SH_TID.pdf",
+    "title": "AD549 TID TEST REPORT V2 - Ultralow Input-Bias Current Op Amp from Analog Devices",
+    "date": "2007-04-27",
+    "document_number": "G07JAN_AD549SH_TID",
+    "authors": ["Anthony B. Sanders", "Hak S. Kim", "Anthony Phan"],
+    "test_facility": "GSFC Co60 source, per MIL-STD-883 Method 1019.6",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "AD549SH/883",
+      "manufacturer": "Analog Devices",
+      "function": "Ultralow input-bias current operational amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "0630B",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Power supply quiescent current ICC. The report's stated conclusion covers supply current only, plus absence of destructive events, to 30 krad(Si). Bias during exposure: Vcc = +/-15 V, output voltage at 5 V. Full part number AD549SH/883B Q.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The AD549S meets specifications for supply current and no destructive events occurred up to a TID of 30krad (Si).", "page": 8},
+            {"quote": "The dose levels were 5,10,15,20, and 30(Si), at a dose rate of approximately 0.02 rad (Si)/sec.", "page": 2},
+            {"quote": "During exposure to the gamma rays, the devices were biased with Vcc at +/-15V and the output voltage at 5V.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Input bias current IB+ and IB- at Vcm = 0 V and Vcm = +/-10 V. No specification limits are stated in the report and no pass/fail judgement is made for this parameter, so only the drift is recorded. Across the irradiated devices IB+ at Vcm = 0 V rose from a pre-rad ~4.1e-13 A to ~0.9-1.1e-12 A at 30 krad(Si), i.e. roughly a factor of 2.5; IB at Vcm = +/-10 V rose from ~7.5e-13 A to ~1.1-1.3e-12 A. The control device (first row of each block) drifted DOWNWARD over the same period, from 4.40e-13 A to 6.13e-14 A.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "30KRad\nInput Bias Current POS Vcm = 0V, IB+ (A)\n           6.13333E-14\n           9.13000E-13\n           7.53667E-13\n           9.48667E-13\n           1.07467E-12\n           1.09923E-12\n           8.57333E-13", "page": 7},
+            {"quote": "PreRad\nInput Bias Current POS Vcm = 0V, IB+ (A)\n           4.40000E-13\n           4.16333E-13\n           3.88667E-13\n           4.08000E-13\n           4.43000E-13\n           4.27333E-13\n           4.09667E-13", "page": 5},
+            {"quote": "The following electrical parameters were measured according to Table II:\n              Input Bias current\n                      Vcm = 0V\n                      Vcm = +/-10V\n                      Offset Current\n              Input Offset voltage\n                      Initial Offset\n              Output characteristics\n                      V@RL = 10k\n                      V@RL = 2k\n              Power supply quiescent current\n                      ICC", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "DOSE LEVEL LIST CONTRADICTS THE DATA TABLE. Table I and the Test Method section both give the dose levels as '5, 10, 15, 20, and 30' krad(Si), but Table III contains a 25 krad block between the 20 and 30 krad blocks. Six exposure levels were actually measured. Recorded value of 30 krad(Si) is unaffected, but the schedule as printed is wrong.",
+        "ANOMALOUS OUTPUT-VOLTAGE READINGS ARE NOT DISCUSSED ANYWHERE IN THE REPORT. Starting at 5 krad(Si), individual devices return negative-output-voltage readings that are grossly out of family: at 5 krad one device reads -6.06 V instead of ~-12.7 V; at 10 krad one reads +13.79 V where the negative output should be; at 20 krad readings of -0.98 V and +3.03 V appear; at 25 krad, -2.88 V, -8.82 V, -9.44 V and two devices reading +13.79/+14.14 V; at 30 krad three devices read positive on both negative-output columns and one reads -5.17 V. The conclusion nonetheless claims only that supply current met specification, and never mentions output voltage. Whether these are latched outputs, measurement errors or genuine radiation-induced failures cannot be determined from the document.",
+        "The conclusion is unusually narrow - 'meets specifications for supply current and no destructive events' - and does NOT assert that the part meets specification overall at 30 krad(Si). No overall pass/fail tolerance can be extracted.",
+        "Table II (AD549SH Electrical Characteristics) is present only as a heading and a scanned image in the source; no specification limits extracted. Without limits, no failure level can be assigned to any parameter other than the one the conclusion names.",
+        "Table III has seven rows per dose block but Table I states five radiation samples (SN 2-6) and one control (SN 1), i.e. six devices. The report also says 'There were six devices' while Table I says 'Quantity Tested: 5'. The row count, the quantity field and the narrative all disagree. sample_size is recorded as 5 (the number of radiation samples listed).",
+        "ICC values are named as a measured parameter in the list on page 4 and are the basis of the conclusion, but no ICC data table appears in the document. The headline result therefore cannot be verified against printed numbers.",
+        "No annealing step was performed or reported.",
+        "The document is titled 'AD549 TID TEST REPORT V2' and Figure 2 labels the device 'AD549J/TO' while the part under test is the AD549SH/883B Q military-grade part.",
+        "Part was tested for the Sample Analysis at Mars (SAM) instrument."
+      ],
+      "notes": "Dose rate 0.02 rad(Si)/s is a low-dose-rate test on a bipolar input-stage part, which is the appropriate condition for ELDRS-sensitive devices. The extractable radiation result is thin: a supply-current pass to 30 krad(Si), a factor-of-2.5 increase in input bias current with no specification to judge it against, and a set of unexplained output-voltage outliers. Package 8-pin TO can. Test engineers Hak Kim and Anthony Phan; PI Anthony Sanders."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

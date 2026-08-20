@@ -1,0 +1,86 @@
+{
+  "document": {
+    "reference": "G04NOV_54ACTQ16245_TID.pdf",
+    "title": "Radiation Report on 54ACTQ16245 (LDC 0409), Project: GLAST",
+    "date": "2004-11-24",
+    "document_number": "G04NOV_54ACTQ16245_TID",
+    "authors": [],
+    "test_facility": "Co60 gamma ray source (NASA/GSFC)",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "54ACTQ16245",
+      "manufacturer": "National Semiconductor",
+      "function": "16-bit transceiver with tri-state outputs",
+      "technology": "CMOS",
+      "lot_date_code": "0409",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated under bias; VOL failures: SN47 exceeded VOLB50uA limit 0.1 V (0.869/0.845/0.839 V on B0-B2), SN54 exceeded VOLB24mA limit 0.36 V (1.364/1.319/1.379 V). Failures confirmed but did not recur at higher doses.",
+          "dose_rate_rad_s": 0.23,
+          "dose_rate_range_rad_s": [0.083, 1.79],
+          "annealing": "25 C under bias, 168 h",
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 5krads(Si). Following the 10krads(Si) irradiation, two devices exceed specification limits for one VOL measurement battery each. These failures are confirmed but do not recur after this step.", "page": 1},
+            {"quote": "After the 10krads(Si) irradiation, SN47 exceeded the specification limit of 0.1V for VOLB50µA for pins B0, B1 and B2 with readings of 0.869V, 0.845V and 0.839V respectively. SN 54 exceeded the specification limit of 0.36V for VOLB24mA for pins B0, B1 and B2 with readings of 1.364V, 1.319V and 1.379V respectively.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated under bias; all 8 devices exceeded the Icc specification window (-1 to 8 µA) on all 8 Icc measurements at 15 krad(Si); readings -14.1 to 27.9 µA",
+          "dose_rate_rad_s": 0.23,
+          "dose_rate_range_rad_s": [0.083, 1.79],
+          "annealing": "25 C under bias, 168 h",
+          "source_quotes": [
+            {"quote": "After 15krads(Si), all devices fail all 8 Icc measurements.", "page": 1},
+            {"quote": "After the 15krads(Si) irradiation, all devices go beyond specifications for all 8 Icc measurements. SN 51 fell below the specification limit of –1µA for ICCZLAB with a reading of –11.3µA. SNs 51 and 52 fell below the specification limit of –1µA for ICCZLBA with readings of –14.1 and –10.7µA respectively. All other Icc measurements in all devices exceeded the specification limit of 8µA with readings in the range of 9.8 to 27.9µA.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional test only; irradiated under bias. All 8 devices pass functional at every dose step and after annealing (Table IV row 9: 8P at initial, 5, 10, 15, 20 krad and post-anneal).",
+          "dose_rate_rad_s": 0.23,
+          "dose_rate_range_rad_s": [0.083, 1.79],
+          "annealing": "25 C under bias, 168 h",
+          "source_quotes": [
+            {"quote": "9     FUNCTIONAL                P/F                         8P                        8P                       8P                     8P                     8P                     8P", "page": 5}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "dose_rate_range_rad_s [0.083, 1.79] is CONVERTED from the per-step rates in Table II (6.45 krad(Si)/hour for the 5, 10, 15 krad steps; 0.3 krad(Si)/hour for the 20 krad step). dose_rate_rad_s 0.23 is the stated average (833 rad(Si)/hour) - both are populated because both are given.",
+        "Narrative says 'The average dose rate was 0.833krads(Si)/hour (0.23rads(Si)/s)' while Table II lists step rates of 6.45 and 0.3 krad(Si)/hour - the average includes the electrical-measurement gaps.",
+        "No post-irradiation specification limits were provided; pass/fail is against the manufacturer's pre-irradiation limits in Table III (Note 2 to Table IV).",
+        "Post-anneal behaviour is anomalous, not a recovery: five devices swung from far above the Icc upper limit to below the lower limit (-12.5 to -16.1 µA)."
+      ],
+      "notes": "GLAST TID requirement was 20 krad(Si); the manufacturer guaranteed no radiation tolerance/hardness. Radiation-sensitive parameters identified by the report: all 8 Icc measurements, VOLB 50uA, VOLB 24mA."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

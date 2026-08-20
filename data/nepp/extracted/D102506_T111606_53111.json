@@ -1,0 +1,85 @@
+{
+  "document": {
+    "reference": "D102506_T111606_53111.pdf",
+    "title": "Synopsis V1.0 - Single Event Effects Testing of the Micropac 53111 Optocoupler (5962-9314001HXA-X03)",
+    "date": "2007-03-07",
+    "document_number": "D102506_T111606_53111",
+    "authors": ["Jim Howard", "Marty Carts", "Hak Kim", "Tim Irwin"],
+    "test_facility": "University of California at Davis Crocker Nuclear Laboratory (63 MeV protons); Texas A&M University Cyclotron SEE Test Facility, 15 MeV/amu tune (heavy ions)",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "53111",
+      "manufacturer": "Micropac",
+      "function": "Single channel hermetically sealed power MOSFET optocoupler / single-pole normally-open solid-state relay (5962-9314001HXA-X03)",
+      "technology": "Hybrid optocoupler (LED, photovoltaic diode array, output MOSFETs)",
+      "lot_date_code": "0103",
+      "sample_size": 5,
+      "see": [
+        {
+          "effect": "SEGR",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 83.4,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Two parts, heavy ions at TAMU, LETs 8.1 (Ar), 26.8 (Kr), 49.8 (Xe) and 83.4 (Au) MeV-cm2/mg. At least 1e7 ions/cm2 at each LET up to 49.8 and at least 3e6 ions/cm2 at 83.4. Output bias 0, 28 and 34 V, both biased and unbiased conditions, input stage pulsed at 1 Hz with a 1 ms pulse to verify the DUT still switched. No destructive events of any kind were observed.",
+          "source_quotes": [
+            {"quote": "Two parts, biased as described above, were tested with heavy ions with LETs ranging from 8.1 to 49.8 MeV-cm2/mg, with at least 107 ions/cm2 at each LET value and at 83.4 MeV-cm2/mg, with at least 3 x 106 ions/cm2. In no test condition were any destructive conditions observed that would indicate an SEGR or other destructive mode. Therefore, the Micropac 53111Optocoupler (5962-9314001HXA-X03) is considered to have an LET threshold for destructive events of greater than 83.4 MeV-cm2/mg.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": 1e-12,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Three parts, 63 MeV protons at UCD-CNL, at least 1e12 protons/cm2 per condition. LED held off (pulse generator set to a DC ground), output stage biased at 28 or 34 V, scope triggered on negative-going pulses more than 200 mV below the pull-up voltage. No transients were observed in any test condition. limiting_proton_xs_cm2 = 1/1e12 = 1e-12 cm2, derived from the stated minimum fluence with zero observed events.",
+          "source_quotes": [
+            {"quote": "Three parts, biased as described above, were tested with 63 MeV protons with at least 1 x 1012 protons/cm2. In no test condition were any transients observed. Therefore, the Micropac 53111Optocoupler (5962-9314001HXA-X03) is not considered to be sensitive to protons for the production of transients.", "page": 3},
+            {"quote": "Facility: University of California at Davis Crocker Nuclear Laboratory Protons: 63 MeV Flux: 1.7 x 108 to 8.0 x 109 protons/cm2/s.", "page": 1}
+          ]
+        }
+      ],
+      "tid": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "limiting_proton_xs_cm2 = 1e-12 cm2 is a one-event-equivalent limit computed from the stated 'at least 1 x 1012 protons/cm2' fluence with zero observed transients; the document does not print a cross-section number itself. Because the fluence is a lower bound ('at least'), the true limit is at or below this value.",
+        "Device construction prohibited transient testing with heavy ions, so the SET result is proton-only and the SEGR result is heavy-ion-only; there is no heavy-ion SET threshold in this report.",
+        "The 83.4 MeV-cm2/mg point received only 3e6 ions/cm2, a factor of ~3 less than the lower-LET points."
+      ],
+      "notes": "Proton SEE test date 25 October 2006; heavy ion SEE test date 16 November 2006. Sample size 5 total (3 for proton testing, 2 for heavy ion testing). Package markings: top 'mii -31757 usa / 53111-X / 5962-9314001HXA / ^# Q0103', bottom '8475'. TAMU flux 1.9e3 to 5.3e4 particles/cm2/s. TAMU incident LETs: Ar 8.1, Kr 26.8, Xe 49.8, Au 83.4 MeV-cm2/mg."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "document": {
+    "reference": "G05DEC_OP97_TID.pdf",
+    "title": "Test Report: Total Ionizing Dose Response of OP-97AZ Low Power, High Precision Operational Amplifier",
+    "date": "2006-12-17",
+    "document_number": "G05DEC_OP97_TID",
+    "authors": ["Stephen Buchner", "Craig Staufer"],
+    "test_facility": "NASA/GSFC Co-60 gamma cell",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "OP-97AZ",
+      "manufacturer": "Analog Devices",
+      "function": "Low Power, High Precision operational amplifier",
+      "technology": "Linear Bipolar",
+      "lot_date_code": "0521",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input offset current (Ios). Co-60 gamma, biased as a voltage follower with Vdd = +15 V, Vss = -15 V, inputs grounded, outputs floating. Passed at 5 krad(Si), out of the data-sheet specified maximum by 10 krad(Si). Dose steps 0, 5, 10, 15, 20, 30, 40 krad(Si).",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Fig. 3. Input Offset Current as a function of total ionizing dose. The dashed line shows the maximum specified value. The parts go out of specification between 5 and 10 krad(Si).", "page": 4},
+            {"quote": "The parts were configured as voltage followers and during irradiation the part was biased with Vdd = 15 V, Vss = -15 V, outputs floating and inputs grounded. The total dose radiation levels were 0, 5, 10, 15, 20, 30, and 40 krad(Si). The dose rate was approximately 20 mrad(Si)/s.", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input bias current (max Ib). Co-60 gamma, biased as a voltage follower with Vdd = +15 V, Vss = -15 V, inputs grounded, outputs floating. Passed at 5 krad(Si), out of the data-sheet specified value by 10 krad(Si).",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Fig. 4. Input Bias Current as a function of total ionizing dose. The dashed line is the value specified in the data sheet. The part goes out of specification between 5 and 10 krad(Si).", "page": 4},
+            {"quote": "Exposing the OP97AZ to ionizing radiation at a low dose rate causes no functional failure up to 40 krad(Si), but some of the parameters go out of specification between 5 and 10 krad(Si).", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional survival only (not parametric). Co-60 gamma, biased as a voltage follower with Vdd = +15 V, Vss = -15 V, inputs grounded, outputs floating; maximum dose reached 40 krad(Si). No functional failure at any dose step.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Exposing the OP97AZ to ionizing radiation at a low dose rate causes no functional failure up to 40 krad(Si), but some of the parameters go out of specification between 5 and 10 krad(Si).", "page": 5},
+            {"quote": "Initial electrical measurements were made on 5 samples. After each radiation exposure, parts were electrically tested for functionality and parametric values.", "page": 3}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Dose rate contradiction: Table I says 'Target dose rate (rad (Si)/min) 0.02 krad(Si)/s' - a garbled row whose header unit (rad/min) disagrees with its value unit (krad/s), and 0.02 krad(Si)/s = 20 rad(Si)/s. Section 3 states 'approximately 20 mrad(Si)/s', which is 0.02 rad(Si)/s, three orders of magnitude lower. 0.02 rad(Si)/s is recorded because Section 3 is unambiguous and the conclusion calls this 'a low dose rate'.",
+        "The 'between 5 and 10 krad(Si)' failure levels are stated in the figure captions and the conclusion, but the underlying per-part parametric values are published ONLY as plots (Figs. 2-4) with no data table. Individual sample failure doses are not resolvable.",
+        "Fig. 2 (input offset voltage, Vos) carries no out-of-specification statement in its caption, unlike Figs. 3 and 4. Whether Vos stayed within specification to 40 krad(Si) is not stated in words, so no separate tid[] entry is emitted for it. Absence of a Vos entry is not evidence that Vos passed.",
+        "All three figures use an x-axis running to 120 krad(Si) although the maximum dose applied was 40 krad(Si) (Table I and Section 3). The axis range is not a dose level.",
+        "Part number differs from index: doc = OP-97AZ (full part number 5962-8954401PA), index = OP97.",
+        "The Ios and Ib entries almost certainly reflect the same underlying physical degradation (bipolar input-stage base current) at the same dose steps; they are separate entries per the schema's per-parameter rule and must be grouped by condition before being summarised, not summed.",
+        "Test Engineer is listed as 'TBD' in Table I.",
+        "Irradiation ran from 2 December 2005 to 7 February 2006; the report is dated 12/17/06. No post-irradiation annealing is reported."
+      ],
+      "notes": "5 parts total: serial #1 was the unirradiated control, #2-#5 were irradiated under bias. Package DIP-8. Test equipment: parametric analyzer. No SEE or displacement damage testing in this document."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

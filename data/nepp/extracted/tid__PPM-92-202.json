@@ -1,0 +1,91 @@
+{
+  "document": {
+    "reference": "tid/PPM-92-202.pdf",
+    "title": "Radiation Report on CSEFW Project Part No. MIC4469AJB (Control No. 5847)",
+    "date": "1992-06-30",
+    "document_number": "PPM-92-202",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma-ray source (GSFC / Paramax Systems Corporation, a Unisys Company)",
+    "modality": "scanned",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "MIC4469AJB",
+      "manufacturer": "Micrel",
+      "function": "CMOS Quad Driver, 14-pin DIP (generic part number MIC4469, control number 5847)",
+      "technology": "CMOS",
+      "lot_date_code": "9123",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 7.5,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Five parts irradiated under bias (Figure 1 bias configuration), one control. Parameter ICC2 (supply current). All parts within specification through 5 krad; after 7.5 krad TWO of the five parts exceeded the maximum specification limit for ICC2 and all five showed increased ICC2.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.00556, 0.0306],
+          "annealing": "168 h at 25 C followed by 168 h at 100 C; ICC2 failures continued through both anneals with little or no recovery",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {"quote": "All parts passed all initial electrical measurements and all post-irradiation electrical measurements up to 5 krads. After 7.5 krads, two parts exceeded the maximum specification limits for ICC2 and all parts displayed an increased in ICC2 and propagation delay times.", "page": 2},
+            {"quote": "The total dose radiation steps were 2.5, 5, 7.5, 10, 15 and 20 krads*. After 20 krads, the parts were annealed at 25°C for 168 hours, followed by a second anneal at 100°C for 168 hours. The dose rate was between .02 and .11 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 7.5,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Parameter: propagation delay. Increased at 7.5 krad but still within specification; three of the five parts exceeded the propagation-delay specification limit at the next step. Four of five parts were out of specification for propagation delay at 20 krad. NOTE: the scan of the step level for the three-part failure is ambiguous between 10 and 15 krad - the conservative (lower) value 10 is recorded. See flags.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.00556, 0.0306],
+          "annealing": "168 h at 25 C followed by 168 h at 100 C; propagation-delay failures continued through both anneals with little or no recovery",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {"quote": "After 1[0 or 5] krads, all parts exceeded specification limits for ICC2 and three parts exceeded specification limits for propagation delay. After 20 krads, four parts exceeded specification limits for propagation delay.", "page": 2},
+            {"quote": "ICC2 and propagation delay failures continued throughout both annealing steps, showing little or no recovery.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "FUNCTIONALITY. The parts remained functional through every irradiation step to 20 krad (the highest level tested) and through both annealing steps, despite the parametric failures on ICC2 and propagation delay. No significant degradation in any other test parameter.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.00556, 0.0306],
+          "annealing": "168 h at 25 C then 168 h at 100 C, still functional",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {"quote": "Parts remained functional throughout all irradiation and annealing steps. No significant degradation was observed in any other test parameter.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "SCAN AMBIGUITY: the dose step at which 'all parts exceeded specification limits for ICC2 and three parts exceeded specification limits for propagation delay' is illegible in the scan - the digit pair reads as either '10' or '15' krad. Both are valid steps in the tested sequence (2.5, 5, 7.5, 10, 15, 20). The lower value 10 is recorded as the propagation-delay failure level; if it is actually 15, the ICC2 all-parts-fail level and the propagation-delay first-fail level both shift up one step.",
+        "dose_rate_range_rad_s is a unit conversion of the stated '.02 and .11 krads/hour' into rad(Si)/s (0.00556 to 0.0306). No single effective rate is given.",
+        "This is a LOW dose rate test (5.6 to 31 mrad/s). For a driver part this is relevant to ELDRS-type behaviour, but the report makes no comparison to a high-dose-rate run.",
+        "The 100 C anneal produced 'little or no recovery' in ICC2 or propagation delay - unusual, since a 100 C bake normally anneals oxide-trapped charge substantially. This suggests interface-trap rather than oxide-trap dominated degradation, but the report does not comment.",
+        "Only five parts were irradiated, so 'two parts', 'three parts', 'four parts' correspond to 40 %, 60 % and 80 % of the sample.",
+        "No numeric specification limits or measured values are quoted in the summary; Tables III (limits) and IV (means and standard deviations per step) exist in the document but were not transcribed.",
+        "Part function is given only as 'Quad Driver' with no supply voltage, load or output-current context, and the bias configuration is a figure reference (Figure 1) with no textual description.",
+        "The MIC4469 is a quad MOSFET driver; the technology is listed as CMOS in Table I.",
+        "Scanned document read visually; some words in the memo body are degraded by the scan."
+      ],
+      "notes": "Practical result: the MIC4469AJB drifts out of specification on supply current (ICC2) between 5 and 7.5 krad(Si) and on propagation delay one or two steps later, but remains FUNCTIONAL to at least 20 krad(Si). A user who only needs the part to work (not to meet the data-sheet ICC and timing limits) has considerably more margin than a user who must meet spec. Neither 168 h at 25 C nor a further 168 h at 100 C recovered either parameter. Six parts total: five irradiated (S/N 206-210), one control (S/N 205)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

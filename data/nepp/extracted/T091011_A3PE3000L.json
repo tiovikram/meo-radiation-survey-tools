@@ -1,0 +1,599 @@
+{
+  "document": {
+    "reference": "T091011_A3PE3000L.pdf",
+    "title": "Actel ProASIC A3PE3000L-PQ208 Field Programmable Gate Array Single Event Effects (SEE) High-Speed Test Plan - Phase II",
+    "date": "2011-09-01",
+    "document_number": "T091011_A3PE3000L",
+    "authors": [
+      "Melanie Berg",
+      "Hak Kim",
+      "Mark Friendlich",
+      "Chris Perez",
+      "Christina Seidlick",
+      "Ken LaBel"
+    ],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune (Ne, Ar, Cu, Kr, Xe at 0 and 45 degrees)",
+    "modality": "text",
+    "pages": 96
+  },
+  "parts": [
+    {
+      "part_number": "A3PE3000L",
+      "manufacturer": "Actel",
+      "function": "ProASIC3 flash-based Field Programmable Gate Array, PQ208 package; test structures were windowed shift registers (WSRs) with 0-16 combinatorial stages, counter arrays and DSP blocks, in No-TMR, LTMR and DTMR mitigation variants",
+      "technology": "Flash-based FPGA (VersaTile architecture)",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 10000.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated during the heavy-ion SEE campaign. The test procedure ran each device until it had acquired 10 Mrad, at which point the device was replaced. Devices exposed at high LET (Xe) became unreprogrammable after roughly 5 Mrad, though the report attributes this to high-LET single-event damage in the programming circuitry rather than to total dose. No TID characterisation was performed.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": "No annealing recovery was observed on the failed devices",
+          "source_quotes": [
+            {
+              "quote": "This procedure of testing and reprogramming (configuration management) is performed until the device has acquired 10Mrad. At this point, a new DUT replaces the old in the DUT board socket and test procedure recommences.",
+              "page": 52
+            },
+            {
+              "quote": "The devices were fully functional until attempting to reconfigure them after about 5Mrads of high LET ion exposure. During reconfiguration, the device's functionality is erased and consequently, the device is no longer usable.",
+              "page": 52
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 74.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Combined Phase I and Phase II results; all voltage domains monitored during irradiation. No SEL at any LET tested, up to Xe at 45 deg. Texas A&M 15 MeV/amu tune, Ne/Ar/Cu/Kr/Xe at 0 and 45 deg; room temperature; 3.3 V I/O and 1.5 V core; operating frequency 15-160 MHz; flux 1e5-2e7 p/cm2/s; runs to 1e7 ions/cm2 or until a destructive/functional event.",
+          "source_quotes": [
+            {
+              "quote": "During our experiment, no Single Event latchup events occurred, yielding a threshold SEL LET for latchup of > 74.5 MeV\u2022cm2/mg.",
+              "page": 51
+            },
+            {
+              "quote": "Facility: Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune). Flux: 1.0x105 to 2.0x107 particles/cm2/s | Fluence: All tests were run to 1 x 107 p/cm2 or until destructive or functional events occurred.",
+              "page": 50
+            },
+            {
+              "quote": "Table 24: LET Table | Ion Energy (MEV/Nucleon) LET (MeV*cm2/mg) 0\u00b0 LET (MeV*cm2/mg) 45\u00b0 | Ne 15 2,8 5.6 | Ar 15 8.5 12.6 | Cu 15 20.3 | Kr 15 28.7 40.73 | Xe 15 52.7 75.09",
+              "page": 51
+            },
+            {
+              "quote": "Test Temperature: Room Temperature | Operating Frequency: 15 MHZ to 160MHZ | Power Supply Voltage: 3.3v I/O and 1.5V Core.",
+              "page": 51
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 28.7,
+          "let_threshold_upper_mev_cm2_mg": 40.73,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Destructive failure of the antifuse/flash REPROGRAMMING circuitry. After roughly 5 Mrad of high-LET exposure (3-7 test runs at Xe LET 52.7), devices remained fully functional in their existing configuration but could no longer be reconfigured; on attempting reconfiguration the design is erased and the device becomes unusable. Not observed at LETs from 2.8 to 28 MeV*cm2/mg (Phase I second trip). Reproduced in Phase II with new devices for LET > 40. No annealing recovery. Reconfiguration occurred only with the beam off.",
+          "source_quotes": [
+            {
+              "quote": "Hence, it was only the reprogramming circuitry that would cause the device to fail. No devices annealed. This is assumed to be a destructive event that only occurs at relatively high LET values: > 40 MeVcm2/mg.",
+              "page": 52
+            },
+            {
+              "quote": "Device reprogramming failures were observed with LET>40MeV*cm2/mg. Attempts to re-program the dead devices have been performed to determine if there are annealing effects. It is interesting to note that, devices that will not reprogram with one particular design may reprogram with another (and be fully functional). However, this is not always the case, some devices are not able to be reprogrammed at all. This reprogramming effect was not observed at lower LET values.",
+              "page": 53
+            },
+            {
+              "quote": "Only lower LET values were used during heavy ion testing (2.8MeV*cm2/mg \u2013 28MeV*cm2/mg). Although no attempts to reprogram were performed on test-site, once the devices were returned to the REAG lab, reprogramming tests were performed. The objective was to further investigate potential programming damage after heavy-ion beam exposure. No upsets were observed.",
+              "page": 52
+            },
+            {
+              "quote": "Facility: Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune). Flux: 1.0x105 to 2.0x107 particles/cm2/s | Fluence: All tests were run to 1 x 107 p/cm2 or until destructive or functional events occurred.",
+              "page": 50
+            },
+            {
+              "quote": "Table 24: LET Table | Ion Energy (MEV/Nucleon) LET (MeV*cm2/mg) 0\u00b0 LET (MeV*cm2/mg) 45\u00b0 | Ne 15 2,8 5.6 | Ar 15 8.5 12.6 | Cu 15 20.3 | Kr 15 28.7 40.73 | Xe 15 52.7 75.09",
+              "page": 51
+            },
+            {
+              "quote": "Test Temperature: Room Temperature | Operating Frequency: 15 MHZ to 160MHZ | Power Supply Voltage: 3.3v I/O and 1.5V Core.",
+              "page": 51
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.5e-09,
+          "xs_at_let_mev_cm2_mg": 2.8,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Windowed Shift Register (WSR) test structure, NO mitigation (No-TMR). Cross-section per bit at the threshold LET. SEU rate is INVERSELY proportional to frequency; dominant contributors are DFFs at low-to-medium LET and global routes at high LET. Texas A&M 15 MeV/amu tune, Ne/Ar/Cu/Kr/Xe at 0 and 45 deg; room temperature; 3.3 V I/O and 1.5 V core; operating frequency 15-160 MHz; flux 1e5-2e7 p/cm2/s; runs to 1e7 ions/cm2 or until a destructive/functional event.",
+          "source_quotes": [
+            {
+              "quote": "Table 25: WSR SEU Error Response | No-TMR | 2.8MeVcm2/mg  \u03c3SEULETTH=2.5e-9cm2/bit | Inversely Proportional | DFFs with low to medium LET values; global routes at high LETs | LTMR | \u22488.6MeVcm2/mg  \u03c3SEULETTH=1.56e-11cm2/bit | Directly proportional | Combinatorial logic; global routes at high LETs",
+              "page": 95
+            },
+            {
+              "quote": "Facility: Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune). Flux: 1.0x105 to 2.0x107 particles/cm2/s | Fluence: All tests were run to 1 x 107 p/cm2 or until destructive or functional events occurred.",
+              "page": 50
+            },
+            {
+              "quote": "Table 24: LET Table | Ion Energy (MEV/Nucleon) LET (MeV*cm2/mg) 0\u00b0 LET (MeV*cm2/mg) 45\u00b0 | Ne 15 2,8 5.6 | Ar 15 8.5 12.6 | Cu 15 20.3 | Kr 15 28.7 40.73 | Xe 15 52.7 75.09",
+              "page": 51
+            },
+            {
+              "quote": "Test Temperature: Room Temperature | Operating Frequency: 15 MHZ to 160MHZ | Power Supply Voltage: 3.3v I/O and 1.5V Core.",
+              "page": 51
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 8.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.56e-11,
+          "xs_at_let_mev_cm2_mg": 8.6,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "WSR test structure with Local TMR (LTMR - DFFs triplicated only). Report gives the threshold as approximately 8.6 MeV*cm2/mg. SEU rate is DIRECTLY proportional to frequency; dominant contributors are combinatorial logic and, at high LET, global routes. Texas A&M 15 MeV/amu tune, Ne/Ar/Cu/Kr/Xe at 0 and 45 deg; room temperature; 3.3 V I/O and 1.5 V core; operating frequency 15-160 MHz; flux 1e5-2e7 p/cm2/s; runs to 1e7 ions/cm2 or until a destructive/functional event.",
+          "source_quotes": [
+            {
+              "quote": "Table 25: WSR SEU Error Response | No-TMR | 2.8MeVcm2/mg  \u03c3SEULETTH=2.5e-9cm2/bit | Inversely Proportional | DFFs with low to medium LET values; global routes at high LETs | LTMR | \u22488.6MeVcm2/mg  \u03c3SEULETTH=1.56e-11cm2/bit | Directly proportional | Combinatorial logic; global routes at high LETs",
+              "page": 95
+            },
+            {
+              "quote": "Facility: Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune). Flux: 1.0x105 to 2.0x107 particles/cm2/s | Fluence: All tests were run to 1 x 107 p/cm2 or until destructive or functional events occurred.",
+              "page": 50
+            },
+            {
+              "quote": "Table 24: LET Table | Ion Energy (MEV/Nucleon) LET (MeV*cm2/mg) 0\u00b0 LET (MeV*cm2/mg) 45\u00b0 | Ne 15 2,8 5.6 | Ar 15 8.5 12.6 | Cu 15 20.3 | Kr 15 28.7 40.73 | Xe 15 52.7 75.09",
+              "page": 51
+            },
+            {
+              "quote": "Test Temperature: Room Temperature | Operating Frequency: 15 MHZ to 160MHZ | Power Supply Voltage: 3.3v I/O and 1.5V Core.",
+              "page": 51
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-08,
+          "xs_at_let_mev_cm2_mg": 2.8,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Counter array test structure, NO mitigation (No-TMR). Frequency effect not significant; dominant contributors are DFFs at low-to-medium LET and global routes at high LET. Texas A&M 15 MeV/amu tune, Ne/Ar/Cu/Kr/Xe at 0 and 45 deg; room temperature; 3.3 V I/O and 1.5 V core; operating frequency 15-160 MHz; flux 1e5-2e7 p/cm2/s; runs to 1e7 ions/cm2 or until a destructive/functional event.",
+          "source_quotes": [
+            {
+              "quote": "Table 26: Counter SEU Error Response | No-TMR | <2.8MeVcm2/mg  \u03c3SEULETTH=1.5e-8cm2/bit | Not significant | DFFs with low to medium LET values; global routes at high LETs | LTMR | \u22482.8MeVcm2/mg  \u03c3SEULETTH=1.5e-11cm2/bit | Directly proportional | Combinatorial logic with low to medium LET values; global routes at high LETs | DTMR | \u224812.1MeVcm2/mg; \u03c3SEULETTH=6e-11cm2/bit | Not significant | Global routes",
+              "page": 95
+            },
+            {
+              "quote": "Facility: Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune). Flux: 1.0x105 to 2.0x107 particles/cm2/s | Fluence: All tests were run to 1 x 107 p/cm2 or until destructive or functional events occurred.",
+              "page": 50
+            },
+            {
+              "quote": "Table 24: LET Table | Ion Energy (MEV/Nucleon) LET (MeV*cm2/mg) 0\u00b0 LET (MeV*cm2/mg) 45\u00b0 | Ne 15 2,8 5.6 | Ar 15 8.5 12.6 | Cu 15 20.3 | Kr 15 28.7 40.73 | Xe 15 52.7 75.09",
+              "page": 51
+            },
+            {
+              "quote": "Test Temperature: Room Temperature | Operating Frequency: 15 MHZ to 160MHZ | Power Supply Voltage: 3.3v I/O and 1.5V Core.",
+              "page": 51
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-11,
+          "xs_at_let_mev_cm2_mg": 2.8,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Counter array with Local TMR (LTMR). Report gives the threshold as approximately 2.8 MeV*cm2/mg. SEU rate DIRECTLY proportional to frequency; dominant contributors are combinatorial logic at low-to-medium LET and global routes at high LET. Texas A&M 15 MeV/amu tune, Ne/Ar/Cu/Kr/Xe at 0 and 45 deg; room temperature; 3.3 V I/O and 1.5 V core; operating frequency 15-160 MHz; flux 1e5-2e7 p/cm2/s; runs to 1e7 ions/cm2 or until a destructive/functional event.",
+          "source_quotes": [
+            {
+              "quote": "Table 26: Counter SEU Error Response | No-TMR | <2.8MeVcm2/mg  \u03c3SEULETTH=1.5e-8cm2/bit | Not significant | DFFs with low to medium LET values; global routes at high LETs | LTMR | \u22482.8MeVcm2/mg  \u03c3SEULETTH=1.5e-11cm2/bit | Directly proportional | Combinatorial logic with low to medium LET values; global routes at high LETs | DTMR | \u224812.1MeVcm2/mg; \u03c3SEULETTH=6e-11cm2/bit | Not significant | Global routes",
+              "page": 95
+            },
+            {
+              "quote": "Facility: Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune). Flux: 1.0x105 to 2.0x107 particles/cm2/s | Fluence: All tests were run to 1 x 107 p/cm2 or until destructive or functional events occurred.",
+              "page": 50
+            },
+            {
+              "quote": "Table 24: LET Table | Ion Energy (MEV/Nucleon) LET (MeV*cm2/mg) 0\u00b0 LET (MeV*cm2/mg) 45\u00b0 | Ne 15 2,8 5.6 | Ar 15 8.5 12.6 | Cu 15 20.3 | Kr 15 28.7 40.73 | Xe 15 52.7 75.09",
+              "page": 51
+            },
+            {
+              "quote": "Test Temperature: Room Temperature | Operating Frequency: 15 MHZ to 160MHZ | Power Supply Voltage: 3.3v I/O and 1.5V Core.",
+              "page": 51
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 12.1,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6e-11,
+          "xs_at_let_mev_cm2_mg": 12.1,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Counter array with Distributed TMR (DTMR - all functional logic triplicated except global routes). Report gives the threshold as approximately 12.1 MeV*cm2/mg. Frequency effect not significant; the residual error source is global routes. Texas A&M 15 MeV/amu tune, Ne/Ar/Cu/Kr/Xe at 0 and 45 deg; room temperature; 3.3 V I/O and 1.5 V core; operating frequency 15-160 MHz; flux 1e5-2e7 p/cm2/s; runs to 1e7 ions/cm2 or until a destructive/functional event.",
+          "source_quotes": [
+            {
+              "quote": "Table 26: Counter SEU Error Response | No-TMR | <2.8MeVcm2/mg  \u03c3SEULETTH=1.5e-8cm2/bit | Not significant | DFFs with low to medium LET values; global routes at high LETs | LTMR | \u22482.8MeVcm2/mg  \u03c3SEULETTH=1.5e-11cm2/bit | Directly proportional | Combinatorial logic with low to medium LET values; global routes at high LETs | DTMR | \u224812.1MeVcm2/mg; \u03c3SEULETTH=6e-11cm2/bit | Not significant | Global routes",
+              "page": 95
+            },
+            {
+              "quote": "Facility: Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune). Flux: 1.0x105 to 2.0x107 particles/cm2/s | Fluence: All tests were run to 1 x 107 p/cm2 or until destructive or functional events occurred.",
+              "page": 50
+            },
+            {
+              "quote": "Table 24: LET Table | Ion Energy (MEV/Nucleon) LET (MeV*cm2/mg) 0\u00b0 LET (MeV*cm2/mg) 45\u00b0 | Ne 15 2,8 5.6 | Ar 15 8.5 12.6 | Cu 15 20.3 | Kr 15 28.7 40.73 | Xe 15 52.7 75.09",
+              "page": 51
+            },
+            {
+              "quote": "Test Temperature: Room Temperature | Operating Frequency: 15 MHZ to 160MHZ | Power Supply Voltage: 3.3v I/O and 1.5V Core.",
+              "page": 51
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-08,
+          "xs_at_let_mev_cm2_mg": 2.8,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Error BURSTS attributed to global-route (clock tree) SETs, NO mitigation (No-TMR). Cross-section per device. Frequency effect not significant. Texas A&M 15 MeV/amu tune, Ne/Ar/Cu/Kr/Xe at 0 and 45 deg; room temperature; 3.3 V I/O and 1.5 V core; operating frequency 15-160 MHz; flux 1e5-2e7 p/cm2/s; runs to 1e7 ions/cm2 or until a destructive/functional event.",
+          "source_quotes": [
+            {
+              "quote": "Table 27: Burst (Global Routes) SEU Error Response | No-TMR | <2.8MeVcm2/mg; \u03c3SEULETTH=5e-8cm2/device | Not significant | LTMR | <3.9MeVcm2/mg; \u03c3SEULETTH=5e-8cm2/device | Directly proportional | DTMR | <8.6MeVcm2/mg; \u03c3SEULETTH=1e-7cm2/device | Not significant | Global routes",
+              "page": 95
+            },
+            {
+              "quote": "Facility: Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune). Flux: 1.0x105 to 2.0x107 particles/cm2/s | Fluence: All tests were run to 1 x 107 p/cm2 or until destructive or functional events occurred.",
+              "page": 50
+            },
+            {
+              "quote": "Table 24: LET Table | Ion Energy (MEV/Nucleon) LET (MeV*cm2/mg) 0\u00b0 LET (MeV*cm2/mg) 45\u00b0 | Ne 15 2,8 5.6 | Ar 15 8.5 12.6 | Cu 15 20.3 | Kr 15 28.7 40.73 | Xe 15 52.7 75.09",
+              "page": 51
+            },
+            {
+              "quote": "Test Temperature: Room Temperature | Operating Frequency: 15 MHZ to 160MHZ | Power Supply Voltage: 3.3v I/O and 1.5V Core.",
+              "page": 51
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 3.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-08,
+          "xs_at_let_mev_cm2_mg": 3.9,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Error BURSTS attributed to global-route SETs, Local TMR (LTMR). Cross-section per device. Burst rate DIRECTLY proportional to frequency. Texas A&M 15 MeV/amu tune, Ne/Ar/Cu/Kr/Xe at 0 and 45 deg; room temperature; 3.3 V I/O and 1.5 V core; operating frequency 15-160 MHz; flux 1e5-2e7 p/cm2/s; runs to 1e7 ions/cm2 or until a destructive/functional event.",
+          "source_quotes": [
+            {
+              "quote": "Table 27: Burst (Global Routes) SEU Error Response | No-TMR | <2.8MeVcm2/mg; \u03c3SEULETTH=5e-8cm2/device | Not significant | LTMR | <3.9MeVcm2/mg; \u03c3SEULETTH=5e-8cm2/device | Directly proportional | DTMR | <8.6MeVcm2/mg; \u03c3SEULETTH=1e-7cm2/device | Not significant | Global routes",
+              "page": 95
+            },
+            {
+              "quote": "Facility: Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune). Flux: 1.0x105 to 2.0x107 particles/cm2/s | Fluence: All tests were run to 1 x 107 p/cm2 or until destructive or functional events occurred.",
+              "page": 50
+            },
+            {
+              "quote": "Table 24: LET Table | Ion Energy (MEV/Nucleon) LET (MeV*cm2/mg) 0\u00b0 LET (MeV*cm2/mg) 45\u00b0 | Ne 15 2,8 5.6 | Ar 15 8.5 12.6 | Cu 15 20.3 | Kr 15 28.7 40.73 | Xe 15 52.7 75.09",
+              "page": 51
+            },
+            {
+              "quote": "Test Temperature: Room Temperature | Operating Frequency: 15 MHZ to 160MHZ | Power Supply Voltage: 3.3v I/O and 1.5V Core.",
+              "page": 51
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 8.6,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Error BURSTS attributed to global-route SETs, Distributed TMR (DTMR). Cross-section per device. Frequency effect not significant; global routes are the sole remaining error source because GTMR (global-route triplication) is infeasible in this device due to clock-tree skew. Texas A&M 15 MeV/amu tune, Ne/Ar/Cu/Kr/Xe at 0 and 45 deg; room temperature; 3.3 V I/O and 1.5 V core; operating frequency 15-160 MHz; flux 1e5-2e7 p/cm2/s; runs to 1e7 ions/cm2 or until a destructive/functional event.",
+          "source_quotes": [
+            {
+              "quote": "Table 27: Burst (Global Routes) SEU Error Response | No-TMR | <2.8MeVcm2/mg; \u03c3SEULETTH=5e-8cm2/device | Not significant | LTMR | <3.9MeVcm2/mg; \u03c3SEULETTH=5e-8cm2/device | Directly proportional | DTMR | <8.6MeVcm2/mg; \u03c3SEULETTH=1e-7cm2/device | Not significant | Global routes",
+              "page": 95
+            },
+            {
+              "quote": "Facility: Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune). Flux: 1.0x105 to 2.0x107 particles/cm2/s | Fluence: All tests were run to 1 x 107 p/cm2 or until destructive or functional events occurred.",
+              "page": 50
+            },
+            {
+              "quote": "Table 24: LET Table | Ion Energy (MEV/Nucleon) LET (MeV*cm2/mg) 0\u00b0 LET (MeV*cm2/mg) 45\u00b0 | Ne 15 2,8 5.6 | Ar 15 8.5 12.6 | Cu 15 20.3 | Kr 15 28.7 40.73 | Xe 15 52.7 75.09",
+              "page": 51
+            },
+            {
+              "quote": "Test Temperature: Room Temperature | Operating Frequency: 15 MHZ to 160MHZ | Power Supply Voltage: 3.3v I/O and 1.5V Core.",
+              "page": 51
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-08,
+          "xs_at_let_mev_cm2_mg": 2.8,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "DSP block test structure, NO mitigation (No-TMR). Cross-section per bit. Frequency effect not significant; dominant contributors are DFFs at low-to-medium LET and global routes at high LET. Texas A&M 15 MeV/amu tune, Ne/Ar/Cu/Kr/Xe at 0 and 45 deg; room temperature; 3.3 V I/O and 1.5 V core; operating frequency 15-160 MHz; flux 1e5-2e7 p/cm2/s; runs to 1e7 ions/cm2 or until a destructive/functional event.",
+          "source_quotes": [
+            {
+              "quote": "Table 28: DSP SEU Error Response | No-TMR | <2.8MeVcm2/mg  \u03c3SEULETTH=1.5e-8cm2/bit | Not significant | DFFs with low to medium LET values; global routes at high LETs",
+              "page": 96
+            },
+            {
+              "quote": "Facility: Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune). Flux: 1.0x105 to 2.0x107 particles/cm2/s | Fluence: All tests were run to 1 x 107 p/cm2 or until destructive or functional events occurred.",
+              "page": 50
+            },
+            {
+              "quote": "Table 24: LET Table | Ion Energy (MEV/Nucleon) LET (MeV*cm2/mg) 0\u00b0 LET (MeV*cm2/mg) 45\u00b0 | Ne 15 2,8 5.6 | Ar 15 8.5 12.6 | Cu 15 20.3 | Kr 15 28.7 40.73 | Xe 15 52.7 75.09",
+              "page": 51
+            },
+            {
+              "quote": "Test Temperature: Room Temperature | Operating Frequency: 15 MHZ to 160MHZ | Power Supply Voltage: 3.3v I/O and 1.5V Core.",
+              "page": 51
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "All cross-sections recorded here are the summary values printed in Tables 25-28 (Section 11) as 'sigma_SEU at LET_TH'. They are cross-sections AT the threshold LET, not saturated cross-sections; the report presents no saturated values and the plotted curves are still rising at the highest LET.",
+        "Tables 25-28 do not state the operating frequency at which each sigma_SEU_LETTH was taken, although most plotted curves in Section 10 are at 100 MHz and the campaign spanned 15-160 MHz. The frequency for each summary value is therefore unspecified.",
+        "The report quotes an SEL threshold of '> 74.5 MeV*cm2/mg' while Table 24 gives the maximum effective LET as 75.09 (Xe at 45 deg); the 74.5 figure is not derivable from Table 24.",
+        "Table 24 prints the Ne 0 deg LET as '2,8' (comma) - read as 2.8 - and its 45 deg value as 5.6, while the LET tables in the companion LTC1864L report and the plotted data in this report use 3.96 for Ne at 45 deg. Cu has no 45 deg entry.",
+        "Counter-intuitive result in Table 27: the burst (global-route) cross-section per device is 5e-8 for both No-TMR and LTMR and RISES to 1e-7 for DTMR, i.e. stronger mitigation does not reduce the global-route burst cross-section. The report explains this as global routes being unhardened and GTMR being infeasible because of ProASIC3 clock-tree skew.",
+        "Thresholds marked '<' in Tables 26-28 are recorded as bound 'upper_bound' (upsets observed at the lowest LET tested, 2.8). Thresholds marked with an approximate sign are recorded as bound 'measured' with the approximate value.",
+        "The reprogramming failure is a destructive event whose LET threshold is stated only as '> 40 MeV*cm2/mg'; it is recorded as bracketed between 28.7 (highest LET at which reprogramming still worked, Phase I second trip) and 40.73 (Kr at 45 deg, the lowest tabulated LET above 40).",
+        "This is a very large report (96 pages) whose Section 10 contains dozens of cross-section-vs-LET and cross-section-vs-frequency plots for individual WSR/counter/DSP variants, data patterns and frequencies. Only the author's own numeric summary (Tables 25-28) plus the SEL and reprogramming results are extracted; the individual plotted curves are not transcribed.",
+        "Sample size is not stated; multiple devices were used across Phase I (two trips, 05/2010 and 08/2010) and Phase II (08/2011), with devices replaced after 10 Mrad."
+      ],
+      "notes": "Phase II of a multi-phase NEPP/REAG evaluation. Key findings: no SEL up to an effective LET of 74.5 MeV*cm2/mg; a DESTRUCTIVE reprogramming failure above ~40 MeV*cm2/mg (the report recommends that the ProASIC3 not be reconfigured in flight); global routes are unhardened and dominate the error response of every mitigation strategy at high LET, with LTMR and DTMR error cross-sections converging as LET increases. No-TMR WSR sigma_SEU is inversely proportional to frequency while LTMR sigma_SEU is directly proportional, consistent with a shift from DFF-dominated to SET-dominated upsets. Data input pattern (checkerboard, all-zeros, all-ones) did not significantly affect sigma_SEU. Per-bit normalised cross-sections of the complex structures (counters, DSP) were statistically equivalent, supporting extrapolation to real designs."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

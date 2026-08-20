@@ -1,0 +1,62 @@
+{
+  "document": {
+    "reference": "tid/PPM-97-007.pdf",
+    "title": "Radiation Report on: LM101A(M38510/10103BPA) - Marshal Space Flight Center/ACIS",
+    "date": "1996-12-20",
+    "document_number": "PPM-97-007",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co-60 gamma ray source (GSFC); electrical testing on an A540 tester",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "LM101A",
+      "manufacturer": "National",
+      "function": "Op Amp",
+      "technology": "Bipolar",
+      "lot_date_code": "9511",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All 6 biased radiation samples (SN 262-267) passed every electrical test at every irradiation step, through 30 krad cumulative - the highest level applied. Irradiated under bias per Figure 1: +VCC = +15 VDC, -VCC = -15 VDC, R1 = 100 kOhm 1/4 W 5%, RL = 10 kOhm 1/4 W 5%, C = 30 uF +/-10%, 8-pin DIP. Scope is the full Table III parameter set (Plus_Icc, Minus_Icc, IIOS_0V, CMRR, Plus_PSRR, Minus_PSRR, P_VOUT_2K, N_VOUT_2K, P_AOL, N_AOL, V_offset, p_iib, n_iib, +/-Slew Rate) against the manufacturer's pre-irradiation data-sheet limits.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0111, 0.0694],
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All parts passed initial electrical measurements. All parts passed all electrical tests throughout all irradiation steps.", "page": 1},
+            {"quote": "No significant degradation was observed in any parameter throughout all irradiation and annealing steps.", "page": 1},
+            {"quote": "The total dose testing was performed using a 60Co gamma ray source. During the radiation testing, four parts were irradiated under bias (see Figure 1 for bias configuration) and two parts were used as control samples. The total dose radiation levels were 2.5, 5, 7.5, 10, 15, 20 and 30 krads*. The dose rate was between 0.04 and 0.25 krads/hour (see Table II for radiation schedule).", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Sample-size contradiction: the narrative says 'four parts were irradiated under bias', but Table I lists six biased radiation samples (SN 262-267), Figure 1 states 'sample size: 6', and Table IV note 1 says the means were 'calculated over the six parts irradiated in this testing'. Recorded as 6; the narrative's 'four' is the outlier.",
+        "Part-number contradiction: the memo header and Figure 1 give the project part as M38510/10103BPA (JM38510/10103BPA), but Table I gives 'Project Part Number: JM38510/13501SGX'. The generic LM101A is consistent everywhere. Recorded generic part number is LM101A.",
+        "The narrative refers to 'all irradiation and annealing steps' and to Table IV providing 'functional test results ... for both biased and unbiased parts', but Table II schedules no annealing step, Table IV contains no functional-test rows (all 15 rows are parametric), and Table I lists no unbiased radiation samples. These appear to be boilerplate carried over from another report; no annealing, functional or unbiased-part records were created.",
+        "Parametric drift within spec, contradicting the narrative's 'no significant degradation': Table IV shows +Slew Rate falling from 7.0 to 3.3 V/us (spec 0.3 V/us min) and input bias currents roughly doubling (p_iib 18.4 to 37.9 nA, n_iib 18.6 to 38.6 nA; spec 1.0-75 nA) from initial to 30 krad. Open-loop gains rose (P_AOL 269 to 382 V/mV). All remain inside the Table III limits, so the at_least 30 krad conclusion stands, but the part is not degradation-free.",
+        "Table IV note 4: slew-rate measurements were made only initially and after the final radiation exposure, as bench tests - so there are no intermediate-dose slew-rate points.",
+        "Table IV note 3: the test data after the 2.5 and 7.5 krad steps is not tabulated ('available on request'); Table IV columns are Initial, 5, 10, 15, 20 and 30 krad only.",
+        "Table III limits are the manufacturer's PRE-irradiation data-sheet limits: 'No post-irradiation limits were provided by the manufacturer at the time these tests were performed.' Table I footnote adds 'No radiation tolerance/hardness was guaranteed by the manufacturer for this part.'",
+        "Table II typos: the 7.5 krad step's measurement line is labelled 'POST-10 KRAD ELECTRICAL MEASUREMENT', and the event numbering repeats '4)' for both the 7.5 and 10 krad steps.",
+        "Document is dated Dec. 20, 1996 but numbered PPM-97-007; test dates in Table II run 11/25/96 to 12/18/96. Recorded date is as printed.",
+        "Table IV minus signs are faint in the scan on the IIOS_0V row at the 5 and 10 krad columns and on the V_offset row at 30 krad; the monotonic trends imply negative values. No numeric Table IV value is reported as a record, so this does not affect any extracted number."
+      ],
+      "notes": "8 parts tested: 6 irradiated under bias (SN 262-267), 2 controls (SN 260, 261). Package 8-pin DIP. Project: Marshall Space Flight Center / ACIS; Control No. 15539, Charge No. EE71378. Test engineer S. Norris. Dose steps 2.5, 5, 7.5, 10, 15, 20, 30 krad(Si) cumulative at 0.04-0.25 krad/hour, no annealing performed. Testing stopped at 30 krad with every part still in spec, so the tolerance is bounded from below only - the part's actual failure level is above 30 krad(Si) and was not determined. Note the low dose rates used (0.04-0.25 krad/hr): this is a bipolar op amp and therefore an ELDRS candidate, but the report performs no dose-rate comparison."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

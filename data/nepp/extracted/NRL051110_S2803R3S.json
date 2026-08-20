@@ -1,0 +1,102 @@
+{
+  "document": {
+    "reference": "NRL051110_S2803R3S.pdf",
+    "title": "Laser Test of the S2803R3S DC/DC Converter",
+    "date": "2010-05-11",
+    "document_number": "NRL051110_S2803R3S",
+    "authors": [
+      "Anthony B. Sanders",
+      "Jonathan Pellish",
+      "Hak S. Kim",
+      "Anthony Phan"
+    ],
+    "test_facility": "Naval Research Laboratory pulsed laser facility, one-photon absorption",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "S2803R3S",
+      "manufacturer": "International Rectifier (IR)",
+      "function": "DC/DC Converter, 28 V input, 3.3 V output, radiation-hardened S-Series",
+      "technology": "Hybrid DC-DC converter",
+      "lot_date_code": "0324",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": 0.15,
+          "set_duration_us": 100.0,
+          "provenance": "measured",
+          "condition": "WORST-CASE single event transient on the 3.3 V output under one-photon-absorption pulsed laser illumination of active regions inside the device. Vin = 28 V, Vout = 3.3 V, room temperature, output loading 30% (Isupply 174 mA) and 70% (Isupply 313-315 mA). Scope trigger threshold 250 mV. Amplitude is a peak of approximately ±150 mV with approximately 100 μs duration. Laser: 590 nm one-photon absorption at NRL. Report states the transient can be mitigated with an output filter.",
+          "source_quotes": [
+            {
+              "quote": "A summary of results are plotted in Chart 1 below. The devices were exposed to a one photon absorption laser beam. Transient observations were taken on active regions inside of the device. The worse case peak transient was observed at +/- 150mV with approximately 100us duration that can be mitigated with a filter. This device is suitable for space applications in conjunction with appropriate filer circuitry.",
+              "page": 5
+            },
+            {
+              "quote": "Figure 4. Typical Peak Transient of approx < +/- 150mV with 100us",
+              "page": 5
+            },
+            {
+              "quote": "Test Temperature: Room Temperature\nBias conditions  Vin = 28V, Vout = 3.3V\n\n            Vsupply (V)  Isupply (mA)  Vin (V)  Loading %\n DUT 1         3.3          174          28V        30\n DUT 2         3.3          174          28V        30\n DUT 1         3.3          313          28V        70\n DUT 2         3.3          315          28V        70\n\nTable 1: Test conditions",
+              "page": 2
+            },
+            {
+              "quote": "each of the two device outputs will display on the digital scope, which is set to trigger on voltages that are above or below a predetermined threshold (set to 250 mV)",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Laser SET test: there is NO LET and no heavy-ion or proton exposure in this document, so all LET and cross-section fields are correctly null (v2.7 addendum on laser SET tests).",
+        "The laser pulse energy is NOT stated anywhere in the report, so laser_pulse_energy_pj is null. Only the wavelength class ('One-Photon-Absorption') is given; even the wavelength and pulse width are absent from this report.",
+        "Internal inconsistency: the results text says the worst-case peak transient 'was observed at +/- 150mV', while the Figure 4 caption says 'approx < +/- 150mV' (i.e. a bound rather than a measurement). Recorded as 150 mV with medium confidence.",
+        "Contradiction between the stated trigger threshold and the reported transient: the scope was 'set to trigger on voltages that are above or below a predetermined threshold (set to 250 mV)', yet the worst-case transient reported is ±150 mV, which is below that trigger level. The report does not reconcile this.",
+        "The plotted waveform in Figure 4 spans roughly -0.13 V to +0.06 V over about 400 μs of record; the ~100 μs duration figure is the report's own characterisation.",
+        "No per-condition breakdown of SET amplitude or rate is given: results are not separated by DUT, by 30% vs 70% loading, or by strike location, and no cross section or event count is reported. Only the single worst-case transient is extractable.",
+        "No destructive events are reported, but the report also never states explicitly that none occurred; the stated scope of the test is 'single event destructive and transient susceptibility' and the conclusion is that the device is suitable for space applications with filtering.",
+        "No TID or displacement damage testing in this document."
+      ],
+      "notes": "Laser Test Report V2.0, test date May 11, 2010, at the Naval Research Laboratory, Washington DC. Performed for the Magnetospheric Multiscale (MMS) project of NASA's Solar Terrestrial Probes Program. Two DUTs, S/N 0310117 and S/N 0310118, both D/C 0324. Parameters of interest: power supply currents and output voltage. Test setup: 4-channel supply, electronic load, DUT board, GPIB-controlled instruments and a digital scope for transient capture."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

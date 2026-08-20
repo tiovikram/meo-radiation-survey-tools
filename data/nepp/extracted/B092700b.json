@@ -1,0 +1,103 @@
+{
+  "document": {
+    "reference": "B092700b.pdf",
+    "title": "SYNOPSIS V1.0: Heavy Ion Latch-up Test Results for the Analog Devices ADG704 Multiplexer",
+    "date": "2000-10-11",
+    "document_number": null,
+    "authors": ["Ray Ladbury", "Robert Reed", "Jim Forney", "Chris Palor"],
+    "test_facility": "Brookhaven National Laboratory Single Event Upset Test Facility",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "ADG704",
+      "manufacturer": "Analog Devices",
+      "function": "Low-voltage (1.8 to 5 V) quad CMOS multiplexer",
+      "technology": "CMOS, 0.6 um process (ADI Limerick, Ireland)",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 23.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.0e-06,
+          "xs_at_let_mev_cm2_mg": 23.0,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Room temperature, worst-case supply voltage Vcc = 5.0 V; effective LET obtained by tilting the beam (base ions Cl 11.4, Br 37.4, I 59.8 MeVcm2/mg); equivalent normal-incidence fluence of at least 1e7 ions/cm2 per condition unless an SEL occurred; read from the ADG704 cross-section plot",
+          "source_quotes": [
+            {"quote": "The figure below shows the device SEL cross section for the ADG704 at various effective LETs. LETs other than those in the table in Section III were obtained by changing the angle of incidence of the beam relative to the DUT. The data crossed by a solid horizontal line indicate that no latchup events where observed during the exposure, i.e. limiting cross section.", "page": 2},
+            {"quote": "ADG704 [cross-section plot, Cross Section (cm2) 1.0E-08 to 1.0E-03 versus LET (MeVcm2/mg) 0 to 70]", "page": 3},
+            {"quote": "Tests were performed to screen for susceptibility to latch-up and measure latch-up sensitivity as a function of supply voltage and particle LET. The parts were tested at room temperature, but at their worst case levels for the supply voltage (Vcc = 5.0 V).", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-04,
+          "xs_at_let_mev_cm2_mg": 59.8,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Room temperature, Vcc = 5.0 V, I ion at normal incidence (LET 59.8 MeVcm2/mg). Highest SEL cross section point on the plot; the curve is still rising at the maximum LET so this is not a saturated cross section. Other points at the same LET span approximately 9e-6 to 1e-4 cm2.",
+          "source_quotes": [
+            {"quote": "ADG704 [cross-section plot, Cross Section (cm2) 1.0E-08 to 1.0E-03 versus LET (MeVcm2/mg) 0 to 70]", "page": 3},
+            {"quote": "Ion  LET (MeVcm2/mg): Cl 11.4, Br 37.4, I 59.8", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.0e-05,
+          "xs_at_let_mev_cm2_mg": 37.4,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Room temperature, Vcc = 5.0 V, Br ion at normal incidence (LET 37.4 MeVcm2/mg). Three points are plotted near this LET spanning approximately 1.4e-5 to 9.5e-5 cm2; 5e-5 is recorded as the mid value.",
+          "source_quotes": [
+            {"quote": "ADG704 [cross-section plot, Cross Section (cm2) 1.0E-08 to 1.0E-03 versus LET (MeVcm2/mg) 0 to 70]", "page": 3},
+            {"quote": "In general, the REA group does not recommend the use of devices in space flight applications that experience an SEL at an LET less than or equal to 37 MeV cm2 / mg.", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "read from the ADG704 SEL cross-section plot on page 3, plot only - no tabulated cross sections are given anywhere in the report; all values 2 significant figures",
+        "the report states that points crossed by a solid horizontal line are limiting (no-event) cross sections, but the horizontal lines are not resolvable in the reproduction, so it cannot be determined which of the two lowest-LET points (approximately 1.0e-7 at LET 11.4 and approximately 1.2e-7 at LET 16) are limiting rather than measured. Those two points are therefore NOT recorded.",
+        "the SEL threshold is bounded above at 23 MeVcm2/mg because events are clearly present there; the true threshold may be lower (11-16 MeVcm2/mg) if the lowest points are real events",
+        "supply-current measurement accuracy is annotated '100 pA (??)' in the source document"
+      ],
+      "notes": "Latchup detection was by a sudden supply-current increase above a preset limiting current IL, followed by power cycling and a functionality check; the DUT functionality information was recorded only in the run log, not to file. The REA group does not recommend flight use of parts that latch at LET <= 37 MeVcm2/mg, which this part does."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "No lot date code, no test date for the exposures other than 'TEST DATE: September 27, 2000'.",
+      "Cross-section data exist only as a plot; all cross sections are figure-derived with low confidence."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

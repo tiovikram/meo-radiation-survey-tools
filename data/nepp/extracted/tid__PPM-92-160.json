@@ -1,0 +1,93 @@
+{
+  "document": {
+    "reference": "tid/PPM-92-160.pdf",
+    "title": "Radiation Report on GGS/WIND/3D PLASMA Project Part No. AD711TQ/883B (control no. 6295)",
+    "date": "1992-05-19",
+    "document_number": "PPM-92-160",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray source (GSFC)",
+    "modality": "scanned",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "AD711TQ/883B",
+      "manufacturer": "Analog Devices",
+      "function": "Op Amp",
+      "technology": "BiFET",
+      "lot_date_code": "9011A",
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Input bias currents Ib+(0V), Ib-(0V) and Ibias(0V) at VCM = 0 V, specification +/- 50 pA. Passed at 5 krad (26.15, 27.59, 26.87 pA); at 10 krad marginally exceeded (<= 5% over) with 52.36, 54.29, 53.32 pA. Irradiated and annealed under bias per Figure 1: +VCC = +15.0 +/- 0.5 V, -VCC = -15.0 +/- 0.5 V, inverting configuration with RIN and RF, load RL.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0139, 0.0306],
+          "annealing": "168 hours at +25 C under bias after the 20 krad step; some recovery in Ib+(0V), Ib-(0V) and Ibias(0V) but the part remained outside specification",
+          "source_quotes": [
+            {"quote": "The part passed all tests on irradiation up to 5 krads. After the 10-krad irradiation, the part marginally (<= 5%) exceeded the specification limits for Ib+(0V), Ib-(0V) and Ibias(0V) and exceeded the specification limits for Vos by 30%.", "page": 2},
+            {"quote": "The dose rate was between 0.05 and 0.11 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 2},
+            {"quote": "After annealing for 168 hours at +25°C, some recovery was observed in Ib+(0V), Ib-(0V) and Ibias(0V), but the part still remained outside the specification limits. No recovery was observed in Vos.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Input offset voltage Vos (Rs = 100 ohm), specification +/- 500 uV. At 5 krad -411 uV (within spec); at 10 krad -668.2 uV, exceeding the limit by ~30%. By 20 krad the reading was -1275 uV, over 200% of limit.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0139, 0.0306],
+          "annealing": "168 hours at +25 C under bias after 20 krad; NO recovery in Vos (-1279 uV post-anneal)",
+          "source_quotes": [
+            {"quote": "After the 10-krad irradiation, the part marginally (<= 5%) exceeded the specification limits for Ib+(0V), Ib-(0V) and Ibias(0V) and exceeded the specification limits for Vos by 30%.", "page": 2},
+            {"quote": "After 20 krads, the part exceeded the limits for Ib+(0V), Ib-(0V) and Ibias(0V) by 100% and the limits for Vos by over 200%.", "page": 2},
+            {"quote": "No recovery was observed in Vos.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Supply currents +ICC/-ICC (spec 3 mA max), open-loop gain AOL (spec min 200 V/mV), CMRR at VCM = +/-10 V (spec min 80 dB) and +/-11 V (spec min 76 dB), +PSRR and -PSRR (spec min 80 dB), and output swings +Vo (spec min 13 V) / -Vo (spec max -12.5 V) at RL = 2 kohm - all remained within specification through the full 20 krad exposure and the 168-hour anneal.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0139, 0.0306],
+          "annealing": "168 hours at +25 C under bias",
+          "source_quotes": [
+            {"quote": "TABLE IV: Summary of Electrical Measurements After Total Dose Exposures and Annealing Steps for AD711TQ ... Aol KV/V 200 - 541.4 592.4 590.3 567.6 548.6 581.9 ; CMRR(10V) dB 80 - 93.88 115.1 98.74 92.62 87.30 87.30 ; +Vo V 13 - 13.88 13.90 13.89 13.89 13.92 13.91", "page": 6}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SAMPLE SIZE OF ONE. Only a single part was irradiated (SN 58), with a single control (SN 57): 'No more parts were available from the requestor.' Every level in this record rests on one device and carries no lot statistics.",
+        "Table IV values are 'based on a single radiation sample' by the report's own note. Confidence is set to medium for that reason, not because of scan quality.",
+        "Ibias(0V) exceeds its 50 pA limit at 10 krad by 6.6% (53.32 pA) while the narrative describes the excess as '<= 5%'; Ib-(0V) exceeds by 8.6% (54.29 pA). The narrative rounding understates the table slightly. Minor, but the table is the primary source.",
+        "Vos at 10 krad is -668.2 uV against a -500 uV limit, i.e. 33.6% over, while the narrative says 30%. Recorded per the table.",
+        "Dose rate given only as a range (0.05-0.11 krad/hour = 0.0139-0.0306 rad(Si)/s); no effective dose rate stated, so dose_rate_rad_s is null.",
+        "This is a low dose rate test for a BiFET part (0.014-0.031 rad(Si)/s), which is unusual and worth noting alongside the very low tolerance found.",
+        "Testing stopped at 20 krad; no data above that level, so no upper bound on the functional failure dose is established.",
+        "+PSRR is recorded as 'OVER' at 5 krad in Table IV (out of instrument range), not a numeric value.",
+        "The AOL column header reads 'KV/V' while the specification table gives the limit as 200 V/mV; these are the same quantity (200 V/mV = 200 kV/V), so no unit conflict."
+      ],
+      "notes": "Total dose steps were 5, 10, 15 and 20 krad(Si). The part is limited by input offset voltage and input bias current, both of which fail between 5 and 10 krad(Si) and continue to degrade monotonically; Vos shows no annealing recovery at all, which is the practically important result for a BiFET input stage. All electrical tests performed at +25 C. Package 8-pin DIP."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

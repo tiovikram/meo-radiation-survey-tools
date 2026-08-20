@@ -1,0 +1,74 @@
+{
+  "document": {
+    "reference": "tid/PPM-93-052.pdf",
+    "title": "Radiation Report on BCMS (GCMS) Part No. M38510/26104BZC (CJ28C256), Control No. 7732",
+    "date": "1993-04-23",
+    "document_number": "PPM-93-052",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray source",
+    "modality": "scanned",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "CJ28C256",
+      "manufacturer": "SEEQ Technologies",
+      "function": "32Kx8 EEPROM",
+      "technology": "CMOS",
+      "lot_date_code": "9136",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Irradiated and annealed under bias, Vcc = +5.0 VDC +/- 0.5 VDC per Figure 1, parts programmed with a checkerboard pattern during irradiation; failing tests were FUNC5 (write/read checkerboard at Vcc = 4.5 V) and FUNC8 (write/read checkerboard at Vcc = 5.5 V) at 1.0 MHz, 25 C; 1 of 4 irradiated parts (S/N 180) failed",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.019, 0.036],
+          "annealing": "168 h at 25 C under bias after the 10 krad step; 168 h at 100 C (TDE/rebound) after the 15 krad step",
+          "source_quotes": [
+            {"quote": "All five parts passed initial (pre-rad) electrical tests. All four irradiated parts passed all electrical tests at each irradiation and annealing level up to and including the 10-krad irradiation and subsequent 168-hour anneal at 25°C.", "page": 1},
+            {"quote": "After the 15-krad irradiation, one part (S/N 180) failed two functional tests. These tests were FUNC5 (Writing/Reading Checkerboard at Vcc = 4.5 V) and FUNC8 (Writing/Reading Checkerboard at Vcc = 5.5 V). No other failures were observed.", "page": 1},
+            {"quote": "The total dose radiation levels were 2.5, 5, 7.5, and 10 krads*. After 10 krads, parts were annealed at 25°C for 168 hours. The irradiation was then continued to 15 krads (cumulative). The dose rate was between 0.07 and 0.13 krads/hour, depending on the total dose level (see Table II for radiation schedule). Finally the parts were annealed for 168 hours at 100°C.", "page": 1},
+            {"quote": "*The term rads, as used in this document, means rads(silicon). All radiation levels cited are cumulative.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 15.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated and annealed under bias, Vcc = +5.0 VDC per Figure 1; DC parametric tests per Table III at 25 C. Sensitivity seen in ICCL3 and ICCH3 but the (pre-irradiation) specification limits of 350 uA were never exceeded",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.019, 0.036],
+          "annealing": "168 h at 25 C under bias after the 10 krad step; 168 h at 100 C (TDE/rebound) after the 15 krad step",
+          "source_quotes": [
+            {"quote": "During the testing, some sensitivity to radiation was observed in ICCL3 and ICCH3, but the specification limits were never exceeded. All irradiated parts passed all other functional and electrical tests throughout all irradiation and annealing steps.", "page": 2},
+            {"quote": "After a final annealing at 100°C, a slight rebound effect was observed in all irradiated samples in VOL (approximately 2-3 mV within a mean of 87.5 mV).", "page": 2},
+            {"quote": "**These are manufacturers' non-irradiated data specification limits. No post-irradiation limits were provided by the manufacturer at the time these tests were performed.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "pass/fail was judged against the manufacturer's non-irradiated data-sheet limits; the report states explicitly that no post-irradiation limits were provided by the manufacturer at the time of test",
+        "Table I gives 28-pin DIP as the package style while the hand-annotated Figure 1 labels the outline '28-PIN FLAT PACK'",
+        "dose rates converted from krads/hour: 0.07-0.13 krads/hour = 0.019-0.036 rad/s; the 15 krad step ran at 0.07 krads/hour and the 2.5-10 krad steps at 0.12-0.13 krads/hour",
+        "Table I marks the part '* No radiation tolerance/hardness was guaranteed by the manufacturer for this part'"
+      ],
+      "notes": "Five parts tested: four irradiated (S/N 177, 178, 179, 180) and one control (S/N 176). Electrical testing on an S-50, eight functional tests at 1.0 MHz, four at Vcc = 4.5 V and four at Vcc = 5.5 V. Before each exposure the parts were programmed with a checkerboard pattern; after each exposure FUNC1 and FUNC2 read tests checked pattern retention. Table IV confirms the functional result: at the 15 krad (TDE) column FUNC5 and FUNC8 read '3P1F' (three pass, one fail) while all other functional tests read PASS at every level. The 100 C anneal was performed to accelerate time-dependent 'rebound' effects per MIL-STD-883D Method 1019 Para 3.10.1; a small VOL rebound of 2-3 mV was seen against a 450 mV maximum limit. The radiation-sensitive DC parameters ICCL3 and ICCH3 drift upward monotonically in Table IV from roughly 45-47 uA initial to roughly 150 uA by the 15 krad step, against a 350 uA maximum limit; those table figures are read off a rotated, low-resolution scan and are indicative only, so no drift value is recorded as a schema field."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

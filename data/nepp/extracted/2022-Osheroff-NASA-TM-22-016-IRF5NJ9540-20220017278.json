@@ -1,0 +1,115 @@
+{
+  "document": {
+    "reference": "2022-Osheroff-NASA-TM-22-016-IRF5NJ9540-20220017278.pdf",
+    "title": "Single-Event Effect Radiation Test Report of the Infineon IRF5NJ9540 p-Type Power MOSFET",
+    "date": "2022-10-07",
+    "document_number": "NASA/TM-20220017278 (REAG 22-016)",
+    "authors": ["Jason M. Osheroff"],
+    "test_facility": "Texas A&M University (TAMU) Cyclotron Facility, 15 MeV/u tune, in air",
+    "modality": "text",
+    "pages": 14
+  },
+  "parts": [
+    {
+      "part_number": "IRF5NJ9540",
+      "manufacturer": "Infineon",
+      "function": "-100 V single P-Channel Hi-Rel power MOSFET, SMD-0.5 package",
+      "technology": "p-channel power MOSFET",
+      "lot_date_code": "1715",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 2.874,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Cumulative dose accumulated during the four 1e6 ions/cm2 Ag beam runs on DUTs 8 and 9 (718 rad(Si) per run); not a TID characterisation. LabVIEW recorded Vth and ID vs VGS after each run for TID evaluation but no TID result is reported.",
+          "dose_rate_rad_s": 7.18,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "11        8        3         0        50        Ag       15          1634       0      44.90    1.00E+04 1.00E+06 4.00E+06         718        2.874E+03       11n      200f    ~100n leakage event", "page": 11},
+            {"quote": "It is designed to send LUA scripts to the Keithleys to perform a parametric analysis of each DUT prior to irradiation and following each beam run, recording if selected: gate threshold voltage (Vth), ID as a function of VGS at various fixed VDS values for evaluation of total ionizing dose effects, drain-source breakdown voltage (BVDSS), zero gate voltage drain current (IDSS), and IG and ID as a function of VGS (post-irradiation gate stress (PIGS) test to test the integrity of the gate dielectric).", "page": 10}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEGR",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 44.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vgs_volts": 0.0,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": "between",
+          "vds_last_pass_volts": 45.0,
+          "vds_first_fail_volts": 50.0,
+          "provenance": "measured",
+          "condition": "Flight lot LDC-1715 (DUTs 001, 008, 009). VDS was the swept variable at fixed LET 44.9 MeV*cm2/mg (1634 MeV 109-Ag, normal incidence, in air, 3 cm from window). Fluence 1e6 ions/cm2 per run at 1e4 ions/cm2/s. Failure criterion: gate current exceeding the manufacturer IGSS specification of -25 uA during the beam run or during the post-irradiation gate stress (PIGS) test, and/or sudden sustained drain-current increase indicative of SEB. All parts showed leakage current steps under irradiation at VDS = 50 V and failed catastrophically in the post-irradiation gate and drain stress tests.",
+          "source_quotes": [
+            {"quote": "Samples passed above the required application drain voltage at 25, 30, 40 and 45V (VDS) under irradiation with 15 MeV/u silver (linear energy transfer (LET) = 44.9 MeV∙cm2/mg) with gate bias at 0V. All samples showed failure when irradiated with a drain bias of 50V. While the parts showed leakage current steps under irradiation at VDS=50V, they failed catastrophically during post irradiation gate and drain stresses.", "page": 9},
+            {"quote": "Given the limited beamtime available the device from LDC-0551 was used as a canary in coarse steps of 25V. All flight lot devices (LDC-1715) passed above 133% of the application voltage. Failure of all devices was observed after irradiation at VDS=50V with VGS=0V.", "page": 11}
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 44.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vgs_volts": 0.0,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": "between",
+          "vds_last_pass_volts": 25.0,
+          "vds_first_fail_volts": 50.0,
+          "provenance": "measured",
+          "condition": "Canary sample LDC-0551 (DUT 551), stepped in coarse 25 V increments. Run 1 at 25 VDS showed only charge collection; run 2 at 50 VDS showed a ~20 nA leakage event and the device 'completely failed in post irradiation stress tests'. Same beam conditions: 1634 MeV Ag, LET 44.9, 1e6 ions/cm2, VGS = 0 V.",
+          "source_quotes": [
+            {"quote": "1        551       1         0        25        Ag       15          1634       0      44.90    1.00E+04 1.00E+06 1.00E+06         718        7.184E+02      12n      100f     only charge collection", "page": 11},
+            {"quote": "Figure D2. Strip tape data from DUT 0551, run 2: 1634 MeV Ag. Run bias conditions: 0 VGS, -50 VDS. Total Fluence of 1x106 at a flux of about 1x104 for 100s. Left: charge collection can be seen in drain current trace between 0 and ~15s. A large current increase around 15s of irradiation time is indicative of device damage. Right: Isolation of gate current shows single event around 15s of exposure resulting in tens of nanoamps of leakage current. Device completely failed in post irradiation stress tests.", "page": 13}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Mutually exclusive readings: the report's failure criterion covers BOTH gate rupture (SEGR, IGSS exceeding -25 uA) and single event burnout (SEB, sustained drain-current increase). Both records are typed SEGR because the observed catastrophic failure was in the post-irradiation GATE stress test, but an SEB reading of the same 50 VDS failure is defensible. These are the same failures, not independent findings.",
+        "VDS was the swept variable at a single fixed LET (44.9 MeV*cm2/mg); no LET threshold was determined and none is reported. let_threshold_mev_cm2_mg records the fixed test LET only (v2.5).",
+        "The canary DUT 551 was stepped 25 -> 50 -> 75 V, so its last pass (25 V) and first fail (50 V) bracket is much wider than the flight lot's 45 -> 50 V bracket. Recorded separately, never merged.",
+        "Sign convention: the device is p-channel and drain voltages are physically negative (strip-tape captions read '-25 VDS', '-50 VDS') while Figure 1 and the raw data table list them as positive magnitudes. Magnitudes are recorded here.",
+        "No cross-section is reported and none can be derived: every run at the failing bias produced an event, and the report gives event counts only qualitatively ('~20n leakage event', '2 events').",
+        "Voltage step granularity differs by DUT (DUT 001: 30/40/50; DUTs 008 and 009: 30/40/45/50), so 45 V is confirmed as passing only for DUTs 008 and 009."
+      ],
+      "notes": "Application voltage of interest is VDS = 28 V and 133% of that is 37.24 V; all flight-lot devices passed above 133% of the application voltage. Manufacturer BVDSS is -100 V, IDSS spec -25 uA at VDS = -80 V, IGSS spec +/-100 nA at VGS = +/-20 V. Test supported the OSAM-1 mission."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Figure captions in the main body are misnumbered: the test-circuit figure and the DUT-pass-matrix figure are both labelled 'Figure 1'.",
+      "Only one LET was used, so no SEE LET threshold or safe-operating-area curve can be constructed from this document alone."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

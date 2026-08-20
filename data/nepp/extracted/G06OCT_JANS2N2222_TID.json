@@ -1,0 +1,90 @@
+{
+  "document": {
+    "reference": "G06OCT_JANS2N2222_TID.pdf",
+    "title": "Test Report: Total Ionizing Dose Testing of JANS2N2222 Silicon NPN Switching Transistor",
+    "date": "2006-11-20",
+    "document_number": "G06OCT_JANS2N2222_TID",
+    "authors": ["Stephen Buchner", "Jim Forney"],
+    "test_facility": "Co60 gamma cell, NASA/GSFC",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "JANS2N2222",
+      "manufacturer": "Microsemi",
+      "function": "Silicon NPN switching transistor",
+      "technology": "Bipolar",
+      "lot_date_code": "0315",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "between",
+          "failed_at_krad": 40.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Forward-current transfer ratio (CTR/hFE); spec limits 50 at Ic=0.1 mA, 75 at Ic=1.0 mA, 100 at Ic=10 mA (Vce=10 V); unbiased irradiation; dose steps 0, 5, 10, 15, 20, 30, 40 krad(Si)",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The results above show that the part starts to go out of specification between 30 krad(Si) and 40 krad(Si).", "page": 5},
+            {"quote": "The four parts tested passed Vce (saturation voltage) and Vbe up to a total dose of 40 krad(Si). The forward current transfer ration went out of specification for two devices between 30 and 40 krad(Si).", "page": 6},
+            {"quote": "40 krad      DUT#1    DUT#2    DUT#3    DUT#4    Avereage St. Dev.   Spec | CTR @ 0.1 mA       60       38       40       39     44.25     10.53   50.00", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Base-emitter voltage Vbe measured at Ic=150 mA, Ib=5 mA; spec >0.6 V; met to the maximum dose (0.80 V initial to 0.70 V at 40 krad); unbiased irradiation",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The data shows that Vbe meets specifications up to the maximum total dose of 40 krad(Si).", "page": 5},
+            {"quote": "Dose      Dut#1     DUT#2     DUT#3     DUT#4     Average    St. Dev    Spec. |  40        0.7       0.7       0.7       0.7        0.70      0.00       >0.6", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Collector-emitter saturation voltage Vce measured at Ic=150 mA, Ib=10 mA; spec <0.3 V; ~0.10 V initial to ~0.11 V at 40 krad; unbiased irradiation",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The four parts tested passed Vce (saturation voltage) and Vbe up to a total dose of 40 krad(Si).", "page": 6},
+            {"quote": "Dose      Dut#1     DUT#2     DUT#3     DUT#4     Average    St. Dev    Spec. |  40       0.112     0.113     0.114     0.113       0.11      0.00       <0.3", "page": 6}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Narrative says CTR goes out of spec between 30 and 40 krad(Si), but Table VII already shows DUT#2, #3 and #4 at 47, 47 and 45 against a spec of 50 for CTR @ Ic=0.1 mA at 30 krad(Si), i.e. three parts are below spec at 30 krad. Alternative reading: parametric failure at 30 krad(Si).",
+        "Table VII also shows DUT#4 at 70 against a spec of 75 for CTR @ Ic=1.0 mA at 30 krad(Si).",
+        "Conclusions say two devices went out of spec between 30 and 40 krad; the results section says 'the part' - device count in disagreement.",
+        "CTR @ 40 mA has no specification limit (NA) and is not a pass/fail parameter.",
+        "Datasheet CTR condition Ic=150 mA could not be used (power dissipation); measured at 40 mA instead.",
+        "Vbe table is captioned 'Base-Emitter Saturation Voltage' in the section heading but 'Vbe (measured with Ic=150 mA and Ib=5 mA)' in the table caption."
+      ],
+      "notes": "Unbiased (zero-bias) irradiation; target dose rate 0.02 rad(Si)/s = 20 mrad(Si)/s. No control device. Only three parameters monitored: CTR, Vbe, Vce(sat)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

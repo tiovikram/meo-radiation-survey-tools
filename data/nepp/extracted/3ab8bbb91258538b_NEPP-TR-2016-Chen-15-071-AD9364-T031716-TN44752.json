@@ -1,0 +1,117 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/28554/NEPP-TR-2016-Chen-15-071-AD9364-T031716-TN44752.pdf",
+    "title": "Heavy Ion Test Report for the AD9364 RF Transceiver",
+    "date": "2016-03-17",
+    "document_number": "NEPP-TR-2016-Chen-15-071-AD9364-T031716-TN44752",
+    "authors": ["Dakai Chen", "Tim Mondy", "Anthony Phan"],
+    "test_facility": "Texas A&M University Cyclotron Facility (K500), 15 MeV/nucleon cocktail",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "AD9364",
+      "manufacturer": "Analog Devices",
+      "function": "RF Agile Transceiver, 70 MHz to 6.0 GHz, channel bandwidths <200 kHz to 56 MHz, integrated RF front end plus mixed-signal baseband and frequency synthesizers",
+      "technology": "65 nm CMOS",
+      "lot_date_code": "1401",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 87.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-7,
+          "xs_at_let_mev_cm2_mg": 87.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Au ions at normal incidence, LET 87 MeV*cm2/mg, fluence 6.7e6 cm-2. Ambient temperature, 3.3 V supply, acid-etched device with exposed die on an AD-FMCOMMS4-EBZ evaluation platform driven by a ZedBoard. No single-event latchup or any other destructive effect observed. Main, interface and GPO supply currents were monitored throughout.",
+          "source_quotes": [
+            {"quote": "The device did not show single-event latchup or any other destructive effect up to a LET of 87 MeV·cm2/mg for a fluence of 6.7 × 106 cm-2, obtained with Au ions at normal incident. We tested one device.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 3.5e-6,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": 2.0, "w": 12.0, "s": 1.2},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Incident angles 0 to 45 degrees. The LET threshold is below 2.8 MeV*cm2/mg (the lowest LET available, Ne). Weibull parameters from Table IV (labelled Table III in the text): LET0 = 2.0 MeV*cm2/mg, sigma = 3.5e-6 cm2, exponent = 1.2, width = 12 MeV*cm2/mg. Bit-error-rate tester at 1.9, 15 and 31 Msample/s; the most common SEFI type had half of all read bits errant, another type lost communication with the DUT. Recovery required register reconfiguration or a power cycle.",
+          "source_quotes": [
+            {"quote": "Figure 5 shows the SEFI cross section for normal to 45o, and 60o incident irradiation angles. The LET threshold is below a LET of 2.8 MeV·cm2/mg. We observed a sharp increase in cross section at 60o incident angle relative to 45o and 0o.", "page": 5},
+            {"quote": "Table IV\nWeibull parameters for 0o to 45o and 60o.\nParameter           0 to 45 degrees      60 degrees             Unit\nLET0                  2.0                 1.5                  MeV∙cm2/mg\nSigma                 3.5 × 10-6          1.7 × 10-5           cm2\nExponent              1.2                 1.1                  NA\nWidth                 12                  45                   MeV∙cm2/mg", "page": 11},
+            {"quote": "We found that the device is susceptible to single-event functional interrupts (SEFI). During a functional interrupt, half of the total number of bits read are errant. That is the most common type of SEFI. Another type of SEFI resulted in lost communication with the DUT.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.7e-5,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": 1.5, "w": 45.0, "s": 1.1},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "60 degree incident angle - a separate condition, NOT to be merged with the 0-45 degree record. Weibull parameters from Table IV: LET0 = 1.5 MeV*cm2/mg, sigma = 1.7e-5 cm2, exponent = 1.1, width = 45 MeV*cm2/mg. The cross-section rises sharply at 60 degrees, roughly 5x the 0-45 degree saturation value, and does not follow the cosine rule.",
+          "source_quotes": [
+            {"quote": "The figure shows that there is no enhancement from 0o to 45o, as illustrated by the data at LET of 30 and 81 MeV·cm2/mg. There is sharp enhancement in the cross section at 60o. We did not test at an angle above 60o. The acute rise in cross section at 60o does not follow the cosine rule, which may suggest the presence of a thin and flat layer within or adjacent to the device sensitive layer stack.", "page": 6},
+            {"quote": "Table IV\nWeibull parameters for 0o to 45o and 60o.\nParameter           0 to 45 degrees      60 degrees             Unit\nLET0                  2.0                 1.5                  MeV∙cm2/mg\nSigma                 3.5 × 10-6          1.7 × 10-5           cm2\nExponent              1.2                 1.1                  NA\nWidth                 12                  45                   MeV∙cm2/mg", "page": 11}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The saturated_xs_cm2 values (3.5e-6 and 1.7e-5 cm2) are the Weibull sigma FIT PARAMETERS from Table IV, used by the authors for orbital rate prediction. They are NOT stated to be an observed plateau, and the text nowhere claims saturation was reached. Treat them accordingly (schema v2.6 caution).",
+        "TEST ENVIRONMENT CONTRADICTION: section III says 'The test setup was in an air environment' while section IV.C Test Conditions says 'Ambient temperature (testing performed in vacuum)'. The two statements cannot both be true.",
+        "TABLE NUMBERING IS BROKEN in the source. Two different tables are both labelled 'Table II' (the ion table on page 2 and the GEO SEFI rate table on page 10). The text says 'Table III shows the Weibull parameters used for the rate calculations' but the Weibull parameters are in the table captioned Table IV; Table III is the LEO rate table. Quotes above cite the caption text as printed.",
+        "SAMPLE SIZE OF ONE. A single device was tested ('We tested one device'), and Table I lists serial numbers of both control and radiation samples as 'TBD'. No part-to-part variation information exists.",
+        "MEASUREMENT RESOLUTION DEPENDS ON DATA RATE and the authors say the cross-section is biased by it: 'the cross section generally decreases for increasing sample rate. We believe this is partly due to the lower measurement resolution at the higher sample rates, which resulted in a larger standard error by overestimating the time and fluence to upset ... we may underestimate the upset cross section for higher data rates.' The Weibull fits aggregate data taken at 1.9, 15 and 31 Msample/s, so they inherit this bias.",
+        "Derived limiting cross-section for the SEL record: 1/6.7e6 = 1.5e-7 cm2 from the stated zero-event fluence, per schema v2.7. The document prints no SEL cross-section.",
+        "No angles above 60 degrees were tested; since the cross-section was still rising steeply at 60 degrees, the worst-case angular response is unbounded. The authors note 'The cross section may be higher for angles greater than 60o. The protrusions from the board and the part package prevented irradiation at higher angles.'",
+        "No TID testing of any kind, and no incidental dose figures are stated in the document.",
+        "Per-point cross-section values in Figures 5, 6 and 7 were not digitised; the published Weibull fits supersede them for rate-prediction purposes and are recorded above from the printed table.",
+        "Ion set: Ne 2.8, Ar 8.7, Cu 20.6, Xe 53.6 and Au 87.0 MeV*cm2/mg initial LET in air; effective LETs up to 81 and 41.2 MeV*cm2/mg are referenced in the angular analysis."
+      ],
+      "notes": "Predicted SEFI event rates at 50% confidence behind 100 mils Al, in events/day: GEO background 3.01e-5 (0-45 deg) and 6.26e-5 (60 deg), GEO worst week 1.80e-2 and 7.10e-2; 675 km sun-synchronous LEO background 9.03e-6 and 1.91e-5, LEO worst week 1.83e-2 and 7.13e-2. Image-transfer tests visually confirmed SEFI severity, from two lost vertical pixel stripes to a completely unrecognisable image. The device is a commercial 65 nm CMOS part with no SEL susceptibility found to LET 87, but with a SEFI threshold below the lowest testable LET and a strong, non-cosine angular enhancement at 60 degrees."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "document": {
+    "reference": "2021-Barth-TR-221-024-Si5345-SY88422L-LT3482-MSK130-TID-2021July23-TM-20220007239.pdf",
+    "title": "Si5345, SY88422L, LT3482, and MSK130 components Total Ionizing Dose Test Report",
+    "date": "2021-07-23",
+    "document_number": "NASA/TM-20220007239 (REAG ID #21-024)",
+    "authors": [
+      "Jonathan D. Barth",
+      "Landen D. Ryder",
+      "Rebekah A. Austin"
+    ],
+    "test_facility": "NASA GSFC room air source ~1 MeV gamma ray facility, compliant with MIL-STD-883 Method 1019, NIST-traceable dosimetry; parts in a Pb/Al box, biased, high dose rate, room temperature",
+    "modality": "text",
+    "pages": 32
+  },
+  "parts": [
+    {
+      "part_number": "Si5345",
+      "manufacturer": "Silicon Labs / SkyWorks",
+      "function": "Jitter-attenuating clock multiplier / clock synthesizer",
+      "technology": "Si CMOS",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Biased and programmed, powered over USB on the SI5345-D-EVB evaluation board with support components lead-shielded (~99.6% dose reduction to the support circuitry); 48 MHz input clock; high dose rate ~1 MeV gamma; dose steps 1, 2, 5, 10, 20, 50, 75 and 100 krad(Si); room temperature",
+          "dose_rate_rad_s": 9.37,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Each part type was irradiated under bias to dose steps of 1k, 2k, 5k, 10k, 20k, 50k, 75k, and 100k rad(Si). Dose rate for the Si5345 was 0.562 krad(Si)/min; SY88422L, LT3482 and MSK130 were exposed at 1.190 krad(Si)/min.",
+              "page": 12
+            },
+            {
+              "quote": "Because this testing was characterizing possible parts for a research program, no failure criteria were prescribed.",
+              "page": 12
+            },
+            {
+              "quote": "Internal supply current and voltage as a function of dose for both irradiated devices are provided in Figures 8-17. Although the current remained consistent, there is a slight decrease in the voltage as a function of dose on the output channels (~1%).",
+              "page": 13
+            },
+            {
+              "quote": "Minimum degradation was observed in the timing performance of the Si5345 and SY88422L devices up to 100 krad(Si).",
+              "page": 28
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "No pass/fail criteria were prescribed by this report, so the 100 krad(Si) level is a characterisation endpoint, not a demonstrated tolerance against a specification.",
+        "Sample size 2 DUTs plus 1 control; the report warns that this does not allow consideration of part-to-part variability.",
+        "Dose rate converted from 0.562 krad(Si)/min to 9.37 rad(Si)/s.",
+        "Support components on the evaluation board were shielded with ~4 inches of lead; the quoted dose applies to the Si5345 die, not the board."
+      ],
+      "notes": "Parametric drift over 0-100 krad(Si): internal supply current on the monitored VDD/VDDA/VDD0/VDD4/VDD6 ports remained consistent, while the internal supply voltage on the output channels decreased by ~1%. Output waveforms compared pre-irradiation and after 100 krad(Si) (Figures 18-21) remained consistent, showing minimal if any radiation-induced timing degradation; a vertical shift seen on channel 6 of DUT 1 was attributed to an erroneous oscilloscope setting. Per-port voltage/current-vs-dose data are published only as plots (Figures 8-17) and no numeric per-step values are tabulated."
+    },
+    {
+      "part_number": "SY88422L",
+      "manufacturer": "Microchip",
+      "function": "4.25 Gbps laser driver with integrated bias",
+      "technology": "SiGe Bipolar",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Biased at 3.3 V through the entirety of irradiation and measurement; 10 ns input pulses at 100 kHz repetition; high dose rate ~1 MeV gamma; dose steps 1, 2, 5, 10, 20, 50, 75 and 100 krad(Si); room temperature",
+          "dose_rate_rad_s": 19.83,
+          "dose_rate_range_rad_s": null,
+          "annealing": "67 hours post-irradiation anneal (Figure 27); waveforms consistent pre- and post-anneal",
+          "source_quotes": [
+            {
+              "quote": "Each part type was irradiated under bias to dose steps of 1k, 2k, 5k, 10k, 20k, 50k, 75k, and 100k rad(Si). Dose rate for the Si5345 was 0.562 krad(Si)/min; SY88422L, LT3482 and MSK130 were exposed at 1.190 krad(Si)/min.",
+              "page": 12
+            },
+            {
+              "quote": "Though there are temporal offsets of the control and irradiated waveforms, it can be seen that the duration of the output pulses remained consistent as a function of dose (10 ns durations are provided as a guide for the eye).",
+              "page": 20
+            },
+            {
+              "quote": "Minimum degradation was observed in the timing performance of the Si5345 and SY88422L devices up to 100 krad(Si).",
+              "page": 28
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "No pass/fail criteria were prescribed by this report; the 100 krad(Si) level is a characterisation endpoint.",
+        "SiGe bipolar part irradiated at high dose rate only; the report states no ELDRS consideration was given, so this level may not bound low-dose-rate behaviour.",
+        "Sample size 2 DUTs plus 1 control.",
+        "Dose rate converted from 1.190 krad(Si)/min to 19.83 rad(Si)/s.",
+        "Waveform-vs-dose data are published only as plots (Figures 22-27); no numeric parametric values are tabulated."
+      ],
+      "notes": "Output pulse duration remained consistent with dose up to 100 krad(Si). A temporary drop in amplitude was observed on device SN1 at the 5, 10 and 25 krad(Si) steps, but because the variation was not monotonic it was attributed to an issue with the test harness rather than to radiation; annealing-phase waveforms measured outside the chamber were consistent, corroborating that attribution. Note the report mentions a 25 krad(Si) step in the SN1 figure caption while the irradiation-conditions section lists steps of 1, 2, 5, 10, 20, 50, 75 and 100 krad(Si)."
+    },
+    {
+      "part_number": "LT3482",
+      "manufacturer": "Analog Devices",
+      "function": "90 V step-up DC/DC converter with APD bias current monitor",
+      "technology": "Si Bipolar",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Biased: 3.3 V input and 1 V control signal from a single supply; irradiated concurrently with the MSK130; high dose rate ~1 MeV gamma; dose steps 1, 2, 5, 10, 20, 50, 75 and 100 krad(Si); room temperature",
+          "dose_rate_rad_s": 19.83,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Each part type was irradiated under bias to dose steps of 1k, 2k, 5k, 10k, 20k, 50k, 75k, and 100k rad(Si). Dose rate for the Si5345 was 0.562 krad(Si)/min; SY88422L, LT3482 and MSK130 were exposed at 1.190 krad(Si)/min.",
+              "page": 12
+            },
+            {
+              "quote": "A similar gradual decrease in the output voltage as a function of dose can be seen in Figure 32 though the abrupt shift at 10 krad(Si) complicates a quantitative analysis of the shift induced by a 100 krad(Si) total dose. Roughly bounding the shift from 10-100 krad(Si) corresponds to an output voltage shift of less than 0.5 V.",
+              "page": 27
+            },
+            {
+              "quote": "The LT3482 displayed minimal change in the power consumption and output voltage up to a dose of 100 krad(Si).",
+              "page": 28
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "No pass/fail criteria were prescribed by this report; the 100 krad(Si) level is a characterisation endpoint.",
+        "Bipolar part irradiated at high dose rate only; the report explicitly notes the LT3482 has potential enhanced low dose rate sensitivity (ELDRS) and that high dose rates were used regardless, so this level may not bound low-dose-rate behaviour.",
+        "Sample size 1 DUT, no control device.",
+        "Dose rate converted from 1.190 krad(Si)/min to 19.83 rad(Si)/s.",
+        "The output-voltage record contains an abrupt shift at the 10 krad(Si) step that coincides with the MSK130 (measured on the same acquisition module) being powered off; root cause was not identified, so the 'less than 0.5 V' drift is a rough bound over 10-100 krad(Si) only, not the full 0-100 krad(Si) shift.",
+        "Section 5.4 mis-types the part number once as 'LT3428'."
+      ],
+      "notes": "Parametric drift: 3.3 V supply voltage constant, supply current gradually decreasing with dose; output voltage (measured through a 1:25 divider) gradually decreasing, with the shift over 10-100 krad(Si) roughly bounded at less than 0.5 V. All voltage/current-vs-dose data are published only as plots (Figures 31-32)."
+    },
+    {
+      "part_number": "MSK130",
+      "manufacturer": "M.S. Kennedy / TTM Technologies",
+      "function": "Ultra high voltage, high speed differential amplifier",
+      "technology": "BiCMOS",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Biased: +80 V and -15 V supplies with a 2 V input signal; no thermal management; high dose rate ~1 MeV gamma; power removed at the 10 krad(Si) step to avoid damaging test equipment; device permanently damaged and non-operational at that dose step",
+          "dose_rate_rad_s": 19.83,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Due to the high operating voltage of this device, the radiation-induced increase in current draw resulted in significant power dissipation. No thermal management was used for these devices and at 10 krad(Si), the device was powered off to avoid damaging test equipment. The device was permanently damaged and non-operational at this dose step.",
+              "page": 24
+            },
+            {
+              "quote": "The MSK130 exhibited a significant increase (~10x) in power consumption as function of dose resulting in its testing being limited to 10 krad(Si).",
+              "page": 28
+            }
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Unbiased continuation after the biased failure at 10 krad(Si): the already-damaged part remained in the chamber and was irradiated unbiased to 100 krad(Si), then re-characterised for current draw, drawing in excess of 500 mA under bias",
+          "dose_rate_rad_s": 19.83,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Because it was irradiated simultaneously with the LT3482, it was not removed from the chamber after being powered off. Irradiations continued unbiased to 100 krad(Si) after which the DUT was again characterized for current draw.",
+              "page": 24
+            },
+            {
+              "quote": "As indicated previously, bias was removed and the DUT continued to be irradiated unbiased. Measurements immediately following the conclusion of 100 krad(Si) accumulated dose showed that under bias, the device drew current in excess of 500 mA.",
+              "page": 25
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "The 100 krad(Si) record is NOT a tolerance: the part had already been permanently damaged at 10 krad(Si) under bias, and the remaining 90 krad(Si) were accumulated unbiased purely because the sample shared the chamber with the LT3482.",
+        "BiCMOS part irradiated at high dose rate only; the report explicitly notes the MSK130 has potential enhanced low dose rate sensitivity (ELDRS), so the 10 krad(Si) failure level may not bound low-dose-rate behaviour.",
+        "Sample size 1 DUT, no control device.",
+        "Dose rate converted from 1.190 krad(Si)/min to 19.83 rad(Si)/s.",
+        "No pass/fail criteria were prescribed; the failure at 10 krad(Si) is a hard functional failure (permanent damage), not a specification violation, and the test was terminated in part to protect test equipment rather than because a limit was crossed."
+      ],
+      "notes": "Parametric drift to the 10 krad(Si) failure point: output voltage (through a 1:25 divider) decreased by ~2 V, about a 2.5% decrease from nominal operation, while the current draw increased by nearly 10x over nominal. Voltage/current-vs-dose data are published only as plots (Figures 28-30). After 100 krad(Si) accumulated (90 krad of it unbiased) the damaged part drew in excess of 500 mA under bias."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers in source_quotes are 1-based PDF page indices; the printed page number is PDF page minus 3.",
+      "Section 4 states that no failure criteria were prescribed because the campaign was characterising candidate parts for a research program. All three surviving parts are therefore recorded with bound 'characterised_to' rather than 'at_least'; only the MSK130 has a genuine functional failure.",
+      "Document dates: test start 7/21/2021, test completion 7/23/2021, report date 12/6/2021, NASA TM published May 2022. document.date is set to the test completion date.",
+      "Lot date codes are 'n/a' for all four parts in Tables 1-4; recorded as null.",
+      "Quantities tested: Si5345 2 DUTs + 1 control, SY88422L 2 DUTs + 1 control, LT3482 1 DUT no control, MSK130 1 DUT no control. sample_size records irradiated DUTs only.",
+      "The introduction states an expected mission dose of 29 krad(Si) behind 1 mm Al at 95% confidence (0.9-5.3 AU, 2.5-year trajectory, SPENVIS). That is a mission environment requirement, not a measured part tolerance, and is not recorded as a tid[] entry.",
+      "All parametric-vs-dose results in this report are published only as plots (Figures 8-32); the report tabulates no numeric parametric values, so only the narrative summary figures (~1% voltage decrease for Si5345, <0.5 V output shift for LT3482, ~2 V / ~2.5% output drop and ~10x current increase for MSK130) are extracted.",
+      "This document reports total ionizing dose only; no SEE or displacement-damage testing was performed, so all see[] and dd[] arrays are empty.",
+      "PDF pages 30-32 are blank."
+    ],
+    "parts_claimed_by_index": 4
+  }
+}

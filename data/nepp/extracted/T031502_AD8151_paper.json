@@ -1,0 +1,252 @@
+{
+  "document": {
+    "reference": "T031502_AD8151_paper.pdf",
+    "title": "Single-Event Testing of the AD8151 Digital Crosspoint Switch",
+    "date": "2002-03-15",
+    "document_number": "T031502_AD8151_paper",
+    "authors": ["S. Buchner", "J. Howard", "M. Carts", "K. LaBel"],
+    "test_facility": "Texas A&M University Cyclotron Facility; Ne, Ar and Kr heavy ions, part mounted in air on a rotating stage",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "AD8151",
+      "manufacturer": "Analog Devices",
+      "function": "33 x 17 fully differential non-blocking digital crosspoint switch, 3.2 Gbps per port maximum throughput",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 14.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated during the heavy-ion SEE runs at TAMU. Only the supply current was monitored; no parametric or functional TID characterisation was performed. No change in supply current up to 14 krad(Si).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "During the test no latchups were observed up to an effective LET of 60 MeV.cm2/mg, and no changes in supply current were observed up to a dose of 14 krad(Si).", "page": 3},
+            {"quote": "The part is latchup-free to a LET of 60 MeV.cm2/mg and shows no changes in supply current up to a TID of 14 krad(Si).", "page": 3}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 60.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Maximum effective LET 60 MeV-cm2/mg (Kr at 60 degrees). Part acid-etched to remove the plastic encapsulant of its 184-lead LQFP, mounted in air on an Analog Devices evaluation board, room temperature. Supply current monitored throughout; no latchup at any condition. Bias voltage not stated.",
+          "source_quotes": [
+            {"quote": "During the test no latchups were observed up to an effective LET of 60 MeV.cm2/mg, and no changes in supply current were observed up to a dose of 14 krad(Si).", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 9.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Loss-of-synchronization (LOS) SEFI: complete cessation of data transmission, requiring the switch configuration registers to be rewritten before transmission restarts. Caused by ion strikes to the configuration registers. Threshold effective LET stated as about 9 MeV-cm2/mg; no LOS below it. Applies across data rates 0.32, 1, 1.6 and 3 GHz and both 1-path and 5-path routings. PRBS 127-bit pattern, -0.75 Vdc with 1.5 V p-p differential.",
+          "source_quotes": [
+            {"quote": "The other effect observed was a LOS by the BERT, indicating a cessation of data transmission. Figure 5 shows the LOS cross-section as a function of effective LET. There is a threshold at about 9 MeV.cm2/mg, below which no LOSs were observed. The LOS cross-section increases with increasing LET, but there is no obvious dependence on data rate.", "page": 3},
+            {"quote": "The second consists of a complete cessation of transmission caused by heavy ion strikes to the registers containing the data specifying the switch configuration. Only by rewriting the data to the registers can data transmission be restarted.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.0e-6,
+          "xs_at_let_mev_cm2_mg": 12.7,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "LOS SEFI, FIVE PASSES through the switch matrix (In10->Out0->In13->Out2->In8->Out6->In28->Out16->In18->Out10). Ar at 45 degrees, effective LET 12.7 MeV-cm2/mg. Read from Fig. 5 (linear axis 0 to 3e-5); the four data-rate curves cluster around 2-3e-6 cm2/device at this LET.",
+          "source_quotes": [
+            {"quote": "Fig. 5. Loss-of-Synchronization cross-section as a function of ion LET for different data rates for 5 passes through the switch.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.0e-6,
+          "xs_at_let_mev_cm2_mg": 17.9,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "LOS SEFI, FIVE PASSES through the switch. Ar at 60 degrees, effective LET 17.9 MeV-cm2/mg. Read from Fig. 5; the four data-rate curves span roughly 3e-6 to 9e-6 cm2/device, worst case about 9e-6, mid-range 7e-6 recorded.",
+          "source_quotes": [
+            {"quote": "Fig. 5. Loss-of-Synchronization cross-section as a function of ion LET for different data rates for 5 passes through the switch.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.4e-5,
+          "xs_at_let_mev_cm2_mg": 30.0,
+          "xs_basis": "device",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "LOS SEFI, FIVE PASSES through the switch. Kr at normal incidence, effective LET 30 MeV-cm2/mg - the highest LET on the 5-path plot. Read from Fig. 5; the four data-rate curves span roughly 1.3e-5 to 2.4e-5 cm2/device, worst case recorded. Curve still rising, no saturation.",
+          "source_quotes": [
+            {"quote": "Fig. 5. Loss-of-Synchronization cross-section as a function of ion LET for different data rates for 5 passes through the switch.", "page": 3},
+            {"quote": "The LOS cross-section increases with increasing LET, but there is no obvious dependence on data rate.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.8e-4,
+          "xs_at_let_mev_cm2_mg": 30.0,
+          "xs_basis": "device",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "LOS SEFI, SINGLE PASS through the switch (In10 -> Out0), data rate 0.32 GHz. Kr at normal incidence, effective LET 30 MeV-cm2/mg. Read from Fig. 6 (log axis 1e-7 to 1e-3); the 0.32 GHz curve sits far above the other three rates, at about 3.5e-5 cm2/device at LET 12.7 rising to about 1.8e-4 at LET 30.",
+          "source_quotes": [
+            {"quote": "Fig. 6. Loss-of-synchronization cross-section as a function of ion effective LET for different data rates and for a single pass through the switch.", "page": 3},
+            {"quote": "It seems obvious that for this configuration the cross-section should be about one fifth that of the configuration where the signal makes five passes through the switch. As a result the statistics are poor and it is difficult to discern any clear trends in the data.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.5e-6,
+          "xs_at_let_mev_cm2_mg": 30.0,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "LOS SEFI, SINGLE PASS through the switch, data rates 1, 1.6 and 3 GHz (as distinct from 0.32 GHz). Kr at normal incidence, effective LET 30 MeV-cm2/mg. Read from Fig. 6; these three curves cluster around 2e-6 to 4e-6 cm2/device across LET 12.7 to 30, more than an order of magnitude below the 0.32 GHz curve.",
+          "source_quotes": [
+            {"quote": "Fig. 6. Loss-of-synchronization cross-section as a function of ion effective LET for different data rates and for a single pass through the switch.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "condition": "Temporary loss or redirection of data transmission caused by direct ion strikes to the switches themselves, appearing as bursts of bit errors whose length depends on LET. Effective LETs from 2.86 (Ne, 0 deg) to 60 (Kr, 60 deg), data rates 0.32/1/1.6/3 GHz, 1 and 5 passes through the switch. The document reports this effect ONLY as a bit error rate and an average burst length - no event cross section is given, so all numeric fields are null.",
+          "source_quotes": [
+            {"quote": "The first consists of a temporary loss of transmission caused by heavy ion strikes to the switches themselves and resulting in bursts of errors whose length depends on ion LET.", "page": 3},
+            {"quote": "Figure 3 shows that at low LETs the average number of errors in a burst is quite small (<5), but that between 6 MeV.cm2/mg and 10 MeV.cm2/mg there is a sudden large increase in the length of the bursts. The data indicates that at the highest LETs there is no clear dependence of burst length on data rate.", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Every cross-section value in this document exists ONLY as a plot (Figs. 5 and 6). All are figure-derived to 2 significant figures. There is no data table anywhere in the paper, and no fluences or event counts are given.",
+        "Internal inconsistency the document acknowledges but does not resolve: it argues the 1-path LOS cross section 'should be about one fifth that of' the 5-path value, but the measured 1-path 0.32 GHz value at LET 30 (about 1.8e-4 cm2) is roughly 8x LARGER than the 5-path value at the same LET (about 2.4e-5 cm2). The paper attributes the discrepancy to poor statistics.",
+        "Data-rate dependence is described contradictorily: for 5 paths (Fig. 5) 'there is no obvious dependence on data rate', but for 1 path (Fig. 6) the 0.32 GHz curve lies more than an order of magnitude above the other three rates. Both readings are recorded as separate records.",
+        "The LOS threshold of 'about 9 MeV.cm2/mg' sits between the tested effective LETs of 5.72 (Ne, 60 deg) and 8.96 (Ar, 0 deg). Fig. 5 shows LOS points at LET 8.96, so the threshold is at or just below the lowest LET at which LOS was observed; the '9' is a rounded reading rather than a bracketed measurement.",
+        "Bit error rate has NO schema slot. Values from Figs. 1 and 2, recorded here so they are not lost: for 5 paths (Fig. 1, linear axis 0 to 8e-9) the event BER peaks around a LET of 7 MeV-cm2/mg and rises again at higher LET, with the 0.32 GHz rate giving the highest BER at every LET and higher data rates giving lower BER; for 1 path (Fig. 2, log axis 1e-11 to 1e-6) the event BER varies widely with LET at fixed frequency and is dominated by non-burst (single-bit) errors at low LET.",
+        "Average burst length has NO schema slot. From Figs. 3 and 4 (both linear, 0 to 300 bits): below about 5 MeV-cm2/mg the average burst is under 5 bits; between 6 and 10 MeV-cm2/mg it increases dramatically; both figures peak near LET 10 at about 200-230 bits, dip, and rise again toward LET 60 (up to about 220-290 bits for the single-pass case).",
+        "TID entry is strictly incidental: 14 krad(Si) is the dose accumulated during the SEE runs with only supply current monitored. No functional or parametric TID testing was done and no dose rate is stated. This is the same exposure that produced the SEE data and must not be counted as an independent finding.",
+        "Sample size, supply voltage and temperature are not stated anywhere in the document.",
+        "The plastic encapsulant of the 184-lead LQFP was removed by acid etching to let the ions reach the die; the document states the part sustained no damage from etching."
+      ],
+      "notes": "Two routing configurations were tested and are kept separate throughout: a single pass (In10 -> Out0) and five passes through the switch matrix. Four data rates: 0.32, 1, 1.6 and 3 GHz. Ions and angles: Ne LET 2.86 at 0/45/60 deg (effective 2.86 / 4.04 / 5.72), Ar LET 8.96 at 0/45/60 deg (effective 8.96 / 12.7 / 17.9), Kr LET 30 at 0/60 deg (effective 30 / 60). Errors were classified as non-burst (single bit) or burst (a stream of sequential errors); non-burst dominates at low LET and burst at high LET."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

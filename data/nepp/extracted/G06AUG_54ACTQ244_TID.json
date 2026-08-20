@@ -1,0 +1,89 @@
+{
+  "document": {
+    "reference": "G06AUG_54ACTQ244_TID.pdf",
+    "title": "Test Report: Total Dose Testing of 54ACTQ244 Octal Buffer/Line Driver, National Semiconductor",
+    "date": "2006-12-01",
+    "document_number": "G06AUG_54ACTQ244_TID",
+    "authors": ["Anthony Phan", "Hak Kim", "Stephen Buchner"],
+    "test_facility": "GSFC Co60 gamma cell, per MIL-STD-883 Method 1019.6",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "54ACTQ244",
+      "manufacturer": "National Semiconductor",
+      "function": "Quiet Series Octal Buffer/Line Driver with TRI-STATE output",
+      "technology": "CMOS",
+      "lot_date_code": "0548B",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Supply current ICC, specification limit 80.0e-06 A. Bias during exposure: Vdd = 5 V, inputs grounded, outputs floating. All 4 DUTs within spec at 10 krad (1.88e-05 to 2.85e-05 A); at 20 krad DUTs 1-3 read 7.44e-04 to 9.82e-04 A, far above spec (DUT 4 read 6.76e-07 A at 20 krad but 1.98e-04 A at 30 krad).",
+          "dose_rate_rad_s": 2.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "160 hours under bias after the 50 krad step; all parametric values returned within specification",
+          "source_quotes": [
+            {"quote": "All parametric values were within specifications after being exposed to 50 krad(Si) followed by a one week anneal except for the supply current which exceeds specifications after 20 krad(Si) and Tristate Output Leakage Current which exceeds specifications after a total dose of 50 krad(Si).", "page": 5},
+            {"quote": "Table III\nSupply Current (Icc) As a Function of Dose.\n(Specification is 80.0E-06 A)\n  10   2.54E-05  2.35E-05  1.88E-05  2.85E-05\n  20   9.82E-04  9.43E-04  7.44E-04  6.76E-07", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Tristate output leakage current IOZ, specification 5.0e-06 A. Bias during exposure: Vdd = 5 V, inputs grounded, outputs floating. At 40 krad all four DUTs read 2.30e-07 to 4.20e-06 A (within spec); at 50 krad DUT 1 read 5.96e-06 A and DUT 2 read 5.13e-06 A, above spec.",
+          "dose_rate_rad_s": 2.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "160 hours under bias after 50 krad; IOZ recovered to 0 - 4.83e-06 A, within specification",
+          "source_quotes": [
+            {"quote": "All parametric values were within specifications after being exposed to 50 krad(Si) followed by a one week anneal except for the supply current which exceeds specifications after 20 krad(Si) and Tristate Output Leakage Current which exceeds specifications after a total dose of 50 krad(Si).", "page": 5},
+            {"quote": "Table VII\nTristate Output Leakage Current (IOZ) as a Function of Total Dose.\n(Specified value is 5.0E-06 A)\n  40   4.20E-06  3.70E-06  2.78E-06  2.30E-07\n  50   5.96E-06  5.13E-06  3.82E-06  4.01E-06", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Input bias current Iin (spec 1.0e-06 A), high output voltage VoutHI (spec min 5.4 V) and low output voltage VoutLO (spec max 0.1 V) all remained within specification through the full 50 krad exposure. Bias: Vdd = 5 V, inputs grounded, outputs floating; only one of the eight channels per device was tested.",
+          "dose_rate_rad_s": 2.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "160 hours under bias after 50 krad",
+          "source_quotes": [
+            {"quote": "Table IV.\nInput Bias Current (Iin) as a Function of Total Dose.\n(Specification is 1.0E-06 A)\n  50   1.44E-11  1.91E-11  2.56E-11  2.66E-11", "page": 4},
+            {"quote": "Table VI\nLow Output Voltage (VoutLO) as a Function of Total Dose\n(Specified Maximum is 0.1 V)\n  50   1.56E-03  1.52E-03  1.08E-03  1.04E-03", "page": 5}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "VoutHI spec is stated as 'Specified Minimum is 5.4 V' but every measured value pre- and post-irradiation is ~5.50 V with Vdd = 5 V; a 5.4 V minimum output high on a 5 V supply is internally inconsistent and the specification limit is very likely mis-transcribed. Recorded as passing because the report calls it passing.",
+        "The conclusion says all values were within spec after 50 krad + anneal 'except for the supply current ... after 20 krad(Si) and Tristate Output Leakage Current ... after 50 krad(Si)', but the same sentence then says that after annealing all values WERE within specification. The two failure entries above therefore describe the pre-anneal state.",
+        "Only one of the eight channels in each device was tested, so the tabulated parametrics do not cover the whole part.",
+        "Table II (parametric characteristics) is present as a heading in the source but its contents did not extract; the parameter list and specification limits used here come from the results table headers.",
+        "Full part number 5962-9218601M2A; generic part number 54ACTQ244LMQB; the index part number is 54ACTQ244.",
+        "Dose levels were 0, 10, 20, 30, 40, 50 krad(Si); the report does not test above 50 krad, so no upper tolerance limit is established."
+      ],
+      "notes": "Five devices total: four irradiated (SNs 1-4), one control (SN 5). Control device ICC stayed at ~1.2e-10 A throughout, confirming the irradiated devices' leakage growth is radiation-induced. The device is parametrically limited by post-irradiation supply-current leakage, which recovers substantially on room-temperature bias anneal (2.63e-03 A at 50 krad falling to 4.90e-04 A after 160 h)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

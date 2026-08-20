@@ -1,0 +1,75 @@
+{
+  "document": {
+    "reference": "G07APR_AD654_TID.pdf",
+    "title": "TID Test Results: AD654 Voltage-to-Frequency Converter (Analog Devices)",
+    "date": "2007-05-16",
+    "document_number": "G07APR_AD654_TID",
+    "authors": ["Stephen Buchner", "Jim Forney", "Hak Kim", "Steve Cox"],
+    "test_facility": "NASA/GSFC Co60 gamma source",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "AD654",
+      "manufacturer": "Analog Devices",
+      "function": "Voltage-to-frequency converter (AD654JR, 8-lead SOIC)",
+      "technology": "Linear Bipolar",
+      "lot_date_code": "0451",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 35.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Input voltage required for a 1 Hz output and output frequency at Vin = 0 V - the two parameters that changed appreciably; biased irradiation Vs(+) = 12 V, Vs(-) = -5 V, Fout = 5 V, room temperature; dose steps 0, 5, 10, 15, 20, 25, 35 krad(Si); no post-irradiation annealing",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": "None performed",
+          "source_quotes": [
+            {"quote": "Overall, the parameters showed very little change with total ionizing dose, except for the input voltage required for an output frequency of 1 Hz and the output frequency for Vin = 0V.", "page": 5},
+            {"quote": "(At higher doses the noise was so great that nothing could be measured at 1 Hz. Instead the minimum voltage, which produced a frequency that was not dominated by noise, was measured. The Table contains both the minimum stable frequency and the corresponding input voltage.)", "page": 5},
+            {"quote": "The parts being linear bipolar, the dose rate was 0.02 rad(Si)/s to check for ELDRS. The dose rate is higher than 0.01 rad(Si)/s recommended in Military Standard 883, Test Method 1019.6 due to time constraints.", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 35.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Rise time, fall time, I(+Vs) and I(-Vs) at Vin = 0 V and 7.5 V, and output frequency for Vin = 0.1, 1.0, 3.0 and 7.0 V - all showed only small monotonic drift and no stated failure; biased irradiation Vs(+) = 12 V, Vs(-) = -5 V, Fout = 5 V, room temperature",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": "None performed",
+          "source_quotes": [
+            {"quote": "Overall, the parameters showed very little change with total ionizing dose, except for the input voltage required for an output frequency of 1 Hz and the output frequency for Vin = 0V.", "page": 5},
+            {"quote": "We note that some of the parameters, such as rise and fall times, cannot be compared with those specified in the data sheet because the test setup was specific to the application and was, therefore, not the same as that suggested in the data sheet.", "page": 4},
+            {"quote": "TID   DUT1     DUT2     DUT3      DUT4     DUT5       DUT6    DUT7     DUT8     Control1 Control2   Average   St. Dev. |  0    32732    32292    32681     32647    32550      32547   32435    32495     32672    32428      32547      143 |  35    32500    32300    32460     32400    32310      32260   32200    32110     32650    32400      32318      131", "page": 7}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "No specification limits are stated anywhere in the report and no pass/fail determination is made, so bound 'characterised_to' is used rather than at_least/failed_at.",
+        "Dose levels disagree: Table I lists '0, 5, 10, 15, 20, 25, 30' krad(Si) while the text and all data tables (II-XIII) use 0, 5, 10, 15, 20, 25, 35 krad(Si). 35 krad recorded as the maximum.",
+        "Dose rate unit contradiction: Table I says 'Target dose rate (rad (Si)/min): 0.02 krad(Si)/s'; the text says 0.02 rad(Si)/s. 0.02 rad(Si)/s recorded (consistent with the ELDRS rationale and the MIL-STD-883 TM1019.6 comparison).",
+        "Table headings for I(+Vs)/I(-Vs) are labelled (A) but the values (5.35, 3.72, 1.89, 1.52) are almost certainly mA - unit as printed is implausible for this part.",
+        "Table X, 0 krad row, Control2 = 32494 Hz where all other entries are ~3250 Hz - apparent transcription error.",
+        "Two control devices (SN 1, 2) were unirradiated; their values also drift in some tables (e.g. Table IX output frequency at Vin=0 V), which weakens the attribution of the drift to dose."
+      ],
+      "notes": "Drift description: output frequency at Vin = 0 V (the zero-input offset frequency) grew from a few Hz at 0 krad to tens or hundreds of Hz by 35 krad, with very large scatter (DUT2 152 Hz, DUT5 136 Hz, DUT6 104 Hz at 35 krad); at higher doses noise prevented measuring the input voltage for a 1 Hz output at all. Full-scale output frequencies drifted downward by only ~0.6-0.7% over 35 krad(Si) (e.g. Vin=1.0 V: 32547 Hz mean at 0 krad to 32318 Hz at 35 krad). Rise time increased ~9% (1.43 to 1.56 s as printed) and fall time ~13% (176 to 198 ns). Testing was for the Solar Dynamics Observatory project."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

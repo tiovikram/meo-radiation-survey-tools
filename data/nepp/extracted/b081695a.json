@@ -1,0 +1,86 @@
+{
+  "document": {
+    "reference": "b081695a.pdf",
+    "title": "SEU Test Report for the Quality Semiconductor Quickswitch QS3384",
+    "date": "1995-09-20",
+    "document_number": null,
+    "authors": ["Christopher R. Waterman"],
+    "test_facility": "Brookhaven National Laboratories (BNL) Single Event Upset Test Facility (SEUTF), heavy ion",
+    "modality": "text",
+    "pages": 1
+  },
+  "parts": [
+    {
+      "part_number": "QS3384",
+      "manufacturer": "Quality Semiconductor",
+      "function": "QuickSwitch bus switch (10 I/O bits)",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "VCC = 5 V, continuous 1010 pattern clocked through all 10 I/O bits at 1 MHz; DUT supply current limited for protection against destructive SEL; SEL onset time 2-126 s; cleared by power reset. No ion species or LET reported anywhere in the document.",
+          "source_quotes": [
+            {"quote": "The heavy ion beam induced SEL on each of the DUTs tested. SEL occurred in the time frame of 2-126 seconds. The SEL was cleared each time by a power reset.", "page": 1},
+            {"quote": "Both devices were powered with 5 volts. The SEU/SEL testing consisted of irradiating the 2 separate DUTs with heavy ions.", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEU errors counted with beam on; VCC = 5 V, 1010 pattern at 1 MHz, DUT output compared against reference QS3384. No fluence stated, so no limiting cross-section can be derived.",
+          "source_quotes": [
+            {"quote": "No SEU errors were counted while the heavy ion beam was on.", "page": 1}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Document states its objective was to determine LET thresholds and cross-sections but reports NO ion species, NO LET values, NO fluence and NO cross-sections; only qualitative outcomes are given. Page 1 verified visually as well as via text layer - there are no tables or figures.",
+        "SEL was observed but no LET threshold can be assigned; do not infer one."
+      ],
+      "notes": "Single-page report. SEL observed on every DUT tested; no SEU observed."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Document contains no quantitative radiation data (no LET, no fluence, no cross-sections) despite being an SEU/SEL test report."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

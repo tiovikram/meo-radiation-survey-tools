@@ -1,0 +1,122 @@
+{
+  "document": {
+    "reference": "G06AUG_TC58FVM7B2ATG65_TID.pdf",
+    "title": "Total Dose Test Report for Toshiba 128M NOR Flash Nonvolatile Memory",
+    "date": "2006-08-29",
+    "document_number": "G06AUG_TC58FVM7B2ATG65_TID",
+    "authors": [],
+    "test_facility": "Co-60 room-air facility at NASA GSFC, step/stress per MIL-STD-883 Test Method 1019.6, standard Pb/Al filter box, active air-ionization dosimetry",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "TC58FVM7B2ATG-65",
+      "manufacturer": "Toshiba",
+      "function": "128 Mbit NOR Flash nonvolatile memory (floating gate NOR cell)",
+      "technology": "CMOS",
+      "lot_date_code": "0539",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUTs 5, 7 and 8, exercised parts (read, erase and write in four patterns plus dynamic mode): ERASE function had failed already at the first exposure level, 10 krad. Devices biased at 3.6 V DC during exposure but not actively exercised; programmed with a checkerboard (AA) pattern.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Even at the 10 krad (SiO2) exposure level, the erase function had failed on DUTs 5, 7, and 8.", "page": 4},
+            {"quote": "Target dose rate (rad (Si)/min):          1200-1800", "page": 2},
+            {"quote": "Dose rate typically varies slightly from one exposure to the next, up to 30 rads/s.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUT 6, exercised part: erased successfully at 10 krad but could NOT be written - WRITE function failed at the first exposure level.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "DUT 6 erased successfully, but could not be written.", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUTs 1 and 3, READ-ONLY mode (read only between exposures, bit-integrity check): no errors through 20 krad; read errors appeared at 30 krad (DUT 1: 0-3 errors, DUT 3: 3-5 errors, count varying slightly on successive reads).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "DUTs 1-4, in read-only mode, had no errors. At the 20 krad (SiO2) exposure level, DUTs 1-4 still had no errors. At the 30 krad (SiO2) exposure level, errors were observed in the read-only devices, although the error count varied slightly on successive reads. DUT 1 had 0-3 errors, and DUT 3 had 3-5 errors. DUTs 2 and 4 still had no errors.", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "between",
+          "failed_at_krad": 40.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUTs 2 and 4, READ-ONLY mode: no errors through 30 krad; at 40 krad DUT 2 had 162 errors and DUT 4 had 500 errors.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "At the 40 krad (SiO2) exposure level, all the devices had significant numbers of errors. DUTs 2 and 4, which had no errors before, had 162 and 500 errors, respectively. DUTs 1 and 3, which previously had single digit error counts, had 14300 and 4900 errors respectively.", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "All 8 DUTs at 40 krad: significant numbers of read errors (DUT 1 14300, DUT 3 4900, DUT 2 162, DUT 4 500), and both the erase and the write circuits had failed - the bits could not be reset. Testing stopped at 40 krad rather than the planned 50 krad because complete failure appeared imminent.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "After errors were detected, we tried to reset the bits, but the erase and write circuits had both failed.", "page": 4},
+            {"quote": "Although the original plan had been to do the next exposure to 50 krad (SiO2), the decision was made to stop at 40 krad, because complete failure seemed to be near.", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "All dose levels in the Results section are stated in krad(SiO2), NOT krad(Si); dose_unit set accordingly and NOT converted. Table I and the dose-rate line elsewhere in the report use rad(Si), so the report mixes units.",
+        "Dose rate given as a target range of 1200-1800 rad(Si)/min in Table I (= 20-30 rad(Si)/s) and as 'up to 30 rads/s' in the facility section; recorded as a range in rad/s. No single effective rate is stated.",
+        "Table I lists a planned dose sequence of 10, 20, 30, 50, 75 and 100 krad continuing in 50 krad steps; the actual sequence executed was 10, 20, 30, 40 krad, ending early.",
+        "No annealing step was performed or reported.",
+        "The erase/write failures at 10 krad and the read-bit failures at 30-40 krad are different parameters on different sample groups (DUTs 5-8 exercised, DUTs 1-4 read-only); the reducer must group by condition rather than summing."
+      ],
+      "notes": "Full part number TC58FVM7B2ATG-65-ND. Case markings: Toshiba F9040 / Japan 0539KAD / TC58FVM7B2ATG65. 56-pin TSOP. Nine parts total, eight irradiated plus one unirradiated control (SN 9). Nominal 3.3 V supply with an internal charge pump; biased at 3.6 V (nominal +10%) during exposure. The write/erase circuitry is far more TID-sensitive than the stored bits: erase failed by 10 krad while read-only bit integrity survived to 20-30 krad. SEE characterisation had not yet been done; the report expects Category 4 when more data is available - an expectation, not a measurement."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Single device; roster from Table I. Matches the index count of 1.",
+      "Index part number is 'TC58FVM7B2ATG-65'; the document's full part number is TC58FVM7B2ATG-65-ND.",
+      "No SEE or displacement-damage data in this document; SEE characterisation is explicitly stated as not yet performed."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

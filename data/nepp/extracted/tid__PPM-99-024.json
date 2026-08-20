@@ -1,0 +1,116 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-024.pdf",
+    "title": "Radiation Report on OM1850 (Omnirel) (LDC 9912)",
+    "date": "1999-08-23",
+    "document_number": "PPM-99-024",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "OM1850STM3",
+      "manufacturer": "Omnirel",
+      "function": "3 Amp Low Dropout Positive Adjustable Voltage Regulator (three terminal)",
+      "technology": "Bipolar",
+      "lot_date_code": "9912",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Reference Voltage (Test #1, spec 1.238-1.262 V, VIN-VOUT = 3.0 V, IOUT = 10 mA); parts under bias, VOUT set to 14 V",
+          "dose_rate_rad_s": 0.04,
+          "dose_rate_range_rad_s": [0.030, 0.059],
+          "annealing": "168 h @ 25C under bias after 50 krad; some recovery in all radiation-sensitive parameters (Ref. Voltage 1.194 -> 1.201 V)",
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 10.0kRads.", "page": 1},
+            {"quote": "After the 20kRad irradiation, all parts fell marginally below the specification limit of 1.238V for Reference Voltage with readings in the range of 1.237 to 1.228V. All parts passed all other tests.", "page": 1},
+            {"quote": "The effective dose rate was 0.14kRads/hour (0.04 Rads/s).", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Load Regulation (Test #3, spec -0.8 to 0.8 %, VIN-VOUT = 3.0 V, 10 mA <= IOUT <= 2.0 A); 3 of 8 parts out of spec at 30 krad",
+          "dose_rate_rad_s": 0.04,
+          "dose_rate_range_rad_s": [0.030, 0.059],
+          "annealing": "168 h @ 25C under bias after 50 krad",
+          "source_quotes": [
+            {"quote": "Three parts fell marginally below the specification limit of -0.80% for Load Regulation with readings in the range of -0.81 to -0.85%.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Dropout Voltage (Test #4, spec max 1.5 V, IOUT = 2.0 A, VREF = 1%); all parts out of spec at 30 krad (1.51-1.52 V)",
+          "dose_rate_rad_s": 0.04,
+          "dose_rate_range_rad_s": [0.030, 0.059],
+          "annealing": "168 h @ 25C under bias after 50 krad",
+          "source_quotes": [
+            {"quote": "All parts marginally exceeded the specification limit of 1.50V for Dropout Voltage with readings in the range of 1.51 to 1.52V. All parts passed all other tests.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Line Regulation (Test #2, spec -0.2 to 0.2 %, VIN-VOUT = 15 V, IOUT = 10 mA); 2 of 8 parts out of spec at 50 krad (0.22 and 0.21 %)",
+          "dose_rate_rad_s": 0.04,
+          "dose_rate_range_rad_s": [0.030, 0.059],
+          "annealing": "168 h @ 25C under bias after 50 krad",
+          "source_quotes": [
+            {"quote": "Two parts marginally exceeded the specification limit of 0.2% for Line Regulation with reading of 0.22 and 0.21%.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Dropout (%) (Test #5), Adj. Pin Current (Test #6) and Ripple Rejection (Test #7) passed to the maximum level tested, 50.0 krad",
+          "dose_rate_rad_s": 0.04,
+          "dose_rate_range_rad_s": [0.030, 0.059],
+          "annealing": "168 h @ 25C under bias after 50 krad",
+          "source_quotes": [
+            {"quote": "All parts marginally exceeded the specification limit for Dropout Voltage with readings in the range of 1.54 to 1.55V. All parts passed all other tests.", "page": 1},
+            {"quote": "Radiation sensitive parameters: Ref. Voltage, Line Reg., Load Reg., Dropout.", "page": 7}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Table IV note (1) says means were computed over 'the five parts irradiated' while Table I and the narrative say eight radiation samples (SN 52-59)",
+        "Table IV footer lists 'Dropout' among radiation-sensitive parameters; the narrative attributes the degradation to Dropout Voltage (Test #4), and Dropout % (Test #5) stayed within -1.0/1.0 %",
+        "Manufacturer guaranteed no radiation tolerance/hardness; limits are pre-irradiation data sheet limits"
+      ],
+      "notes": "Project (HST/COS) TID requirement of 10 krad with RDM = 5 is a program requirement, not a measurement. Part also identified by MIL number 5962-8864601UA."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

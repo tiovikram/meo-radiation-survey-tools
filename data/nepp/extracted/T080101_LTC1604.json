@@ -1,0 +1,126 @@
+{
+  "document": {
+    "reference": "T080101_LTC1604.pdf",
+    "title": "Preliminary Heavy ion Single Event Effects test of ADC 16 bits LTC1604 from Linear Technology - Test Report",
+    "date": null,
+    "document_number": "T080101_LTC1604",
+    "authors": ["Christian Poivey", "Christopher Palor"],
+    "test_facility": "Texas A&M University Cyclotron (August 2001), heavy ion, in air",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "LTC1604",
+      "manufacturer": "Linear Technology",
+      "function": "16 bit, 333 ksps A/D converter",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 64.6,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Xe 24.8 MeV/u, effective LET up to 64.6 (39.8 at normal incidence, 52 deg tilt); SEL detection threshold 150 mA; 2e6 ions/cm2 at each effective LET",
+          "source_quotes": [
+            {"quote": "The device tested did not exhibit SEL sensitivity up to the maximum tested LET of 65 MeVcm2/mg.", "page": 4},
+            {"quote": "These preliminary tests show that the device is not sensitive to SEL up to the maximum tested LET of 65 MeVcm2/mg.", "page": 5},
+            {"quote": "197                  1              39.8          52           64.6          1.00E+06     0    6       0", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 39.8,
+          "saturated_xs_cm2": 2.5e-6,
+          "xs_basis": "cm2/device (6 most significant bits only)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Xe, effective LET 39.8 (0 deg), runs 193+194, fluence 2e6 /cm2, 5 upsets",
+          "source_quotes": [
+            {"quote": "193+194                                                          39.8          2.00E+06          5                                          2.50E-06", "page": 4},
+            {"quote": "With this set-up, only the 6 Most Significant Bits are tested.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 56.3,
+          "saturated_xs_cm2": 5.0e-7,
+          "xs_basis": "cm2/device (6 most significant bits only)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Xe, effective LET 56.3 (45 deg), runs 195+196, fluence 2e6 /cm2, 1 upset",
+          "source_quotes": [
+            {"quote": "195+196                                                          56.3          2.00E+06          1                                          5.00E-07", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 64.6,
+          "saturated_xs_cm2": 7.0e-6,
+          "xs_basis": "cm2/device (6 most significant bits only)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Xe, effective LET 64.6 (52 deg), runs 197+198, fluence 2e6 /cm2, 14 upsets",
+          "source_quotes": [
+            {"quote": "197+198                                                          64.6          2.00E+06         14                                          7.00E-06", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 64.6,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Xe, effective LET up to 64.6",
+          "source_quotes": [
+            {"quote": "The SEU sensitivity of the 6 Most Significant bits is low and no Single Event Functional Interrupt (SEFI) has been observed.", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Narrative rounds the maximum tested effective LET to 65 MeVcm2/mg; Table 3 gives 64.6. Table value used.",
+        "SEU cross sections are not saturated cross sections; they are measured per-effective-LET cross sections recorded in the saturated_xs_cm2 field for lack of a dedicated field. Cross section is non-monotonic with LET (2.5e-6 at 39.8, 5.0e-7 at 56.3, 7.0e-6 at 64.6), reflecting very low event counts.",
+        "SEU cross sections cover only the 6 most significant bits; total device SEU sensitivity is expected to be higher."
+      ],
+      "notes": "Preliminary test performed for the NGST project. Only one DUT."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

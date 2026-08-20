@@ -1,0 +1,91 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-655.pdf",
+    "title": "Radiation Report on DPAD1-3, ISTP Non-Common Buy Part No. SNJ0134",
+    "date": "1991-10-28",
+    "document_number": "PPM-91-655",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC",
+    "modality": "scanned",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "DPAD1-3",
+      "manufacturer": "Interfet Corp.",
+      "function": "Dual pico-Amp Diodes (ISTP part number SNJ0134)",
+      "technology": "N-Channel JFET",
+      "lot_date_code": "9126",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "failed_at",
+          "failed_at_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "IR reverse leakage current at VR = 20 V, spec limit max 1 pA. ALL EIGHT parts exceeded the limit after the FIRST exposure of 10 krad(Si) - mean 2.2 pA (sd 1) against a pre-rad mean of 0.14 pA. No level below 10 krad was tested, so this is the lowest dose at which failure is bounded. IR then rose monotonically: mean 4.5 pA at 20 krad, 47 pA at 50 krad, 219 pA at 100 krad, 1257 pA at 200 krad and 1411 pA at 300 krad (several nA observed on individual parts). Irradiated and annealed under bias per Figure 1.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0414, 1.461],
+          "annealing": "24 h at 25 C under bias: mean IR 189 pA, no significant recovery. 168 h at 25 C under bias: mean IR 213 pA, still no significant recovery. Final 168 h at 100 C under bias after 300 krad: mean IR fell to 22 pA - a significant decrease but still >20x the 1 pA limit.",
+          "source_quotes": [
+            {"quote": "All (8) parts passed all initial electrical measurement tests.  However, after the first total dose exposure of 10 krads, all parts exceeded the maximum specification limit of 1pA for IR.  IR increased with each total dose to 100 krads, and no significant recovery was observed after annealing the parts for 24 and 168 hours at 25°C.  IR further degraded on exposures to 200 and 300 krads (readings of several nano-Amps were observed after 300 krads).  However, a significant decrease in IR was observed in all parts after 168 hours of annealing at 100°C, but not enough to bring the parts within the maximum specification limit for this parameter.", "page": 2},
+            {"quote": "IR   pA   spec max 1 | Initials mean .14 sd .16 | 10 krad mean 2.2 sd 1 | 20 krad mean 4.5 sd 2.1 | 50 krad mean 47 sd 11 | 100 krad mean 219 sd 127 | Anneal 25C 24 hrs mean 189 sd 73 | 168 hrs mean 213 sd 40 | 200 krad mean 1257 sd 719 | 300 krad mean 1411 sd 2339 | Anneal 100C 168 hrs mean 22 sd 10", "page": 7},
+            {"quote": "IR   VR = 20V   MAX 1   pA", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "VF forward voltage at IF = 5 mA, spec limit max 1.5 V. All eight parts passed at every step through 300 krad(Si), the highest level irradiated; Table IV mean VF stayed at 0.89-0.90 V with zero standard deviation across the whole campaign.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0414, 1.461],
+          "annealing": "24 h and 168 h at 25 C, and 168 h at 100 C, all under bias; VF unchanged",
+          "source_quotes": [
+            {"quote": "Note that all parts passed VF and VBR tests to 300 krads.", "page": 2},
+            {"quote": "VF   IF = 5mA   MAX 1.5   V", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "BVR reverse breakdown voltage at IR = 1 uA, spec limit min 45 V. All eight parts passed at every step through 300 krad(Si), the highest level irradiated; Table IV records 'Pass' at every level and after every anneal.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0414, 1.461],
+          "annealing": "24 h and 168 h at 25 C, and 168 h at 100 C, all under bias; BVR passed throughout",
+          "source_quotes": [
+            {"quote": "Note that all parts passed VF and VBR tests to 300 krads.", "page": 2},
+            {"quote": "BVR   IR = 1uA   MIN 45   V", "page": 6}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "the IR failure is a failed_at bound, NOT a between: 10 krad(Si) was the FIRST exposure step and every part was already out of spec at it. The actual IR tolerance lies somewhere between 0 and 10 krad and is not bounded below by this test.",
+        "the 300 krad IR standard deviation (2339 pA) exceeds the mean (1411 pA), indicating one or more parts far outside the distribution; individual readings of 'several nano-Amps' are mentioned in the text",
+        "the 100 C anneal produced a 64x DECREASE in mean IR (1411 -> 22 pA), the opposite of a rebound; this is unusual and the report offers no explanation. The parts still failed the 1 pA limit.",
+        "parameter naming is inconsistent between documents sections: Table III calls the breakdown parameter BVR while the narrative calls it VBR",
+        "dose rate varied by a factor of 35 across the campaign (500, 149, 1500, 2500, 4660, 5260 rad/hour for the 10, 20, 50, 100, 200 and 300 krad steps); no effective average is quoted so only the range is recorded",
+        "all electrical measurements were performed OFF-SITE at 25 C, introducing an unstated delay between exposure and measurement",
+        "document is a scanned image with no text layer; quotes are transcribed from the page images and may contain minor OCR-style character errors"
+      ],
+      "notes": "ISTP Non-Common Buy, Control No. 2766A, Charge No. C14559. 100 parts procured, 10 tested: SN 12-19 irradiated under bias, SN 10 and 11 controls. Dose steps 10, 20, 50, 100 krad, then 24 h and 168 h anneals at 25 C, then continued to 200 and 300 krad, then 168 h anneal at 100 C. Reverse leakage is the only failing parameter and it fails immediately; forward voltage and reverse breakdown are unaffected to 300 krad(Si)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

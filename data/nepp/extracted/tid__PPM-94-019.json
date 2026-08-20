@@ -1,0 +1,76 @@
+{
+  "document": {
+    "reference": "tid/PPM-94-019.pdf",
+    "title": "Radiation Report on FUSE Part No. LF411MH, Control No. 11121",
+    "date": "1994-08-18",
+    "document_number": "PPM-94-019",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray source",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "LF411",
+      "manufacturer": "National Semiconductor",
+      "function": "Op Amp",
+      "technology": "BiFET",
+      "lot_date_code": "9212B",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "+Ibias and -Ibias (input bias currents), spec limit +/-200 pA; ALL 8 irradiated parts exceeded at 50 krad with readings 458 to 557 pA (+Ibias) and 293 to 425 pA (-Ibias); irradiated under bias V+ = 15 Vdc, V- = -15 Vdc, RL = 15 kohm",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0222, 0.3667],
+          "annealing": "168 h at 25 C then 168 h at 100 C, both under bias; failures continued after the 25 C anneal (+Ibias 501-554 pA, -Ibias 385-486 pA) and no rebound effects were observed after the 100 C anneal",
+          "source_quotes": [
+            {"quote": "All irradiated parts passed all electrical and functional tests up to and including the 30 krad irradiation level. At the 50 krad irradiation level, all parts exceeded the maximum specification limit of ± 200 pA for +Ibias and -Ibias, with readings in the range of 458 to 557 pA and 293 to 425 pA, respectively.", "page": 1},
+            {"quote": "The dose rate was between 0.08 and 1.32 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Iio (input offset current), spec limit +/-100 pA; ALL 8 irradiated parts exceeded at 50 krad with readings 132 to 195 pA; irradiated under bias V+ = 15 Vdc, V- = -15 Vdc, RL = 15 kohm",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0222, 0.3667],
+          "annealing": "168 h at 25 C then 168 h at 100 C under bias; after 100 krad all but two parts (S/N 56 and 59) had already recovered to within Iio limits, and after the 25 C anneal only S/N 58 marginally exceeded Iio at 103.34 pA",
+          "source_quotes": [
+            {"quote": "In addition, all parts exceeded the maximum specification limit of ±100 pA for Iio, with readings in the range of 132 to 195 pA.", "page": 1},
+            {"quote": "After the 100 krad irradiation, the same failures continued, with readings for +Ibias slightly higher again and readings for -Ibias approximately the same. All but two parts (S/N 56 and 59) recovered to within specification limits for Iio, with readings for S/N 56 and 59 being -125 and -102 pA, respectively.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Non-monotonic Iio behaviour: all 8 parts exceeded the Iio limit at 50 krad, values were 'approximately the same' at 75 krad, then all but two parts had recovered to within limits by 100 krad. The 30 < Iio-limit <= 50 krad bound is the first-failure level, not a stable tolerance.",
+        "Ibias failures did NOT recover: they persisted at 75 and 100 krad and through the 168 h 25 C anneal, and no rebound was seen after the 168 h 100 C anneal.",
+        "The Table II schedule mislabels the last two entries: step 8 is headed '100 KRAD IRRADIATION (1.25 KRADS/HOUR)' but its measurement line reads 'POST-75 KRAD ELECTRICAL MEASUREMENT'. Also step 2 is headed '5 RAD IRRADIATION' where 5 KRAD is meant.",
+        "Table III lists the Iio spec as -100 to +100 pA while Table IV lists it as min -130 max 100 pA; the narrative uses +/-100 pA. Recorded value uses the narrative and Table III.",
+        "Specification limits are the manufacturer's non-irradiation data specification limits; no post-irradiation limits were provided and no radiation tolerance/hardness was guaranteed for this part.",
+        "Scanned document; all values read visually from page images."
+      ],
+      "notes": "10 parts total: 8 irradiated under bias plus 2 controls (S/N 50, 51). Radiation-sensitive parameters identified by the report: +Ibias, -Ibias and Iio. Total dose levels 5, 10, 20, 30, 50, 75 and 100 krad. Index part number is LF411; the tested part number is LF411MH."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Scanned document with no text layer; all values read visually from page images.",
+      "Radiation schedule table (Table II) contains mislabelled step headings."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "document": {
+    "reference": "tid/PPM-98-032.pdf",
+    "title": "Radiation Report on A1280A CQ172B (Actel) (LDC 9740)",
+    "date": "1998-10-23",
+    "document_number": "PPM-98-032",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source (GSFC); electrical testing performed by SEI, California",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "A1280A CQ172B",
+      "manufacturer": "Actel",
+      "function": "FPGA",
+      "technology": "CMOS",
+      "lot_date_code": "9740",
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "ICCH (VCC = 5.5 V, VIN = VCC) and ICCL (VCC = 5.5 V, VIN = GND) against the manufacturer's 25.0 mA pre-irradiation maximum. Irradiated under bias per Figure 1 (VCC = 5.0 V +/-0.5 V, VCC/2 = 2.5 V +/-0.25 V through R = 2.2 kOhm). All three radiation samples passed all tests up to 5 krad; after 10 krad all three exceeded 25.0 mA with readings of 48.5 to 58.7 mA on both parameters. Table IV means: ICCH 2.6 mA at 5 krad, 54.3 mA at 10 krad; ICCL 3.6 mA at 5 krad, 56.0 mA at 10 krad. All other tests passed.",
+          "dose_rate_rad_s": 0.0124,
+          "dose_rate_range_rad_s": [0.0086, 0.0817],
+          "dose_unit": "rad(Si)",
+          "annealing": "168 h at 25 C under bias after the 15 krad step. Significant recovery in both ICCH and ICCL: SN 703 and SN 704 passed, SN 705 only marginally exceeded the limit with readings of 26.1 and 26.5 mA respectively. Table IV post-anneal means: ICCH 22.3 mA, ICCL 23.0 mA.",
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 5kRads. After the 10 and 15kRad irradiations, all parts exceeded the specification limit for ICCH and ICCL. After annealing the parts for 168 hours at 25°C, the parts showed significant recovery in ICCH and ICCL with only SN 705 marginally exceeding the specification limit for both.", "page": 1},
+            {"quote": "After the 10.0kRad irradiation, all parts exceeded the specification limit of 25.0mA for ICCH and ICCL with readings in the range of 48.5 to 58.7mA for both. All parts passed all other tests.", "page": 1},
+            {"quote": "5      ICCH                                           mA                  25         0.6        0.05          0.7     0.05        2.6        0.4        54.3        3.8       57.3       7.4        22.3      3.9", "page": 8}
+          ]
+        },
+        {
+          "value_krad": 15.0,
+          "bound": "failed_at",
+          "failed_at_krad": 15.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "ICCH and ICCL at the highest dose level reached. After the 15 krad irradiation all three parts still exceeded the 25.0 mA specification limit, with readings in the range of 47.0 to 63.9 mA for both. Table IV means: ICCH 57.3 mA (sd 7.4), ICCL 57.7 mA (sd 6.9). Continuation of the same ICCH/ICCL failure first seen at 10 krad, not an independent finding.",
+          "dose_rate_rad_s": 0.0124,
+          "dose_rate_range_rad_s": [0.0086, 0.0817],
+          "dose_unit": "rad(Si)",
+          "annealing": "168 h at 25 C under bias; significant recovery, SN 703 and 704 back in specification, SN 705 marginally out at 26.1 / 26.5 mA.",
+          "source_quotes": [
+            {"quote": "After the 15.0kRad irradiation, all parts exceeded the specification limit of 25.0mA for ICCH and ICCL with readings in the range of 47.0 to 63.9mA for both. All parts passed all other tests.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 15.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional Verify at VCCMIN, VCCNOM and VCCMAX (VO = 0 V) and all timing tests (OUTX1, OUTA, OAND3/4, OOR3/4, ONAND4, ONOR4, OLOUT 0-18, ILOUT 0-17), plus continuity, IIH, IIL, VOL@IOL, VOH@IOH and IOS. All three parts passed every one of these tests at every dose level through the highest level irradiated, 15 krad, and after the anneal. 15 krad is the highest level reached, not a failure level.",
+          "dose_rate_rad_s": 0.0124,
+          "dose_rate_range_rad_s": [0.0086, 0.0817],
+          "dose_unit": "rad(Si)",
+          "annealing": "168 h at 25 C under bias; all functional and timing tests continued to pass.",
+          "source_quotes": [
+            {"quote": "After the 15.0kRad irradiation, all parts exceeded the specification limit of 25.0mA for ICCH and ICCL with readings in the range of 47.0 to 63.9mA for both. All parts passed all other tests.", "page": 1},
+            {"quote": "2      Functional Verify @VCCMIN                      P/F                             P                         P                  P                      P                     P                     P", "page": 8},
+            {"quote": "Radiation sensitive parameters: ICCH, ICCL.", "page": 8}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Anneal duration contradiction: the opening paragraph states the parts were 'annealed under bias at 25°C for 186 hours', while the executive summary, Table II and Table IV all state 168 hours. Recorded as 168 h; 186 appears to be a typographical error.",
+        "Dose rate: the narrative states 0.045 kRads/hour (0.01 Rads/s) and Table II computes 'Effective Dose Rate = 15,000 RADS/14 DAYS = 44.6 RADS/HOUR = 0.01 RADS/SEC'. 44.6 rad/hour converts to 0.0124 rad/s, which is recorded; the report's own printed 0.01 rad/s is a rounding of the same number. Per-step rates from Table II (0.188, 0.031, 0.278, 0.294 krad/hour) convert to 0.0522, 0.0086, 0.0772 and 0.0817 rad/s and are recorded as the range. The effective rate is lower than any individual step because it includes the time to ship parts to SEI and back.",
+        "Sample-count inconsistency: Table I states Quantity Tested = 4 (control SN 701; radiation SN 703, 704, 705) and the narrative says 'Initial electrical measurements were made on 4 samples', yet the same paragraph adds that SN 702 failed initial electrical testing and was removed - implying 5 devices were actually measured.",
+        "The specification limits used are the manufacturer's pre-irradiation data sheet limits only; the manufacturer provided no post-irradiation limits and guaranteed no radiation tolerance/hardness.",
+        "Parts were shipped unbiased between each dose step and its electrical measurement (testing was performed off-site by SEI), which introduces uncontrolled unbiased room-temperature annealing between every step.",
+        "The two ICCH/ICCL tid[] entries (10 krad onset and 15 krad continuation) describe the SAME failure mechanism at successive dose steps and must not be counted as two independent findings."
+      ],
+      "notes": "Very soft part: ICCH/ICCL rise from ~0.6-1.7 mA pre-rad to ~2.6-3.6 mA at 5 krad and then jump to ~54-58 mA at 10 krad - a two-orders-of-magnitude supply-current increase between 5 and 10 krad(Si). Functionality and all timing parameters were unaffected through 15 krad. The supply-current failure anneals out almost completely in 168 h at 25 C under bias. Table I part number 5962-9215601MYC, 172-pin flat pack; test engineer D. Krus."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

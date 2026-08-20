@@ -1,0 +1,59 @@
+{
+  "document": {
+    "reference": "tid/PPM-95-137.pdf",
+    "title": "Radiation Report on: 6N134 (Optocoupler), CASSINI/CIRS project",
+    "date": "1995-03-15",
+    "document_number": "PPM-95-137",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co-60 gamma ray source (GSFC)",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "6N134",
+      "manufacturer": "ILC",
+      "function": "Optocoupler",
+      "technology": "Bipolar",
+      "lot_date_code": "9426",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Irradiated and annealed under bias per Figure 1: VCC = 5.00 +/- 0.5 V, GND = 0 V, R1 = 350 ohm, R2 = 500 ohm, R3 = 10 ohm (all 1/4 W min, +/-5%), F1 = 100 kHz +/-10% 50% duty cycle square wave, VIL = -0.3 to +0.3 V, VIH = +2.4 V to VCC. 16-pin DIP. All four irradiated parts passed every parametric and functional test at all levels, including three functional tests at 1 MHz with VCC = 4.50, 5.00 and 5.50 V. Table IV records 'Radiation-sensitive parameter: none.'",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.081, 0.408],
+          "annealing": "168 hours at 25 C under bias; all parts still passed all parametric and functional tests",
+          "source_quotes": [
+            {"quote": "All parts passed initial electrical measurements. All irradiated parts passed all parametric and functional tests throughout all irradiation and annealing steps.", "page": 1},
+            {"quote": "The total dose radiation levels were 5, 10, 20, 30, 50, 75 and 100 krads*. The dose rate was between 0.29 and 1.47 krads/hour, depending on the total dose level (see Table II for radiation schedule). After the 100 krad irradiation, the parts were annealed at 25°C for 168 hours.", "page": 1},
+            {"quote": "Radiation-sensitive parameter: none.", "page": 6}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Test stopped at 100 krad(Si) with everything still in spec, so no failure level is established.",
+        "Anomaly in Table IV: the IOH mean drifts gently from 1.76 uA (pre-rad) to 2.15 uA at 100 krad, then jumps to 9.62 uA after the 168 hour anneal - a factor of ~4.5 increase during an anneal step, which is the opposite of the expected direction. It stays far inside the 250 uA limit and the report does not comment on it.",
+        "Dose rate range converted from the stated 0.29-1.47 krad/hour. Note the final 100 krad step was run at 0.39 krad/hour, below the peak rate of 1.47 krad/hour used for the 75 krad step - the rate is not monotonic with level.",
+        "Table II event numbering skips from 6 to 10 (events 7-9 are absent), so the printed schedule may be missing rows.",
+        "Spec limits are the manufacturer's pre-irradiation datasheet limits; no post-irradiation limits were provided and no radiation tolerance or hardness was guaranteed by the manufacturer for this part.",
+        "Optocouplers are typically sensitive to displacement damage as well as ionizing dose (LED light-output degradation), but this evaluation was gamma-only; no proton or neutron data.",
+        "Scanned typescript; Table IV values are legible but low resolution."
+      ],
+      "notes": "CASSINI/CIRS project, Control Number 11826, Charge Number EE56102, project part number 5962-8102801EC. Five parts tested: SN 292-295 irradiated, SN 291 as control; the control remained constant and is excluded from the Table IV statistics. Radiation levels 5, 10, 20, 30, 50, 75 and 100 krad(Si), 1-13 February 1995. Test engineer P. Srioudom, test equipment S-50. Parameters tracked: three 1 MHz functional tests, IOH, VOL, VF, ICCH, ICCL, TPLH, TPHL. All parameter drifts were small (e.g. VF 1.58 to 1.57 V, TPLH 53.4 to 54.5 ns against a 100 ns limit). No SEE testing."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

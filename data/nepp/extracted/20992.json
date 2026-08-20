@@ -1,0 +1,96 @@
+{
+  "document": {
+    "reference": "20992.pdf",
+    "title": "Test Report for Single Event Latchup Testing of AMD TAXI Chipset at Brookhaven National Laboratories 2/9/92 (SEP-15: SEL Testing of AMD TAXI Chipset at BNL (AM7968 TAXI Chipset))",
+    "date": "1992-02-12",
+    "document_number": "SEP-15",
+    "authors": ["K. A. LaBel"],
+    "test_facility": "Brookhaven National Laboratories Single Event Upset Test Facility (SEUTF), tandem Van de Graaff",
+    "modality": "scanned",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "AM7968",
+      "manufacturer": "AMD (Advanced Micro Devices)",
+      "function": "TAXIchip Transmitter (high-speed point-to-point fiber optic/coaxial interface, up to 175 Mbaud)",
+      "technology": "TTL and Analog logic sections with ECL Serial I/O section",
+      "lot_date_code": "9046TM W 4768",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 50.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Ni-58 at 249.2 MeV, effective LET 27-50 MeV*cm2/mg obtained by varying angle of incidence; fluences 1E7-1E8 particles/cm2 per run; inputs biased, 16 MHz clock; delidded",
+          "source_quotes": [
+            {"quote": "Eleven test runs were held on the two DUTs. No signs of latchup were exhibited during any of the test runs. Therefore, either the SEL LET threshold is >50 (very high) or the effective saturation cross section for SEL is <1E-8 cm2 per device (very small).", "page": 4},
+            {"quote": "LETs used for testing: 27 - 50 MeV*cm2/mg", "page": 3},
+            {"quote": "Fluences: 1E7-1E8 particles/cm2 per test run.", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "the report states an either/or conclusion: SEL LET threshold >50 OR saturation cross section <1E-8 cm2/device; both are recorded on this single record, the threshold as a lower bound and the cross section as a limiting value",
+        "sample size of one per device type; report explicitly notes this is not statistically valid",
+        "limiting cross section 1E-8 cm2/device is stated only in the either/or sentence and is not attributed to a specific LET"
+      ],
+      "notes": "Quick-look SEL screen only. No SEU or TID data taken. Current monitored at the power supply for high-current condition; no functional monitoring described beyond current."
+    },
+    {
+      "part_number": "AM7969",
+      "manufacturer": "AMD (Advanced Micro Devices)",
+      "function": "TAXIchip Receiver (high-speed point-to-point fiber optic/coaxial interface, up to 175 Mbaud)",
+      "technology": "TTL and Analog logic sections",
+      "lot_date_code": "9045CM W 4769",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 50.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Ni-58 at 249.2 MeV, effective LET 27-50 MeV*cm2/mg obtained by varying angle of incidence; fluences 1E7-1E8 particles/cm2 per run; inputs biased, 16 MHz clock; delidded",
+          "source_quotes": [
+            {"quote": "Eleven test runs were held on the two DUTs. No signs of latchup were exhibited during any of the test runs. Therefore, either the SEL LET threshold is >50 (very high) or the effective saturation cross section for SEL is <1E-8 cm2 per device (very small).", "page": 4},
+            {"quote": "LETs used for testing: 27 - 50 MeV*cm2/mg", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "the report states an either/or conclusion: SEL LET threshold >50 OR saturation cross section <1E-8 cm2/device",
+        "sample size of one per device type; report explicitly notes this is not statistically valid",
+        "the eleven runs are reported jointly for the two DUTs; per-part run counts are not broken out"
+      ],
+      "notes": "Quick-look SEL screen only. No SEU or TID data taken."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Report title on the cover page names only the AM7968 chipset, but the body describes both AM7968 transmitter and AM7969 receiver as DUTs."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "document": {
+    "reference": "tid/VdG10AUG_HS-1840ARH.pdf",
+    "title": "Total Ionizing Dose Test of the Intersil HS-1840ARH Multiplexer",
+    "date": "2010-09-13",
+    "document_number": "VdG10AUG_HS-1840ARH",
+    "authors": [
+      "Jim Forney",
+      "Alvin Boutte",
+      "Mike Xapsos"
+    ],
+    "test_facility": "High dose rate gamma ray facility",
+    "modality": "text",
+    "pages": 12
+  },
+  "parts": [
+    {
+      "part_number": "HS-1840ARH",
+      "manufacturer": "Intersil",
+      "function": "16 channel CMOS analog multiplexer",
+      "technology": "CMOS",
+      "lot_date_code": "X0902ABB8",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Irradiated at high dose rate with VS at +/-15 V (pins 1 and 27), all inputs (pins 4-11, 19-26) at +1 V, all outputs (pins 14-18) and VREF (pin 13) at +3.3 V, pins 12 and 28 grounded, pins 2 and 3 floating. Note the +3.3 V output/VREF bias differs from the +5 V normally used. Functional pass/fail test performed after each of the 5, 10, 20, 30, 40, 50, 75 and 100 krad(Si) steps; all 4 devices passed at every level.",
+          "dose_rate_rad_s": 16.7,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All 4 multiplexers passed the functionality test up to and including the maximum dose of 100 krad-Si.",
+              "page": 6
+            },
+            {
+              "quote": "All multiplexers remained functional and all measured parameters remained within specifications up to the maximum dose of 100 krad-Si.",
+              "page": 12
+            },
+            {
+              "quote": "Dose Levels (krad-Si): 5, 10, 20, 30, 40, 50, 75, 100    Target Dose Rate (rad-Si/s): 1 krad-Si per minute",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Irradiated at high dose rate with VS at +/-15 V (pins 1 and 27), all inputs (pins 4-11, 19-26) at +1 V, all outputs (pins 14-18) and VREF (pin 13) at +3.3 V, pins 12 and 28 grounded, pins 2 and 3 floating. Note the +3.3 V output/VREF bias differs from the +5 V normally used. Parametric measurements: positive/negative supply and standby currents (spec 0.05-0.5 mA), input leakage enable-high and enable-low (spec -1.0 to 1.0 uA), source leakage (spec -100 to 100 nA), and per-channel switch on-resistance (spec 0.5 to 3 kohm). All within specification through 100 krad(Si).",
+          "dose_rate_rad_s": 16.7,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All multiplexers remained functional and all measured parameters remained within specifications up to the maximum dose of 100 krad-Si.",
+              "page": 12
+            },
+            {
+              "quote": "Dose Levels (krad-Si): 5, 10, 20, 30, 40, 50, 75, 100    Target Dose Rate (rad-Si/s): 1 krad-Si per minute",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "dose rate is given only as a TARGET of '1 krad-Si per minute' (16.7 rad(Si)/s); no measured rate is reported, and the Table I row header itself reads 'Target Dose Rate (rad-Si/s): 1 krad-Si per minute', mixing units",
+        "no control sample was used: all 4 devices were irradiated because of the limited sample size",
+        "no annealing step was performed or reported",
+        "Table X (DUT 2) has an 'x' in the entire 10 krad column - that measurement was not taken",
+        "Table IX (DUT 1) channel 14 reads 2185 ohms at 5 krad against ~1620 ohms at every other level, an obvious outlier that inflates the 5 krad average and standard deviation (1648 ohms, sd 144.5); the report does not comment on it"
+      ],
+      "notes": "No failures of any kind. Measurable but in-specification drift: switch on-resistance rose monotonically by roughly 5-6% from 0 to 100 krad(Si) on all four DUTs (e.g. DUT 1 channel 1: 1563 -> 1655 ohms), and input leakage current grew from 0.0 pA at 0-10 krad to tens of pA from 20 krad onward, still five orders of magnitude inside the +/-1 uA specification. Supply currents and source leakage showed no dose trend."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

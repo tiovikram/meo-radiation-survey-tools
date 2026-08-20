@@ -1,0 +1,108 @@
+{
+  "document": {
+    "reference": "T032803_MAX494.pdf",
+    "title": "MAX494 Single Event Effects Test Results, Tested at Texas A&M Univ. Cyclotron Facility, MAR 03",
+    "date": "2003-03",
+    "document_number": "T032803_MAX494",
+    "authors": ["Scott Kniffin", "Christian Poivey", "James Forney"],
+    "test_facility": "Texas A&M University Cyclotron Institute Radiation Effects Facility (15 MeV/amu)",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "MAX494",
+      "manufacturer": "Maxim",
+      "function": "Quad, micropower, single-supply, rail-to-rail operational amplifier",
+      "technology": null,
+      "lot_date_code": "0229",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 106.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "VCC = +3.3 V / 0 V, +2.5 V input, unity gain follower, delidded, in air; Au at 35 deg gives LETeff 106.3",
+          "source_quotes": [
+            {"quote": "No single event latchups (SELs) were observed to an LETeff = 106.3 MeV•cm2/mg during testing.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.75,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 8.0e-04,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "set_amplitude_volts": 2.5,
+          "set_duration_us": 4.0,
+          "provenance": "measured",
+          "condition": "Negative-going transients, output pin 1, VCC = +3.3 V, input +2.5 V, unity gain follower; saturation cross-section over both DUTs",
+          "source_quotes": [
+            {"quote": "The vast majority of the transients are negative going, full drop to ground from an input level of +2.5V. The saturation cross section is 8x10-4 cm2. The full with, half maximum (FWHM) of the largest transients are ~2? s and the total duration from initiation of the transient to complete recovery is ~4? s.", "page": 3},
+            {"quote": "The LETth for negative going transients is less than 2.75MeV•cm2/mg (the lowest LET tested).", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 35.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "set_amplitude_volts": 0.8,
+          "set_duration_us": 5.0,
+          "provenance": "measured",
+          "condition": "Positive-going transients (full jump to the positive rail +3.3 V from +2.5 V nominal); never more than 10% of total transients",
+          "source_quotes": [
+            {"quote": "Positive going SETs only occur at higher LETs. The LETth is less than 35MeV•cm2/mg (Kr at a 35? angle of incidence). The positive going transients never exceed 10% of the total number of transients. The transients are uniform in appearance: full jump to the positive rail (+3.3V), FWHM is ~2.2? s and the total duration from initiation of the transient to complete recovery is ~5? s.", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Narrative gives the negative-going SET LETth as '< 2.75 MeV·cm2/mg (the lowest LET tested)' but the ion table lists the lowest LET tested as 2.8 (Ne at 0 deg); the 2.75 figure does not appear in the ion table",
+        "Positive-going SET LETth stated as '< 35' attributed to 'Kr at a 35 deg angle of incidence', whose tabulated LETeff is 35.2, not 35.0",
+        "SET amplitudes derived from the stated rail excursions (negative: 2.5 V drop to ground; positive: 0.8 V rise to the +3.3 V rail) rather than being tabulated as amplitudes",
+        "Figures 2 and 3 plot per-DUT cross-sections vs LET; the only numeric cross-section stated in text is the 8e-4 cm2 saturation value",
+        "CREME96 predicted total transient rate 3.14e-1 SET/day/device for the GLAST orbit (no schema slot)"
+      ],
+      "notes": "Weibull fit reported qualitatively only ('suggests that the devices are very likely to be proton sensitive to SETs'); no fit parameters given."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

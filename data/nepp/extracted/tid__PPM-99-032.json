@@ -1,0 +1,74 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-032.pdf",
+    "title": "Radiation Report on PA07M/883 (Apex) (LDC 9918)",
+    "date": "1999-10-20",
+    "document_number": "PPM-99-032",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "PA07M/883",
+      "manufacturer": "Apex",
+      "function": "FET Input Power Operational Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "9918",
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 17.5,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 25.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Voffset (specification limit -2.00 to +2.00 mV, VIN = 0V, AV = 100); one part read 2.24 mV at 25 krad. Irradiated under bias: +VS = +25V, -VS = -25V, VIN = +2.5V, RL = 22 ohm, gain = 1, VO ~ 5.0V, IO ~ 228 mA",
+          "dose_rate_rad_s": 0.06,
+          "dose_rate_range_rad_s": [0.0253, 0.0772],
+          "annealing": "25C under bias, 168 h",
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 17.5kRads.", "page": 1},
+            {"quote": "After the 25kRad irradiation, one part marginally exceeded the specification limit of 2.00mV for Voffset with a reading of 2.24mV. All parts passed all other tests.", "page": 1},
+            {"quote": "The average dose rate was 0.22kRads/hour (0.06Rads/s).", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Voffset (specification limit +/-2.00 mV); three of seven parts read 2.10 to 3.12 mV at 50 krad. Same bias configuration.",
+          "dose_rate_rad_s": 0.06,
+          "dose_rate_range_rad_s": [0.0253, 0.0772],
+          "annealing": "25C under bias, 168 h",
+          "source_quotes": [
+            {"quote": "After the 50kRad irradiation, three parts marginally exceeded the specification limit for Voffset with readings in the range of 2.10 to 3.12mV. All parts passed all other tests.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Seven parts (SN 41-47) were irradiated; SN 40 and 48 were controls and SN 49 was used to determine the initial degradation level. sample_size records the total quantity tested (10).",
+        "Document text states 'After the 100.0kRad irradiation, the parts were annealed under bias at 25C for 168 hours', but the maximum dose level in this test was 50 krad (Table II) - apparent boilerplate/copy error.",
+        "Per-step dose rates in Table II range from 0.091 to 0.278 krad/hour; the stated average is 0.22 krad/hour (0.06 rad/s). Both recorded.",
+        "GLAS TID requirement is stated as 25 krad (RDM = 5) in Table I - that is a project requirement, not a measured tolerance, and is not recorded as a tid[] entry.",
+        "A single part (SN 49) was separately irradiated to 8, 16 and 24 krad to determine the initial degradation level; no per-level results are reported for it.",
+        "Ib+, Ib- and Iio occasionally exceeded the +/-50 pA specification limit due to A540 tester noise; the document explicitly says these should not be read as failures.",
+        "The manufacturer guaranteed no radiation tolerance/hardness and provided no post-irradiation limits."
+      ],
+      "notes": "After 168 h of 25C bias annealing, five parts exceeded the Voffset limit with readings of 2.70 to 5.03 mV (i.e. Voffset continued to increase during anneal); no significant change was seen in any other parameter. Radiation-sensitive parameter identified by the document: Voffset."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

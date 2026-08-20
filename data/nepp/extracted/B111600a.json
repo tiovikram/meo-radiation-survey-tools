@@ -1,0 +1,165 @@
+{
+  "document": {
+    "reference": "B111600a.pdf",
+    "title": "Single Event Upset and Latchup Testing of the AD6640 Analog Devices Analog to Digital Converter (Draft Synopsis V1.0)",
+    "date": "2000-12-05",
+    "document_number": null,
+    "authors": [
+      "Jim Howard",
+      "Ray Ladbury",
+      "Robert Reed",
+      "Jim Forney",
+      "Hak Kim"
+    ],
+    "test_facility": "Brookhaven National Laboratory Single Event Effects Test Facility (vacuum chamber, ambient room temperature)",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "AD6640",
+      "manufacturer": "Analog Devices",
+      "function": "12-bit Analog to Digital Converter",
+      "technology": null,
+      "lot_date_code": "9951",
+      "sample_size": 4,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.44,
+          "saturated_xs_cm2": 0.000276,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "5 V analog / 3.3 V digital bias, 0.2 V DC analog input, clock 16-40 MHz, 3 to 6 LSBs masked; room temperature vacuum; per-bit cross-section from exponential fit over all runs",
+          "source_quotes": [
+            {
+              "quote": "This fit gives a saturation value for the \"per bit\" cross section of 2.76 x 10-4 cm2. The fit shows an effective LET threshold that is less than zero. This is obviously non-physical.",
+              "page": 6
+            },
+            {
+              "quote": "The lowest LET data point taken is at 1.44 MeV-cm2/mg. Therefore, the only statement that can be made about the threshold is that it is less than 1.44 MeV-cm2/mg.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 26.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "5 V analog / 3.3 V digital bias, 0.2 V DC analog input, 16-40 MHz; no SEFI observed at effective LET below 37, highest such point tested was 26",
+          "source_quotes": [
+            {
+              "quote": "The next item to notice is that for effective LETs less than 37, no events were observed. The first data point below an LET of 37 is an LET of 26. Therefore, the LET threshold for the SEFI event is greater that 26 MeV-cm2/mg.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 30.0,
+          "saturated_xs_cm2": 1.1e-05,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Rough exponential fit to the SEFI cross-section vs effective LET data (Figure 4); 5 V analog / 3.3 V digital, 16-40 MHz",
+          "source_quotes": [
+            {
+              "quote": "The line drawn through the data is a rough exponential fit to the data. The fit suggests an LET threshold of approximately 30 and a saturation cross section of approximately 1.1 x 10-5 cm2, which is consistent with the observations.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 37.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "5 V analog / 3.3 V digital bias, 0.2 V DC analog input; two parts at 6 MHz and two at 16-40 MHz; 1E7 ions/cm2 at LET 37 and ~2E6 ions/cm2 at effective LET 60 and 120",
+          "source_quotes": [
+            {
+              "quote": "In all cases run, no single event latchup was observed.",
+              "page": 9
+            },
+            {
+              "quote": "The AD6640 was exposed to a fluence of 107 ions/cm2 of LET 37 MeV-cm2/mg ions and to a fluence of approximately 2 x 106 ions/cm2 of effective LET 60 and 120 MeV-cm2/mg ions.",
+              "page": 9
+            },
+            {
+              "quote": "Based on this, if the AD6640 is susceptible to single event induced latchup, the LET threshold for this event is greater than 37 and is most likely greater than the maximum tested LET of 60 MeV-cm2/mg.",
+              "page": 9
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "SEL section is internally inconsistent: it reports exposure at effective LET 120 yet calls 60 'the maximum tested LET'; firm bound (>37) recorded, the >60 claim is the authors' 'most likely' statement",
+        "SEFI has two competing threshold statements: a firm observational bound (>26) and an exponential-fit value (~30); both recorded as separate entries, do not treat them as independent measurements",
+        "SEU per-bit saturation cross-section comes from an exponential fit whose fitted LET threshold is negative (non-physical); device-level cross-section of 2.48E-3 cm2 quoted in the text is 9 x the per-bit value for the 9-active-bit case, not an independent measurement",
+        "cross-section data appear only in Figures 2-4; individual data points were not read off the figures"
+      ],
+      "notes": "Two devices used for SEU/SEFI (DUT 1 and 2, no difference between them), four for SEL (DUT 1-4). SEFI required a power cycle to recover; no destructive events. Device categorised as Category 2 (recommended for NASA/GSFC spaceflight use, may require mitigation)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

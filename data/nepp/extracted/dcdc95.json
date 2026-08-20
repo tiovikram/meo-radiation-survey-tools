@@ -1,0 +1,694 @@
+{
+  "document": {
+    "reference": "dcdc95.pdf",
+    "title": "Implications of Single Event Effect Characterization of Hybrid DC-DC Converters and a Solid State Power Controller",
+    "date": "1995-01-01",
+    "document_number": "dcdc95",
+    "authors": ["Kenneth A. LaBel", "Richard K. Barry", "Karen Castell", "Hak S. Kim", "Christina M. Seidleck"],
+    "test_facility": "Brookhaven National Laboratory Single Event Upset Test Facility (SEUTF), dual Tandem Van de Graaff; tests on 24-25 Feb, 29 Jul - 1 Aug and 9-12 Nov 1994",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "AHE2815",
+      "manufacturer": "Advanced Analog",
+      "function": "Hybrid DC-DC converter, 17-40 V in, +/-15 V dual out, 15 W, 250 kHz",
+      "technology": "Hybrid (power MOSFETs plus CMOS PWM and analog support circuitry)",
+      "lot_date_code": "9345 (AHE2815DF/CH-SLV); NA (AHE2815D/HB)",
+      "sample_size": 5,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 20.0,
+          "let_threshold_upper_mev_cm2_mg": 26.6,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Device switchoff error on the TOP half of the hybrid: output goes from 15 V to 0 V and requires strobing of input power to recover; DUT current drops from 350 mA to 110-141 mA and the inhibit pin drops from 10.5 V to 0 V. 28 V nominal input, 25 C, LETth defined at a fluence of 1e6 particles/cm2",
+          "source_quotes": [
+            {"quote": "As shown in Figure 2, the SEU threshold for switchoff errors was between the LET values of 20 and 26.6.", "page": 6},
+            {"quote": "Errors of this nature appeared to be a \"Switchoff error\" with the device being turned \"off\" (0V output) from an \"on\" (15V) position and requiring a strobing of device input power (power reset) to again resume normal operations. During this condition, DUT current consumption dropped from a nominal 350 mA to between 110-141 mA depending on the DUT sample tested.", "page": 6},
+            {"quote": "AHE2815 ... Device switchoff errors: LETth between 20-26", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 26.6,
+          "let_threshold_upper_mev_cm2_mg": 59.6,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEGR on the TOP half of the hybrid with a 28 V input; destructive hybrid failure on a single DUT at LET 59.6 (I-127, 305 MeV); no SEGR at 28 V at Ni-58 (LET 26.6). Symptoms: increased hybrid current and 0 V output, confirmed visually under microscope",
+          "source_quotes": [
+            {"quote": "A destructive condition (SEGR) was seen at an LET of 59.6 on a single DUT sample with a 28V input and at an LET of 26.6 on a single DUT sample utilizing the 34V input condition. Hybrid failure occurred in both SEGR cases.", "page": 6},
+            {"quote": "We originally tested the AHE2815 with a normal operating input voltage of 28V and did not observe SEGR until hybrid exposure to I-127. However, when we retested the devices with an input voltage of 34V, Ni-58 was able to cause SEGR.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 26.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEGR with a 34 V input (worst-case high line of the 28 V +/-6-7 V bus); destructive hybrid failure on a single DUT at LET 26.6 (Ni-58, 262 MeV), i.e. the 34 V threshold is below 26.6. Bias dependence is the headline result: 28 V required LET 59.6 to fail, 34 V failed at 26.6",
+          "source_quotes": [
+            {"quote": "A destructive condition (SEGR) was seen at an LET of 59.6 on a single DUT sample with a 28V input and at an LET of 26.6 on a single DUT sample utilizing the 34V input condition. Hybrid failure occurred in both SEGR cases.", "page": 6},
+            {"quote": "AHE2815 ... SEGR at 28V: test LET 59.6   SEGR at 34V: test LET 26.6", "page": 6}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 35.0,
+          "let_threshold_upper_mev_cm2_mg": 59.6,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Glitch (transient) errors on the BOTTOM half of the hybrid; discrepancy vs reference output lasting less than 1 microsecond",
+          "source_quotes": [
+            {"quote": "On the bottom half of the device, the types of errors that occurred were glitch and steady state. The SEU threshold for both types of errors is between LET values of 35 and 59.6. No high current destructive errors were detected on the bottom part of the device.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 35.0,
+          "let_threshold_upper_mev_cm2_mg": 59.6,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Steady state (level) errors on the BOTTOM half of the hybrid; discrepancy vs reference output lasting longer than 1 microsecond",
+          "source_quotes": [
+            {"quote": "On the bottom half of the device, the types of errors that occurred were glitch and steady state. The SEU threshold for both types of errors is between LET values of 35 and 59.6.", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Contradiction: Table 5 gives 'Steady State or Glitch Errors: Both: LETth between 20-26' for the AHE2815, while Section III.B states the bottom-half glitch and steady-state threshold is between 35 and 59.6 and that 20-26.6 is the switchoff threshold. Section III.B is taken as primary",
+        "The switchoff error is recorded as SEFI but is attributed by the authors to a potential SEL in the internal CMOS PWM that is current-limited by resistance so no true high-current signature appears; these are two readings of the same event and must not be counted twice",
+        "Table 5 quotes the switchoff threshold as '20-26' while the narrative gives 20 to 26.6 (the tabulated Ni-58 LET); 26.6 used",
+        "SEGR at 34 V input is a bias-dependent result but the swept variable is the converter INPUT voltage, not a MOSFET Vds, so vds_volts/vds_threshold_volts are left null and the bias is in condition",
+        "Two device versions (AHE2815DF/CH-SLV LDC 9345, 3 samples; AHE2815D/HB, 2 samples) with different internal PWM lots were merged by the authors because no statistical difference in SEE response was observed",
+        "The lower edge of the 28 V SEGR bracket (26.6) is inferred from the Implications section statement that SEGR was not seen at 28 V until I-127 exposure; the results section states only the failing LET",
+        "No cross-sections were reported for any AHE2815 effect; SEGR at Ni-58 preempted SEU saturation characterisation"
+      ],
+      "notes": "Category 4 device (not recommended for any spaceflight application). Four distinct SEE effects observed. Manufacturer was considering a thicker PWM epi layer and a higher-voltage MOSFET."
+    },
+    {
+      "part_number": "MDI2690R-D15F",
+      "manufacturer": "MDI (Modular Devices Inc)",
+      "function": "Hybrid DC-DC converter, 16-50 V in, +/-15 V dual out, 6.5 W, 200 kHz",
+      "technology": "Hybrid",
+      "lot_date_code": "9324",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 4.0,
+          "let_threshold_upper_mev_cm2_mg": 8.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Spontaneous power reset on the TOP half of the hybrid: output drops from 15 V to 0 V and returns, pulse width ~10 ms; postulated to be the overcurrent protection circuitry tripping. 28 V input / 175 mA, +/-15 V at 150 mA per channel, 25 C. No SEEs at all on the bottom half",
+          "source_quotes": [
+            {"quote": "As demonstrated in Figure 3, the top half of this hybrid only exhibited reset errors while, no SEEs were observed for the bottom portion. The SEU threshold for reset errors was between the LET values of 4 and 8.", "page": 7},
+            {"quote": "2690R-D15F      Not monitored ... Spontaneous power reset: LETth between 4-8", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 72.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No destructive high-current condition on any sample to the maximum tested effective LET of 72, including at the 34 V worst-case input; LETth defined as the maximum LET at which no condition occurs at a fluence of 1e6 particles/cm2",
+          "source_quotes": [
+            {"quote": "No destructive conditions were detected on any sample at LETs up to a maximum tested LET of 72 even when utilizing a 34V input condition.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 72.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No destructive condition on any sample to the maximum tested effective LET of 72, including at the 34 V worst-case input",
+          "source_quotes": [
+            {"quote": "None to a max LET of 72 (34V input)", "page": 6},
+            {"quote": "No destructive conditions were detected on any sample at LETs up to a maximum tested LET of 72 even when utilizing a 34V input condition.", "page": 7}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Standard transient (glitch) output errors were NOT monitored on this device because the reset anomaly itself is a transient event and dominated; absence of a SET result is a test-coverage gap, not a null result",
+        "part number differs from index: doc Table 1 = MDI2690R-D15F, index = 2690R-D15F; Table 5 and the discussion also use 'MDI2690R'",
+        "No cross-sections reported",
+        "Authors note this reset syndrome occurs at low enough LET that the device may also be susceptible to proton-induced anomalies (untested)"
+      ],
+      "notes": "Category 4 device. The 4-8 LETth reset syndrome is the lowest SEE threshold in the whole study."
+    },
+    {
+      "part_number": "MFL2815D",
+      "manufacturer": "Interpoint",
+      "function": "Hybrid DC-DC converter, 16-40 V in, +/-15 V dual out, 65 W, 600 kHz",
+      "technology": "Hybrid",
+      "lot_date_code": "9443",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 45.0,
+          "let_threshold_upper_mev_cm2_mg": 59.7,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Special-case steady state error on the BOTTOM half of the hybrid: output drops from nominal 15 V to a steady 14 V and requires a power reset to recover. 28 V / 410 mA and 34 V / 360 mA input, +/-15 V at 500 mA per channel, 25 C",
+          "source_quotes": [
+            {"quote": "The voltage drop condition, which occurred on the bottom half of the DUT, had an LETth between 45 and 59.7. With only sporadic occurrence during testing, no statistical cross section was measured.", "page": 8},
+            {"quote": "A special condition of a steady state error was observed when the device output dropped from its nominal 15V to a steady state 14V. This condition required a power reset of the DUT to return to normal operations.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 72.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No destructive condition on any sample, top or bottom, to the maximum tested effective LET of 72 at 34 V input",
+          "source_quotes": [
+            {"quote": "None to a max LET of 72 (34V input)", "page": 6},
+            {"quote": "No other SEEs were observed during testing on any sample (top or bottom portions) at LETs up to a maximum tested LET of 72.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 72.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No destructive condition on any sample, top or bottom, to the maximum tested effective LET of 72 at 34 V input",
+          "source_quotes": [
+            {"quote": "None to a max LET of 72 (34V input)", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "No cross-section measured for the voltage-drop condition because occurrence was only sporadic",
+        "Cause of the 15 V to 14 V drop was not investigated"
+      ],
+      "notes": "Category 2 device."
+    },
+    {
+      "part_number": "MFL2815S",
+      "manufacturer": "Interpoint",
+      "function": "Hybrid DC-DC converter, 16-40 V in, +15 V single out, 65 W, 600 kHz",
+      "technology": "Hybrid",
+      "lot_date_code": "9442",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 72.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No steady-state, glitch or functional errors on either the top or bottom portion to the maximum tested effective LET of 72. 28 V / 340 mA and 34 V / 315 mA input, 15 V at 500 mA load, 25 C",
+          "source_quotes": [
+            {"quote": "No errors or destructive conditions were detected (top or bottom portions) on this device type at LETs up to a maximum tested LET of 72.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 72.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No destructive condition to the maximum tested effective LET of 72 at 34 V input",
+          "source_quotes": [
+            {"quote": "MFL2815S    None    None to a max LET of 72 (34V input)    None observed", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 72.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No destructive condition to the maximum tested effective LET of 72 at 34 V input",
+          "source_quotes": [
+            {"quote": "MFL2815S    None    None to a max LET of 72 (34V input)    None observed", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": ["Zero events reported but no total fluence is stated per run beyond the 1e6 particles/cm2 used in the LETth definition, so no limiting cross-section is derived"],
+      "notes": "Category 1 device."
+    },
+    {
+      "part_number": "MFL2812S",
+      "manufacturer": "Interpoint",
+      "function": "Hybrid DC-DC converter, 16-40 V in, +12 V single out, 65 W, 600 kHz",
+      "technology": "Hybrid",
+      "lot_date_code": "9442",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 50.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 5.0e-6,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": 0.02,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "Glitch error (output voltage spike) on the BOTTOM half of the hybrid, lasting less than 20 ns with an amplitude less than 1 V from the reference output. 28 V / 280 mA input, 12 V at 400 mA load, 25 C. LETth defined at a fluence of 1e6 particles/cm2",
+          "source_quotes": [
+            {"quote": "This voltage spike, which occurred on the bottom half of the DUT, had an LETth of ~50. Saturation cross section of this condition was 5E-6 cm2 per device.", "page": 8},
+            {"quote": "A glitch error was observed on these devices. These spikes lasted < 20 nsec before output voltage returned to normal. (We were unable to determine the exact transient voltage amplitude, only that it was less than a 1V difference from the reference device output).", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 72.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No destructive condition on any sample to the maximum tested effective LET of 72 at 34 V input",
+          "source_quotes": [
+            {"quote": "No destructive conditions were noted on any sample at LETs up to a maximum tested LET OF 72.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 72.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No destructive condition on any sample to the maximum tested effective LET of 72 at 34 V input",
+          "source_quotes": [
+            {"quote": "No destructive conditions were noted on any sample at LETs up to a maximum tested LET OF 72.", "page": 8}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SET amplitude is only bounded ('less than a 1V difference from the reference device output'), so set_amplitude_volts is left null rather than recording 1.0 as a measurement",
+        "LETth is given as '~50', an approximate value; the ion ladder brackets it between Ni-58 (26.6) and I-127 (59.6) with angular variation",
+        "saturated_xs_cm2 is used because the document explicitly calls 5E-6 cm2/device a saturation cross section and Section II.A defines saturation as the asymptote of the cross-section curve"
+      ],
+      "notes": "Category 2 device."
+    },
+    {
+      "part_number": "MFL2805S",
+      "manufacturer": "Interpoint",
+      "function": "Hybrid DC-DC converter, 16-40 V in, +5 V single out, 65 W, 600 kHz",
+      "technology": "Hybrid",
+      "lot_date_code": "9442",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 72.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No steady-state, glitch or functional errors on either the top or bottom portion to the maximum tested effective LET of 72. 28 V / 125 mA input, 5 V at 300 mA load, 25 C",
+          "source_quotes": [
+            {"quote": "No errors or destructive conditions were observed (top or bottom portions) on this device type at LETs up to a maximum tested LET of 72.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 72.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No destructive condition to the maximum tested effective LET of 72 at 34 V input",
+          "source_quotes": [
+            {"quote": "MFL2805S    None    None to a max LET of 72 (34V input)    None observed", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 72.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No destructive condition to the maximum tested effective LET of 72 at 34 V input",
+          "source_quotes": [
+            {"quote": "MFL2805S    None    None to a max LET of 72 (34V input)    None observed", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Category 1 device."
+    },
+    {
+      "part_number": "SSP21110-025",
+      "manufacturer": "ILC Data Devices (ILC Data Device Corporation)",
+      "function": "Solid State Power Controller (SSPC), 9-40 V, >700 W, rated to 25 A",
+      "technology": "Thick-film hybrid: proprietary custom bipolar control ICs plus NMOS power MOSFETs",
+      "lot_date_code": "NA",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEE of any type (steady state, glitch, functional or destructive) to a maximum tested effective LET of 80. Two test modes used, output on and output off; 35 V / 19 A, 25 C; monitored with strip chart recorder, high-speed oscilloscope and current consumption logger for SEL/SEGR",
+          "source_quotes": [
+            {"quote": "No occurrence of any SEE was detected during testing up to a maximum LET of 80.", "page": 9},
+            {"quote": "SSP21110-015    None    None to a max LET of 80 (35V input)    None observed", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No destructive high-current condition to a maximum tested effective LET of 80 at 35 V input",
+          "source_quotes": [
+            {"quote": "SSP21110-015    None    None to a max LET of 80 (35V input)    None observed", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No destructive condition to a maximum tested effective LET of 80 at 35 V input",
+          "source_quotes": [
+            {"quote": "SSP21110-015    None    None to a max LET of 80 (35V input)    None observed", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Part number inconsistent within the document: Table 1 and Table 4 say SSP-21110-025 / SSP21110-025 (the 25 A model) while Table 5 and the Section III.H heading say SSP21110-015; the index says SSP21110-025 so that is used. All current ratings share the same internals per the text",
+        "Maximum tested LET of 80 exceeds the highest tabulated normal-incidence LET (Au-197 at 81.2), consistent with normal-incidence testing only"
+      ],
+      "notes": "Category 1 device."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 7 parts and 7 distinct devices are emitted, matching. The two AHE2815 versions (AHE2815DF/CH-SLV and AHE2815D/HB) are merged into one parts[] entry because the authors merged their results.",
+      "No TID or displacement damage data anywhere in this document; tid[] and dd[] are empty for every part.",
+      "LETth is defined by the authors in two different senses: for SEU it is the minimum LET causing an effect at 1e6 particles/cm2; for SEL/SEGR it is the maximum LET at which nothing occurs at that fluence. Bounds here follow the schema semantics, not the document's wording.",
+      "The maximum quoted test LET of 72 exceeds the highest tabulated ion LET at normal incidence (Au-197, 81.2 for the SSPC runs; I-127, 59.6 otherwise); effective LET was raised by tilting the beam, so 72 is an effective LET."
+    ],
+    "parts_claimed_by_index": 7
+  }
+}

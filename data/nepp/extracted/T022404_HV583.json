@@ -1,0 +1,187 @@
+{
+  "document": {
+    "reference": "T022404_HV583.pdf",
+    "title": "Test Report: Single Event Testing of Supertex HV583",
+    "date": "2004-02-24",
+    "document_number": "T022404_HV583",
+    "authors": ["Stephen Buchner", "Steve Meyer", "Dave Rapchun"],
+    "test_facility": "Texas A&M Cyclotron Facility",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "HV583",
+      "manufacturer": "Supertex",
+      "function": "128 channel serial to parallel converter with push-pull high-voltage outputs (level shifter)",
+      "technology": "CMOS with high-voltage level-shifting output stage",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 41.687,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Cumulative dose accumulated during the heavy-ion SEE runs on DUT 4 (Table 1, 'Acc. Dose' column reaches 41687 rads after run 19); the part remained functional throughout",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "During the entire test the part remained functional, but SEUs were observed in both the S/Rs.", "page": 5},
+            {"quote": "19   4   5   60    INV    Xe 55.30      73    8850 9.98E+06 1.37E+05 41687         3.99E+07     y     N/A         N/A       n     0    0       N/A      <   1.00E-07", "page": 5}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 55.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": 60.0,
+          "vgs_volts": null,
+          "condition": "Room temperature, normal incidence; V1 = 5 V (low-voltage supply), V2 up to 60 V (high-voltage supply, maximum bias); no increase in the 5 V or 30 V supply currents in any run",
+          "source_quotes": [
+            {"quote": "Column 17 indicates that there were no observable increases in the 5 V or 30 V power supply currents during any of the runs, even when the part was exposed to high-LET heavy ions (55.3 MeV.cm2/mg) operating under maximum (60 Volt) bias. From this we can conclude that no SELs or SEBs occurred.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 55.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": 60.0,
+          "vgs_volts": null,
+          "condition": "Room temperature, normal incidence; high-voltage supply swept to 60 V (runs 17-19: 40 V, 50 V, 60 V with Xe at LET 55.3); SEBs expected at the level-shifting transistors; no supply-current increase observed",
+          "source_quotes": [
+            {"quote": "Column 17 indicates that there were no observable increases in the 5 V or 30 V power supply currents during any of the runs, even when the part was exposed to high-LET heavy ions (55.3 MeV.cm2/mg) operating under maximum (60 Volt) bias. From this we can conclude that no SELs or SEBs occurred.", "page": 5},
+            {"quote": "The Supertex HB583 appears to be suitable for controlling the MSA on the JWST as it does not appear to be sensitive to SEL or SEB.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.96,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.10e-5,
+          "xs_at_let_mev_cm2_mg": 8.96,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": 30.0,
+          "vgs_volts": null,
+          "condition": "SEUs in the output shift registers; Ar at LET 8.96 MeV.cm2/mg, V1 = 5 V, V2 = 30 V, INV pattern, run 1 (fluence 9.75E+04, 4 non-fatal errors)",
+          "source_quotes": [
+            {"quote": "During the entire test the part remained functional, but SEUs were observed in both the S/Rs. In both cases the LET threshold is below 8.96 MeV.cm2/mg.", "page": 5},
+            {"quote": "1   3   5   30    INV    Ar    8.96    18     14    9.75E+04 5.42E+03      14     9.75E+04     Y      4           0        n     0    0     4.10E-05   <   1.03E-05", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 55.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": 30.0,
+          "vgs_volts": null,
+          "condition": "SEUs in the latch: outputs switched from low to high voltage and from high to low voltage. Cross-section could not be calculated because run fluences were so large that multiple upsets per output occurred.",
+          "source_quotes": [
+            {"quote": "SEUs also occurred in the latch. Outputs switched from low to high voltage and from high to low voltage. The SEU cross-section for the latch could not be calculated for the same reason as in the case of the S/Rs, i.e., the ion fluence was so high that multiple SEUs in the same output could occur.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.00e-7,
+          "xs_at_let_mev_cm2_mg": 55.3,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": 60.0,
+          "vgs_volts": null,
+          "condition": "No SEFI observed; Xe at LET 55.3, V1 = 5 V, V2 = 60 V, run 19 (fluence 9.98E+06). Table 1 tabulates the SEFI sigma as '< 1.00E-07'.",
+          "source_quotes": [
+            {"quote": "19   4   5   60    INV    Xe 55.30      73    8850 9.98E+06 1.37E+05 41687         3.99E+07     y     N/A         N/A       n     0    0       N/A      <   1.00E-07", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SEU cross-section at LET 8.96 varies from 4.10E-05 (run 1, fluence 9.75E+04) down to 2.00E-07 (run 4) across the five Ar runs because at high fluence approximately half of the 128 registers had already upset; the report states the cross-section is therefore underestimated at high fluence. Run 1 (lowest fluence) is recorded as the primary value; the full range is 4.10E-05 to 2.00E-07 cm2/device.",
+        "The report explicitly states the SEU cross-section could NOT be calculated for the Kr and Xe exposures for the same reason; the tabulated 'NFE Sigma' values for those runs (e.g. 0.00E+00, 8.58E-06, 3.36E-05) are not reliable measurements and are not recorded.",
+        "SET testing was not possible: 'The test configuration was such that any single event transients (SETs) in combinational logic could not be observed because the current meter could not respond quickly enough.'",
+        "Test temperature was room temperature, not the intended operating temperature of 35-45 K; the report argues room-temperature SEL results bound the cold behaviour.",
+        "Conclusions section misspells the part as 'HB583'.",
+        "There is no information on the date or lot codes for the parts tested.",
+        "Table 1 'Acc. Dose' units are not labelled but the per-run 'Delta Dose' column and the values (up to 41687) are consistent with rad(Si); the TID entry is incidental dose accumulated during SEE runs, not a TID characterisation.",
+        "Ions and LETs used: Ar 8.96, Kr 30.20, Xe 55.30 MeV.cm2/mg; xs_basis 'device' inferred from the per-device (128-register) reporting, not explicitly stated."
+      ],
+      "notes": "Part tested for SEU, SEL and SEB in support of the JWST NIRSpec Micro-Shutter Array. High-voltage supply was stepped 30/40/50/60 V (runs 17-19) to increase confidence in the SEB result."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

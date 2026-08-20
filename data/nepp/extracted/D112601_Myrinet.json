@@ -1,0 +1,1366 @@
+{
+  "document": {
+    "reference": "D112601_Myrinet.pdf",
+    "title": "Proton Single Event Effects (SEE) Testing of the Myrinet Crossbar Switch and Network Interface Card (Synopsis V6.0)",
+    "date": "2002-01-31",
+    "document_number": null,
+    "authors": [
+      "Jim Howard",
+      "Ken LaBel",
+      "Marty Carts",
+      "Ron Stattel",
+      "Charlie Rogers",
+      "Tim Irwin"
+    ],
+    "test_facility": "University of California at Davis Crocker Nuclear Laboratory (CNL), 63 MeV protons, flux 1.8e7 to 1.0e9 p/cm2/s, room temperature",
+    "modality": "text",
+    "pages": 74
+  },
+  "parts": [
+    {
+      "part_number": "M3-SW16-8S",
+      "manufacturer": "Myricom",
+      "function": "16-port Myrinet-2000 crossbar switch (Xbar) card; 8 SAN links to front panel via serializer/deserializer, 8 to backplane",
+      "technology": "0.25 um commercial CMOS ASIC",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 400.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Xbar #1; dose accumulated incidentally during the 63 MeV proton SEE runs; functional survivability only (no parametric measurements were feasible)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "However, no functional loss or functional performance degradation was observed throughout this entire test. Therefore, it can be stated that the devices are total dose functionally survivable to at least the maximum proton dose during this test.",
+              "page": 15
+            },
+            {
+              "quote": "These dose levels for the two crossbar switch devices tested are 400 krads and 285 krads, for Xbar #1 and #2 respectively.",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "value_krad": 285.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Xbar #2 (only in the beam when more than seven switches were used in the routing); dose accumulated incidentally during the 63 MeV proton SEE runs; the beam passed through Xbar #1 and its board first, so the level carries an unquantified attenuation uncertainty",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "For this test setup, however, some amount of uncertainty exists for the dose levels of Xbar #2. This is because the proton beam passes through Xbar #1 and then the board for Xbar #1 before impinging on Xbar #2.",
+              "page": 15
+            },
+            {
+              "quote": "These dose levels for the two crossbar switch devices tested are 400 krads and 285 krads, for Xbar #1 and #2 respectively.",
+              "page": 15
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "63 MeV protons, room temperature; crossbar switch card supply current monitored; no high currents and no destructive events on either of the two Xbar devices",
+          "source_quotes": [
+            {
+              "quote": "For both crossbar switch devices exposed to the proton beam, no high currents or destructive events were observed. There were events that led to functional interrupts (to be discussed next). These events did require a power cycle of the crossbar power supply to reset after the interrupt. However, since no events were destructive and no high currents were observed for the switches, it is possible to say that latchup did not likely play any role in these events.",
+              "page": 12
+            },
+            {
+              "quote": "No indication of latchup was observed.",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per switch",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 5.2e-13,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "overall average per-switch SEFI cross section across all four switch-count cases, assuming all switches equally sensitive (Figure 7, black squares); one-sigma error bars span roughly 0.35e-12 to 0.70e-12 cm2/switch",
+          "source_quotes": [
+            {
+              "quote": "Figure 7. SEFI Cross section as a function of the number of switches.",
+              "page": 13
+            },
+            {
+              "quote": "The black squares and error bars are the average overall cross section, assuming all switches the same, and the one-sigma standard deviation.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per switch",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 3.4e-13,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "7-switch case (all frontplane); per-switch SEFI cross section (Figure 7, blue triangle)",
+          "source_quotes": [
+            {
+              "quote": "Figure 7. SEFI Cross section as a function of the number of switches.",
+              "page": 13
+            },
+            {
+              "quote": "The blue triangles are the cross sections within each of the four cases.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per switch",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 7.5e-13,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "15-switch case (all frontplane); per-switch SEFI cross section (Figure 7, blue triangle)",
+          "source_quotes": [
+            {
+              "quote": "Figure 7. SEFI Cross section as a function of the number of switches.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per switch",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 3.7e-13,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "18-switch case (2 frontplane and 16 backplane); per-switch SEFI cross section (Figure 7, blue triangle)",
+          "source_quotes": [
+            {
+              "quote": "Figure 7. SEFI Cross section as a function of the number of switches.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per switch",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 6.5e-13,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "27-switch case (11 frontplane and 16 backplane); per-switch SEFI cross section (Figure 7, blue triangle)",
+          "source_quotes": [
+            {
+              "quote": "Figure 7. SEFI Cross section as a function of the number of switches.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per switch",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 6.8e-13,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Xbar #1 frontplane switches; per-switch SEFI cross section (Figure 8); one-sigma bar approximately 0.39e-12 to 0.97e-12",
+          "source_quotes": [
+            {
+              "quote": "Figure 8. SEFI cross-section as a function of the location of the affected switch.",
+              "page": 14
+            },
+            {
+              "quote": "Figure 8 looks at the same data set but with the thought that the SEFI rate could be different between frontplane and backplane switches. The four cases shown here are the two frontplanes of the two Xbars, the backplane switches, independent of which Xbar houses them, and the overall cross section",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per switch",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 6.2e-13,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Xbar #2 frontplane switches; per-switch SEFI cross section (Figure 8)",
+          "source_quotes": [
+            {
+              "quote": "Figure 8. SEFI cross-section as a function of the location of the affected switch.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per switch",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 4.0e-13,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Xbar #1 and #2 backplane switches combined; per-switch SEFI cross section (Figure 8)",
+          "source_quotes": [
+            {
+              "quote": "Figure 8. SEFI cross-section as a function of the location of the affected switch.",
+              "page": 14
+            },
+            {
+              "quote": "While all of the data points lie within the one-sigma error bars of the overall cross section, there does appear to be a difference between the frontplane and backplane switches.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per switch",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 5.0e-13,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Total (all switch locations) per-switch SEFI cross section from Figure 8; same quantity as the Figure 7 overall average",
+          "source_quotes": [
+            {
+              "quote": "Figure 8. SEFI cross-section as a function of the location of the affected switch.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per switch",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.7e-13,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "single dropped package events, 7-switch case (all frontplane); per-switch SEU cross section (Figure 9)",
+          "source_quotes": [
+            {
+              "quote": "Figure 9. SEU cross section as a function of the number of switches for both single dropped packages as well as multiple dropped packages.",
+              "page": 14
+            },
+            {
+              "quote": "Single Event Upsets (SEU) for the crossbar switch devices are only evident as dropped packages.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per switch",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.1e-13,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "single dropped package events, 15-switch case (all frontplane); per-switch SEU cross section (Figure 9)",
+          "source_quotes": [
+            {
+              "quote": "Figure 9. SEU cross section as a function of the number of switches for both single dropped packages as well as multiple dropped packages.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per switch",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 8.7e-13,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "single dropped package events, 18-switch case (2 frontplane and 16 backplane); per-switch SEU cross section (Figure 9)",
+          "source_quotes": [
+            {
+              "quote": "Figure 9. SEU cross section as a function of the number of switches for both single dropped packages as well as multiple dropped packages.",
+              "page": 14
+            },
+            {
+              "quote": "The same can not be said for single package loss, as the two higher switch count cases (those with backplane switches in the test configuration) have substantially higher cross sections.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per switch",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 4.3e-13,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "single dropped package events, 27-switch case (11 frontplane and 16 backplane); per-switch SEU cross section (Figure 9)",
+          "source_quotes": [
+            {
+              "quote": "Figure 9. SEU cross section as a function of the number of switches for both single dropped packages as well as multiple dropped packages.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per switch",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 3.4e-13,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "multiple dropped package events, 7-switch case (all frontplane); per-switch SEU cross section (Figure 9)",
+          "source_quotes": [
+            {
+              "quote": "Figure 9. SEU cross section as a function of the number of switches for both single dropped packages as well as multiple dropped packages.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per switch",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 2.1e-13,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "multiple dropped package events, 15-switch case (all frontplane); per-switch SEU cross section (Figure 9)",
+          "source_quotes": [
+            {
+              "quote": "Figure 9. SEU cross section as a function of the number of switches for both single dropped packages as well as multiple dropped packages.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per switch",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.9e-13,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "multiple dropped package events, 18-switch case (2 frontplane and 16 backplane); per-switch SEU cross section (Figure 9)",
+          "source_quotes": [
+            {
+              "quote": "Figure 9. SEU cross section as a function of the number of switches for both single dropped packages as well as multiple dropped packages.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per switch",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 2.9e-13,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "average of multiple dropped package events over all switch-count cases (Figure 9, 'Multiple Average' line); one-sigma bars approximately 0.19e-12 to 0.40e-12",
+          "source_quotes": [
+            {
+              "quote": "Figure 9. SEU cross section as a function of the number of switches for both single dropped packages as well as multiple dropped packages.",
+              "page": 14
+            },
+            {
+              "quote": "It is evident that the multiple package loss appears to be within approximately one sigma of an average value for the multiple events.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "total for the switch configuration (not per switch)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 3.6e-12,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "total SEU cross section (single plus multiple package loss), 7-switch case, all frontplane (Figure 10)",
+          "source_quotes": [
+            {
+              "quote": "Figure 10. Total SEU cross section as a function of the number of switches with details of switch locations.",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "total for the switch configuration (not per switch)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 4.8e-12,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "total SEU cross section (single plus multiple package loss), 15-switch case, all frontplane (Figure 10)",
+          "source_quotes": [
+            {
+              "quote": "Figure 10. Total SEU cross section as a function of the number of switches with details of switch locations.",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "total for the switch configuration (not per switch)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.9e-11,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "total SEU cross section (single plus multiple package loss), 18-switch case, 2 frontplane and 16 backplane (Figure 10)",
+          "source_quotes": [
+            {
+              "quote": "Figure 10. Total SEU cross section as a function of the number of switches with details of switch locations.",
+              "page": 15
+            },
+            {
+              "quote": "For the two cases with the lowest number of total switches (the cases with only frontplane switches) have a cross section that is nearly an order of magnitude lower than the two cases with higher number of switches.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "total for the switch configuration (not per switch)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 2.3e-11,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "total SEU cross section (single plus multiple package loss), 27-switch case, 11 frontplane and 16 backplane (Figure 10)",
+          "source_quotes": [
+            {
+              "quote": "Figure 10. Total SEU cross section as a function of the number of switches with details of switch locations.",
+              "page": 15
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "all crossbar-switch cross sections are figure-derived (Figures 7-10, plots only, no tabulated values); read to 2 significant figures, confidence low",
+        "Figure 8 gives the 'Total' per-switch SEFI cross section as approximately 0.50e-12 cm2/switch while Figure 7 shows the overall average at approximately 0.52e-12 cm2/switch; both recorded",
+        "Figures 7, 8 and 9 report cross sections per switch (cm2/switch x 10^-12); Figure 10 reports total cross section for the configuration (cm2 x 10^-11) and is NOT per switch",
+        "Xbar #2 accumulated dose of 285 krad carries an unquantified attenuation uncertainty (beam passed through Xbar #1 and its board first)",
+        "TID levels are the same exposures as the see[] proton runs - not independent findings",
+        "proton fluence per run is not tabulated, so no limiting cross section can be derived for the null SEL result; flux was 1.8e7 to 1.0e9 protons/cm2/s"
+      ],
+      "notes": "Two M3-SW16-8S crossbar switch cards (serials 84312 and 87091) were tested and are merged here into one part entry. Upsets are observable only as dropped packets because the Myrinet hardware discards packets with bad CRC; no examination of erroneous data was possible. Cross sections are reported both per-switch and per-configuration for four switch-count cases (7, 15, 18 and 27 switches). Backplane switches in the data path substantially increase package loss."
+    },
+    {
+      "part_number": "Lanai9",
+      "manufacturer": "Myricom",
+      "function": "Myrinet protocol processing IC (LANai 9 processor) on the M3S-PCI64B-2 Network Interface Card; model 9.1, serial 0118",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 59.2,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "dose accumulated incidentally during 63 MeV proton SEE runs; functional survivability only, no parametric measurements were feasible",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "TABLE II\n                          Accumulated          Upset Cross          SEFI Cross\n            Part\n                          Dose (krad)          Section (cm2)       Section (cm2)\n          Lanai9              59.2               6.81E-12            1.14E-11",
+              "page": 12
+            },
+            {
+              "quote": "While total dose testing was not included in the requirements of this testing, proton dose is accumulated over the course of the test. No parametric measurements of the devices are feasible with this test setup. However, no functional loss or functional performance degradation was observed throughout this entire test. Therefore, it can be stated that the devices are total dose functionally survivable to at least the maximum proton dose during this test.",
+              "page": 12
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "63 MeV protons, room temperature; current monitored for the whole NIC board, not per component; no high currents or destructive events, but the report explicitly declines to rule latchup in or out for the NIC components",
+          "source_quotes": [
+            {
+              "quote": "For all five components exposed to the proton beam on the NIC, no high NIC currents or destructive events were observed. There were events on all five devices that led to functional interrupts (to be discussed next). These events could possibly be produced via a high current condition in the respective part, as a power cycle of the DUT computer was required to reset after the interrupt. However, since no events were destructive, it is impossible to say that latchup did or did not play any role in these events.",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 6.81e-12,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "upsets observed as missed (dropped) packets; 63 MeV protons, room temperature",
+          "source_quotes": [
+            {
+              "quote": "TABLE II\n                          Accumulated          Upset Cross          SEFI Cross\n            Part\n                          Dose (krad)          Section (cm2)       Section (cm2)\n          Lanai9              59.2               6.81E-12            1.14E-11",
+              "page": 12
+            },
+            {
+              "quote": "The upset cross sections measured for the five devices are shown in the third column of Table II.",
+              "page": 12
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.14e-11,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT computer froze or self-rebooted; a power cycle of the DUT computer was required to regain functionality; 63 MeV protons, room temperature",
+          "source_quotes": [
+            {
+              "quote": "TABLE II\n                          Accumulated          Upset Cross          SEFI Cross\n            Part\n                          Dose (krad)          Section (cm2)       Section (cm2)\n          Lanai9              59.2               6.81E-12            1.14E-11",
+              "page": 12
+            },
+            {
+              "quote": "When any of the five devices were exposed to the proton beam, the DUT computer system would experience a SEFI event at some point. This could be seen as the DUT computer either freezing or initiating a self-reboot. In all instances observed for all five devices, a power cycle of the DUT computer that housed the NIC was required to regain functionality. The SEFI cross sections measured for the five devices are shown in the last column of Table II.",
+              "page": 12
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "accumulated dose is incidental to the SEE run and is the same exposure as the see[] records - not an independent TID characterisation",
+        "SEL cannot be confirmed or excluded for individual NIC components: current was monitored for the whole NIC board"
+      ],
+      "notes": "Cross sections are per device unless stated otherwise. Upsets manifest only as dropped packets because the Myrinet hardware silently discards packets with inconsistent CRC."
+    },
+    {
+      "part_number": "SerDeSer",
+      "manufacturer": "Myricom",
+      "function": "Serializer/deserializer IC on the M3S-PCI64B-2 Network Interface Card; model 1.1, serial 0123",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 53.1,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "dose accumulated incidentally during 63 MeV proton SEE runs; functional survivability only, no parametric measurements were feasible",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "         SerDeSer             53.1               1.52E-11            5.07E-12",
+              "page": 12
+            },
+            {
+              "quote": "Therefore, it can be stated that the devices are total dose functionally survivable to at least the maximum proton dose during this test. These dose levels for the five devices on the NIC are shown in the second column of Table II.",
+              "page": 12
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "63 MeV protons, room temperature; current monitored for the whole NIC board, not per component; no high currents or destructive events, but the report explicitly declines to rule latchup in or out for the NIC components",
+          "source_quotes": [
+            {
+              "quote": "For all five components exposed to the proton beam on the NIC, no high NIC currents or destructive events were observed.",
+              "page": 11
+            },
+            {
+              "quote": "However, since no events were destructive, it is impossible to say that latchup did or did not play any role in these events.",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.52e-11,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "upsets observed as missed (dropped) packets; 63 MeV protons, room temperature",
+          "source_quotes": [
+            {
+              "quote": "         SerDeSer             53.1               1.52E-11            5.07E-12",
+              "page": 12
+            },
+            {
+              "quote": "The upset cross sections measured for the five devices are shown in the third column of Table II.",
+              "page": 12
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 5.07e-12,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT computer froze or self-rebooted; a power cycle of the DUT computer was required to regain functionality; 63 MeV protons, room temperature",
+          "source_quotes": [
+            {
+              "quote": "         SerDeSer             53.1               1.52E-11            5.07E-12",
+              "page": 12
+            },
+            {
+              "quote": "The SEFI cross sections measured for the five devices are shown in the last column of Table II.",
+              "page": 12
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "accumulated dose is incidental to the SEE run and is the same exposure as the see[] records - not an independent TID characterisation",
+        "spelled 'SerDeSer' in Table I and 'SerDeser' in the NIC description text on page 2",
+        "SEL cannot be confirmed or excluded for individual NIC components: current was monitored for the whole NIC board"
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "PCIDMA",
+      "manufacturer": "Myricom",
+      "function": "PCI bus interface / Direct Memory Access IC on the M3S-PCI64B-2 Network Interface Card; model 1.3, serial 0126",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 45.7,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "dose accumulated incidentally during 63 MeV proton SEE runs; functional survivability only, no parametric measurements were feasible",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "         PCIDMA               45.7               2.94E-12            1.18E-11",
+              "page": 12
+            },
+            {
+              "quote": "Therefore, it can be stated that the devices are total dose functionally survivable to at least the maximum proton dose during this test. These dose levels for the five devices on the NIC are shown in the second column of Table II.",
+              "page": 12
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "63 MeV protons, room temperature; current monitored for the whole NIC board, not per component; no high currents or destructive events, but the report explicitly declines to rule latchup in or out for the NIC components",
+          "source_quotes": [
+            {
+              "quote": "For all five components exposed to the proton beam on the NIC, no high NIC currents or destructive events were observed.",
+              "page": 11
+            },
+            {
+              "quote": "However, since no events were destructive, it is impossible to say that latchup did or did not play any role in these events.",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 2.94e-12,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "upsets observed as missed (dropped) packets; 63 MeV protons, room temperature",
+          "source_quotes": [
+            {
+              "quote": "         PCIDMA               45.7               2.94E-12            1.18E-11",
+              "page": 12
+            },
+            {
+              "quote": "The upset cross sections measured for the five devices are shown in the third column of Table II.",
+              "page": 12
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.18e-11,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT computer froze or self-rebooted; a power cycle of the DUT computer was required to regain functionality; 63 MeV protons, room temperature",
+          "source_quotes": [
+            {
+              "quote": "         PCIDMA               45.7               2.94E-12            1.18E-11",
+              "page": 12
+            },
+            {
+              "quote": "The SEFI cross sections measured for the five devices are shown in the last column of Table II.",
+              "page": 12
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "accumulated dose is incidental to the SEE run and is the same exposure as the see[] records - not an independent TID characterisation",
+        "SEL cannot be confirmed or excluded for individual NIC components: current was monitored for the whole NIC board"
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "VCS7146RH",
+      "manufacturer": "Vitesse",
+      "function": "Transceiver on the M3S-PCI64B-2 Network Interface Card; part markings 0113LUBAD",
+      "technology": null,
+      "lot_date_code": "0113",
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 50.7,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "dose accumulated incidentally during 63 MeV proton SEE runs; functional survivability only, no parametric measurements were feasible",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "          Vitesse             50.7               4.03E-10            7.95E-12",
+              "page": 12
+            },
+            {
+              "quote": "Therefore, it can be stated that the devices are total dose functionally survivable to at least the maximum proton dose during this test. These dose levels for the five devices on the NIC are shown in the second column of Table II.",
+              "page": 12
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "63 MeV protons, room temperature; current monitored for the whole NIC board, not per component; no high currents or destructive events, but the report explicitly declines to rule latchup in or out for the NIC components",
+          "source_quotes": [
+            {
+              "quote": "For all five components exposed to the proton beam on the NIC, no high NIC currents or destructive events were observed.",
+              "page": 11
+            },
+            {
+              "quote": "However, since no events were destructive, it is impossible to say that latchup did or did not play any role in these events.",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 4.03e-10,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "upsets observed as missed (dropped) packets; 63 MeV protons, room temperature; highest upset cross section of the five NIC devices",
+          "source_quotes": [
+            {
+              "quote": "          Vitesse             50.7               4.03E-10            7.95E-12",
+              "page": 12
+            },
+            {
+              "quote": "The upset cross sections measured for the five devices are shown in the third column of Table II.",
+              "page": 12
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 7.95e-12,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT computer froze or self-rebooted; a power cycle of the DUT computer was required to regain functionality; 63 MeV protons, room temperature",
+          "source_quotes": [
+            {
+              "quote": "          Vitesse             50.7               4.03E-10            7.95E-12",
+              "page": 12
+            },
+            {
+              "quote": "The SEFI cross sections measured for the five devices are shown in the last column of Table II.",
+              "page": 12
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Table II identifies this device only as 'Vitesse'; Table I on page 2 gives the model number VCS7146RH for the Vitesse transceiver on the NIC",
+        "accumulated dose is incidental to the SEE run and is the same exposure as the see[] records - not an independent TID characterisation",
+        "SEL cannot be confirmed or excluded for individual NIC components: current was monitored for the whole NIC board"
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "K7N803601M",
+      "manufacturer": "Samsung",
+      "function": "SRAM on the M3S-PCI64B-2 Network Interface Card; part markings TKLB53BA KOREA / TKG012DA KOREA",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 9.1,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "dose accumulated incidentally during 63 MeV proton SEE runs; functional survivability only, no parametric measurements were feasible; lowest accumulated dose of the five NIC devices",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "         Samsung               9.1                8.84E-11            7.37E-11",
+              "page": 12
+            },
+            {
+              "quote": "Therefore, it can be stated that the devices are total dose functionally survivable to at least the maximum proton dose during this test. These dose levels for the five devices on the NIC are shown in the second column of Table II.",
+              "page": 12
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "63 MeV protons, room temperature; current monitored for the whole NIC board, not per component; no high currents or destructive events, but the report explicitly declines to rule latchup in or out for the NIC components",
+          "source_quotes": [
+            {
+              "quote": "For all five components exposed to the proton beam on the NIC, no high NIC currents or destructive events were observed.",
+              "page": 11
+            },
+            {
+              "quote": "However, since no events were destructive, it is impossible to say that latchup did or did not play any role in these events.",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "total for the two SRAM devices on the board (not per bit or per device)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 8.84e-11,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "data corruption detected in stored packet data (errors received but not detected by the NIC), rather than dropped packets; 63 MeV protons, room temperature; two SRAM parts (one each side of the board) exposed simultaneously",
+          "source_quotes": [
+            {
+              "quote": "         Samsung               9.1                8.84E-11            7.37E-11",
+              "page": 12
+            },
+            {
+              "quote": "For the Samsung SRAM part, the second upset possibility arose. These are errors that are received that are not detected by the NIC. In other words, data correctly received by the NIC is processed by the Lanai9 processor and stored into the Samsung SRAM. While in this stored location, it is altered and that error is detected.",
+              "page": 12
+            },
+            {
+              "quote": "It should be noted that two of these Samsung SRAM parts are exposed during the testing (one on each side of the board). It is not clear from the Myricom documentation how much of both of these parts are used and if their usage is equal. Therefore, the cross section is left as a total cross section for both parts (not per bit or per device).",
+              "page": 12
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "total for the two SRAM devices on the board (not per bit or per device)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 7.37e-11,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT computer froze or self-rebooted; a power cycle of the DUT computer was required to regain functionality; 63 MeV protons, room temperature; highest SEFI cross section of the five NIC devices",
+          "source_quotes": [
+            {
+              "quote": "         Samsung               9.1                8.84E-11            7.37E-11",
+              "page": 12
+            },
+            {
+              "quote": "The SEFI cross sections measured for the five devices are shown in the last column of Table II.",
+              "page": 12
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Table II identifies this device only as 'Samsung'; Table I on page 2 gives the model number K7N803601M for the Samsung SRAM on the NIC",
+        "cross sections are the total for TWO SRAM parts exposed simultaneously, not per device and not per bit",
+        "accumulated dose is incidental to the SEE run and is the same exposure as the see[] records - not an independent TID characterisation",
+        "SEL cannot be confirmed or excluded for individual NIC components: current was monitored for the whole NIC board"
+      ],
+      "notes": "The Samsung SRAM is the only NIC device for which upsets were observed as corrupted (rather than dropped) data."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Complete DUT roster from Table I (page 2), 8 rows: Switch 1 (Myricom M3-SW16-8S, s/n 84312), Switch 2 (Myricom M3-SW16-8S, s/n 87091), NIC (Myricom M3S-PCI64B-2, s/n 90110), Lanai9 (Myricom 9.1, s/n 0118), SerDeSer (Myricom 1.1, s/n 0123), PCIDMA (Myricom 1.3, s/n 0126), Transceiver (Vitesse VCS7146RH), SRAM (Samsung K7N803601M). The two M3-SW16-8S switch rows are merged into one parts[] entry, giving 6 distinct part numbers with radiation results - matching parts_claimed_by_index.",
+      "Table I also lists the NIC carrier assembly M3S-PCI64B-2 as a DUT row, but the document reports no radiation results attributable to the board itself (all NIC results are per-component), so it is not emitted as a parts[] entry.",
+      "Pages 16-74 are Appendices A-C (ANSI/VITA 26-1998 Myrinet-on-VME standard, Xbar datasheet, Myrinet-2000 material) and contain no radiation data.",
+      "No proton fluence values are tabulated anywhere in the report, so no limiting cross sections could be derived for the null latchup results.",
+      "All crossbar-switch (M3-SW16-8S) cross sections exist only as plots (Figures 7-10); they are recorded as figure-derived at 2 significant figures with confidence low."
+    ],
+    "parts_claimed_by_index": 6
+  }
+}

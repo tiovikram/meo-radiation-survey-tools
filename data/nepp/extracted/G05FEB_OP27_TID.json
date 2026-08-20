@@ -1,0 +1,72 @@
+{
+  "document": {
+    "reference": "G05FEB_OP27_TID.pdf",
+    "title": "Radiation Report on OP27 (LDC 0402F), Project: AIM",
+    "date": "2005-01-05",
+    "document_number": "G05FEB_OP27_TID",
+    "authors": [
+      "C. Palor",
+      "A. Pham"
+    ],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "OP27",
+      "manufacturer": "Analog Devices",
+      "function": "Precision operational amplifier",
+      "technology": "BiPolar",
+      "lot_date_code": "0402F",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parameters tested (+IIb and -IIb at VCM = 0 V and VCC = +/-15 V, IIO, VSWING, VIO); five parts irradiated under bias per Figure 1, one control (S/N 6). Full part marking OP27AJ/883.",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 1.07,
+          "dose_rate_range_rad_s": [
+            0.225,
+            1.9
+          ],
+          "annealing": "168 h under bias at 25C; no significant change was noted in any parameter",
+          "source_quotes": [
+            {
+              "quote": "All parts passed all tests up to 20krads(Si). No significant change was noted in any parameter after annealing the devices for 168 hours at 25°C.",
+              "page": 1
+            },
+            {
+              "quote": "The total dose radiation levels were 1, 5, 10, 15, and 20kRads(Si). The average dose rate was 0.833krads(Si)/hour. After the 20krad(Si) irradiation, the parts were annealed under bias at 25°C for 168 hours.",
+              "page": 1
+            },
+            {
+              "quote": "Average Dose Rate = 20,000RADS(Si)/24 HOURS=3838.8RADS(Si)/HOUR=1.07(Si)/SEC",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Dose-rate contradiction: narrative on page 1 says 'The average dose rate was 0.833krads(Si)/hour'; Table II on page 3 says 'Average Dose Rate = 20,000RADS(Si)/24 HOURS=3838.8RADS(Si)/HOUR=1.07(Si)/SEC'. The Table II value is recorded as the primary; the narrative value (0.833 krad/hr = 0.231 rad/s) is the alternative. Table II's own arithmetic is also inconsistent: 20,000 rad / 24 h = 833 rad/hr, not 3838.8 rad/hr.",
+        "dose_rate_range_rad_s converted from the per-step rates in Table II (0.810, 6.49, 6.45, 6.84 kRads(Si)/hour).",
+        "Table II lists only 1, 10, 15 and 20 krad irradiation steps and labels the post-1 krad measurement 'POST-5 KRAD ELECTRICAL MEASUREMENT'; the narrative and Table III both include a 5 krad(Si) level. Step schedule in Table II appears garbled.",
+        "Control sample (S/N 6) was only tested prior to irradiation, per the narrative ('due to an oversight of the test engineer'), so no control comparison exists.",
+        "Table III contains transcription errors (e.g. '011.E-09', '040E-09' as spec limits, and rows 3 and 5 carry identical data for IIO and VIO)."
+      ],
+      "notes": "All five irradiated parts remained within specification through the maximum level tested, 20 krad(Si), with no significant change after a 168 h room-temperature anneal under bias. Testing did not go above 20 krad, so this is a pass-through bound, not a failure level."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

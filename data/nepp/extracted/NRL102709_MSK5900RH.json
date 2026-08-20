@@ -1,0 +1,97 @@
+{
+  "document": {
+    "reference": "NRL102709_MSK5900RH.pdf",
+    "title": "Pulsed Laser Single-Event Transient Testing of the M.S. Kennedy 5900RH Radiation Hardened ULDO Adjustable Positive Linear Voltage Regulator",
+    "date": "2009-10-27",
+    "document_number": "NRL102709_MSK5900RH",
+    "authors": ["J. A. Pellish", "S. Buchner", "D. A. Batchelor", "J. D. Forney", "C. M. Seidleck"],
+    "test_facility": "Naval Research Laboratory (NRL) pulsed laser, single-photon absorption (SPA) setup, 590 nm, ~1 ps pulse, 1 kHz, 100x objective, ~1.2 um FWHM spot",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "MSK5900RH",
+      "manufacturer": "M.S. Kennedy (LT1573 driver die manufactured by Linear Technology)",
+      "function": "Ultra-low-dropout adjustable positive linear voltage regulator, hybrid (SMD 5962R0522001KSX); LT1573 low-dropout PNP regulator driver plus external PNP pass transistor",
+      "technology": "Bipolar hybrid integrated circuit",
+      "lot_date_code": "0703 (additional case markings 0196, 51651)",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Pulsed laser scanned across the LT1573 die; laser pulse voltage 26.6 mV through an OD 0.6 neutral density filter, stated by the authors to be equivalent to an LET greater than 100 MeV*cm2/mg. Load current 138 mA (maximum application load), Vin = 5.0 V, Vout = 2.5 V, custom output filter PCB, AC-coupled oscilloscope, 22 C ambient, 45% RH.",
+          "source_quotes": [
+            {"quote": "The MSK5900RH and accompanying filter tested here showed transients less than +/-50 mV in amplitude for both load conditions under the same input and output bias conditions. The transients widths, measured at 10% of the peak voltage, ranged from a few tens of microseconds to several hundred microseconds.", "page": 8},
+            {"quote": "In general, the larger load of 138 mA produced more transients, though the smaller load of 24 mA produced wider transients.", "page": 7},
+            {"quote": "The pulse \"energy\" of 26.6 mV through OD-0.6 is an LET > 100 (MeV*cm2)/mg.", "page": 6},
+            {"quote": "amplitude than the transients recorded at the higher load value, which were clustered around an average of 86 µs. No high-current events were observed.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Pulsed laser, same laser conditions, load current 25 mA (minimum application load, 4% above the ideal 24 mA), Vin = 5.0 V, Vout = 2.5 V. Fewer but wider transients than at 138 mA; run-log entries record transients of about 20-30 mV amplitude and 200-300 us length.",
+          "source_quotes": [
+            {"quote": "In general, the larger load of 138 mA produced more transients, though the smaller load of 24 mA produced wider transients.", "page": 7},
+            {"quote": "Reset scale to 100 us/div and 20 mV/div and are able to see transients. Transients are about 20 mV in amplitude (pos and neg) and about 200-300 us in length. Largest was 30 mV in amplitude.", "page": 10},
+            {"quote": "The device under test appears to be more sensitive for the larger load of 138 mA than at 25 mA. At 25 mA, wider transients were measured than at 138 mA, though many of the transients were very short and captured at the limit of the sampling resolution for this experiment.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Device supply current monitored for high-current events throughout the laser scan at both load conditions; none observed. Laser test only - this is not an ion-beam SEL screen and no LET threshold can be assigned.",
+          "source_quotes": [
+            {"quote": "No high-current events were observed.", "page": 9},
+            {"quote": "The output of the voltage regulator was monitored for ASETs and the device current supply was monitored for high-current events.", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "pulsed-laser test only: no heavy ions were used, so no LET threshold and no cross section can be reported. The authors' equivalent-LET statement (>100 MeV*cm2/mg) is an estimate for the laser pulse energy, not a measured threshold.",
+        "single sample (SN1)",
+        "transient amplitude/width values are read from Figure 6 scatter plot and the run log; amplitudes quoted as less than +/-50 mV in the conclusions"
+      ],
+      "notes": "Application-specific ASET test on the MSK5900RH with a custom output filter circuit. Transient widths measured at 10% of the transient peak (not FWHM) because narrow spikes at the transient peaks distorted FWHM calculations. Transients are bipolar in shape. Joule heating was checked before the test at the maximum application current (138 mA) with no case-temperature rise. Recommendation: suitable for NASA/GSFC spaceflight applications but may require filter mitigation."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "No cross sections, LET thresholds or dose data are reported - pulsed-laser ASET characterisation only."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

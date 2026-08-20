@@ -1,0 +1,87 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-037.pdf",
+    "title": "Radiation Report on 54ABT245A (National Semiconductor) (LDC 9736)",
+    "date": "1999-11-30",
+    "document_number": "PPM-99-037",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source (GSFC)",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "54ABT245A",
+      "manufacturer": "National Semiconductor",
+      "function": "Octal Bidirectional Transceiver with TRI-STATE Outputs",
+      "technology": null,
+      "lot_date_code": "9736",
+      "sample_size": 7,
+      "tid": [
+        {
+          "value_krad": 17.5,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 25.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "ICCH_B_to_A, spec limit 250 uA (VIN = VCC or GND, IOUT = 0 A, VCC = 5.5 V); 4 of 7 parts read 254-291 uA after 25 krad; irradiated under bias per Figure 1",
+          "dose_rate_rad_s": 0.05,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All parts passed all functional tests up to 50kRads and all parametric tests up to 17.5kRads. After the 25kRad irradiation, four parts marginally exceeded the specification limit for ICCH_B_to_A.", "page": 1},
+            {"quote": "After the 25kRad irradiation, four parts marginally exceeded the specification limit of 250µA for ICCH_B_to_A with readings in the range of 254 to 291µA. All parts passed all other tests.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional A to B and B to A (VIL = 0.8 V, VIH = 2.0 V); irradiated under bias per Figure 1",
+          "dose_rate_rad_s": 0.05,
+          "dose_rate_range_rad_s": null,
+          "annealing": "25C bias, 168 h",
+          "source_quotes": [
+            {"quote": "All parts passed all functional tests up to 50kRads and all parametric tests up to 17.5kRads.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "ICCH_B_to_A, spec limit 250 uA; all 7 parts read 406-700 uA after 50 krad; after 168 h anneal at 25C five parts still exceeded the limit (254-323 uA)",
+          "dose_rate_rad_s": 0.05,
+          "dose_rate_range_rad_s": null,
+          "annealing": "25C bias, 168 h; partial recovery of ICCH_B_to_A (5 of 7 parts still out of spec, 254-323 uA)",
+          "source_quotes": [
+            {"quote": "After the 50.0kRad irradiation, all parts exceeded the specification limit for ICCH_B_to_A with readings in the range of 406 to 700µA. All parts passed all other tests.", "page": 1},
+            {"quote": "After annealing the parts for 168 hours at 25°C, the parts showed some recovery in ICCH_B_to_A with five parts exceeding the specification limit with readings in the range of 254 to 323µA.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Per-step dose rates from Table II are 0.150-0.180 krad/h (0.042-0.050 rad/s) for the 7-part radiation group; the report's stated average dose rate is 0.17 krad/h = 0.05 rad/s, used here.",
+        "The one initial-degradation sample (SN 7) was irradiated separately at 8/16/24 krad (0.127-0.181 krad/h); its results are not reported separately in the summary.",
+        "Manufacturer guaranteed no radiation tolerance/hardness; specification limits used are the manufacturer's pre-irradiation data sheet limits (no post-irradiation limits available).",
+        "GLAS project TID requirement of 25 krad (RDM = 5) is a mission requirement, not a measurement.",
+        "The 25 krad and 50 krad ICCH_B_to_A entries are the same parameter at successive dose steps, not independent tolerances."
+      ],
+      "notes": "Part technology field in Table I is blank in the source. 10 samples initially measured: SN 7 initial-degradation, SN 6 and 8 controls, SN 9-15 radiation samples."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

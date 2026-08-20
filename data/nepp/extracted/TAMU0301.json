@@ -1,0 +1,292 @@
+{
+  "document": {
+    "reference": "TAMU0301.pdf",
+    "title": "Heavy Ion Single Event Effects Testing of the Intel Pentium III (P3) and AMD K7 Microprocessors (Synopsis V3.0)",
+    "date": "2001-09-18",
+    "document_number": "TAMU0301",
+    "authors": [
+      "Jim Howard",
+      "Ken LaBel",
+      "Marty Carts",
+      "Ron Stattel",
+      "Charlie Rogers",
+      "Tim Irwin"
+    ],
+    "test_facility": "Texas A&M University Cyclotron Facility, 55 MeV/amu Argon and Oxygen",
+    "modality": "text",
+    "pages": 33
+  },
+  "parts": [
+    {
+      "part_number": "Pentium III",
+      "manufacturer": "Intel",
+      "function": "Microprocessor (800 MHz and 933 MHz rated parts, 256 kB L2)",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 27.7,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "No latchup in any of 193 test conditions (LET, processor speed, cache on/off, software executing); run fluences 8.1e2 to 6.0e7 ion/cm2, room temperature, effective LETs up to 27.7 MeV-cm2/mg (55 MeV/amu Ar). Latchup would have shown as a sharp increase in I_Vcc_core",
+          "source_quotes": [
+            {
+              "quote": "In all of the testing, no evidence of latchup was observed (presence of latchup would be indicated by a sharp increase in I_Vcc_core).",
+              "page": 26
+            },
+            {
+              "quote": "Therefore, for the Oxygen beam effective LETs of 0.7 and 2 were used. For the Argon beam, effective LETs of approximately 5, 10, 15.7, 19.8, 24.7, and 27.7 were used.",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 0.7,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Every ion used, down to the 0.7 MeV-cm2/mg effective-LET Oxygen beam, eventually produced a SEFI, so the threshold lies at or below 0.7. Cache off condition; no roll-off in P3 SEFI cross section observed over the tested LET range",
+          "source_quotes": [
+            {
+              "quote": "As for LET threshold, every ion used in this test eventually led to a SEFI event. Therefore, the SEFI LET threshold is less than 0.7 MeV-cm2/mg.",
+              "page": 26
+            },
+            {
+              "quote": "The P3 parts do not show this roll-off but most likely would show a higher saturation cross section if a longer range, high LET ion were used.",
+              "page": 26
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 0.7,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Exception cross section (events that if not handled would lead to a SEFI), measured both cache on and cache off. Threshold at or below 0.7 MeV-cm2/mg; significant roll-off above LET 10 to 15",
+          "source_quotes": [
+            {
+              "quote": "As with the SEFI, the LET threshold is less than 0.7. There does appear, however, to be a more significant roll-off with LET above an LET of 10 to 15.",
+              "page": 27
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 5.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Upsets in registers, FPU and MMX units (tests A, B, F, G). Some tests needed LET 5 before events were seen, so the threshold is at or below 5; the report cautions this may reflect the small event rate rather than a true threshold",
+          "source_quotes": [
+            {
+              "quote": "While some tests required an LET of 5 to observe events, this may be due more to the small event rate that to a higher threshold. More extensive testing is required to make this determination.",
+              "page": 28
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "All cross sections in this report exist only as log-log figures (Figures 16, 17, 18). No numeric cross section is stated anywhere in the text, so saturated_xs_cm2 is null on every record rather than read off a plot.",
+        "Effective LETs are themselves uncertain: the report notes the Argon LET is not constant over the sensitive region at the 800-micron die depth and is near the Bragg peak, and that the 800-micron point was chosen as the defining depth 'It should be noted that this value should have' further refinement. Substrate thickness was measured on a P3 part only.",
+        "LET 28 ions do not have sufficient range to reach 900 microns, yet events were still observed, so the mapping between quoted effective LET and charge deposition in the sensitive volume is approximate.",
+        "The 5.0 MeV-cm2/mg upset value is explicitly flagged by the authors as possibly a statistics artefact rather than a real threshold; it should not be treated as a measured threshold.",
+        "No speed sensitivity was observed for any test, so the 800 MHz and 933 MHz parts are merged into one entry.",
+        "Only the ion-beam LET values are given; the report notes the beam degrades through aramica, air and 800 microns of silicon before the sensitive region."
+      ],
+      "notes": "Three P3 DUTs: 800_4 (800 MHz, SL457), 933_2 (933 MHz, SL47Q), 933_4 (933 MHz, SL4KK). Run at six different clock speeds. Die is face-bonded substrate-up, so beam and heat both traverse the full die thickness. Part of the Remote Exploration and Experimentation Project."
+    },
+    {
+      "part_number": "K7",
+      "manufacturer": "Advanced Micro Devices (AMD)",
+      "function": "Athlon K7 microprocessor (650 MHz and 1 GHz rated parts)",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 15.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "No latchup in any of 16 test conditions; run fluences 8.1e2 to 6.0e7 ion/cm2, room temperature. K7 parts were only run at rated speed. The maximum effective LET reached on K7 parts is not stated; Figure 16 shows K7 SEFI data past LET 15, which is used as a conservative lower bound",
+          "source_quotes": [
+            {
+              "quote": "In all of the testing, no evidence of latchup was observed (presence of latchup would be indicated by a sharp increase in I_Vcc_core).",
+              "page": 26
+            },
+            {
+              "quote": "Therefore, for the Oxygen beam effective LETs of 0.7 and 2 were used. For the Argon beam, effective LETs of approximately 5, 10, 15.7, 19.8, 24.7, and 27.7 were used.",
+              "page": 21
+            },
+            {
+              "quote": "the K7 parts were tested in 16 different conditions",
+              "page": 26
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 0.7,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Cache off. Every ion used, down to effective LET 0.7 (Oxygen), eventually produced a SEFI. K7 SEFI cross section is an order of magnitude above the P3 and rolls off significantly after LET 15",
+          "source_quotes": [
+            {
+              "quote": "As for LET threshold, every ion used in this test eventually led to a SEFI event. Therefore, the SEFI LET threshold is less than 0.7 MeV-cm2/mg.",
+              "page": 26
+            },
+            {
+              "quote": "The K7 processor shows a significant roll-off after an LET of 15. It should be noted that the thickness was determined using a P3 part and the K7 part could have a substantially thicker substrate.",
+              "page": 26
+            },
+            {
+              "quote": "The next observation to make is the order of magnitude difference between the K7 and the P3 processors.",
+              "page": 26
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "High current transients on the core power supply, tens of amperes in some cases, non-destructive. Processors continued working through a series of transients before a reset event occurred. Seen on the same parts that showed them in earlier proton testing and absent on the parts that did not",
+          "source_quotes": [
+            {
+              "quote": "It should also be mentioned that the K7 processors had a high current transient on the core power supply. While these transients were very high (tens of amperes in some cases), no destructive events were ever observed.",
+              "page": 26
+            },
+            {
+              "quote": "It should be noted that the same high current transients observed in the proton testing on the K7 processors were observed with the heavy ions.",
+              "page": 26
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "All cross sections in this report exist only as log-log figures (Figures 16, 17, 18). No numeric cross section is stated anywhere in the text, so saturated_xs_cm2 is null on every record rather than read off a plot.",
+        "Effective LETs are themselves uncertain: the report notes the Argon LET is not constant over the sensitive region at the 800-micron die depth and is near the Bragg peak, and that the 800-micron point was chosen as the defining depth 'It should be noted that this value should have' further refinement. Substrate thickness was measured on a P3 part only.",
+        "LET 28 ions do not have sufficient range to reach 900 microns, yet events were still observed, so the mapping between quoted effective LET and charge deposition in the sensitive volume is approximate.",
+        "No accurate K7 SEFI cross section could be determined: with cache on the K7 reset as soon as the beam was turned on, and even cache-off the delay in turning the beam off after an event contributed 'a substantial error in the actual SEFI cross section'. The K7 parts were removed from further testing.",
+        "The 15.0 MeV-cm2/mg SEL lower bound is inferred from the extent of the K7 SEFI data in Figure 16, not stated in text. The latchup statement itself ('In all of the testing') covers the whole campaign but does not say which LETs the K7 parts saw.",
+        "K7 substrate thickness was never measured; effective LET values were derived from a P3 die and may not apply to the K7."
+      ],
+      "notes": "Two K7 DUTs: K7_650_2 (AMD-K7650MTR51B) and K7_1000_3 (AMD-K7100MNR53B), run at rated speed only because the motherboards could not be clocked down."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "No numeric cross sections are reported in text; Figures 16-18 are the only cross-section data and were not digitised. All see[] records therefore carry null cross sections.",
+      "No TID and no displacement-damage data in this document.",
+      "Beam flux 1.33e2 to 7.74e6 ions/cm2/s; per-run fluences 8.1e2 to 6.0e7 ion/cm2. Effective LETs used: 0.7 and 2 (Oxygen); ~5, 10, 15.7, 19.8, 24.7, 27.7 (Argon).",
+      "The introduction calls this 'this second proton testing' although the campaign is a heavy-ion test - a copy-paste artefact from the earlier proton report."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "document": {
+    "reference": "12-040_NRL20130219_VRG8661_laser.pdf",
+    "title": "Pulsed-laser Test Report of the VRG8661 Linear Regulator",
+    "date": "2013-02-19",
+    "document_number": "12-040",
+    "authors": [
+      "Dakai Chen",
+      "Michael Campola",
+      "Ted Wilcox",
+      "Anthony Phan",
+      "Sana Rezgui"
+    ],
+    "test_facility": "Naval Research Laboratory (NRL) pulsed YLF laser, 590 nm",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "VRG8661",
+      "manufacturer": "Aeroflex Plainview",
+      "function": "Positive adjustable LDO (low dropout regulator, RH137 die)",
+      "technology": "Bipolar",
+      "lot_date_code": "0945, 0923, 0217,0218",
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "condition": "HIGH dose rate. Vendor/heritage qualification level quoted in the Device Description; NOT a result of this test.",
+          "dose_rate_rad_s": null,
+          "annealing": null,
+          "source_quote": "The part is total dose qualified at high dose rate to 100 krad(Si), and qualified at low dose rate (0.01 rad(Si)/s) to 50 krad(Si).",
+          "page": 1
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "condition": "LOW dose rate (0.01 rad(Si)/s). Vendor/heritage qualification level quoted in the Device Description; NOT a result of this test.",
+          "dose_rate_rad_s": 0.01,
+          "annealing": null,
+          "source_quote": "The part is total dose qualified at high dose rate to 100 krad(Si), and qualified at low dose rate (0.01 rad(Si)/s) to 50 krad(Si).",
+          "page": 1
+        }
+      ],
+      "see": [
+        {
+          "effect": "SET",
+          "let_threshold_mev_cm2_mg": 165.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Pulsed-laser SET onset. Laser energy threshold bracketed between 55 and 67.2 pJ, converted by the authors to equivalent heavy-ion LETs of 165 (lower) and 202 (upper) MeV*cm2/mg. 165 recorded as the lower edge of the bracket. 590 nm YLF laser, 2 um 1/e penetration depth, 1.7 um beam diameter. Vin = -5 V, Vout = -1.5 V, Iout = 0.1-0.5 A, room temperature, DC.",
+          "source_quote": "The device showed an energy threshold between 55 and 67.2 pJ, which corresponds to equivalent heavy ion LETs of 165 and 202 MeV.cm2/mg.",
+          "page": 5
+        },
+        {
+          "effect": "SET",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Worst-case SET: amplitude 1.8 V, pulse width 8.7 us, at Vin = -5 V, Iout = 0.1 A, laser energy 176 pJ (location L3 per Figure 7 / all sensitive locations per Figure 10). No cross-section is measurable from pulsed-laser testing.",
+          "source_quote": "The worst case SET from these locations showed amplitude of 1.8 V and pulse width of 8.7 us, for Vin of -5 V, Iout of 0.1 A, and laser energy of 176 pJ.",
+          "page": 4
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "notes": "LET values are laser-energy-to-LET conversions from empirical correlation, not measured heavy-ion LETs. TID entries are quoted qualification heritage, not measurements from this test."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "SIGN INCONSISTENCY: Results (p.4) gives 'Vin of -5 V' for the worst-case SET; the Conclusion (p.8) gives 'Vin of 5 V' for the same event. The Results/Test-Conditions value (-5 V) was used; the part is described elsewhere as a POSITIVE adjustable LDO yet is tested with negative rails throughout, which is itself odd.",
+      "The Device Description says 'The output voltage is adjustable down to -1.2 V' for a positive regulator -- likely a typo for 1.2 V.",
+      "The reference [1] datasheet URL points at VRG8684, not VRG8661.",
+      "The report contains two figures both labelled 'Figure 3'.",
+      "The TID numbers are quoted qualification heritage, not results of this test. Flagged in `condition` because the schema has no field for it.",
+      "Pulsed-laser SET amplitude (1.8 V) and pulse width (8.7 us) have nowhere to live in the schema's see[] object; recorded in `condition` text only."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

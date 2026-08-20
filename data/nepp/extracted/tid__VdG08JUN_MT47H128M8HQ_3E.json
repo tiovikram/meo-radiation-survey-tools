@@ -1,0 +1,142 @@
+{
+  "document": {
+    "reference": "tid/VdG08JUN_MT47H128M8HQ_3E.pdf",
+    "title": "TID Test Report for the Micron MT47H128M8HQ-3E DDR2 SDRAM",
+    "date": "2008-06-30",
+    "document_number": "VdG08JUN_MT47H128M8HQ_3E",
+    "authors": [
+      "Ray Ladbury",
+      "Hak Kim",
+      "Melanie Berg"
+    ],
+    "test_facility": "Co-60 gamma-ray irradiation facility (1.17 and 1.33 MeV), GSFC",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "MT47H128M8HQ-3E",
+      "manufacturer": "Micron",
+      "function": "1 Gb DDR2 SDRAM (128M x 8), 333 MHz, 60-ball FBGA",
+      "technology": "80 nm minimum feature-size CMOS",
+      "lot_date_code": null,
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 150.0,
+          "bound": "failed_at",
+          "failed_at_krad": 150.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Biased at 2.5 V but inactive during irradiation; room temperature; functional test at 100 MHz with fixed (AAAAAAAA), alternating (AAAA5555) and walking-1s patterns; first DUT to fail, single bit giving intermittent errors",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            10.0,
+            15.0
+          ],
+          "annealing": "errors persisted after a 24 hour anneal (all parts)",
+          "source_quotes": [
+            {
+              "quote": "No parametric or functional degradation was seen up to a dose of 150 krad(Si). At 150 krad(Si), a single bit on DUT 9 began to give errors intermittently.",
+              "page": 3
+            },
+            {
+              "quote": "These errors persisted after a 24 hour anneal (for all parts) and after the 200 dose step.",
+              "page": 3
+            },
+            {
+              "quote": "Irradiation 125-150 krad(Si) @ 10-15 rad(Si)/s ... DUT 12 shows a single bit error recurring intermittently. No other parametric or functional degradation",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 250.0,
+          "bound": "failed_at",
+          "failed_at_krad": 250.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Biased at 2.5 V but inactive during irradiation; room temperature; second DUT to fail, bursts of errors",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            10.0,
+            15.0
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "After 250 krad(Si), DUT 12 began to show bursts of errors. No other parametric or functional degradation was observed.",
+              "page": 3
+            },
+            {
+              "quote": "Irradiation 200-250 krad(Si) @ 10-15 rad(Si)/s ... DUT 12 now gives bursts of errors.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "bound": "failed_at",
+          "failed_at_krad": 300.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Biased at 2.5 V but inactive during irradiation; room temperature; all four irradiated parts giving bursts of errors",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            10.0,
+            15.0
+          ],
+          "annealing": "168 hour room-temperature anneal followed the final dose step",
+          "source_quotes": [
+            {
+              "quote": "After 300 krad(Si) all parts showed bursts of errors.",
+              "page": 3
+            },
+            {
+              "quote": "Irradiation 250-300 krad(Si) @ 10-15 rad(Si)/s ... All parts now give bursts of errors.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Biased at 2.5 V but inactive during irradiation; DQ/DQS timing, quiescent/READ/WRITE currents; no parametric limit exceeded at any dose step",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            10.0,
+            15.0
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "No part exhibited any significant changes in timing or current draw or any other parameter measured.",
+              "page": 3
+            },
+            {
+              "quote": "Because no parametric or timing changes were evident, the cause of the failures is somewhat mysterious.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "DUT identity of the first 150 krad(Si) failure conflicts: Results section says DUT 9, the radiation-schedule appendix says DUT 12; the failure dose (150 krad(Si)) is consistent in both",
+        "Test Methods section says 'Dose rates were 10-15 krad(Si)', a units typo for 10-15 rad(Si)/s as stated in the Test Facility section and the schedule",
+        "Test dates conflict: cover page gives Test Date 6/13/08 while the radiation schedule appendix lists 4/18/08 through 5/1/08"
+      ],
+      "notes": "Failure mode is address-correlated functional error bursts (same column and bank, row incrementing) with no parametric or timing degradation; the mechanism was not established. Parts were biased but not exercised during irradiation. Insufficient samples prevented unbiased or dose-rate-effect testing. The conclusion asserts marginal SEL and high SEU/SEFI susceptibility for this device but gives no SEE numbers in this document, so no see[] records were created. Separately, unnamed Samsung and Elpida DDR2 parts (not this part number) are said to have remained functional to 130 krad(Si) under 198 MeV protons at IUCF."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

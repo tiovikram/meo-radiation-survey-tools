@@ -1,0 +1,78 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-023.pdf",
+    "title": "Radiation Report on JANTXV2N7225 (Harris) (LDC 9827)",
+    "date": "1999-06-28",
+    "document_number": "PPM-99-023",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "2N7225",
+      "manufacturer": "Harris",
+      "function": "N-Channel Transistor",
+      "technology": "MOSFET",
+      "lot_date_code": "9827",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "VGSth (VDS = VGS, ID = 250 uA), spec limit 2.000 V min; irradiated under bias VDD = +20.0V, VG = +10.0V through 100 ohm. All 5 parts read 1.734 to 1.796 V at 20 krad, 1.294 to 1.384 V at 30 krad, 0.916 to 1.034 V at 50 krad.",
+          "dose_rate_rad_s": 0.064,
+          "dose_rate_range_rad_s": [0.041, 0.163],
+          "annealing": "168 h at 25C under bias: some recovery in VGSth but still below the specification limit. 168 h at 100C: no rebound effects.",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "All parts passed all tests up to 10kRads. After the 20 to 50kRad irradiations, all parts showed significant degradation in VGSth. All parts passed all other tests.",
+              "page": 1
+            },
+            {
+              "quote": "After the 20kRad irradiation, all parts fell below the specification limit of 2.000V for VGSth with readings in the range of 1.734 to 1.796V. All parts passed all other tests.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parameters other than VGSth: VBDSS (pass/fail, VGS = 0V, ID = 1.0 mA, 200 V min), IGSS (VGS = 20V, 100 nA max), IGSSr (VGS = -20V, 100 nA max), IDSS (VDS = 0.8 x max rating, VGS = 0V, 25 uA max); irradiated under bias",
+          "dose_rate_rad_s": 0.064,
+          "dose_rate_range_rad_s": [0.041, 0.163],
+          "annealing": "168 h at 25C then 168 h at 100C, both under bias",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "After the 50kRad irradiation, all parts fell below the specification limit of 2.000V for VGSth with readings in the range of 0.916 to 1.034V. All parts passed all other tests.",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Dose rate: effective rate 231.5 rad/hour = 0.064 rad(Si)/s over the 9-day campaign; individual step rates ranged 0.147 to 0.588 krad/hour (0.041 to 0.163 rad(Si)/s). Both recorded per v2.7.",
+        "Specification limits used are the manufacturer's PRE-irradiation data sheet limits; the manufacturer provided no post-irradiation limits and guaranteed no radiation tolerance/hardness.",
+        "The HST/COS project TID requirement of 10 kRads (RDM >= 2) stated in Table I is a mission requirement, not a measured or vendor-quoted tolerance, and is not recorded as a tid[] entry."
+      ],
+      "notes": "Radiation levels 2.5, 5.0, 10.0, 20.0, 30.0, 50.0 kRads cumulative. Five radiation samples (SN 5-9), one control (SN 4). Project: HST/COS. Test engineer S. Archer-Davies, equipment A540. Figure 2 plots VGSth vs TID; no additional numeric values beyond those quoted are legible."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

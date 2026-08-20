@@ -1,0 +1,101 @@
+{
+  "document": {
+    "reference": "G05JAN_OP400_TID.pdf",
+    "title": "Radiation Report on OP400AYMDA (DC: 2B0404F)",
+    "date": "2005-01-05",
+    "document_number": "G05JAN_OP400_TID",
+    "authors": ["C. Palor", "A. Pham"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "OP400AYMDA",
+      "manufacturer": "Analog Devices",
+      "function": "Quad Low Offset, Low Power Operational Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "2B0404F",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 1.0,
+          "bound": "between",
+          "failed_at_krad": 5.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "+IB (positive input bias current) vs. the 2 nA datasheet maximum; all devices exceeded by an average of 0.33 nA at 5 krad(Si). VS = +/-15 V, TA = 25 C",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 1.133,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 h at 25 C under bias; +IB still 4.90 nA above the 2 nA maximum post-anneal",
+          "source_quotes": [
+            {"quote": "All devices met the manufacturer's datasheet specifications for all tested parameters at the 1 krad(Si) radiation step.", "page": 1},
+            {"quote": "At the 5krad(Si) step all devices exceeded the manufacturer's specified positive bias current maximum of 2nA by an average of 0.33 nA. At subsequent radiation levels the devices continued to degrade, exceeded the 2nA maximum by an average of 2.38nA at 10krad(Si), 5.62nA at 15krad(Si), 8.82nA at 20krad(Si), and 4.90nA Post Anneal.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "-IB (negative input bias current) vs. the 2 nA datasheet maximum; DUT3 and DUT4 exceeded by 1.19 nA and 1.05 nA at 10 krad(Si). VS = +/-15 V, TA = 25 C",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 1.133,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 h at 25 C under bias; -IB still 2.95 nA above the 2 nA maximum post-anneal",
+          "source_quotes": [
+            {"quote": "At the 10krad(Si) radiation step two devices (DUT3 & DUT4) exceeded the manufacturer's specified negative bias current maximum of 2nA by 1.19nA & 1.05nA. The devices continued to degrade, at the subsequent radiation levels, all devices exceeded the 2nA maximum by an average of 3.22nA at15krad (Si), 5.20nA at 20krad(Si), and 2.95nA Post Anneal", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "IIO (input offset current) vs. the 1 nA datasheet maximum; all devices exceeded by an average of 0.42 nA at 10 krad(Si). VS = +/-15 V, TA = 25 C, VCM = 0 V",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 1.133,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 h at 25 C under bias; IIO still 0.94 nA above the 1 nA maximum post-anneal",
+          "source_quotes": [
+            {"quote": "All devices met the manufacturer's datasheet maximum of 1nA for Input offset current up to the 5krad(Si) radiation level. At the 10krad(Si) radiation step, all devices exceeded the 1nA specified maximum by an average of 0.42nA.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "VIO (input offset voltage) and VSWING (output voltage swing, spec +/-11 V min, RL = 2 k); all devices met datasheet specification through the 20 krad(Si) step and post-anneal",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 1.133,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 h at 25 C under bias",
+          "source_quotes": [
+            {"quote": "All devices met the manufacture's datasheet specification for input offset voltage and swing voltsge", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "average dose rate 67.98 rads(Si)/min = 1.133 rad(Si)/s; per-step rates in Table II are inconsistent (14, 93, 4.9, 114, 6.84 rads(Si)/min) and do not average to 67.98 rads/min - arithmetic inconsistent",
+        "Table II is headed 'Radiation Schedule for OP200AZMDA' while the report is on OP400AYMDA - probable copy/paste error in the source",
+        "Table I lists 'Serial Numbers of Control Sample: 6' and 'Serial Numbers of Radiation Samples: 1, 2, 3, 4, 5'; the narrative says device C was the control",
+        "index part string is 'OP400'; document part is OP400AYMDA (5962-8777101MCA)",
+        "control device was only characterized prior to irradiation (test engineer oversight), so no control trend data exists"
+      ],
+      "notes": "Total dose radiation levels were 1, 5, 10, 15 and 20 krad(Si). Five devices irradiated under bias, one control. Only one of the four internal op amps of each device was tested. Manufacturer guaranteed no radiation tolerance/hardness."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

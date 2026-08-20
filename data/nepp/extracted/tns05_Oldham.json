@@ -1,0 +1,373 @@
+{
+  "document": {
+    "reference": "tns05_Oldham.pdf",
+    "title": "Effects of Heavy Ion Exposure on Nanocrystal Nonvolatile Memory",
+    "date": "2005-07-08",
+    "document_number": "E-4 (IEEE TNS, manuscript received July 8 2005)",
+    "authors": [
+      "Timothy R. Oldham",
+      "Mohammed Suhail",
+      "Peter Kuhn",
+      "Erwin Prinz",
+      "Hak Kim",
+      "Kenneth A. LaBel"
+    ],
+    "test_facility": "Texas A&M Cyclotron SEETF, 15 MeV/nucleon (heavy ion); GSFC Co-60 source (TID); NRL pulsed laser",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "Si Nano-Crystal Test Chip",
+      "manufacturer": "Freescale Semiconductor",
+      "function": "4 Mb Flash EEPROM test chip, NAND architecture, 512K x 8, silicon nanocrystal storage element",
+      "technology": "0.13 um design rules, silicon nanocrystal nonvolatile memory (CHE write, Fowler-Nordheim erase)",
+      "lot_date_code": null,
+      "sample_size": 9,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "between",
+          "failed_at_krad": 150.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Unbiased, Co-60 at GSFC in a Pb/Al box, step-stress with each increment 50-100% of the accumulated dose. Failure criterion: bit error count rising sharply (loss of electrons from stored zeroes). Blocks written with all ones, all zeroes and checkerboard; zeroes far more sensitive than ones.",
+          "dose_rate_rad_s": 10.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "multiple parts showed stable or decreasing numbers of bad ones with dose, and eventual failure due to increasing number of bad zeroes, always between 100 and 150 krad.",
+              "page": 4
+            },
+            {
+              "quote": "The part was considered to have failed by the next data point, 150 krad, because the number of errors shot up to a few tens of thousands. The errors were due to the loss of electrons from stored zeroes.",
+              "page": 4
+            },
+            {
+              "quote": "Total dose testing was done using the Co-60 source at GSFC. Four parts were tested, unbiased, in a Pb/Al box. This was a step-stress test, where each dose increment was between 50 and 100% of the previously accumulated dose.",
+              "page": 2
+            },
+            {
+              "quote": "Dose rate was approximately 10 rad/s.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 0.001,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Dynamic read mode, all-zeroes pattern, heavy ion (Ar/Kr/Xe/Au, LET 8.7 to 85), fluence 1e7 /cm2, 25 kHz read. Maximum bit error count slightly more than 1e4 per exposure; device cross section 1e4/1e7 = 1e-3 cm2 computed by the extractor from the quoted counts.",
+          "source_quotes": [
+            {
+              "quote": "For the read tests illustrated in Figure. 3, the maximum bit error count was slightly more than 104, for 107 particles/cm2.",
+              "page": 3
+            },
+            {
+              "quote": "the number of ions hitting active gate regions is about 6x104 per exposure. In other words, about one ion out of 6 that hits the active gate area changes the state of the cell, even at the highest LET tested so far.",
+              "page": 3
+            },
+            {
+              "quote": "Therefore, the observed cross section is about one sixth times the geometric gate cross-section.",
+              "page": 3
+            },
+            {
+              "quote": "TABLE 1. IONS USED IN TESTING -- Ar 497 MeV, LET 8.7, range 175 um; Kr 916 MeV, LET 29.3, range 117 um; Xe 1299 MeV, LET 53.8, range 102 um; Au 2247 MeV, LET 85, range 118 um",
+              "page": 2
+            },
+            {
+              "quote": "The heavy ion testing was done using the SEETF (Single Event Effects Test Facility) at the Texas A&M Cyclotron, which was tuned to 15 MeV/nucleon, using the ions indicated in Table I.",
+              "page": 2
+            },
+            {
+              "quote": "Each exposure was to a total fluence of 107 particles/cm2.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Dynamic write (program) mode, continuous write/read cycling at 5 kHz, all-zeroes pattern, heavy ion. Total error count lower than the read-only test because flipped bits are rewritten during the test.",
+          "source_quotes": [
+            {
+              "quote": "The results of the dynamic write/read testing for the nanocrystal technology are summarized in Figure. 4.",
+              "page": 3
+            },
+            {
+              "quote": "The errors appear to all be static single bit errors, and the total count is less than in the read only test, because the flipped bits are being rewritten during the test",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Dynamic erase mode, continuous erase/write/read cycling, all-zeroes pattern, heavy ion. Total error count lower than the read-only test.",
+          "source_quotes": [
+            {
+              "quote": "The results of the dynamic erase/write/read test for the nanocrystal technology are summarized in Figure. 5.",
+              "page": 3
+            },
+            {
+              "quote": "Again, the errors appear to be all static single bit errors, where the total count is less than in the read only test, because the errors are being rewritten during the test.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 85.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "All-ones pattern (erased cells), heavy ion up to LET 85; no errors observed under any all-ones exposure. Only stored zeroes (electrons on the storage element) are radiation sensitive.",
+          "source_quotes": [
+            {
+              "quote": "In many of the test exposures, the cells were written as either all zeroes or all ones. No errors were observed in any of the “all ones” exposures.",
+              "page": 2
+            },
+            {
+              "quote": "Under otherwise identical conditions, up to several thousand errors were observed for “all zeroes” exposures.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 85.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Static, dynamic read, dynamic write and dynamic erase modes, heavy ion to LET 85. No functional interrupts and no errors attributable to the control/peripheral circuits, in contrast to published floating-gate results.",
+          "source_quotes": [
+            {
+              "quote": "No functional interrupts were observed, nor any other errors that could be attributed to the control circuits.",
+              "page": 3
+            },
+            {
+              "quote": "There were no errors which could be attributed to malfunctions of the control circuits.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 85.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "All heavy-ion test conditions, LET 8.7 to 85, and pulsed laser at NRL. No unambiguous latchup; however the circuit entered a high current state after most exposures at all LETs while remaining fully functional, so a micro-latch cannot be excluded.",
+          "source_quotes": [
+            {
+              "quote": "No unambiguous latchup was observed in any heavy ion test, but the circuit went into a high current state after most exposures at all LETs tested.",
+              "page": 3
+            },
+            {
+              "quote": "The circuit was fully functional, even in the high current state, which suggests that it was not the result of a general latchup. It is possible that there was a micro-latch somewhere on the chip, however.",
+              "page": 3
+            },
+            {
+              "quote": "In laser testing, no latchup was observed on nanocrystal parts",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "TID parts had bad bits before irradiation; the authors call this out as unfortunate. One sample's error count improved with dose (bad ones being corrected by radiation-induced positive charge) until 60 krad and only exceeded the pre-rad count above 100 krad.",
+        "The 1e-3 cm2 device cross section is COMPUTED by the extractor from '>1e4 errors at 1e7 particles/cm2' (page 3); the paper itself expresses the result only as 'about one sixth times the geometric gate cross-section'. Ion species for that maximum is not stated beyond 'the highest LET tested so far'.",
+        "SEU counts are strongly dependent on the fail criterion: the test mode was set to 100 mV from the initial threshold distribution, while a product would use >500 mV. The authors state SEU would drop by two orders of magnitude at a realistic 500 mV criterion.",
+        "Per-LET SEU cross sections appear only in Figures 3, 4 and 5; no numeric values are tabulated, so per-condition cross sections are null.",
+        "SEL bound of LET 85 is qualified: a high-current state was seen at all LETs after most exposures, with the part still fully functional. A micro-latch cannot be ruled out.",
+        "These are test chips with incomplete peripheral circuitry (no on-chip voltage boost; program/erase voltages supplied externally), so the absence of SEFI may not transfer to a product part. The authors say so explicitly.",
+        "Test frequencies were low (25 kHz read, 5 kHz write), which the authors note may explain the failure to capture any SETs."
+      ],
+      "notes": "Nine nanocrystal parts used in static and dynamic testing; an additional 32 nanocrystal parts were irradiated unbiased for the annealing study at Freescale. Four parts used for the Co-60 TID step stress to a maximum of 200 krad. Array area ~0.02 cm2, ~30% active gate area. All errors were single isolated bit flips of zeroes to ones, attributed to the micro-dose mechanism. Nanocrystal parts showed no tail-bit reappearance after 1000 h annealing, i.e. they retained data after an ion strike."
+    },
+    {
+      "part_number": "Floating gate 4Mb Flash EEPROM test chip",
+      "manufacturer": "Freescale Semiconductor",
+      "function": "4 Mb Flash EEPROM test chip, floating gate storage element, used as the technology comparison baseline",
+      "technology": "Floating gate nonvolatile memory (same 0.13 um generation test vehicle)",
+      "lot_date_code": null,
+      "sample_size": 27,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Pulsed green-light laser at NRL (no LET equivalent given). Latchup observed on floating gate parts only; after latchup the circuits could not be erased or written but could still be read. Attributed to the higher programming/erase voltages of floating gate cells.",
+          "source_quotes": [
+            {
+              "quote": "In laser testing, no latchup was observed on nanocrystal parts, but latchup was observed on floating gate parts. After the latchup, the floating gate circuits could not be erased or written, but they could still be read.",
+              "page": 3
+            },
+            {
+              "quote": "One would expect greater latchup sensitivity in the floating gate parts, since they use higher voltages for programming and erasing.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Xe ion, LET 53.8 (also Kr and Ar, LET <= 30), unbiased annealing study at Freescale. Post-irradiation threshold-voltage distribution develops a tail; the pre-radiation distribution is recovered on reset, but the tail of damaged bits reappears after 1000 hours of annealing, i.e. permanent oxide damage and loss of data retention. Weak tail bits were NOT observed for the lower-LET (Kr, Ar) exposures.",
+          "source_quotes": [
+            {
+              "quote": "But when the part is allowed to anneal for 1000 hours, the tail of damaged bits reappears on the distribution.",
+              "page": 4
+            },
+            {
+              "quote": "The oxide damage created by the ion is still present, and the resulting leakage path allows the charge stored on the cells to escape",
+              "page": 4
+            },
+            {
+              "quote": "We point out, however, that the results in Fig. 7 were obtained with Xe (LET=53). Similar exposures were also performed with Kr and Ar (LET<=30). For lower LET exposures, weak tail bits were not observed.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "No floating gate parts were included in the static or dynamic heavy-ion functional tests; they appear only in the unbiased annealing study (27 parts) and in the pulsed-laser tests.",
+        "Laser-induced latchup has no LET equivalent, so let_threshold is null.",
+        "The NEPP index lists only one part for this document; this second entry is emitted because distinct radiation results are reported for the floating gate comparison devices.",
+        "No cross sections, fluences or dose levels are reported for the floating gate parts."
+      ],
+      "notes": "27 floating gate parts irradiated unbiased, returned to Freescale for threshold voltage distribution measurement. Key result: permanent post-strike data-retention loss (tail bits reappear after 1000 h) in contrast to the nanocrystal parts, and latchup under pulsed laser."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "parts_claimed_by_index is 1 ('Si Nano-Crystal Test Chip') but two devices with distinct radiation results are reported: the nanocrystal test chip and the floating gate comparison test chip. Two parts[] entries are emitted."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

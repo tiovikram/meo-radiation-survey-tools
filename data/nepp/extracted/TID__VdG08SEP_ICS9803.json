@@ -1,0 +1,120 @@
+{
+  "document": {
+    "reference": "TID/VdG08SEP_ICS9803.pdf",
+    "title": "Report on the Total Ionizing Dose Radiation Testing of the Indigo 9803 Readout Integrated Circuit for the Thermal Infrared Sensor Instrument",
+    "date": "2008-10-30",
+    "document_number": "VdG08SEP_ICS9803",
+    "authors": ["Augustyn Waczynski", "Cheryl Marshall", "D. Brent Mott"],
+    "test_facility": "Co60 gamma source",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "9803",
+      "manufacturer": "Indigo",
+      "function": "Silicon readout integrated circuit (ROIC) for TIRS/LDCM QWIP focal plane",
+      "technology": "Silicon multiplexer / CMOS ROIC",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 35.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "ROIC operational and biased, held at 40 K during irradiation and testing; parameters monitored: dark current, read noise, photo response, baseline shift, bias voltages and currents. Cumulative dose steps 2, 6, 9, 14, 19, 24, 30, 35 krad(Si).",
+          "dose_rate_rad_s": 1.42,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Performance monitored for 7 days after irradiation at 40 K operational temperature to look for reverse annealing; no detrimental effects seen. Between the two test days the ROIC was unbiased at ~20 K.",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "The Indigo readout ICS9803 does not show any significant performance changes with a total ionizing dose up to 35 krad(Si), which is almost 4 times the expected total mission radiation dose estimated to be 9 krad(Si) (including the mandated factor of two margin for uncertainties in the mission dose calculation).",
+              "page": 7
+            },
+            {
+              "quote": "After cumulative total ionizing doses of 14, 19, 24, 30 and 35 krad(Si), the test results did not show any deterioration in measured parameters as compared to pre-radiation baseline data.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "value_krad": 35.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Read noise at 40 K: 680 e- rms pre-radiation, 651 e- rms at 35 krad(Si) (range 582-708 e- rms over all dose steps)",
+          "dose_rate_rad_s": 1.42,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "The measurements indicated that the noise remains unchanged up to 35 krad(Si), as illustrated in Figures 3 and 4.",
+              "page": 3
+            },
+            {
+              "quote": "Table 1. Summary of test results versus dose | Cumulative dose [krad(Si)] | Baseline [ADC counts] | Noise [electrons rms] | Photo Response [Me-/s] | 0 6350 680 5.58 | ... | 35 8052.9 651 5.49",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "value_krad": 35.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Photo response to constant LED illumination at 40 K: 5.58 Me-/s pre-radiation, 5.49 Me-/s at 35 krad(Si)",
+          "dose_rate_rad_s": 1.42,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "Table 1. Summary of test results versus dose | 0 6350 680 5.58 | 2 6317 675 5.53 | 6 6313.7 682 5.51 | 9 6325.3 627 5.54 | 14 8074.6* 708 5.71 | 19 8052.1 675.7 5.58 | 24 8074.2 605.6 5.58 | 30 8025. 582.4 5.22 | 35 8052.9 651 5.49",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "value_krad": 35.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Multiplexer bias voltages (Vref, Vpos, Vpd, Vdet) and currents (Iref, Ipos, Ipd, Idet) and video output Aout, measured before and during radiation steps",
+          "dose_rate_rad_s": 1.42,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "Multiplexer biases and video output were measured before and during radiation steps. We detected no significant changes with radiation. The results are summarized in Table 2.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Dose rate converted: 85 rad(Si)/minute = 1.42 rad(Si)/s.",
+        "The baseline jump from ~6320 to ~8070 ADC counts between 9 and 14 krad(Si) is attributed by the authors to an offset adjustment of the SE-IR electronics, not to radiation.",
+        "Dark current could not be resolved: measurement error ~100 ke-/s due to data-acquisition baseline instability, so no dark-current degradation limit is extractable.",
+        "No formal pass/fail specification limits are stated; the report declares 'no significant performance changes' against pre-radiation baseline. Recorded as at_least rather than characterised_to because the document does assert a pass against the 9 krad(Si) mission requirement.",
+        "Incremental dose steps as listed in text (Day 1: 2, 3, 4; Day 2: 5, 5, 5, 6, 5 krad(Si)) sum to 35 krad(Si), but Table 1 cumulative rows read 0, 2, 6, 9, 14, 19, 24, 30, 35 - the day-1 text implies a 9 krad cumulative point that Table 1 lists as 6 then 9; minor bookkeeping inconsistency."
+      ],
+      "notes": "TRL-6 demonstration test. Single fully operational part irradiated; two additional 9803 ROICs from the flight lot were planned. Proton tests were planned for November 2008 but are not reported here. Pre-radiation baseline: gain 450 e-/ADC count, mean noise 680 e- rms, photo response 5.58 Me-/s."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

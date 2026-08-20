@@ -1,0 +1,109 @@
+{
+  "document": {
+    "reference": "tid/PPM-92-009.pdf",
+    "title": "Radiation Report on 54AC04DMQB, SMEX Common Buy Part No. 5962-8760901CA",
+    "date": "1992-01-17",
+    "document_number": "PPM-92-009",
+    "authors": [
+      "K. Sahu"
+    ],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC",
+    "modality": "scanned",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "54AC04DMQB",
+      "manufacturer": "National Semiconductor Corp.",
+      "function": "Hex Inverter",
+      "technology": "CMOS",
+      "lot_date_code": "9036A",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "ICCL (VCC = 5.5 V, VIN = 0.0 V), specification limit < 80 uA; at 10 krads one part (SN 38) read 85 uA. Irradiated under bias.",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.0167,
+          "dose_rate_range_rad_s": null,
+          "annealing": "24 h under bias at 25C after 20 krads",
+          "source_quotes": [
+            {
+              "quote": "All eight parts passed all functional tests throughout the radiation testing and all parametric tests on irradiation to 5 krads. At 10 krads, one part (SN 38) marginally exceeded the maximum specification limit of 80uA for ICCL (the reading was 85uA).",
+              "page": 2
+            },
+            {
+              "quote": "4) 10 krads irradiation @ 60 rads/hr",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "ICCH (VCC = 5.5 V, VIN = 5.5 V), specification limit < 80 uA; at 20 krads all parts exceeded, readings 99 uA to 1.3 mA. Seven parts also exceeded ICCL (34 uA to 1.6 mA). Irradiated under bias.",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.1389,
+          "dose_rate_range_rad_s": null,
+          "annealing": "24 h under bias at 25C; one part (SN 39) recovered to pass all tests",
+          "source_quotes": [
+            {
+              "quote": "At 20 krads, all parts exceeded the same specification limit for ICCH (readings ranged from 99uA to 1.3mA) and seven parts exceeded the specification limit for ICCL (readings ranged from 34uA to 1.6mA); however, all parts continued to pass all other tests. On annealing the parts for 24 hours at 25°C, one part (SN 39) recovered to pass all tests.",
+              "page": 2
+            },
+            {
+              "quote": "5) 20 krads irradiation @ 500 rads/hr",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "value_krad": 105.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Three functional tests at 1 MHz (VCC = 4.5 V, 5.0 V and 5.5 V); all eight parts passed all functional tests throughout the radiation testing to the maximum cumulative dose of 105 krads. Irradiated under bias.",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.0167,
+            0.1389
+          ],
+          "annealing": "24 h and 168 h under bias at 25C (no significant recovery in ICC); 168 h under bias at 100C gave a significant decrease in average ICC and one part passed the ICCL test",
+          "source_quotes": [
+            {
+              "quote": "All eight parts passed all functional tests throughout the radiation testing and all parametric tests on irradiation to 5 krads.",
+              "page": 2
+            },
+            {
+              "quote": "ICC readings continued to increase way beyond the specification limits on further irradiation to 25, 55 and 105 krads. No significant recovery was observed after annealing the parts for 24 and 168 hours at 25°C; however, after an additional annealing treatment for 168 hours at 100°C, a significant decrease in average ICC readings occurred and one part passed the ICCL test.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "dose rate varied per step (Table II): 60 rads/hr for the 2.5, 5 and 10 krad steps; 500 rads/hr for 20 krad; 120 rads/hr for 25 krad; 200 rads/hr for 55 krad; 180 rads/hr for 105 krad. Converted to rad/s in the numeric fields.",
+        "Document cites an earlier evaluation of the same part type, PPM-91-376, performed at 555 rads/hour; average ICCH at 10 krads was about 70% less for the parts exposed at the lower dose rate. That earlier result is NOT recorded here as a tolerance (it belongs to PPM-91-376).",
+        "Part number in index is 54AC04DMQB; the document's generic part number is 54AC04 and the SMEX Common Buy part number is 5962-8760901CA"
+      ],
+      "notes": "ICCL/ICCH are the radiation-sensitive parameters; functional operation was retained to 105 krad. The 5 krad and 10 krad tid[] entries are per-parameter (ICCL and ICCH respectively), not independent tolerances."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

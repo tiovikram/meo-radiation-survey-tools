@@ -1,0 +1,125 @@
+{
+  "document": {
+    "reference": "G06MAY_S29G256N90TFIR2_TID.pdf",
+    "title": "Total Dose Test Report for Spansion 256M NOR Flash Nonvolatile Memory",
+    "date": "2006-08-22",
+    "document_number": "G06MAY_S29G256N90TFIR2_TID",
+    "authors": [
+      "Timothy R. Oldham",
+      "Mark Friendlich"
+    ],
+    "test_facility": "Co-60 gamma facility at NASA GSFC (room air source, Pb/Al filter box, MIL-STD-883 TM 1019.6)",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "S29G256N90TFIR2",
+      "manufacturer": "Spansion",
+      "function": "256M NOR Flash nonvolatile memory (floating gate NOR cell)",
+      "technology": "CMOS, 110 nm",
+      "lot_date_code": "0606",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "at_least",
+          "failed_at_krad": 20.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUTs 5-8, exercised between exposures (read, erase, write four patterns, dynamic mode); 3.6 V DC bias, checkerboard (AA) pattern during exposure",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            20.0,
+            30.0
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "At the 10 krad (SiO2) exposure level, all samples functioned correctly in every test, with one exception. The exception was that DUT apparently had a bent lead ... This failure was not due to radiation, that we could tell.",
+              "page": 4
+            },
+            {
+              "quote": "At the 20 krad (SiO2) exposure level, DUTs 5-8 could not be exercised fully. The first erase operation took much longer than previous erases, but it was finally completed successfully.",
+              "page": 4
+            },
+            {
+              "quote": "The write operation was not successful, producing a few hundred thousand to a few million errors, depending on the DUT.",
+              "page": 4
+            },
+            {
+              "quote": "Target dose rate (rad (Si)/min):          1200-1800",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUTs 1, 3, 4, read-only mode between exposures; 3.6 V DC bias, checkerboard (AA) pattern during exposure",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            20.0,
+            30.0
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "At the 30 krad (SiO2) exposure level, only DUTs 1, 3, and 4 were tested, and leakage current increased to 54 mA. There were still no read errors on any of the three devices, however.",
+              "page": 4
+            },
+            {
+              "quote": "At the 50 krad (SiO2) exposure level, leakage current had increased to 368 mA, and the devices were so hot they were difficult to handle. They also had 8-26 million read errors.",
+              "page": 4
+            },
+            {
+              "quote": "After errors were detected, we tried to reset the bits, but the erase and write circuits had both failed.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "measured",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Supply leakage current rose from 1 mA (pre-rad, all devices) to 6 mA at end of the 20 krad exposure; 54 mA at 30 krad, 368 mA at 50 krad. No device spec limit for leakage is quoted in the report.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            20.0,
+            30.0
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "DUTs 1, 3, and 4 exercised in read-only mode, had no errors. Leakage current increased from 1 mA (for all devices) to 6 mA, at the end of the exposure, however.",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Part number differs from index: doc=S29G256N90TFIR2 (Spansion 256M NOR Flash) index=AMD29LV256",
+        "Unit contradiction: Table I gives 'Dose Levels (krad (Si)): 10, 20, 30, 50, 75, 100' but the Results narrative labels every level 'krad (SiO2)'. Values recorded as stated numerically in krad(Si) per Table I; no conversion applied.",
+        "Lot date code contradiction: Section I narrative says 'Lot Date Code 0539', Table I says 'Lot Date Code (LDC): 0606'. Table value recorded as primary.",
+        "Dose rate converted from the stated target 1200-1800 rad(Si)/min to 20-30 rad(Si)/s; narrative independently states dose rate varies 'up to 30 rads/s'.",
+        "One of the eight irradiated samples (DUT 2 by inference) was destroyed by a bent lead at the 10 krad point, a non-radiation failure; the report leaves the DUT number blank."
+      ],
+      "notes": "Step-stress Co-60 test. Failure level is strongly mode-dependent: write/erase circuitry fails at 20 krad while read-only operation survives to 30 krad and fails by 50 krad, hence separate entries. Parts were under DC bias but not actively exercised during exposures. No SEE data in this document; the report states the part has not yet been characterized for SEE."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index associates this document with part 'AMD29LV256'; the document tests Spansion S29G256N90TFIR2 only."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

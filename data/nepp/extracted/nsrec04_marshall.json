@@ -1,0 +1,445 @@
+{
+  "document": {
+    "reference": "nsrec04_marshall.pdf",
+    "title": "A Comparative Study of Heavy Ion and Proton Induced Bit Error Sensitivity and Complex Burst Error Modes in Commercially Available High Speed SiGe BiCMOS (Test Synopsis)",
+    "date": "2004-02-06",
+    "document_number": null,
+    "authors": ["Paul Marshall", "Marty Carts", "Art Campbell", "Robert Reed", "Ray Ladbury", "Christina Seidleck", "Steve Currie", "Pam Riggs", "Karl Fritz", "Barb Randall", "Barry Gilbert"],
+    "test_facility": null,
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "5AM CMOS 127-bit shift register test vehicle",
+      "manufacturer": "IBM (5AM process via MOSIS; Mayo Foundation design)",
+      "function": "127-bit serial shift register, standard master-slave flip-flop architecture",
+      "technology": "IBM 5AM CMOS (0.5 um drawn minimum feature, differs from 5HP CMOS only in top-level metal)",
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 2000.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Proton dose accumulated during proton SEE testing; no noticeable change in register performance",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {"quote": "Also, we note that this digital register showed no noticeable change in performance after exposure to 2 Mrad(Si) of proton dose, and those data will be described in the full paper.", "page": 2}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 53.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-8,
+          "xs_at_let_mev_cm2_mg": 53.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Xe ions, fluence exceeding 1e8 ions/cm2, LET > 53; no evidence of any form of latchup",
+          "source_quotes": [
+            {"quote": "One significant motivation for this test concerned the possibility of single event latchup (SEL). No evidence of any form of latchup was seen even after fluences exceeding 108 ions/cm2 of Xe with LET > 53 MeV cm2/mg.", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 18.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.0e-4,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (bit errors, per error event)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Data rate 10 Mbps; Ne-22, Ar-40, Kr-84 and Xe-129 at varying angle of incidence (effective LET)",
+          "source_quotes": [
+            {"quote": "Bit errors were seen, and the data of figure 2 show an onset threshold LET of 18 MeV cm2/mg with a saturated device cross-section of 10-4 cm2 when the circuit was operated at a data rate of 10 Mbps.", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.0e-5,
+          "xs_at_let_mev_cm2_mg": 82.0,
+          "xs_basis": "per device (per error event)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "10 Mbps, Xe-129 at highest effective LET point of Figure 2",
+          "source_quotes": [
+            {"quote": "Figure 2. At low data rates, the 5AM CMOS 127 bit shift register exhibits sensitivity to Ar-40 ions only at grazing incidence with effective LET of 17 MeV cm2/mg.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.0e-3,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (per error event)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Data rate 670 Mbps (highest tested for this DUT); Ne-22 already produced errors at the lowest effective LET point of Figure 3",
+          "source_quotes": [
+            {"quote": "Comparison with the data of figure 3 show a pronounced increase in the saturated cross-section and a very dramatic reduction in onset LET for the highest data rate of 670 Mbps. The full paper will describe the details of the trend with data rate, but we note this is the most dramatic dependence of threshold LET that we have seen.", "page": 1},
+            {"quote": "Figure 3. At the highest data rate tested of 670 Mbps, the saturated cross-section has increaded by 10x and the threshold LET is significantly suppressed.", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "text gives an onset threshold LET of 18 MeV cm2/mg at 10 Mbps while the Figure 2 caption says the lowest sensitive point is Ar-40 at effective LET 17 MeV cm2/mg; 18 recorded as primary",
+        "the 1e-4 cm2 saturated cross section at 10 Mbps is a text assertion; the highest measured point in Figure 2 is ~7e-5 cm2 at effective LET ~82 and the curve is still rising - no fit is published",
+        "the 1e-3 cm2 saturated cross section at 670 Mbps is derived from the caption statement that the saturated cross section \"increased by 10x\" relative to the 10 Mbps value; not printed as a number",
+        "670 Mbps threshold of 2.8 read from the lowest Ne-22 point in Figure 3 (plot only, log axis, 2 significant figures)",
+        "SEL limiting cross section of 1e-8 cm2 derived from the stated zero-event fluence of >1e8 ions/cm2, not printed in the document",
+        "the 2 Mrad(Si) proton exposure is dose accumulated during SEE testing, not a TID characterisation; the same exposure is a proton fluence (no fluence value is given, so no dd[] entry)",
+        "index part label is \"5AM STC test sample\"",
+        "this is a conference test synopsis; the authors state the details will appear in the full paper"
+      ],
+      "notes": "Circuit operated error free from 10 Mbps to 670 Mbps in the absence of particles; 670 Mbps upper limit common to all 3 DUTs. First reported latchup and SEU characterisation of 5HP-family CMOS."
+    },
+    {
+      "part_number": "7HP SiGe HBT 127-bit register test vehicle",
+      "manufacturer": "IBM (Mayo Foundation design and packaging)",
+      "function": "127-bit serial data register, standard master-slave flip-flop architecture",
+      "technology": "IBM 7HP SiGe HBT, 0.17 um minimum feature size, Ft = 120 GHz",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.75,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 3.0e-4,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device, per error event (many events involve more than one bit in error)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "12.4 Gbps, 127-bit pseudorandom sequence; Ne-22 at the lowest effective LET already upset the register, so the threshold lies below 2.75",
+          "source_quotes": [
+            {"quote": "Figure 5. The 7HP 127 bit serial register showed relatively high saturated cross section as well as low threshold LET, indicating a definite sensitivity to soft errors. Note the cross-section is per event, and many events involved more than one bit in error.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-5,
+          "xs_at_let_mev_cm2_mg": 2.75,
+          "xs_basis": "per device, per error event",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "12.4 Gbps, Ne-22",
+          "source_quotes": [
+            {"quote": "Figure 5. The 7HP 127 bit serial register showed relatively high saturated cross section as well as low threshold LET, indicating a definite sensitivity to soft errors.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.0e-5,
+          "xs_at_let_mev_cm2_mg": 8.57,
+          "xs_basis": "per device, per error event",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "12.4 Gbps, Ar-40",
+          "source_quotes": [
+            {"quote": "Figure 5. The 7HP 127 bit serial register showed relatively high saturated cross section as well as low threshold LET", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.8e-4,
+          "xs_at_let_mev_cm2_mg": 28.8,
+          "xs_basis": "per device, per error event",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "12.4 Gbps, Kr-84",
+          "source_quotes": [
+            {"quote": "Figure 6. The IBM 7HP register showed a remarkably weak event cross section dependence on data rate irrespective of effective LET.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.0e-4,
+          "xs_at_let_mev_cm2_mg": 106.0,
+          "xs_basis": "per device, per error event",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Xe-129 at grazing incidence, effective LET 106; cross section essentially flat from 0.05 to 12.4 Gbps",
+          "source_quotes": [
+            {"quote": "Figure 6. The IBM 7HP register showed a remarkably weak event cross section dependence on data rate irrespective of effective LET.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device, per error event",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 1.1e-10,
+          "proton_xs_at_energy_mev": 63.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "63 MeV protons at 12.4 Gbps, DUT 4 and DUT 5; negligible device-to-device variation",
+          "source_quotes": [
+            {"quote": "Figure 8 presents the proton sensitivity for the 7HP SiGe register, and we note part to part similarity as well as close agreement between the 28 and 63 MeV data points.", "page": 2},
+            {"quote": "Figure 8. Proton data reveal negligible device to device variation in sensitivity, and the 28 MeV data is only slightly lower than the 63 MeV results.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device, per error event",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 8.0e-11,
+          "proton_xs_at_energy_mev": 28.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 28.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "28 MeV protons at ~12 Gbps, DUT 4",
+          "source_quotes": [
+            {"quote": "Figure 8. Proton data reveal negligible device to device variation in sensitivity, and the 28 MeV data is only slightly lower than the 63 MeV results.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "all 7HP cross sections are read off log-axis plots (Figures 5, 6, 8); 2 significant figures, no tabulated values in the document",
+        "saturated cross section of ~3e-4 cm2 read from the plateau of Figure 5 at effective LET 75-106; the paper publishes no fit",
+        "the caption of Figure 5 asserts a \"relatively high saturated cross section\" and a \"low threshold LET\" without giving numbers",
+        "Figure 8 x-axis is labelled \"Data Rate (Mbps)\" but the plotted range 0-14 corresponds to Gbps, consistent with the 50 Mbps - 12.4 Gbps test range",
+        "anomalous cross-section behaviour at high incidence angles and low LETs is noted but not quantified",
+        "index part label is \"7HP test sample\"",
+        "no TID data for this part in this document"
+      ],
+      "notes": "Average errors per error event rise with both data rate and LET (Figure 7): ~1-2 errors/event at 0.05 Gbps regardless of LET, rising to ~14 errors/event at 12.4 Gbps and normal-incidence LET 53. Event cross section itself is nearly independent of data rate from 50 Mbps to 12.4 Gbps."
+    },
+    {
+      "part_number": "Jazz-120 SiGe HBT 127-bit register test vehicle",
+      "manufacturer": "Jazz Semiconductor (Mayo Foundation design and packaging)",
+      "function": "127-bit serial data register, standard master-slave flip-flop architecture",
+      "technology": "Jazz-120 SiGe HBT, 0.17 um minimum feature size with deep and shallow trench isolation, Ft = 150 GHz",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.75,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 4.0e-4,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device, per error event (many events involve more than one bit in error)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "12.4 Gbps, 127-bit pseudorandom sequence; Ne-22 at the lowest effective LET already upset the register",
+          "source_quotes": [
+            {"quote": "Figure 9. The Jazz-120 127 bit serial register showed relatively high saturated cross section as well as low threshold LET, indicating a definite sensitivity to soft errors. Note the cross-section is per event, and many events involved more than one bit in error. These results are very similar to the IBM 7HP data of Fig. 5.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-6,
+          "xs_at_let_mev_cm2_mg": 2.75,
+          "xs_basis": "per device, per error event",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "12.4 Gbps, Ne-22",
+          "source_quotes": [
+            {"quote": "Figure 9. The Jazz-120 127 bit serial register showed relatively high saturated cross section as well as low threshold LET, indicating a definite sensitivity to soft errors.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-5,
+          "xs_at_let_mev_cm2_mg": 8.57,
+          "xs_basis": "per device, per error event",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "12.4 Gbps, Ar-40",
+          "source_quotes": [
+            {"quote": "Figure 9. The Jazz-120 127 bit serial register showed relatively high saturated cross section as well as low threshold LET", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-4,
+          "xs_at_let_mev_cm2_mg": 28.8,
+          "xs_basis": "per device, per error event",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "12.4 Gbps, Kr-84",
+          "source_quotes": [
+            {"quote": "Figure 10. The Jazz-120 register showed a remarkably weak event cross section dependence on data rate irrespective of effective LET, as did the IBM results of Figure 6.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.0e-4,
+          "xs_at_let_mev_cm2_mg": 106.0,
+          "xs_basis": "per device, per error event",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Xe-129 at grazing incidence, effective LET 106; cross section essentially flat from 1 to 12.4 Gbps",
+          "source_quotes": [
+            {"quote": "Figure 10. The Jazz-120 register showed a remarkably weak event cross section dependence on data rate irrespective of effective LET, as did the IBM results of Figure 6.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "all Jazz-120 cross sections are read off log-axis plots (Figures 9 and 10); 2 significant figures, no tabulated values in the document",
+        "saturated cross section of ~4e-4 cm2 read from the high-LET end of Figure 9; no fit is published",
+        "no SEL statement and no proton data are given for the Jazz-120 part",
+        "index part label is \"JAZZ\"",
+        "no TID data for this part in this document"
+      ],
+      "notes": "Response described as strikingly similar to the IBM 7HP part in all aspects, including the anomalous behaviour at high angles with low LETs (possibly more pronounced) and the burst-error characteristics (possibly more enhanced). Average errors per error event reach ~18 at 12.4 Gbps and normal-incidence LET 53 (Figure 11)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": ["Conference test synopsis, 4 pages; nearly all quantitative content is in figures only. Values marked low confidence throughout."],
+    "parts_claimed_by_index": 3
+  }
+}

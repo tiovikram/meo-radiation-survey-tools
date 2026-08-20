@@ -1,0 +1,219 @@
+{
+  "document": {
+    "reference": "NSREC01_5HP.pdf",
+    "title": "Single Event Upset Test Results on a Prescalar Fabricated in IBM's 5HP Silicon Germanium Heterojunction Bipolar Transistors BiCMOS Technology",
+    "date": "2001-07-20",
+    "document_number": null,
+    "authors": ["Robert A. Reed", "Paul W. Marshall", "Herschel Ainspan", "Cheryl J. Marshall", "Hak S. Kim", "John D. Cressler", "Guofu Niu", "Ken A. LaBel"],
+    "test_facility": "Texas A&M University Cyclotron Laboratory (heavy ions: O-16 LET 0.6, Ne-22 1.8, Ar-40 5.7, Kr-84 28.5 MeV*cm2/mg, other LETs by tilt); University of California at Davis (63 MeV protons)",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "5HP SiGe Prescalar",
+      "manufacturer": "IBM",
+      "function": "Dual-modulus divide-by-8 / divide-by-9 prescaler, core component of a frequency synthesizer; 0.3 mm2 die, 193 HBTs and 6 MOS transistors",
+      "technology": "IBM 5HP SiGe HBT BiCMOS (unhardened); 47 GHz fT, 60 GHz fmax, 0.5 um emitter width, 0.5 um drawn CMOS gate length",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 1000.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "HBT portion of the 5HP technology. Cited from Cressler et al. [1] - not measured in this document.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {"quote": "Cressler et al. [1 and references therein] have demonstrated that IBM's SiGe 5HP HBT technology is radiation tolerant to nearly a Megarad(Si), while the CMOS was tolerant to nearly 75 krad(Si).", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 75.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "CMOS portion of the 5HP technology. Cited from Cressler et al. [1] - not measured in this document.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {"quote": "Cressler et al. [1 and references therein] have demonstrated that IBM's SiGe 5HP HBT technology is radiation tolerant to nearly a Megarad(Si), while the CMOS was tolerant to nearly 75 krad(Si).", "page": 1}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.4e-9,
+          "xs_at_let_mev_cm2_mg": 1.8,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Heavy-ion induced BERT re-synchronisation errors (loss of clock/data sync, i.e. a functional interrupt), Ne-22 at LET 1.8 MeV*cm2/mg. Both divide-by-8 and divide-by-9 modes, 0.6 / 2 / 3 GHz - all cluster around this value with no frequency dependence. Read off Fig. 4.",
+          "source_quotes": [
+            {"quote": "Fig. 4. Heavy ion induced resync results for both modes at various frequencies.", "page": 3},
+            {"quote": "The first notable characteristic of this data is that both modes are very sensitive to low LET ions. Recall that there are only a few hundred transistors in this design. The data approaches its saturation value for LETs well below 10 MeV·cm2/mg.", "page": 3},
+            {"quote": "The data near an LET of 1.8 MeV·cm2/mg shows that the cross section for 0.6 GHz is between the 2 and 3 GHz data, data taken at 3 GHz begin slightly higher that at 0.6 GHz data.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.3e-9,
+          "xs_at_let_mev_cm2_mg": 28.5,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Heavy-ion induced re-sync errors at the highest LET tested (Kr-84, 28.5 MeV*cm2/mg), divide-by-9 mode at 0.6 GHz - the highest point on Fig. 4. Other points at the same LET spread down to roughly 2E-9 cm2 across the two modes and three frequencies. Read off Fig. 4.",
+          "source_quotes": [
+            {"quote": "Fig. 4. Heavy ion induced resync results for both modes at various frequencies.", "page": 3},
+            {"quote": "While at a 28.5 MeV·cm2/mg the 0.6 GHz cross section data is greater than the 3 GHz data.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-6,
+          "xs_at_let_mev_cm2_mg": 28.5,
+          "xs_basis": "per device, per bit-error event of 1 clock cycle duration",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Heavy-ion bit errors (not requiring a re-sync; attributed to the MOS output buffers), divide-by-8 mode, Kr-84 LET 28.5 MeV*cm2/mg at 3 GHz, for errors of 1 clock cycle duration. Cross section falls to about 7E-7 cm2 for 2-cycle errors and about 1E-7 cm2 for 3-cycle errors. All exposures to a fluence of 1E7 particles/cm2. Read off Fig. 5.",
+          "source_quotes": [
+            {"quote": "Fig. 5. Duration of bit errors for the divide-by-8 mode.", "page": 3},
+            {"quote": "The data analysis showed that bit errors could last for more than one clock cycle [also observed in reference 2]. The data for the divide-by-8 mode are given in Fig. 5 and that for divide-by-9 mode are in Fig. 6. The plots give the cross section for a bit error with a given duration. All exposures were carried out to a fluence of 1x107 particles/cm2.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.5e-6,
+          "xs_at_let_mev_cm2_mg": 28.5,
+          "xs_basis": "per device, per bit-error event of 1 clock cycle duration",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Heavy-ion bit errors not requiring a re-sync, divide-by-9 mode, Kr-84 LET 28.5 MeV*cm2/mg at 3 GHz, 1 clock cycle duration. At 0.6 GHz the same-duration cross section is about 2.5E-7 cm2. Cross section falls to roughly 6E-7 cm2 at 2 and 3 cycles (3 GHz). Read off Fig. 6.",
+          "source_quotes": [
+            {"quote": "Fig. 6. Duration of bit errors not requiring a re-sync for the divide-by-9 mode.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.5e-10,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "63 MeV proton induced re-sync errors, both divide-by-8 and divide-by-9 modes, operating frequencies 0.5 to 3 GHz. Points scatter between roughly 0.8E-10 and 2.2E-10 cm2 with no frequency dependence; 1.5E-10 is the centre of that scatter. Read off Fig. 7.",
+          "source_quotes": [
+            {"quote": "Fig. 7. Proton-induced resyncs results for both modes over several operating frequencies.", "page": 3},
+            {"quote": "Fig. 7 gives the 63 MeV proton test results for various frequencies for both modes of operation. These data clearly show the lack of correlation between frequency and cross section for errors requiring resyncs.", "page": 4},
+            {"quote": "Proton test were carried out at University of California at Davis using a 63 MeV proton beam.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 3.0e-12,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "63 MeV proton induced bit errors (no re-sync required); maximum bit-error duration observed was two clock cycles. Stated in the text, not read from a figure.",
+          "source_quotes": [
+            {"quote": "Bit errors were also observed during proton testing. The maximum bit error duration was two clock cycles. The cross section was about 3x10-12 cm2.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "All heavy-ion cross-sections here are FIGURE-DERIVED (Figs. 4, 5, 6, 7) to 2 significant figures - the paper tabulates no cross-section values. Only the 3E-12 cm2 proton bit-error cross section is stated in the text.",
+        "Fig. 4 uses a linear y-axis with tick labels at 1, 2, 4, 6, 8 x 10^-9 cm2 against a log x-axis (the text calls it a 'linear-log plot'), which makes the readings less precise than a normal log-log cross-section plot.",
+        "saturated_xs_cm2 deliberately left null: the text asserts the data 'approaches its saturation value for LETs well below 10 MeV*cm2/mg', but the Fig. 4 points at LET 28.5 (up to ~6.3E-9 cm2) are clearly higher than those at LET 5.7, so the curve has not plateaued. Recorded as xs_at_let instead.",
+        "No LET threshold is reported. The lowest LET plotted in Fig. 4 is about 1.5-1.8 MeV*cm2/mg and the device is already upsetting there, so LETth is below the lowest tested LET; the O-16 point (LET 0.6) is listed in Table I but is not clearly resolvable on the plot.",
+        "'Re-sync' events are functional loss of synchronisation between the prescaler output and the BERT reference pattern; they are classified here as SEFI. Bit errors that do not force a re-sync are classified as SEU. The paper itself calls both 'SEU'.",
+        "Part designation is taken from the index ('5HP SiGe Prescalar'); the document gives no manufacturer part number - the circuit is an IBM research design from Ainspan and Soyuer [4].",
+        "Sample size is not stated anywhere in the paper.",
+        "Both TID numbers are heritage values quoted from reference [1] for the technology, not measurements on this prescaler.",
+        "Fig. 5 and Fig. 6 legends label the device 'IBM HP5 SiGe prescaler' (transposed from 5HP)."
+      ],
+      "notes": "First published SEU data on a fully functional device in an unhardened SiGe HBT technology. Testing used a SyntheSys Research BA3600 BERT; error signatures were tallied as (1) number of re-syncs and (2) number of sequential bits in error. Two failure modes are described in which the modulus control path fails so the divider runs in the wrong mode - these show up as re-syncs. The dominant conclusion is that the part is extremely SEU-sensitive at low LET (cross-section near saturation below LET 10) and shows no dependence on operating frequency from 0.6 to 3 GHz for either heavy ions or protons."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

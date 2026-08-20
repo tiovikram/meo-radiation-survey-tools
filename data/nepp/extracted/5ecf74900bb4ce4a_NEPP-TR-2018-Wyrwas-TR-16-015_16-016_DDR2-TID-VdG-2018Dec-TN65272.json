@@ -1,0 +1,91 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/29921/NEPP-TR-2018-Wyrwas-TR-16-015_16-016_DDR2-TID-VdG-2018Dec-TN65272.pdf",
+    "title": "ISSI IS46DR16640B-25DBA25 DDR2 SDRAM Total Ionizing Dose Characterization Test Report",
+    "date": "2018-12",
+    "document_number": "NEPP-TR-2018-Wyrwas-TR-16-015_16-016",
+    "authors": ["Edward Wyrwas", "Hak Kim", "Michael Campola"],
+    "test_facility": "Room air gamma ray source, MIL-STD-883 Method 1019 Condition D, NIST-traceable dosimetry",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "IS46DR16640B-25DBA25",
+      "manufacturer": "ISSI",
+      "function": "DDR2 SDRAM, 64Mx16 (8Mx16x8 banks), DDR2-800D speed grade",
+      "technology": null,
+      "lot_date_code": "1504",
+      "sample_size": 12,
+      "tid": [
+        {
+          "value_krad": 40.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "LDC 1504; biased at 1.8 V +/- 0.1 V during irradiation; step levels 0, 1, 2, 5, 10, 20, 40 krad(Si); no functional failures and no significant current change. IDLE current 10.8 mA pre-rad vs 10.9 mA after 40 krad; STRUCTURAL CONSTRAINT current 1.02 A pre-rad vs 1.01 A after 40 krad",
+          "dose_rate_rad_s": 20.8,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "No significant changes were observed in current measurements over the course of the test for both lots. Of all operation modes, the IDLE current measured the least while the highest current was recorded during the SRUCTURAL CONSTRAINT mode. The initial (pre-rad) IDLE current was 10.8mA for LDC 1504 SODIMM and 13.2mA for LDC 1510 SODIMM and the initial SRUCTURAL CONSTRAINT current was 1.02A and 1.00A for LDC 1504 and LDC 1510, respectively. In comparison, the IDLE current was 10.9mA for LDC 1504 and 13.3mA for LDC 1510 after 40Krad irradiation.", "page": 9},
+            {"quote": "Of the two LDC, there were not significant differences in Data-based Functional Verification over the course of the test to indicate a superior LDC.", "page": 8}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "dose_rate_rad_s = 20.8 rad(Si)/s derived from Table 4 step durations (1 krad in 48 seconds; 20 krad in 16 min 32 s = 20.2 rad/s); no dose rate is stated explicitly in the document",
+        "Test terminated at 40 krad(Si) with no failure; this is a stop level, not a failure level"
+      ],
+      "notes": "Lot date code 1504 entry."
+    },
+    {
+      "part_number": "IS46DR16640B-25DBA25",
+      "manufacturer": "ISSI",
+      "function": "DDR2 SDRAM, 64Mx16 (8Mx16x8 banks), DDR2-800D speed grade",
+      "technology": null,
+      "lot_date_code": "1510",
+      "sample_size": 12,
+      "tid": [
+        {
+          "value_krad": 40.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "LDC 1510; biased at 1.8 V +/- 0.1 V during irradiation; step levels 0, 1, 2, 5, 10, 20, 40 krad(Si); no radiation-induced functional failures and no significant current change. IDLE current 13.2 mA pre-rad vs 13.3 mA after 40 krad; STRUCTURAL CONSTRAINT current 1.00 A pre-rad vs 998 mA after 40 krad",
+          "dose_rate_rad_s": 20.8,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "No significant changes were observed in current measurements over the course of the test for both lots. ... In comparison, the IDLE current was 10.9mA for LDC 1504 and 13.3mA for LDC 1510 after 40Krad irradiation. The current during the SRUCTURAL CONSTRAINT mode after the final irradiation was 1.01A for LDC 1504 and 998mA for LDC 1510.", "page": 9},
+            {"quote": "Consistent from baseline testing prior to irradiation, LDC 1510 had intermittent behavior on its 2nd column (with respect to the 32-bit data interpretation scheme of 0x12345678) when looking at a 32-bit data comparison. This behavior caused a failure during the Random Data Test as seen in Figure 4.", "page": 8}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "dose_rate_rad_s = 20.8 rad(Si)/s derived from Table 4 step durations; no dose rate is stated explicitly in the document",
+        "LDC 1510 exhibited a Random Data Test failure, but the report states this behaviour was present in baseline (pre-irradiation) testing and is therefore NOT radiation-induced",
+        "Test terminated at 40 krad(Si) with no radiation-induced failure; this is a stop level, not a failure level"
+      ],
+      "notes": "Lot date code 1510 entry. Purpose of the test was lot-to-lot comparison; the report concludes neither lot is superior."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 4 parts for this document (02G-P4-6152-KR, APQ8096, IS46DR16640B-25DBA25, Jetson TX1). The document reports ONLY the ISSI IS46DR16640B-25DBA25 DDR2 SDRAM; none of the other three devices is mentioned anywhere in the text. Emitted 2 parts[] entries, one per lot date code (1504 and 1510), which is the only device-level split the document makes.",
+      "Report describes low dose rate and high dose rate irradiations in the Purpose section, but only one set of step conditions (Table 4) and one set of results is presented; no LDR/HDR split appears in the results."
+    ],
+    "parts_claimed_by_index": 4
+  }
+}

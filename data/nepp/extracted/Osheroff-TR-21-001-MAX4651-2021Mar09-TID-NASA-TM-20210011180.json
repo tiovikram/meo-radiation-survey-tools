@@ -1,0 +1,71 @@
+{
+  "document": {
+    "reference": "Osheroff-TR-21-001-MAX4651-2021Mar09-TID-NASA-TM-20210011180.pdf",
+    "title": "Total Ionizing Dose Test Report MAX4651 Quad SPST Analog Switch (NASA/TM-20210011180)",
+    "date": "2021-03-09",
+    "document_number": "TR-21-001 / NASA/TM-20210011180",
+    "authors": ["Jason Osheroff", "Ted Wilcox"],
+    "test_facility": "GSFC gamma irradiator, Radiation Effects Facility (MIL-STD-883 Method 1019, NIST-traceable dosimetry)",
+    "modality": "text",
+    "pages": 17
+  },
+  "parts": [
+    {
+      "part_number": "MAX4651",
+      "manufacturer": "Maxim Integrated",
+      "function": "Low-Voltage, 4 ohm, Quad, SPST Analog Switch",
+      "technology": "CMOS",
+      "lot_date_code": "1831",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Biased during irradiation (group 1, DUT serial numbers 1-5, applied voltages per Fig. 3); V+ held at 5 V for all electrical tests. Test levels 0, 5, 10, 20, 30, 50 krad(Si). 4 switches per part measured separately (20 switches per bias group).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [7.1, 16.7],
+          "annealing": "24 hour anneal measurement point included in the data tables",
+          "source_quotes": [
+            {"quote": "The devices did not experience any significant parameter drift after exposure to 50 krad(Si) of gamma radiation.", "page": 15},
+            {"quote": "Group 1 | 5 | Biased | 7.1-16.7 rad(Si)/s | 0, 5, 10, 20, 30, 50", "page": 6},
+            {"quote": "The components were exposed to gamma radiation at a dose rate of 7.1 rad(Si)/s and 16.7 rad(Si)/s. After the first dose step of 5 krad at 7.1 rad(Si)/s, the dose rate was increased to 16.7 rad(Si)/s to shorten the irradiation time.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Unbiased during irradiation, all leads grounded (group 2, DUT serial numbers 6-10). Test levels 0, 5, 10, 20, 30, 50 krad(Si).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [7.1, 16.7],
+          "annealing": "24 hour anneal measurement point included in the data tables",
+          "source_quotes": [
+            {"quote": "Group 2 | 5 | Unbiased | 7.1-16.7 rad(Si)/s | 0, 5, 10, 20, 30, 50", "page": 6},
+            {"quote": "The unbiased parts had all leads grounded during irradiation, while the biased part configuration was as shown in Fig. 3.", "page": 8},
+            {"quote": "The devices did not experience any significant parameter drift after exposure to 50 krad(Si) of gamma radiation.", "page": 15}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "50 krad(Si) is the maximum level applied (a Radiation Lot Acceptance Test end point), not a measured failure threshold - the parts had not failed when irradiation stopped.",
+        "Turn ON time and Turn OFF time were already above the datasheet limits (14 ns and 8 ns) before any radiation was applied, because the test setup electrical characteristics limited the measurement speed; only their change with dose is meaningful.",
+        "A few erroneous data points are highlighted in red in the raw tables and were omitted from the averages (e.g. DUT 4 switch 2 RON = 31.11 ohm at 5 krad, DUT 5 switch 3 RON = 15771270 at 20 krad, DUT 3 switch 3 = 9.90E+37 at 30 krad); these are instrument artefacts, not device behaviour.",
+        "Full part number is MAX4651EUE+; the index and the report title use the generic MAX4651."
+      ],
+      "notes": "Radiation Lot Acceptance Test for the Roman Space Telescope. Twelve flight-lot parts procured: 10 irradiated (5 biased, 5 unbiased) plus 2 controls (SN 11, 12); sample_size records the 5 parts per bias group. TSSOP package, REAG ID 21-001. Parameters measured: NC OFF leakage current (spec +/-0.1 nA), COM OFF leakage current (+/-0.1 nA), ON resistance (4 ohm max), turn ON time (14 ns max), turn OFF time (8 ns max). Measured OFF leakages stayed in the low 1e-12 to 1e-11 A range and RON around 3.2-3.5 ohm through 50 krad and the 24 h anneal. Procedure per MIL-STD-883 Method 1019.9 Condition C, room temperature."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

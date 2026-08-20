@@ -1,0 +1,727 @@
+{
+  "document": {
+    "reference": "T022205_Aeroflex_Eclipse_V2.pdf",
+    "title": "Aeroflex ECLIPSE Single Event Effects (SEE) High-Speed Test Results",
+    "date": "2007-10-04",
+    "document_number": "T022205_Aeroflex_Eclipse_V2",
+    "authors": [
+      "Melanie Berg",
+      "Hak Kim",
+      "Mark Friendlich",
+      "Anthony Phan",
+      "Ray Ladbury",
+      "Ken LaBel",
+      "Steve Buchner"
+    ],
+    "test_facility": "Texas A&M University Cyclotron SEE Test Facility (15 MeV/amu heavy ions); Lawrence Berkeley National Laboratory; Crocker Nuclear Laboratory UC Davis (63 MeV protons); Indiana University Cyclotron Facility (195 MeV protons)",
+    "modality": "text",
+    "pages": 19
+  },
+  "parts": [
+    {
+      "part_number": "UT6325 (Aeroflex Eclipse FPGA)",
+      "manufacturer": "Aeroflex",
+      "function": "Radiation-hardened antifuse FPGA with localized-DICE DFF primitives; tested as shift-register strings of 175-1125 DFFs with 0/4/8/20 inverters between stages",
+      "technology": "0.25 um CMOS antifuse process, 5 layers of metal, epi substrate",
+      "lot_date_code": "WF01G QL1082 and WF01G QL1059",
+      "sample_size": 12,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated during the 63 MeV proton SEU runs at CNL/UCD (stated as 100 to 200 krad(Si) per device); this is not a TID characterisation and no pass/fail was declared. Lower edge of the stated range",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "7.1 Proton dose levels (63 MeV protons) of 100 to 200 krads(Si) per device.",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "value_krad": 200.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated during the 63 MeV proton SEU runs at CNL/UCD (stated as 100 to 200 krad(Si) per device); upper edge of the stated range",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "7.1 Proton dose levels (63 MeV protons) of 100 to 200 krads(Si) per device.",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated during the 195 MeV proton SEU runs at IUCF; parts remained operational and were still returning SEU data at the end of the run",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "7.2 Proton dose levels (195 MeV protons) of 300 krads(Si) per device",
+              "page": 19
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 74.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Ar, Cu, Kr and Xe at 15 MeV/amu, 0 and 45 degrees; each part in the beam to 1e7 ions/cm2; room temperature. No SEL at any condition",
+          "source_quotes": [
+            {
+              "quote": "During our experiment, no Single Event latchup events occurred, yielding a threshold SEL LET for latchup of > 74.5 MeV\u2022cm2/mg.",
+              "page": 13
+            },
+            {
+              "quote": "Fluence:     All tests were run to 1 x 107 p/cm2 or SEFI.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 8.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Approximate SEU onset. Most runs at LET 8.5 (Ar at normal incidence) yielded no error but a small number of runs did; faults occurred at every LET tested at 100 MHz. Alternating data pattern, 50-100 MHz",
+          "source_quotes": [
+            {
+              "quote": "Most runs at an LET of 8.5Mev*cm2/mg yielded no error. However, there were a small number of runs with error. LET threshold is approximately at this point of 8.5Mev*cm2/mg.",
+              "page": 14
+            },
+            {
+              "quote": "Faults from the ECLIPSE devices were encountered at all LETs operating at 100 MHZ. However, the number of SEUs was very low at Argon.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.5e-10,
+          "xs_at_let_mev_cm2_mg": 8.5,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8F8L architecture (8 fanout / 8 inverters of combinatorial logic between DFFs), alternating data pattern, 50-100 MHz clock, effective LET 8.5 MeV-cm2/mg; heavy ions Ar/Cu/Kr/Xe at 15 MeV/amu, 0 and 45 degrees, fluence 1e7 ions/cm2 per run, room temperature",
+          "source_quotes": [
+            {
+              "quote": "Figure 12: Comparison of two Architectures: Cross Section and LET @ 50-100MHZ - Data Pattern = Alternating",
+              "page": 14
+            },
+            {
+              "quote": "The ECLIPSE devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6e-09,
+          "xs_at_let_mev_cm2_mg": 20.7,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8F8L architecture (8 fanout / 8 inverters of combinatorial logic between DFFs), alternating data pattern, 50-100 MHz clock, effective LET 20.7 MeV-cm2/mg; heavy ions Ar/Cu/Kr/Xe at 15 MeV/amu, 0 and 45 degrees, fluence 1e7 ions/cm2 per run, room temperature",
+          "source_quotes": [
+            {
+              "quote": "Figure 12: Comparison of two Architectures: Cross Section and LET @ 50-100MHZ - Data Pattern = Alternating",
+              "page": 14
+            },
+            {
+              "quote": "The ECLIPSE devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.2e-08,
+          "xs_at_let_mev_cm2_mg": 28.5,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8F8L architecture (8 fanout / 8 inverters of combinatorial logic between DFFs), alternating data pattern, 50-100 MHz clock, effective LET 28.5 MeV-cm2/mg; heavy ions Ar/Cu/Kr/Xe at 15 MeV/amu, 0 and 45 degrees, fluence 1e7 ions/cm2 per run, room temperature",
+          "source_quotes": [
+            {
+              "quote": "Figure 12: Comparison of two Architectures: Cross Section and LET @ 50-100MHZ - Data Pattern = Alternating",
+              "page": 14
+            },
+            {
+              "quote": "The ECLIPSE devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-08,
+          "xs_at_let_mev_cm2_mg": 40.26,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8F8L architecture (8 fanout / 8 inverters of combinatorial logic between DFFs), alternating data pattern, 50-100 MHz clock, effective LET 40.26 MeV-cm2/mg; heavy ions Ar/Cu/Kr/Xe at 15 MeV/amu, 0 and 45 degrees, fluence 1e7 ions/cm2 per run, room temperature",
+          "source_quotes": [
+            {
+              "quote": "Figure 12: Comparison of two Architectures: Cross Section and LET @ 50-100MHZ - Data Pattern = Alternating",
+              "page": 14
+            },
+            {
+              "quote": "The ECLIPSE devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 52.7,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8F8L architecture (8 fanout / 8 inverters of combinatorial logic between DFFs), alternating data pattern, 50-100 MHz clock, effective LET 52.7 MeV-cm2/mg; heavy ions Ar/Cu/Kr/Xe at 15 MeV/amu, 0 and 45 degrees, fluence 1e7 ions/cm2 per run, room temperature",
+          "source_quotes": [
+            {
+              "quote": "Figure 12: Comparison of two Architectures: Cross Section and LET @ 50-100MHZ - Data Pattern = Alternating",
+              "page": 14
+            },
+            {
+              "quote": "The ECLIPSE devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.8e-07,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8F8L architecture (8 fanout / 8 inverters of combinatorial logic between DFFs), alternating data pattern, 50-100 MHz clock, effective LET 74.5 MeV-cm2/mg; heavy ions Ar/Cu/Kr/Xe at 15 MeV/amu, 0 and 45 degrees, fluence 1e7 ions/cm2 per run, room temperature",
+          "source_quotes": [
+            {
+              "quote": "Figure 12: Comparison of two Architectures: Cross Section and LET @ 50-100MHZ - Data Pattern = Alternating",
+              "page": 14
+            },
+            {
+              "quote": "The ECLIPSE devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.5e-10,
+          "xs_at_let_mev_cm2_mg": 12.0,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "0F0L architecture (no extra combinatorial logic between DFFs), alternating data pattern, 50-100 MHz clock, effective LET 12 MeV-cm2/mg",
+          "source_quotes": [
+            {
+              "quote": "Figure 12: Comparison of two Architectures: Cross Section and LET @ 50-100MHZ - Data Pattern = Alternating",
+              "page": 14
+            },
+            {
+              "quote": "The ECLIPSE devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 52.7,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "0F0L architecture (no extra combinatorial logic between DFFs), alternating data pattern, 50-100 MHz clock, effective LET 52.7 MeV-cm2/mg",
+          "source_quotes": [
+            {
+              "quote": "Figure 12: Comparison of two Architectures: Cross Section and LET @ 50-100MHZ - Data Pattern = Alternating",
+              "page": 14
+            },
+            {
+              "quote": "The ECLIPSE devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.7e-07,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "0F0L architecture (no extra combinatorial logic between DFFs), alternating data pattern, 50-100 MHz clock, effective LET 74.5 MeV-cm2/mg",
+          "source_quotes": [
+            {
+              "quote": "Figure 12: Comparison of two Architectures: Cross Section and LET @ 50-100MHZ - Data Pattern = Alternating",
+              "page": 14
+            },
+            {
+              "quote": "The ECLIPSE devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 54.0,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "0F0L, 0F8L and 8F8L architectures at LET 54 MeV-cm2/mg, essentially flat at ~1e-7 cm2/bit from ~2 MHz to 100 MHz (spread roughly 8e-8 to 1.4e-7 across the three architectures); demonstrates the absence of a frequency effect",
+          "source_quotes": [
+            {
+              "quote": "Figure 14: Frequency vs. Cross Section 2006 Test Suite",
+              "page": 15
+            },
+            {
+              "quote": "The shift register strings containing combinatorial logic (8F4L, 0F0L, 0F8L) had statistically similar error cross-sections. This follows with the absence of frequency effects - i.e. transients are not a significant factor. The research suggests that the softest portion of the Eclipse FPGA is the flip-flops.",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 21.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Fault bursts (consecutive-clock-cycle faults). Long strings of '0' with SHFT_CLK present were assumed to be reset-line events; some occurrences lost SHFT_CLK entirely with recovery only on system reset",
+          "source_quotes": [
+            {
+              "quote": "Bursts were seen only at LET values greater than 21 Mev*cm2/mg.",
+              "page": 18
+            },
+            {
+              "quote": "There were some occurrences when there was a loss of the (SHFT_CLK) with no recovery (only upon system reset)- the source has not been determined.",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 6.65e-16,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F4L architecture at 150 MHz (worst case); 63 MeV protons, 7.14e11 p/cm2, flux 1e9 p/cm2/s, CNL UCD. No SEUs at the low-frequency point (15 MHz for 63 MeV, 18.75 MHz for 195 MeV)",
+          "source_quotes": [
+            {
+              "quote": "No SEUs observed at 15 MHz for any string. Few SEUs observed at worst case 150 MHz. SEU Cross-section of 6.65E-16 cm2 per device for 4F4L. A SEU Cross-section of 3.5E-15 cm2 per device for 4F8L has been calculated. There is roughly an order of magnitude confidence level on results (low statistics). There were no SEUs observed on other DUT strings at 150 MHz",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 3.5e-15,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F8L architecture at 150 MHz (worst case); 63 MeV protons, 7.14e11 p/cm2, flux 1e9 p/cm2/s, CNL UCD. No SEUs at the low-frequency point (15 MHz for 63 MeV, 18.75 MHz for 195 MeV)",
+          "source_quotes": [
+            {
+              "quote": "No SEUs observed at 15 MHz for any string. Few SEUs observed at worst case 150 MHz. SEU Cross-section of 6.65E-16 cm2 per device for 4F4L. A SEU Cross-section of 3.5E-15 cm2 per device for 4F8L has been calculated. There is roughly an order of magnitude confidence level on results (low statistics). There were no SEUs observed on other DUT strings at 150 MHz",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 8.5e-16,
+          "proton_xs_at_energy_mev": 195.0,
+          "proton_energy_mev": 195.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8F0L architecture at 120 MHz (worst case); 195 MeV protons, 1.0e12 p/cm2, flux 3e9 p/cm2/s, IUCF. No SEUs at the low-frequency point (15 MHz for 63 MeV, 18.75 MHz for 195 MeV)",
+          "source_quotes": [
+            {
+              "quote": "There were no SEUs observed at 18.75 MHz for any string. Just a few SEUs observed at worst case 120 MHz. A SEU Cross-section of 8.5E-16 cm2 was calculated per device for 8F0L and a SEU Cross-section of 2.8E-16 cm2 was calculated per device for 8F8L",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 2.8e-16,
+          "proton_xs_at_energy_mev": 195.0,
+          "proton_energy_mev": 195.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8F8L architecture at 120 MHz (worst case); 195 MeV protons, 1.0e12 p/cm2, flux 3e9 p/cm2/s, IUCF. No SEUs at the low-frequency point (15 MHz for 63 MeV, 18.75 MHz for 195 MeV)",
+          "source_quotes": [
+            {
+              "quote": "There were no SEUs observed at 18.75 MHz for any string. Just a few SEUs observed at worst case 120 MHz. A SEU Cross-section of 8.5E-16 cm2 was calculated per device for 8F0L and a SEU Cross-section of 2.8E-16 cm2 was calculated per device for 8F8L",
+              "page": 19
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Heavy-ion cross-sections are read off Fig. 12 and Fig. 14 (log-axis plots, no tabulated values); 2 significant figures, figure-derived",
+        "Proton cross-sections in Section 7 are stated numerically in the text and are high confidence in value, but the authors state 'roughly an order of magnitude confidence level on results (low statistics)'",
+        "Proton cross-sections are per DEVICE while heavy-ion cross-sections are per BIT; xs_basis records the difference and the two must not be compared directly",
+        "Cross-section is still rising at the highest LET tested (74.5), so no saturated cross-section is reported",
+        "Figure 12 x-positions were read as the tabulated effective LETs 8.5, 12, 20.7, 28.5, 40.26, 52.7, 74.5; the plotted marker positions are approximate",
+        "The 0F0L curve in Fig. 12 has intermediate markers hidden by the 8F8L curve; only the 12, 52.7 and 74.5 points were read",
+        "Bit error rate from CREME96 at worst-case GEO has no schema slot: < 5e-9 errors-bit/day at 50-100 MHz with no extra combinatorial logic (0F0L)",
+        "Anomalous post-irradiation timing degradation (Section 6.6, 3/2006 and 5/2006): all circuits ran at 100 MHz before irradiation but none above 80 MHz afterwards, with 60 MHz confirmed operational; all circuits were fully functional again 4 months later and the effect was never reproduced (Section 6.7). Cause unknown. No schema slot",
+        "Frequency dependence is absent for 0/4/8-inverter strings, and a 20-inverter string showed cross-section DECREASING with frequency (Section 6.4, Figs. 15 and 16) - the opposite of the expected transient-capture behaviour; peak values in those linear plots are ~7e-8 cm2/bit at LET 30 and ~1.05e-7 cm2/bit at LET 54",
+        "Data pattern effect (Fig. 17, LET 20.7, 60 MHz): alternating pattern gives the highest cross-section (~6e-9 cm2/bit for 8F8L), static one and static zero lower; static input consistently yields lower cross-sections than alternating",
+        "TID entries carry provenance 'incidental' - the krad levels are dose accumulated during proton SEE runs, not a TID characterisation, and no pass/fail or parameter drift is reported at those levels",
+        "Test conditions quote operating frequencies variously as 500 kHz to 100 MHz (Section 2), 4 MHz to 120 MHz (Fig. 2) and 0.5 to 50 MHz (Figs. 15/16)"
+      ],
+      "notes": "Companion study to the RTSXSU report by the same team. Key findings: no SEL to LET 74.5; SEU onset near LET 8.5; the flip-flops (not the combinatorial logic) are the soft element, so cross-section does not scale with clock frequency; alternating data patterns are worst case."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 2 parts ('Eclipse FPGA' and 'UT6325') but these are one device - the document calls it 'the Aeroflex Eclipse - UT6325'. One parts[] entry is emitted.",
+      "The six DUT architectures (0F0L, 0F8L, 4F4L, 4F8L, 8F0L, 8F8L, plus a 20-inverter string added in 7/2007) are configurations of the same device and are kept in one parts[] entry, distinguished in condition.",
+      "TID numbers present are incidental proton-run doses only; this document is not a TID characterisation."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

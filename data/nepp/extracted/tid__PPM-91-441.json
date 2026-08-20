@@ -1,0 +1,103 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-441.pdf",
+    "title": "Radiation Report on 54AC86 (SMEX Common Buy Part No. 5962-895501CA)",
+    "date": "1991-07-02",
+    "document_number": "PPM-91-441",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray source (Unisys / NASA GSFC)",
+    "modality": "scanned",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "54AC86",
+      "manufacturer": "National Semiconductor Corp.",
+      "function": "2 Input Exclusive-OR Gate, 14 Pin DIP",
+      "technology": "CMOS",
+      "lot_date_code": "9036A",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 260.0,
+          "bound": "at_least",
+          "dose_unit": "rad(Si)",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Functional tests at 10 MHz at 3.0 V and 5.5 V; all eight irradiated parts continued to pass through the full cumulative 260 krad sequence",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.069, 1.39],
+          "annealing": "24 hours and 192 hours at 25 C after the 100 krad step; irradiation then continued to 160 and 260 krad cumulative",
+          "source_quotes": [
+            {"quote": "All (8) parts passed initial measurements. All parts continued to pass functional tests up to 260 krads, and stayed within the specification limits up to 50 krads.", "page": 2},
+            {"quote": "These tests included two functional tests (10MHz) at 3.0 V and 5.5 V.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "between",
+          "dose_unit": "rad(Si)",
+          "failed_at_krad": 75.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "VOL3 (output low voltage at 3 V supply) and ICCL (low-state supply current): all parts within specification through 50 krad; at 75 and 100 krad two of the eight parts marginally exceeded the limits",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.069, 1.39],
+          "annealing": "After annealing for 192 hours at 25 C all parts passed all tests and stayed within the specification limits for all parameters - the 75/100 krad parametric failures fully recovered",
+          "source_quotes": [
+            {"quote": "All parts continued to pass functional tests up to 260 krads, and stayed within the specification limits up to 50 krads. At 75 and 100 krads, two parts marginally exceeded the specification limits on VOL3 and ICCL.", "page": 2},
+            {"quote": "However, on annealing for 192 hours, all parts passed all tests and stayed within the specification limits for all parameters.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "between",
+          "dose_unit": "rad(Si)",
+          "failed_at_krad": 160.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "VOL6 (output low voltage at 6 V supply): all eight parts within specification after the 192 h / 25 C anneal at 100 krad; on continued irradiation to 160 and 260 krad, seven of the eight parts exceeded the VOL6 limit",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.069, 1.39],
+          "annealing": "The 192 h / 25 C anneal was performed before this dose range, so these are post-anneal failures",
+          "source_quotes": [
+            {"quote": "On continued irradiation to 160 and 260 krads, seven parts exceeded the specification limits on VOL6.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "between",
+          "dose_unit": "rad(Si)",
+          "failed_at_krad": 160.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "ICCH and ICCL (high- and low-state supply currents), serial number 9 only: exceeded the specification limits on continued irradiation to 160 and 260 krad",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.069, 1.39],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Also, one part (SN 9) exceeded the specification limits for ICCH and ICCL. However, all parts passed all other tests on irradiation up to 260 krads.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "the 160/260 krad bracket is coarse: the report does not distinguish which of the two steps produced the VOL6 and ICC failures, only that they appeared 'on continued irradiation to 160 and 260 krads'. The records therefore bracket 100 to 160 krad, the earliest possible failure step",
+        "the 75-100 krad VOL3 / ICCL parametric excursions annealed out completely at 25 C in 192 hours, so this part's apparent tolerance depends strongly on whether room-temperature annealing is credited",
+        "part number inconsistency in the source: the memo subject line reads 'SMEX Common Buy Part No. 5962-895501CA' while Table I reads 'ISTP Non-Common Buy Part Number: 5962-8955001CA (HA124245)' - one digit differs and the programme name differs",
+        "the report gives no per-parameter numeric readings in the narrative; only pass/fail against the Table III specification limits. Numeric means and standard deviations are in Table IV, which was not transcribed"
+      ],
+      "notes": "Ten samples tested: SN 3-10 irradiated under bias (Figure 1 configuration), SN 1 and 2 as unirradiated controls. Cumulative dose steps 10, 20, 30, 50, 75, 100 krad, then anneals at 25 C for 24 and 192 hours, then 160 and 260 krad cumulative. Dose rate 0.25 to 5 krad/hour depending on the total dose level. 100 parts procured, ISTP control number 1650, charge number C90091."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Scanned document read visually. All extracted values come from the one-page narrative summary (page 2) and Table I (page 4); the detailed Tables II-IV and Figure 1 on pages 5-8 were not transcribed."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

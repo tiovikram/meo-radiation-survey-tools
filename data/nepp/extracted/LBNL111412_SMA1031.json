@@ -1,0 +1,87 @@
+{
+  "document": {
+    "reference": "LBNL111412_SMA1031.pdf",
+    "title": "Heavy Ion Test Results of the M/A-COM SMA1031 Amplifier (SEE Test Report V1.0)",
+    "date": "2012-11-19",
+    "document_number": null,
+    "authors": ["Michael Campola", "Ted Wilcox", "Hak Kim"],
+    "test_facility": "Lawrence Berkeley National Laboratory BASE Facility, 88-inch cyclotron, 10 MeV/amu tune",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "SMA1031",
+      "manufacturer": "M/A-COM",
+      "function": "10-1000 MHz cascadable amplifier (2-stage bipolar transistor feedback amplifier, discrete thin-film hybrid)",
+      "technology": "Bipolar hybrid (thin film)",
+      "lot_date_code": "XXXX",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 67.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature, delidded, in vacuum. Worst case Xe at 30 deg, LET 67.9 MeV*cm2/mg, VCC = 10 V (twice nominal, absolute maximum per datasheet), 100/240 MHz input, -16 dBm. Fluence 1e6 p/cm2 per run, flux 3-6e3 p/cm2/s. VCC also 5 V and 7 V at LETs 9.74 (Ar), 21.2 (Cu), 30.9 (Kr), 58.8 (Xe).",
+          "source_quotes": [
+            {"quote": "No destructive events were ever observed at any LET. The power supply current remained constant throughout the experiment.", "page": 4},
+            {"quote": "No such anomalies were observed, and after completing the fifth test set, all three parts were still fully functional and had survived a worst-case LET of 67.9 MeV*cm2/mg while biased at twice the nominal voltage (10V is the absolute max allowed per the data sheet).", "page": 4},
+            {"quote": "Parameter                    Result\n                    Destructive SEE          >67.9 MeV*cm2/mg\n                       (i.e. SEL)\n                      Threshold", "page": 4}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.0e-6,
+          "xs_at_let_mev_cm2_mg": 58.8,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": 0.005,
+          "provenance": "measured",
+          "condition": "Xe normal incidence, LET 58.8 MeV*cm2/mg, 10 MHz sine wave input, scope triggered on sine-wave pulse-width variation of +/-20%; 4 transients captured to total fluence 1e6 p/cm2, typical of all three components irradiated by Xenon. Transients were <5 ns glitches on the desired sine wave.",
+          "source_quotes": [
+            {"quote": "During this particular run, only four transients were captured to a total fluence of 1x106 p/cm2, as was typical of all three components irradiated by Xenon. All transients were short, <5ns glitches on top of the desired sine wave.", "page": 4},
+            {"quote": "The scope was operated during irradiation such that any transient causing the width of the sine wave to vary by ±20% would be recorded at each frequency. A few transients were captured at the highest LETs (Xenon). A worst case transient captured at an LET of 58.8 (Xe, normal incidence) is shown below in Fig. 3:", "page": 4},
+            {"quote": "Figure 3. Worst case transient, overlaid on a 10 MHz sine wave.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SET cross-section 4e-6 cm2 computed as 4 transients / 1e6 p/cm2; the report does not tabulate a cross-section and explicitly warns 'such data should not be interpreted as a full characterization of the transient cross-section of the device, but only as a representative transient'",
+        "set_duration_us 0.005 encodes the reported '<5ns' upper limit on transient width, not a measured width; transient amplitude not stated",
+        "no transients were reported at Ar (9.74), Cu (21.2) or Kr (30.9); the report says only 'a few transients were captured at the highest LETs (Xenon)' with no per-LET counts, so no records are emitted for the lower LETs",
+        "nominal LETs taken from the LBL BASE website for a solid silicon target; the 67.9 value is Xe at 30 degrees tilt"
+      ],
+      "notes": "Four parts delidded and mounted on 50-ohm copper boards; three irradiated, one held as control/backup. Study targeted destructive SEE (SEL) only; no LET threshold for destructive events was found within the available beam range. Test sets swept VCC 5/7/10 V, input -22 to -16 dBm, 10-240 MHz."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "document": {
+    "reference": "T061803_XA16.pdf",
+    "title": "Single Event Latchup Testing of the XA-16 Application Specific Integrated Circuit (ASIC)",
+    "date": "2003-11-03",
+    "document_number": "T061803_XA16",
+    "authors": ["Jim Howard", "Hak Kim"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "XA-16",
+      "manufacturer": null,
+      "function": "Application Specific Integrated Circuit (ASIC) designed and fabricated for the STEREO project",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 4,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 8.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 3.0e-3,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature, flight-lot devices in the actual STEREO flight circuit; digital +5.0 V and analog +/-5 V; normal incidence ions Ar (LET 8.7), Cu (20.7), Kr (29.3), Xe (53.9) MeV-cm2/mg; fluence at least 1e7 ions/cm2 per condition; current trip point initially 200-300 mA (nominal supply 180-275 mA)",
+          "source_quotes": [
+            {"quote": "Considering the cross section data in Figure 1, the XA-16 ASIC is considered to have an LET threshold for latchup of approximately 8 MeV-cm2/mg. The saturation cross section is approximately 3 x 10-3 cm2.", "page": 3},
+            {"quote": "Figure 1. Latchup cross section as a function of the effective LET for the ASICs. The curve shows an approximate threshold of 8 MeV-cm2/mg and a saturation cross section of greater that 10-3 cm2.", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "threshold and saturated cross section are read off / stated from Figure 1 (Weibull fit to average data); values given to 1-2 significant figures",
+        "text says the saturation cross section is approximately 3e-3 cm2 while the Figure 1 caption says 'greater that 10-3 cm2' - the primary (text) value is recorded, the caption reading is the alternative",
+        "a Weibull fit to the average data is plotted in Figure 1 but its l0/w/s parameters are not printed",
+        "latchups observed were non-destructive under the test conditions (current peaked over 1 A and parts survived); the report explicitly warns higher LETs could produce destructive events and that latent damage was not investigated",
+        "LETth of 10 or less implies possible proton-induced latchup sensitivity, not addressed by this testing",
+        "results described as application specific and 'not for general usage'"
+      ],
+      "notes": "Devices rated Category 3 (recommended for some NASA/GSFC spaceflight applications, but requires extensive mitigation techniques or hard failure recovery mode). Latchup events were observed at all tested LETs down to the lowest (Ar, 8.7 MeV-cm2/mg)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

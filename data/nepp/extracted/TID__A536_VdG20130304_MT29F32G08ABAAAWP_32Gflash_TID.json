@@ -1,0 +1,100 @@
+{
+  "document": {
+    "reference": "TID/A536_VdG20130304_MT29F32G08ABAAAWP_32Gflash_TID.pdf",
+    "title": "Total Dose Test Report for the Micron 32G NAND Flash Nonvolatile Memory",
+    "date": "2013-03-05",
+    "document_number": "A536_VdG20130304_MT29F32G08ABAAAWP_32Gflash_TID",
+    "authors": ["Dakai Chen"],
+    "test_facility": "Room air 60Co facility (MIL-STD-883G TM 1019.8), Pb/Al filter box, air-ionization-probe active dosimetry",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "MT29F32G08ABAAAWP",
+      "manufacturer": "Micron",
+      "function": "32 Gb SLC NAND Flash Memory (ONFI 2.1)",
+      "technology": "34 nm CMOS (memory array)",
+      "lot_date_code": "TBD (case markings 1106 / 29F32G08ABAAA)",
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Static bias at Vcc = 3.6 V (110% of 3.3 V nominal); first functional failures (block erase failure) in 1 cycled DUT and 2 read-only DUTs after 50 krad(Si)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.57, 33.33],
+          "annealing": "Room temperature bias anneal, 168 h (1 week); parts remained nonfunctional",
+          "source_quotes": [
+            {"quote": "We determined that initial functional failures occur between 20 and 50 krad(Si). All parts functionally failed after 100 krad(Si). The functional failures result from block erase failures.", "page": 7},
+            {"quote": "The bit error count increased significantly in both the cycled and read-only DUTs after 50 krad(Si). One cycled DUT and two read-only DUTs failed to erase.", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 70.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Static bias at Vcc = 3.6 V; four additional DUTs failed to erase after 70 krad(Si), leaving 3 of 10 functional",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.57, 33.33],
+          "annealing": "Room temperature bias anneal, 168 h; parts remained nonfunctional",
+          "source_quotes": [
+            {"quote": "Four additional DUTs failed to erase after 70 krad(Si). The three remaining DUTs were erased and reprogrammed for the next exposure.", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Static bias at Vcc = 3.6 V; all 10 DUTs failed functionally (block erase failure)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.57, 33.33],
+          "annealing": "Room temperature bias anneal, 168 h; parts remained nonfunctional",
+          "source_quotes": [
+            {"quote": "All DUTs failed functionally after 100 krad(Si). The functional failures are all the result of block erase failures. The parts remained nonfunctional after 168 hr room temperature biased annealing.", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Bit-error accumulation (no specification limit declared): number of blocks with at least 1 bad bit rose monotonically to 20 krad(Si), then jumped sharply after 50 krad(Si)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.57, 33.33],
+          "annealing": "Room temperature bias anneal, 168 h",
+          "source_quotes": [
+            {"quote": "The number of bit errors at each address increased monotonically with increasing dose up to 20 krad(Si).", "page": 3},
+            {"quote": "The multiple-bit errors are not present until after 50 krad(Si). The initial functional failures occurred after 50 krad(Si).", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "dose_rate_range_rad_s [0.57, 33.33] is taken from the Table II run log (29.17, 31.50, 0.57, 33.33, 31.67 rad/s); Table I summarises this as '30 and 0.57 (1 step)'. dose_rate_rad_s is left null because no single effective rate is stated.",
+        "The four TID entries describe one irradiation of the same 10 parts at progressive dose steps - they are cumulative steps, not independent findings.",
+        "No error-correcting code (ECC) was active during the test; single-bit error counts are therefore raw."
+      ],
+      "notes": "Failure mechanism attributed to charge-pump degradation (erase and program operating currents collapse to ~2 mA at the failure dose). Error signatures classified as single-bit (0->1, charge leakage from the floating gate), multiple-bit (bit-line/control-circuit origin) and erase errors. Five parts were read-only between exposures and five were cycled; both groups showed the same onset."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

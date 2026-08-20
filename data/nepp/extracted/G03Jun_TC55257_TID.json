@@ -1,0 +1,55 @@
+{
+  "document": {
+    "reference": "G03Jun_TC55257_TID.pdf",
+    "title": "Radiation Test Report - Total Dose Testing of the TC55257 Toshiba 32Kx8 SRAM",
+    "date": "2003-06",
+    "document_number": "G03Jun_TC55257_TID",
+    "authors": ["Stephen Buchner", "Jim Forney"],
+    "test_facility": "NASA GSFC 60Co Test Facility",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "TC55257DFI-85L",
+      "manufacturer": "Toshiba",
+      "function": "32Kx8 SRAM",
+      "technology": null,
+      "lot_date_code": "0030HAK",
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Vss = 5 V, Iss = 22 mA (as printed in the report); plastic surface-mount packages",
+          "dose_rate_rad_s": 0.139,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Table 1 summarizes the results. The part failed functional testing between 20 krad(Si) and 30 krad(Si).", "page": 2},
+            {"quote": "The dose rate for testing was approximately 0.5 krad(Si)/hr. After incremental doses of 5 krad(Si), 7.5 krad(Si), 10 krad(Si), 20 krad(Si) and 30 krad(Si) the functionality of the devices were ascertained by measuring access time and the number of errors.", "page": 2},
+            {"quote": "30 krad(Si)        1          8.3 mA, 3 mA, 3 mA           25             0\n                         2          8.0 mA, 3mA, 3 mA            25            14\n                         3          8.2 mA, 3mA, 3 mA            25            24", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Dose rate converted from the stated 0.5 krad(Si)/hr to 0.139 rad(Si)/s.",
+        "At 30 krad(Si) only 2 of 3 devices showed errors (14 and 24 errors); device 1 still had 0 errors, so the 'failed functional' conclusion is a lot-level statement, not per-device.",
+        "Large read-current increase already at 20 krad(Si) (260-320 uA vs 5.8 uA pre-rad) is not called a failure by the report; no parametric spec limits are stated, so no separate parametric entry is claimed."
+      ],
+      "notes": "Report gives no parametric specification limits, only measured currents, access time and error counts. Access time stayed at 25 ns through 30 krad(Si) for all three devices. Part is placed in NASA Category 3."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

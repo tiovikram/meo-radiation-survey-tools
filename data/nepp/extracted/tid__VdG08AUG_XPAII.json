@@ -1,0 +1,70 @@
+{
+  "document": {
+    "reference": "tid/VdG08AUG_XPAII.pdf",
+    "title": "Total Ionizing Dose (TID) Testing of the AMIS, Inc. XPA-II ASIC, Test Report V1",
+    "date": "2008-08-15",
+    "document_number": "VdG08AUG_XPAII",
+    "authors": [
+      "Michael Campola"
+    ],
+    "test_facility": "Co60 source",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "XPA-II",
+      "manufacturer": "AMIS, Inc.",
+      "function": "ASIC (prototype)",
+      "technology": "0.18 um CMOS",
+      "lot_date_code": null,
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 75.0,
+          "bound": "between",
+          "failed_at_krad": 100.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Irradiated at room temperature with all leads grounded (external ground to bias board); parts stored on dry ice after irradiation and shipped to AMIS for testing. Failure mode: tri-stated logic levels.",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.5,
+          "dose_rate_range_rad_s": [
+            0.41,
+            0.71
+          ],
+          "annealing": "None; parts placed on dry ice within 30 minutes of irradiation to prevent annealing",
+          "source_quotes": [
+            {
+              "quote": "The XPA-II was tested to 125krads(Si) passed at 75krads(Si), however all eight parts failed testing at 100krads(Si) due to tri-stated logic levels.",
+              "page": 4
+            },
+            {
+              "quote": "Dose Rates:          ~0.5 rads(Si)/sec",
+              "page": 1
+            },
+            {
+              "quote": "Dose:                The devices were tested to levels of 0, 75, 100, 125, 150, and 200krads(Si)",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Sample-size contradiction: Section II says 'The eight devices tested are from the 0.18 um CMOS process' and the conclusion says 'all eight parts failed testing at 100krads(Si)', but Section IV Test Hardware says 'Four devices under test (DUT) were mounted for total dose testing'. The Co60 chamber usage table tracks eight part numbers (13-20). Recorded sample_size = 8.",
+        "Dose-level contradiction: Section III states planned levels of 0, 75, 100, 125, 150 and 200 krads(Si), but the Co60 chamber usage table shows maximum accumulated doses of only 125 krad (parts 13), 130 krad (parts 14-16) and 100 krad (parts 17-20). No data above 130 krad exists. The conclusion's '125krads(Si)' is consistent with the table, not with the planned 200 krad.",
+        "The conclusion asserts the part was 'tested to 125krads(Si)' yet 'all eight parts failed testing at 100krads(Si)'; the 125/130 krad exposures were therefore accumulated on already-failed parts.",
+        "dose_rate_range_rad_s from the Co60 chamber usage table (0.42, 0.41 and 0.71 rads/sec for the three runs; total-row average 0.51 rads/sec). dose_rate_rad_s 0.5 is the value stated in Section III."
+      ],
+      "notes": "No specification limits or parametric data are given; the only reported result is pass at 75 krad(Si) and functional failure (tri-stated logic levels) at 100 krad(Si)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

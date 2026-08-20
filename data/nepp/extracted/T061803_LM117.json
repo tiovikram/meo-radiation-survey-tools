@@ -1,0 +1,90 @@
+{
+  "document": {
+    "reference": "T061803_LM117.pdf",
+    "title": "Single Event Transient and Destructive Testing of the National Semiconductor LM-117 Voltage Regulator (Synopsis V1.0)",
+    "date": "2003-10-10",
+    "document_number": "T061803_LM117",
+    "authors": ["Jim Howard", "Jim Forney"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "LM117",
+      "manufacturer": "National Semiconductor",
+      "function": "Adjustable Voltage Regulator",
+      "technology": null,
+      "lot_date_code": "0302",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 76.2,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Input -48 V, regulated output 2.5 V, maximum allowable load current; fluence to 1e7 ions/cm2 per run; effective LETs 2.8-76.9",
+          "source_quotes": [
+            {"quote": "During our experiment, no latchup or dropout events occurred, yielding a threshold LET for latchup and dropout of > 76.2 MeV-cm2/mg.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 76.2,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Output dropout events; input -48 V, output 2.5 V, max load; fluence to 1e7 ions/cm2 per run",
+          "source_quotes": [
+            {"quote": "During our experiment, no latchup or dropout events occurred, yielding a threshold LET for latchup and dropout of > 76.2 MeV-cm2/mg.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 6.0,
+          "saturated_xs_cm2": 0.01,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": 6.0, "w": 160.0, "s": 1.25},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Input -48 V, regulated output 2.5 V, max allowable load; Ne/Ar/Xe at 0, 30, 45 deg (effective LET 2.8-76.9); cross section averaged over 3 DUTs",
+          "source_quotes": [
+            {"quote": "A Weibull fit to the data gives an LET threshold for transient of approximately 6 MeV-cm2/mg and a saturation cross section is approximately 1.0 x 10-2 cm2.", "page": 3},
+            {"quote": "? sat = 1.0 x 10-2 cm2   L 0 = 6 MeV-cm2/mg   W = 160 MeV-cm2/mg   S = 1.25", "page": 4},
+            {"quote": "Transients from the LM-117 devices were encountered with the Argon and Xenon beam.", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "narrative quotes latch-up/dropout threshold '> 76.2' while the stated maximum effective LET achieved is 76.9 MeV-cm2/mg",
+        "Weibull parameters L0/W/S read from the Figure 3 legend, not from a numeric table"
+      ],
+      "notes": "Ions: Ne (2.8), Ar (8.7), Xe (53.9) at normal, 30 and 45 degrees giving effective LETs 2.8, 3.2, 3.9, 8.7, 10, 12.4, 53.9, 62.6, 76.9. Transient amplitude and duration increased with LET. Authors classify the part Category 3."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,319 @@
+{
+  "document": {
+    "reference": "21392.pdf",
+    "title": "DRAFT Test Report for Reed Solomon Encoder/Test Structure Heavy Ion Experiment at Brookhaven National Laboratories 2/13/92 (Version 2.0); cover sheet: RS Encoder/Test Structure Heavy Ion Exper. at BNL on HP-fab Dual RS Encoder",
+    "date": "1992-02-12",
+    "document_number": "SEP-16",
+    "authors": [
+      "K. A. LaBel"
+    ],
+    "test_facility": "Brookhaven National Laboratories (BNL) Single Event Upset Test Facility (SEUTF); tandem Van de Graaff accelerator; test boards with DUTs mounted inside a vacuum chamber. Ions: Ni-58 249.2 MeV (LET 27.0), Si-28 184.9 MeV (LET 7.9), F-19 140.8/138.6 MeV (LET 3.37/3.41) MeV*cm2/mg at 0 degrees, with additional LET values obtained by varying angle of incidence. Flux nominally 1E5 particles/cm2/s, fluence 1E7 particles/cm2 per test run.",
+    "modality": "scanned",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "RS Encoder",
+      "manufacturer": "Hewlett Packard (bulk CMOS fab); designed by University of Idaho / NASA Space Engineering Research Center for VLSI System Design, Microelectronics Research Center, Moscow, Idaho",
+      "function": "Dual High Speed Reed Solomon (RS) Encoder - CCSDS cyclic symbol error correcting code encoder IC with two independent channels (A and B), containing a SEU-tolerant memory cell design for the control logic and for two 16-bit shift registers used as built-in test structures; the data paths/cells are NOT fabricated with the SEU-tolerant cell",
+      "technology": "Bulk CMOS",
+      "lot_date_code": null,
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 60.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated INCIDENTALLY during the heavy-ion SEE campaign at the BNL SEUTF (173 test runs in one 24-hour day, 1E7 particles/cm2 per run). This is not a TID characterisation: there was no controlled dose-rate irradiation, no dose steps, and no parametric limits table. Devices biased at 4.5 / 5.0 / 5.5 V, clock 1.024 MHz. Level stated only as approximately 60 krad(Si).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "One further test result, the devices did appear to be fairly hard to the total ionizing dose induced by the BNL facility up to tested level (~60 kRad (Si)).",
+              "page": 8
+            },
+            {
+              "quote": "173 test runs were performed during one 24 hour day at BNL.",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 3.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DATA PATHS (unhardened cell design), whole device. SEU onset threshold defined as the LET for ZERO upsets, stated as approximately 3 MeV*cm2/mg. Test voltages 4.5 / 5.0 / 5.5 V, clock nominally 1.024 MHz, three sets of test vectors. The lowest LET actually available was F-19 at 3.37/3.41 at 0 degrees, so LET 3 is an extrapolated/approximate onset, not a tested point.",
+          "source_quotes": [
+            {
+              "quote": "The SEU threshold (for zero upsets) is approximately at an LET of 3, while the SEU threshold (for a two orders of magnitude drop from the max cross section) is approximately 7.",
+              "page": 6
+            },
+            {
+              "quote": "Figure 2 is a plot of the average device cross section for the data paths versus the tested LET value.",
+              "page": 6
+            },
+            {
+              "quote": "SEU Threshold ~3 (0 upsets)",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 7.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DATA PATHS (unhardened cell design), whole device. ALTERNATIVE DEFINITION of the same SEU threshold: the LET at which the cross section has fallen two orders of magnitude below the maximum cross section, stated as approximately 7 MeV*cm2/mg. Same test conditions (4.5/5.0/5.5 V, 1.024 MHz). NOT an independent finding - this is the same measurement as the LET~3 zero-upset record under a different threshold definition.",
+          "source_quotes": [
+            {
+              "quote": "The SEU threshold (for zero upsets) is approximately at an LET of 3, while the SEU threshold (for a two orders of magnitude drop from the max cross section) is approximately 7.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2.5e-03,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (data paths, unhardened cells)",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DATA PATHS (unhardened cell design), test voltage 5.0 V. Document's stated MAXIMUM SATURATION cross section, given as an upper bound ('< 2.5E-3 cm2 per device'). Highest LET reached in the Figure 2 data set is limited by latchup - SEU data above LET 15 is described by the authors as questionable because latchup occurred in multiple runs there.",
+          "source_quotes": [
+            {
+              "quote": "The max saturation cross section (5.0V) is < 2.5 E-3 cm2 per device.",
+              "page": 6
+            },
+            {
+              "quote": "The SEU data for LETs greater than 15 is somewhat questionable due to the occurrence of latchup. At the higher LET test values (>7), the test runs with a test voltage of 5.5V were more sensitive to upsets, while at lower LET values 4.5 or 5.0V were more sensitive.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 7.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2e-08,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEU-TOLERANT BUILT-IN TEST STRUCTURES (the two hardened 16-bit shift registers on the same die), runs using the FULL test vectors. Threshold and saturation values quoted from Figure 3. Very little difference between the three test voltages (4.5 / 5.0 / 5.5 V) and the upset rates. Note the 16th cell (output buffer) of each shift register was NOT built with the SEU-tolerant cell, so these upsets may be attributable entirely to that one unhardened cell.",
+          "source_quotes": [
+            {
+              "quote": "Figure 3 is a plot of the average cross section per bit for the SEU-tolerant test structures versus the tested LET value for those runs using the full test vectors. The SEU threshold LET value is ~7.5 while the saturation cross section is ~2E-8 cm2 per bit. Very little difference was seen between the three test voltages and the upset rates.",
+              "page": 8
+            },
+            {
+              "quote": "Post analysis of the RS Encoder IC design by University of Idaho has shown the following: on each of the 16-bit shift registers, the output buffer (the 16th cell) was NOT designed using the SEU-tolerant cell structure. Trying to correlate the test data for this \"soft\" cell with that for the remainder of the device (~4100 cells), the per-bit cross sections are within an order of magnitude. Thus, the upsets that were seen may have been due to the unhardened cells only and did not occur in SEU-tolerant cells.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 18.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-06,
+          "xs_at_let_mev_cm2_mg": 18.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Single event latchup threshold, approximately LET 18 MeV*cm2/mg at a test voltage of 5.5 V (per the Figure 2 annotation). Cross section stated as a RANGE of 1E-7 to 1E-6 cm2 per device; the upper end is recorded here. Latchup occurred in multiple runs at LET > 15. Supply current monitored real-time with programmable limits (0.5 A, then 0.75 A, then 1 A for the whole test board; board drew about 0.17 A prior to irradiation).",
+          "source_quotes": [
+            {
+              "quote": "The SEL threshold is approximately at an LET of 18 with a cross section between 1E6 and 1E7 cm2 per device.",
+              "page": 6
+            },
+            {
+              "quote": "Latchup Threshold ~18 @ 5.5V\nLatchup Cross Section ~1E-7 -1E-6 cm2 per Device",
+              "page": 7
+            },
+            {
+              "quote": "latchup occurred in multiple of the runs @ LET >15, making SEU data marginal @ that LET value",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 27.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DESTRUCTIVE / HARD-FAILURE observation at LET 27.0 (Ni-58, 249.2 MeV, 0 degrees), Vcc 5 V nominal. DUT 1 immediately reached the 0.5 A board current limit as soon as the beam was on; the test was repeated with limits raised to 0.75 A and then 1 A with the same result. After power cycling, DUT 1 reported RS data block errors with NO beam present - permanently stressed/non-functional. DUT 2 behaved the same way. One further DUT was destroyed at a maximum current of 0.5 A; 3 DUTs failed during testing in total. Consequently the planned higher-LET ions (Ni, I, Au) could not be used. SEL threshold is therefore at or below 27 - the same phenomenon as the LET~18 record above, not an independent finding.",
+          "source_quotes": [
+            {
+              "quote": "The initial test plan had expected the use of higher LET ions (Ni, I, Au) for test purposes. Unfortunately, we were unable to use these ions due to part sensitivity to latchup.",
+              "page": 6
+            },
+            {
+              "quote": "We started with Ni-58 (LET of 27) and a maximum power supply current limit (in order to protect the DUTs from being destroyed) of 0.5A (this was the current for the entire test board), while the board drew about 0.17A prior to irradiation. DUT 1 was placed in the beam and immediately reached the current limit.",
+              "page": 6
+            },
+            {
+              "quote": "After power cycling DUT 1 again, the counter was seeing RS data block errors with no beam present. The DUT was definitely stressed from the latchup condition, therefore its timing parameters were probably different than the STD sample.",
+              "page": 6
+            },
+            {
+              "quote": "one additional DUT was destroyed with a max current of 0.5 A.)",
+              "page": 8
+            },
+            {
+              "quote": "3 DUTs failed during testing",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "SIGN TYPO IN THE DOCUMENT: page 6 states the SEL cross section is 'between 1E6 and 1E7 cm2 per device'. The minus signs are dropped - the Figure 2 handwritten annotation on page 7 reads 'Latchup Cross Section ~1E-7 -1E-6 cm2 per Device'. Recorded as 1E-7 to 1E-6 cm2/device. A cross section of 1E6 cm2 is physically impossible.",
+        "SEL cross section is stated as a RANGE (1E-7 to 1E-6 cm2/device), not a point. The UPPER end (1E-6) is recorded in xs_at_let_cm2; the full range is preserved in condition and here.",
+        "CONTRADICTION on the data-path saturated cross section: the page-6 narrative says '< 2.5E-3 cm2 per device' (5.0 V), while the Figure 2 handwritten annotation on page 7 reads 'Sat. Cross Section ~0.5E-3 cm2/device' - a factor of 5 apart. The narrative value is recorded as primary; confidence low.",
+        "The 2.5E-3 cm2/device value is recorded in saturated_xs_cm2 because the document explicitly calls it the 'max saturation cross section', but NO plateau is demonstrated and NO Weibull or other fit was published. v2.6 would argue for xs_at_let_cm2; it is placed in saturated_xs_cm2 (with xs_bound 'limiting', reflecting the '<') so that Petersen-FOM consumers can see it, but it MUST be treated as an upper bound on a curve that is still rising and whose high-LET points the authors themselves call questionable.",
+        "All SEU/SEL threshold and cross-section values in this report are stated with '~' or 'approximately' and are read off hand-annotated semi-log plots by the author; every SEE number here is approximate to roughly one significant figure.",
+        "FIGURE 3 IS MISSING FROM THE PDF. Page 8 discusses Figure 3 (SEU-tolerant test structure cross section per bit vs LET) but the file contains only Figures 1, 2 and 4 (PDF pages 5, 7 and 9). The Figure 3 threshold (~7.5) and saturation (~2E-8 cm2/bit) values are taken from the page-8 narrative text, not from the plot.",
+        "NO VALUES WERE READ OFF FIGURE 4 (page 9). Its y-axis labels are not resolvable on this scan, and a trial reading disagreed with the text-stated ~2E-8 cm2/bit by about three orders of magnitude even though the text says the Figure 4 data 'fits fairly well on Figure 3'. Per the schema's rule against reading unresolvable log axes, only Figure 4's qualitative findings are recorded (in notes).",
+        "SEU susceptibility ordering is inconsistent between the data paths and the test structure: page 6 says 5.5 V was more sensitive above LET 7 while 4.5/5.0 V were more sensitive at lower LET; page 8 says very little difference between the three voltages for the test structure, but then that susceptibility was higher at 5.0 V than 4.5 V and higher with an all-1's pattern than all-0's. The document offers no explanation ('No explanation is available for either occurrence.').",
+        "Date inconsistency: the title page gives the experiment date as 2/13/92 but the report is stamped 'Version 2.0 2/12/92' - the version predates the experiment it reports. document.date is set to the version date 1992-02-12; the test date is 1992-02-13.",
+        "The device has no formal manufacturer part number in the document; 'RS Encoder' is used to match the index. It is a University-of-Idaho-designed, HP-fabbed custom ASIC baselined for TRMM and XTE.",
+        "Prior heavy-ion testing of the test structure (LaBel & Crabtree, 'Test Report for Reed Solomon Encoder Test Structure Heavy Ion Experiment at BNL 12/18-19/91', Dec. 1991) is cited as showing 'good tolerance to SEUs at low LET values' but is quoted with no numbers, so no quoted_heritage record is emitted.",
+        "Clock-rate dependence is reported only as a percentage change with no absolute cross section: at 125 kHz the SEU cross section dropped approximately 10 to 30% from the nominal 1.024 MHz rate. No numeric slot fits a relative change; recorded here and in notes.",
+        "Document is marked DRAFT."
+      ],
+      "notes": "Test board (Figure 1) carried four RS Encoder samples: three units under test (UUT 1-3, one in the beam at a time) plus one unirradiated STD control sample used for output comparison via 74HC688/74LS85 comparators. Figure 2's annotation records '3 Device Samples + 3 replacements for failed devices' and '173 runs total', so six devices were exposed; sample_size is recorded as 6. Three sets of test vectors were used: one exercising the entire IC (data and test structures), one exercising the test structure with an all-1 bit pattern, and one with an all-0 pattern. Supply current was monitored in real time for latchup. Qualitative findings not captured in numeric fields: (a) at 125 kHz clock the SEU cross section dropped approximately 10-30% versus 1.024 MHz; (b) for the SEU-tolerant test structure, SEU susceptibility was higher at 5.0 V than 4.5 V and higher with an all-1's data pattern than all-0's, with no explanation offered; (c) for the data paths, 5.5 V was the most sensitive voltage above LET 7 while 4.5/5.0 V were more sensitive below it. Post-test design analysis by the University of Idaho found the 16th cell (output buffer) of each 16-bit shift register was not built with the SEU-tolerant cell; its per-bit cross section is within an order of magnitude of the ~4100-cell remainder, so the observed test-structure upsets may all originate in those unhardened cells and the SEU-tolerant cell design may be untested. The authors' conclusion: the device is susceptible to SEL at a moderately low LET, the unhardened data paths are relatively soft to heavy-ion SEU and may also be proton-sensitive, the device may be acceptable only for very benign orbits such as certain LEOs, and it is recommended that the device be manufactured on a radiation-hardened process."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Scanned document with no text layer; read visually. Narrative pages (3, 4, 6, 8) are legible; the two data figures (pages 7 and 9) are poor-quality scans of hand-annotated semi-log graph paper.",
+      "Figure 3, referenced on page 8, is absent from this 9-page PDF; the file jumps from the page-8 narrative to Figure 4 on page 9. Its two headline values are recovered from the narrative text instead.",
+      "No values were read from Figure 4 because its logarithmic y-axis could not be resolved reliably (a trial reading conflicted with the text by ~3 orders of magnitude). Recording a wrong figure-derived number would be worse than the acknowledged gap.",
+      "parts_claimed_by_index is 1 and one parts[] entry is emitted; index and document agree. The SEU-tolerant built-in test structure is on the same die as the RS Encoder and is recorded as additional see[] records on the same part rather than a second parts[] entry.",
+      "The 60 krad(Si) figure is dose accumulated during the SEE runs and is recorded with provenance 'incidental'. It is NOT a TID tolerance and must not be merged into a tolerance table.",
+      "The two SEU threshold records (LET ~3 and LET ~7) are two definitions of the SAME threshold, and the two SEL records (LET ~18 measured, LET 27 destructive upper bound) are the SAME phenomenon. Neither pair may be counted as independent findings.",
+      "Page numbers are 1-based PDF page indices. The document's own pages are unnumbered."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

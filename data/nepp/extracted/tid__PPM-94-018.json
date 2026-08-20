@@ -1,0 +1,79 @@
+{
+  "document": {
+    "reference": "tid/PPM-94-018.pdf",
+    "title": "Radiation Report on FUSE Part No. EL2243C, Control No. 11024",
+    "date": "1994-08-17",
+    "document_number": "PPM-94-018",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray source (GSFC / Unisys Corporation, Government Systems Group, Lanham MD)",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "EL2243C",
+      "manufacturer": "Elantec",
+      "function": "Dual Operational Amplifier, 8-pin DIP (FUSE control number 11024)",
+      "technology": "Linear (bipolar)",
+      "lot_date_code": "9332C",
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parameters other than Vio1, and all eight irradiated parts other than S/N 32, passed every specification limit at every dose level to 100 krad(Si) - the highest level tested. Eight parts irradiated under bias (Figure 1 configuration), two controls (S/N 30, 31). Dose levels 5, 10, 15, 20, 30, 50, 75, 100 krad(Si). Pass/fail against the manufacturer's NON-irradiation data specification limits (Table III); no post-irradiation limits existed. The +/-PSRR2 shortfall on S/N 33, 36, 37, 38 is excluded because it was present at initial (pre-irradiation) measurement - see flags.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0208, 0.417],
+          "annealing": "168 h at 25 C under bias, then 168 h at 100 C under bias (accelerated time-dependent-effects / rebound test per MIL-STD-883D Method 1019 Para 3.10.1). No rebound effects were observed.",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {"quote": "The total dose radiation levels were 5, 10, 15, 20, 30, 50, 75 and 100 krads*. The dose rate was between 0.075 and 1.5 krads/hour, depending on the total dose level (see Table II for radiation schedule). After the 100 krad irradiation, parts were annealed at 25°C for 168 hours, after which the parts were annealed at 100°C for 168 hours.", "page": 1},
+            {"quote": "After annealing for 168 hours at 100°C, no rebound effects were observed in the parts.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 15.0,
+          "bound": "between",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Parameter Vio1 (input offset voltage), maximum specification limit +/-5 mV. ONE of the eight irradiated parts, S/N 32, first exceeded the limit after the 20 krad step with a reading of 5.1 mV, having been within limits at 15 krad and below. It continued to fail through 100 krad (5.5 mV) and after 168 h of 25 C annealing (5.4 mV). The other seven irradiated parts never failed this parameter.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0208, 0.417],
+          "annealing": "168 h at 25 C under bias: S/N 32 still at 5.4 mV, out of spec. 168 h at 100 C: no rebound effects observed.",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {"quote": "After the 20 krad irradiation level, the same failures continued for +PSRR2 and -PSRR2 and S/N 32 exceeded the maximum specification limit of +/- 5 mV for Vio1, with a reading of 5.1 mV.", "page": 1},
+            {"quote": "At the 100 krad irradiation level, the same parts continued to read less than the minimum specification limit for +PSRR2 and -PSRR2, with readings in the range of 75dB to 77 dB respectively, and S/N 32 continued to exceed the maximum specification limit for Vio1 with a reading of 5.5 mV.", "page": 1},
+            {"quote": "After annealing for 168 hours at 25°C, S/N 33, S/N 36 and S/N 37 continued to read less than the minimum specification limit for +PSRR2 and -PSRR2, with readings in the range of 75dB to 78 dB respectively, and S/N 32 continued to exceed the maximum specification limit for Vio1 with a reading of 5.4 mV.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "PRE-EXISTING (not radiation-induced) failures: at INITIAL electrical measurement, four parts (S/N 33, 36, 37, 38) already read below the 80 dB minimum specification limit for +PSRR2 and -PSRR2, with values of 75 to 79.8 dB. These readings stayed in the same range all the way to 100 krad. They are NOT a TID response and are deliberately excluded from the tid[] records; treating them as a radiation-induced failure would put a spurious tolerance level on this part.",
+        "S/N 38 is reported as RECOVERING to within specification limits at the 10 krad irradiation level - a part getting better under irradiation, which confirms the PSRR2 readings are measurement scatter around the limit rather than a radiation effect. Note that S/N 38 is then absent from the post-anneal failure list (only S/N 33, 36, 37 are named).",
+        "The only radiation-induced failure in the whole report is Vio1 on ONE part out of eight (S/N 32), drifting from within +/-5 mV to 5.1 mV between 15 and 20 krad and reaching only 5.5 mV at 100 krad - a marginal 10 % overshoot. A user with any margin on offset voltage would call this part good to 100 krad(Si).",
+        "dose_rate_range_rad_s is a unit conversion of the stated '0.075 and 1.5 krads/hour' into rad(Si)/s (0.0208 to 0.417). Table II gives per-step rates of 0.25, 0.075, 0.25, 0.25, 0.5, 0.6, 1.25 and 1.5 krad/hour - a 20x spread across the campaign, with the SLOWEST rate at the 10 krad step and the fastest at the 100 krad step.",
+        "TEST ANOMALY at the 50 krad step: 'Power outage occured after 29 hours. Parts annealed at room temperature under bias for 2.5 days. Dose rate was then adjusted to complete irradiation within 23 hours.' The 50 krad point therefore contains an unplanned 2.5-day biased room-temperature anneal mid-step, and the remaining dose was delivered at a higher rate. Any interpretation of the 50 krad and later data must account for this.",
+        "Table II dates are internally inconsistent: step 10 (168-hour anneal at 25 C) runs 07/08/94 to 07/15/94 while step 11 (168-hour anneal at 100 C) is dated 07/14/94 to 07/21/94 - the 100 C anneal appears to start a day BEFORE the 25 C anneal finished.",
+        "Pass/fail is against the manufacturer's non-irradiation data specification limits; the report notes 'No post-irradiation limits were provided by the manufacturer at the time these tests were performed.'",
+        "'No radiation tolerance/hardness was guaranteed by the manufacturer for this part' - there is no heritage TID level to record.",
+        "Part number in the index is 'EL2243'; the document consistently says 'EL2243C'. The document value is recorded.",
+        "No numeric pre-irradiation values are quoted apart from the PSRR2 range; Table IV holds the per-parameter means and standard deviations and was not transcribed.",
+        "Scanned document read visually."
+      ],
+      "notes": "A hard part. Eight irradiated samples (S/N 32-39) plus two controls, taken to 100 krad(Si) in eight steps with a full MIL-STD-883D Method 1019 rebound test (168 h at 25 C then 168 h at 100 C, both under bias). The only genuine radiation-induced specification failure is a marginal input-offset-voltage drift on a single part (S/N 32) appearing between 15 and 20 krad and never exceeding 5.5 mV against a 5 mV limit. The +/-PSRR2 shortfalls that dominate the memo's text were present before irradiation. No rebound (interface-state growth) was observed at 100 C, which is the key hardness-assurance result for a linear bipolar part."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

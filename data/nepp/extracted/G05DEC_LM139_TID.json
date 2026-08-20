@@ -1,0 +1,72 @@
+{
+  "document": {
+    "reference": "G05DEC_LM139_TID.pdf",
+    "title": "Total Ionizing Dose Test: LM139 (Low Power, Low Offset Voltage) Quad. Voltage Comparator from National Semiconductor",
+    "date": "2006-02-03",
+    "document_number": "G05DEC_LM139_TID",
+    "authors": [
+      "Jim Forney",
+      "Hak Kim",
+      "Stephen Buchner"
+    ],
+    "test_facility": "Co60 gamma cell at NASA/GSFC, dose rate 0.02 rad(Si)/s",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "LM139",
+      "manufacturer": "National Semiconductor",
+      "function": "Quad Voltage Comparator (low power, low offset voltage)",
+      "technology": "Bipolar",
+      "lot_date_code": "0302",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 40.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All measured parameters within specification at the highest dose applied. Bias during irradiation and measurement: +10 V and -10 V supplies, +5 V on one input and 1 V reference, 4.7 kohm output pull-up. Parameters measured: input current (max 100 nA), power supply current (max 2 mA), and input offset voltage defined as the output voltage with both inputs grounded.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "5. Conclusion\n   All parts are within specifications up to a total dose of 40 krad(Si).",
+              "page": 5
+            },
+            {
+              "quote": "                       Input Current (A) as a Function of Total Dose\n                                     (Max. = 100 nA)\n             40      -5.98E-08 -7.70E-08 -6.26E-08 -6.07E-08 -6.51E-08           6.96E-09",
+              "page": 4
+            },
+            {
+              "quote": "                   Power Supply Current (A) as a Function of Total Dose\n                                    (Max. = 2 mA)\n             40     1.24E-03    1.21E-03    1.21E-03    1.21E-03    1.22E-03    1.31E-05",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Input current degrades steadily and is approaching its 100 nA limit at the last step: the four-device average moves from -2.35e-8 A pre-rad to -6.51e-8 A at 40 krad, with the worst device (DUT#2) at -7.70e-8 A. Extrapolating the trend, the 100 nA limit would be reached in the region of 60-70 krad(Si), but the test stopped at 40 krad so this is NOT a measured failure level and is not recorded as one.",
+        "The input offset voltage table uses a non-standard definition: 'Defined here as the output voltage when the two inputs are grounded. Not the same as in the data sheet.' No specification limit is quoted for it, and the values barely move (3.74e-2 to 3.99e-2 V), so it contributes no pass/fail information.",
+        "No annealing or rebound step was performed, so no time-dependent-effects data exists for this ELDRS-relevant linear bipolar part.",
+        "The report contains two figures both numbered 'Fig. 1' (the pin-out and the bias configuration).",
+        "Only three parameters were measured. No propagation delay, saturation voltage, output sink current or offset current data exists, so the 40 krad at_least result covers a narrower parameter set than a typical MIL-STD-883 Method 1019 characterisation."
+      ],
+      "notes": "Five parts tested: four irradiated (S/N 1, 2, 3, 4) and one control (S/N 5). CERDIP package. Dose steps 0, 5, 10, 15, 20, 30 and 40 krad(Si) at 0.02 rad(Si)/s. Testing conducted November-December 2005 and reported February 2006. All five parts were electrically tested with a parametric analyser before the first dose and after each exposure level, using the same bias circuit as during irradiation. Test engineer J. Forney."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers are 1-based PDF page indices. The document has no printed page numbers.",
+      "A single at_least tid[] entry is emitted because no parameter went out of specification at any dose level tested."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

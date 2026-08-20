@@ -1,0 +1,184 @@
+{
+  "document": {
+    "reference": "L092106_TLK2711.pdf",
+    "title": "Single Event Effects Testing of the Texas Instrument TLK2711 Transceiver",
+    "date": "2007-03-15",
+    "document_number": "L092106_TLK2711",
+    "authors": ["Jim Howard", "Marty Carts", "Tim Irwin"],
+    "test_facility": "Lawrence Berkeley National Laboratory Berkeley Accelerator Space Effects Facility (BASEF), 10 MeV/amu heavy ions",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "TLK2711",
+      "manufacturer": "Texas Instruments",
+      "function": "WizardLink multigigabit serializer/deserializer transceiver (1.6-2.7 Gbps)",
+      "technology": null,
+      "lot_date_code": "0545",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 58.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Destructive events (no distinction between SEL/SEB/SEGR made by the report). Two biased, operating parts exposed to LETs 3.45-58.8 with at least 1E7 ions/cm2 at each LET; no destructive condition in any test.",
+          "source_quotes": [
+            {"quote": "Two parts, biased and operating as described above, were tested with heavy ions with LETs ranging from 3.45 to 58.8 MeV-cm2/mg, with at least 107 ions/cm2 at each LET. In no test condition were any destructive conditions. Therefore, the Texas Instrument TLK2711 Transceiver is considered to have an LET threshold for destructive events of greater than 58.8 MeV-cm2/mg.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 58.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 58.8,
+          "xs_basis": "cm2/device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Destructive-event limiting cross-section at the highest LET tested, derived as 1/fluence from the stated 1E7 ions/cm2 per LET point with zero destructive events.",
+          "source_quotes": [
+            {"quote": "For each test run, the beam fluence was allowed to reach 107 ions/cm2 or the beam would be stopped if a high current condition was observed.", "page": 8},
+            {"quote": "In no test condition were any destructive conditions.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 1.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 5.4e-5,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": 1.5, "w": 30.0, "s": 2.5},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Single bit errors (one erroneous bit preceded and followed by at least 20 correct bits, MEFI = 20), transmit DUT in the beam. Weibull fit to the raw data of Fig. 3.",
+          "source_quotes": [
+            {"quote": "      Weibul Parameter         Transmit DUT in Beam           Receive DUT in Beam\n         σsat (cm2)                  5.4 x 10-5                     3.75 x 10-5\n    LET0 (MeV-cm2/mg)                   1.5                             1.1\n            W                            30                             16\n            S                           2.5                             2.5", "page": 9},
+            {"quote": "Figure 3 shows the cross section versus effective LET curve for the single bit errors observed during this testing. ... The plot shows the raw data (symbols), where the error bars represent one standard deviation, and the Weibul fit to the data (solid lines).", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 1.1,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 3.75e-5,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": 1.1, "w": 16.0, "s": 2.5},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Single bit errors, receive DUT in the beam. Weibull fit to the raw data of Fig. 3.",
+          "source_quotes": [
+            {"quote": "      Weibul Parameter         Transmit DUT in Beam           Receive DUT in Beam\n         σsat (cm2)                  5.4 x 10-5                     3.75 x 10-5\n    LET0 (MeV-cm2/mg)                   1.5                             1.1\n            W                            30                             16\n            S                           2.5                             2.5", "page": 9},
+            {"quote": "While still close, there does appear to be a difference in the upset rate comparing the cases when either the transmit side or the receive side is the DUT in the ion beam.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 2.2,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 5.4e-5,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": 2.2, "w": 11.0, "s": 1.7},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Burst errors (multiple bits in error within 20 bits of one another). No transmit/receive difference observed, so a single fit covers either DUT in the beam. Weibull fit to Fig. 4.",
+          "source_quotes": [
+            {"quote": "                    Weibul Parameter            Either DUT in Beam\n                       σsat (cm2)                     5.4 x 10-5\n                   LET0 (MeV-cm2/mg)                     2.2\n                           W                              11\n                           S                             1.7", "page": 9},
+            {"quote": "Figure 4 shows the cross section versus effective LET curve for the burst errors observed during this testing. Unlike the bit error case, there does not appear to be a difference in the burst error rate comparing the cases when either the transmit side or the receive side of the DUT is in the ion beam.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 1.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.5e-5,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": 1.5, "w": 10.0, "s": 2.5},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Resync errors - enough errors in succession that the BERT loses pattern sync and issues a resync command; a loss of link synchronisation, classified here as a functional interrupt. No transmit/receive difference. Weibull fit to Fig. 5.",
+          "source_quotes": [
+            {"quote": "                    Weibul Parameter            Either DUT in Beam\n                        σsat(cm2)                     1.5 x 10-5\n                   LET0 (MeV-cm2/mg)                     1.5\n                           W                              10\n                           S                             2.5", "page": 10},
+            {"quote": "Finally, when there are sufficient errors in succession that the BERT loses sync, the BERT issues a resync command and the event is recorded. Figure 5 shows the cross section versus effective LET curve for the resync errors observed during this testing.", "page": 10}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The four saturated_xs_cm2 values are Weibull fit asymptotes (sigma_sat) printed in the report's parameter tables, not directly measured plateaux; per schema v2.6 clarification they belong in saturated_xs_cm2 but should be treated as fitted values. The underlying raw data appear only in Figs. 3-5, which have no extractable text layer.",
+        "The LET0 values recorded in let_threshold_mev_cm2_mg are Weibull fit onset parameters, not directly observed thresholds. Upset events were in fact observed at every test condition, including the lowest LET tested (3.45).",
+        "Report spells 'Weibull' as 'Weibul' throughout.",
+        "'Resync error' is recorded as SEFI; the report does not use that term. It is a loss of link synchronisation, and is not independent of the burst-error records - the same physical events can be counted in more than one error class."
+      ],
+      "notes": "Ions used: Ne (LET 3.45), Ar (9.74), Cu (21.3), Kr (31.3), Xe (58.8) at 10 MeV/amu; flux 1.2E4 to 1.9E5 particles/cm2/s. Upset events were observed at ALL test conditions. Two assemblies were used, one running the serializer and one the deserializer, with only one irradiated per run. MEFI = 20 bits, MBL = 2."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Single-bit, burst and resync error classes are not statistically independent - a single particle event can register in more than one class. Do not sum their cross-sections."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

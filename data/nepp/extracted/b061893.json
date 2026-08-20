@@ -1,0 +1,168 @@
+{
+  "document": {
+    "reference": "b061893.pdf",
+    "title": "Test Report Heavy Ion Tests Experiment for UT63M125, HS508RH, and AD676 at Brookhaven National Laboratories",
+    "date": "1993-08-25",
+    "document_number": null,
+    "authors": ["Michele M. Gates"],
+    "test_facility": "Brookhaven National Laboratories Single Event Upset Test Facility (SEUTF), tandem Van de Graaff accelerator",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "AD676BD",
+      "manufacturer": "Analog Devices",
+      "function": "16-bit analog-to-digital converter, switched-capacitor / charge-redistribution architecture, autocalibrating, 100 kSPS maximum conversion rate",
+      "technology": "CMOS and BiMOS II",
+      "lot_date_code": "9205",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 3.38,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "25 C nominal, in vacuum. Tested over LET 3.38 to 28 MeV-cm2/mg; upsets were observed at the lowest LET available (F, 140 MeV, LET 3.38 at normal incidence), so the SEU threshold lies below 3.38. DUT-to-reference comparison after each conversion with the six least significant of the 16 output bits ignored for noise (optionally the next four as well), giving a resolution of 10 mV to 150 mV over a 10 V input range.",
+          "source_quotes": [
+            {"quote": "The AD676 was tested in the LET range of 3.38 to 28. Upsets were observed at LET = 3.38. Therefore, the SEU LET threshold is less than 3.38. Quantitative measured cross section data could not be obtained.", "page": 6},
+            {"quote": "The largest LET at a fluence of 1E+7 part/cm2 for which upsets do not occur defines the LET threshold.", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 25.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "25 C nominal, in vacuum, LET range tested 3.38 to 28 MeV-cm2/mg at a specified fluence of 1E7 particles/cm2. Power supply current was monitored for latchup and the beam was stopped when the latchup current limit was hit. Per the report's own definition, LET = 25 is the largest LET at which latchup did not occur.",
+          "source_quotes": [
+            {"quote": "The SEL LET threshold was measured at LET = 25.", "page": 6},
+            {"quote": "The fluence for both SEU and latchup threshold was specified at 1E7 part./cm2. All values of LET will be stated in the units of MeV*cm2/mg.", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "No cross-section values are reported for this part: 'Quantitative measured cross section data could not be obtained.' All cross-section fields are null by necessity, not by omission.",
+        "The SEL threshold is recorded as bound 'measured' because the report words it as a measurement ('was measured at LET = 25'). Under the report's own threshold definition this means latchup DID occur at some LET above 25 within the 3.38-28 range tested, but the report never states the first latching LET, so no upper edge could be captured.",
+        "Sample size is not stated for any device in this report.",
+        "Index part number is AD676; the report's parts table gives AD676BD with date code 9205."
+      ],
+      "notes": "Report conclusion: 'The AD676 is soft to SEUs and must be used with great caution only. Further testing is required to determine mission specific viability.' Testing performed in support of FUSE. Ions available: F 140 MeV (LET 3.38), Cl 210 MeV (11.5), Ni 255 MeV (27.0), Au 346 MeV (83.0), with additional LET values obtained by varying the angle of incidence."
+    },
+    {
+      "part_number": "HS508RH",
+      "manufacturer": "Harris",
+      "function": "8-to-1 analog multiplexer (RH version)",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 110.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "25 C nominal, in vacuum, LET range tested 82.2 to 110 MeV-cm2/mg (Au at increasing angles of incidence) at a specified fluence of 1E7 particles/cm2. DUT-to-reference compare with step analog signals of 9.7 V, 7.5 V and 5.0 V applied to one input channel at a time; an error was reported if the DUT-to-reference voltage difference exceeded 5 V (procedure table states > 0.5 V), with several ADC bits masked for circuit noise.",
+          "source_quotes": [
+            {"quote": "The HS508RH was tested in the LET range of 82.2 to 110. The SEU threshold was measured to be LET = 110. Latchup did not occur for any LET in the tested range.", "page": 6},
+            {"quote": "The largest LET at a fluence of 1E+7 part/cm2 for which upsets do not occur defines the LET threshold.", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 110.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 110.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "25 C nominal, in vacuum. No latchup occurred at any LET in the 82.2 to 110 MeV-cm2/mg range tested. Limiting cross-section derived as 1/fluence from the specified 1E7 particles/cm2 latchup-threshold fluence.",
+          "source_quotes": [
+            {"quote": "Latchup did not occur for any LET in the tested range.", "page": 6},
+            {"quote": "The fluence for both SEU and latchup threshold was specified at 1E7 part./cm2.", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "The report states 'The SEU threshold was measured to be LET = 110' but 110 is the TOP of the tested range (82.2 to 110), and the report's own definition makes the threshold the largest LET at which upsets do NOT occur. The result is therefore recorded as a lower_bound at 110, i.e. the true threshold is at or above 110 and was not bracketed. Reading it as a point measurement would overstate what the test established.",
+        "Error criterion contradiction: the HS508 description says 'An error was reported if the voltage difference between the DUT and the reference exceeded 5 volts', while the HS508RH test procedure table says 'Increment error counter if output out of range > 0.5 V'.",
+        "No cross-section data are reported for SEU on this part.",
+        "SEL limiting cross-section is DERIVED as 1/fluence from the specified 1E7 particles/cm2; per-run fluences are not tabulated in this report.",
+        "Sample size is not stated.",
+        "The device was not tested below LET 82.2, so nothing is known about its behaviour at lower LETs from this report."
+      ],
+      "notes": "Report conclusion: 'The HS508RH is a radiation hard device and can be used in critical functions.' Testing performed in support of FUSE."
+    },
+    {
+      "part_number": "UT63M125",
+      "manufacturer": "UTMC",
+      "function": "MIL-STD-1553B bus transceiver (receiver and transmit modes, A and B channels)",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "No results are reported for this part in this document. The report states in both the results and conclusions sections that 'The UTMC 63M125 results were superseded by testing performed 8/3-4/1993', referencing K. A. LaBel, 'Test Report for Heavy Ion Tests of 1553B Transceivers and other devices at BNL' (https://radhome.gsfc.nasa.gov/radhome/papers/b080393.pdf). All SEE fields are empty by the report's own statement, not by omission.",
+        "The parts table lists the generic part number as '63M125'; the report title and narrative use 'UT63M125'."
+      ],
+      "notes": "The device was set up and tested (test hardware and procedure are described in full: an IBM PC-AT with a DTI-1120 1553 communications card sending messages through the DUT via a 65612 remote terminal board, nominal data rate 471 kbit/s, upset rate expected to scale linearly with data rate), but this report supersedes its own results with the 3-4 August 1993 campaign and publishes no numbers. Any UT63M125 data must come from reference [1]."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "One of the three parts claimed by the index (UT63M125) is present in the document but carries NO reported results - the report explicitly supersedes them with a later campaign. Its parts[] entry is emitted with empty tid/see/dd rather than being dropped, so that the absence is distinguishable from an extraction miss."
+    ],
+    "parts_claimed_by_index": 3
+  }
+}

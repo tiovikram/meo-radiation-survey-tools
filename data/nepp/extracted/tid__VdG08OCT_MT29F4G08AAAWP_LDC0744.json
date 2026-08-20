@@ -1,0 +1,122 @@
+{
+  "document": {
+    "reference": "tid/VdG08OCT_MT29F4G08AAAWP_LDC0744.pdf",
+    "title": "Total Dose Test Report for Micron 4G NAND Flash Nonvolatile Memory",
+    "date": "2009-02-18",
+    "document_number": "VdG08OCT_MT29F4G08AAAWP_LDC0744",
+    "authors": ["Timothy R. Oldham", "Mark Friendlich", "Steve Cox"],
+    "test_facility": "Co-60 room air source (pencils raised from floor), active air-ionization dosimetry, Pb/Al filter box, MIL-STD-883 TM 1019.6 step/stress",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "MT29F4G08AAAWP",
+      "manufacturer": "Micron",
+      "function": "4G NAND Flash nonvolatile memory (floating-gate NAND, 4K blocks of 128Kx8, 64 pages of 2Kx8)",
+      "technology": "CMOS, 73 nm",
+      "lot_date_code": "0744",
+      "sample_size": 9,
+      "tid": [
+        {
+          "value_krad": 65.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "at_least",
+          "failed_at_krad": 70.0,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All 9 DUTs, all test modes (read-only DUTs 1-4; exercised DUTs 5-9); biased 3.6 V, checkerboard (AA) pattern, not actively exercised during exposure",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Up to, and including the 65 krad (SiO2) exposure, there were no errors in any of the DUTs, in any test mode. This exposure level is already well above the system requirement, so the parts are considered to have passed.", "page": 4},
+            {"quote": "There were no errors at all up to 65 krads (SiO2), and no functional failures until 170 krads (SiO2)", "page": 7}
+          ]
+        },
+        {
+          "value_krad": 70.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "First bit errors: DUT 2 (read-only) 16 errors non-cache / 1 with cache; DUT 4 (read-only) 5 errors both modes; DUT 5 one new bad block; DUT 6 126 M errors on AA rewrite (reset successfully)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "At the 70 krad (SiO2) exposure, DUT 2 (read-only) had 16 errors in non-cache mode, and one error with cache. DUT 4 (also read only) had five errors, in both cache and non-cache modes.", "page": 4},
+            {"quote": "DUT 6 had no errors in the initial read, but had 126 M errors when the AA pattern was rewritten later. These errors were successfully reset, and did not recur.", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 160.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUT 1 (read-only, best part) first single-bit errors: 14 without cache, 13 with cache, not reset",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "At 160 krads (SiO2), for the read-only parts DUT 1 started to have errors: 14 single bits without cache, 13 with cache. These errors were not reset at this point.", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 170.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUT 7 (exercised): write failures, largest error count 1.8 M when AA pattern rewritten; error count kept increasing with additional exposures - the only clear failure of the nine parts",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "DUT 7 had two bad blocks in the initial read, but many more errors occurred when other patterns were written, with some variation with the pattern. The largest error count was 1.8 M, when the original AA pattern was rewritten after exercising the other patterns. ... For this reason, it could have been declared to have failed at this point, and removed from the test.", "page": 6},
+            {"quote": "There were no errors at all up to 65 krads (SiO2), and no functional failures until 170 krads (SiO2), which is well beyond the requirements of most NASA systems, including MMS.", "page": 7}
+          ]
+        },
+        {
+          "value_krad": 200.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "8 of 9 DUTs at test termination: only a few block errors, still within the manufacturer's bad-block specification; charge pump still working in 8 of 9 parts. DUT 7 excluded (failed). DUT 9 had no errors at all.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": "Re-measured about three weeks after test; annealing not significant - results almost the same as the previous results",
+          "source_quotes": [
+            {"quote": "Indeed eight of nine DUTs had only a few block errors, which could be screened out. They were still within the manufacturer's specification for bad blocks at 200 krads (SiO2) when the test was terminated. We note that the charge pump circuit was still working in eight of the nine parts tested", "page": 7},
+            {"quote": "At 200 krads (SiO2), DUT 1 had two bad blocks, its first block errors. ... DUT 7 had as many as 18M, depending on the pattern, which makes it still the only clear failure of the nine parts tested. After this exposure, the test was stopped", "page": 6},
+            {"quote": "However, one additional measurement was performed, about three weeks after the test, to check for annealing effects. The general result was that annealing did not appear to be significant.", "page": 6}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Dose unit inconsistency in the document: Table I lists dose levels as krad(Si) ('10, 20, 30, 50, 75, and 100krads(Si) continuing in 50krads (Si) steps'), while every result in Section V and the recommendations are stated in krad(SiO2). All values recorded here use the unit as printed in the results text, rad(SiO2). Note also that the actual exposure steps used (65, 70, 80, 90, 100, 110 ... 200) do not match the planned steps in Table I.",
+        "Dose rate: Table I gives a target of 1200-1800 rad(Si)/min, converted here to 20-30 rad/s; the text separately says 'Dose rate typically varies slightly from one exposure to the next, up to 30 rads/s'.",
+        "Bad-block counts fluctuate non-monotonically with dose (blocks appear and 'recover' between steps, e.g. DUT 3 at 180 and 200 krad); failure levels are therefore soft.",
+        "Document cites prior tests of the same part number at a different LDC at high and low dose rate showing 'virtually no difference in failure levels' - heritage, no numbers given.",
+        "Document notes significant destructive SEE effects reported elsewhere for this part; no SEE numbers appear in this document."
+      ],
+      "notes": "Nine irradiated samples plus one unirradiated control (SN 10). DUTs 1-4 read-only between exposures; DUTs 5-9 exercised (read/erase/write with AA, 55, all-ones, all-zeroes patterns, plus a dynamic block-by-block mode). Error correction not used. Errors are largely resettable single-bit or block errors rather than hard functional failure, except DUT 7."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Per-DUT error counts at each of the 12 dose steps are given in narrative form only (no results table). Recorded here as the distinct condition-dependent milestones (first errors, first failure, level reached) rather than one entry per DUT per step."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

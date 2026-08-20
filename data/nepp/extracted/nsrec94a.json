@@ -1,0 +1,2473 @@
+{
+  "document": {
+    "reference": "nsrec94a.pdf",
+    "title": "Single Event Effect Proton and Heavy Ion Test Results for Candidate Spacecraft Electronics",
+    "date": null,
+    "document_number": null,
+    "authors": [
+      "Kenneth A. LaBel",
+      "Amy K. Moran",
+      "Donald K. Hawkins",
+      "James A. Cooley",
+      "Christina M. Seidleck",
+      "Michele M. Gates",
+      "Brian S. Smith",
+      "E.G. Stassinopoulos",
+      "Paul Marshall",
+      "Cheryl Dale"
+    ],
+    "test_facility": "Brookhaven National Laboratory Single Event Upset Test Facility (tandem Van de Graaff, heavy ion, in vacuum); University of California at Davis cyclotron (protons, 22-63 MeV)",
+    "modality": "text",
+    "pages": 12
+  },
+  "parts": [
+    {
+      "part_number": "Mongoose",
+      "manufacturer": "LSI Logic",
+      "function": "32-bit Microprocessor (radiation hardened R3000-based 'Cobra')",
+      "technology": "1.0 um HCMOS on EPI",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 23.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; all accessible core/peripheral register sets and ALU exercised, watchdog timer + comparator monitoring",
+          "source_quotes": [
+            {
+              "quote": "Mongoose LSI Logic Microprocessor 1.0 µm HCMOS on EPI HI: SEU=23-26 SEL>85 Hardened version of R3000-based \"Cobra\"",
+              "page": 3
+            },
+            {
+              "quote": "the SEU LETth was experimentally found to be 23-26 while the SEL LETth was > 85 making this device more than an order of magnitude harder than the Intel 386.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 85.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "the SEU LETth was experimentally found to be 23-26 while the SEL LETth was > 85",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SEU LET threshold is reported as a range 23-26 MeV cm2/mg; the lower end (23) is recorded and the range noted here",
+        "test system could capture a maximum of 1 error/second, so some errors may have been missed"
+      ],
+      "notes": "First known rad-hard commercially compatible 32-bit microprocessor per the authors. Index calls this 'Mongoose I (R3000)'. Category 2 (may need EDAC)."
+    },
+    {
+      "part_number": "AD1671",
+      "manufacturer": "Analog Devices",
+      "function": "12-bit 1.25 MSPS Analog-to-Digital Converter",
+      "technology": "BiCMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 90.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; biased, checkerboard input alternating 0 to +5 V, analog and digital section currents monitored",
+          "source_quotes": [
+            {
+              "quote": "AD1671 Analog Devices 12-bit ADC BiCMOS HI: SEL>90 SEL only",
+              "page": 3
+            },
+            {
+              "quote": "The AD1671 was found to be virtually immune to latchup for the LET range 11.5 to 90.",
+              "page": 9
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Tested for latchup only; no SEU data. Category 1 (recommended for spaceflight)."
+    },
+    {
+      "part_number": "HS26C31",
+      "manufacturer": "Harris",
+      "function": "Differential Driver",
+      "technology": "1.2 um HCMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; driver and receiver irradiated separately, signal compared to original at 0.9216 MHz",
+          "source_quotes": [
+            {
+              "quote": "HS26C31 Harris Differential Driver 1.2 µm HCMOS HI: SEU>80 SEL>80",
+              "page": 3
+            },
+            {
+              "quote": "These devices were virtually immune to heavy ion SEU and SEL for LETs up to 80.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "HS26C31 Harris Differential Driver 1.2 µm HCMOS HI: SEU>80 SEL>80",
+              "page": 3
+            },
+            {
+              "quote": "These devices were virtually immune to heavy ion SEU and SEL for LETs up to 80.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Category 1: judged SEE immune."
+    },
+    {
+      "part_number": "HS26C32",
+      "manufacturer": "Harris",
+      "function": "Differential Receiver",
+      "technology": "1.2 um HCMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; driver and receiver irradiated separately, signal compared to original at 0.9216 MHz",
+          "source_quotes": [
+            {
+              "quote": "HS26C32 Harris Differential Receiver 1.2 µm HCMOS HI: SEU>80 SEL>80",
+              "page": 3
+            },
+            {
+              "quote": "These devices were virtually immune to heavy ion SEU and SEL for LETs up to 80.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "HS26C32 Harris Differential Receiver 1.2 µm HCMOS HI: SEU>80 SEL>80",
+              "page": 3
+            },
+            {
+              "quote": "These devices were virtually immune to heavy ion SEU and SEL for LETs up to 80.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Category 1: judged SEE immune."
+    },
+    {
+      "part_number": "HS2420",
+      "manufacturer": "Harris",
+      "function": "Sample-and-Hold",
+      "technology": "1.2 um HCMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 20.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "HS2420 Harris Sample-and-Hold 1.2 µm HCMOS HI: SEU=20 SEL>80",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "HS2420 Harris Sample-and-Hold 1.2 µm HCMOS HI: SEU=20 SEL>80",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Category 2 (may need EDAC). No discussion section for this part; table row is the only source."
+    },
+    {
+      "part_number": "ODL200 TX",
+      "manufacturer": "ATT/CTS",
+      "function": "200 Mbps fiber optic transmitter",
+      "technology": "GaAlAs diode / bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 45.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; heavy ion aimed at the IC only (device contains an IC and a separate diode)",
+          "source_quotes": [
+            {
+              "quote": "ODL200 TX ATT/CTS 200 Mbps Fiber optic TX GaAlAs diode/bipolar P: No SEUs HI on IC: SEU>45 SEL>82 IC and separate diode in each device",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 82.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; IC only",
+          "source_quotes": [
+            {
+              "quote": "ODL200 TX ATT/CTS 200 Mbps Fiber optic TX GaAlAs diode/bipolar P: No SEUs HI on IC: SEU>45 SEL>82 IC and separate diode in each device",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Protons, UC Davis cyclotron, 22-63 MeV incident on the DUT package, room temperature; no SEUs observed (fluence not stated)",
+          "source_quotes": [
+            {
+              "quote": "ODL200 TX ATT/CTS 200 Mbps Fiber optic TX GaAlAs diode/bipolar P: No SEUs",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "proton 'No SEUs' result has no stated fluence or energy, so no limiting cross section can be computed",
+        "index groups this with the receiver as a single part 'ODL200 TX/REC'; the two are reported with different heavy-ion data and are emitted separately"
+      ],
+      "notes": "Category 3 (fairly soft, use with caution)."
+    },
+    {
+      "part_number": "ODL200 REC",
+      "manufacturer": "ATT/CTS",
+      "function": "200 Mbps fiber optic receiver",
+      "technology": "GaAlAs diode / bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 3.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; heavy ion aimed at the IC only (device contains an IC and a separate diode)",
+          "source_quotes": [
+            {
+              "quote": "ODL200 REC ATT/CTS 200 Mbps Fiber optic REC GaAlAs diode/bipolar P: data varies with clock rate HI on IC: SEU~3 SEL>82 IC and separate diode in each device",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 82.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; IC only",
+          "source_quotes": [
+            {
+              "quote": "ODL200 REC ATT/CTS 200 Mbps Fiber optic REC GaAlAs diode/bipolar P: data varies with clock rate HI on IC: SEU~3 SEL>82 IC and separate diode in each device",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "table gives SEU LETth as '~3' (approximate)",
+        "proton result recorded only as 'data varies with clock rate' with no numbers, so no proton record is emitted"
+      ],
+      "notes": "Category 3 (fairly soft, use with caution)."
+    },
+    {
+      "part_number": "Hot Rod TX",
+      "manufacturer": "Gazelle",
+      "function": "High speed communication protocol IC",
+      "technology": "GaAs",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "Hot Rod TX Gazelle High speed comm. protocol IC GaAs P: 1.5E-8 HI: SEU<1.5 SEL>120",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "Hot Rod TX Gazelle High speed comm. protocol IC GaAs P: 1.5E-8 HI: SEU<1.5 SEL>120",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 1.5e-08,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Protons, UC Davis cyclotron, 22-63 MeV incident on the DUT package, room temperature",
+          "source_quotes": [
+            {
+              "quote": "Hot Rod TX Gazelle High speed comm. protocol IC GaAs P: 1.5E-8",
+              "page": 3
+            },
+            {
+              "quote": "all cross sections in cm2/device",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "proton cross section 1.5E-8 cm2/device is given without a stated energy; test energies ranged 22-63 MeV",
+        "index groups TX and REC as a single part 'Hot Rod TX/REC'; they are emitted separately here (identical reported data)"
+      ],
+      "notes": "Category 3 (fairly soft, use with caution)."
+    },
+    {
+      "part_number": "Hot Rod REC",
+      "manufacturer": "Gazelle",
+      "function": "High speed communication protocol IC",
+      "technology": "GaAs",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "Hot Rod REC Gazelle High speed comm. protocol IC GaAs P: 1.5E-8 HI: SEU<1.5 SEL>120",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "Hot Rod REC Gazelle High speed comm. protocol IC GaAs P: 1.5E-8 HI: SEU<1.5 SEL>120",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 1.5e-08,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Protons, UC Davis cyclotron, 22-63 MeV incident on the DUT package, room temperature",
+          "source_quotes": [
+            {
+              "quote": "Hot Rod REC Gazelle High speed comm. protocol IC GaAs P: 1.5E-8",
+              "page": 3
+            },
+            {
+              "quote": "all cross sections in cm2/device",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "proton cross section 1.5E-8 cm2/device is given without a stated energy; test energies ranged 22-63 MeV",
+        "index groups TX and REC as a single part 'Hot Rod TX/REC'; they are emitted separately here (identical reported data)"
+      ],
+      "notes": "Category 3 (fairly soft, use with caution)."
+    },
+    {
+      "part_number": "HM68512",
+      "manufacturer": "Hitachi",
+      "function": "4 Mbit SRAM",
+      "technology": "CMOS on EPI",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 1.6e-06,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Protons, UC Davis cyclotron, 22-63 MeV incident on the DUT package, room temperature; STATIC mode: first 32k locations loaded, then irradiated, read/compare post-beam; checkerboard, all-1s and all-0s patterns",
+          "source_quotes": [
+            {
+              "quote": "HM68512 Hitachi 4 Mbit SRAM CMOS on EPI P: 1.6E-6(static) 2.2E-5(dynamic) Heavy Ion results previously reported",
+              "page": 3
+            },
+            {
+              "quote": "the maximum cross section for static mode was approximately > 1 order of magnitude less than for dynamic mode (1E-06cm2/device vs. 2.2E-05 cm2/device).",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 2.2e-05,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Protons, UC Davis cyclotron, 22-63 MeV incident on the DUT package, room temperature; DYNAMIC mode: read/write on the first 32k memory locations at 1.3077 MHz during irradiation; checkerboard, all-1s and all-0s patterns",
+          "source_quotes": [
+            {
+              "quote": "HM68512 Hitachi 4 Mbit SRAM CMOS on EPI P: 1.6E-6(static) 2.2E-5(dynamic) Heavy Ion results previously reported",
+              "page": 3
+            },
+            {
+              "quote": "the maximum cross section for static mode was approximately > 1 order of magnitude less than for dynamic mode (1E-06cm2/device vs. 2.2E-05 cm2/device).",
+              "page": 10
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "table says static proton cross section 1.6E-6 cm2/device, narrative on page 10 says ~1E-06 cm2/device; table value recorded as primary",
+        "little proton energy dependence was seen; the recorded values are maxima over the 22-63 MeV range, energy not separable",
+        "heavy-ion results for this part were previously reported elsewhere and are not in this document"
+      ],
+      "notes": "Category 3 (fairly soft, use with caution)."
+    },
+    {
+      "part_number": "HM68128",
+      "manufacturer": "Hitachi",
+      "function": "1 Mbit SRAM",
+      "technology": "CMOS on EPI",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.4,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "HM68128 Hitachi 1 Mbit SRAM CMOS on EPI HI: SEU<1.4 SEL>110",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 110.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "HM68128 Hitachi 1 Mbit SRAM CMOS on EPI HI: SEU<1.4 SEL>110",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Category 3 (fairly soft, use with caution)."
+    },
+    {
+      "part_number": "EL2243",
+      "manufacturer": "Hitachi",
+      "function": "Analog operational amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 5.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "EL2243 Hitachi Analog op-amp Bipolar HI: SEU=5 SEL>110",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 110.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "EL2243 Hitachi Analog op-amp Bipolar HI: SEU=5 SEL>110",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "document lists the manufacturer as Hitachi; the EL2243 part number is an Elantec type, so the manufacturer attribution may be a table error"
+      ],
+      "notes": "Category 3 (fairly soft, use with caution)."
+    },
+    {
+      "part_number": "HS508RH",
+      "manufacturer": "Harris",
+      "function": "Analog 8-to-1 multiplexer (RH version)",
+      "technology": "HCMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 110.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; DUT run in step with a reference, step analog signals of 9.7 V, 7.5 V and 5.0 V applied one channel at a time; SEU logged if the DUT/reference difference exceeded 5 V",
+          "source_quotes": [
+            {
+              "quote": "HS508RH Harris Analog MUX HCMOS HI: SEU=110 SEL>110",
+              "page": 3
+            },
+            {
+              "quote": "The SEU LETth was experimentally found to be 110. No latchup was seen for LETs up to 110.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 110.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "No latchup was seen for LETs up to 110.",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Category 1: very hard to SEEs. Discussion calls the part 'HS508'; the table row is HS508RH."
+    },
+    {
+      "part_number": "AD676",
+      "manufacturer": "Analog Devices",
+      "function": "16-bit 100 kSPS Analog-to-Digital Converter (switched-capacitor/charge redistribution, autocalibrating)",
+      "technology": "CMOS and BIMOS II hybrid",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 3.38,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; DUT compared to a reference after each conversion, 6 LSBs ignored for noise; SEU defined as |Vd-Vr| > 150 mV with a 10 V input range; LET range tested 3.38 to 28",
+          "source_quotes": [
+            {
+              "quote": "AD676 Analog Devices 16-bit ADC CMOS and BIMOS II HI: SEU<3.4 SEL-25 Hybrid",
+              "page": 3
+            },
+            {
+              "quote": "The AD676 was tested with heavy ions in the LET range 3.38 to 28. Upsets were observed at an LET of 3.38. The SEU LETth is < 3.38 as shown in figure 7. The SEL LETth was 25.",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 25.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "The SEL LETth was 25.",
+              "page": 11
+            },
+            {
+              "quote": "AD676 Analog Devices 16-bit ADC CMOS and BIMOS II HI: SEU<3.4 SEL-25 Hybrid",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "table rounds the SEU bound to <3.4 while the narrative gives <3.38; narrative value recorded",
+        "table writes the SEL threshold as 'SEL-25' (hyphen), narrative confirms 25"
+      ],
+      "notes": "Category 4: NOT recommended for spaceflight (destructive conditions at low LET)."
+    },
+    {
+      "part_number": "UT63M125",
+      "manufacturer": "UTMC",
+      "function": "MIL-STD-1553B Transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 11.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 15V supply",
+          "source_quotes": [
+            {
+              "quote": "UT63M125 UTMC MIL-STD-1553B Transceiver Bipolar HI: SEU<11.5 SEL>80 15V supply",
+              "page": 3
+            },
+            {
+              "quote": "A message error cross section was determined per test run (# message errors/fluence). Data was transmitted by both BC and RT at 471 kbit/second creating an effective bus utilization of 94% which is a \"worst case\" bus scenario.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 15V supply",
+          "source_quotes": [
+            {
+              "quote": "UT63M125 UTMC MIL-STD-1553B Transceiver Bipolar HI: SEU<11.5 SEL>80 15V supply",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Ten 1553B transceiver device types from multiple manufacturers were compared; per-device cross-section curves appear only in Figure 2 (page 6) and were not read off the figure."
+    },
+    {
+      "part_number": "63125",
+      "manufacturer": "ILC Data Devices Corp",
+      "function": "MIL-STD-1553B Transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 14.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 15V supply",
+          "source_quotes": [
+            {
+              "quote": "63125 ILC Data Devices Corp MIL-STD-1553B Transceiver Bipolar HI: SEU=14 SEL>80 15V supply",
+              "page": 3
+            },
+            {
+              "quote": "A message error cross section was determined per test run (# message errors/fluence). Data was transmitted by both BC and RT at 471 kbit/second creating an effective bus utilization of 94% which is a \"worst case\" bus scenario.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 15V supply",
+          "source_quotes": [
+            {
+              "quote": "63125 ILC Data Devices Corp MIL-STD-1553B Transceiver Bipolar HI: SEU=14 SEL>80 15V supply",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Ten 1553B transceiver device types from multiple manufacturers were compared; per-device cross-section curves appear only in Figure 2 (page 6) and were not read off the figure."
+    },
+    {
+      "part_number": "AX3411",
+      "manufacturer": "Aeroflex",
+      "function": "MIL-STD-1553B Transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 11.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 15V supply",
+          "source_quotes": [
+            {
+              "quote": "AX3411 Aeroflex MIL-STD-1553B Transceiver Bipolar HI: SEU<11.5 SEL>80 15V supply",
+              "page": 4
+            },
+            {
+              "quote": "A message error cross section was determined per test run (# message errors/fluence). Data was transmitted by both BC and RT at 471 kbit/second creating an effective bus utilization of 94% which is a \"worst case\" bus scenario.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 15V supply",
+          "source_quotes": [
+            {
+              "quote": "AX3411 Aeroflex MIL-STD-1553B Transceiver Bipolar HI: SEU<11.5 SEL>80 15V supply",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Ten 1553B transceiver device types from multiple manufacturers were compared; per-device cross-section curves appear only in Figure 2 (page 6) and were not read off the figure."
+    },
+    {
+      "part_number": "CT1487D",
+      "manufacturer": "Marconi/CTI",
+      "function": "MIL-STD-1553B Transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 11.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 15V supply",
+          "source_quotes": [
+            {
+              "quote": "CT1487D Marconi/CTI MIL-STD-1553B Transceiver Bipolar HI: SEU=11.5 SEL>80 15V supply",
+              "page": 4
+            },
+            {
+              "quote": "A message error cross section was determined per test run (# message errors/fluence). Data was transmitted by both BC and RT at 471 kbit/second creating an effective bus utilization of 94% which is a \"worst case\" bus scenario.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 15V supply",
+          "source_quotes": [
+            {
+              "quote": "CT1487D Marconi/CTI MIL-STD-1553B Transceiver Bipolar HI: SEU=11.5 SEL>80 15V supply",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Ten 1553B transceiver device types from multiple manufacturers were compared; per-device cross-section curves appear only in Figure 2 (page 6) and were not read off the figure."
+    },
+    {
+      "part_number": "NHI1500",
+      "manufacturer": "National Hybrids",
+      "function": "MIL-STD-1553B Transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 11.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 15V supply",
+          "source_quotes": [
+            {
+              "quote": "NHI1500 National Hybrids MIL-STD-1553B Transceiver Bipolar HI: SEU<11.5 SEL>80 15V supply",
+              "page": 4
+            },
+            {
+              "quote": "A message error cross section was determined per test run (# message errors/fluence). Data was transmitted by both BC and RT at 471 kbit/second creating an effective bus utilization of 94% which is a \"worst case\" bus scenario.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 15V supply",
+          "source_quotes": [
+            {
+              "quote": "NHI1500 National Hybrids MIL-STD-1553B Transceiver Bipolar HI: SEU<11.5 SEL>80 15V supply",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Ten 1553B transceiver device types from multiple manufacturers were compared; per-device cross-section curves appear only in Figure 2 (page 6) and were not read off the figure."
+    },
+    {
+      "part_number": "FC1553921",
+      "manufacturer": "STC",
+      "function": "MIL-STD-1553B Transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 11.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 5V supply",
+          "source_quotes": [
+            {
+              "quote": "FC1553921 STC MIL-STD-1553B Transceiver Bipolar HI: SEU<11.5 SEL>80 5V supply",
+              "page": 4
+            },
+            {
+              "quote": "A message error cross section was determined per test run (# message errors/fluence). Data was transmitted by both BC and RT at 471 kbit/second creating an effective bus utilization of 94% which is a \"worst case\" bus scenario.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 5V supply",
+          "source_quotes": [
+            {
+              "quote": "FC1553921 STC MIL-STD-1553B Transceiver Bipolar HI: SEU<11.5 SEL>80 5V supply",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Ten 1553B transceiver device types from multiple manufacturers were compared; per-device cross-section curves appear only in Figure 2 (page 6) and were not read off the figure."
+    },
+    {
+      "part_number": "63147",
+      "manufacturer": "UTMC/Microrel",
+      "function": "MIL-STD-1553B Transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 11.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 5V supply",
+          "source_quotes": [
+            {
+              "quote": "63147 UTMC/Microrel MIL-STD-1553B Transceiver Bipolar HI: SEU<11.5 SEL>80 5V supply",
+              "page": 4
+            },
+            {
+              "quote": "A message error cross section was determined per test run (# message errors/fluence). Data was transmitted by both BC and RT at 471 kbit/second creating an effective bus utilization of 94% which is a \"worst case\" bus scenario.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 5V supply",
+          "source_quotes": [
+            {
+              "quote": "63147 UTMC/Microrel MIL-STD-1553B Transceiver Bipolar HI: SEU<11.5 SEL>80 5V supply",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Ten 1553B transceiver device types from multiple manufacturers were compared; per-device cross-section curves appear only in Figure 2 (page 6) and were not read off the figure."
+    },
+    {
+      "part_number": "CT2521",
+      "manufacturer": "Marconi/CTI",
+      "function": "MIL-STD-1553B Transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 26.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 5V supply",
+          "source_quotes": [
+            {
+              "quote": "CT2521 Marconi/CTI MIL-STD-1553B Transceiver Bipolar HI: SEU<26.5 SEL>80 5V supply",
+              "page": 4
+            },
+            {
+              "quote": "A message error cross section was determined per test run (# message errors/fluence). Data was transmitted by both BC and RT at 471 kbit/second creating an effective bus utilization of 94% which is a \"worst case\" bus scenario.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 5V supply",
+          "source_quotes": [
+            {
+              "quote": "CT2521 Marconi/CTI MIL-STD-1553B Transceiver Bipolar HI: SEU<26.5 SEL>80 5V supply",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Ten 1553B transceiver device types from multiple manufacturers were compared; per-device cross-section curves appear only in Figure 2 (page 6) and were not read off the figure."
+    },
+    {
+      "part_number": "AX3453",
+      "manufacturer": "Aeroflex",
+      "function": "MIL-STD-1553B Transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 11.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 5V supply",
+          "source_quotes": [
+            {
+              "quote": "AX3453 Aeroflex MIL-STD-1553B Transceiver Bipolar HI: SEU<11.5 SEL>80 5V supply",
+              "page": 4
+            },
+            {
+              "quote": "A message error cross section was determined per test run (# message errors/fluence). Data was transmitted by both BC and RT at 471 kbit/second creating an effective bus utilization of 94% which is a \"worst case\" bus scenario.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 5V supply",
+          "source_quotes": [
+            {
+              "quote": "AX3453 Aeroflex MIL-STD-1553B Transceiver Bipolar HI: SEU<11.5 SEL>80 5V supply",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Ten 1553B transceiver device types from multiple manufacturers were compared; per-device cross-section curves appear only in Figure 2 (page 6) and were not read off the figure."
+    },
+    {
+      "part_number": "NHI1529",
+      "manufacturer": "National Hybrids",
+      "function": "MIL-STD-1553B Transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 11.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 5V supply",
+          "source_quotes": [
+            {
+              "quote": "NHI1529 National Hybrids MIL-STD-1553B Transceiver Bipolar HI: SEU<11.5 SEL>80 5V supply",
+              "page": 4
+            },
+            {
+              "quote": "A message error cross section was determined per test run (# message errors/fluence). Data was transmitted by both BC and RT at 471 kbit/second creating an effective bus utilization of 94% which is a \"worst case\" bus scenario.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "MIL-STD-1553B remote-terminal message-error test at 471 kbit/s, 94% bus utilization (worst case); message-error cross section = # message errors / fluence. Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 5V supply",
+          "source_quotes": [
+            {
+              "quote": "NHI1529 National Hybrids MIL-STD-1553B Transceiver Bipolar HI: SEU<11.5 SEL>80 5V supply",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Ten 1553B transceiver device types from multiple manufacturers were compared; per-device cross-section curves appear only in Figure 2 (page 6) and were not read off the figure."
+    },
+    {
+      "part_number": "AT22V10",
+      "manufacturer": "Atmel",
+      "function": "Programmable Array Logic (PAL)",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 11.5,
+          "saturated_xs_cm2": 0.0003,
+          "xs_basis": "cm2/device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; DUT run in step with a reference AT22V10 and compared at 1.0 MHz",
+          "source_quotes": [
+            {
+              "quote": "AT22V10 Atmel PAL CMOS HI: SEU<11.5 SEL>80",
+              "page": 4
+            },
+            {
+              "quote": "Figure 5 shows the SEU cross section data for the AT22V10 PAL. LETth is between 9 and 11.5 with a maximum cross section < 3E-04cm2/device.",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "AT22V10 Atmel PAL CMOS HI: SEU<11.5 SEL>80",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "narrative brackets the SEU threshold between 9 and 11.5 MeV cm2/mg; the table gives only the <11.5 upper bound, which is what is recorded",
+        "maximum cross section is stated as an upper limit ('< 3E-04 cm2/device'), hence xs_bound = limiting"
+      ],
+      "notes": "Index lists this part as 'AT22V10 PAL'."
+    },
+    {
+      "part_number": "IDA07318",
+      "manufacturer": "Hewlett Packard",
+      "function": "Laser Driver",
+      "technology": "ECL",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "IDA07318 Hewlett Packard Laser Driver ECL HI: SEL>80 SEL only",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Tested for latchup only. Category 1 (recommended for spaceflight, SEL only)."
+    },
+    {
+      "part_number": "LM108",
+      "manufacturer": "National Semiconductor (NSC)",
+      "function": "Operational amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 2.5,
+          "bound": "failed_at",
+          "failed_at_krad": 2.5,
+          "failure_mode": "parametric",
+          "provenance": "quoted_heritage",
+          "condition": "Total dose failure level determined by a separate NASA Code 300 test, cited by this document; conditions not stated here",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "LM108 NSC Op-amp Bipolar HI: TID degradation at ~2.5krad(Si)",
+              "page": 4
+            },
+            {
+              "quote": "These devices were later tested by NASA's code 300 and found to have total dose failure at ~2.5kRad(Si).",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 5.0,
+          "bound": "failed_at",
+          "failed_at_krad": 5.0,
+          "failure_mode": "parametric",
+          "provenance": "incidental",
+          "condition": "Dose accumulated during heavy-ion SEE runs at LET < 30; DUT operated in step with a reference device",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "During heavy ion irradiation, the LM108 showed a permanent increase in current while the LM139 showed a permanent decrease in current both after exposure to several (< 5) kRads at lower LET values (< 30).",
+              "page": 5
+            },
+            {
+              "quote": "These discrepancies persisted after power was cycled to the device, however, the devices were still fully operational.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "the 2.5 krad(Si) level is quoted from a separate NASA Code 300 test, not measured in this document",
+        "the 5 krad incidental entry records 'several (< 5) kRads', i.e. the actual degradation onset is BELOW 5 krad; the exact level is not stated",
+        "no SEU or SEL thresholds are reported: the authors attribute the rising SEU counts to total-dose parametric degradation, not to single events",
+        "observed anomaly was a permanent increase in current that persisted through power cycling while the device remained functional"
+      ],
+      "notes": "Strictly commercial devices with no upscreening to MIL-883. Category 4: NOT recommended for spaceflight. Index lists LM139 as 'LM139A'."
+    },
+    {
+      "part_number": "LM139",
+      "manufacturer": "National Semiconductor (NSC)",
+      "function": "Analog comparator",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 2.5,
+          "bound": "failed_at",
+          "failed_at_krad": 2.5,
+          "failure_mode": "parametric",
+          "provenance": "quoted_heritage",
+          "condition": "Total dose failure level determined by a separate NASA Code 300 test, cited by this document; conditions not stated here",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "LM139 NSC Analog comparator Bipolar HI: TID degradation at ~2.5krad(Si)",
+              "page": 4
+            },
+            {
+              "quote": "These devices were later tested by NASA's code 300 and found to have total dose failure at ~2.5kRad(Si).",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 5.0,
+          "bound": "failed_at",
+          "failed_at_krad": 5.0,
+          "failure_mode": "parametric",
+          "provenance": "incidental",
+          "condition": "Dose accumulated during heavy-ion SEE runs at LET < 30; DUT operated in step with a reference device",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "During heavy ion irradiation, the LM108 showed a permanent increase in current while the LM139 showed a permanent decrease in current both after exposure to several (< 5) kRads at lower LET values (< 30).",
+              "page": 5
+            },
+            {
+              "quote": "These discrepancies persisted after power was cycled to the device, however, the devices were still fully operational.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "the 2.5 krad(Si) level is quoted from a separate NASA Code 300 test, not measured in this document",
+        "the 5 krad incidental entry records 'several (< 5) kRads', i.e. the actual degradation onset is BELOW 5 krad; the exact level is not stated",
+        "no SEU or SEL thresholds are reported: the authors attribute the rising SEU counts to total-dose parametric degradation, not to single events",
+        "observed anomaly was a permanent decrease in current that persisted through power cycling while the device remained functional"
+      ],
+      "notes": "Strictly commercial devices with no upscreening to MIL-883. Category 4: NOT recommended for spaceflight. Index lists LM139 as 'LM139A'."
+    },
+    {
+      "part_number": "TSC4429",
+      "manufacturer": "Teledyne",
+      "function": "MOSFET driver",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "TSC4429 Teledyne Mosfet driver Bipolar HI: SEU>120 SEL>120",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "TSC4429 Teledyne Mosfet driver Bipolar HI: SEU>120 SEL>120",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Category 1 (recommended for spaceflight)."
+    },
+    {
+      "part_number": "CP20420",
+      "manufacturer": "Crosspoint",
+      "function": "Field Programmable Gate Array",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 12.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; programmed with a FIFO (read/write sequence) and a 32-stage ring counter, operated at 1 MHz, 5 V",
+          "source_quotes": [
+            {
+              "quote": "CP20420 Crosspoint FPGA CMOS HI: SEU~12.5 SEL 15-26.6",
+              "page": 4
+            },
+            {
+              "quote": "Figure 4 shows the SEU LETth to be ~12.5.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 26.6,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; 1 MHz, 5 V",
+          "source_quotes": [
+            {
+              "quote": "All samples tested of this device latched up at an LET of 26.6. Since no LET values between 15 and 26.6 could be attained due to mounting constraints, the latchup threshold lies between those two values.",
+              "page": 8
+            },
+            {
+              "quote": "CP20420 Crosspoint FPGA CMOS HI: SEU~12.5 SEL 15-26.6",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SEL threshold is bracketed between LET 15 and 26.6; 26.6 is the LET at which all samples latched up, so it is an upper bound on the threshold, not a measured threshold",
+        "SEU LETth is given as approximate (~12.5)"
+      ],
+      "notes": "Category 4: NOT recommended for spaceflight (destructive latchup at low LET)."
+    },
+    {
+      "part_number": "88C20",
+      "manufacturer": "National Semiconductor (NSC)",
+      "function": "Driver",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 11.3,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "88C20 NSC Driver CMOS HI: SEU~11.3 SEL>120",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "88C20 NSC Driver CMOS HI: SEU~11.3 SEL>120",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SEU LETth is given as approximate (~11.3)"
+      ],
+      "notes": "No discussion section; table row is the only source."
+    },
+    {
+      "part_number": "88C30",
+      "manufacturer": "National Semiconductor (NSC)",
+      "function": "Receiver",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "88C30 NSC Receiver CMOS HI: SEU>120 SEL>120",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "88C30 NSC Receiver CMOS HI: SEU>120 SEL>120",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "No discussion section; table row is the only source."
+    },
+    {
+      "part_number": "SPT7922",
+      "manufacturer": "Signal Processing Technologies",
+      "function": "16-bit Analog-to-Digital Converter",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 3.4,
+          "saturated_xs_cm2": 0.0015,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2; DUT operated in step with a reference; SEU defined as |Vd-Vr| > 55 mV with a +/-4 V peak-to-peak sine input",
+          "source_quotes": [
+            {
+              "quote": "SPT7922 Signal Processing Technologies 16-bit ADC Bipolar HI: SEU<3.4 SEL>120",
+              "page": 4
+            },
+            {
+              "quote": "Figure 3 shows the SEU LETth to be < 3.4 with a maximum device cross section of ~1.5E-03cm2.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "saturated_xs_cm2": 1e-07,
+          "xs_basis": "cm2/device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Heavy ion, BNL SEUTF tandem Van de Graaff, room temperature, in vacuum; ions C-12/F-19/Cl-35/Ni-58/I-127/Au-197, intermediate LETs by angling the DUT; LETth defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "The SEL LETth was > 120 at a cross section of 1E-07cm2.",
+              "page": 7
+            },
+            {
+              "quote": "SPT7922 Signal Processing Technologies 16-bit ADC Bipolar HI: SEU<3.4 SEL>120",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SEU maximum cross section ~1.5E-03 cm2 is approximate and read from Figure 3 by the authors",
+        "the SEL 1E-07 cm2 figure accompanies a 'no latchup up to LET 120' statement and is therefore a limiting cross section, not a measured saturated one"
+      ],
+      "notes": "Category 3 (fairly soft, use with caution)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Emitted 33 parts[] entries against parts_claimed_by_index = 31. The index collapses 'ODL200 TX/REC' and 'Hot Rod TX/REC' into one entry each; the document's summary table lists TX and REC as separate rows with separate (and for ODL200, materially different) heavy-ion data, so they are emitted separately.",
+      "Part-number differences vs the index: doc=LM139 index=LM139A; doc=Mongoose index='Mongoose I (R3000)'; doc=AT22V10 index='AT22V10 PAL'; doc=ODL200 TX / ODL200 REC index='ODL200 TX/REC'; doc='Hot Rod TX' / 'Hot Rod REC' index='Hot Rod TX/REC'.",
+      "Cross-section curves for most parts appear only in Figures 1-7; no figure values were read off. Only cross sections stated in prose or in the summary table are recorded.",
+      "LETth in this document is defined as the minimum LET causing an effect at a fluence of 1E7 particles/cm2, not as a Weibull onset parameter.",
+      "All ion energies and LETs are described by the authors as nominal, due to beam variance across multiple test dates in the calendar year."
+    ],
+    "parts_claimed_by_index": 31
+  }
+}

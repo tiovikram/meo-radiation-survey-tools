@@ -1,0 +1,84 @@
+{
+  "document": {
+    "reference": "B111600c.pdf",
+    "title": "Heavy Ion Single Event Latchup (SEL) Test Results for the Maxim CMOS Switch (MAX4503)",
+    "date": "2000-11-29",
+    "document_number": null,
+    "authors": ["Jim Howard", "Ray Ladbury", "Anthony Sanders", "Hak Kim"],
+    "test_facility": "Brookhaven National Laboratory Single Event Upset Test Facility",
+    "modality": "text",
+    "pages": 2
+  },
+  "parts": [
+    {
+      "part_number": "MAX4503",
+      "manufacturer": "Maxim",
+      "function": "CMOS Switch",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 42.7,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 42.7,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature, VCC = 3.6 V, dc input switched to 2.15 V, switching voltage 3.3 V, 200 Hz; normal and angled incidence to reach LET 26.2-42.7 MeV-cm2/mg; fluence at least 1e7 ions/cm2 per condition",
+          "source_quotes": [
+            {"quote": "The devices were exposed to a fluence of 107 particles/cm2 of Iodine ions with no single event transients or latchup. The Maxim CMOS Switch (MAX4503) is considered to have an LET threshold for transients and latchup greater than 42.7 MeV-cm2/mg.", "page": 2},
+            {"quote": "A fluence of at least 1x107 ions/cm2 was used at each test condition. The input voltage conditions were evaluated at a number of values of Linear Energy Transfer (LET). Testing was done with normal and angled incident ions to achieve an LET range of 26.2 to 42.7 MeV-cm2/mg.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 37.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature, VCC = 3.6 V, dc input 2.15 V, switching 3.3 V at 200 Hz; latchup-oriented test, transients not characterised",
+          "source_quotes": [
+            {"quote": "It should be noted that at LET values of 37 and greater, transients on the output were beginning to appear. As this was only a latchup test, details of the transients were not investigated. However, with an LET threshold of 37, the event rate should be very small.", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Internal contradiction: the same Results section states an 'LET threshold for transients and latchup greater than 42.7 MeV-cm2/mg' and also that transients appeared at LET 37 and greater. The SET record uses the 37 upper bound; the >42.7 claim covers latchup only.",
+        "Limiting SEL cross-section 1e-7 cm2/device derived as 1/fluence from the stated 1e7 ions/cm2 exposure with no latchup (v2.7 rule); the report does not state a cross-section.",
+        "Ion table lists Ni (LET 26.2) and Br (LET 37) but the Results text says Iodine ions were used; ion identity for the highest-LET runs is inconsistent."
+      ],
+      "notes": "Report is marked DRAFT. Device categorised as GSFC Category 2. Test conditions are described as application-specific and 'not for general usage'."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Document is marked DRAFT on every page.",
+      "Ion/LET table and narrative disagree on which ion produced the highest LET points."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

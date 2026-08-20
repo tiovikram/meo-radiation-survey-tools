@@ -1,0 +1,67 @@
+{
+  "document": {
+    "reference": "G2005_SG1524_TID.pdf",
+    "title": "Total Ionizing Dose Test: SG1524 Regulating Pulse Width Modulator (Linfinity)",
+    "date": "2005-12-19",
+    "document_number": "G2005_SG1524_TID",
+    "authors": ["Stephen Buchner", "Anthony Phan", "Hak Kim"],
+    "test_facility": "Co60 gamma ray source, NASA Goddard Space Flight Center",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "SG1524BJ",
+      "manufacturer": "Linfinity",
+      "function": "Voltage Mode PWM (Regulating Pulse Width Modulator)",
+      "technology": "Bipolar",
+      "lot_date_code": "4B0430P",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Reference voltage Vref (spec 5.05-5.15 V); irradiated under bias per Fig. 1 (VCC = 15 V)",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All electrical parametric values were within specifications up to 100 krad(Si) except for the reference voltage, which went out of specification between 20 and 30 krad(Si).", "page": 4},
+            {"quote": "Vref (V) 5.05 5.15 5.09 0.01 5.10 0.005 5.13 0.12 5.16 0.03 5.20 0.05 5.23 0.04 5.27 0.05", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All measured parameters other than Vref (ICC, Vout-High, period, pulse width, clock out, ramp levels, output drive, line regulation); irradiated under bias per Fig. 1",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All electrical parametric values were within specifications up to 100 krad(Si) except for the reference voltage, which went out of specification between 20 and 30 krad(Si).", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Dose-level lists disagree: Table I gives '5,10,15,20,30, 40, 50, 75, 100' krad while Section 3 and the Table II column headers give 0, 10, 20, 30, 50, 70, 100 krad. Table II (the actual data) was used.",
+        "Bias figure caption reads 'Radiation Bias Circuit for the UT1524 PWM' while the part under test is SG1524BJ; both figures are numbered 'Fig. 1'.",
+        "Full part number SG1524BJ/883B / 5962-8764501EA in Table I vs case marking '5962-764501EA' - one digit differs on the case marking."
+      ],
+      "notes": "5 parts tested: SN 1 control, SN 2-5 irradiated. No annealing step reported. 100 krad was the last dose point, so the non-Vref parameters give a lower bound only."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

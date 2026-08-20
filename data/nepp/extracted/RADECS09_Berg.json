@@ -1,0 +1,130 @@
+{
+  "document": {
+    "reference": "RADECS09_Berg.pdf",
+    "title": "Enhancing Observability of Signal Composition and Error Signatures during Dynamic SEE Analog to Digital Device Testing",
+    "date": null,
+    "document_number": "RADECS09_Berg",
+    "authors": ["M. Berg", "S. Buchner", "H. Kim", "M. Friendlich", "C. Perez", "A. Phan", "C. Seidleck", "K. LaBel", "K. Kruckmeyer"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 25 MeV/u tune, room temperature",
+    "modality": "text",
+    "pages": 10
+  },
+  "parts": [
+    {
+      "part_number": "ADS5424",
+      "manufacturer": "Texas Instruments",
+      "function": "14-bit analog-to-digital converter (successive approximation)",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 41.2,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Heavy ion, LET 41.2 MeV*cm2/mg, room temperature, Four Point (FP) dynamic test scheme; output distorted at T+170 ns, recovered without intervention after 2.036 us",
+          "source_quotes": [
+            {"quote": "Fig. 9: SEU producing distorted ADC output at T+170ns. Signal eventually recovered to its expected value during the test after 2.036us. Internal ADC SEFI is most likely due to digital clock upset or PLL fault. LET=41.2MeV*cm2/mg.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 41.2,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Heavy ion, LET 41.2 MeV*cm2/mg; SEU-induced amplitude stretch with no phase shift; code deviations from expected values in the burst range 550 to 750 codes",
+          "source_quotes": [
+            {"quote": "Fig. 10: SEU causing amplitude stretch with no phase shift in the TI ADS5424. Most of the SEU amplitude code variations from expected values in this burst range from 550 to 750. LET=41.2MeV*cm2/mg.", "page": 7},
+            {"quote": "Fig. 11: SEU causing temporary phase shift in the TI ADS5424.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Heavy ion, LET 2.5 MeV*cm2/mg (lowest LET tested); SEU bursts still observed, at much lower frequency than at LET 41.2",
+          "source_quotes": [
+            {"quote": "LETs ranged from 2.5MeV*cm2/mg to 60MeV*cm2/mg.", "page": 7},
+            {"quote": "Fig. 12: Histogram of binned SEU burst lengths for LET=2.5MeVcm2/mg. Event frequencies are normalized by radiation particles per area and are hence error cross sections.", "page": 7},
+            {"quote": "As expected, the frequency of all bursts are much lower for an LET of 2.5 MeV*cm2/mg (Fig. 12) than 41.2 MeV*cm2/mg (Fig. 13).", "page": 7}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "This is a test-methodology paper. All cross-section values appear only as histogram/plot axes (Figs. 12, 13, 15); no numeric cross section is stated in the text, so none is recorded.",
+        "Distortion cross section is said to saturate at 'at-least 20 MeV*cm2/mg' but no saturated cross-section value is given.",
+        "Cross sections are grouped for both DUTs in some figures; per-device attribution beyond the figure captions is not always possible."
+      ],
+      "notes": "Tested with the REAG Low Cost Digital Tester (LCDT) using the Four Point (FP) windowing scheme; flux 1e3-1e4 particles/cm2/s."
+    },
+    {
+      "part_number": "ADC14155",
+      "manufacturer": "National Semiconductor",
+      "function": "14-bit pipelined analog-to-digital converter",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 41.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Heavy ion, LET 41.5 MeV*cm2/mg, 25 MHz input frequency, room temperature; loss of ADC output signal composition",
+          "source_quotes": [
+            {"quote": "Fig. 14: Example of loss of signal composition in the ADC14155 due to a SEE frequency was 25MHz. LET=41.5MeVcm2/mg.", "page": 8}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Only one LET-specific result is attributed to this device by name in the text; the remaining figures aggregate both DUTs.",
+        "No cross-section numbers are stated in text for this device."
+      ],
+      "notes": "Tested alongside the ADS5424 at TAMU with the FP scheme; LET range tested 2.5 to 60 MeV*cm2/mg."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "part number differs from index: doc=ADS5424 (Texas Instruments 14-bit ADC) index=ADS5483. The document names ADS5424 consistently (abstract, Section II.C, Section V, figure captions).",
+      "Methodology paper: no tabulated cross sections, LET thresholds or Weibull fits are given; extraction is limited to the LET values quoted in narrative and figure captions."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

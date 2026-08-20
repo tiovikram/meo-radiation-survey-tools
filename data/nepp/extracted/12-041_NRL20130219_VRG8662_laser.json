@@ -1,0 +1,113 @@
+{
+  "document": {
+    "reference": "12-041_NRL20130219_VRG8662_laser.pdf",
+    "title": "Pulsed-laser Test Report of the VRG8662 Linear Regulator",
+    "date": "2013-02-19",
+    "document_number": "12-041",
+    "authors": ["Dakai Chen", "Michael Campola", "Ted Wilcox", "Anthony Phan", "Sana Rezgui"],
+    "test_facility": "Naval Research Laboratory pulsed YLF laser (590 nm, 1/e penetration depth 2 um, 1.7 um beam diameter)",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "VRG8662",
+      "manufacturer": "Aeroflex Plainview (RH1086 die)",
+      "function": "Positive adjustable low dropout voltage regulator, 1.0 A, Vout adjustable down to 1.25 V",
+      "technology": "Bipolar",
+      "lot_date_code": "1890, 1891",
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "High dose rate qualification level cited from the part qualification; no TID testing was performed in this report",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The part is total dose qualified at high dose rate to 100 krad(Si), and qualified at low dose rate (0.01 rad(Si)/s) to 50 krad(Si).", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "Low dose rate qualification level cited from the part qualification; no TID testing was performed in this report",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The part is total dose qualified at high dose rate to 100 krad(Si), and qualified at low dose rate (0.01 rad(Si)/s) to 50 krad(Si).", "page": 1}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 5.3,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Pulsed laser at die location L2; Vin = 5 V, Vout = 1.5 V, Iout = 0.1 A, room temperature, DC operation. No SET observed at 1.76 pJ, so the threshold is above the equivalent-LET conversion of that energy (5.3) - lower edge of the reported bracket.",
+          "source_quotes": [
+            {"quote": "Figure 10 shows a SET at region L2 with laser energy of 17.6 pJ. We could not observe any SET at the next highest optical density setting for laser energy of 1.76 pJ. Therefore, the energy threshold is between 1.76 and 17.6 pJ, which approximately corresponds to equivalent heavy ion LETs of 5.3 and 53 MeV·cm2/mg.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 53.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Pulsed laser at die location L2; Vin = 5 V, Vout = 1.5 V, Iout = 0.1 A, room temperature. SET was observed at 17.6 pJ, so the threshold is at or below the equivalent-LET conversion of that energy (53) - upper edge of the reported bracket.",
+          "source_quotes": [
+            {"quote": "Figure 10 shows a SET at region L2 with laser energy of 17.6 pJ. We could not observe any SET at the next highest optical density setting for laser energy of 1.76 pJ. Therefore, the energy threshold is between 1.76 and 17.6 pJ, which approximately corresponds to equivalent heavy ion LETs of 5.3 and 53 MeV·cm2/mg.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Equivalent heavy-ion LET values are a laser-energy-to-LET correlation from prior empirical data (Buchner et al., TNS 2006), not measured ion thresholds. The report explicitly warns they are 'meant to provide a general indication of the nodal sensitivity' and that overlayer metallization, feature size, sensitive volume dimensions and doping profile can all cause deviations.",
+        "Pulsed-laser testing yields no cross sections; none are reported.",
+        "Sample size is one device, but two lot date codes (1890, 1891) are listed.",
+        "Worst-case SET pulse width is stated as 70 us, an unusually long value for an LDO transient; it is reported identically in both the Results and the Conclusion, so it is at least internally consistent.",
+        "Sensitive locations L1-L5 are named but only L2, L4 and L5 have figures; no per-location threshold is given for any location other than L2."
+      ],
+      "notes": "Worst-case SET: amplitude 1.2 V, pulse width 70 us, at Vin = 5 V, Vout = 1.5 V, Iout = 0.1 A, laser energy 176 pJ, from regions L1/L2/L3 (similar die region, similar SET characteristics). SETs at L4 and L5 were comparably smaller. Electronic load and 50 ohm resistor loads gave negligibly different SETs, the electronic load producing a sharper falling edge. No total dose testing was performed here; the two tid[] entries are qualification heritage quoted in the device description."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

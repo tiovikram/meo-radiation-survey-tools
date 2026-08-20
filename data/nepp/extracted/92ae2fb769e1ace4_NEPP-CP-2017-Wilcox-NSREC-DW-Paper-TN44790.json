@@ -1,0 +1,238 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/29090/NEPP-CP-2017-Wilcox-NSREC-DW-Paper-TN44790.pdf",
+    "title": "An Improved SEL Test of the ADV212 Video Codec",
+    "date": "2017-07-28",
+    "document_number": "NEPP-CP-2017-Wilcox-NSREC-DW-Paper-TN44790",
+    "authors": ["Edward P. Wilcox", "Michael J. Campola", "Seshagiri Nadendla", "Madhusudan Kadari", "Robert A. Gigliuto"],
+    "test_facility": "Texas A&M University Cyclotron (15 MeV/amu tune), 2013 and 2016 campaigns",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "ADV212BBCZ",
+      "manufacturer": "Analog Devices",
+      "function": "Single-chip JPEG2000 video/image compression codec",
+      "technology": "180 nm CMOS, 144-ball BGA with gold bond wires",
+      "lot_date_code": "1216 & 1220",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 1.3,
+          "let_threshold_upper_mev_cm2_mg": 2.7,
+          "saturated_xs_cm2": 2.37e-2,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": 1.3, "w": 990.0, "s": 0.723},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "2013 campaign, Texas A&M 15 MeV/amu, nominal bias (1.5 V core, 2.5 V IO), room temperature, manual test operation (run ended at first observed SEL); LETs up to 85.4 MeV-cm2/mg",
+          "source_quotes": [
+            {"quote": "Critically, the threshold for latchup events was determined to be a linear energy transfer (LET) of between 1.3 and 2.7 MeV-cm2/mg, far below the typical mission radiation requirements.", "page": 2},
+            {"quote": "Weibull parameters: LET Threshold > 1.3 MeV-cm2/mg; Limiting Cross Section = 2.37x10-2cm2; Shape = 0.723; Width=990  [Figure 2]", "page": 2},
+            {"quote": "Figure 2. SEL cross-section with Weibull curve fit and parameters", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 4.13e-2,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": 0.1, "w": 10.99, "s": 2.42},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "2016 campaign with automated latchup detection/recovery and external optical shutter; N/Ne/Ar/Ag/Xe/Ho/Au ions (LET 1.3-86.3), flux typically 100-200 p/cm2/s (up to 500-1000 at low LET), effective fluence 2e4 to 5e5 p/cm2 per run; recoverable SEL",
+          "source_quotes": [
+            {"quote": "Single-event latchups were detected with an LET as low as 1.3 MeV-cm2/mg and no threshold was found where the device could operate without latchup.", "page": 3},
+            {"quote": "Weibull Parameters: LET Threshold = 0.1 MeV-cm2/mg; Limiting Cross Section = 4.13x10-2cm2; Shape = 2.42; Width = 10.99  [Figure 4]", "page": 3},
+            {"quote": "Figure 4. Chart of SEL, CRC, and SEFI events vs. LET", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 42.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "IRREVERSIBLY DESTRUCTIVE SEL, 2016 campaign. Not observed at or below LET 42.8 (>1000 recover cycles survived at 42.8, two lot date codes). Destructive at Au 86.3 after 105 latch/recovery cycles; at Ho 70.0 on a replacement part; at Xe 52.3 after 1000 + 896 cycles; and after only 7 SEL at Au 86.3 with a 10 s cool-down between cycles. Damaged parts remained commandable but produced a constant stream of frame errors and still failed two weeks later.",
+          "source_quotes": [
+            {"quote": "A risk of failure exists, but only for particles with an LET > 42.8 MeV-cm2/mg.", "page": 4},
+            {"quote": "Newly observed on this test were irreversibly-destructive events. These destructive SEL were found at high LET (above 42.8 MeV-cm2/mg). The first was discovered when testing with gold ions (LET of 86.3 MeV-cm2/mg). A relatively short run of 105 latchup and recovery cycles was completed, but the part could not be recovered afterwards.", "page": 3},
+            {"quote": "A new device was inserted into the tester, and it failed after just 7 SEL when exposed to gold ions at an LET of 86.3 MeV-cm2/mg. All damaged parts were retested two weeks after irradiation and still failed to operate without error.", "page": 3},
+            {"quote": "A continuous run with over 1000 detected and recovered SEL was performed at an LET of 42.8 MeV-cm2/mg to demonstrate the ability of the ADV212 to recover successfully from a large number of latchup events without apparent damage. An additional lot-date code was tested and also passed this test.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-2,
+          "xs_at_let_mev_cm2_mg": 2.7,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "CRC frame errors (image-frame mismatch against the golden part), 2016 campaign, Ne ion, nominal bias, room temperature; read from Figure 4",
+          "source_quotes": [
+            {"quote": "Figure 4. Chart of SEL, CRC, and SEFI events vs. LET", "page": 3},
+            {"quote": "Other error signatures observed during testing included cyclic-redundancy check errors (CRC) during data processing of the image frame and SEFIs that did not cause the high current levels indicative of a latchup. Except at very low LET, these events occurred less often than the SEL events and are presented in Fig. 4.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3e-3,
+          "xs_at_let_mev_cm2_mg": 13.0,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "CRC frame errors, 2016 campaign, Ar ion (LET 13.0), nominal bias, room temperature; read from Figure 4",
+          "source_quotes": [
+            {"quote": "Figure 4. Chart of SEL, CRC, and SEFI events vs. LET", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-4,
+          "xs_at_let_mev_cm2_mg": 1.3,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEFI without the high-current signature of latchup, 2016 campaign, N ion (LET 1.3); read from Figure 4",
+          "source_quotes": [
+            {"quote": "Figure 4. Chart of SEL, CRC, and SEFI events vs. LET", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-3,
+          "xs_at_let_mev_cm2_mg": 42.8,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEFI without the high-current signature of latchup, 2016 campaign, Ag ion (LET 42.8); read from Figure 4",
+          "source_quotes": [
+            {"quote": "Figure 4. Chart of SEL, CRC, and SEFI events vs. LET", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-3,
+          "xs_at_let_mev_cm2_mg": 86.3,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEFI without the high-current signature of latchup, 2016 campaign, Au ion (LET 86.3); read from Figure 4",
+          "source_quotes": [
+            {"quote": "Figure 4. Chart of SEL, CRC, and SEFI events vs. LET", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "the four SEFI records and two SEU/CRC records are read from Figure 4, plot only, 5-decade log axis at small published size; values given to 1 significant figure only and are uncertain to roughly a factor of 2",
+        "saturated_xs_cm2 values (2.37e-2 for 2013, 4.13e-2 for 2016) are Weibull-fit limiting cross sections printed on Figures 2 and 4, not directly observed plateaux; the 2016 measured points do approach the fit asymptote above ~40 MeV-cm2/mg",
+        "the 2013 and 2016 SEL data sets DISAGREE by more than an order of magnitude in cross section below LET 10 MeV-cm2/mg, and their fitted thresholds differ (>1.3 vs 0.1 MeV-cm2/mg); the paper attributes this to manual vs automated event detection and treats the 2016 (higher) data as the correct result. Both are recorded; they are the SAME device, not independent findings.",
+        "the 2013 Weibull fit prints 'LET Threshold > 1.3' — recorded as weibull.l0 = 1.3 although the fit form states it as a bound",
+        "recoverable SEL and destructive SEL at overlapping LETs are alternative outcomes of the same exposure, not two independent effects",
+        "xs_basis not stated; cross sections are per device",
+        "CREME96 rate estimates (705 km polar, 100 mil Al, quiet solar minimum), Table III: recoverable SEL 2.94e-1 /device/day (older manual data 1.28e-2), destructive SEL 4.97e-5 /device/day (older data 0), CRC frame error 16.3 /device/day; worst-day estimates 621 SEL/device/day and 40,200 CRC frame errors/device/day. Rates have no schema slot.",
+        "heritage: prior 63 MeV proton testing of the related ADV202 [Poivey et al.] showed substantial SEFI sensitivity without a corresponding current increase — a different part, not recorded in parts[]",
+        "shutter validation runs to 1e7 /cm2 with the shutter closed produced no errors of any type (instrument check, not a device result)"
+      ],
+      "notes": "Parts were nitric-acid decapsulated to expose the die. Test used a Xilinx ML510 board driving a pair of ADV212s (one irradiated, one golden), PRBS input simulating a 1000x1000 pixel frame at ~30 fps, compression level 20, CRC comparison of outputs. Nominal bias 1.5 V core / 2.5 V IO, room temperature. The 2016 setup added on-board over-current/bad-frame detection with automatic power cycling (recovery in as little as 200 ms) and a Thorlabs SH1 optical shutter (closes in <30 ms) to gate the beam during recovery; facility fluence was corrected for shutter-closed time."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Two heavy-ion campaigns (2013 and 2016) on the same part give materially different SEL cross sections; both are recorded as separate see[] entries with a cross-reference flag so the reducer does not treat them as independent evidence."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

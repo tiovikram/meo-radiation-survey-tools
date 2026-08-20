@@ -1,0 +1,673 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/docs/tasks/040-Microelectronics-Nonvolatile-Memory/NEPP-NASA-TM-23-009-MTFDHBK256TDP-2024Jan-20240001937.pdf",
+    "title": "Single-Event Effects Test Report Micron MTFDHBK256TDP-1AT12AIYY NVMe Solid-State Drive",
+    "date": "2024-01-27",
+    "document_number": "NASA/TM-20240001937 (REAG 23-009)",
+    "authors": [
+      "Edward P. Wilcox"
+    ],
+    "test_facility": "Massachusetts General Hospital Francis H. Burr Proton Therapy Center, 200 MeV protons; NASA GSFC Radiation Effects Facility (gamma, screening only)",
+    "modality": "text",
+    "pages": 16
+  },
+  "parts": [
+    {
+      "part_number": "MTFDHBK256TDP-1AT12AIYY",
+      "manufacturer": "Micron",
+      "function": "256 GB NVMe solid state drive (2100AI/AT family), M.2 2230",
+      "technology": "NAND Flash, triple level cell (TLC)",
+      "lot_date_code": "3BA22",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 18.6,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Gamma irradiation of a SINGLE device (NOT one of the proton-tested parts) at the NASA GSFC Radiation Effects Facility, prior to the proton campaign. Actively biased, running a continuous series of read loops with a rewrite every 5 krad. The device functioned normally at 18.6 krad(Si). Explicitly NOT a full TID characterisation - a screening exposure to confirm the parts would survive the proton dose.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "It is worth noting that a single device (not one tested with protons) was exposed to 18.6 krad(Si) of gamma irradiation at the NASA GSFC Radiation Effects Facility prior to testing. The device was actively biased and performed a continuous series of read loops with a rewrite every 5 krad. A full TID characterization was not performed, and only a single device was exposed. The intent was to ensure that low amount of TID received from the protons was unlikely to render the part untestable. The device functioned normally at 18.6 krad(Si). Based on this, it is considered unlikely that TID played a role in device failures during proton testing. The highest fluence put on any one part during proton testing was equivalent to 3.66 krad(Si).",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 3.66,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated INCIDENTALLY during the 200 MeV proton SEE runs. 'The highest fluence put on any one part during proton testing was equivalent to 3.66 krad(Si).' This is not a TID characterisation; the report cites it to argue TID did not cause the observed failures.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "It is worth noting that a single device (not one tested with protons) was exposed to 18.6 krad(Si) of gamma irradiation at the NASA GSFC Radiation Effects Facility prior to testing. The device was actively biased and performed a continuous series of read loops with a rewrite every 5 krad. A full TID characterization was not performed, and only a single device was exposed. The intent was to ensure that low amount of TID received from the protons was unlikely to render the part untestable. The device functioned normally at 18.6 krad(Si). Based on this, it is considered unlikely that TID played a role in device failures during proton testing. The highest fluence put on any one part during proton testing was equivalent to 3.66 krad(Si).",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 2.46,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated INCIDENTALLY by device #6 during its two UNBIASED 2.14e10 cm-2 proton runs (total 4.28e10 cm-2). The device operated nominally afterwards. Not a TID characterisation.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Device #6 was irradiated twice to 2.14x1010cm-2 (total 4.28x1010cm-2) in a completely unpowered and disconnected condition, more than any other device was tested to while actively reading and writing. The device was subsequently powered up and operated nominally. The total ionizing dose from these two runs totals approximately 2.46 krad(Si).",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; DERIVED as 1/MFTF (events / total biased fluence) from Table II",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 4.672897196261683e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Device Micron_2, 200 MeV protons at MGH, flux ~1e8 cm-2 s-1, 3.5 V supply, ambient temperature, repeated write-read of 1 GB pseudorandom data to 1024 random 1 MB locations. 2 timeout events over a total biased fluence of 4.28e+09 cm-2, mean fluence to failure 2.14e+09 cm-2. Tested until an unrecoverable error occurred: Yes. Timeout events include both recoverable (cleared by an autonomous power cycle) and unrecoverable events.",
+          "source_quotes": [
+            {
+              "quote": "Table II. Events observed by device\n Device #   Total Timeout Events   Total Biased Fluence   MFTF   Tested until unrecoverable error occurred?\n Micron_2    2   4.28E+09   2.14E+09   Yes\n Micron_3    7   6.97E+09   9.96E+08   Yes\n Micron_4    4   8.82E+09   2.21E+09   Yes\n Micron_5   14   1.46E+10   1.04E+09   Yes\n Micron_6   13   2.06E+10   1.58E+09   No\n Micron_7    9   2.38E+10   1.98E+09   No\n Micron_8    9   1.26E+10   9.42E+08   No\n sum        58      9E+10   1.56E+09",
+              "page": 10
+            },
+            {
+              "quote": "Error signatures always appeared as the sudden failure of a commanded read or write operation. After three seconds without response from the hardware, the software considered the operation to have timed out. In many cases, the autonomous power supply cycling would clear the event and the testing could resume - these are binned as recoverable events. Devices 2-5 were all tested until unrecoverable failures were observed. As with the recoverable events, a power cycle was initiated, and while the device appeared operational again, subsequent write operations failed immediately.",
+              "page": 9
+            },
+            {
+              "quote": "Facility: Massachusetts General Hospital Francis H. Burr Proton Therapy Center\nType of Radiation: Protons\nFacility Configuration: 200 MeV\nFlux: Approximately 1x108cm-2s-1.\nFluence: Testing was generally conducted until failure. In the case of recoverable failures the beam was paused until recovery.\nBeams / LET: 200 MeV protons",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; DERIVED as 1/MFTF (events / total biased fluence) from Table II",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.0040160642570282e-09,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Device Micron_3, 200 MeV protons at MGH, flux ~1e8 cm-2 s-1, 3.5 V supply, ambient temperature, repeated write-read of 1 GB pseudorandom data to 1024 random 1 MB locations. 7 timeout events over a total biased fluence of 6.97e+09 cm-2, mean fluence to failure 9.96e+08 cm-2. Tested until an unrecoverable error occurred: Yes. Timeout events include both recoverable (cleared by an autonomous power cycle) and unrecoverable events.",
+          "source_quotes": [
+            {
+              "quote": "Table II. Events observed by device\n Device #   Total Timeout Events   Total Biased Fluence   MFTF   Tested until unrecoverable error occurred?\n Micron_2    2   4.28E+09   2.14E+09   Yes\n Micron_3    7   6.97E+09   9.96E+08   Yes\n Micron_4    4   8.82E+09   2.21E+09   Yes\n Micron_5   14   1.46E+10   1.04E+09   Yes\n Micron_6   13   2.06E+10   1.58E+09   No\n Micron_7    9   2.38E+10   1.98E+09   No\n Micron_8    9   1.26E+10   9.42E+08   No\n sum        58      9E+10   1.56E+09",
+              "page": 10
+            },
+            {
+              "quote": "Error signatures always appeared as the sudden failure of a commanded read or write operation. After three seconds without response from the hardware, the software considered the operation to have timed out. In many cases, the autonomous power supply cycling would clear the event and the testing could resume - these are binned as recoverable events. Devices 2-5 were all tested until unrecoverable failures were observed. As with the recoverable events, a power cycle was initiated, and while the device appeared operational again, subsequent write operations failed immediately.",
+              "page": 9
+            },
+            {
+              "quote": "Facility: Massachusetts General Hospital Francis H. Burr Proton Therapy Center\nType of Radiation: Protons\nFacility Configuration: 200 MeV\nFlux: Approximately 1x108cm-2s-1.\nFluence: Testing was generally conducted until failure. In the case of recoverable failures the beam was paused until recovery.\nBeams / LET: 200 MeV protons",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; DERIVED as 1/MFTF (events / total biased fluence) from Table II",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 4.5248868778280545e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Device Micron_4, 200 MeV protons at MGH, flux ~1e8 cm-2 s-1, 3.5 V supply, ambient temperature, repeated write-read of 1 GB pseudorandom data to 1024 random 1 MB locations. 4 timeout events over a total biased fluence of 8.82e+09 cm-2, mean fluence to failure 2.21e+09 cm-2. Tested until an unrecoverable error occurred: Yes. Timeout events include both recoverable (cleared by an autonomous power cycle) and unrecoverable events.",
+          "source_quotes": [
+            {
+              "quote": "Table II. Events observed by device\n Device #   Total Timeout Events   Total Biased Fluence   MFTF   Tested until unrecoverable error occurred?\n Micron_2    2   4.28E+09   2.14E+09   Yes\n Micron_3    7   6.97E+09   9.96E+08   Yes\n Micron_4    4   8.82E+09   2.21E+09   Yes\n Micron_5   14   1.46E+10   1.04E+09   Yes\n Micron_6   13   2.06E+10   1.58E+09   No\n Micron_7    9   2.38E+10   1.98E+09   No\n Micron_8    9   1.26E+10   9.42E+08   No\n sum        58      9E+10   1.56E+09",
+              "page": 10
+            },
+            {
+              "quote": "Error signatures always appeared as the sudden failure of a commanded read or write operation. After three seconds without response from the hardware, the software considered the operation to have timed out. In many cases, the autonomous power supply cycling would clear the event and the testing could resume - these are binned as recoverable events. Devices 2-5 were all tested until unrecoverable failures were observed. As with the recoverable events, a power cycle was initiated, and while the device appeared operational again, subsequent write operations failed immediately.",
+              "page": 9
+            },
+            {
+              "quote": "Facility: Massachusetts General Hospital Francis H. Burr Proton Therapy Center\nType of Radiation: Protons\nFacility Configuration: 200 MeV\nFlux: Approximately 1x108cm-2s-1.\nFluence: Testing was generally conducted until failure. In the case of recoverable failures the beam was paused until recovery.\nBeams / LET: 200 MeV protons",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; DERIVED as 1/MFTF (events / total biased fluence) from Table II",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 9.615384615384616e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Device Micron_5, 200 MeV protons at MGH, flux ~1e8 cm-2 s-1, 3.5 V supply, ambient temperature, repeated write-read of 1 GB pseudorandom data to 1024 random 1 MB locations. 14 timeout events over a total biased fluence of 1.46e+10 cm-2, mean fluence to failure 1.04e+09 cm-2. Tested until an unrecoverable error occurred: Yes. Timeout events include both recoverable (cleared by an autonomous power cycle) and unrecoverable events.",
+          "source_quotes": [
+            {
+              "quote": "Table II. Events observed by device\n Device #   Total Timeout Events   Total Biased Fluence   MFTF   Tested until unrecoverable error occurred?\n Micron_2    2   4.28E+09   2.14E+09   Yes\n Micron_3    7   6.97E+09   9.96E+08   Yes\n Micron_4    4   8.82E+09   2.21E+09   Yes\n Micron_5   14   1.46E+10   1.04E+09   Yes\n Micron_6   13   2.06E+10   1.58E+09   No\n Micron_7    9   2.38E+10   1.98E+09   No\n Micron_8    9   1.26E+10   9.42E+08   No\n sum        58      9E+10   1.56E+09",
+              "page": 10
+            },
+            {
+              "quote": "Error signatures always appeared as the sudden failure of a commanded read or write operation. After three seconds without response from the hardware, the software considered the operation to have timed out. In many cases, the autonomous power supply cycling would clear the event and the testing could resume - these are binned as recoverable events. Devices 2-5 were all tested until unrecoverable failures were observed. As with the recoverable events, a power cycle was initiated, and while the device appeared operational again, subsequent write operations failed immediately.",
+              "page": 9
+            },
+            {
+              "quote": "Facility: Massachusetts General Hospital Francis H. Burr Proton Therapy Center\nType of Radiation: Protons\nFacility Configuration: 200 MeV\nFlux: Approximately 1x108cm-2s-1.\nFluence: Testing was generally conducted until failure. In the case of recoverable failures the beam was paused until recovery.\nBeams / LET: 200 MeV protons",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; DERIVED as 1/MFTF (events / total biased fluence) from Table II",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 6.329113924050633e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Device Micron_6, 200 MeV protons at MGH, flux ~1e8 cm-2 s-1, 3.5 V supply, ambient temperature, repeated write-read of 1 GB pseudorandom data to 1024 random 1 MB locations. 13 timeout events over a total biased fluence of 2.06e+10 cm-2, mean fluence to failure 1.58e+09 cm-2. Tested until an unrecoverable error occurred: No. Timeout events include both recoverable (cleared by an autonomous power cycle) and unrecoverable events.",
+          "source_quotes": [
+            {
+              "quote": "Table II. Events observed by device\n Device #   Total Timeout Events   Total Biased Fluence   MFTF   Tested until unrecoverable error occurred?\n Micron_2    2   4.28E+09   2.14E+09   Yes\n Micron_3    7   6.97E+09   9.96E+08   Yes\n Micron_4    4   8.82E+09   2.21E+09   Yes\n Micron_5   14   1.46E+10   1.04E+09   Yes\n Micron_6   13   2.06E+10   1.58E+09   No\n Micron_7    9   2.38E+10   1.98E+09   No\n Micron_8    9   1.26E+10   9.42E+08   No\n sum        58      9E+10   1.56E+09",
+              "page": 10
+            },
+            {
+              "quote": "Error signatures always appeared as the sudden failure of a commanded read or write operation. After three seconds without response from the hardware, the software considered the operation to have timed out. In many cases, the autonomous power supply cycling would clear the event and the testing could resume - these are binned as recoverable events. Devices 2-5 were all tested until unrecoverable failures were observed. As with the recoverable events, a power cycle was initiated, and while the device appeared operational again, subsequent write operations failed immediately.",
+              "page": 9
+            },
+            {
+              "quote": "Facility: Massachusetts General Hospital Francis H. Burr Proton Therapy Center\nType of Radiation: Protons\nFacility Configuration: 200 MeV\nFlux: Approximately 1x108cm-2s-1.\nFluence: Testing was generally conducted until failure. In the case of recoverable failures the beam was paused until recovery.\nBeams / LET: 200 MeV protons",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; DERIVED as 1/MFTF (events / total biased fluence) from Table II",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 5.050505050505051e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Device Micron_7, 200 MeV protons at MGH, flux ~1e8 cm-2 s-1, 3.5 V supply, ambient temperature, repeated write-read of 1 GB pseudorandom data to 1024 random 1 MB locations. 9 timeout events over a total biased fluence of 2.38e+10 cm-2, mean fluence to failure 1.98e+09 cm-2. Tested until an unrecoverable error occurred: No. Timeout events include both recoverable (cleared by an autonomous power cycle) and unrecoverable events.",
+          "source_quotes": [
+            {
+              "quote": "Table II. Events observed by device\n Device #   Total Timeout Events   Total Biased Fluence   MFTF   Tested until unrecoverable error occurred?\n Micron_2    2   4.28E+09   2.14E+09   Yes\n Micron_3    7   6.97E+09   9.96E+08   Yes\n Micron_4    4   8.82E+09   2.21E+09   Yes\n Micron_5   14   1.46E+10   1.04E+09   Yes\n Micron_6   13   2.06E+10   1.58E+09   No\n Micron_7    9   2.38E+10   1.98E+09   No\n Micron_8    9   1.26E+10   9.42E+08   No\n sum        58      9E+10   1.56E+09",
+              "page": 10
+            },
+            {
+              "quote": "Error signatures always appeared as the sudden failure of a commanded read or write operation. After three seconds without response from the hardware, the software considered the operation to have timed out. In many cases, the autonomous power supply cycling would clear the event and the testing could resume - these are binned as recoverable events. Devices 2-5 were all tested until unrecoverable failures were observed. As with the recoverable events, a power cycle was initiated, and while the device appeared operational again, subsequent write operations failed immediately.",
+              "page": 9
+            },
+            {
+              "quote": "Facility: Massachusetts General Hospital Francis H. Burr Proton Therapy Center\nType of Radiation: Protons\nFacility Configuration: 200 MeV\nFlux: Approximately 1x108cm-2s-1.\nFluence: Testing was generally conducted until failure. In the case of recoverable failures the beam was paused until recovery.\nBeams / LET: 200 MeV protons",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; DERIVED as 1/MFTF (events / total biased fluence) from Table II",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.0615711252653929e-09,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Device Micron_8, 200 MeV protons at MGH, flux ~1e8 cm-2 s-1, 3.5 V supply, ambient temperature, repeated write-read of 1 GB pseudorandom data to 1024 random 1 MB locations. 9 timeout events over a total biased fluence of 1.26e+10 cm-2, mean fluence to failure 9.42e+08 cm-2. Tested until an unrecoverable error occurred: No. Timeout events include both recoverable (cleared by an autonomous power cycle) and unrecoverable events.",
+          "source_quotes": [
+            {
+              "quote": "Table II. Events observed by device\n Device #   Total Timeout Events   Total Biased Fluence   MFTF   Tested until unrecoverable error occurred?\n Micron_2    2   4.28E+09   2.14E+09   Yes\n Micron_3    7   6.97E+09   9.96E+08   Yes\n Micron_4    4   8.82E+09   2.21E+09   Yes\n Micron_5   14   1.46E+10   1.04E+09   Yes\n Micron_6   13   2.06E+10   1.58E+09   No\n Micron_7    9   2.38E+10   1.98E+09   No\n Micron_8    9   1.26E+10   9.42E+08   No\n sum        58      9E+10   1.56E+09",
+              "page": 10
+            },
+            {
+              "quote": "Error signatures always appeared as the sudden failure of a commanded read or write operation. After three seconds without response from the hardware, the software considered the operation to have timed out. In many cases, the autonomous power supply cycling would clear the event and the testing could resume - these are binned as recoverable events. Devices 2-5 were all tested until unrecoverable failures were observed. As with the recoverable events, a power cycle was initiated, and while the device appeared operational again, subsequent write operations failed immediately.",
+              "page": 9
+            },
+            {
+              "quote": "Facility: Massachusetts General Hospital Francis H. Burr Proton Therapy Center\nType of Radiation: Protons\nFacility Configuration: 200 MeV\nFlux: Approximately 1x108cm-2s-1.\nFluence: Testing was generally conducted until failure. In the case of recoverable failures the beam was paused until recovery.\nBeams / LET: 200 MeV protons",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; DERIVED as 1/MFTF from the 'sum' row of Table II (58 events over ~9e10 cm-2 total biased fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 6.41025641025641e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "CUMULATIVE across devices 2-8: 58 timeout events over approximately 9e10 cm-2 of total biased fluence, cumulative mean fluence to failure 1.56e9 cm-2. 200 MeV protons, write-read mode, 3.5 V. This is the aggregate of the seven per-device records and must NOT be counted as an eighth independent measurement.",
+          "source_quotes": [
+            {
+              "quote": "Table II. Events observed by device\n Device #   Total Timeout Events   Total Biased Fluence   MFTF   Tested until unrecoverable error occurred?\n Micron_2    2   4.28E+09   2.14E+09   Yes\n Micron_3    7   6.97E+09   9.96E+08   Yes\n Micron_4    4   8.82E+09   2.21E+09   Yes\n Micron_5   14   1.46E+10   1.04E+09   Yes\n Micron_6   13   2.06E+10   1.58E+09   No\n Micron_7    9   2.38E+10   1.98E+09   No\n Micron_8    9   1.26E+10   9.42E+08   No\n sum        58      9E+10   1.56E+09",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "UNRECOVERABLE (hard) failure mode, 200 MeV protons, write-read mode. Devices 2-5 were each tested until an unrecoverable failure occurred: after the event the device would communicate with the host and appear to initialise, but any write command failed immediately; reads generally still succeeded in regions written before the failure. Neither autonomous power cycling nor manual debugging restored full functionality. Total biased fluences to unrecoverable failure were 4.28e9, 6.97e9, 8.82e9 and 1.46e10 cm-2 for devices 2, 3, 4 and 5 respectively. Devices 6, 7 and 8 were deliberately NOT tested to failure (halted after several 1e10 cm-2 to permit post-test characterisation).",
+          "source_quotes": [
+            {
+              "quote": "Several devices reached an unrecoverable state during which neither the autonomous power supply cycling nor subsequent manual debugging could restore full functionality. In these cases, the device would communicate with the host PC and appear to initialize, but any write command would fail. Read commands were generally successful in areas that had previously been written to before the failure.",
+              "page": 13
+            },
+            {
+              "quote": "Error signatures always appeared as the sudden failure of a commanded read or write operation. After three seconds without response from the hardware, the software considered the operation to have timed out. In many cases, the autonomous power supply cycling would clear the event and the testing could resume - these are binned as recoverable events. Devices 2-5 were all tested until unrecoverable failures were observed. As with the recoverable events, a power cycle was initiated, and while the device appeared operational again, subsequent write operations failed immediately.",
+              "page": 9
+            },
+            {
+              "quote": "Table II. Events observed by device\n Device #   Total Timeout Events   Total Biased Fluence   MFTF   Tested until unrecoverable error occurred?\n Micron_2    2   4.28E+09   2.14E+09   Yes\n Micron_3    7   6.97E+09   9.96E+08   Yes\n Micron_4    4   8.82E+09   2.21E+09   Yes\n Micron_5   14   1.46E+10   1.04E+09   Yes\n Micron_6   13   2.06E+10   1.58E+09   No\n Micron_7    9   2.38E+10   1.98E+09   No\n Micron_8    9   1.26E+10   9.42E+08   No\n sum        58      9E+10   1.56E+09",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Device #1, READ-ONLY mode, 200 MeV protons. Suffered an unrecoverable failure despite running read-only at the operating-system level. Total fluence 2.02e10 cm-2; the report states final failure can only be bracketed between 1.41e10 and 2.02e10 cm-2. The fully autonomous test/recovery setup was not operating for this device, so no event statistics exist and no cross section is derivable.",
+          "source_quotes": [
+            {
+              "quote": "Device #1 was primarily tested while adjusting the test setup and the fully-autonomous test/recovery setup was not operating. This is the only device tested in a read-only manner and thus no meaningful statistics in the read-only configuration exist. It was observed to also suffer an unrecoverable failure despite running read only at the operating system level - it cannot be proven whether the low-level flash controller on-board was programming or erasing under irradiation. The total fluence on the device was 2.02x1010/cm2, but due to the read-only nature of the testing and the write-failure error signatures observed consistently, it can only be determined that final failure occurred between 1.41 and 2.02x1010/cm2.",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "UNBIASED (unpowered, disconnected) irradiation. Device #6 was irradiated twice to 2.14e10 cm-2 each (total 4.28e10 cm-2) completely unpowered and disconnected - more fluence than any device received while actively reading and writing - then powered up and operated nominally. No unbiased-mode failure was observed up to 4.28e10 cm-2. This fluence is EXCLUDED from the biased-fluence totals in Table II.",
+          "source_quotes": [
+            {
+              "quote": "Device #6 was irradiated twice to 2.14x1010cm-2 (total 4.28x1010cm-2) in a completely unpowered and disconnected condition, more than any other device was tested to while actively reading and writing. The device was subsequently powered up and operated nominally. The total ionizing dose from these two runs totals approximately 2.46 krad(Si).",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Non-error degradation mode: several devices continued to read and write random data correctly but with significantly slower WRITE times, the write operation acquiring a multi-second period of decreased write current. Read speed was essentially unchanged. No data errors or timeouts occurred during these periods. Observed on device #6 (Fig. 7 vs Fig. 5). No threshold fluence or cross section is reported for this mode.",
+          "source_quotes": [
+            {
+              "quote": "Over the course of an experiment, several devices continued to operate (i.e., read and write random data correctly) but with significantly slower write times. Looking at the same device (#6), Fig. 7 shows write speed significantly degraded partway through the experiment compared to earlier in the run (Fig. 5), though read speed remains essentially unchanged. The write operation now includes a period lasting several seconds where write current decreases. Note that no data errors or timeouts occurred in this portion of the random write/read operation.",
+              "page": 12
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The per-device proton cross sections are DERIVED by this extraction as 1/MFTF from Table II; the report itself publishes only event counts, total biased fluence and MFTF (mean fluence to failure), never a cross section. The arithmetic is exact (MFTF = fluence/events) so the derivation is not an approximation, but downstream consumers must know these are inverted MFTFs.",
+        "The MFTF values in Table II mix RECOVERABLE and UNRECOVERABLE events - 'Chart of fluence to failure (both recoverable and non-recoverable events) per device' (Fig. 4 caption). They are therefore a timeout-event cross section, not an unrecoverable-failure cross section. Effect is recorded as SEFI on that basis.",
+        "The 'sum' row of Table II is an aggregate of the seven per-device rows and is emitted as a separate record only so the report's headline cumulative MFTF (1.56e9 cm-2) is preserved. It must NOT be counted as independent evidence alongside the per-device records.",
+        "Unexplained trend acknowledged by the report: 'A trend of increasing fluence to unrecoverable failure (no failure at all for #6-#8) is present in the data, but unexplainable. The test setup (including power supply configuration) was unchanged and this may simply be a statistical anomaly.'",
+        "Devices 6, 7 and 8 were NOT tested to unrecoverable failure, so their MFTFs are based on recoverable timeouts only and are censored with respect to hard failure.",
+        "SEL could not be distinguished: the report says power supply logs were timestamp-correlated to data operations 'to investigate any possible single-event functional interrupt or single-event latchup', but never states whether any SEL was observed. No SEL record is emitted because none is asserted either way.",
+        "Small active ICs alongside the SSD controller on the M.2 module were NOT shielded, so some observed events may originate in support components rather than in the SSD controller or NAND itself. The USB-to-NVMe converter WAS shielded (~2 inches of lead and ~1 inch of borated polyethylene).",
+        "The device was operated at 3.5 V rather than its nominal 3.3 V.",
+        "No heavy-ion data: this test was a precursor to then-planned heavy-ion testing, so there are no LET values or LET thresholds anywhere in the document. All LET fields are correctly null.",
+        "No displacement damage measurements are reported.",
+        "The 18.6 krad(Si) gamma exposure was on a device that was NOT part of the proton-tested population and only one device was exposed, so it is a single-sample screening result, not a lot tolerance."
+      ],
+      "notes": "NASA/TM-20240001937. REAG Tracking ID 23-009. Test date 1/27/2024, report date 2/9/2024. Eight devices proton-tested (Micron_1 through Micron_8) plus one separate device for the gamma screening. Test setup: passive M.2 extender with flexible cable, external Keysight N6702C/N6775A power supply for independent DUT voltage and current control, off-the-shelf NVMe-to-USB adapter, 10 m USB 3.2 Gen 1 cable to a PC running a Python test routine. An NI-USB-6501 provided digital outputs to inhibit both the power supply and the facility beam on an error, enabling autonomous recovery: power cut, 3 s down, beam inhibited, 20 s reinitialisation, then resume. Three test methods were available - unbiased irradiation, read-only loops (1 GB reads), and the primary write-read method (1 GB pseudorandom data over 1024 random 1 MB locations per loop, locations re-randomised each loop). Normal write current is slightly elevated over read current with a characteristic higher pulse mid-write."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers are 1-based PDF page indices. The PDF has four front-matter pages before the printed report body, so PDF page 5 carries printed page 2, PDF page 6 printed page 3, and so on."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

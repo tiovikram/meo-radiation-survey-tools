@@ -1,0 +1,279 @@
+{
+  "document": {
+    "reference": "mapld04_Petrick_paper.pdf",
+    "title": "Virtex-II Pro SEE Test Methods and Results",
+    "date": "2004",
+    "document_number": "MAPLD04_Petrick_paper",
+    "authors": ["David Petrick", "Wesley Powell", "James W. Howard Jr.", "Kenneth A. LaBel"],
+    "test_facility": "Cyclotron laboratories at Texas A&M University and Michigan State University",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "XC2VP7-6FG456C",
+      "manufacturer": "Xilinx",
+      "function": "Virtex-II Pro SRAM-based platform FPGA with embedded PowerPC processor, 4.4 Mbit configuration memory, 792 kB BlockRAM, 8 RocketIO MGTs, 4 DCMs, 44 18x18 multipliers",
+      "technology": "SRAM-based FPGA, commercial grade, wire-bond FG456 package, acid-etched delidded for test",
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 53.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Commercial-grade device on Memec DS-KIT-2VP7FG456 board, VCCINT 1.5V nominal, PowerPC at 200 MHz / fabric 50 MHz / MGTs 2.5 Gbps; fluence 1e7 ions/cm2",
+          "source_quotes": [
+            {"quote": "When testing at the Cyclotron Laboratories at Texas A&M or Michigan State Universities, no destructive SEL event was observed to a LET of 53.9 MeV-cm2/mg and a fluence of 107 ions/cm2.", "page": 5},
+            {"quote": "The commercial-grade Virtex-II Pro did not enter a latch-up state during these tests.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 0.1,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2.6e-5,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per MGT (bit errors on one RocketIO transceiver, MGT6)",
+          "xs_bound": "measured",
+          "weibull": {"l0": 0.1, "w": 18.0, "s": 2.2},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "MGT6 only exposed (brass mask, Figure 7); 2.5 Gbps, pseudo-random 1+X6+X7 pattern, TX-RX loopback; run terminated on MGT link failure",
+          "source_quotes": [
+            {"quote": "Figure 11 shows the cross section data collected with a Weibull fit to that data. The threshold LET was found to be about 0.1 MeV-cm2/mg and the saturation cross section was approximately 2.6 x 10-5 cm2. The complete parameters of the Weibull fit are shown in the figure legend.", "page": 6},
+            {"quote": "Weibull Parameters  σsat = 2.6 x 10-5 cm2   LETth = 0.1 MeV-cm2/mg   W = 18   S = 2.2", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.0e-7,
+          "xs_at_let_mev_cm2_mg": 2.5,
+          "xs_basis": "per MGT",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "MGT6 bit errors, lowest effective LET point of Figure 11",
+          "source_quotes": [
+            {"quote": "Figure 11 – MGT Bit-Error Cross-Section", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.2e-5,
+          "xs_at_let_mev_cm2_mg": 29.0,
+          "xs_basis": "per MGT",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "MGT6 bit errors, highest effective LET point of Figure 11",
+          "source_quotes": [
+            {"quote": "Figure 11 – MGT Bit-Error Cross-Section", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.5e-2,
+          "xs_at_let_mev_cm2_mg": 14.0,
+          "xs_basis": "per device, configuration memory bit errors (4.4e6 configuration bits)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Entire die exposed; configuration readback (iMPACT Verify) after each run",
+          "source_quotes": [
+            {"quote": "Figure 9 – Configuration Memory Bit-Error Cross-Section", "page": 5},
+            {"quote": "Also during SEL testing, a configuration readback was performed after each run to determine the number of upset configuration bits. This was simply performed by clicking the ‘Verify’ command in the Xilinx ISE 6.1i iMPACT tool [3]. This command counts the number of differences found in the configuration data. Figure 9 shows the results of this data. Note that there are ~ 4.4 million configuration bits for this particular part.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.0e-2,
+          "xs_at_let_mev_cm2_mg": 30.0,
+          "xs_basis": "per device, configuration memory bit errors",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Entire die exposed",
+          "source_quotes": [
+            {"quote": "Figure 9 – Configuration Memory Bit-Error Cross-Section", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.0e-3,
+          "xs_at_let_mev_cm2_mg": 30.0,
+          "xs_basis": "per device, configuration memory bit errors",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Only four MGTs exposed (about 90% of the die shielded); cross section reduced by roughly a factor of 10 relative to the whole-die value",
+          "source_quotes": [
+            {"quote": "To make an attempt to account for the MGT configuration bits, a mask was placed on the FPGA to let only four MGTs exposed. The cross-section is reduced by approximately a factor of 10. This agrees with the fact that about 90% of the die was shielded from the radiation.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.0e-6,
+          "xs_at_let_mev_cm2_mg": 8.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "PowerPC exposed (\"With PPC\", average), mask configuration of Figure 6; flux reduced to ~2.5e2 ions/cm2/s because the log file halted immediately at ~3.2e5 ions/cm2/s",
+          "source_quotes": [
+            {"quote": "Figure 10 – SEFI Cross-Section", "page": 6},
+            {"quote": "In Figure 10, the red curve (No PPC) represents the SEFI data collected when the PowerPC was completely shielded from the radiation. The blue curve (With PPC) represents the SEFI data observed when the PowerPC was exposed to the radiation.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.7e-5,
+          "xs_at_let_mev_cm2_mg": 29.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "PowerPC exposed (\"With PPC\", average), highest LET point of the With-PPC curve",
+          "source_quotes": [
+            {"quote": "Figure 10 – SEFI Cross-Section", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.2e-7,
+          "xs_at_let_mev_cm2_mg": 8.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "PowerPC completely shielded (\"No PPC\", average); remaining SEFIs are MGT link failures and PowerPC-log corruption from unshielded logic",
+          "source_quotes": [
+            {"quote": "Figure 10 – SEFI Cross-Section", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.3e-7,
+          "xs_at_let_mev_cm2_mg": 53.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "PowerPC completely shielded (\"No PPC\", average), highest LET point",
+          "source_quotes": [
+            {"quote": "Figure 10 – SEFI Cross-Section", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "all cross-section values except the Weibull parameters are read from log-axis plots (Figures 9, 10, 11), 2 significant figures; the paper tabulates no numbers",
+        "the Weibull parameters (sigma_sat = 2.6e-5 cm2, LETth = 0.1, W = 18, S = 2.2) are printed in the legend of Figure 11 and are a fit, not a measured plateau; the highest measured point is ~2.2e-5 cm2 at effective LET 29",
+        "SEL limiting cross section of 1e-7 cm2 derived from the stated zero-event fluence of 1e7 ions/cm2, not printed in the document",
+        "the No-PPC SEFI curve is non-monotonic in LET (peak ~1.4e-6 at LET ~21, falling to ~3.3e-7 at LET ~30); the paper does not comment on this",
+        "no SEU data were obtained for BlockRAM, MULT18x18, CLBs or configuration RAM from the dedicated test structure: counters rolled over at 65536 and incremented far faster than expected, so the run counts are unusable",
+        "configuration-memory cross sections are per device with ~4.4e6 configuration bits; the document does not normalise per bit",
+        "the ICCINT ramp to 3.4 A followed by reconfiguration was initially suspected to be latchup-like; post-test analysis attributes it to an IR drop in the fly-lead extension causing power-on reset at VCCINT = 1.27 V, not to a device event",
+        "index part label is \"Virtex II Pro XC2VP7\"; the document part is XC2VP7-6FG456C",
+        "no TID data in this document"
+      ],
+      "notes": "Coarse SEE screen only. During SEL testing, over 400,000 configuration bit errors (>10%) were recorded twice and the JTAG link failed twice. Recovery actions after a run: reset PowerPC 28%, toggle Prog pin 70%, cycle power 2%. Conclusion: no latchup, but MGTs and the embedded PowerPC are highly susceptible to heavy ions, with SEFIs occurring too quickly to collect substantial data. Effective LET values quoted throughout are effective (angled) LETs."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": ["Results are figure-only; the paper contains no result tables. Test structure SEU data for BlockRAM/multipliers/CLBs/configuration RAM were not obtained (counter overflow)."],
+    "parts_claimed_by_index": 1
+  }
+}

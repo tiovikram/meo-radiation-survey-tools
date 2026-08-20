@@ -1,0 +1,1748 @@
+{
+  "document": {
+    "reference": "DRAM296.pdf",
+    "title": "Radiation Effect Characterization and Test Methods of Single-Chip and Multi-Chip Stacked 16Mbit DRAMs",
+    "date": null,
+    "document_number": null,
+    "authors": [
+      "Kenneth A. LaBel",
+      "Michele M. Gates",
+      "Amy K. Moran",
+      "Hak S. Kim",
+      "Christina M. Seidleck",
+      "Paul Marshall",
+      "James Kinnison",
+      "Bliss Carkhuff"
+    ],
+    "test_facility": "Brookhaven National Laboratory Twin-Tandem Van de Graaff (heavy ion); UC Davis Crocker Nuclear Laboratory cyclotron (protons); Indiana University Cyclotron Facility (stacked module protons); NASA GSFC Co-60 (TID)",
+    "modality": "text",
+    "pages": 10
+  },
+  "parts": [
+    {
+      "part_number": "8116400-60PJ",
+      "manufacturer": "Fujitsu",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 5 V typ",
+      "technology": "CMOS",
+      "lot_date_code": "9337",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.41,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.0,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Heavy ion, BNL Twin-Tandem Van de Graaff, 5/4/94. Memory cell single bit errors. LETth is below the lowest LET tested (1.41).",
+          "source_quotes": [
+            {
+              "quote": "Table 3. SEE Heavy Ion and Proton Test Results Summary / Test Type | Test Date | Manufacturer | Part Number | SEU LETth / sigma @ (LET)+ | SEL LETth / sigma @ (LET) | Other",
+              "page": 4
+            },
+            {
+              "quote": "heavy ion | 5/4/94* | Fujitsu | 8116400-60PJ | < 1.41 / 3 cm2/device (80) | > 80 / NA",
+              "page": 4
+            },
+            {
+              "quote": "Heavy ion results are presented according to the linear energy transfer or LET threshold (LETth), which represents the LET of the first event observed at a fluence of 1x107 particles/cm2. All units for LET are described in MeV*cm2/mg. Proton results are presented according to proton energy in MeV.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Heavy ion, BNL, 5/4/94. No SEL up to LET 80.",
+          "source_quotes": [
+            {
+              "quote": "heavy ion | 5/4/94* | Fujitsu | 8116400-60PJ | < 1.41 / 3 cm2/device (80) | > 80 / NA",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.2e-07,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Protons, UC Davis Crocker Nuclear Laboratory cyclotron, 5/24-25/94, 63 MeV",
+          "source_quotes": [
+            {
+              "quote": "proton | 5/24-25/94* | Fujitsu | 8116400-60PJ | Proton sigma=1.2E-7 cm2/device @ 63 MeV",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Table 3 reports device cross sections of order 1e-1 to 3 cm2 for the softest DRAMs. The narrative says 'maximum experimentally determined device cross-sections approaching the actual device physical area', so these are per-device (not per-bit) values as printed; 3 cm2 is implausibly large for a 16 Mbit die and may be a units or transcription error in the source. Recorded as printed.",
+        "Tests performed before 1995 did not capture address information, so block errors were not characterised or noted for those runs."
+      ],
+      "notes": "Test results showed little or no dependence on test mode (dynamic or static) or access method (byte or page). Test patterns were all ones, all zeroes and checkerboard. SEU testing used VCC and VCC-10%; SEL testing used VCC and VCC+10%. No pattern dependence or MBUs were observed on any sample."
+    },
+    {
+      "part_number": "HM5116400AJ7",
+      "manufacturer": "Hitachi",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 5 V typ",
+      "technology": "CMOS",
+      "lot_date_code": "9447",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (memory cell errors)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 2e-07,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Protons, UC Davis CNL, 3/24-25/95, 63 MeV. Memory cell cross section.",
+          "source_quotes": [
+            {
+              "quote": "Table 3. SEE Heavy Ion and Proton Test Results Summary / Test Type | Test Date | Manufacturer | Part Number | SEU LETth / sigma @ (LET)+ | SEL LETth / sigma @ (LET) | Other",
+              "page": 4
+            },
+            {
+              "quote": "proton | 3/24-25/95 | Hitachi | HM5116400AJ7 | Cell sigma=2E-7 cm2/device @ 63 MeV",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "No heavy ion data for this part."
+      ],
+      "notes": "Test results showed little or no dependence on test mode (dynamic or static) or access method (byte or page). Test patterns were all ones, all zeroes and checkerboard. SEU testing used VCC and VCC-10%; SEL testing used VCC and VCC+10%. No pattern dependence or MBUs were observed on any sample."
+    },
+    {
+      "part_number": "HM5117400RR7",
+      "manufacturer": "Hitachi",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 5 V typ",
+      "technology": "CMOS",
+      "lot_date_code": "9236",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 3.6e-07,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Protons, UC Davis CNL, 5/24-25/94, 63 MeV",
+          "source_quotes": [
+            {
+              "quote": "Table 3. SEE Heavy Ion and Proton Test Results Summary / Test Type | Test Date | Manufacturer | Part Number | SEU LETth / sigma @ (LET)+ | SEL LETth / sigma @ (LET) | Other",
+              "page": 4
+            },
+            {
+              "quote": "proton | 5/24-25/94* | Hitachi | HM5117400RR7 | Proton sigma=3.6E-7 cm2/device @ 63 MeV",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "No heavy ion data for this part.",
+        "Tests performed before 1995 did not capture address information, so block errors were not characterised or noted for those runs."
+      ],
+      "notes": "Test results showed little or no dependence on test mode (dynamic or static) or access method (byte or page). Test patterns were all ones, all zeroes and checkerboard. SEU testing used VCC and VCC-10%; SEL testing used VCC and VCC+10%. No pattern dependence or MBUs were observed on any sample."
+    },
+    {
+      "part_number": "43G9240",
+      "manufacturer": "IBM",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 3.3 V typ",
+      "technology": "CMOS",
+      "lot_date_code": "9314",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "VIH and VIL; Co-60, Mil-883 Group E, low dose rate. 'IBM rev B' devices reported collectively.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            0.3
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "The rev B devices did not exhibit parametric degradation until the 50 kRad(Si) level (VIH and VIL).",
+              "page": 5
+            },
+            {
+              "quote": "TID testing was performed utilizing a Co-60 source at NASA GSFC[Ref 4,5]. All testing was performed at low dose rates (between 0.01-0.3 rads (Si)/second) using Mil-883 Group E test methods.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional tests; Co-60, Mil-883 Group E, low dose rate. Functional failures were not observed during irradiation - only after room-temperature annealing following the 100 krad(Si) exposure. 'IBM rev B' devices reported collectively.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            0.3
+          ],
+          "annealing": "room temperature, 168 h after 100 krad(Si) - functional failures appeared only after this anneal",
+          "source_quotes": [
+            {
+              "quote": "Functional failures on the rev B were not observed until after the devices were annealed at room temperature for 168 hours after 100 kRad(Si) dose irradiation.",
+              "page": 5
+            },
+            {
+              "quote": "TID testing was performed utilizing a Co-60 source at NASA GSFC[Ref 4,5]. All testing was performed at low dose rates (between 0.01-0.3 rads (Si)/second) using Mil-883 Group E test methods.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (memory cell errors)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 6e-09,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Protons, UC Davis CNL, 3/24-25/95, 63 MeV. IBM Luna ES DD2 (Rev B), 3.3 V variant. Block errors also observed.",
+          "source_quotes": [
+            {
+              "quote": "Table 3. SEE Heavy Ion and Proton Test Results Summary / Test Type | Test Date | Manufacturer | Part Number | SEU LETth / sigma @ (LET)+ | SEL LETth / sigma @ (LET) | Other",
+              "page": 4
+            },
+            {
+              "quote": "proton | 3/24-25/95 | IBM | 43G9240 (rev B) | Cell sigma=6E-9 cm2/device @ 63 MeV, block errors",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Block errors (a physical column or row exhibiting a large number of errors at one address) observed on the 3.3 V rev B version but NOT on the 5 V version. No cross section or LET is given. Preliminary analysis indicates potential internal capacitive coupling with the device ground plane depending on whether the 5 V regulators were enabled.",
+          "source_quotes": [
+            {
+              "quote": "Additionally, several block errors were observed on the 3.3V version, but not on the 5V. Preliminary analysis indicates a potential internal capacitive coupling with the device's ground plane depending on whether the 5V regulators were enabled, i.e., an energetic particle strike coupling noise to a ground plane internal to the device [Ref 7].",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "TID is reported for 'the IBM rev B devices' collectively, not per part number; the same two tid[] entries appear on 43G9240 (3.3V) and 0116400J1B-70 (5V) and must not be counted as independent findings. The referenced TID reports are PPM-95-153 ('IBM0116400AJ3') and PPM-95-170 ('IBM0116400J3C').",
+        "The 3.3 V versions were more sensitive to power supply variation than the 5 V version (the device became more sensitive to SEE as voltage was reduced), roughly linearly - see Figure 2, whose individual points are not resolvable from the text layer."
+      ],
+      "notes": "Test results showed little or no dependence on test mode (dynamic or static) or access method (byte or page). Test patterns were all ones, all zeroes and checkerboard. SEU testing used VCC and VCC-10%; SEL testing used VCC and VCC+10%. No pattern dependence or MBUs were observed on any sample."
+    },
+    {
+      "part_number": "0116400PT1C-70",
+      "manufacturer": "IBM",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 3.3 V typ",
+      "technology": "CMOS",
+      "lot_date_code": "63G6545",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "IIH and IOZH measurements; Co-60, Mil-883 Group E, low dose rate. 'IBM rev C' devices reported collectively.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            0.3
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "TID testing was performed on the IBM rev B and rev C DRAMs [Ref 5,6]. Both device types passed the 20 kRad(Si) cumulative irradiation mark without signs or parametric or functional degradation. The rev C devices exhibited parametric failures on IIH and IOZH measurements at the 30 kRad(Si) mark, and functional failures at the 75 kRad(Si) level.",
+              "page": 5
+            },
+            {
+              "quote": "TID testing was performed utilizing a Co-60 source at NASA GSFC[Ref 4,5]. All testing was performed at low dose rates (between 0.01-0.3 rads (Si)/second) using Mil-883 Group E test methods.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "value_krad": 75.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional tests using simple and complex patterns (all ones, all zeroes, checkerboard); Co-60, Mil-883 Group E, low dose rate. 'IBM rev C' devices reported collectively.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            0.3
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "The rev C devices exhibited parametric failures on IIH and IOZH measurements at the 30 kRad(Si) mark, and functional failures at the 75 kRad(Si) level.",
+              "page": 5
+            },
+            {
+              "quote": "TID testing was performed utilizing a Co-60 source at NASA GSFC[Ref 4,5]. All testing was performed at low dose rates (between 0.01-0.3 rads (Si)/second) using Mil-883 Group E test methods.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (memory cell errors)",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 2e-09,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Protons, UC Davis CNL, 5/4-5/95, 63 MeV. IBM Luna ES DD3 (Rev C), 3.3 V variant. Block errors also observed.",
+          "source_quotes": [
+            {
+              "quote": "Table 3. SEE Heavy Ion and Proton Test Results Summary / Test Type | Test Date | Manufacturer | Part Number | SEU LETth / sigma @ (LET)+ | SEL LETth / sigma @ (LET) | Other",
+              "page": 4
+            },
+            {
+              "quote": "proton | 5/4-5/95 | IBM | 0116400PT1C-70 (rev C) | Cell sigma=< 2E-9 cm2/device @ 63 MeV, block errors",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "TID is reported for 'the IBM rev C devices' collectively, not per part number; the same two tid[] entries appear on 0116400PT1C-70 (3.3V) and 0116400J1C-70 (5V) and must not be counted as independent findings.",
+        "Table 3 gives 'Cell sigma=< 2E-9' - a limit, not a measurement; recorded in limiting_proton_xs_cm2."
+      ],
+      "notes": "Test results showed little or no dependence on test mode (dynamic or static) or access method (byte or page). Test patterns were all ones, all zeroes and checkerboard. SEU testing used VCC and VCC-10%; SEL testing used VCC and VCC+10%. No pattern dependence or MBUs were observed on any sample."
+    },
+    {
+      "part_number": "0116400J1B-70",
+      "manufacturer": "IBM",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 5 V typ",
+      "technology": "CMOS",
+      "lot_date_code": "9314",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "VIH and VIL; Co-60, Mil-883 Group E, low dose rate. 'IBM rev B' devices reported collectively.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            0.3
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "The rev B devices did not exhibit parametric degradation until the 50 kRad(Si) level (VIH and VIL).",
+              "page": 5
+            },
+            {
+              "quote": "TID testing was performed utilizing a Co-60 source at NASA GSFC[Ref 4,5]. All testing was performed at low dose rates (between 0.01-0.3 rads (Si)/second) using Mil-883 Group E test methods.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional tests; Co-60, Mil-883 Group E, low dose rate. Functional failures were not observed during irradiation - only after room-temperature annealing following the 100 krad(Si) exposure. 'IBM rev B' devices reported collectively.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            0.3
+          ],
+          "annealing": "room temperature, 168 h after 100 krad(Si) - functional failures appeared only after this anneal",
+          "source_quotes": [
+            {
+              "quote": "Functional failures on the rev B were not observed until after the devices were annealed at room temperature for 168 hours after 100 kRad(Si) dose irradiation.",
+              "page": 5
+            },
+            {
+              "quote": "TID testing was performed utilizing a Co-60 source at NASA GSFC[Ref 4,5]. All testing was performed at low dose rates (between 0.01-0.3 rads (Si)/second) using Mil-883 Group E test methods.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (memory cell errors)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 6e-09,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Protons, UC Davis CNL, 3/24-25/95, 63 MeV. IBM Luna ES DD2 (Rev B), 5 V variant. One block error observed.",
+          "source_quotes": [
+            {
+              "quote": "Table 3. SEE Heavy Ion and Proton Test Results Summary / Test Type | Test Date | Manufacturer | Part Number | SEU LETth / sigma @ (LET)+ | SEL LETth / sigma @ (LET) | Other",
+              "page": 4
+            },
+            {
+              "quote": "proton | 3/24-25/95 | IBM | 0116400J1B-70 (revB) | Cell sigma=6E-9 cm2/device @ 63 MeV, 1 block error",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "TID is reported for 'the IBM rev B devices' collectively, not per part number; the same two tid[] entries appear on 43G9240 (3.3V) and 0116400J1B-70 (5V) and must not be counted as independent findings. The referenced TID reports are PPM-95-153 ('IBM0116400AJ3') and PPM-95-170 ('IBM0116400J3C').",
+        "Table 1 groups this part with TP0116400AJ3B-70 in a single row ('0116400J1B-70 and TP0116400AJ3B-70 (Luna ES DD2 or Rev B)'); Table 3 reports the SEE result only under 0116400J1B-70. The results are recorded here and NOT duplicated on the TP0116400AJ3B-70 entry.",
+        "Several test runs varied the refresh cycle time from 8 to 256 ms with little difference in memory cell or other SEUs, though insufficient data was gathered for full statistical analysis."
+      ],
+      "notes": "Test results showed little or no dependence on test mode (dynamic or static) or access method (byte or page). Test patterns were all ones, all zeroes and checkerboard. SEU testing used VCC and VCC-10%; SEL testing used VCC and VCC+10%. No pattern dependence or MBUs were observed on any sample."
+    },
+    {
+      "part_number": "TP0116400AJ3B-70",
+      "manufacturer": "IBM",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 5 V typ",
+      "technology": "CMOS",
+      "lot_date_code": "9314",
+      "sample_size": null,
+      "tid": [],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Table 1 groups this part with 0116400J1B-70 as one row (Luna ES DD2 / Rev B, 5 V). Table 3 reports SEE results only under 0116400J1B-70 and the TID narrative refers to 'the IBM rev B devices' collectively. No results are recorded here to avoid double-counting - see the 0116400J1B-70 entry for the rev B 5 V data.",
+        "Salient characteristics from Table 1: CMOS, VCC 5 V typ, LDC 9314, standby power < 5 mW, active power 40 mW, access time 70 ns."
+      ],
+      "notes": "This entry exists because the part number appears in Table 1 and in the index; it carries no independent radiation result."
+    },
+    {
+      "part_number": "0116400J1C-70",
+      "manufacturer": "IBM",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 5 V typ",
+      "technology": "CMOS",
+      "lot_date_code": "43G6569",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "IIH and IOZH measurements; Co-60, Mil-883 Group E, low dose rate. 'IBM rev C' devices reported collectively.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            0.3
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "TID testing was performed on the IBM rev B and rev C DRAMs [Ref 5,6]. Both device types passed the 20 kRad(Si) cumulative irradiation mark without signs or parametric or functional degradation. The rev C devices exhibited parametric failures on IIH and IOZH measurements at the 30 kRad(Si) mark, and functional failures at the 75 kRad(Si) level.",
+              "page": 5
+            },
+            {
+              "quote": "TID testing was performed utilizing a Co-60 source at NASA GSFC[Ref 4,5]. All testing was performed at low dose rates (between 0.01-0.3 rads (Si)/second) using Mil-883 Group E test methods.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "value_krad": 75.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional tests using simple and complex patterns (all ones, all zeroes, checkerboard); Co-60, Mil-883 Group E, low dose rate. 'IBM rev C' devices reported collectively.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            0.3
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "The rev C devices exhibited parametric failures on IIH and IOZH measurements at the 30 kRad(Si) mark, and functional failures at the 75 kRad(Si) level.",
+              "page": 5
+            },
+            {
+              "quote": "TID testing was performed utilizing a Co-60 source at NASA GSFC[Ref 4,5]. All testing was performed at low dose rates (between 0.01-0.3 rads (Si)/second) using Mil-883 Group E test methods.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (memory cell errors)",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 2e-09,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Protons, UC Davis CNL, 5/4-5/95, 63 MeV. IBM Luna ES DD3 (Rev C), 5 V variant.",
+          "source_quotes": [
+            {
+              "quote": "Table 3. SEE Heavy Ion and Proton Test Results Summary / Test Type | Test Date | Manufacturer | Part Number | SEU LETth / sigma @ (LET)+ | SEL LETth / sigma @ (LET) | Other",
+              "page": 4
+            },
+            {
+              "quote": "proton | 5/4-5/95 | IBM | 0116400J1C-70 (rev C) | Cell sigma=< 2E-9 cm2/device @ 63 MeV",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 3.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.07,
+          "xs_at_let_mev_cm2_mg": 50.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Heavy ion, BNL, 6/5/95, byte mode, 5.0 V. Memory cell single bit errors. The maximum measured cross section is approximately 1.5 orders of magnitude smaller than the other tested DRAMs.",
+          "source_quotes": [
+            {
+              "quote": "Table 3. SEE Heavy Ion and Proton Test Results Summary / Test Type | Test Date | Manufacturer | Part Number | SEU LETth / sigma @ (LET)+ | SEL LETth / sigma @ (LET) | Other",
+              "page": 4
+            },
+            {
+              "quote": "heavy ion | 6/5/95 | IBM | 0116400J1C-70 (rev C) | ~3 / 7E-2 cm2/device (50) | > 50 / NA | block errors @ LET=5",
+              "page": 4
+            },
+            {
+              "quote": "The IBM rev C DRAM had a maximum measured cross-section approximately 1.5 orders of magnitude smaller than the other tested DRAMs with an LETth of 3. Figure 1 illustrates a sample of the heavy ion test data for the IBM rev C.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 50.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Heavy ion, BNL, 6/5/95. No SEL up to LET 50.",
+          "source_quotes": [
+            {
+              "quote": "heavy ion | 6/5/95 | IBM | 0116400J1C-70 (rev C) | ~3 / 7E-2 cm2/device (50) | > 50 / NA | block errors @ LET=5",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 5.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Block errors (physical column or row with a large number of errors at one address); heavy ion, 5 V version.",
+          "source_quotes": [
+            {
+              "quote": "With that limited scope, both the IBM rev B and C devices exhibited block errors. Heavy ion results for the rev C 5V version showed a LETth of 5.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-06,
+          "xs_at_let_mev_cm2_mg": 37.4,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "'Block SEFI' - an entire row of 1024 addresses stuck at FFH. Special GSFC/APL follow-up test, BNL, 8/16-18/95, Br-79 at 276 MeV, LET 37.4 at normal incidence, maximum fluence 1e7 particles/cm2. Block SEFIs occurred ONLY in Mode 2 (write a page, wait N ms, read - i.e. write-only refreshes with no RAS or CBR refresh); no block SEFIs occurred in Modes 1 and 3 as long as periodic RAS or CBR refreshes were performed within the 64 ms device specification and up to a maximum tested interval of 1 refresh per 8 seconds.",
+          "source_quotes": [
+            {
+              "quote": "Testing was performed with a Br-79 ion, energy of 276 MeV with a LET at normal incidence of 37.4 MeV*cm2/mg. Maximum fluence for test runs were 1x107 particles/cm2.",
+              "page": 8
+            },
+            {
+              "quote": "The error cross section for block SEFI is approximately 1x10-6 cm2. It should be noted that, several block SEFIs first appeared as less than 1024 stuck addresses, i.e., 722 stuck addresses would occur for several write-read cycles until 1024 bad addresses were noted.",
+              "page": 8
+            },
+            {
+              "quote": "If write-only refreshes (i.e., the DRAM supposedly is refreshed in the same manner when a write occurs as when a RAS or CBR refresh occurs) are utilized as per Mode 2, block SEFIs then occur. Writes, apparently, do not refresh the device the same way that RAS or CBR refresh does.",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "TID is reported for 'the IBM rev C devices' collectively, not per part number; the same two tid[] entries appear on 0116400PT1C-70 (3.3V) and 0116400J1C-70 (5V) and must not be counted as independent findings.",
+        "The block SEFI record is a condition-dependent result: the anomaly requires an out-of-specification operating mode (active write mode with no periodic RAS/CBR refresh). The document concludes that in-specification operation produces no block SEFI.",
+        "A single RAS or CBR refresh cleared the block SEFI in 14 of 15 occurrences (2 RAS refreshes for the remaining one); a previously reported result had stated 2 to 8 refresh cycles were required - the document notes this disagreement with Ref [9].",
+        "The document recommends this device (5 V variation) for SSR applications in proton-dominated orbits."
+      ],
+      "notes": "Test results showed little or no dependence on test mode (dynamic or static) or access method (byte or page). Test patterns were all ones, all zeroes and checkerboard. SEU testing used VCC and VCC-10%; SEL testing used VCC and VCC+10%. No pattern dependence or MBUs were observed on any sample."
+    },
+    {
+      "part_number": "0116400J1C-70 in Irvine Sensors 160 Mbit stack",
+      "manufacturer": "Irvine Sensors (stack) / IBM (die)",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 5 V typ",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 197.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Ten IBM rev C (0116400J1C-70) DRAMs stacked into a 160 Mbit module, tested with protons at the Indiana University Cyclotron Facility, 9/5-8/95, at energies up to 197 MeV. NO SEEs were observed even though they were expected based on the single-chip rev C results.",
+          "source_quotes": [
+            {
+              "quote": "Table 3. SEE Heavy Ion and Proton Test Results Summary / Test Type | Test Date | Manufacturer | Part Number | SEU LETth / sigma @ (LET)+ | SEL LETth / sigma @ (LET) | Other",
+              "page": 4
+            },
+            {
+              "quote": "proton | 9/5-8/95 | Irvine Sensor 160 Mbit stacks | 0116400J1C-70 (rev C) | No SEUs seen, though expected based on single chip tests",
+              "page": 4
+            },
+            {
+              "quote": "No SEEs were observed - though they were expected based on the previous rev C single-chip test - during proton testing of this device at energies up to 197 MeV (more than sufficient in terms of penetration range for even these stacked die).",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "This is a MODULE, not a discrete part; it is not in the index part list. It is emitted separately because its result (no SEEs) contradicts the single-chip rev C result and must not be merged into the 0116400J1C-70 entry.",
+        "No fluence is stated for the stack runs, so no limiting cross section can be derived.",
+        "The document's preliminary theory for the null result is a variance in capacitive levels between the single-chip and multi-chip module devices, plus possibly more coupled noise in the single-chip test sets."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "4MT4CM4B1W",
+      "manufacturer": "Micron",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 5 V typ",
+      "technology": "CMOS",
+      "lot_date_code": "9404",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.41,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.2,
+          "xs_at_let_mev_cm2_mg": 12.0,
+          "xs_basis": "per device",
+          "xs_bound": "greater_than",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Heavy ion, BNL, 5/4/94. Memory cell single bit errors. LETth is below the lowest LET tested (1.41).",
+          "source_quotes": [
+            {
+              "quote": "Table 3. SEE Heavy Ion and Proton Test Results Summary / Test Type | Test Date | Manufacturer | Part Number | SEU LETth / sigma @ (LET)+ | SEL LETth / sigma @ (LET) | Other",
+              "page": 4
+            },
+            {
+              "quote": "heavy ion | 5/4/94* | Micron | 4MT4CM4B1DW | < 1.41 / > 2E-1 cm2/device (12) | between 12.2 and 26.6 / 2E-4 cm2/device (50)",
+              "page": 4
+            },
+            {
+              "quote": "Heavy ion results are presented according to the linear energy transfer or LET threshold (LETth), which represents the LET of the first event observed at a fluence of 1x107 particles/cm2. All units for LET are described in MeV*cm2/mg. Proton results are presented according to proton energy in MeV.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 12.2,
+          "let_threshold_upper_mev_cm2_mg": 26.6,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0002,
+          "xs_at_let_mev_cm2_mg": 50.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Heavy ion, BNL, 5/4/94. Destructive SEL - current exceeded 80 mA during SEL occurrence. This was the ONLY device of the group that exhibited SEL.",
+          "source_quotes": [
+            {
+              "quote": "heavy ion | 5/4/94* | Micron | 4MT4CM4B1DW | < 1.41 / > 2E-1 cm2/device (12) | between 12.2 and 26.6 / 2E-4 cm2/device (50)",
+              "page": 4
+            },
+            {
+              "quote": "SEL was observed on only one device during heavy ion testing: the Micron DRAM. Current exceeded 80 mA during SEL occurrence beginning at an LET between 12.2 and 26.6.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "part number differs between tables: Table 1 says 4MT4CM4B1W (matching the index), Table 3 says 4MT4CM4B1DW.",
+        "The SEU cross section is stated as '> 2E-1 cm2/device' at LET 12, i.e. a lower limit, recorded with xs_bound 'greater_than'.",
+        "The document's recommendation section says this device 'exhibited destructive SEL' and is the only one whose characteristics may rule out space use.",
+        "Table 3 reports device cross sections of order 1e-1 to 3 cm2 for the softest DRAMs. The narrative says 'maximum experimentally determined device cross-sections approaching the actual device physical area', so these are per-device (not per-bit) values as printed; 3 cm2 is implausibly large for a 16 Mbit die and may be a units or transcription error in the source. Recorded as printed.",
+        "Tests performed before 1995 did not capture address information, so block errors were not characterised or noted for those runs."
+      ],
+      "notes": "Test results showed little or no dependence on test mode (dynamic or static) or access method (byte or page). Test patterns were all ones, all zeroes and checkerboard. SEU testing used VCC and VCC-10%; SEL testing used VCC and VCC+10%. No pattern dependence or MBUs were observed on any sample."
+    },
+    {
+      "part_number": "MCM516400J60",
+      "manufacturer": "Motorola",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 5 V typ",
+      "technology": "CMOS",
+      "lot_date_code": "9331",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.2e-06,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Protons, UC Davis CNL, 5/24-25/94, 63 MeV",
+          "source_quotes": [
+            {
+              "quote": "Table 3. SEE Heavy Ion and Proton Test Results Summary / Test Type | Test Date | Manufacturer | Part Number | SEU LETth / sigma @ (LET)+ | SEL LETth / sigma @ (LET) | Other",
+              "page": 4
+            },
+            {
+              "quote": "proton | 5/24-25/94* | Motorola | MCM516400J60 | Proton sigma=1.2E-6 cm2/device @ 63 MeV",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Table 1 reports standby and active power as N/A for this device.",
+        "Tests performed before 1995 did not capture address information, so block errors were not characterised or noted for those runs."
+      ],
+      "notes": "Test results showed little or no dependence on test mode (dynamic or static) or access method (byte or page). Test patterns were all ones, all zeroes and checkerboard. SEU testing used VCC and VCC-10%; SEL testing used VCC and VCC+10%. No pattern dependence or MBUs were observed on any sample."
+    },
+    {
+      "part_number": "MCM517400J60",
+      "manufacturer": "Motorola",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 5 V typ",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.2e-06,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Protons, UC Davis CNL, 5/24-25/94, 63 MeV",
+          "source_quotes": [
+            {
+              "quote": "Table 3. SEE Heavy Ion and Proton Test Results Summary / Test Type | Test Date | Manufacturer | Part Number | SEU LETth / sigma @ (LET)+ | SEL LETth / sigma @ (LET) | Other",
+              "page": 4
+            },
+            {
+              "quote": "proton | 5/24-25/94* | Motorola | MCM517400J60 | Proton sigma=1.2E-6 cm2/device @ 63 MeV",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "This part appears ONLY in Table 3, not in Table 1 (salient device characteristics) and not in the index part list. Its reported cross section is identical to the MCM516400J60 row - possibly a duplicated row, but it is recorded as printed.",
+        "Tests performed before 1995 did not capture address information, so block errors were not characterised or noted for those runs."
+      ],
+      "notes": "Test results showed little or no dependence on test mode (dynamic or static) or access method (byte or page). Test patterns were all ones, all zeroes and checkerboard. SEU testing used VCC and VCC-10%; SEL testing used VCC and VCC+10%. No pattern dependence or MBUs were observed on any sample."
+    },
+    {
+      "part_number": "D4216400G3-70",
+      "manufacturer": "NEC",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 3.3 V typ",
+      "technology": "CMOS",
+      "lot_date_code": "9449",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (memory cell errors)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 2e-07,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Protons, UC Davis CNL, 5/4-5/95, 63 MeV",
+          "source_quotes": [
+            {
+              "quote": "Table 3. SEE Heavy Ion and Proton Test Results Summary / Test Type | Test Date | Manufacturer | Part Number | SEU LETth / sigma @ (LET)+ | SEL LETth / sigma @ (LET) | Other",
+              "page": 4
+            },
+            {
+              "quote": "proton | 5/4-5/95 | NEC | D4216400G3 | Cell sigma=2E-7 cm2/device @ 63 MeV",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Table 3 gives the part number as D4216400G3; Table 1 and the index give D4216400G3-70."
+      ],
+      "notes": "Test results showed little or no dependence on test mode (dynamic or static) or access method (byte or page). Test patterns were all ones, all zeroes and checkerboard. SEU testing used VCC and VCC-10%; SEL testing used VCC and VCC+10%. No pattern dependence or MBUs were observed on any sample."
+    },
+    {
+      "part_number": "4216400-70",
+      "manufacturer": "NEC",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 5 V typ",
+      "technology": "CMOS",
+      "lot_date_code": "9409",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (memory cell errors)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 5e-07,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Protons, UC Davis CNL, 3/24-25/95, 63 MeV, 4 test runs",
+          "source_quotes": [
+            {
+              "quote": "Table 3. SEE Heavy Ion and Proton Test Results Summary / Test Type | Test Date | Manufacturer | Part Number | SEU LETth / sigma @ (LET)+ | SEL LETth / sigma @ (LET) | Other",
+              "page": 4
+            },
+            {
+              "quote": "proton | 3/24-25/95 | NEC | 4216400-70 | Cell sigma=5E-7 cm2/device @ 63 MeV, 4 test runs",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Test results showed little or no dependence on test mode (dynamic or static) or access method (byte or page). Test patterns were all ones, all zeroes and checkerboard. SEU testing used VCC and VCC-10%; SEL testing used VCC and VCC+10%. No pattern dependence or MBUs were observed on any sample."
+    },
+    {
+      "part_number": "KM44C4000AJ-7",
+      "manufacturer": "Samsung",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 5 V typ",
+      "technology": "CMOS",
+      "lot_date_code": "4084",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.46,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.0,
+          "xs_at_let_mev_cm2_mg": 110.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Heavy ion, BNL, 7/29-8/1/94. Memory cell single bit errors. LETth is below the lowest LET tested (1.46).",
+          "source_quotes": [
+            {
+              "quote": "Table 3. SEE Heavy Ion and Proton Test Results Summary / Test Type | Test Date | Manufacturer | Part Number | SEU LETth / sigma @ (LET)+ | SEL LETth / sigma @ (LET) | Other",
+              "page": 4
+            },
+            {
+              "quote": "heavy ion | 7/29-8/1/94* | Samsung | KM44C4000AJ-7 | < 1.46 / 3 cm2/device (110) | >110 / NA | SEFI at LET=59.6, stuck bits @ LET=59.6",
+              "page": 4
+            },
+            {
+              "quote": "Heavy ion results are presented according to the linear energy transfer or LET threshold (LETth), which represents the LET of the first event observed at a fluence of 1x107 particles/cm2. All units for LET are described in MeV*cm2/mg. Proton results are presented according to proton energy in MeV.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 110.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Heavy ion, BNL, 7/29-8/1/94. No SEL up to LET 110.",
+          "source_quotes": [
+            {
+              "quote": "heavy ion | 7/29-8/1/94* | Samsung | KM44C4000AJ-7 | < 1.46 / 3 cm2/device (110) | >110 / NA | SEFI at LET=59.6, stuck bits @ LET=59.6",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 59.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEFI first observed with Iodine at normal incidence (LET 59.6). When SEFI occurred the device appeared to enter a test or standby (low power) mode requiring either a reinitialization or a power cycling to recover. Device current consumption remains within normal operating conditions (or lower).",
+          "source_quotes": [
+            {
+              "quote": "SEFI was observed on the Samsung device. When SEFI occurred, the device appeared to enter a test or standby (low power) mode of operation that required either a reinitialization or a power cycling to recover. SEFI was first observed when tested with Iodine at normal incidence.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 59.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Stuck bits: memory cells unable to be reprogrammed to the opposite value following the event. Observed with Iodine at normal incidence, energy 305 MeV, LET 59.6.",
+          "source_quotes": [
+            {
+              "quote": "Stuck bits were observed on the same Samsung device with Iodine at normal incidence, at an energy of 305 MeV and an LET of 59.6. Memory cells that exhibited this phenomenon could not be reprogrammed to the opposite value following the event.",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Table 3 reports device cross sections of order 1e-1 to 3 cm2 for the softest DRAMs. The narrative says 'maximum experimentally determined device cross-sections approaching the actual device physical area', so these are per-device (not per-bit) values as printed; 3 cm2 is implausibly large for a 16 Mbit die and may be a units or transcription error in the source. Recorded as printed.",
+        "Tests performed before 1995 did not capture address information, so block errors were not characterised or noted for those runs.",
+        "The document notes the stuck-bit probability of occurrence is low even in a worst case environment and is 'a non-issue for most spaceflight programs'."
+      ],
+      "notes": "Test results showed little or no dependence on test mode (dynamic or static) or access method (byte or page). Test patterns were all ones, all zeroes and checkerboard. SEU testing used VCC and VCC-10%; SEL testing used VCC and VCC+10%. No pattern dependence or MBUs were observed on any sample."
+    },
+    {
+      "part_number": "TC5117400FT-70",
+      "manufacturer": "Toshiba",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 5 V typ",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.5e-06,
+          "proton_xs_at_energy_mev": 63.0,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Protons, UC Davis CNL, 5/24-25/94, 63 MeV",
+          "source_quotes": [
+            {
+              "quote": "Table 3. SEE Heavy Ion and Proton Test Results Summary / Test Type | Test Date | Manufacturer | Part Number | SEU LETth / sigma @ (LET)+ | SEL LETth / sigma @ (LET) | Other",
+              "page": 4
+            },
+            {
+              "quote": "proton | 5/24-25/94* | Toshiba | TC5117400FT-70 | Proton sigma=1.5E-6 cm2/device @ 63 MeV",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Table 1 lists LDC as N/A for this device.",
+        "Tests performed before 1995 did not capture address information, so block errors were not characterised or noted for those runs."
+      ],
+      "notes": "Test results showed little or no dependence on test mode (dynamic or static) or access method (byte or page). Test patterns were all ones, all zeroes and checkerboard. SEU testing used VCC and VCC-10%; SEL testing used VCC and VCC+10%. No pattern dependence or MBUs were observed on any sample."
+    },
+    {
+      "part_number": "TB5117400J-6",
+      "manufacturer": "Toshiba",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 5 V typ",
+      "technology": "CMOS",
+      "lot_date_code": "YB4927",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.46,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.0,
+          "xs_at_let_mev_cm2_mg": 100.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Heavy ion, BNL, 7/29-8/1/94. Memory cell single bit errors. LETth is below the lowest LET tested (1.46).",
+          "source_quotes": [
+            {
+              "quote": "Table 3. SEE Heavy Ion and Proton Test Results Summary / Test Type | Test Date | Manufacturer | Part Number | SEU LETth / sigma @ (LET)+ | SEL LETth / sigma @ (LET) | Other",
+              "page": 4
+            },
+            {
+              "quote": "heavy ion | 7/29-8/1/94* | Toshiba | TC5117400J-6 | < 1.46 / 3 cm2/device (100) | > 100 / NA",
+              "page": 4
+            },
+            {
+              "quote": "Heavy ion results are presented according to the linear energy transfer or LET threshold (LETth), which represents the LET of the first event observed at a fluence of 1x107 particles/cm2. All units for LET are described in MeV*cm2/mg. Proton results are presented according to proton energy in MeV.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 100.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Heavy ion, BNL, 7/29-8/1/94. No SEL up to LET 100.",
+          "source_quotes": [
+            {
+              "quote": "heavy ion | 7/29-8/1/94* | Toshiba | TC5117400J-6 | < 1.46 / 3 cm2/device (100) | > 100 / NA",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "part number differs between tables: Table 1 says TB5117400J-6 (matching the index), Table 3 says TC5117400J-6. The two entries agree on manufacturer (Toshiba), test date and speed grade, so they are treated as the same device.",
+        "Table 3 reports device cross sections of order 1e-1 to 3 cm2 for the softest DRAMs. The narrative says 'maximum experimentally determined device cross-sections approaching the actual device physical area', so these are per-device (not per-bit) values as printed; 3 cm2 is implausibly large for a 16 Mbit die and may be a units or transcription error in the source. Recorded as printed.",
+        "Tests performed before 1995 did not capture address information, so block errors were not characterised or noted for those runs."
+      ],
+      "notes": "Test results showed little or no dependence on test mode (dynamic or static) or access method (byte or page). Test patterns were all ones, all zeroes and checkerboard. SEU testing used VCC and VCC-10%; SEL testing used VCC and VCC+10%. No pattern dependence or MBUs were observed on any sample."
+    },
+    {
+      "part_number": "0116400J1D-70",
+      "manufacturer": "IBM",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 5 V typ",
+      "technology": "CMOS",
+      "lot_date_code": "9314",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 2e-08,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "IBM Luna ES2 (DD4) preliminary proton data, 5 V version. An order of magnitude greater than the ES versions.",
+          "source_quotes": [
+            {
+              "quote": "The experimental device cross-section for protons of the 5V device was ~2x10-82, an order of magnitude greater than for the ES versions.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 3.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "IBM Luna ES2 (DD4) preliminary heavy ion data, 5 V version. Memory cell error cross section was higher than for the ES 5 V device. No signs of SEFI or SEL were noted. Further testing at LETs higher than 12 was planned.",
+          "source_quotes": [
+            {
+              "quote": "Preliminary heavy ion testing on the 5V ES2 concurred with the proton irradiation; memory cell error cross-section was higher than for the ES 5V device. LETth was ~ 3.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 4.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0002,
+          "xs_at_let_mev_cm2_mg": 12.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Column address (block) errors; IBM Luna ES2 (DD4) preliminary heavy ion data, 5 V version. Block error sensitivity higher than for the similar ES device. Block errors were exhibited by the 5 V device but not the 3.3 V.",
+          "source_quotes": [
+            {
+              "quote": "As illustrated in Figure 3, block error sensitivity was also higher for the ES2 device than for the similar ES device. The observed LETth was 4 with a block error cross-section of ~2x10-4 cm2 per device at an LET of 12. No signs of SEFI or SEL were noted. Further testing at LETs higher than 12 is planned for the near future.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "PRELIMINARY DATA - the document explicitly labels this section 'Preliminary Data on IBM LUNA ES2 4Mx4 DRAM' and Figure 3 'Preliminary Data Only'.",
+        "OCR/typesetting damage: the proton cross section is printed as '~2x10-82', which is not a physical value. Read as ~2e-8 cm2/device, consistent with the accompanying statement that it is an order of magnitude greater than the ES versions (which are ~2e-9 for rev C). Confidence set to low.",
+        "This part is not in the index part list and is not in Table 1. Its redesign relative to the Luna ES rev C devices is described as unknown.",
+        "Laser SEU testing was planned to determine the cause of the 5 V block errors."
+      ],
+      "notes": "Test results showed little or no dependence on test mode (dynamic or static) or access method (byte or page). Test patterns were all ones, all zeroes and checkerboard. SEU testing used VCC and VCC-10%; SEL testing used VCC and VCC+10%. No pattern dependence or MBUs were observed on any sample."
+    },
+    {
+      "part_number": "0116400BJ1D-70",
+      "manufacturer": "IBM",
+      "function": "16 Mbit (4Mx4) dynamic random access memory (DRAM), VCC 3.3 V typ",
+      "technology": "CMOS",
+      "lot_date_code": "9352",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "IBM Luna ES2 (DD4) preliminary proton data, 3.3 V version. Results similar to the 5 V device but with a 20-50% smaller device cross-section. Column address (block) errors were NOT exhibited by this version. Like the ES 3.3 V devices, it exhibited a linear variance of device error cross-section with power supply voltage.",
+          "source_quotes": [
+            {
+              "quote": "The 3.3V device exhibited similar results with a 20-50% smaller device cross-section than the 5V DRAM. Column address (block) errors were exhibited by the 5V device, but not the 3.3V. Laser SEU testing is planned to determine this result's cause. As with the ES 3.3V devices, the 3.3V ES2's exhibited a linear variance with power supply voltage versus device error cross-section.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "PRELIMINARY DATA. No absolute cross section is given for this device - only a 20-50% reduction relative to the 5 V ES2 device (~2e-8 cm2/device), so no numeric cross section has been recorded.",
+        "This part is not in the index part list and is not in Table 1.",
+        "Due to packaging constraints, only the 5 V ES2 device was tested with heavy ions."
+      ],
+      "notes": "Test results showed little or no dependence on test mode (dynamic or static) or access method (byte or page). Test patterns were all ones, all zeroes and checkerboard. SEU testing used VCC and VCC-10%; SEL testing used VCC and VCC+10%. No pattern dependence or MBUs were observed on any sample."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "COMPENDIUM. The index claims 15 parts; this extraction reports 19 parts[] entries. The index undercounts: it omits MCM517400J60 (Table 3 only), the Irvine Sensors 160 Mbit stacked module, and the two preliminary IBM Luna ES2 (DD4) devices 0116400J1D-70 and 0116400BJ1D-70.",
+      "One entry (TP0116400AJ3B-70) carries no radiation results: Table 1 groups it with 0116400J1B-70 in a single row and Table 3 reports the SEE data only under 0116400J1B-70. Recording it with results would double-count a single measurement.",
+      "TID data exists for only four of the parts (the IBM rev B and rev C devices) and is reported collectively per revision, not per part number. Each revision's two tid[] entries are duplicated across the two part numbers of that revision and are flagged accordingly - they are 2 independent findings, not 4.",
+      "Two part numbers disagree between Table 1 and Table 3: 4MT4CM4B1W vs 4MT4CM4B1DW (Micron), and TB5117400J-6 vs TC5117400J-6 (Toshiba). Table 1 / index spellings are used for part_number.",
+      "Figures 1, 2 and 3 (heavy ion cross-section curves and the proton supply-voltage dependence plot) are not resolvable from the extracted text layer; no values have been read from them.",
+      "No document date is printed; the newest reference cited is from April 1996.",
+      "The document notes its data may differ from that previously presented in Ref [4] because the test setup was changed in early 1995 to capture full address information."
+    ],
+    "parts_claimed_by_index": 15
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-692.pdf",
+    "title": "Radiation Report on 54AC20LMQB, SMEX Common Buy Part No. 5962-87613012A",
+    "date": "1991-11-22",
+    "document_number": "PPM-91-0692",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray source",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "54AC20LMQB",
+      "manufacturer": "National Semiconductor",
+      "function": "Dual 4-input NAND gate",
+      "technology": "CMOS",
+      "lot_date_code": "9052A",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 200.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated and annealed under bias. All parametric tests within specified limits up to 100 krad; after 200 krad four parts failed electrical measurements - two failed VOH3, one failed VOH1, one failed ICCH",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0408, 1.389],
+          "annealing": "216 h at 25 C after 100 krad (measurements at 72 and 216 h); 336 h at 100 C under bias after 300 krad, after which all parts recovered and passed the final electrical measurements",
+          "source_quotes": [
+            {"quote": "Parts passed all parametric tests and stayed within the specified limits up to 100 krads of irradiation. After 200 krads, 4 parts failed electrical measurements. Two parts failed VOH3, one failed VOH1, and one failed ICCH.", "page": 2},
+            {"quote": "The dose rate was between 0.147 and 5 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 300.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "After 300 krad cumulative: three parts failed ICCH and ICCL measurements",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0408, 1.389],
+          "annealing": "336 h at 100 C under bias: all parts recovered and passed the final electrical measurements",
+          "source_quotes": [
+            {"quote": "After 300 krads of irradiation, 3 parts failed ICCH and ICCL measurements. After annealing under bias at +100°C for 336 hours, all parts recovered and passed the final electrical measurements.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Two functional tests at 1 MHz (FUNCT #1 at VCC = 3.0 V with IOH = -4.0 mA and IOL = 12 mA; FUNCT #2 at VCC = 5.5 V with IOH = -24.0 mA and IOL = 24 mA). All parts passed both functional tests throughout testing to 300 krad",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0408, 1.389],
+          "annealing": "216 h at 25 C after 100 krad; 336 h at 100 C under bias after 300 krad",
+          "source_quotes": [
+            {"quote": "All parts passed both functional tests throughout testing to 300 krads.", "page": 2},
+            {"quote": "These tests included two functional tests at 1 MHz.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Contradiction in dose rate: the narrative states 'between 0.147 and 5 krads/hour' but Table II lists 930 KRADS/HOUR for the 50 krad step, 1314.6 KRADS/HOUR for 75 krad and 367.8 KRADS/HOUR for 100 krad - three to four orders of magnitude above the narrative and physically implausible for a Co-60 cell used for MIL-STD-883 Method 1019 testing. Almost certainly units errors in Table II (probably rads/hour). The narrative range is recorded, converted to 0.0408-1.389 rad(Si)/s.",
+        "The post-100-krad electrical measurement was NOT performed due to test equipment (S-50) problems, so no data exists at the 100 krad point; the 'passed up to 100 krads' statement is inferred by the report from the 75 krad measurement plus the post-anneal measurements. Annealing time was also extended because of the same equipment problem.",
+        "Table II dates are inconsistent: the 72-hour and 216-hour anneals are both dated as starting 10/07/91.",
+        "All 200 and 300 krad parametric failures annealed out completely at 100 C under bias for 336 hours, so no permanent parametric limit is established below 300 krad.",
+        "Cumulative dose levels: 10, 20, 30, 50, 75, 100 krad, anneal, 200 krad, 300 krad.",
+        "All electrical measurements performed at +25 C."
+      ],
+      "notes": "Ten parts tested: eight irradiated (SN 32-39) and two controls (SN 30, 31). 20-pin LCC package. SMEX Common Buy control number 2301; alternate part reference HA124256."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Scanned document read visually; pages 1-5 of 7 were read (advisory, summary, Table I, Table II, Table III). Table IV (per-parameter means) and Figure 1 (bias circuit) were not read.",
+      "Page numbering: the PDF begins with a stand-alone advisory page, so PDF page 2 carries the printed memo. source_quotes use PDF page indices.",
+      "Table III is a poor-quality scan; the printed specification limits are only partly legible, which is why no numeric limit values are quoted for VOH1/VOH3/ICCH/ICCL."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

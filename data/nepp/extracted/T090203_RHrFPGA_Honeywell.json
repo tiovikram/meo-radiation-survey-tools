@@ -1,0 +1,235 @@
+{
+  "document": {
+    "reference": "T090203_RHrFPGA_Honeywell.pdf",
+    "title": "Single Event Effects Radiation Test Report for the RHrFPGA Radiation-Hardened Field-Programmable Gate Array",
+    "date": "2003-10-01",
+    "document_number": "RTR-JL-03-025, Revision 0 (cover page reads RTR-JL-03-024)",
+    "authors": ["John Lintz", "Keith Golke", "Gary A. Gardner"],
+    "test_facility": "Texas A&M University Cyclotron SEU Test Facility",
+    "modality": "text",
+    "pages": 13
+  },
+  "parts": [
+    {
+      "part_number": "RHrFPGA",
+      "manufacturer": "Honeywell",
+      "function": "SRAM-based radiation-hardened reprogrammable FPGA, 6400 user-configurable logic cells, 131,152 configuration SRAM cells; part number 22024887-005",
+      "technology": "Radiation-hardened silicon on insulator, 0.35 micron, custom digital ASIC",
+      "lot_date_code": "date code 0314 (serial nos 1011-01, 1012-01)",
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 223.8,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Accumulated dose during the heavy-ion SEE runs on DUT 1012-01 (Table 4-I accumulated dose column, runs 1-14); no TID characterisation was performed",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "14 1012-01  2.2 Load/V - Boot  3.05  Au  60.0  1535  174.3  1.00E+07  3.7E+04  13474  223816  0  0",
+              "page": 10
+            },
+            {
+              "quote": "Accum. Dose - total ionizing dose accumulated by the part under test.",
+              "page": 10
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 174.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per flip-flop",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Application-logic flip-flops, VDD = 3.0 V (minimum rated, worst case), room temperature, 10 MHz clock; Au at 60 deg, effective LET 174.3 MeV-cm2/mg; > 1.0e7 ions/cm2 per test, > 3.5e7 ions/cm2 combined weighted flip-flop fluence. Zero upsets in 17 runs.",
+          "source_quotes": [
+            {
+              "quote": "The RHrFPGA test devices did not experience SEU or other SEE to the maximum available test LET of 174 MeV/(mg/cm2) at minimum rated supply voltage (3.0 volts). This result applied to all eight tests for fluences of > 1.0x107 ions/cm2 per test.",
+              "page": 4
+            },
+            {
+              "quote": "The two RHrFPGA devices did not upset to the maximum available test LET of 174 MeV/(mg/cm2) and a maximum ion fluence of > 1.0x107 ions/cm2 or a maximum ion fluence of > 3.5x107and 6.5x107 ions/cm2 for the flip-flop and SRAM respectively if one combines the weighted fluences of shots with the same ion and angle.",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 174.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-12,
+          "xs_at_let_mev_cm2_mg": 174.0,
+          "xs_basis": "per bit (configuration SRAM cell)",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Configuration SRAM (131,152 cells), VDD = 3.0 V, room temperature; Au at 60 deg, effective LET 174.3 MeV-cm2/mg; zero configuration upsets in every run. Limiting cross-section computed by the authors from a single 5e6 ions/cm2 shot.",
+          "source_quotes": [
+            {
+              "quote": "Maximum upset cross section based on a single shot at 174 MeV/mg/cm2: Fluence = 5x106 ions/cm2 for 131,152 memory cells; Max upset cross section = 1 / (5x106 x 131,152) = 1.5E-12 cm2/bit",
+              "page": 12
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 174.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2.6e-12,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit (configuration SRAM cell)",
+          "xs_bound": null,
+          "weibull": {"l0": 3.0, "w": 180.0, "s": 1.8},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Bounding Weibull fit to the configuration SRAM zero-event data point, ASSUMING the LETo, W and S parameters of Honeywell's HX6408 4M SRAM (LETo = 3.0, W = 180, S = 1.8). Not a fit to measured RHrFPGA cross-section points - no upsets were ever observed.",
+          "source_quotes": [
+            {
+              "quote": "Fitting a Weibull with LETo = 3.0 MeV/mg/cm2, W = 180 MeV/mg/cm2, S = 1.8 to the above data point requires a Weibull saturated cross section of 2.6x10-12 ions/cm2.",
+              "page": 12
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 174.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "VDD = 3.0 V, room temperature, Au/Xe up to effective LET 174.3 MeV-cm2/mg, 17 exposure runs",
+          "source_quotes": [
+            {
+              "quote": "No other single event effects, such as SEL, were observed in this test, and no test anomalies occurred.",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 174.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per flip-flop",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Below-spec supply voltage VDD = 2.1 V (run #18), Au at 60 deg, effective LET 174.3 MeV-cm2/mg, 1.00E+07 ions/cm2: no upsets in flip-flops or configuration memory",
+          "source_quotes": [
+            {
+              "quote": "No upsets occurred in the first additional run (run #18) at a supply voltage of 2.1V",
+              "page": 9
+            },
+            {
+              "quote": "18 1011-01  3.2 SR-Vert-D  2.1  Au  60.0  1535  174.3  1.00E+07  4.2E+04  13474  53895  0  0  Lower voltage supply to 2.1V.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 174.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per flip-flop",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Below-spec supply voltage VDD = 1.8 V (run #19), Au at 60 deg, effective LET 174.3 MeV-cm2/mg, 1.00E+07 ions/cm2, SR-Vert-D vector (1450 flip-flops): two flip-flop upsets. Configuration memory did not upset.",
+          "source_quotes": [
+            {
+              "quote": "and two flip-flop upsets did occur in the final test run at a supply voltage of 1.8V. The configuration memory did not upset at the tested supply voltage of 2.1V or 1.8V.",
+              "page": 9
+            },
+            {
+              "quote": "19 1011-01  3.2 SR-Vert-D  1.8  Au  60.0  1535  174.3  1.00E+07  4.3E+04  13474  67369  2  0  Two flip/flop upsets at physically separate locations ~ 1/4 die apart in different scan chains.",
+              "page": 10
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The document reports no measured cross-sections for the RHrFPGA - the device never upset within its rated supply voltage. All entries are zero-event bounds at the maximum attainable test LET of 174.3 MeV-cm2/mg.",
+        "The 1.8 V run recorded 2 flip-flop upsets in 1.00E+07 ions/cm2 with 1450 flip-flops tested; the report computes no cross-section from it, so none is derived here.",
+        "Soft error rate predictions have no schema home. Table 1-I, p.4: flip-flop (application logic) < 2.2e-10 upsets/bit/day step-function and < 1.3e-10 Weibull; configuration SRAM cell < 1.4e-11 step-function and < 3.0e-16 Weibull. CREME96 solar minimum GCR, no geomagnetic shielding, 100 mil Al. Design requirement < 1e-7, design goal < 1e-8, design analysis < 5e-12 (flip-flop) and < 1e-18 (SRAM).",
+        "Step-function SER assumption uses LETo = 174 MeV-cm2/mg with W = 0.1 and S = 1.0 - an artificial step function, not a measured Weibull; not recorded in weibull{}.",
+        "Heritage Weibull parameters cited for OTHER Honeywell parts, not this device: HX3000 flip-flops W = 60, S = 1.0 (HX3000 Radiation Manual, ref [2], p.11); HX6408 4M SRAM LETo = 3.0 MeV-cm2/mg, W = 180, S = 1.8 with Weibull saturated cross section 1.2e-10 cm2 (ref [3]). These are not RHrFPGA measurements.",
+        "The saturated_xs_cm2 = 2.6e-12 entry is a bounding envelope derived from ASSUMED HX6408 Weibull shape parameters fitted through a single zero-event limiting point - it is not an observed saturation and must not be treated as a measured plateau.",
+        "The cover page document number reads RTR-JL-03-024 while the header, title page and every internal page read RTR-JL-03-025.",
+        "TID entry is incidental dose accumulated during the ion runs (223,816 rad(Si) on DUT 1012-01 after run 14; DUT 1011-01 reached 67,369 rad(Si)); no functional or parametric TID limit was established.",
+        "Effective LET values in Table 3.1-I: Xe 53.2 (0 deg) and 109 (60 deg); Au 85.9 (0 deg) and 174 (60 deg). Table 4-I uses 174.3 for the Au 60 deg case; 174 elsewhere in the text."
+      ],
+      "notes": "17 exposure runs at VDDmin = 3.0 V plus 2 below-spec runs to validate the test setup. Eight test vectors exercised: Application (demodulator, 1506 flip-flops), Load/V-App, Load/V-Boot (100 flip-flops each), SR-Vert-D (1450), SR-Log-D (297), SR-Xbus-D (184), SR-Lbus-D (670), SR-Other-D (975); all test 131,152 configuration bits. Ions: Xe 1955 MeV (LET 47.3) and Au 2955 MeV (LET 80.2) at 15 MeV/nucleon, degraded through an aramica exit window and 6.0 cm air column. Angular rotation limited to <= 60 deg by fixture shadowing."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

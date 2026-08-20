@@ -1,0 +1,91 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-008.pdf",
+    "title": "Radiation Report on AD536 (Analog Devices) (LDC 9817)",
+    "date": "1998-11-17",
+    "document_number": "PPM-99-008",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "AD536",
+      "manufacturer": "Analog Devices",
+      "function": "True RMS-to-DC Converter",
+      "technology": "Bipolar",
+      "lot_date_code": "9817",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Vos (offset voltage, IOUT to BUFIN, VIN = 0V); spec limit max 2.00 mV; irradiated under bias per Figure 1 (VS+ = +20V, VS- = -15V)",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.06,
+          "dose_rate_range_rad_s": [0.0106, 0.347],
+          "annealing": "168 h under bias at 25C; no significant recovery in Vos",
+          "source_quotes": [
+            {"quote": "All parts passed all tests initially and upon irradiation to 10kRads. After the 15 to 100kRad irradiations, all parts showed some degradation in Vos.", "page": 1},
+            {"quote": "After the 15.0kRad irradiation, six parts showed marginal degradation in Vos and exceeded the specification limit of 2.00mV with readings in the range of 2.07 to 2.49mV. All parts passed all other tests.", "page": 1},
+            {"quote": "Effective Dose Rate = 100,000 RADS/19 DAYS=219.3 RADS/HOUR=0.06 RADS/SEC", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Vrms conversion error (Vrms_1.050V through Vrms_6.550V); spec limit -0.500 to +0.500 %; irradiated under bias per Figure 1",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.06,
+          "dose_rate_range_rad_s": [0.0106, 0.347],
+          "annealing": "168 h under bias at 25C; no significant recovery in Vrms",
+          "source_quotes": [
+            {"quote": "After the 30 to 100kRad irradiations, all parts showed some degradation in all Vrms parameters.", "page": 1},
+            {"quote": "After the 20.0kRad irradiation, seven parts showed some degradation in Vos with readings in the range of 2.28 to 3.01mV. All parts passed all other tests.", "page": 1},
+            {"quote": "After the 30.0kRad irradiation, seven parts showed some degradation in Vos with readings in the range of 3.06 to 4.52mV. The parts showed some degradation in the Vrms tests, falling below the specification limit of -0.500% with readings in the range of -0.501 to -1.444%. All parts passed all other tests.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "highest cumulative level applied; all other parameters (Vee, Icc/Iee, Vo, Iin_Buf) passed to 100 krad",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.06,
+          "dose_rate_range_rad_s": [0.0106, 0.347],
+          "annealing": "168 h under bias at 25C",
+          "source_quotes": [
+            {"quote": "After the 100kRad irradiation, all parts showed degradation in Vos with readings in the range of 3.85 to 7.31mV. All parts fell below the specification limit for Vrms with readings in the range of -0.502 to -2.353%. All parts passed all other tests.", "page": 2},
+            {"quote": "The TID radiation levels were 2.5, 5.0, 10.0, 15.0, 20.0, 30.0, 50.0, and 100.0kRads.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "part number differs from index: index=MX536; Table I Generic Part Number=AD536, IRAC Part Number=AD536ASQ (5962-8980501CA); Figure 1, Table II and Table IV captions in the document say 'MX536'",
+        "Table III caption in the document reads 'Electrical Characteristics of DG403' — apparent template copy/paste error; the parameter list is that of the AD536",
+        "dose_rate_range_rad_s converted from per-step rates 0.038-1.250 kRads/hour given in Table II (0.038 kRad/h = 0.0106 rad/s; 1.250 kRad/h = 0.347 rad/s)",
+        "specification limits are manufacturer pre-irradiation data sheet limits; no post-irradiation limits existed"
+      ],
+      "notes": "10 samples measured initially: SNs 32-39 irradiated (8), SNs 30-31 controls. Manufacturer guaranteed no radiation tolerance/hardness. Radiation-sensitive parameter identified by the report: Vos."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index part number 'MX536' does not match the part named in the report body (AD536 / AD536ASQ); document.reference kept as supplied and part_number set to the document's Table I value."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

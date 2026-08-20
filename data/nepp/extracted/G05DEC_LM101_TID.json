@@ -1,0 +1,70 @@
+{
+  "document": {
+    "reference": "G05DEC_LM101_TID.pdf",
+    "title": "Total Ionizing Dose Test of LM101 Operational Amplifier (National Semiconductor)",
+    "date": "2006-02-01",
+    "document_number": "G05DEC_LM101_TID",
+    "authors": [
+      "Jim Forney",
+      "Hak Kim",
+      "Stephen Buchner"
+    ],
+    "test_facility": "NASA Co60 gamma ray source",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "LM101A",
+      "manufacturer": "National Semiconductor",
+      "function": "Operational Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "J9931",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 40.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "configured as a voltage follower, input grounded during irradiation, supply +/-15 V during exposure; measurements at Vs = +/-20 V; parameters: supply current, input bias current, input offset voltage, input offset current",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "The total dose testing was performed using the NASA Co60 gamma ray source. Eight parts were irradiated under bias. There was one control sample. The total dose radiation levels were 5, 10, 15, 20, 30, and 40krad(Si). The target dose rate was approximately 0.02 rads/s.",
+              "page": 3
+            },
+            {
+              "quote": "Initial electrical measurements were made on 9 samples. After each radiation exposure, parts were electrically tested. The results are summarized at the end of the report. All parts passed all parametric measurements up to a total dose of 40 krad(Si).",
+              "page": 3
+            },
+            {
+              "quote": "The parts exhibited only small changes in the electrical parametric values following exposure to total ionizing dose radiation.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The document states the manufacturer's specified values do not apply to these measurements because the bias configuration differed: 'the values specified by the manufacturer were not done under the same bias configuration. Therefore, the parametric values specified in the data sheet do not apply to these measurements.' (page 3). The 'passed all parametric measurements up to 40 krad' claim therefore has no stated pass/fail limits behind it; bound recorded as at_least as printed, but a reader may prefer characterised_to.",
+        "Index part number is 'LM101'; document generic part number is 'LM101A', full part number JM38510/103BHA (Table I) vs case marking JM38510/10103BHA - two different full part numbers printed.",
+        "Dose rate is a target ('approximately 0.02 rads/s'), not a measured rate.",
+        "40 krad is the highest level tested, not a failure level.",
+        "Largest observed drift is in input offset voltage (average -5.02E-04 V pre-rad to -7.09E-04 V at 40 krad); supply current fell ~1.5% and input bias current rose ~16% over 40 krad (Tables II-V)."
+      ],
+      "notes": "No failure observed to 40 krad(Si); drift is small in every measured parameter."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

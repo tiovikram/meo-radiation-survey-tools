@@ -1,0 +1,74 @@
+{
+  "document": {
+    "reference": "2022-Ryder-Kaitlyn-NASA-TM-OPA856-2022Nov-SEE-Test-Report-20230009784.pdf",
+    "title": "Single-Event Effects Test Report Texas Instruments, OPA856 Low-Noise Operational Amplifier",
+    "date": "2023-04-06",
+    "document_number": "NASA/TM-20230009784",
+    "authors": ["Kaitlyn L. Ryder", "Jonathan D. Barth", "Michael J. Campola", "Matthew B. Joplin", "Thomas A. Carstens", "Richard J. Hare"],
+    "test_facility": "Lawrence Berkeley National Laboratory 88-inch Cyclotron, 16 MeV/amu tune, in-air",
+    "modality": "text",
+    "pages": 12
+  },
+  "parts": [
+    {
+      "part_number": "OPA856",
+      "manufacturer": "Texas Instruments",
+      "function": "Wideband, low-noise operational amplifier (bipolar inputs, 1.1 GHz GBWP)",
+      "technology": "BiCMOS",
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 69.9,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Ag at 45 degrees, effective LET 69.9; supply +/-2.5 V, nominal supply current 80 mA; elevated temperature 75, 85, 88, 89 and 92 C; effective fluence 1.0E7 cm-2 per DUT; delidded parts, in-air",
+          "source_quotes": [
+            {"quote": "SEL was not observed during testing at any of the test conditions, including elevated temperature and an LET of 69.9 MeV.cm2/mg up to an effective fluence of 1.0x107 cm-2.", "page": 5},
+            {"quote": "A total effective fluence of 1x107 cm-2 was achieved for each DUT to screen for destructive SEL.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 69.9,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Ag at 45 degrees, effective LET 69.9 (only LET tested); supply +/-2.5 V; input 0 V, +1.25 V or -1.25 V; 75-92 C; SETs counted above the noise floor (0.05 V to 0.6 V threshold band)",
+          "source_quotes": [
+            {"quote": "SETs were observed in the operational amplifier. Both positive-going and negative-going transients were observed during testing. All test conditions resulted in SET cross-sections on the order of 10-6 to 10-5 cm2.", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SET cross-section reported only as an order-of-magnitude range (1E-6 to 1E-5 cm2) across all conditions, so no numeric cross-section is recorded",
+        "only one effective LET (69.9) was tested, so neither the SET nor the SEL threshold is resolved",
+        "Table II is captioned 'Pinout guide for OPA855' although the device under test is the OPA856",
+        "run log lists a temperature of 88 C for run 9 while the Test Conditions section lists only 75, 85, 89 and 92 C"
+      ],
+      "notes": "Worst-case SET amplitudes: +1.7 V above nominal and -1.2 V below nominal; maximum observed durations 0.04 us (40 ns) and 45 ns. Runs 11-13 used +1.25 V input, run 15 used -1.25 V input. Screening-only campaign: no LET sweep, no cross-section curve."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

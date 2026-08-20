@@ -1,0 +1,66 @@
+{
+  "document": {
+    "reference": "T031302_AD5334.pdf",
+    "title": "Single Event Latchup Testing of the AD5334 Analog Devices Digital to Analog Converter (Synopsis V1.0, DRAFT)",
+    "date": "2002-10-17",
+    "document_number": "T031302_AD5334",
+    "authors": ["Jim Howard", "Marty Carts", "Hak Kim"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "AD5334",
+      "manufacturer": "Analog Devices",
+      "function": "Quad Digital to Analog Converter",
+      "technology": null,
+      "lot_date_code": "0011",
+      "sample_size": 4,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 8.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2.0e-4,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Room temperature; Vdd = +5.0 V, Vss = 0.0 V, Vref = +1.235 V; Ar 490 MeV primary ion at LET 8.8, angled to reach effective LET 8.8 to 42.7 MeV-cm2/mg; fluence at least 1e7 ions/cm2 per condition; flux 9.9e2 to 6.3e4 particles/cm2/s. Latchups were recoverable by power cycling (non-destructive under these conditions).",
+          "source_quotes": [
+            {"quote": "Considering the cross section data in Figure 1, the AD5334 Analog Devices Digital to Analog Converter is considered to have an LET threshold for latchup of approximately 8 MeV-cm2/mg. The saturation cross section is approximately 2 to 3 x 10-4 cm2.", "page": 2},
+            {"quote": "Figure 1. Latchup cross section as a function of the effective LET for the AD5334 Digital to Analog Converter. The curve shows an approximate threshold of 8 MeV-cm2/mg and a saturation cross section of greater that 10-4 cm2.", "page": 3},
+            {"quote": "Testing was done with normal and angled incident ions to achieve an LET range of 8.8 to 42.7 MeV-cm2/mg.", "page": 1}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Saturated cross section is stated as a range, 'approximately 2 to 3 x 10-4 cm2'; the lower edge (2e-4) is recorded. Do not treat as a point measurement.",
+        "Figure 1 caption gives the saturation cross section as 'greater that 10-4 cm2', which is a weaker statement than the 2-3e-4 in the text - narrative and caption disagree.",
+        "LET threshold 8 MeV-cm2/mg is below the lowest LET actually tested (8.8), so it is an extrapolation from the cross-section curve rather than a bracketed measurement.",
+        "Document is marked DRAFT.",
+        "Latchup current typically saturated in the 300-400 mA range (nominal supply ~600 uA); parts survived currents over 1 A, so events were judged non-destructive - but destructive potential at higher LET was not investigated.",
+        "Report assigns the part to GSFC Category 3."
+      ],
+      "notes": "Only Ar 490 MeV was used; higher effective LETs were obtained by tilting. The report warns that for LETth of 10 or less proton-induced latchup is possible but was not tested."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

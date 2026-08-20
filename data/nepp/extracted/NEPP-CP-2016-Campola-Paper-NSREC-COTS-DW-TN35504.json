@@ -1,0 +1,163 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/28198/NEPP-CP-2016-Campola-Paper-NSREC-COTS-DW-TN35504.pdf",
+    "title": "Single Event Effects Testing of a Commercial-Off-The-Shelf Analog-to-Digital Converter in a Camera Application",
+    "date": "2016-10",
+    "document_number": "NEPP-CP-2016-Campola-Paper-NSREC-COTS-DW-TN35504",
+    "authors": ["Michael Campola", "Carolyn Thayer", "John Doty", "Edward Wilcox"],
+    "test_facility": "Texas A&M University Cyclotron Facility (Ar, Kr, Xe; 0/30/45/60 deg; in air, room temperature)",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "AD7984",
+      "manufacturer": "Analog Devices",
+      "function": "18-bit successive-approximation analog-to-digital converter",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 4,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 23.4,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device (system-level, camera application)",
+          "xs_bound": null,
+          "weibull": {"l0": 23.4, "w": 220.8, "s": 1.7},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Weibull least-squares fit to the application-level upset data. Upset defined as a data frame with more than 10 pixels at least 10 standard deviations beyond the noise floor, scaled to 100 frames. Nominal application supply voltage, in air, room temperature, no CCD in circuit (noise-floor input)",
+          "source_quotes": [
+            {"quote": "For the single event rate calculations on the device, a Weibull fit to the datahas an onset of 23.4 MeV.cm2/mg, the last ion LET where no upset was recorded, and an estimated saturation of 3.2x10-4 cm2/device. The other parameters were determined using least squares approximation to minimize error. The best fit information is given in Table 2.", "page": 2},
+            {"quote": "LETth           23.4 MeV.cm2/mg\nSigmaasm                3.2 x 10-4 cm2\nShape                  1.7\nWidth           220.8 MeV.cm2/mg", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.0e-05,
+          "xs_at_let_mev_cm2_mg": 106.2,
+          "xs_basis": "device (system-level, camera application)",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Xe at 60 deg, effective LET 106.2 MeV*cm2/mg - the highest LET tested. The measured curve is still rising at this point, well below the fitted asymptote",
+          "source_quotes": [
+            {"quote": "Fig. 3: Single event upset cross section and Weibull fit for AD7984 in application", "page": 2},
+            {"quote": "Angle                    (MeV*cm2/mg)\n                                                       Ar           Kr       Xe\n                                    0°                 8.6         28.8     53.1\n                                   30°                 9.9         33.2     61.3\n                                   45°                12.2         40.8      75\n                                   60°                17.2         57.6    106.2", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.0e-07,
+          "xs_at_let_mev_cm2_mg": 28.8,
+          "xs_basis": "device (system-level, camera application)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Kr at 0 deg, effective LET 28.8 MeV*cm2/mg - lowest LET at which upsets were recorded",
+          "source_quotes": [
+            {"quote": "Fig. 3: Single event upset cross section and Weibull fit for AD7984 in application", "page": 2}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": 20.0,
+          "provenance": "measured",
+          "condition": "System-level transient response: rise and fall time under 20 us for all runs; the precursor transient spikes on the ADC output were of order 100 ns. Amplitude given only in ADU (approx. 43950 to 44450 ADU envelope in Fig. 4), not in volts. Device returned to nominal operation without intervention, so this was NOT classified as a SEFI",
+          "source_quotes": [
+            {"quote": "The short transients signify an ion strike, while the transient rise and decay are the system response to that strike. This is not categorized as a Single Event Funtional Interrupt (SEFI), as the device returns to nominal operation without any intervention. For all runs, the rise and fall time were under 20us. The transient response that preceded these strikes were on the order of 100ns, shown in Figure 5.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 106.2,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No destructive events at any tested LET up to Xe at 60 deg (106.2 MeV*cm2/mg), in air, room temperature, nominal application supply voltage; current monitored during exposure. No fluence stated so no limiting cross section could be derived",
+          "source_quotes": [
+            {"quote": "No destructive events were recorded. Supply voltage to the system was not varied from nominal application levels.", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Weibull asymptotic cross section Sigma_asm = 3.2e-4 cm2/device (Table II) is a FIT estimate; the plotted data top out near 5e-5 cm2/device at the highest LET and the curve is still rising, so saturated_xs_cm2 is left null per schema v2.6",
+        "The two figure-derived cross sections (5e-5 at LET 106.2, 6e-7 at LET 28.8) are read from Fig. 3, plot only, 2 significant figures",
+        "The quoted LETth of 23.4 MeV*cm2/mg does not appear in Table I's ion/angle LET matrix; the nearest tabulated values are 17.2 (Ar 60 deg) and 28.8 (Kr 0 deg)",
+        "Authors state explicitly that the cross section is a SYSTEM response, not the device's: 'If every small transient were recorded the error cross section would be much higher, and posibly have an earlier onset.' Treat these numbers as an application-specific lower bound on device sensitivity",
+        "SET amplitude is reported only in Analog-to-Digital Units (ADUs), not volts, so set_amplitude_volts is null",
+        "Parts were acid-etched (H2SO4 plus acetone wash) on a populated flight-like board; sample size of 4 is inferred from Fig. 2's caption 'four parts'"
+      ],
+      "notes": "Upset criterion was mission-specific: a data frame containing more than 10 pixels at least 10 standard deviations beyond the noise floor, scaled to 100 frames. Two response types were seen: short output glitches on the rising edge, and large-scale transients giving false input-saturation readings."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "This is an application-level (camera system) characterisation; the authors warn the rate information cannot be used except as a reference for the same configuration."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

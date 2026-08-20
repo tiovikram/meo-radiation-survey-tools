@@ -1,0 +1,1533 @@
+{
+  "document": {
+    "reference": "b080393.pdf",
+    "title": "Test Report for Heavy Ion Tests of 1553B Transceivers and other devices at BNL (Version 1.0)",
+    "date": "1993-08-04",
+    "document_number": "b080393",
+    "authors": [
+      "Kenneth A. LaBel"
+    ],
+    "test_facility": "Brookhaven National Laboratory Single Event Upset Test Facility (SEUTF), Tandem Van de Graaff, nominal 25 C in vacuum; ions F-19 142 MeV LET 3.35, Cl-35 208 MeV LET 11.5, Ni-58 270 MeV LET 26.5, I-127 321 MeV LET 59.7 MeV*cm2/mg at 0 deg; effective LET 3.35 to 80 by tilting; flux 1e4 to 2e5 particles/cm2/s",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "AX3411",
+      "manufacturer": "Aeroflex Labs",
+      "function": "MIL-STD-1553B bus transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": "A6762S",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 11.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-06,
+          "xs_at_let_mev_cm2_mg": 11.5,
+          "xs_basis": "MESSAGE ERROR cross section per device (N message errors / fluence), NOT a device SEU cross section; depends on bus data rate and utilisation",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "LET threshold NOT reached: message errors were already occurring at the LOWEST effective LET tested for this part, 11.5 MeV*cm2/mg, where the message error cross section was 2e-06 cm2. The true threshold therefore lies below 11.5. 1553B remote-terminal loopback test at 471 kbit/s, approximately 94% bus utilisation. Bias 15 V (Table of 1553 bipolar devices, page 1). Beam flux 1e4-2e5 particles/cm2/s, nominal 25 C, delidded 32-pin DIP.",
+          "source_quotes": [
+            {
+              "quote": " Aeroflex AX3411                < 11.5 (2E-6)               3E-4",
+              "page": 5
+            },
+            {
+              "quote": "1553 Transceiver Test Results\n                          LETth (+ if threshold not      Max. Error\n        Device            reached, cross section at    Cross Section                   Comments\n                              lowest LET value)       in cm2 (LET=80)",
+              "page": 5
+            },
+            {
+              "quote": "LET threshold is defined as the minimum LET to cause an\neffect at a particle fluence of 1E7 ions/cm2.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0003,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "MESSAGE ERROR cross section per device (N message errors / fluence), NOT a device SEU cross section; depends on bus data rate and utilisation",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Maximum MESSAGE ERROR cross section, 0.0003 cm2, at the highest effective LET tested, 80 MeV*cm2/mg. The report states explicitly that neither LETth nor the saturated cross section was reached, so this is NOT a saturated value. Same loopback conditions: 471 kbit/s, approximately 94% bus utilisation, bias 15 V (Table of 1553 bipolar devices, page 1).",
+          "source_quotes": [
+            {
+              "quote": " Aeroflex AX3411                < 11.5 (2E-6)               3E-4",
+              "page": 5
+            },
+            {
+              "quote": "1553 Transceiver Test Results\n                          LETth (+ if threshold not      Max. Error\n        Device            reached, cross section at    Cross Section                   Comments\n                              lowest LET value)       in cm2 (LET=80)",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEL observed on any test run for any DUT up to the maximum effective LET of 80 MeV*cm2/mg. Latchup monitored via computer-controlled power supplies. Nominal 25 C, delidded 32-pin DIP samples, beam flux 1e4 to 2e5 particles/cm2/s. Bias 15 V (Table of 1553 bipolar devices, page 1).",
+          "source_quotes": [
+            {
+              "quote": "No SEL was seen on any test run for any DUT with a maximum LET value of 80. SEU test results for the 1553\ntransceivers are shown in Figure 3. Please remember that cross sections are ERROR cross sections and not\ndevice cross sections. Each 1553 transceiver is discussed briefly in the table below.",
+              "page": 4
+            },
+            {
+              "quote": " Aeroflex AX3411                < 11.5 (2E-6)               3E-4",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "All cross sections for this part are MESSAGE ERROR cross sections (message errors per unit fluence on a loaded 1553 bus), not device SEU cross sections. The report says so explicitly. They scale with bus data rate and are not comparable with per-device SEU cross sections from other reports.",
+        "Results-table comment for this device: \"LETth and Sat. Cross Section NOT reached during test\"",
+        "The maximum cross section is quoted at LET = 80 MeV*cm2/mg, an effective LET reached by tilting; the 0 deg ion table tops out at 59.7 (I-127).",
+        "Figure 3 (1553 transceivers SEU cross section vs LET) is an embedded image with no extractable text, so no intermediate per-LET points could be read; only the table's two-point summary survives.",
+        "No TID data of any kind in this document; the conclusions recommend total dose testing as future work.",
+        "Sample size is not stated per part (the report says only 'both samples' for two of the transceivers).",
+        "Table of samples on page 1 lists this part as '3411' from Aeroflex Labs; the results table calls it AX3411 and the index AX3411."
+      ],
+      "notes": "Tested for the NASA Far Ultraviolet Spectroscopic Explorer (FUSE) program at BNL SEUTF on 3-4 August 1993. Bias 15 V (Table of 1553 bipolar devices, page 1). Delidded 32-pin DIP. The report's overall verdict: all 1553 transceivers showed some SEU susceptibility but none to SEL, and the errors appear as failed messages that the 1553 protocol can handle with proper system design."
+    },
+    {
+      "part_number": "AX3453",
+      "manufacturer": "Aeroflex Labs",
+      "function": "MIL-STD-1553B bus transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 11.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-06,
+          "xs_at_let_mev_cm2_mg": 11.5,
+          "xs_basis": "MESSAGE ERROR cross section per device (N message errors / fluence), NOT a device SEU cross section; depends on bus data rate and utilisation",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "LET threshold NOT reached: message errors were already occurring at the LOWEST effective LET tested for this part, 11.5 MeV*cm2/mg, where the message error cross section was 1e-06 cm2. The true threshold therefore lies below 11.5. 1553B remote-terminal loopback test at 471 kbit/s, approximately 94% bus utilisation. Bias 5 V (Table of 1553 bipolar devices, page 1). Beam flux 1e4-2e5 particles/cm2/s, nominal 25 C, delidded 32-pin DIP.",
+          "source_quotes": [
+            {
+              "quote": " Aeroflex AX3453                < 11.5 (1E-6)               5E-5",
+              "page": 5
+            },
+            {
+              "quote": "1553 Transceiver Test Results\n                          LETth (+ if threshold not      Max. Error\n        Device            reached, cross section at    Cross Section                   Comments\n                              lowest LET value)       in cm2 (LET=80)",
+              "page": 5
+            },
+            {
+              "quote": "LET threshold is defined as the minimum LET to cause an\neffect at a particle fluence of 1E7 ions/cm2.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-05,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "MESSAGE ERROR cross section per device (N message errors / fluence), NOT a device SEU cross section; depends on bus data rate and utilisation",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Maximum MESSAGE ERROR cross section, 5e-05 cm2, at the highest effective LET tested, 80 MeV*cm2/mg. The report states explicitly that neither LETth nor the saturated cross section was reached, so this is NOT a saturated value. Same loopback conditions: 471 kbit/s, approximately 94% bus utilisation, bias 5 V (Table of 1553 bipolar devices, page 1).",
+          "source_quotes": [
+            {
+              "quote": " Aeroflex AX3453                < 11.5 (1E-6)               5E-5",
+              "page": 5
+            },
+            {
+              "quote": "1553 Transceiver Test Results\n                          LETth (+ if threshold not      Max. Error\n        Device            reached, cross section at    Cross Section                   Comments\n                              lowest LET value)       in cm2 (LET=80)",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEL observed on any test run for any DUT up to the maximum effective LET of 80 MeV*cm2/mg. Latchup monitored via computer-controlled power supplies. Nominal 25 C, delidded 32-pin DIP samples, beam flux 1e4 to 2e5 particles/cm2/s. Bias 5 V (Table of 1553 bipolar devices, page 1).",
+          "source_quotes": [
+            {
+              "quote": "No SEL was seen on any test run for any DUT with a maximum LET value of 80. SEU test results for the 1553\ntransceivers are shown in Figure 3. Please remember that cross sections are ERROR cross sections and not\ndevice cross sections. Each 1553 transceiver is discussed briefly in the table below.",
+              "page": 4
+            },
+            {
+              "quote": " Aeroflex AX3453                < 11.5 (1E-6)               5E-5",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "All cross sections for this part are MESSAGE ERROR cross sections (message errors per unit fluence on a loaded 1553 bus), not device SEU cross sections. The report says so explicitly. They scale with bus data rate and are not comparable with per-device SEU cross sections from other reports.",
+        "Results-table comment for this device: \"LETth and Sat. Cross Section NOT reached during test\"",
+        "The maximum cross section is quoted at LET = 80 MeV*cm2/mg, an effective LET reached by tilting; the 0 deg ion table tops out at 59.7 (I-127).",
+        "Figure 3 (1553 transceivers SEU cross section vs LET) is an embedded image with no extractable text, so no intermediate per-LET points could be read; only the table's two-point summary survives.",
+        "No TID data of any kind in this document; the conclusions recommend total dose testing as future work.",
+        "Sample size is not stated per part (the report says only 'both samples' for two of the transceivers).",
+        "Table of samples on page 1 lists this part as 'ARX3453' from Aeroflex Labs with date/lot code '???'; the results table calls it AX3453."
+      ],
+      "notes": "Tested for the NASA Far Ultraviolet Spectroscopic Explorer (FUSE) program at BNL SEUTF on 3-4 August 1993. Bias 5 V (Table of 1553 bipolar devices, page 1). Delidded 32-pin DIP. The report's overall verdict: all 1553 transceivers showed some SEU susceptibility but none to SEL, and the errors appear as failed messages that the 1553 protocol can handle with proper system design."
+    },
+    {
+      "part_number": "CT1487D",
+      "manufacturer": "Marconi/CTI",
+      "function": "MIL-STD-1553B bus transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": "9316",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 11.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.5e-05,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "MESSAGE ERROR cross section per device (N message errors / fluence), NOT a device SEU cross section; depends on bus data rate and utilisation",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Threshold LET reached and measured at 11.5 MeV*cm2/mg (LETth defined by this report as the minimum LET to cause an effect at a particle fluence of 1e7 ions/cm2). Maximum MESSAGE ERROR cross section 5.5e-05 cm2 at the highest effective LET tested, 80 MeV*cm2/mg. 1553B remote-terminal loopback test: known data sent from a PC bus controller to the DUT and echoed back, with 1553 protocol error checking at both ends; 471 kbit/s in both directions for approximately 94% bus utilisation (worst case). Bias 15 V (Table of 1553 bipolar devices, page 1). Beam flux 1e4-2e5 particles/cm2/s, nominal 25 C, delidded 32-pin DIP.",
+          "source_quotes": [
+            {
+              "quote": " Marconi CT1487D                    11.5                   5.5E-5        -",
+              "page": 5
+            },
+            {
+              "quote": "1553 Transceiver Test Results\n                          LETth (+ if threshold not      Max. Error\n        Device            reached, cross section at    Cross Section                   Comments\n                              lowest LET value)       in cm2 (LET=80)",
+              "page": 5
+            },
+            {
+              "quote": "LET threshold is defined as the minimum LET to cause an\neffect at a particle fluence of 1E7 ions/cm2.",
+              "page": 1
+            },
+            {
+              "quote": "A message error cross section is determined per test run (N message errors/Fluence). As one might expect,\nbeam flux profile and DUT utilization or bus data rate will affect the error cross section. Beam fluxes were held\nbetween 1E4 and 2E5 particles/cm2/sec. Data was transmitted by both BC and RT at a 471 kbit/s rate, thus an\neffective 94% bus utilization was achieved. This approximates a worst case test. Error cross section would be\nexpected to scale linearly with data rate.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEL observed on any test run for any DUT up to the maximum effective LET of 80 MeV*cm2/mg. Latchup monitored via computer-controlled power supplies. Nominal 25 C, delidded 32-pin DIP samples, beam flux 1e4 to 2e5 particles/cm2/s. Bias 15 V (Table of 1553 bipolar devices, page 1).",
+          "source_quotes": [
+            {
+              "quote": "No SEL was seen on any test run for any DUT with a maximum LET value of 80. SEU test results for the 1553\ntransceivers are shown in Figure 3. Please remember that cross sections are ERROR cross sections and not\ndevice cross sections. Each 1553 transceiver is discussed briefly in the table below.",
+              "page": 4
+            },
+            {
+              "quote": " Marconi CT1487D                    11.5                   5.5E-5        -",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "All cross sections for this part are MESSAGE ERROR cross sections (message errors per unit fluence on a loaded 1553 bus), not device SEU cross sections. The report says so explicitly. They scale with bus data rate and are not comparable with per-device SEU cross sections from other reports.",
+        "The maximum cross section is quoted at LET = 80 MeV*cm2/mg, an effective LET reached by tilting; the 0 deg ion table tops out at 59.7 (I-127).",
+        "Figure 3 (1553 transceivers SEU cross section vs LET) is an embedded image with no extractable text, so no intermediate per-LET points could be read; only the table's two-point summary survives.",
+        "No TID data of any kind in this document; the conclusions recommend total dose testing as future work.",
+        "Sample size is not stated per part (the report says only 'both samples' for two of the transceivers).",
+        "Samples arrived late (noted in the sample table). The conclusions spell the part 'CTI1487D'."
+      ],
+      "notes": "Tested for the NASA Far Ultraviolet Spectroscopic Explorer (FUSE) program at BNL SEUTF on 3-4 August 1993. Bias 15 V (Table of 1553 bipolar devices, page 1). Delidded 32-pin DIP. The report's overall verdict: all 1553 transceivers showed some SEU susceptibility but none to SEL, and the errors appear as failed messages that the 1553 protocol can handle with proper system design."
+    },
+    {
+      "part_number": "63125",
+      "manufacturer": "ILC-DDC",
+      "function": "MIL-STD-1553B bus transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 14.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0003,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "MESSAGE ERROR cross section per device (N message errors / fluence), NOT a device SEU cross section; depends on bus data rate and utilisation",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Threshold LET reached and measured at 14.0 MeV*cm2/mg (LETth defined by this report as the minimum LET to cause an effect at a particle fluence of 1e7 ions/cm2). Maximum MESSAGE ERROR cross section 0.0003 cm2 at the highest effective LET tested, 80 MeV*cm2/mg. 1553B remote-terminal loopback test: known data sent from a PC bus controller to the DUT and echoed back, with 1553 protocol error checking at both ends; 471 kbit/s in both directions for approximately 94% bus utilisation (worst case). Bias 15 V (Table of 1553 bipolar devices, page 1). Beam flux 1e4-2e5 particles/cm2/s, nominal 25 C, delidded 32-pin DIP.",
+          "source_quotes": [
+            {
+              "quote": " ILC DDC DDC63125                   14.0                    3E-4         -",
+              "page": 5
+            },
+            {
+              "quote": "1553 Transceiver Test Results\n                          LETth (+ if threshold not      Max. Error\n        Device            reached, cross section at    Cross Section                   Comments\n                              lowest LET value)       in cm2 (LET=80)",
+              "page": 5
+            },
+            {
+              "quote": "LET threshold is defined as the minimum LET to cause an\neffect at a particle fluence of 1E7 ions/cm2.",
+              "page": 1
+            },
+            {
+              "quote": "A message error cross section is determined per test run (N message errors/Fluence). As one might expect,\nbeam flux profile and DUT utilization or bus data rate will affect the error cross section. Beam fluxes were held\nbetween 1E4 and 2E5 particles/cm2/sec. Data was transmitted by both BC and RT at a 471 kbit/s rate, thus an\neffective 94% bus utilization was achieved. This approximates a worst case test. Error cross section would be\nexpected to scale linearly with data rate.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEL observed on any test run for any DUT up to the maximum effective LET of 80 MeV*cm2/mg. Latchup monitored via computer-controlled power supplies. Nominal 25 C, delidded 32-pin DIP samples, beam flux 1e4 to 2e5 particles/cm2/s. Bias 15 V (Table of 1553 bipolar devices, page 1).",
+          "source_quotes": [
+            {
+              "quote": "No SEL was seen on any test run for any DUT with a maximum LET value of 80. SEU test results for the 1553\ntransceivers are shown in Figure 3. Please remember that cross sections are ERROR cross sections and not\ndevice cross sections. Each 1553 transceiver is discussed briefly in the table below.",
+              "page": 4
+            },
+            {
+              "quote": " ILC DDC DDC63125                   14.0                    3E-4         -",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "All cross sections for this part are MESSAGE ERROR cross sections (message errors per unit fluence on a loaded 1553 bus), not device SEU cross sections. The report says so explicitly. They scale with bus data rate and are not comparable with per-device SEU cross sections from other reports.",
+        "The maximum cross section is quoted at LET = 80 MeV*cm2/mg, an effective LET reached by tilting; the 0 deg ion table tops out at 59.7 (I-127).",
+        "Figure 3 (1553 transceivers SEU cross section vs LET) is an embedded image with no extractable text, so no intermediate per-LET points could be read; only the table's two-point summary survives.",
+        "No TID data of any kind in this document; the conclusions recommend total dose testing as future work.",
+        "Sample size is not stated per part (the report says only 'both samples' for two of the transceivers).",
+        "Sample table lists TWO 63125 entries: UTMC (date/lot 9250/9315, hi-rel version) and ILC-DDC (date/lot '???'). The results table reports only 'ILC DDC DDC63125'; the UTMC hi-rel 63125 is reported separately as UT63M125. Recorded here as the ILC-DDC part, matching the results table."
+      ],
+      "notes": "Tested for the NASA Far Ultraviolet Spectroscopic Explorer (FUSE) program at BNL SEUTF on 3-4 August 1993. Bias 15 V (Table of 1553 bipolar devices, page 1). Delidded 32-pin DIP. The report's overall verdict: all 1553 transceivers showed some SEU susceptibility but none to SEL, and the errors appear as failed messages that the 1553 protocol can handle with proper system design."
+    },
+    {
+      "part_number": "NHI1500",
+      "manufacturer": "National Hybrids",
+      "function": "MIL-STD-1553B bus transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": "9328",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 11.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4e-06,
+          "xs_at_let_mev_cm2_mg": 11.5,
+          "xs_basis": "MESSAGE ERROR cross section per device (N message errors / fluence), NOT a device SEU cross section; depends on bus data rate and utilisation",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "LET threshold NOT reached: message errors were already occurring at the LOWEST effective LET tested for this part, 11.5 MeV*cm2/mg, where the message error cross section was 4e-06 cm2. The true threshold therefore lies below 11.5. 1553B remote-terminal loopback test at 471 kbit/s, approximately 94% bus utilisation. Bias 15 V (Table of 1553 bipolar devices, page 1). Beam flux 1e4-2e5 particles/cm2/s, nominal 25 C, delidded 32-pin DIP.",
+          "source_quotes": [
+            {
+              "quote": " Nat Hybrids NH1500             < 11.5 (4E-6)               6E-6",
+              "page": 5
+            },
+            {
+              "quote": "1553 Transceiver Test Results\n                          LETth (+ if threshold not      Max. Error\n        Device            reached, cross section at    Cross Section                   Comments\n                              lowest LET value)       in cm2 (LET=80)",
+              "page": 5
+            },
+            {
+              "quote": "LET threshold is defined as the minimum LET to cause an\neffect at a particle fluence of 1E7 ions/cm2.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6e-06,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "MESSAGE ERROR cross section per device (N message errors / fluence), NOT a device SEU cross section; depends on bus data rate and utilisation",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Maximum MESSAGE ERROR cross section, 6e-06 cm2, at the highest effective LET tested, 80 MeV*cm2/mg. Saturation is not claimed by the report; the value is the cross section at the highest LET reached, not a demonstrated plateau. Same loopback conditions: 471 kbit/s, approximately 94% bus utilisation, bias 15 V (Table of 1553 bipolar devices, page 1).",
+          "source_quotes": [
+            {
+              "quote": " Nat Hybrids NH1500             < 11.5 (4E-6)               6E-6",
+              "page": 5
+            },
+            {
+              "quote": "1553 Transceiver Test Results\n                          LETth (+ if threshold not      Max. Error\n        Device            reached, cross section at    Cross Section                   Comments\n                              lowest LET value)       in cm2 (LET=80)",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEL observed on any test run for any DUT up to the maximum effective LET of 80 MeV*cm2/mg. Latchup monitored via computer-controlled power supplies. Nominal 25 C, delidded 32-pin DIP samples, beam flux 1e4 to 2e5 particles/cm2/s. Bias 15 V (Table of 1553 bipolar devices, page 1).",
+          "source_quotes": [
+            {
+              "quote": "No SEL was seen on any test run for any DUT with a maximum LET value of 80. SEU test results for the 1553\ntransceivers are shown in Figure 3. Please remember that cross sections are ERROR cross sections and not\ndevice cross sections. Each 1553 transceiver is discussed briefly in the table below.",
+              "page": 4
+            },
+            {
+              "quote": " Nat Hybrids NH1500             < 11.5 (4E-6)               6E-6",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "All cross sections for this part are MESSAGE ERROR cross sections (message errors per unit fluence on a loaded 1553 bus), not device SEU cross sections. The report says so explicitly. They scale with bus data rate and are not comparable with per-device SEU cross sections from other reports.",
+        "Results-table comment for this device: \"Cross Sections are sketchy due to beam being unable to cover all dies in hybrid\"",
+        "The maximum cross section is quoted at LET = 80 MeV*cm2/mg, an effective LET reached by tilting; the 0 deg ion table tops out at 59.7 (I-127).",
+        "Figure 3 (1553 transceivers SEU cross section vs LET) is an embedded image with no extractable text, so no intermediate per-LET points could be read; only the table's two-point summary survives.",
+        "No TID data of any kind in this document; the conclusions recommend total dose testing as future work.",
+        "Sample size is not stated per part (the report says only 'both samples' for two of the transceivers).",
+        "Sample table calls it '1500', results table 'NH1500', index 'NHI1500'."
+      ],
+      "notes": "Tested for the NASA Far Ultraviolet Spectroscopic Explorer (FUSE) program at BNL SEUTF on 3-4 August 1993. Bias 15 V (Table of 1553 bipolar devices, page 1). Delidded 32-pin DIP. The report's overall verdict: all 1553 transceivers showed some SEU susceptibility but none to SEL, and the errors appear as failed messages that the 1553 protocol can handle with proper system design."
+    },
+    {
+      "part_number": "NHI1529",
+      "manufacturer": "National Hybrids",
+      "function": "MIL-STD-1553B bus transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": "9329",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 11.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.5e-06,
+          "xs_at_let_mev_cm2_mg": 11.5,
+          "xs_basis": "MESSAGE ERROR cross section per device (N message errors / fluence), NOT a device SEU cross section; depends on bus data rate and utilisation",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "LET threshold NOT reached: message errors were already occurring at the LOWEST effective LET tested for this part, 11.5 MeV*cm2/mg, where the message error cross section was 2.5e-06 cm2. The true threshold therefore lies below 11.5. 1553B remote-terminal loopback test at 471 kbit/s, approximately 94% bus utilisation. Bias 5 V (Table of 1553 bipolar devices, page 1). Beam flux 1e4-2e5 particles/cm2/s, nominal 25 C, delidded 32-pin DIP.",
+          "source_quotes": [
+            {
+              "quote": " Nat Hybrids NH1559            < 11.5 (2.5E-6)             1.5E-5        -",
+              "page": 5
+            },
+            {
+              "quote": "1553 Transceiver Test Results\n                          LETth (+ if threshold not      Max. Error\n        Device            reached, cross section at    Cross Section                   Comments\n                              lowest LET value)       in cm2 (LET=80)",
+              "page": 5
+            },
+            {
+              "quote": "LET threshold is defined as the minimum LET to cause an\neffect at a particle fluence of 1E7 ions/cm2.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-05,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "MESSAGE ERROR cross section per device (N message errors / fluence), NOT a device SEU cross section; depends on bus data rate and utilisation",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Maximum MESSAGE ERROR cross section, 1.5e-05 cm2, at the highest effective LET tested, 80 MeV*cm2/mg. Saturation is not claimed by the report; the value is the cross section at the highest LET reached, not a demonstrated plateau. Same loopback conditions: 471 kbit/s, approximately 94% bus utilisation, bias 5 V (Table of 1553 bipolar devices, page 1).",
+          "source_quotes": [
+            {
+              "quote": " Nat Hybrids NH1559            < 11.5 (2.5E-6)             1.5E-5        -",
+              "page": 5
+            },
+            {
+              "quote": "1553 Transceiver Test Results\n                          LETth (+ if threshold not      Max. Error\n        Device            reached, cross section at    Cross Section                   Comments\n                              lowest LET value)       in cm2 (LET=80)",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEL observed on any test run for any DUT up to the maximum effective LET of 80 MeV*cm2/mg. Latchup monitored via computer-controlled power supplies. Nominal 25 C, delidded 32-pin DIP samples, beam flux 1e4 to 2e5 particles/cm2/s. Bias 5 V (Table of 1553 bipolar devices, page 1).",
+          "source_quotes": [
+            {
+              "quote": "No SEL was seen on any test run for any DUT with a maximum LET value of 80. SEU test results for the 1553\ntransceivers are shown in Figure 3. Please remember that cross sections are ERROR cross sections and not\ndevice cross sections. Each 1553 transceiver is discussed briefly in the table below.",
+              "page": 4
+            },
+            {
+              "quote": " Nat Hybrids NH1559            < 11.5 (2.5E-6)             1.5E-5        -",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "All cross sections for this part are MESSAGE ERROR cross sections (message errors per unit fluence on a loaded 1553 bus), not device SEU cross sections. The report says so explicitly. They scale with bus data rate and are not comparable with per-device SEU cross sections from other reports.",
+        "The maximum cross section is quoted at LET = 80 MeV*cm2/mg, an effective LET reached by tilting; the 0 deg ion table tops out at 59.7 (I-127).",
+        "Figure 3 (1553 transceivers SEU cross section vs LET) is an embedded image with no extractable text, so no intermediate per-LET points could be read; only the table's two-point summary survives.",
+        "No TID data of any kind in this document; the conclusions recommend total dose testing as future work.",
+        "Sample size is not stated per part (the report says only 'both samples' for two of the transceivers).",
+        "PART NUMBER CONFLICT: the sample table on page 1 lists National Hybrids '1529' (date/lot 9329) but the results table on page 5 calls the same device 'NH1559'. The index says NHI1529. Recorded under the index/sample-table number 1529; 1559 is likely a typo in the results table, but this is not certain."
+      ],
+      "notes": "Tested for the NASA Far Ultraviolet Spectroscopic Explorer (FUSE) program at BNL SEUTF on 3-4 August 1993. Bias 5 V (Table of 1553 bipolar devices, page 1). Delidded 32-pin DIP. The report's overall verdict: all 1553 transceivers showed some SEU susceptibility but none to SEL, and the errors appear as failed messages that the 1553 protocol can handle with proper system design."
+    },
+    {
+      "part_number": "UT63M125",
+      "manufacturer": "UTMC (Microrel)",
+      "function": "MIL-STD-1553B bus transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": "9250/9315",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 11.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8e-06,
+          "xs_at_let_mev_cm2_mg": 11.5,
+          "xs_basis": "MESSAGE ERROR cross section per device (N message errors / fluence), NOT a device SEU cross section; depends on bus data rate and utilisation",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "LET threshold NOT reached: message errors were already occurring at the LOWEST effective LET tested for this part, 11.5 MeV*cm2/mg, where the message error cross section was 8e-06 cm2. The true threshold therefore lies below 11.5. 1553B remote-terminal loopback test at 471 kbit/s, approximately 94% bus utilisation. Bias 15 V (Table of 1553 bipolar devices, page 1). Beam flux 1e4-2e5 particles/cm2/s, nominal 25 C, delidded 32-pin DIP.",
+          "source_quotes": [
+            {
+              "quote": " UTMC UT63M125                  < 11.5 (8E-6)              1.5E-4",
+              "page": 5
+            },
+            {
+              "quote": "1553 Transceiver Test Results\n                          LETth (+ if threshold not      Max. Error\n        Device            reached, cross section at    Cross Section                   Comments\n                              lowest LET value)       in cm2 (LET=80)",
+              "page": 5
+            },
+            {
+              "quote": "LET threshold is defined as the minimum LET to cause an\neffect at a particle fluence of 1E7 ions/cm2.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.00015,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "MESSAGE ERROR cross section per device (N message errors / fluence), NOT a device SEU cross section; depends on bus data rate and utilisation",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Maximum MESSAGE ERROR cross section, 0.00015 cm2, at the highest effective LET tested, 80 MeV*cm2/mg. Saturation is not claimed by the report; the value is the cross section at the highest LET reached, not a demonstrated plateau. Same loopback conditions: 471 kbit/s, approximately 94% bus utilisation, bias 15 V (Table of 1553 bipolar devices, page 1).",
+          "source_quotes": [
+            {
+              "quote": " UTMC UT63M125                  < 11.5 (8E-6)              1.5E-4",
+              "page": 5
+            },
+            {
+              "quote": "1553 Transceiver Test Results\n                          LETth (+ if threshold not      Max. Error\n        Device            reached, cross section at    Cross Section                   Comments\n                              lowest LET value)       in cm2 (LET=80)",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEL observed on any test run for any DUT up to the maximum effective LET of 80 MeV*cm2/mg. Latchup monitored via computer-controlled power supplies. Nominal 25 C, delidded 32-pin DIP samples, beam flux 1e4 to 2e5 particles/cm2/s. Bias 15 V (Table of 1553 bipolar devices, page 1).",
+          "source_quotes": [
+            {
+              "quote": "No SEL was seen on any test run for any DUT with a maximum LET value of 80. SEU test results for the 1553\ntransceivers are shown in Figure 3. Please remember that cross sections are ERROR cross sections and not\ndevice cross sections. Each 1553 transceiver is discussed briefly in the table below.",
+              "page": 4
+            },
+            {
+              "quote": " UTMC UT63M125                  < 11.5 (8E-6)              1.5E-4",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "DESTRUCTIVE SEL reported in a PREVIOUS test of this part in June 1993, cited by this report and under investigation at the time of writing. No LET, cross section, bias or temperature is given for that earlier observation. It directly contradicts the present campaign's no-SEL-to-LET-80 result for the same part.",
+          "source_quotes": [
+            {
+              "quote": " UTMC UT63M125                  < 11.5 (8E-6)              1.5E-4\n                                                                         Previous test (6/93) had shown\n                                                                         destructive SEL. This is being\n                                                                         investigated further.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "CONTRADICTION: this campaign saw NO SEL up to LET 80 for this part, but the results table records that a previous test in June 1993 showed DESTRUCTIVE SEL. Both are recorded (the second with provenance quoted_heritage) and must not be treated as agreeing evidence. Part confidence set low for this reason.",
+        "All cross sections for this part are MESSAGE ERROR cross sections (message errors per unit fluence on a loaded 1553 bus), not device SEU cross sections. The report says so explicitly. They scale with bus data rate and are not comparable with per-device SEU cross sections from other reports.",
+        "Results-table comment for this device: \"Previous test (6/93) had shown destructive SEL. This is being investigated further.\"",
+        "The maximum cross section is quoted at LET = 80 MeV*cm2/mg, an effective LET reached by tilting; the 0 deg ion table tops out at 59.7 (I-127).",
+        "Figure 3 (1553 transceivers SEU cross section vs LET) is an embedded image with no extractable text, so no intermediate per-LET points could be read; only the table's two-point summary survives.",
+        "No TID data of any kind in this document; the conclusions recommend total dose testing as future work.",
+        "Sample size is not stated per part (the report says only 'both samples' for two of the transceivers).",
+        "This is the UTMC hi-rel version of the 63125 listed in the sample table with date/lot code 9250/9315."
+      ],
+      "notes": "Tested for the NASA Far Ultraviolet Spectroscopic Explorer (FUSE) program at BNL SEUTF on 3-4 August 1993. Bias 15 V (Table of 1553 bipolar devices, page 1). Delidded 32-pin DIP. The report's overall verdict: all 1553 transceivers showed some SEU susceptibility but none to SEL, and the errors appear as failed messages that the 1553 protocol can handle with proper system design."
+    },
+    {
+      "part_number": "63147",
+      "manufacturer": "Microrel (UTMC)",
+      "function": "MIL-STD-1553B bus transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 11.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3e-06,
+          "xs_at_let_mev_cm2_mg": 11.5,
+          "xs_basis": "MESSAGE ERROR cross section per device (N message errors / fluence), NOT a device SEU cross section; depends on bus data rate and utilisation",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "LET threshold NOT reached: message errors were already occurring at the LOWEST effective LET tested for this part, 11.5 MeV*cm2/mg, where the message error cross section was 3e-06 cm2. The true threshold therefore lies below 11.5. 1553B remote-terminal loopback test at 471 kbit/s, approximately 94% bus utilisation. Bias 5 V (Table of 1553 bipolar devices, page 1). Beam flux 1e4-2e5 particles/cm2/s, nominal 25 C, delidded 32-pin DIP.",
+          "source_quotes": [
+            {
+              "quote": " UTMC M63147                     < 11.5 (3E-6)               1E-4         -",
+              "page": 5
+            },
+            {
+              "quote": "1553 Transceiver Test Results\n                          LETth (+ if threshold not      Max. Error\n        Device            reached, cross section at    Cross Section                   Comments\n                              lowest LET value)       in cm2 (LET=80)",
+              "page": 5
+            },
+            {
+              "quote": "LET threshold is defined as the minimum LET to cause an\neffect at a particle fluence of 1E7 ions/cm2.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0001,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "MESSAGE ERROR cross section per device (N message errors / fluence), NOT a device SEU cross section; depends on bus data rate and utilisation",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Maximum MESSAGE ERROR cross section, 0.0001 cm2, at the highest effective LET tested, 80 MeV*cm2/mg. Saturation is not claimed by the report; the value is the cross section at the highest LET reached, not a demonstrated plateau. Same loopback conditions: 471 kbit/s, approximately 94% bus utilisation, bias 5 V (Table of 1553 bipolar devices, page 1).",
+          "source_quotes": [
+            {
+              "quote": " UTMC M63147                     < 11.5 (3E-6)               1E-4         -",
+              "page": 5
+            },
+            {
+              "quote": "1553 Transceiver Test Results\n                          LETth (+ if threshold not      Max. Error\n        Device            reached, cross section at    Cross Section                   Comments\n                              lowest LET value)       in cm2 (LET=80)",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEL observed on any test run for any DUT up to the maximum effective LET of 80 MeV*cm2/mg. Latchup monitored via computer-controlled power supplies. Nominal 25 C, delidded 32-pin DIP samples, beam flux 1e4 to 2e5 particles/cm2/s. Bias 5 V (Table of 1553 bipolar devices, page 1).",
+          "source_quotes": [
+            {
+              "quote": "No SEL was seen on any test run for any DUT with a maximum LET value of 80. SEU test results for the 1553\ntransceivers are shown in Figure 3. Please remember that cross sections are ERROR cross sections and not\ndevice cross sections. Each 1553 transceiver is discussed briefly in the table below.",
+              "page": 4
+            },
+            {
+              "quote": " UTMC M63147                     < 11.5 (3E-6)               1E-4         -",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "All cross sections for this part are MESSAGE ERROR cross sections (message errors per unit fluence on a loaded 1553 bus), not device SEU cross sections. The report says so explicitly. They scale with bus data rate and are not comparable with per-device SEU cross sections from other reports.",
+        "The maximum cross section is quoted at LET = 80 MeV*cm2/mg, an effective LET reached by tilting; the 0 deg ion table tops out at 59.7 (I-127).",
+        "Figure 3 (1553 transceivers SEU cross section vs LET) is an embedded image with no extractable text, so no intermediate per-LET points could be read; only the table's two-point summary survives.",
+        "No TID data of any kind in this document; the conclusions recommend total dose testing as future work.",
+        "Sample size is not stated per part (the report says only 'both samples' for two of the transceivers).",
+        "Sample table lists '63147 Microrel (UTMC), hi-rel version' with date/lot code '???' at 5 V bias, and separately an ILC-DDC 63147/63148 (date/lot 9301) that 'did not work in test setup due to transformer mismatch' and produced no data. The results row 'UTMC M63147' is the Microrel/UTMC part recorded here."
+      ],
+      "notes": "Tested for the NASA Far Ultraviolet Spectroscopic Explorer (FUSE) program at BNL SEUTF on 3-4 August 1993. Bias 5 V (Table of 1553 bipolar devices, page 1). Delidded 32-pin DIP. The report's overall verdict: all 1553 transceivers showed some SEU susceptibility but none to SEL, and the errors appear as failed messages that the 1553 protocol can handle with proper system design."
+    },
+    {
+      "part_number": "CT2521",
+      "manufacturer": "Marconi/CTI",
+      "function": "MIL-STD-1553B bus transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": "9249",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 26.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.00025,
+          "xs_at_let_mev_cm2_mg": 26.5,
+          "xs_basis": "MESSAGE ERROR cross section per device (N message errors / fluence), NOT a device SEU cross section; depends on bus data rate and utilisation",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "LET threshold NOT reached: message errors were already occurring at the LOWEST effective LET tested for this part, 26.5 MeV*cm2/mg, where the message error cross section was 0.00025 cm2. The true threshold therefore lies below 26.5. 1553B remote-terminal loopback test at 471 kbit/s, approximately 94% bus utilisation. Bias 5 V (Table of 1553 bipolar devices, page 1). Beam flux 1e4-2e5 particles/cm2/s, nominal 25 C, delidded 32-pin DIP.",
+          "source_quotes": [
+            {
+              "quote": " Marconi CT2521                < 26.5 (2.5E-4)             4.5E-4",
+              "page": 5
+            },
+            {
+              "quote": "1553 Transceiver Test Results\n                          LETth (+ if threshold not      Max. Error\n        Device            reached, cross section at    Cross Section                   Comments\n                              lowest LET value)       in cm2 (LET=80)",
+              "page": 5
+            },
+            {
+              "quote": "LET threshold is defined as the minimum LET to cause an\neffect at a particle fluence of 1E7 ions/cm2.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.00045,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "MESSAGE ERROR cross section per device (N message errors / fluence), NOT a device SEU cross section; depends on bus data rate and utilisation",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Maximum MESSAGE ERROR cross section, 0.00045 cm2, at the highest effective LET tested, 80 MeV*cm2/mg. Saturation is not claimed by the report; the value is the cross section at the highest LET reached, not a demonstrated plateau. Same loopback conditions: 471 kbit/s, approximately 94% bus utilisation, bias 5 V (Table of 1553 bipolar devices, page 1).",
+          "source_quotes": [
+            {
+              "quote": " Marconi CT2521                < 26.5 (2.5E-4)             4.5E-4",
+              "page": 5
+            },
+            {
+              "quote": "1553 Transceiver Test Results\n                          LETth (+ if threshold not      Max. Error\n        Device            reached, cross section at    Cross Section                   Comments\n                              lowest LET value)       in cm2 (LET=80)",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEL observed on any test run for any DUT up to the maximum effective LET of 80 MeV*cm2/mg. Latchup monitored via computer-controlled power supplies. Nominal 25 C, delidded 32-pin DIP samples, beam flux 1e4 to 2e5 particles/cm2/s. Bias 5 V (Table of 1553 bipolar devices, page 1).",
+          "source_quotes": [
+            {
+              "quote": "No SEL was seen on any test run for any DUT with a maximum LET value of 80. SEU test results for the 1553\ntransceivers are shown in Figure 3. Please remember that cross sections are ERROR cross sections and not\ndevice cross sections. Each 1553 transceiver is discussed briefly in the table below.",
+              "page": 4
+            },
+            {
+              "quote": " Marconi CT2521                < 26.5 (2.5E-4)             4.5E-4",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Both samples of this device 'failed' during the campaign before the ion could be changed to Cl, so the low-LET part of the sweep was never run and the quoted '< 26.5' threshold bound is much weaker than the '< 11.5' bounds for the other transceivers. The nature of the failure is not characterised - it is not identified as SEL (the report states no SEL was seen on any DUT), nor as TID, nor as a test-setup problem.",
+        "All cross sections for this part are MESSAGE ERROR cross sections (message errors per unit fluence on a loaded 1553 bus), not device SEU cross sections. The report says so explicitly. They scale with bus data rate and are not comparable with per-device SEU cross sections from other reports.",
+        "Results-table comment for this device: \"Both samples of DUT \"failed\" before Ion was changed to Cl. Failure is being investigated further.\"",
+        "The maximum cross section is quoted at LET = 80 MeV*cm2/mg, an effective LET reached by tilting; the 0 deg ion table tops out at 59.7 (I-127).",
+        "Figure 3 (1553 transceivers SEU cross section vs LET) is an embedded image with no extractable text, so no intermediate per-LET points could be read; only the table's two-point summary survives.",
+        "No TID data of any kind in this document; the conclusions recommend total dose testing as future work.",
+        "Sample size is not stated per part (the report says only 'both samples' for two of the transceivers).",
+        "BOTH SAMPLES FAILED before the ion could be changed to Cl, so the LET sweep never reached below 26.5 MeV*cm2/mg for this part. The nature of the failure was under investigation at the time of writing and is not characterised."
+      ],
+      "notes": "Tested for the NASA Far Ultraviolet Spectroscopic Explorer (FUSE) program at BNL SEUTF on 3-4 August 1993. Bias 5 V (Table of 1553 bipolar devices, page 1). Delidded 32-pin DIP. The report's overall verdict: all 1553 transceivers showed some SEU susceptibility but none to SEL, and the errors appear as failed messages that the 1553 protocol can handle with proper system design."
+    },
+    {
+      "part_number": "FC1553921",
+      "manufacturer": "STC",
+      "function": "MIL-STD-1553B bus transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 26.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-05,
+          "xs_at_let_mev_cm2_mg": 26.5,
+          "xs_basis": "MESSAGE ERROR cross section per device (N message errors / fluence), NOT a device SEU cross section; depends on bus data rate and utilisation",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "LET threshold NOT reached: message errors were already occurring at the LOWEST effective LET tested for this part, 26.5 MeV*cm2/mg, where the message error cross section was 1e-05 cm2. The true threshold therefore lies below 26.5. 1553B remote-terminal loopback test at 471 kbit/s, approximately 94% bus utilisation. Bias 5 V (Table of 1553 bipolar devices, page 1). Beam flux 1e4-2e5 particles/cm2/s, nominal 25 C, delidded 32-pin DIP.",
+          "source_quotes": [
+            {
+              "quote": " STC FC1553921                  < 26.5 (1E-5)               1E-5",
+              "page": 5
+            },
+            {
+              "quote": "1553 Transceiver Test Results\n                          LETth (+ if threshold not      Max. Error\n        Device            reached, cross section at    Cross Section                   Comments\n                              lowest LET value)       in cm2 (LET=80)",
+              "page": 5
+            },
+            {
+              "quote": "LET threshold is defined as the minimum LET to cause an\neffect at a particle fluence of 1E7 ions/cm2.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-05,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "MESSAGE ERROR cross section per device (N message errors / fluence), NOT a device SEU cross section; depends on bus data rate and utilisation",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Maximum MESSAGE ERROR cross section, 1e-05 cm2, at the highest effective LET tested, 80 MeV*cm2/mg. Saturation is not claimed by the report; the value is the cross section at the highest LET reached, not a demonstrated plateau. Same loopback conditions: 471 kbit/s, approximately 94% bus utilisation, bias 5 V (Table of 1553 bipolar devices, page 1).",
+          "source_quotes": [
+            {
+              "quote": " STC FC1553921                  < 26.5 (1E-5)               1E-5",
+              "page": 5
+            },
+            {
+              "quote": "1553 Transceiver Test Results\n                          LETth (+ if threshold not      Max. Error\n        Device            reached, cross section at    Cross Section                   Comments\n                              lowest LET value)       in cm2 (LET=80)",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEL observed on any test run for any DUT up to the maximum effective LET of 80 MeV*cm2/mg. Latchup monitored via computer-controlled power supplies. Nominal 25 C, delidded 32-pin DIP samples, beam flux 1e4 to 2e5 particles/cm2/s. Bias 5 V (Table of 1553 bipolar devices, page 1).",
+          "source_quotes": [
+            {
+              "quote": "No SEL was seen on any test run for any DUT with a maximum LET value of 80. SEU test results for the 1553\ntransceivers are shown in Figure 3. Please remember that cross sections are ERROR cross sections and not\ndevice cross sections. Each 1553 transceiver is discussed briefly in the table below.",
+              "page": 4
+            },
+            {
+              "quote": " STC FC1553921                  < 26.5 (1E-5)               1E-5",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Both samples of this device 'failed' during the campaign before the ion could be changed to Cl, so the low-LET part of the sweep was never run and the quoted '< 26.5' threshold bound is much weaker than the '< 11.5' bounds for the other transceivers. The nature of the failure is not characterised - it is not identified as SEL (the report states no SEL was seen on any DUT), nor as TID, nor as a test-setup problem.",
+        "All cross sections for this part are MESSAGE ERROR cross sections (message errors per unit fluence on a loaded 1553 bus), not device SEU cross sections. The report says so explicitly. They scale with bus data rate and are not comparable with per-device SEU cross sections from other reports.",
+        "Results-table comment for this device: \"Both samples of DUT \"failed\" before Ion was changed to Cl. Failure is being investigated further.\"",
+        "The maximum cross section is quoted at LET = 80 MeV*cm2/mg, an effective LET reached by tilting; the 0 deg ion table tops out at 59.7 (I-127).",
+        "Figure 3 (1553 transceivers SEU cross section vs LET) is an embedded image with no extractable text, so no intermediate per-LET points could be read; only the table's two-point summary survives.",
+        "No TID data of any kind in this document; the conclusions recommend total dose testing as future work.",
+        "Sample size is not stated per part (the report says only 'both samples' for two of the transceivers).",
+        "BOTH SAMPLES FAILED before the ion could be changed to Cl. The sample table also lists a separate STC part FC1553621 at 15 V marked 'Device Not Available for Testing' - no data exists for it and it is not emitted as a part."
+      ],
+      "notes": "Tested for the NASA Far Ultraviolet Spectroscopic Explorer (FUSE) program at BNL SEUTF on 3-4 August 1993. Bias 5 V (Table of 1553 bipolar devices, page 1). Delidded 32-pin DIP. The report's overall verdict: all 1553 transceivers showed some SEU susceptibility but none to SEL, and the errors appear as failed messages that the 1553 protocol can handle with proper system design."
+    },
+    {
+      "part_number": "AT22V10 PAL",
+      "manufacturer": "Atmel",
+      "function": "22V10 CMOS programmable array logic (PAL)",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 9.0,
+          "let_threshold_upper_mev_cm2_mg": 11.5,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0003,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEU threshold BRACKETED between effective LET 9 and 11.5 MeV*cm2/mg. Maximum cross section quoted as '< 3E-4 cm2 per device' at the highest effective LET tested (80 MeV*cm2/mg) - an upper limit, not a measurement, and not described as saturated. Each PAL was programmed with typical logic (listing in Appendix A); test vectors were driven from a PC-based Omnilab into the DUT and a reference device and the outputs compared, with the Omnilab counting mismatches. Test circuitry ran at nominally 1.0 MHz, 25 C, delidded 32-pin DIP.",
+          "source_quotes": [
+            {
+              "quote": "Figure 4 represents the SEU cross section data for the ATMEL 22V10 PAL. LETth is between 9 and 11.5 with a\nmaximum cross section of < 3E-4 cm2 per device.",
+              "page": 6
+            },
+            {
+              "quote": "Test circuitry ran as nominally 1.0 MHz. SEL was monitored for via computer-controlled power supplies.",
+              "page": 4
+            },
+            {
+              "quote": "D. Test method for ATMEL 22V10 PAL\n\nFigure 2 is a block diagram of the test system. Each PAL was programmed with some typical logic circuits (see\nAppendix A for listing). Test inputs were sent from the PC-based Omnilab to the DUT and a reference device and\nthe outputs compared for errors. These errors were monitored for by the Omnilab.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEL observed on any test run for any DUT up to the maximum effective LET of 80 MeV*cm2/mg. Latchup monitored via computer-controlled power supplies. Nominal 25 C, delidded 32-pin DIP samples, beam flux 1e4 to 2e5 particles/cm2/s. Bias (PAL supply, voltage not stated).",
+          "source_quotes": [
+            {
+              "quote": "No SEL was seen on any test run for any DUT with a maximum LET value of 80. SEU test results for the 1553\ntransceivers are shown in Figure 3. Please remember that cross sections are ERROR cross sections and not\ndevice cross sections. Each 1553 transceiver is discussed briefly in the table below.",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The maximum cross section is written '< 3E-4 cm2 per device', i.e. an UPPER LIMIT. Recorded with xs_bound 'limiting'. It is not identified as a saturated cross section.",
+        "The bracket 9 < LETth < 11.5 uses 9 MeV*cm2/mg, an effective LET obtained by tilting that appears nowhere else in the report (the 0 deg ion table gives F 3.35 and Cl 11.5).",
+        "Figure 4 (PAL SEU cross section vs LET) is an embedded image with no extractable text; only the narrative bracket and maximum survive.",
+        "Bias voltage for the PAL is not stated; the sample table gives no date/lot code either ('???').",
+        "Appendix A gives the test logic as ABEL source and is headed 'At BNL Dec. 3, 1993', which post-dates the stated test dates of 3-4 August 1993. Either the appendix listing is from a later run or one of the dates is wrong.",
+        "No TID data of any kind in this document."
+      ],
+      "notes": "The report's verdict: acceptable for use where an occasional transient error is admissible; no SEL seen. Delidded 32-pin DIP, nominal 25 C."
+    },
+    {
+      "part_number": "IDA07318",
+      "manufacturer": "Hewlett-Packard",
+      "function": "ECL laser driver",
+      "technology": "ECL",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEL-ONLY test: no latchup at any tested effective LET up to 80 MeV*cm2/mg. The setup biased the control inputs and applied an oscillating data input; latchup was monitored via computer-controlled power supplies. No SEU testing was performed on this part - the sample table marks it 'SEL only' - so this document establishes nothing about its upset sensitivity. Nominal 25 C, delidded 32-pin DIP.",
+          "source_quotes": [
+            {
+              "quote": "No SEL was seen for any tested LT value (up to 80) for the HP IDA07318.",
+              "page": 6
+            },
+            {
+              "quote": "E. Test method for HP IDA 07318\n\nAn SEL setup was built by biasing control inputs and using an oscillating data input. SEL was monitored for via\ncomputer-controlled power supplies.",
+              "page": 4
+            },
+            {
+              "quote": "      IDA07318             HP                 ???                  ECL Laser Driver   SEL only",
+              "page": 1
+            },
+            {
+              "quote": "The criteria for acceptance of the HP IDA07318 was no SEL. With this in mind, this device is acceptable for usage.",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "SEL testing ONLY - no SEU, SET or TID data exists for this part in this document. A null SEU entry would be misleading, so none is emitted.",
+        "'No SEL was seen for any tested LT value' - 'LT' is a typo for LET in the source.",
+        "No bias voltage, date/lot code, sample size or fluence is given for this part."
+      ],
+      "notes": "Accepted for use by FUSE on the sole criterion of no SEL."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "12 parts[] entries emitted against 12 claimed by the index, but the mapping is not one-to-one with the document's own tables. The sample table on page 1 lists 12 1553 device rows plus 2 other devices (14 rows), of which three yielded NO data: STC FC1553621 ('Device Not Available for Testing'), ILC-DDC 63147/63148 ('did not work in test setup due to transformer mismatch'), and a second 63125 entry (the sample table lists 63125 from both UTMC and ILC-DDC, while the results table reports one DDC63125 and one UT63M125). The 10 transceivers in the results table plus the Atmel 22V10 PAL and the HP IDA07318 give the 12 entries emitted here.",
+      "PART NUMBER DISAGREEMENT with the index on one device: the index says NHI1529 and the page-1 sample table says '1529' (date/lot 9329), but the page-5 results table says 'NH1559'. Emitted under NHI1529 with the conflict flagged on that part.",
+      "Every 1553 transceiver cross section in this document is a MESSAGE ERROR cross section on a 94%-utilised 471 kbit/s bus, not a device SEU cross section. A reducer that pools these with per-device cross sections from other reports will produce nonsense.",
+      "Both figures containing cross-section-vs-LET curves (Fig. 3 for the transceivers, Fig. 4 for the PAL) are embedded images with no text layer, so no per-LET points beyond the tabulated two-point summaries could be recovered.",
+      "Page numbers are 1-based PDF page indices and match the printed footer numbers 1-8."
+    ],
+    "parts_claimed_by_index": 12
+  }
+}

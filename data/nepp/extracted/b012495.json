@@ -1,0 +1,352 @@
+{
+  "document": {
+    "reference": "b012495.pdf",
+    "title": "Single Event Effect Test Report for EEPROMs at GSFC Test Trip to BNL, Jan 24-25, 1995 (Version 1.0)",
+    "date": "1995-04-28",
+    "document_number": null,
+    "authors": ["Kenneth A. LaBel", "Christina Seidleck"],
+    "test_facility": "Brookhaven National Laboratories (BNL) Single Event Upset Test Facility (SEUTF), dual Tandem Van de Graaff",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "HN58C1001",
+      "manufacturer": "Hitachi",
+      "function": "1 Mbit (128Kx8) EEPROM",
+      "technology": "CMOS/epi",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Static and read-only modes, Vcc = 5 V, 25 C; LETth defined as the maximum LET at which no errors are seen at a fluence of 1e7 particles/cm2",
+          "source_quotes": [
+            {"quote": "No SEUs were seen in static or read mode of operation up to maximum tested LET of 80.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 18.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "byte",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Write page mode and write byte mode (results equivalent), Vcc = 5 V, 25 C, checkerboard pattern",
+          "source_quotes": [
+            {"quote": "Test results for the write byte and write page modes were equivalent. Figure 1 illustrates the test results for the write page mode. LETth was 18.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-9,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "byte",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Write byte mode; highest-LET point on Figure 1 (LET ~80 MeV*cm2/mg); curve is scattered and does not plateau, so this is not a saturated cross-section",
+          "source_quotes": [
+            {"quote": "Figure 1: HN58C1001 test results for the write page mode.", "page": 3},
+            {"quote": "HM58C1001 EEPROM Write Errors - Byte Mode; Cross-section per byte in cm2 vs LET in MeV*cm2/mg", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 90.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "SEL-only testing performed in Nov. 1994 (a separate campaign from this Jan 1995 trip); SEL current limit set to 50 mA, Vcc = 5 V",
+          "source_quotes": [
+            {"quote": "SEL-only testing was performed on this DUT in Nov. 1994. No sign of latchup was observed up to the maximum tested LET value of 90.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Part number differs from index: doc=HN58C1001 index=HS58C1001",
+        "Figure 1 is titled 'HM58C1001 EEPROM Write Errors - Byte Mode' while the caption says 'HN58C1001 test results for the write page mode' - the plot title and caption disagree on both part number spelling and mode.",
+        "xs_at_let_cm2 = 1.0e-9 at LET 80 read from Fig. 1, plot only (log axis), 2 significant figures.",
+        "SEL result is from a prior (Nov. 1994) campaign cited in this report, not measured on this trip; recorded as quoted_heritage."
+      ],
+      "notes": "Category 2 device (SEE only) per the report summary."
+    },
+    {
+      "part_number": "SA28C256ERPDB",
+      "manufacturer": "Space Electronics Inc. (SEI); die from SEEQ (Rev E), actually manufactured by Signetics, Signetics Rev J",
+      "function": "256 kbit (32Kx8) EEPROM",
+      "technology": "CMOS/epi",
+      "lot_date_code": "9436",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Static mode, Vcc = 5 V, 25 C, fluence 1e7 particles/cm2",
+          "source_quotes": [
+            {"quote": "No SEUs were seen in static mode of operation up to maximum tested LET of 80.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 11.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-6,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "byte",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Read mode; sporadic SEUs (no statistical data) starting at LET 11; maximum device byte cross-section quoted as an upper limit '< 1E-6 cm2'",
+          "source_quotes": [
+            {"quote": "Sporadic SEUs (no statistical data) were seen on read mode operations starting at an LET of 11 with a maximum device byte cross-section of < 1E-6 cm2.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 7.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "byte",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Write page mode and write byte mode (results equivalent), Vcc = 5 V, 25 C, checkerboard pattern",
+          "source_quotes": [
+            {"quote": "Test results for the write byte and write page modes were equivalent. Figure 2 illustrates the test results for the write page mode. LET th was 7.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.0e-8,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "byte",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Write byte mode; highest-LET point on Figure 2 (LET ~80 MeV*cm2/mg); the plotted points scatter around 2e-8 to 9e-8 above LET ~11 without a clean plateau, so this is not recorded as a saturated cross-section",
+          "source_quotes": [
+            {"quote": "Figure 2: 28C256 test results for the write page mode.", "page": 4},
+            {"quote": "SA28C256E EEPROM Write Errors - Byte Mode; Cross-section per byte in cm2 vs LET in MeV*cm2/mg", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 90.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "SEL-only testing performed in Nov. 1994 (separate campaign); SEL current limit 80 mA, Vcc = 5 V",
+          "source_quotes": [
+            {"quote": "SEL-only testing was performed on this DUT in Nov. 1994. No sign of latchup was observed up to the maximum tested LET value of 90.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Part number differs from index: doc=SA28C256ERPDB (abbreviated '28C256' in the results section) index=28C256ERPDB",
+        "xs_at_let_cm2 = 9.0e-8 at LET 80 read from Fig. 2, plot only (log axis), 2 significant figures.",
+        "SEL result is from a prior (Nov. 1994) campaign cited in this report, not measured on this trip; recorded as quoted_heritage."
+      ],
+      "notes": "Category 2 device (SEE only) per the report summary. The '< 1E-6 cm2' read-mode byte cross-section is an upper limit, not a measurement."
+    },
+    {
+      "part_number": "SA28C256ARP",
+      "manufacturer": "Space Electronics Inc. (SEI); die from SEEQ (Rev E), actually manufactured by HMC, process P512",
+      "function": "256 kbit (32Kx8) EEPROM",
+      "technology": "CMOS",
+      "lot_date_code": "9224",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 14.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "All modes, Vcc = 5 V, 25 C; testing could not continue past LET 14.9 because SEL occurred at the next LET tested",
+          "source_quotes": [
+            {"quote": "No SEUs were seen in any mode of operation up to maximum tested LET of 14.9. However, SEL occured at next LET tested.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 14.9,
+          "let_threshold_upper_mev_cm2_mg": 26.2,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Vcc = 5 V, 25 C; SEL detect current set to 80 mA; both test samples failed with Icc exceeding 1.5 A after SEL occurrence (destructive)",
+          "source_quotes": [
+            {"quote": "SEL LETth is between 14.9 and 26.2. Both test samples failed with an Icc for these devices exceeding 1.5A after SEL occurence.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Category 4 device (low SEL threshold and high Icc for SEL) per the report summary. SEL was destructive on both samples."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index part names differ from the document: index lists 28C256ERPDB and HS58C1001; the document uses SA28C256ERPDB and HN58C1001."
+    ],
+    "parts_claimed_by_index": 3
+  }
+}

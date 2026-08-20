@@ -1,0 +1,61 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-011.pdf",
+    "title": "Radiation Report on AD780 (Analog Devices) (LDC 9728)",
+    "date": "1998-11-20",
+    "document_number": "PPM-99-011",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source (GSFC)",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "AD780",
+      "manufacturer": "Analog Devices",
+      "function": "2.5V/3.0V High Precision Reference",
+      "technology": "Bipolar",
+      "lot_date_code": "9728",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Irradiated under bias per Figure 1: VIN = +15 V +/-0.5 V, R = 560 ohm +/-5% 1/4 W (IR approx 5.3 mA at 3.0 V); TA = 25 C; parameter scope = all 7 tests in Table III (Icc_2.5V, Icc_3.0V, V_Error_2.5V, V_Error_3.0V, Vline_2.5V, Vload_2.5V, V_TEMP_PIN) against the manufacturer's pre-irradiation data-sheet limits; cumulative steps 2.5, 5, 10, 15, 20, 30, 50, 100 krad(Si)",
+          "dose_rate_rad_s": 0.08,
+          "dose_rate_range_rad_s": [0.0219, 0.3389],
+          "annealing": "168 hours at 25 C under bias after the 100 krad step; no significant change in any parameter",
+          "source_quotes": [
+            {"quote": "All parts passed all tests initially and upon irradiation to 100kRads. After annealing the parts for 168 hours at 25°C, no significant change was noted in any parameter.", "page": 1},
+            {"quote": "The TID radiation levels were 2.5, 5.0, 10.0, 15.0, 20.0, 30.0, 50.0, and 100.0kRads. The dose rate was 0.259kRads/hour (0.08Rads/s).", "page": 1},
+            {"quote": "During the radiation testing, eight parts were irradiated under bias (see Figure 1 for bias configuration) and two parts were used as control samples.", "page": 1},
+            {"quote": "Radiation sensitive parameters: None.", "page": 7}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "100 krad(Si) is a pass-through level, NOT a failure level: no parameter went out of spec at any step and the test simply stopped at 100 krad",
+        "dose_rate_range_rad_s [0.0219, 0.3389] rad/s is CONVERTED from the per-step rates listed in Table II (0.079 to 1.220 krad/hour); dose_rate_rad_s 0.08 is the document's own stated effective rate",
+        "Arithmetic note: the document states 'Effective Dose Rate = 100,000 RADS/14 DAYS = 258.7 RADS/HOUR = 0.08 RADS/SEC'; 258.7 rad/h is 0.0719 rad/s, so the stated 0.08 rad/s is rounded up. Value recorded as printed",
+        "Table IV is captioned 'Summary of Electrical Measurements after Total Dose Exposures and Annealing for LT1010' inside an AD780 report - copy-paste error in the caption; the table contents (Icc_2.5V, V_Error_2.5V, V_TEMP_PIN, etc.) are AD780 parameters",
+        "Spec limits are the manufacturer's PRE-irradiation data-sheet limits only; no post-irradiation limits existed at test time",
+        "Manufacturer guaranteed no radiation tolerance/hardness for this part - i.e. there is no quoted_heritage level to record",
+        "Vload_2.5V drifts from 186 uV (initial) to 194 uV at 100 krad against a 500 uV limit - well within spec, so no separate parametric-failure entry",
+        "IRAC part number AD780SQ (5962-9463601MPA); index part number is the generic AD780"
+      ],
+      "notes": "Straightforward Co60 TID evaluation with no failures. Quantity tested 10 (8 irradiated SN 52-59, 2 controls SN 50-51); sample_size records the 8 irradiated units."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

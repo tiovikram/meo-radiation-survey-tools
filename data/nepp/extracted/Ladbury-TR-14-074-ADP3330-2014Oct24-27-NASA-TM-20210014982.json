@@ -1,0 +1,74 @@
+{
+  "document": {
+    "reference": "Ladbury-TR-14-074-ADP3330-2014Oct24-27-NASA-TM-20210014982.pdf",
+    "title": "SEE Test Report for Analog Devices ADP3330 LDO Voltage Regulator",
+    "date": "2014-10",
+    "document_number": "NASA/TM-20210014982 (TR-14-074)",
+    "authors": ["Raymond Ladbury"],
+    "test_facility": "Texas A&M University Radiation Effects Facility, 15 MeV/amu tune (heavy ion)",
+    "modality": "text",
+    "pages": 10
+  },
+  "parts": [
+    {
+      "part_number": "ADP3330",
+      "manufacturer": "Analog Devices",
+      "function": "LDO voltage regulator",
+      "technology": "Bulk BiCMOS, 6-lead SOT-23 (de-encapsulated from the underside for test)",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 53.1,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Xe at normal incidence (highest trusted LET, 53.1 MeVcm2/mg), 80 C, static VCC 4-10 Vdc, current limit >110% of absolute maximum rating, fluence 5E6 cm-2 per run",
+          "source_quotes": [
+            {"quote": "No SEL was seen up to the highest LET tested (53.1 MeVcm2/mg with Xe at normal incidence, since the mounting of the die precluded testing at other angles to the normal) and at the highest temperature tested (80 °C).", "page": 8},
+            {"quote": "All tests will be run to a fluence of 5×106 cm-2 or until a latchup event is observed", "page": 6}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 28.8,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "No SETs with Kr (28.8 MeVcm2/mg); SETs observed with Xe (53.1) and Au at normal incidence, ambient (25 C) characterization",
+          "source_quotes": [
+            {"quote": "SET were seen with Xe and Au ions. No SET were seen with Kr ions, suggesting that the onset LET is >28.8 MeVcm2/mg.", "page": 8}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Only one device was irradiated: 6 parts were supplied but the die faces downward in the package, and only one part survived the de-encapsulation and board-drilling process. The mounting also restricted irradiation to normal incidence only, so no angular LET enhancement was possible.",
+        "Au-ion data are explicitly rejected by the authors as unphysical (cross section substantially lower than for the nominally lower-LET Xe), so the highest usable LET is the Xe point.",
+        "LET values quoted in the Results section (Kr 28.8, Xe 53.1) differ from the surface LET values in Table II (Kr 25.4, Xe 47.3); the Results values are presumably at the die and are recorded as stated.",
+        "No SET cross-section values are tabulated; the report states a full SET rate estimation was not possible with data from a single trusted ion."
+      ],
+      "notes": "Tested for the OSIRIS-REx Laser Altimeter (OLA). Worst-case assumptions give less than a 1% chance of seeing a transient from this device during the mission. No TID data in this document."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

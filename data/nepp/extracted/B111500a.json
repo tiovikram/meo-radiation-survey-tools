@@ -1,0 +1,85 @@
+{
+  "document": {
+    "reference": "B111500a.pdf",
+    "title": "Single Event Transient and Destructive Single Event Effects Testing of the DVHF2803R3SF/HBM VPT, Inc. DC/DC Converters",
+    "date": "2000-11-28",
+    "document_number": null,
+    "authors": ["Jim Howard", "Ray Ladbury", "Anthony Sanders", "Hak Kim"],
+    "test_facility": "Brookhaven National Laboratory Single Event Effects Test Facility",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "DVHF2803R3SF/HBM",
+      "manufacturer": "VPT, Inc.",
+      "function": "DC/DC Converter",
+      "technology": null,
+      "lot_date_code": "9910",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 37.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-6,
+          "xs_at_let_mev_cm2_mg": 59.8,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Destructive events. No destructive events with Br (LET=37) at either 28 V or 35 V input and low or high (1.65 or 9.9 W) load. Destructive events with I (LET=59.8) only at full loading; DUT 2 failed when input raised to 35 V. Case temperature maintained < 30 C. Angled cases not possible, so threshold not bracketed above 37.",
+          "source_quotes": [
+            {"quote": "Therefore, the threshold LET for destructive events is greater than 37 MeV-cm2/mg. For the two destructive events observed, the cross section for the event is approximately 2 x 10-6 cm2.", "page": 2},
+            {"quote": "For cases run with Iodine ions (LET = 59.8), destructive events were observed but only when the device was operated at full loading; both DUTs passed at Iodine under low loading conditions. Additionally, DUT 2 passed one run at high loading with Iodine, but failed on the next run when the input voltage was raised to 35 volts.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 37.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-5,
+          "xs_at_let_mev_cm2_mg": 59.8,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Output transients: positive-going pulse 0-500 mV above output baseline, microsecond-regime duration. Observed at both LET 37 and 59.8; threshold not determined, therefore worst-case threshold is less than 37 MeV-cm2/mg. Observed cross-sections in the range 1E-7 to 1E-5 cm2.",
+          "source_quotes": [
+            {"quote": "Therefore, the threshold LET was not determined but the cross sections that were being observed were small (10-7 to 10-5 cm2).", "page": 2},
+            {"quote": "To summarize, the worst case transient has a threshold LET is less than 37 MeV-cm2/mg and the cross section is approximately 10-5 cm2; the pulses produced are 500 mV above baseline and are approximately a few microseconds in duration.", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SET cross-section 1E-5 cm2 is given as a summary 'approximately' value over a stated 1E-7 to 1E-5 cm2 range; the LET it corresponds to is not stated explicitly - assigned to the highest tested LET (59.8).",
+        "Destructive-event cross-section 2E-6 cm2 is derived from only two events with the beam stopped after each; the report warns it carries large error."
+      ],
+      "notes": "Categorised as a Category 2 device (recommended for NASA/GSFC spaceflight use, may require mitigation). Flux 4.6E4 to 1.25E5 particles/cm2/s. Ions: Br (LET 37), I (LET 59.8). DUT serial numbers 0015, 0016, 0017. Device de-lidded; die divided into three circular regions, region 1 containing the power devices."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

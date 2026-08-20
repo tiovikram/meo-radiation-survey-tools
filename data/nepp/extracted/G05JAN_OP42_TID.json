@@ -1,0 +1,73 @@
+{
+  "document": {
+    "reference": "G05JAN_OP42_TID.pdf",
+    "title": "Radiation Report on OP42AZ/883 (LDC 2C0345G)",
+    "date": "2005-01-11",
+    "document_number": "G05JAN_OP42_TID",
+    "authors": [],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "OP42AZ",
+      "manufacturer": "Analog Devices",
+      "function": "High speed, fast settling Operational Amplifier (OP AMP)",
+      "technology": "Bipolar, JFET-Input",
+      "lot_date_code": "2C0345G",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Positive bias current +IB, Vs = +/-15V, TA = 25 degC, VCM = 0V; spec limit 250 pA (Table III lists +/-2.00E-10 A). All five irradiated devices exceeded the limit after the 10 krad(Si) step; all passed at 5 krad(Si).",
+          "dose_rate_rad_s": 1.067,
+          "dose_rate_range_rad_s": [0.0167, 2.325],
+          "annealing": "168 h at 25 degC under bias; all devices returned to within spec for +Ib",
+          "source_quotes": [
+            {"quote": "Positive Bias current was exceeded the specified maximum at 10krad(Si), and continued to degrade at the 15\nand 20krad(Si) steps. The device recovered after 168 hour biased room temperature Anneal.", "page": 1},
+            {"quote": "All five devices exceeded the specification limit of (250pA) for Positive Bias current (+Ib) after the 10krad(Si)\nexposure.", "page": 1},
+            {"quote": "Average Dose Rate = 64.04 rads (Si)/min", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "+IB drift continued at 15 and 20 krad(Si), readings 300 pA to 400 pA; all other parameters (-IB, IIo, VIO) remained within spec through 20 krad(Si). Highest level irradiated.",
+          "dose_rate_rad_s": 1.067,
+          "dose_rate_range_rad_s": [0.0167, 2.325],
+          "annealing": "168 h at 25 degC under bias; all devices passed all tests post-anneal",
+          "source_quotes": [
+            {"quote": "After the 15 and 20krads(Si) exposures, the readings for +Ib continued to degrade with readings in the range of\n(300pA to 400pA).", "page": 1},
+            {"quote": "After annealing the devices for 168 hours at 25°C, all devices returned to within specification limits for +Ib. All\ndevices passed all other tests.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Contradiction: narrative first says 'six parts were irradiated under bias ... One part was used as a control sample', then says 'Five samples were irradiated and device number 6 was used as a control sample'. Five irradiated is used here.",
+        "Contradiction: Table I lists 'Serial Numbers of Control Samples: 1, 2, 3, 4, 5' and 'Serial Numbers of Radiation Samples: 6', which is the reverse of the narrative. Table I appears to have the two rows swapped.",
+        "Per-step dose rates in Table II range from 1 rads(Si)/min (5 krad step) to 139.5 rads(Si)/min (10 and 15 krad steps); the stated average 64.04 rads(Si)/min = 1.067 rad(Si)/s is also recorded.",
+        "Table III row 3 (IIo) at the 20 krad column reads 4.38E-10 with sd 7.05E-11, identical to the +IB 20 krad entry - apparent copy/paste error in the source table; IIo values are not extracted as tolerances.",
+        "Manufacturer guaranteed no radiation tolerance/hardness; the spec limits are pre-irradiation data-sheet limits."
+      ],
+      "notes": "Only +IB went out of specification. The document reports no functional failure at any level. All degradation annealed out after 168 h at 25 degC under bias."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

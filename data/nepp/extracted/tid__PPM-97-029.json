@@ -1,0 +1,172 @@
+{
+  "document": {
+    "reference": "tid/PPM-97-029.pdf",
+    "title": "Radiation Report on: AD562 (Project GOES-NO/PQ)",
+    "date": "1997-09-10",
+    "document_number": "PPM-97-029",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co-60 gamma ray source (Unisys / NASA GSFC)",
+    "modality": "scanned",
+    "pages": 10
+  },
+  "parts": [
+    {
+      "part_number": "AD562",
+      "manufacturer": "Analog Devices",
+      "function": "12-bit A/D Converter, 24 Pin DIP",
+      "technology": "Bipolar",
+      "lot_date_code": "9647A",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 35.0,
+          "bound": "between",
+          "dose_unit": "rad(Si)",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Differential non-linearity (DNL), manufacturer pre-irradiation specification limit +/- 0.500 lsb; irradiated under bias per Figure 1 (Vcc +15 V, Vee -15 V, Vin 0-15 V 1 kHz square wave). All parts passed every test through 35 krad; at 50 krad most parts marginally exceeded the DNL limit with readings 0.513 to 0.605 lsb",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.069, 0.36],
+          "annealing": "360 hours at 25 C after the 125 krad step gave significant DNL recovery (only two parts still out of spec, 0.835 and 0.584 lsb); a further 39 days unbiased after the 150 krad step gave no recovery at all",
+          "source_quotes": [
+            {"quote": "All parts passed all tests upon irradiation to 35.0 kRads. No significant degradation was observed in any test parameter.", "page": 1},
+            {"quote": "After the 50.0 kRad irradiation, most parts marginally exceeded the specification limit of +/-0.500 lsb for DNL with readings in the range of 0.513 to 0.605 lsb. All parts passed all other tests.", "page": 1},
+            {"quote": "The total dose radiation levels were 10.0, 20.0, 35.0, 50.0, 75.0, 100.0, 125.0, 150.0 and 200.0 kRads. The dose rate was between 0.250 and 1.250 kRads/hour (0.069 to 0.36 Rads/sec.).", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "failed_at",
+          "dose_unit": "rad(Si)",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "DNL, all six Analog Devices parts out of the +/- 0.500 lsb limit at 100 krad with readings 0.593 to 1.682 lsb (at 75 krad only SN 172 still passed DNL, others 0.515 to 1.017 lsb)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.069, 0.36],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "After the 75.0 kRad irradiation, parts showed further degradation in DNL. Only SN 172 passed the DNL test, other readings were in the range of 0.515 to 1.017 lsb. All parts passed all other tests.", "page": 1},
+            {"quote": "After the 100.0 kRad irradiation, all parts failed the DNL test with readings in the range of 0.593 to 1.682 lsb. All parts passed all other tests.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 200.0,
+          "bound": "failed_at",
+          "dose_unit": "rad(Si)",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Serial number 173 only: catastrophic failure at 200 krad - TTL_zero reading 32.41 lsb, CMOS_zero 32.38 lsb, LE 1.425 lsb, DNL 19.166 lsb. The other five Analog Devices parts merely exceeded the DNL limit (0.629 to 1.622 lsb) and passed all other tests",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.069, 0.36],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "After the 200 kRad irradiation, all parts except SN 173 (see below) exceeded the specification limit for DNL with readings in the range of 0.629 to 1.622 lsb. SN 173 suffered a catastrophic failure in TTL_zero with a reading of 32.41 lsb, CMOS_zero with a reading of 32.38 lsb, exceeded the specification limit for LE with a reading of 1.425 lsb, and exceeded the specification limit for DNL with a reading of 19.166 lsb. All parts passed all other tests.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 200.0,
+          "bound": "at_least",
+          "dose_unit": "rad(Si)",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All test parameters other than DNL (and, for SN 173 only, LE / TTL_zero / CMOS_zero): passed through the full 200 krad sequence",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.069, 0.36],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "After the 125.0 kRad irradiation, all parts failed the DNL test with readings in the range of 0.572 to 1.461 lsb. All parts passed all other tests.", "page": 1},
+            {"quote": "After the 150 kRad irradiation, the readings were similar to post 75 kRad levels with SN172 passing DNL and all others in the range of 0.527 to 1.223 lsb. All parts passed all other tests.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "the specification limits used are the manufacturer's PRE-irradiation limits; the report states the manufacturer provided no post-irradiation limits and guaranteed no radiation tolerance or hardness for this part",
+        "DNL degradation is not monotonic with dose: readings at 150 krad were similar to the 75 krad levels, better than at 100 and 125 krad, and SN 172 recovered enough to pass DNL again at 150 krad. This is partly explained by the 360 h anneal inserted between the 125 and 150 krad steps",
+        "the 39-day unbiased storage between the 150 and 200 krad steps produced no recovery, in contrast to the 360 h biased-condition anneal at 25 C which did",
+        "SN 173's failure at 200 krad is a single-part catastrophic failure, not a lot-level tolerance"
+      ],
+      "notes": "Ten samples measured initially; SN 166 and 167 were unirradiated controls, SN 168-173 were the Analog Devices radiation samples. All parts passed initial electrical measurements. Test equipment A540, test engineer S. Norris. Dose steps 10, 20, 35, 50, 75, 100, 125, 150 and 200 krad(Si), cumulative."
+    },
+    {
+      "part_number": "AD562",
+      "manufacturer": "PMI",
+      "function": "12-bit A/D Converter, 24 Pin DIP",
+      "technology": "Bipolar",
+      "lot_date_code": "8742",
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "dose_unit": "rad(Si)",
+          "failed_at_krad": 35.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Differential non-linearity (DNL), specification limit +/- 0.500 lsb, irradiated under bias. Both parts passed all tests to 20 krad; at 35 krad both marginally exceeded the DNL limit with readings 0.734 and 0.618 lsb",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.069, 0.36],
+          "annealing": "360 hours at 25 C after the 125 krad step gave significant recovery but both parts still failed LE (0.573, 0.828 lsb) and DNL (1.883, 2.447 lsb); 39 days unbiased after the 150 krad step gave no recovery",
+          "source_quotes": [
+            {"quote": "All parts passed all tests upon irradiation to 20.0 kRads. No significant degradation was observed in any test parameter.", "page": 2},
+            {"quote": "After the 35.0 kRad irradiation, both parts marginally exceeded the specification limit of +/-0.500 lsb for DNL with readings of 0.734 and 0.618 lsb. Both parts passed all other tests.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 75.0,
+          "bound": "between",
+          "dose_unit": "rad(Si)",
+          "failed_at_krad": 100.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Linearity error (LE), specification limit +/- 0.500 lsb: SN 2 first exceeded it at 100 krad with a reading of 0.724 lsb; by 125 krad both parts failed LE (0.649 and 1.625 lsb)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.069, 0.36],
+          "annealing": "After the 360 h / 25 C anneal LE readings were 0.573 and 0.828 lsb - still out of specification",
+          "source_quotes": [
+            {"quote": "After the 100.0 kRad irradiation, both parts further degraded in DNL with readings of 1.999 and 2.376 lsb. SN 2 also exceeded the specification limit of +/-0.500 lsb for LE with a reading of 0.724 lsb. Both parts passed all other tests.", "page": 2},
+            {"quote": "After the 125.0 kRad irradiation, both parts further degraded in both the LE and DNL tests. Readings were 0.649 and 1.625 lsb for LE and 2.103 and 4.193 lsb for DNL. Both parts passed all other tests.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 200.0,
+          "bound": "at_least",
+          "dose_unit": "rad(Si)",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All test parameters other than DNL and LE: both PMI parts passed through the full 200 krad sequence (final readings LE 0.665 and 1.328 lsb, DNL 2.410 and 4.305 lsb)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.069, 0.36],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "After the 200 kRad irradiation, both parts again continued to fail LE and DNL with readings of 0.665 and 1.328 lsb for LE and 2.410 and 4.305 lsb for DNL. Both parts passed all other tests.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "the PMI-sourced parts are markedly softer than the Analog Devices parts on DNL: first out of specification at 35 krad versus 50 krad, and roughly twice the DNL reading at every subsequent step",
+        "specification limits are the manufacturer's pre-irradiation limits; no post-irradiation limits existed",
+        "only two PMI samples (SN 1 and 2), so the DNL onset dose rests on a sample of two"
+      ],
+      "notes": "PMI-branded AD562 samples SN 1 and 2, lot date code 8742, tested in the same campaign and to the same dose schedule as the Analog Devices parts."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "The index claims one part. The document reports the same generic part number, AD562, from TWO manufacturers (PMI lot date code 8742 and Analog Devices lot date code 9647A) with distinctly different tolerances, and discusses them in separate sections. Two parts[] entries are emitted, distinguished by manufacturer and lot date code.",
+      "Scanned document read visually; Tables I-IV and Figure 1 were consulted for part information and bias circuit but the per-serial-number data tables (Tables II-IV, pages 6-10) were not transcribed - all extracted values come from the narrative on pages 1-2, which states the ranges directly."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

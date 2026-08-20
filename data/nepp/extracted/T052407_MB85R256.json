@@ -1,0 +1,109 @@
+{
+  "document": {
+    "reference": "T052407_MB85R256.pdf",
+    "title": "Test Report V1.0: Single Event Effects (SEE) Testing of the MB85R256 Ferroelectric Random Access Memory (FRAM)",
+    "date": "2007-09-20",
+    "document_number": "T052407_MB85R256",
+    "authors": [
+      "Michael Campola"
+    ],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "MB85R256",
+      "manufacturer": "Fujitsu Semiconductor",
+      "function": "256 kbit (32,768 x 8) Ferroelectric Random Access Memory (FRAM)",
+      "technology": "Ferroelectric process with silicon gate CMOS",
+      "lot_date_code": "0405",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 21.3,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Room temperature, VCC = 3.3 V nominal, static and dynamic modes; no latch-up up to Ar LET 8.9 at 1E6 ions/cm2",
+          "source_quotes": [
+            {
+              "quote": "When the ion was changed to Cu at a LET of 21.3 MeVcm2/mg latch-up events occurred for some runs as well as a few errors, at most 3 errors in one run.",
+              "page": 4
+            },
+            {
+              "quote": "After testing 21.3 MeVcm2/mg was found to be the closest value of the parts LET threshold to latch-up events.",
+              "page": 4
+            },
+            {
+              "quote": "Testing of the FRAM began at a flux of 1E4 p/cm2/s until a fluence of 1E6 p/cm2 was achieved with no errors or latch-up occurring. Neon and Argon ion beams both showed similar results",
+              "page": 4
+            },
+            {
+              "quote": "When the ion was changed to Krypton, latch-up occurred in all tests",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 21.3,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Room temperature, VCC = 3.3 V nominal, static (all-zeros / all-ones) and dynamic modes; no errors at LET 2.8 or 8.9 to 1E6 ions/cm2",
+          "source_quotes": [
+            {
+              "quote": "When the ion was changed to Cu at a LET of 21.3 MeVcm2/mg latch-up events occurred for some runs as well as a few errors, at most 3 errors in one run.",
+              "page": 4
+            },
+            {
+              "quote": "Testing of the FRAM began at a flux of 1E4 p/cm2/s until a fluence of 1E6 p/cm2 was achieved with no errors or latch-up occurring.",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SEL onset LET is bracketed, not resolved: no events at LET 8.9, events at LET 21.3, so the true threshold lies between 8.9 and 21.3",
+        "no upset or latch-up cross-sections reported; only mean fluence-to-latch-up is plotted (Figure 2), values not read off the figure"
+      ],
+      "notes": "Latch-up occurred in all runs at Kr LET 30.1 and at Cu-at-45-degrees LET 42.6. Testing stopped short of Xe LET 47.3 because latch-up occurred too early. High/low voltage (3.6 V / 3.0 V) testing was not performed. Errors were few (max 3 per run at LET 21.3, max 1 per run at LET 30.1) and no upset cross-section was computed."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

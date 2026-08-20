@@ -1,0 +1,71 @@
+{
+  "document": {
+    "reference": "tid/2017-Chen-TR-16-040-LTC6268-2016Dec03-to-2017Jan04-TID-20205006395.pdf",
+    "title": "Total Ionizing Dose Test Report for the LTC6268-10 Operational Amplifier",
+    "date": "2017-02-09",
+    "document_number": "TR-16-040",
+    "authors": ["Dakai Chen", "James Forney", "Anthony Phan", "Steven Feng"],
+    "test_facility": "Room-air gamma ray facility (Co-60), Pb/Al filter box, GSFC; MIL-STD-883-H TM 1019",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "LTC6268-10",
+      "manufacturer": "Linear Technology",
+      "function": "4 GHz FET-input operational amplifier",
+      "technology": "BiCMOS",
+      "lot_date_code": "1433",
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Biased during irradiation as an inverter with 40 dB gain, V+ = 2.5 V / V- = -2.5 V, ambient temperature, DC; parameters: input bias current, input offset, supply current, CMRR, PSRR",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": "none; no annealing required for the low dose rate irradiation test",
+          "source_quotes": [
+            {"quote": "All measured electrical parameters showed minimal change up to the highest tested TID of 20 krad(Si).", "page": 6},
+            {"quote": "Six samples were irradiated under bias and two samples were irradiated with all pins grounded.", "page": 3},
+            {"quote": "Input bias current as a function of TID for the LTC6268-10 irradiated with gamma rays at a dose rate of 0.01 rad(Si)/sec. The pre-irradiation specification limits are +/-20 fA.", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Unbiased during irradiation, all pins grounded; ambient temperature; same parameter set",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": "none; no annealing required for the low dose rate irradiation test",
+          "source_quotes": [
+            {"quote": "All measured electrical parameters showed minimal change up to the highest tested TID of 20 krad(Si).", "page": 6},
+            {"quote": "Six samples were irradiated under bias and two samples were irradiated with all pins grounded.", "page": 3},
+            {"quote": "the input offset voltage, CMRR, and PSRR measurements were errantly not recorded for one unbiased test sample after the 20 krad(Si) step.", "page": 6}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "highest dose disagrees: narrative gives TID steps 1.5, 3, 9, 15, 20 krad(Si) and 'highest tested TID of 20 krad(Si)', while the Appendix raw-data table column headings read 0, 1.5, 3, 9, 15, 21 krad; 20 krad(Si) recorded as primary",
+        "sample allocation disagrees: narrative says six biased plus two unbiased, but the Appendix lists Dut_1 through Dut_8 as 'Biased during irradiation' and Dut_9, Dut_10 as 'UNBiased during irradiation' (eight biased)",
+        "PSRR readings exceeded the 78 dB specification minimum even before irradiation, attributed to test-board measurement noise; TID had negligible effect",
+        "Appendix labels the 'Input Offset' row in uA; the narrative parameter is input offset voltage (spec +/-0.7 mV), so the Appendix unit appears wrong"
+      ],
+      "notes": "No failure level was reached; 20 krad(Si) is a pass-through level, not a measured tolerance. Ten parts total: SN 1 and 2 control, SN 3-10 irradiated. All parameter-versus-dose data is presented in figures (Figures 4-7) which were not read off; the Appendix raw table is per-DUT and no failure occurs in it."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

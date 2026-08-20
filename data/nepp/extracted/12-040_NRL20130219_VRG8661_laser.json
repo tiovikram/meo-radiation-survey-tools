@@ -1,0 +1,113 @@
+{
+  "document": {
+    "reference": "12-040_NRL20130219_VRG8661_laser.pdf",
+    "title": "Pulsed-laser Test Report of the VRG8661 Linear Regulator",
+    "date": "2013-02-19",
+    "document_number": "12-040",
+    "authors": ["Dakai Chen", "Michael Campola", "Ted Wilcox", "Anthony Phan", "Sana Rezgui"],
+    "test_facility": "Naval Research Laboratory pulsed YLF laser (590 nm, 1/e penetration depth 2 um, 1.7 um beam diameter)",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "VRG8661",
+      "manufacturer": "Aeroflex Plainview (RH137 die)",
+      "function": "Positive adjustable low dropout (LDO) voltage regulator, 1.5 A, output adjustable down to -1.2 V",
+      "technology": "Bipolar",
+      "lot_date_code": "0945, 0923, 0217, 0218",
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "High dose rate qualification level cited in the device description; not measured in this report.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The part is total dose qualified at high dose rate to 100 krad(Si), and qualified at low dose rate (0.01 rad(Si)/s) to 50 krad(Si).", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "Low dose rate qualification level cited in the device description; not measured in this report.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The part is total dose qualified at high dose rate to 100 krad(Si), and qualified at low dose rate (0.01 rad(Si)/s) to 50 krad(Si).", "page": 1}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 165.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Pulsed-laser energy threshold stated as between 55 and 67.2 pJ, corresponding to equivalent heavy ion LETs of 165 and 202 MeV*cm2/mg. This record is the lower edge of the bracket - no SET at the 55 pJ / LET 165 equivalent. Vin = -5 V, Vout = -1.5 V, Iout = 0.1 to 0.5 A, DC, room temperature.",
+          "source_quotes": [
+            {"quote": "We also varied the laser energy levels by adjusting the optical density setting at some locations to examine the sensitivity. The device showed an energy threshold between 55 and 67.2 pJ, which corresponds to equivalent heavy ion LETs of 165 and 202 MeV·cm2/mg.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 202.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Upper edge of the same bracket - SETs were produced at the 67.2 pJ / LET 202 equivalent, so the equivalent-LET threshold is at or below 202 MeV*cm2/mg.",
+          "source_quotes": [
+            {"quote": "The device showed an energy threshold between 55 and 67.2 pJ, which corresponds to equivalent heavy ion LETs of 165 and 202 MeV·cm2/mg.", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Equivalent heavy-ion LETs (165 and 202 MeV*cm2/mg) are derived from a laser-energy-to-LET correlation based on prior empirical data, not from an ion beam. The report explicitly warns: 'Many factors can cause deviations in the correlation, such as the overlayer metallization, feature size, sensitive volume dimensions, doping profile, etc. The corresponding LET values shown here are meant to provide a general indication of the nodal sensitivity.'",
+        "Both quoted equivalent LETs exceed the LET available from any realistic space heavy-ion environment, so the practical reading is that the device is relatively insensitive rather than that it has a threshold at LET 165-202.",
+        "Internal inconsistency in the worst-case SET conditions: the Results section says the worst case was 'for Vin of -5 V, Iout of 0.1 A, and laser energy of 176 pJ' while the Conclusion says 'for Vin of 5 V' (sign dropped).",
+        "Figure 8 caption states Vin = -15 V and Vout = -5 V, outside the Test Conditions list (Vin = -5 V, Vout = -1.5 V) - that figure covers the filtering test circuit configuration.",
+        "Pulsed-laser testing yields no cross-sections; only threshold energies and transient shapes.",
+        "Sample size is one device while four lot date codes (0945, 0923, 0217, 0218) are listed.",
+        "Two figures in the report are both captioned 'Figure 3' (test circuit for filtering, and test board footprint schematic), so the figure numbering after that point is ambiguous."
+      ],
+      "notes": "Sensitive die locations denoted L1 through L7 and highlighted in red on the die photomicrograph (Figure 5). Worst-case SET: amplitude 1.8 V, pulse width 8.7 us, at Vin = -5 V, Iout = 0.1 A, laser energy 176 pJ. Negative-going transients were also found (location L6). Filtering reduces both the initial spike magnitude and the SET duration. No total dose testing was performed in this report; both tid[] entries are vendor qualification levels quoted in the device description. The VRG8661 wraps an RH137 adjustable regulator die; the datasheet link in the references points at the VRG8684 datasheet."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-267.pdf",
+    "title": "Radiation Report on 54AC138DMQB, SMEX Common Buy Part No. 5962-8761501CA",
+    "date": "1991-04-15",
+    "document_number": "PPM-91-267",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray facility, GSFC",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "54AC138DMQB",
+      "manufacturer": "National Semiconductor Corporation",
+      "function": "Decoder/Demultiplexer",
+      "technology": "CMOS",
+      "lot_date_code": "9037A",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All 8 irradiated parts passed all electrical and functional tests to 100 krad and after 24 h and 168 h anneals at 25 C; irradiated under bias with VCC = 5.0 +/- 0.5 V, inputs/outputs through 1 kohm to VCC/2 = 2.5 +/- 0.25 V; three functional tests at 1 MHz (VCC = 2.0, 3.0 and 5.5 V)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0694, 1.389],
+          "annealing": "24 h and 168 h at 25 C under bias; no significant degradation in any electrical parameter",
+          "source_quotes": [
+            {"quote": "All of the parts passed all tests on irradiation up to 100 krads and after subsequent annealing for 24 and 168 hours without any significant degradation in any of the electrical parameters.", "page": 2},
+            {"quote": "The dose rate was between 0.25 to 5.0 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 200.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "ICCH and ICCL (quiescent supply current), spec limit 160 uA max; 1 of 8 parts (SN 10) read 400 uA on continued irradiation to 200 and 300 krad cumulative; biased VCC = 5.0 +/- 0.5 V",
+          "dose_rate_rad_s": 1.389,
+          "dose_rate_range_rad_s": null,
+          "annealing": "24 h and 168 h at 25 C under bias, performed before the 200 and 300 krad steps",
+          "source_quotes": [
+            {"quote": "On continued irradiation to 200 and 300 krads, one part (SN 10) exceeded specification limits on ICCH and ICCL (readings were 400uA against the specification limit of 160uA). However, all other parts passed all tests on irradiation up to 300 krads.", "page": 2},
+            {"quote": "12) 200 krads irradiation @ 5000 rads/hr", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "7 of the 8 irradiated parts (all except SN 10) passed all tests on irradiation to 300 krad cumulative; biased VCC = 5.0 +/- 0.5 V; three 1 MHz functional tests passed at every step",
+          "dose_rate_rad_s": 1.389,
+          "dose_rate_range_rad_s": null,
+          "annealing": "24 h and 168 h at 25 C under bias, performed after the 100 krad step",
+          "source_quotes": [
+            {"quote": "However, all other parts passed all tests on irradiation up to 300 krads.", "page": 2},
+            {"quote": "13) 300 krads irradiation @ 5000 rads/hr", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Part number contradiction: the memo subject line gives the SMEX Common Buy part number as 5962-8761501CA while Table I gives 5962-8762201EA.",
+        "The document does not state at which of the 200 or 300 krad steps SN 10 first exceeded the ICC limit; the 'between 100 and 200 krad' bound assumes the first of the two, supported by Table IV showing ICCH mean 62 uA with sd 134 at 200 krad (a single outlier).",
+        "The 200 and 300 krad steps were run at 5000 rads/hr, roughly 20x the rate of the 5-20 krad steps (250 rads/hr); the high-dose result is not at the same dose rate as the low-dose result.",
+        "The 200 and 300 krad exposures follow a 168 h room-temperature anneal, so the accumulated-dose history is not a clean monotonic step-stress.",
+        "Table IV shows ICCH/ICCL means well within the 160 uA limit at every step (max mean 62 uA at 200 krad) - the 400 uA failure is visible only through the standard deviations.",
+        "Scanned document; all values read visually from page images.",
+        "Table I lists 'Quantity Procured: 102' and 'Quantity Tested: 10'; 8 were irradiated and 2 were controls."
+      ],
+      "notes": "Exposure sequence 5, 10, 15, 20, 30, 50, 75, 100 krad, then 24 h and 168 h anneals at 25 C, then continued to 200 and 300 krad cumulative. All parts passed all three 1 MHz functional tests at every step including 300 krad."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Scanned document with no text layer; all values read visually from page images.",
+      "Memo subject line and Table I disagree on the SMEX Common Buy part number."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

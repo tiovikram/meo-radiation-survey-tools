@@ -1,0 +1,60 @@
+{
+  "document": {
+    "reference": "NRL110608_RH1086.pdf",
+    "title": "Single Event Transient Testing of the RH1086 Low Dropout Positive Adjustable Voltage Regulator (Linear Technology)",
+    "date": "2008-11-06",
+    "document_number": "NRL110608_RH1086",
+    "authors": ["Stephen Buchner"],
+    "test_facility": "NRL pulsed laser (1.5 um spot, 200 Hz); no accelerator used",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "RH1086",
+      "manufacturer": "Linear Technology",
+      "function": "Low dropout positive adjustable voltage regulator",
+      "technology": "Linear bipolar",
+      "lot_date_code": "9714A",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 20.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Pulsed-laser charge injection at sensitive location A; Vin = 5 V, 1 kohm/1 kohm adjust divider, 12.5 ohm load, delidded TO-39; LET is laser-pulse-energy equivalent",
+          "source_quotes": [
+            {"quote": "Using an empirically obtained conversion factor, the laser pulse energy was converted into LET. The values listed in the figures are only approximate.", "page": 3},
+            {"quote": "Fig. 3. SETs captured at point A for different laser pulse energies. The legend shows the equivalent LET.", "page": 3},
+            {"quote": "LET=20", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "LET values are pulsed-laser-energy equivalents obtained via an empirical conversion factor and are stated by the author to be 'only approximate'; they are not measured ion LETs.",
+        "No cross-section vs LET data was taken, so no true SET threshold LET exists in this document; the reported 20 MeV.cm2/mg is merely the lowest equivalent LET at which a transient was captured (read off a figure legend).",
+        "Transient amplitudes are only available by reading Figs. 3 and 4; no numeric table is given.",
+        "Data for sensitive location B was inadvertently erased."
+      ],
+      "notes": "Worst-case SET amplitudes read from figures: ~0.6 V peak at point A and ~0.5 V peak at point C; the largest SET generated was at an equivalent LET of 270 MeV.cm2/mg, which the author states is much larger than anything expected in space. Additional transients captured at equivalent LET 33, 66 and 100 MeV.cm2/mg."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Laser-only test; no heavy-ion cross-sections, no TID, no displacement damage data."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

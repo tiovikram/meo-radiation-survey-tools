@@ -1,0 +1,146 @@
+{
+  "document": {
+    "reference": "T061808_AFL12028.pdf",
+    "title": "Single Event Testing of the AFL12028SX/CH",
+    "date": "2008-06-26",
+    "document_number": "T061808_AFL12028",
+    "authors": [
+      "Hak Kim",
+      "Michael Campola",
+      "Anthony Phan"
+    ],
+    "test_facility": "Texas A&M University Cyclotron Facility, 25 MeV/u beams, irradiated in air",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "AFL12028SX/CH",
+      "manufacturer": "International Rectifier",
+      "function": "DC-DC converter, 80 to 160 V input, 28 V single output, 4 A (112 W) minimum full load",
+      "technology": "Hybrid",
+      "lot_date_code": "0718",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEB",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 41.5,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Destructive failure with Xe at LET 41.5 MeV-cm2/mg, Area 3 of the de-lidded hybrid, Vin = 120 V; DUT1 failed at 1.5E5 /cm2 with 100% load (4 A), DUT2 at 1.5E4 /cm2 with 70% load (2.8 A). No destructive event with Kr at LET 21 to 1E7/5E6/2E6 /cm2, so the destructive-failure LET threshold lies between 21 and 41.5. Output dropped to near ground and never recovered; burnt spot visible in Area 3; recovered device drew more than triple nominal input current.",
+          "source_quotes": [
+            {
+              "quote": "Destructive failures with Xe ion were observed when Area 3 was irradiated. DUT1 had a destructive failure at 1.5x105 fluence with 100% load and DUT2 showed the failure at 1.5 x104 particle fluence with 70% load. Device output of 28V dropped to near ground level when the failure happened and the output never recovered. All failures happened with 120V input voltage.",
+              "page": 4
+            },
+            {
+              "quote": "Even though there was no SET monitored up to 106 Xe particles with 30% output load, there was a destructive failure with low fluence of Xe (as low as 1.5x104 particles) with 70% load. The threshold of destructive failure conditions are yet to be determined since the device was not tested with other output load between 30% and 70% and the test under LET between 21 (of Kr) and 41.5 (of Xe) was not performed.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 41.5,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "No SET observed with Ar (LET 5.8), Kr (LET 21) or Xe (LET 41.5) at any of the three input voltages (80, 120, 160 V) and output loads (0, 30, 70, 100%); oscilloscope trigger set at +/-500 mV about the 28 V output. Maximum fluence 1E7 (Ar), 5E6 (Kr), 1E6 (Xe) /cm2.",
+          "source_quotes": [
+            {
+              "quote": "No Single Event Transient (SET) was observed with all three ions and with all output loads. The maximum fluence was 107, 5x106, and 106 particles for Ar, Kr and Xe respectively.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 21.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Power supply current monitored throughout for SEL and SEB; the run-by-run table in Appendix A records 0 in the SEL column for every run including all Kr runs at LET 21 (fluences 1E6 to 1E7 /cm2). No SEL is reported anywhere.",
+          "source_quotes": [
+            {
+              "quote": "Power supply current was monitored all time for SEL and SEB detection.",
+              "page": 3
+            },
+            {
+              "quote": "Run # 100 0734010 3 Kr-25 120 30 341 +/-0.5 21 4.43E+04 1.00E+07 0 0 0",
+              "page": 10
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The destructive failure is a bias/load-dependent destructive event; LET was not finely swept, so the threshold is only bracketed between 21 (Kr, pass) and 41.5 (Xe, fail). It is recorded as bound 'between' with the failing LET in let_threshold_mev_cm2_mg.",
+        "The effect is called only 'destructive failure' in the report; SEB is assigned as the most likely mechanism for a DC-DC converter power stage. The Appendix A column headings include SEL and SEB but the failing runs (72 and 124) are marked only with a '1' in the DNF column.",
+        "No SEL cross section is derivable; do not invert the zero-event rows.",
+        "Two runs have an evidently mistyped flux: run 39 '3.87E+00' and run 90 '5.39E+00' where neighbouring runs are ~4E+04.",
+        "Appendix A is titled 'AFL12820SX/CH' while the part is AFL12028SX/CH.",
+        "Only three areas of the multi-chip hybrid could be irradiated separately (beam spot 1 inch diameter); the failure was localised to Area 3."
+      ],
+      "notes": "Ions at target after 25.4 um Aramica window and 7 cm air: Ar 5.8, Kr 21, Xe 41.5 MeV-cm2/mg. Serial numbers 0734016 (DUT1, all three ions) and 0734010 (DUT2, Kr and Xe only). All irradiations at normal incidence. Bias matrix: Vin 80/120/160 V, output load 0/30/70/100% (0/1.2/2.8/4 A), ambient temperature. The report states the destructive-failure threshold conditions remain undetermined because loads between 30% and 70% and LETs between 21 and 41.5 were not tested."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

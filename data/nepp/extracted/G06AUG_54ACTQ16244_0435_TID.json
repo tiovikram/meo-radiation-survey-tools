@@ -1,0 +1,58 @@
+{
+  "document": {
+    "reference": "G06AUG_54ACTQ16244_0435_TID.pdf",
+    "title": "Total Ionizing Dose Test: 54ACTQ16244, 16 Bit Buffer/Line Driver with Tri-State Outputs (National Semiconductor)",
+    "date": "2006-03-27",
+    "document_number": "G06AUG_54ACTQ16244_0435_TID",
+    "authors": ["Jim Forney", "Hak Kim", "Stephen Buchner"],
+    "test_facility": "Co-60 gamma cell at NASA-GSFC",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "54ACTQ16244",
+      "manufacturer": "National Semiconductor",
+      "function": "16-Bit Buffer/Line Driver with Tri-State Outputs (full part number 5962-9561901QXA, 48-pin flat pack)",
+      "technology": "CMOS",
+      "lot_date_code": "0435",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Biased Vdd = 5 V, Vss = gnd, outputs floating, inputs grounded. All measured parameters (output voltage high, output voltage low, power supply current, input bias current) remained within the data-sheet limits of Table II through 100 krad(Si).",
+          "dose_rate_rad_s": 2.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {"quote": "Electrical parametric measurements were all within specifications after exposure to a total ionizing dose of 100 krad(Si).", "page": 5},
+            {"quote": "The parts were biased with Vdd = 5V, Vss = gnd, the outputs were left floating and the inputs were grounded. Total dose radiation levels were 1, 5, 10, 20, 40, 75 and 100 krad(Si), and the dose rate was 2 rads(Si)/s.", "page": 3},
+            {"quote": "Table IV\n                       Output Voltage (High) as a Function of Total Dose\n                 100      4.995   4.992    4.994      4.993      4.993     0.001", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Three mutually inconsistent lists of dose levels: Table I 'Exposure Levels: 0, 10, 20, 30, 50, 75, 100'; Section 3 'Total dose radiation levels were 1, 5, 10, 20, 40, 75 and 100 krad(Si)'; the results tables report 0, 10, 30, 50, 75 and 100 krad(Si) (Table III omits 75). Only the 100 krad(Si) end point is unambiguous.",
+        "Sample count inconsistent: Table I says quantity tested 5 with S/N 5 as the control and S/N 1-4 as radiation samples (i.e. 4 irradiated); Section 3 says 'Five parts were irradiated and there was one control device' (i.e. 6 total). Only DUT 1-4 appear in the results tables.",
+        "Table numbering skips Table V - the report goes III, IV, VI, VII. A table (probably input leakage or a second output-voltage table) may be missing from the document.",
+        "Table IV Output Voltage (High) at 100 krad averages 4.993 V against a stated minimum high output voltage of 4.900 V - a pass, but the margin shrank monotonically from 5.000 V, so the part is drifting.",
+        "Table VI power supply current for DUT#4 at 0 krad reads 2.67E-03 A while DUT#1-3 read ~1.3E-10 A - a seven-order-of-magnitude pre-irradiation outlier that is never explained. The 'Maximum Supply Current 1.6 mA/input' spec is per-input, so the 9.77E-03 A average at 100 krad is not directly comparable to it.",
+        "Table VII input bias current values (~1E-10 A) are four orders of magnitude below the +/-1 uA specification and show no dose trend; the Table VII column header says 'Input Bias Current' while Table II specifies 'Maximum Input Leakage Current'."
+      ],
+      "notes": "Parametric measurements were made by scanning the input voltage 0 to 5 V in 0.1 V steps and measuring output voltage, input current and supply current at each step. The clearest radiation response is the low-level output voltage, which rose from ~3.4E-4 V to ~6.9E-3 V (about 20x) between 0 and 100 krad(Si), and the quiescent supply current, which rose from ~1E-10 A to ~1E-2 A. Both remained within specification. No SEE or displacement damage testing."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

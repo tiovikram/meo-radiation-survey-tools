@@ -1,0 +1,118 @@
+{
+  "document": {
+    "reference": "tid/PPM-98-009.pdf",
+    "title": "Radiation Report on OP27 (Analog Devices) (LDC 9721A)",
+    "date": "1998-04-23",
+    "document_number": "PPM-98-009",
+    "authors": [
+      "K. Sahu",
+      "S. Kniffin"
+    ],
+    "test_facility": "Co60 gamma ray source (GSFC)",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "OP27",
+      "manufacturer": "Analog Devices",
+      "function": "Low Noise, Precision Operational Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "9721A",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "failed_at",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Biased (RL = 402 ohm, +IN = 3.0 V, V+ = +18 V, V- = -18 V); parameter VOS, spec limit +/-25 uV; 3 of 8 parts marginally exceeded at the first dose step",
+          "dose_rate_rad_s": 0.333,
+          "dose_rate_range_rad_s": null,
+          "annealing": "25 C under bias; 72 h interim anneal after 80 krad, then 4, 24 and 168 h after 200 krad; no significant VOS recovery",
+          "source_quotes": [
+            {
+              "quote": "After the 20.0 kRad irradiation, three parts marginally exceeded the specification limit of 25µV for VOS with readings in the range of 27 to 33µV. All parts passed all other tests.",
+              "page": 1
+            },
+            {
+              "quote": "The dose rate was 1.200 kRads/hour (0.333 Rads/s).",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 40.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Biased as above; parameters P_IIB and N_IIB (input bias currents), spec limit +/-40 nA; in spec at 20 krad, seven of eight parts exceeded at 40 krad",
+          "dose_rate_rad_s": 0.333,
+          "dose_rate_range_rad_s": null,
+          "annealing": "25 C under bias; after 168 h anneal Ibias recovered to 53-95 nA (still out of spec)",
+          "source_quotes": [
+            {
+              "quote": "After the 40.0 kRad irradiation, three parts marginally exceeded the specification limit for VOS with readings in the range of 27 to 57µV.",
+              "page": 1
+            },
+            {
+              "quote": "Seven parts exceeded the specification limit of 40nA for both P_IIB and N_IIB with readings in the range of 51 to 88nA for both.",
+              "page": 1
+            },
+            {
+              "quote": "all parts showed some degradation from the specification limits for P_IIB and N_IIB with radiation exposures from 40 to 200kRads",
+              "page": 1
+            },
+            {
+              "quote": "After annealing the parts for 168 hours at 25°C, parts showed some recovery in P_IIB and N_IIB with readings in the range of 53 to 95nA for both.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 200.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Biased as above; all parameters other than VOS, P_IIB and N_IIB remained within specification through 200 krad (maximum dose applied)",
+          "dose_rate_rad_s": 0.333,
+          "dose_rate_range_rad_s": null,
+          "annealing": "25 C under bias, 4/24/168 h",
+          "source_quotes": [
+            {
+              "quote": "After the 100.0, 150.0 and 200.0 kRad irradiations, four parts marginally exceeded the specification limit for VOS with readings in the range of 25 to 57µV.",
+              "page": 2
+            },
+            {
+              "quote": "All parts exceeded the specification limit for both P_IIB and N_IIB with readings in the range of 117 to 217nA for both. All parts passed all other tests.",
+              "page": 2
+            },
+            {
+              "quote": "Radiation sensitive parameters:VOS, P_IIB, N_IIB .",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Final 200 krad step was run at a reduced rate: '9) 200.0 KRAD IRRADIATION (0.450 KRADS/HOUR)' = 0.125 rad/s, not 0.333 rad/s. The document also quotes an effective dose rate of 0.165 rad/s over the whole 14-day schedule including anneals.",
+        "Spec limits are the manufacturer's pre-irradiation data sheet limits; no post-irradiation limits existed.",
+        "Table IV shows the 80 krad P_IIB mean (193 nA) higher than the 100 krad mean (111 nA); the report attributes the 80 krad IIB column to an ATE error that limited it to four measurements."
+      ],
+      "notes": "11 samples characterised: 8 irradiated (SN 1399, 1400, 1402, 1403, 1404, 1421, 1422, 1423) and 2-3 controls (SN 1393, 1398). 8-pin DIP. Manufacturer guaranteed no radiation tolerance."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Document text says 'three parts were used as control samples' but Table I and the narrative both name only two control serial numbers (1393, 1398)."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

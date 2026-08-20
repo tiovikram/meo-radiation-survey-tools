@@ -1,0 +1,87 @@
+{
+  "document": {
+    "reference": "T100202_OPA2347.pdf",
+    "title": "Heavy Ion Latch-up and Transient Test Results for the Texas Instruments OPA2347 Operational Amplifier",
+    "date": "2002-10-07",
+    "document_number": "T100202_OPA2347",
+    "authors": ["Ray Ladbury", "Hak Kim"],
+    "test_facility": "Texas A&M University Cyclotron Institute",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "OPA2347",
+      "manufacturer": "Texas Instruments",
+      "function": "Single-supply rail-to-rail operational/instrumentation amplifier",
+      "technology": "BiCMOS",
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 11.95,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-04,
+          "xs_at_let_mev_cm2_mg": 11.95,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Vcc = 3.6 V, ambient and elevated temperature (~80-85 C); effective LET obtained by varying beam angle of incidence; equivalent normal-incidence fluence of at least 1x10^7 ions/cm2 per condition unless SEL occurred",
+          "source_quotes": [
+            {"quote": "The OPA2347 did exhibit SEL for effective LETs as low as 11.95 MeVcm2/mg with limiting cross sections on the order of 2E-4 cm2.", "page": 2},
+            {"quote": "Figure 1 SEL Cross Section vs. LET", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.45,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-04,
+          "xs_at_let_mev_cm2_mg": 42.85,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Transients with magnitudes up to the rail and durations up to 10 us; Vcc = 3.6 V. LET threshold for transients could not be determined; report estimates it will be about 1 MeVcm2/mg. Cross-section read off Figure 2 near the Ag LET of 42.85 MeVcm2/mg.",
+          "set_amplitude_volts": 3.6,
+          "set_duration_us": 10.0,
+          "source_quotes": [
+            {"quote": "The device also exhibited transients with magnitudes up to the rail and durations of up to 10 µs. These transients could pose concerns for some applications.", "page": 2},
+            {"quote": "Due to lack of time, the LET threshold for transients could not be determined. However, it is likely that given the slow drop off of the cross section vs. LET curve, the threshold will be about 1 MeVcm2/mg.", "page": 3},
+            {"quote": "Figure 2 Transient Cross Section vs. LET", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "SEL and SET cross-section values are read from Fig. 1 and Fig. 2 (log axis, plots only); 2 significant figures at most",
+        "The report uses the phrase 'limiting cross sections on the order of 2E-4 cm2' for SEL; no fit is published and the plotted points are not shown to plateau, so the value is recorded in xs_at_let_cm2 rather than saturated_xs_cm2",
+        "Estimated SET LET threshold of ~1 MeVcm2/mg is the authors' extrapolation, not a measurement; the lowest ion LET actually used was 8.45 MeVcm2/mg (Ar), so let_threshold_mev_cm2_mg is set to 8.45 as an upper bound",
+        "Ions/LETs: Ar 8.45, Cu 19.95, Ag 42.85 MeVcm2/mg; effective LETs obtained by angling the beam",
+        "REA group guidance quoted in the report (no SEL at or below LET 37) is a recommendation, not device data"
+      ],
+      "notes": "SEL occurred at effective LET as low as 11.95 MeVcm2/mg, i.e. the SEL threshold is below that value."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

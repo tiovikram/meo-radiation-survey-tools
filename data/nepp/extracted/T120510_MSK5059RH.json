@@ -1,0 +1,134 @@
+{
+  "document": {
+    "reference": "T120510_MSK5059RH.pdf",
+    "title": "Test Report for Heavy Ion Testing of the MSK5059RH Step Down Switching Regulator",
+    "date": "2010-12-05",
+    "document_number": "T120510_MSK5059RH",
+    "authors": ["Dakai Chen", "Ted Wilcox", "James Forney"],
+    "test_facility": "Texas A&M University Cyclotron SEE Test Facility, 15 MeV/amu tune; ions Ne (LET 2.6-2.8), Ar (8.0-8.7), Kr (26.6-29.4), Xe (53.9), Au (87.5); angles 0, 45, 60 deg",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "MSK5059RH",
+      "manufacturer": "M. S. Kennedy Corp. (Linear Technology die)",
+      "function": "Radiation hardened 500 kHz step down switching voltage regulator controller, up to 4.5 A, Vout adjustable down to 1.21 V",
+      "technology": "BiCMOS",
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 188.26,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "dose_unit": "rad(Si)",
+          "condition": "Cumulative dose accumulated by DUT 3 during the heavy-ion SEE runs (Table III 'TID' column, run 81); the device was still operating and producing event data at that point. NOT a TID characterisation - no dose-rate control, no parametric limits, no separate TID campaign.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "81  3  7  1.5  2.75, 3.4  Ne  0  2.8  2.8  0.45  188.26  1.22E+05  1.00E+07  9  9.00E-07", "page": 9},
+            {"quote": "Table III. Heavy-ion irradiation run summary.", "page": 7}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 2.8,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Output oscillation-noise perturbation events with magnitude >= 0.9 V (pre-irradiation oscillation ~0.5 V peak-to-peak). Vin = 7 V, Iout = 1 A, Vout = 3.3 V, room temperature, Ne at 0 deg (LET 2.8). Events were seen at the lowest LET tested, so the threshold is below 2.8. Table III run 73 gives 1 event in 1.00E+07 ions/cm2 -> 1.0E-07 cm2.",
+          "source_quotes": [
+            {"quote": "The LET threshold for these events is less than 2.8 MeV·cm2/mg with the device operating at Vin = 7 V and Iout = 1 A.", "page": 7},
+            {"quote": "73  1  7  1  2.8, 3.7  Ne  0  2.8  2.8  0.45  22.68  1.25E+05  1.00E+07  1  1.00E-07", "page": 9},
+            {"quote": "We found that in the more significant cases, the magnitudes of the oscillations were magnified to ≥ 0.9 V. Therefore, the heavy-ion irradiation caused an increase of more than 0.4 V in the magnitude of the output oscillation, taking into account the pre-irradiation magnitude of ~ 0.5 V.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.0e-5,
+          "xs_at_let_mev_cm2_mg": 124.0,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Output perturbation event cross section at the highest effective LET tested (Au at 45 deg, effective LET 124 MeV.cm2/mg), Vin = 7 V, Iout = 1 A. Report states the cross section 'appears nearing saturation' here - saturation was not demonstrated. Corroborated by Table III runs 36 (4.03E-05) and 37 (3.96E-05).",
+          "source_quotes": [
+            {"quote": "However the cross-section appears nearing saturation at an effective LET of 124 MeV·cm2/mg, where the cross-section is approximately 4 × 10-5 cm-2.", "page": 7},
+            {"quote": "36  3  7  1  2.8, 3.7  Au  45  87.5  124  6.5  132.1  8.90E+04  3.30E+06  133  4.03E-05", "page": 8},
+            {"quote": "Figure 6. Event cross-section vs. LET for the MSK5059RH, operating with Vin = 7 V and Iout = 1 A, irradiated with 15 MeV/amu tuned heavy-ions, for events with magnitude ≥ 0.9 V.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 124.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Dropout event on ONE device at effective LET 124 MeV.cm2/mg (Au at 45 deg), Vin = 7 V, Iout = 1.5 A. Input supply current fell from ~1.15 A to ~0.75 A after 100s of seconds of run time, then steeply to ~0.006 A. Not reproduced on a second device at the same conditions, nor on the same device in an earlier run; the authors suspect device over-heating from the high output load.",
+          "source_quotes": [
+            {"quote": "We also observed a dropout event at an effective LET of 124 MeV·cm2/mg for one device. The device was operating with Vin = 7 V and Iout = 1.5 A. Figure 7 shows the input supply current vs. time. The current drops from the nominal operation level of ~ 1.15 A to ~ 0.75 A after 100s of run time, then dropping steeply to ~ 0.006 A.", "page": 5},
+            {"quote": "We did not observe similar events for another device, with the same operation conditions and effective LET value. We also did not observe such an event for the same device at an earlier run with similar conditions. We suspect that device over-heating, caused by the high output load, may have triggered the dropout.", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The report explicitly declines to classify the output perturbations as classical SETs: 'Although we would not classify these events in the classical sense as a single event transient (SET), heavy-ion irradiation clearly magnifies the magnitude of the output oscillation noise.' They are recorded as effect 'SET' for lack of a better slot.",
+        "The cross section is strongly load-dependent and non-monotonic: Table III shows a rapid DECREASE in cross section at LET 29.4 followed by a further increase; the authors call for additional low-LET tests. Do not fit a Weibull to these points.",
+        "Cross sections in Table III also vary by more than an order of magnitude between runs at identical LET and load (e.g. runs 9-16 at LET 29.4 range from 0.00E+00 to 1.45E-04 cm2), partly because different trigger thresholds were used per run.",
+        "Table III trigger levels differ per run (e.g. '2.8, 3.7' vs '3.1, 3.3' V window), which changes what counts as an event; cross sections are therefore not directly comparable across runs.",
+        "Table III rows 41-47 have unusable cross-section cells (#VALUE!, #DIV/0!, 'a lot') - spreadsheet errors preserved in the published PDF; no values extracted from them.",
+        "The dropout event is attributed by the authors to possible over-heating rather than to a single-event mechanism - the SEFI record is an alternative reading and must not be counted as a confirmed destructive/functional SEE.",
+        "Two runs (38, 39, 56, 57) used Vin = 10 V rather than the nominal 7 V; no results are extracted from them separately.",
+        "Lot date code is 'To be determined' in the report; quantity tested is stated as '1 to 2' in Table I but Table III shows three distinct DUT numbers (1, 2, 3)."
+      ],
+      "notes": "Output was fixed at 3.3 V with two extra output capacitors (100 uF and 0.1 uF) added externally; residual output oscillation of ~0.5 V peak-to-peak at the 500 kHz switching frequency plus a ~14 MHz component was present before irradiation. The report attributes the observed radiation sensitivity partly to this circuit-level instability and expects the effect to shrink with better output filtering and layout. Test temperature range room to 100 C; no per-temperature results are broken out."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

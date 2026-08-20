@@ -1,0 +1,553 @@
+{
+  "document": {
+    "reference": "B061605_RHBD.pdf",
+    "title": "SEE Test Plan for Boeing Rad-Hard By Design Shift Register Test Structures (Test Report V1.0)",
+    "date": "2006-01-11",
+    "document_number": "B061605_RHBD",
+    "authors": [
+      "Ken LaBel",
+      "Mark Baze",
+      "Melanie Berg",
+      "Hak Kim",
+      "Donald K. Hawkins"
+    ],
+    "test_facility": "Brookhaven National Laboratories Single Event Upset Test Facility (SEUTF)",
+    "modality": "text",
+    "pages": 18
+  },
+  "parts": [
+    {
+      "part_number": "MOSIS T51R-AJ (Boeing/Vanderbilt DARPA RHBD shift-register test chip)",
+      "manufacturer": "Designed by Boeing and partners; manufactured by IBM via the DoD Trusted Foundry Program; packaged by MOSIS",
+      "function": "Test chip containing seventeen 1920-stage shift registers in three blocks (A, B, C) for SEU characterisation",
+      "technology": "0.13 um bulk CMOS",
+      "lot_date_code": "No lot date code; test chip delivered from IBM in June 2005",
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated during the heavy-ion SEE runs at BNL; not a TID characterisation",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "~ 100 krad(Si) was accumulated on the device under test (DUT) with no apparent functional or parametric degradation.",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 1.5,
+          "saturated_xs_cm2": 1.79e-07,
+          "xs_basis": "per shift-register stage (N errors / (fluence x 1920 stages))",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Block A, string SR_DFF_CPQ_soft; Vdd = I/O = 1.2 V, 12.5 MHz, 30 C, checkerboard (0101) pattern, BNL SEUTF heavy ions; fluence 1e7 p/cm2 per run unless stopped early; reported LETth ~1.5; sigma is at the maximum LET tested (33.2 MeV*cm2/mg), not necessarily saturated. Burst errors at observed at LET = 21.45",
+          "source_quotes": [
+            {
+              "quote": "SR_DFF_CPQ_soft ~1.5 1.79E-07 Burst errors at observed at LET = 21.45",
+              "page": 8
+            },
+            {
+              "quote": "LETth is highest LET at which 0 errors were seen at a fluence of 1E7 p/cm2 Sigma measured have ~50% error bars and are on a per stage (i.e., N errors/(fluence*1920 SR per string)",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 1.72,
+          "saturated_xs_cm2": 1.29e-07,
+          "xs_basis": "per shift-register stage (N errors / (fluence x 1920 stages))",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Block A, string SR_DFF_CPQ_hard; Vdd = I/O = 1.2 V, 12.5 MHz, 30 C, checkerboard (0101) pattern, BNL SEUTF heavy ions; fluence 1e7 p/cm2 per run unless stopped early; reported LETth 1.72<LETth<8.49; sigma is at the maximum LET tested (33.2 MeV*cm2/mg), not necessarily saturated. Burst errors at observed at LET = 21.45",
+          "source_quotes": [
+            {
+              "quote": "SR_DFF_CPQ_hard 1.72<LETth<8.49 1.29E-07 Burst errors at observed at LET = 21.45",
+              "page": 8
+            },
+            {
+              "quote": "LETth is highest LET at which 0 errors were seen at a fluence of 1E7 p/cm2 Sigma measured have ~50% error bars and are on a per stage (i.e., N errors/(fluence*1920 SR per string)",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 21.45,
+          "saturated_xs_cm2": 1.51e-08,
+          "xs_basis": "per shift-register stage (N errors / (fluence x 1920 stages))",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Block A, string SR_DICE_soft; Vdd = I/O = 1.2 V, 12.5 MHz, 30 C, checkerboard (0101) pattern, BNL SEUTF heavy ions; fluence 1e7 p/cm2 per run unless stopped early; reported LETth 21.45<LETth<28.44; sigma is at the maximum LET tested (33.2 MeV*cm2/mg), not necessarily saturated. Burst errors at observed at LET = 28.44",
+          "source_quotes": [
+            {
+              "quote": "SR_DICE_soft 21.45<LETth<28.44 1.51E-08 Burst errors at observed at LET = 28.44",
+              "page": 8
+            },
+            {
+              "quote": "LETth is highest LET at which 0 errors were seen at a fluence of 1E7 p/cm2 Sigma measured have ~50% error bars and are on a per stage (i.e., N errors/(fluence*1920 SR per string)",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 21.45,
+          "saturated_xs_cm2": 1.51e-08,
+          "xs_basis": "per shift-register stage (N errors / (fluence x 1920 stages))",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Block A, string SR_DICE_soft_wide; Vdd = I/O = 1.2 V, 12.5 MHz, 30 C, checkerboard (0101) pattern, BNL SEUTF heavy ions; fluence 1e7 p/cm2 per run unless stopped early; reported LETth 21.45<LETth<28.44; sigma is at the maximum LET tested (33.2 MeV*cm2/mg), not necessarily saturated. Burst errors at observed at LET = 28.44",
+          "source_quotes": [
+            {
+              "quote": "SR_DICE_soft_wide 21.45<LETth<28.44 1.51E-08 Burst errors at observed at LET = 28.44",
+              "page": 8
+            },
+            {
+              "quote": "LETth is highest LET at which 0 errors were seen at a fluence of 1E7 p/cm2 Sigma measured have ~50% error bars and are on a per stage (i.e., N errors/(fluence*1920 SR per string)",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 14.69,
+          "saturated_xs_cm2": 2.18e-08,
+          "xs_basis": "per shift-register stage (N errors / (fluence x 1920 stages))",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Block A, string SR_DICE_mdm; Vdd = I/O = 1.2 V, 12.5 MHz, 30 C, checkerboard (0101) pattern, BNL SEUTF heavy ions; fluence 1e7 p/cm2 per run unless stopped early; reported LETth 14.69<LETth<21.45; sigma is at the maximum LET tested (33.2 MeV*cm2/mg), not necessarily saturated. Burst errors at observed at LET = 28.44",
+          "source_quotes": [
+            {
+              "quote": "SR_DICE_mdm 14.69<LETth<21.45 2.18E-08 Burst errors at observed at LET = 28.44",
+              "page": 8
+            },
+            {
+              "quote": "LETth is highest LET at which 0 errors were seen at a fluence of 1E7 p/cm2 Sigma measured have ~50% error bars and are on a per stage (i.e., N errors/(fluence*1920 SR per string)",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 14.69,
+          "saturated_xs_cm2": 2.47e-08,
+          "xs_basis": "per shift-register stage (N errors / (fluence x 1920 stages))",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Block A, string SR_DICE_hard; Vdd = I/O = 1.2 V, 12.5 MHz, 30 C, checkerboard (0101) pattern, BNL SEUTF heavy ions; fluence 1e7 p/cm2 per run unless stopped early; reported LETth 14.69<LETth<21.45; sigma is at the maximum LET tested (33.2 MeV*cm2/mg), not necessarily saturated. Burst errors at observed at LET = 28.44",
+          "source_quotes": [
+            {
+              "quote": "SR_DICE_hard 14.69<LETth<21.45 2.47E-08 Burst errors at observed at LET = 28.44",
+              "page": 8
+            },
+            {
+              "quote": "LETth is highest LET at which 0 errors were seen at a fluence of 1E7 p/cm2 Sigma measured have ~50% error bars and are on a per stage (i.e., N errors/(fluence*1920 SR per string)",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 8.49,
+          "saturated_xs_cm2": 4.83e-08,
+          "xs_basis": "per shift-register stage (N errors / (fluence x 1920 stages))",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Block B, string SR_DF_CRQ_tmr; Vdd = I/O = 1.2 V, 12.5 MHz, 30 C, checkerboard (0101) pattern, BNL SEUTF heavy ions; fluence 1e7 p/cm2 per run unless stopped early; reported LETth 8.49<LETth<12.57; sigma is at the maximum LET tested (33.2 MeV*cm2/mg), not necessarily saturated. Burst errors at observed at LET = 8.49",
+          "source_quotes": [
+            {
+              "quote": "SR_DF_CRQ_tmr 8.49<LETth<12.57 4.83E-08 Burst errors at observed at LET = 8.49",
+              "page": 9
+            },
+            {
+              "quote": "LETth is highest LET at which 0 errors were seen at a fluence of 1E7 p/cm2 Sigma measured have ~50% error bars and are on a per stage (i.e., N errors/(fluence*1920 SR per string)",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 8.49,
+          "saturated_xs_cm2": 1.61e-08,
+          "xs_basis": "per shift-register stage (N errors / (fluence x 1920 stages))",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Block B, string SR_DICE_w_logic; Vdd = I/O = 1.2 V, 12.5 MHz, 30 C, checkerboard (0101) pattern, BNL SEUTF heavy ions; fluence 1e7 p/cm2 per run unless stopped early; reported LETth 8.49<LETth<12.57; sigma is at the maximum LET tested (33.2 MeV*cm2/mg), not necessarily saturated. Burst errors at observed at LET = 8.49",
+          "source_quotes": [
+            {
+              "quote": "SR_DICE_w_logic 8.49<LETth<12.57 1.61E-08 Burst errors at observed at LET = 8.49",
+              "page": 9
+            },
+            {
+              "quote": "LETth is highest LET at which 0 errors were seen at a fluence of 1E7 p/cm2 Sigma measured have ~50% error bars and are on a per stage (i.e., N errors/(fluence*1920 SR per string)",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 14.69,
+          "saturated_xs_cm2": 2.84e-08,
+          "xs_basis": "per shift-register stage (N errors / (fluence x 1920 stages))",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Block B, string SR_DICE_TMR_LOG; Vdd = I/O = 1.2 V, 12.5 MHz, 30 C, checkerboard (0101) pattern, BNL SEUTF heavy ions; fluence 1e7 p/cm2 per run unless stopped early; reported LETth 14.69<LETth<21.45; sigma is at the maximum LET tested (33.2 MeV*cm2/mg), not necessarily saturated. Burst errors at observed at LET = 28.44",
+          "source_quotes": [
+            {
+              "quote": "SR_DICE_TMR_LOG 14.69<LETth<21.45 2.84E-08 Burst errors at observed at LET = 28.44",
+              "page": 9
+            },
+            {
+              "quote": "LETth is highest LET at which 0 errors were seen at a fluence of 1E7 p/cm2 Sigma measured have ~50% error bars and are on a per stage (i.e., N errors/(fluence*1920 SR per string)",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 14.69,
+          "saturated_xs_cm2": 2.88e-08,
+          "xs_basis": "per shift-register stage (N errors / (fluence x 1920 stages))",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Block B, string SR_DICE_DMR_LOG; Vdd = I/O = 1.2 V, 12.5 MHz, 30 C, checkerboard (0101) pattern, BNL SEUTF heavy ions; fluence 1e7 p/cm2 per run unless stopped early; reported LETth 14.69<LETth<21.45; sigma is at the maximum LET tested (33.2 MeV*cm2/mg), not necessarily saturated. Burst errors at observed at LET = 28.44",
+          "source_quotes": [
+            {
+              "quote": "SR_DICE_DMR_LOG 14.69<LETth<21.45 2.88E-08 Burst errors at observed at LET = 28.44",
+              "page": 9
+            },
+            {
+              "quote": "LETth is highest LET at which 0 errors were seen at a fluence of 1E7 p/cm2 Sigma measured have ~50% error bars and are on a per stage (i.e., N errors/(fluence*1920 SR per string)",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 12.57,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Block A, string SR_DFF_CPQ_soft, static all-1 pattern; SEUs seen at the lowest LET tested with that pattern (12.57 MeV*cm2/mg)",
+          "source_quotes": [
+            {
+              "quote": "No errors were observed with the all-1 pattern on Block A to highest tested LET of 33.2 on all SR strings except SR_DFF_CPQ_soft which observed SEUs at lowest tested LET of 12.57.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 33.2,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Block A, static all-1 pattern, all strings other than SR_DFF_CPQ_soft; no errors to the highest LET tested",
+          "source_quotes": [
+            {
+              "quote": "No errors were observed with the all-1 pattern on Block A to highest tested LET of 33.2 on all SR strings except SR_DFF_CPQ_soft which observed SEUs at lowest tested LET of 12.57.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 28.44,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Static all-1 and all-0 patterns; no errors on any SR string to the highest LET tested for those runs",
+          "source_quotes": [
+            {
+              "quote": "No errors were observed on any SR string with either all-1 or all-0 pattern to the highest tested LET of 28.44.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 12.57,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Block A, static all-0 pattern, observed during debug operations under irradiation; no quantitative data collected because of a VHDL tester bug",
+          "source_quotes": [
+            {
+              "quote": "No data collection was possible of all-0 on Block A due to a discovered bug in VHDL tester code, however, we did observe errors occurring on Block A during debug operations under irradiation (how we discovered the problem) at LET of 12.57.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Two anomalous runs in which supply current dropped from the 17-24 mA operating value to 2-2.4 mA; cleared by a power cycle. Not identified as latchup (current fell, not rose).",
+          "source_quotes": [
+            {
+              "quote": "Other: two anomalous runs occurred where Idd dropped from operating Idd (17-24 mA) to 2-2.4 mA. Condition cleared with a power cycle.",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 33.2,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SEL was monitored via supply current throughout (no dedicated SEL test, no high-temperature test); highest LET tested was 33.2 MeV*cm2/mg at 30 C, 1.2 V",
+          "source_quotes": [
+            {
+              "quote": "single event latchup (SEL) will be monitored for, but no specific SEL test is planned.",
+              "page": 1
+            },
+            {
+              "quote": "SEU testing was performed at nominal room temperature (30C); no high-temp SEL was performed.",
+              "page": 5
+            },
+            {
+              "quote": "Power supply current was monitored looking for anomalous conditions such as SEL.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Cross-section basis is contradictory: the results-table header reads 'Sigma per SR at max LET (33.2) for single errors in cm2' while the test-configuration note and the Figure 4/5 axis labels say cross-sections are per shift-register stage (N errors / (fluence x 1920)). Per-stage recorded, per the explicit methodology note.",
+        "The report states sigma values carry approximately 50% error bars.",
+        "The quoted sigma is the value at the maximum LET tested (33.2 MeV*cm2/mg); the document does not claim saturation, so saturated_xs_cm2 should be read as 'cross-section at max LET'.",
+        "Most LETth values are brackets (e.g. '14.69<LETth<21.45'); the lower edge is recorded with bound lower_bound and the full bracket is preserved in condition.",
+        "SR_DFF_CPQ_soft LETth is given only as '~1.5', close to the lowest available ion LET (C-6 at 1.46), so it is approximate.",
+        "Block B note: 'May have seen one event at LET < 2.' - unconfirmed, so no record is emitted for it.",
+        "Block C (7 shift-register strings) was not tested at all due to a VHDL tester code issue with a known non-functional SR string.",
+        "Block A all-0 pattern could not be collected due to a VHDL tester code bug; Block B pattern 0011 was not used because the tester VHDL was unverified.",
+        "The document is titled a 'Test Plan' and mixes future tense (planned) with past-tense results; the results section (pages 8-10) is the authoritative part.",
+        "Burst-error details were promised 'in a few weeks' and are not in this document.",
+        "Ion table lists LETs 1.46 (C-6), 7.81 (Si-14), 11.5 (Cl-17), 19.6 (Ti-22) and 27.9 (Ni-28) at normal incidence; the result LETs (8.49, 12.57, 14.69, 21.45, 28.44, 33.2) are effective LETs from angled irradiation."
+      ],
+      "notes": "Seventeen shift registers exist on the die; ten were characterised (six in Block A, four in Block B). Each SR string is 1920 stages. Records are one per SR string, distinguished in the condition field, because all ten structures are on a single physical device."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 1 part ('Test Parts - Shift Register'); a single parts[] entry is emitted for the one physical test chip, with one see[] record per shift-register structure characterised.",
+      "Result-table quotes are whitespace-normalised reconstructions of multi-column table rows from pdftotext -layout output."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

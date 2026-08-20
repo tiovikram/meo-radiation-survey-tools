@@ -1,0 +1,105 @@
+{
+  "document": {
+    "reference": "T090203_GLAST.pdf",
+    "title": "Single Event Effect Test Report for GSFC Test Trip to TAMU, 02 SEP 2003",
+    "date": "2003-09-02",
+    "document_number": "T090203_GLAST",
+    "authors": ["Scott Kniffin", "Jim Howard"],
+    "test_facility": "Texas A&M University Cyclotron Facility (TAMU), K500, 15 MeV/amu tune, in air",
+    "modality": "text",
+    "pages": 2
+  },
+  "parts": [
+    {
+      "part_number": "MAX145",
+      "manufacturer": "Maxim Integrated Products",
+      "function": "+2.7V, low power, 2-channel, 108 ksps, serial 12-bit ADC",
+      "technology": null,
+      "lot_date_code": "0310",
+      "sample_size": 4,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 53.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.33e-9,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Xe at normal incidence, LET 53.9 MeV*cm2/mg (range 102 um Si); devices biased, output monitored by LABVIEW test program. Two of the four MAX145 devices were irradiated to 3e8 ions/cm2 of the highest LET ion used. No SEL observed.",
+          "source_quotes": [
+            {"quote": "Four MAX145 ADCs and three MAX5121 DACs were irradiated to determine the SEL sensitivity of the devices. Two devices of each type were irradiated with 3x108ions/cm2 of the highest LET ion used. Neither the MAX145 nor the MAX5121 exhibited SEL to an LET of 53.9 MeV•cm2/mg (Xe at normal incidence). The cross section is less than 3.33x10-9 cm2 per device for both converters.", "page": 2},
+            {"quote": "For the ADC and DAC testing, the Kr beam had an LET of 29.3 MeV•cm2/mg with a range of 116? m(Si) and the Xe beam had an LET of 53.9 MeV•cm2/mg with a range of 102? m(Si).", "page": 1}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "The stated limiting cross section 3.33e-9 cm2/device is 1/(3e8 ions/cm2), i.e. derived from the fluence by the report itself.",
+        "Sample size ambiguity: 'Four MAX145 ADCs ... were irradiated' but 'Two devices of each type were irradiated with 3x108 ions/cm2' - the fluence and hence the quoted limiting cross section apply to two devices only."
+      ],
+      "notes": "Full part number MAX145EUA; device markings '145 AFUA' (top) and 'CIOA 0310' (bottom). Latchup screening only - Kr (LET 29.3) and Xe (LET 53.9) were the only ions used. No TID data in this report."
+    },
+    {
+      "part_number": "MAX5121",
+      "manufacturer": "Maxim Integrated Products",
+      "function": "+3V/+5V, 12-bit, serial voltage-output DAC with internal reference",
+      "technology": null,
+      "lot_date_code": "0134",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 53.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.33e-9,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Xe at normal incidence, LET 53.9 MeV*cm2/mg (range 102 um Si); devices biased, output monitored by LABVIEW test program. Two of the three MAX5121 devices were irradiated to 3e8 ions/cm2 of the highest LET ion used. No SEL observed.",
+          "source_quotes": [
+            {"quote": "Four MAX145 ADCs and three MAX5121 DACs were irradiated to determine the SEL sensitivity of the devices. Two devices of each type were irradiated with 3x108ions/cm2 of the highest LET ion used. Neither the MAX145 nor the MAX5121 exhibited SEL to an LET of 53.9 MeV•cm2/mg (Xe at normal incidence). The cross section is less than 3.33x10-9 cm2 per device for both converters.", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "The stated limiting cross section 3.33e-9 cm2/device is 1/(3e8 ions/cm2), i.e. derived from the fluence by the report itself.",
+        "Sample size ambiguity: three MAX5121 DACs were irradiated but only two received the 3e8 ions/cm2 fluence on which the limiting cross section is based."
+      ],
+      "notes": "Full part number MAX5121AEEE; device markings 'MAX5121 AEEE 134' (top) and 'NIPN 0134' (bottom). No TID data in this report."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "The document also reports SEL results for two GLAST ASICs (GTFE and GTRC, Agilent 0.5 um CMOS): no SEL to LET 51.5 MeV*cm2/mg (Xe normal incidence), cross section less than 4.0e-8 cm2 per device, fluence 2.5e7 ions/cm2. These are not in the index part list, which names only MAX145 and MAX5121, so they are not emitted as parts[] entries here; a downstream consumer wanting them should re-read page 1-2.",
+      "Document is marked DRAFT on every page."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

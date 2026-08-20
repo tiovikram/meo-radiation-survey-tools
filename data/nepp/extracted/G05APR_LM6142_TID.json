@@ -1,0 +1,106 @@
+{
+  "document": {
+    "reference": "G05APR_LM6142_TID.pdf",
+    "title": "Total Ionizing Dose Test Results: LM6142 (National Semiconductor)",
+    "date": "2006-05-30",
+    "document_number": "G05APR_LM6142_TID",
+    "authors": ["Hak Kim", "Jim Forney", "Stephen Buchner"],
+    "test_facility": "Co60 gamma (gamma rays, GSFC)",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "LM6142AMJ",
+      "manufacturer": "National Semiconductor",
+      "function": "17 MHz rail-to-rail input-output operational amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "0428B",
+      "sample_size": 7,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parametric tests. Irradiated under bias: +/-5 V on Vdd/Vss, inputs grounded, outputs floating; configured as a voltage follower during irradiation and testing. Dose steps 0, 1, 5, 10, 20, 40, 75, 100 krad(Si).",
+          "dose_rate_rad_s": 2.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All parts all parametric tests up to 100 krad(Si).", "page": 4},
+            {"quote": "Dose Levels (krad (Si))     0, 1, 5, 10, 20, 40, 75, 100", "page": 1},
+            {"quote": "Dose rate (rad (Si)/sec)    2.0", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Input bias current (Vin = 5 V, Vsupply(+) = 6 V, Vsupply(-) = -5 V; spec max 2.5E-07 A). Mean drifted from -1.09E-07 A pre-rad to -1.42E-07 A at 100 krad, i.e. ~30% increase, still well inside spec.",
+          "dose_rate_rad_s": 2.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Table III\n                  Input Bias Current (A) as a Function of Total Dose\n                (Conditions: Vin = 5V, Vsupply(+) = 6 V, Vsupply(-) = -5V.)\n                                (Max = 2.5E-07 Amps)", "page": 3},
+            {"quote": "        0    -9.63E-08 -1.09E-07 -1.28E-07   -1.16E-07 -9.32E-08 -1.09E-07    1.44E-08", "page": 3},
+            {"quote": "      100    -1.28E-07 -1.44E-07 -1.65E-07   -1.48E-07 -1.24E-07 -1.42E-07    1.63E-08", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Power supply current (Vin = 5 V, Vsupply(+) = 6 V, Vsupply(-) = -5 V; spec max 1.76E-03 A). Mean fell from 1.22E-03 A pre-rad to 1.13E-03 A at 100 krad, remaining in spec.",
+          "dose_rate_rad_s": 2.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Table IV\n                Power Supply Current (A) as a Function of Total Dose\n                (Conditions: Vin = 5V, Vsupply(+) = 6 V, Vsupply(-) = -5V.)\n                               (Max. = 1.76E-03 Amps)", "page": 3},
+            {"quote": "      100     1.07E-03 1.06E-03 1.26E-03 1.07E-03 1.19E-03 1.13E-03 9.21E-05", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Input offset voltage (Vsupply(+) = 6 V, Vsupply(-) = -5 V; spec max 2.00E-03 V). Mean stayed at ~0.9-1.3 mV across all dose levels, inside the 2 mV limit; no radiation-induced trend.",
+          "dose_rate_rad_s": 2.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Table II\n                      Input Offset Voltage as a Function of Total Dose.\n                      (Conditions: Vsupply(+) = 6 V, Vsupply(-) = -5V.)\n                                 (Max.= 2.00E-03 Volts)", "page": 2},
+            {"quote": "   100     1.32E-03   9.60E-04   9.00E-04   4.80E-04    7.80E-04    1.95E-03   8.88E-04   3.04E-04", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Dose rate contradiction: Table I states 'Dose rate (rad (Si)/sec) 2.0' while the Test Method text states 'The dose rate was approximately 0.02 rads/s'. Primary value recorded as 2.0 rad(Si)/s from the table; the 0.02 rad/s narrative figure is a factor of 100 lower and could not be reconciled.",
+        "Sample-count contradiction: Table I says 'Quantity Tested: 7' with radiation samples 1-5 and one control 'C'; the text says 'Six parts were irradiated with gamma rays under bias. One part was used as a control sample' and then 'the seven parts were tested'. Only 5 DUTs plus a control appear in Tables II-IV.",
+        "Section 4 text says 'The following tables present the data from the four parts and the control' but the tables carry five DUTs."
+      ],
+      "notes": "Test conducted March-April 2006. Case markings HBC0428B, LM6142AMJ, QML 5962-9550301QPA. No annealing step reported."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Report contains an unresolved factor-of-100 dose-rate contradiction (2.0 rad/s in the table vs 0.02 rad/s in the text) and inconsistent sample counts; confidence set to medium and both readings flagged."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

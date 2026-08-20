@@ -1,0 +1,107 @@
+{
+  "document": {
+    "reference": "tid/PPM-92-103.pdf",
+    "title": "Radiation Report on JTXV2N6788, GGS/WIND/WAVES Control No. 5735",
+    "date": "1992-03-10",
+    "document_number": "PPM-92-103",
+    "authors": [
+      "K. Sahu"
+    ],
+    "test_facility": "Cobalt-60 gamma ray source (GSFC, Unisys Federal Systems / Lanham)",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "JTXV2N6788",
+      "manufacturer": "Siliconix",
+      "function": "N-Channel Power MOSFET",
+      "technology": "CMOS",
+      "lot_date_code": "8706",
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated under bias: Vds = 80 V through R = 10 kohm +/-5%, Vgs = 0 (Fig. 1). Failing parameter VGSth1 (gate threshold voltage), minimum specification limit 2 V. All electrical tests at 25 C.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.0194,
+            0.0333
+          ],
+          "annealing": "168 h at +25 C under bias: no significant recovery (VGSth1 mean 1.58 V, still below 2 V min). Subsequent 168 h at +100 C: both parts recovered to within specification limits (VGSth1 mean 2.06 V).",
+          "source_quotes": [
+            {
+              "quote": "All parts passed all tests on irradiation to 10 krads.  However, at 15 and 20 krads, both parts failed to meet the minimum specification limit of 2V for VGSthl.  No significant recovery was observed after annealing at 25°C for 168 hours.",
+              "page": 2
+            },
+            {
+              "quote": "However, both parts recovered to within specification limits after annealing for 168 hours at 100°C.  No significant degradation was observed in any other parameters.",
+              "page": 2
+            },
+            {
+              "quote": "The total dose radiation steps were 5, 10, 15 and 20 krads*.  After 20 krads, parts were annealed at +25°C for 168 hours and then at +100°C for 168 hours.",
+              "page": 2
+            },
+            {
+              "quote": "The dose rate was between 0.07 and 0.12 krads/hour, depending on the total dose level (see Table II for radiation schedule).",
+              "page": 2
+            },
+            {
+              "quote": "*In this report, the term krads means krads (Si).",
+              "page": 2
+            },
+            {
+              "quote": "2  Vgs (th)1   Vds > Vgs ; Id = 0.25 mA    2    4    V    3403",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Same bias (Vds = 80 V, Vgs = 0); all parameters OTHER THAN VGSth1 — no significant degradation observed through the maximum applied level of 20 krad",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.0194,
+            0.0333
+          ],
+          "annealing": "168 h at +25 C under bias, then 168 h at +100 C under bias",
+          "source_quotes": [
+            {
+              "quote": "No significant degradation was observed in any other parameters.",
+              "page": 2
+            },
+            {
+              "quote": "5) 20 KRAD IRRADIATION  (0.12 KRADS/HOUR)   02/12/92   POST-20 KRAD ELECTRICAL MEASUREMENT   02/14/92",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "dose-rate range converted from 0.07-0.12 krad(Si)/hour to 0.0194-0.0333 rad(Si)/s",
+        "Table I lists Part Technology as 'CMOS' for an N-channel power MOSFET; recorded as printed",
+        "Table IV numeric cells are a poor-quality scan; the shaded (failing) VGSth1 cells at 15 and 20 krad were read as approximately 1.6 V, consistent with the narrative. Only the narrative pass/fail statement was used for the extracted bounds.",
+        "20 krad was the maximum applied level; the test was not continued further, so no upper failure level exists for the non-VGSth1 parameters"
+      ],
+      "notes": "Quantity tested 4: S/N 05 and 06 irradiated (sample_size = 2), S/N 03 and 04 held as unirradiated controls. Package 3-lead TO-5 can. Charge number C23420. Test engineer A. Phung. Radiation steps 5, 10, 15, 20 krad with per-step dose rates 0.11, 0.07, 0.12 and 0.12 krad/hour (Table II). The second tid[] entry is deliberately parameter-scoped (all parameters except the gate threshold voltage) and must not be read as an overall 20 krad part tolerance — the part failed VGSth1 at 15 krad."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

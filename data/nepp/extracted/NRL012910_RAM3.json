@@ -1,0 +1,77 @@
+{
+  "document": {
+    "reference": "NRL012910_RAM3.pdf",
+    "title": "Pulsed Laser Single-Event Transient Testing of the MiniCircuits RAM-3+ MMIC InGaP HBT Amplifier",
+    "date": "2010-01-29",
+    "document_number": "NRL012910_RAM3",
+    "authors": ["J. A. Pellish", "M. A. Carts", "S. Buchner", "M. J. Campola", "M. A. Xapsos", "C. M. Seidleck"],
+    "test_facility": "Naval Research Laboratory (NRL) pulsed laser, single-photon absorption (SPA) setup, 590 nm, ~1 ps pulse, 1 kHz, 100x objective, ~1.2 um FWHM spot",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "RAM-3+",
+      "manufacturer": "Mini-Circuits",
+      "function": "RF MMIC wideband Darlington-configuration amplifier, high dynamic range (SMD, non-DSCC audited part); AF190 ceramic surface-mount package",
+      "technology": "InGaP HBT Monolithic Microwave Integrated Circuit",
+      "lot_date_code": "0918 (LDC not marked on package; additional case markings A03)",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "DC RF input condition. Pulsed laser scanned across the RAM-3+ die, laser pulse energies 0.1 to 3.4 pJ (conversion 0.224 pJ/mV at optical density 1). Transient amplitudes near the measurement threshold are approximately 50 mV with 10%-10% widths of 100 to 200 ps; at 3.4 pJ the amplitude is larger by about 35% relative to 1.1 pJ. 21 C ambient, 45% RH, evaluation board with 50 ohm terminated RF IN.",
+          "source_quotes": [
+            {"quote": "Figure 4: ASET amplitudes and widths for DC RF input conditions. It is clear that the laser pulse energy has a large effect on the overall transient characteristics. The transients shown as black squares were nearly at the threshold of measurement for this setup and are approximately 50 mV with a 10%-10% width of between 100 and 200 ps. All transients are negative.", "page": 7},
+            {"quote": "Figure 6: These figures show ASETs for DC RF input characteristics at pulse energies of 1.1 pJ (a) and 3.4 pJ (b). The transient width at the higher energy is slightly longer and the amplitude is larger by about 35%.", "page": 8},
+            {"quote": "In order to convert from laser pulse voltage to pulse energy, the conversion applied is 0.224 pJ/mV at an optical density of 1.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "AC/dynamic RF input condition (sine wave at 20, 100 and 1500 MHz on RF IN), laser pulse energies 0.9 and 3.4 pJ. Transients have 10%-10% widths of 100 to 400 ps and amplitude approximately 1.3 V; all transients negative and superimposed on the input sine wave.",
+          "source_quotes": [
+            {"quote": "Figure 5: ASET amplitudes and widths for AC/dynamic RF input conditions. The transients are superimposed on the various input sine waves, though at the higher frequencies it seems the distortion can become more dramatic. Regardless, the transients have a 10%-10% width of between 100 and 400 ps. The transient amplitude is approximately 1.3 V, though depending on where in the sine wave period it occurs changes the perceived amplitude. All transients are negative.", "page": 7},
+            {"quote": "The Mini-Circuits RAM-3+ tested here showed transients less than 1.5 V in amplitude for both DC and dynamic RF input conditions under all laser pulse energies. The transients widths, measured at 10% of the peak voltage, ranged from 50 to 450 ps. The transients measured with an AC input spanned the entire width range at the higher frequencies.", "page": 9}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "pulsed-laser test only: no heavy ions and no protons, so no LET threshold, no cross section and no equivalent-LET estimate is given in this report",
+        "the authors caution the results are hard to translate to ions because the absorption coefficient of InGaP is not well defined, so charge-generation depth is uncertain; they only assume the ASETs bound the heavy ion response",
+        "the report was checked for destructive events but does not state whether any high-current monitoring threshold was set"
+      ],
+      "notes": "Two devices exposed. The eight strip-like InGaP HBT structures next to the ball bonds are the sensitive targets and produced transients when stimulated. Response saturated quickly with increasing laser pulse energy. Not an application-specific test - the factory evaluation board was used. Recommendation: suitable for NASA/GSFC spaceflight applications but may require transient mitigation (filtering)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "No cross sections, LET thresholds or dose data are reported - pulsed-laser ASET characterisation only."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

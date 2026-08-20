@@ -1,0 +1,391 @@
+{
+  "document": {
+    "reference": "13-029_T20130506_54LVC14.pdf",
+    "title": "Heavy ion Test Plan for the 54LVC14 Hex Schmitt-Trigger Inverter",
+    "date": "2013-05-06",
+    "document_number": "13-029_T20130506_54LVC14",
+    "authors": [
+      "Dakai Chen",
+      "Hak Kim",
+      "Rob Davies"
+    ],
+    "test_facility": "Texas A&M University Cyclotron Facility, 15 MeV/amu cocktail; Xe 1323 MeV, LET 53.5 MeV*cm2/mg, range 104 um in Si; flux < 1e5 ions/cm2/s, fluence <= 1e7 ions/cm2",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "SNJ54LVC14AFK",
+      "manufacturer": "Texas Instruments",
+      "function": "Hex Schmitt-trigger inverter, 2.7 V to 3.3 V supply",
+      "technology": "BiCMOS",
+      "lot_date_code": "1137B",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 75.5,
+          "saturated_xs_cm2": 7e-07,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device, data for three DUTs combined at each effective LET",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": 75.5,
+            "w": 80.0,
+            "s": 0.4
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Weibull BEST FIT. Vcc = 3.5 V, Vin_H = 2.2 V, Vin_L = 0.55 V, 1 kHz square wave (AC mode), case temperature 100 +/- 3 C, effective LET varied 0-65 deg incidence with 15 MeV/amu Xe. Fit parameters obtained by maximum likelihood at each effective LET.",
+          "source_quotes": [
+            {
+              "quote": "Table III\n        Weibull fit parameters for the best fit and the 90% confidence level (CL) upper bound.\n\n                             LETth                 Sigma0         W           S\n                             MeV·cm2/mg            cm2",
+              "page": 4
+            },
+            {
+              "quote": "              Best fit        75.5                 7 × 10-7        80        0.4\n              90% CL          70.0                 8.7 × 10-6      160       1.6",
+              "page": 5
+            },
+            {
+              "quote": "Figure 7 shows the event cross section as a function of effective LET. The cross section data at each effective LET were determined by combining the data for three DUTs. We found a relatively high LET threshold and low saturating cross section. The figure also includes Weibull fits, for the best fit and the 90% upper bound of the predicted on-orbit (GEO) event rate.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 70.0,
+          "saturated_xs_cm2": 8.7e-06,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device, data for three DUTs combined at each effective LET",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": 70.0,
+            "w": 160.0,
+            "s": 1.6
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Weibull 90% CONFIDENCE LEVEL UPPER BOUND (conservative fit used for the predicted on-orbit GEO rate), same test conditions: Vcc = 3.5 V, 1 kHz AC operation, case temperature 100 C. This is the fit the report's conclusion quotes as the headline result.",
+          "source_quotes": [
+            {
+              "quote": "The 90% confidence level Weibull fit LET threshold and limiting cross section values are 70 MeV·cm2/mg and 8.7 × 10-6 cm2, respectively.",
+              "page": 6
+            },
+            {
+              "quote": "Table III\n        Weibull fit parameters for the best fit and the 90% confidence level (CL) upper bound.\n\n                             LETth                 Sigma0         W           S\n                             MeV·cm2/mg            cm2",
+              "page": 4
+            },
+            {
+              "quote": "              Best fit        75.5                 7 × 10-7        80        0.4\n              90% CL          70.0                 8.7 × 10-6      160       1.6",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 69.8,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4e-08,
+          "xs_at_let_mev_cm2_mg": 69.8,
+          "xs_basis": "per device, three DUTs combined",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Lowest effective LET tested at which NO event occurred: 69.8 MeV*cm2/mg, plotted as an open symbol in Fig. 7. Vcc = 3.5 V, 1 kHz AC, case temperature 100 C. This is the empirical lower bracket on the SEL threshold; the lowest effective LET at which events WERE seen is approximately 76 MeV*cm2/mg (cross section approx. 5.5e-8 cm2).",
+          "source_quotes": [
+            {
+              "quote": "Figure 7. SEL cross section vs. time for the 54LVC14 irradiated with 15 MeV/amu heavy ions. The operating conditions are: Vcc = 3.5 V, Vin_H = 2.2 V, Vin_L = 0.55 V, frequency = 1 kHz, and case temperature = 100oC. The error bars indicate the 90% confidence level Poisson upper bound. The open symbol at LET of 69.8 MeV·cm2/mg indicates where no upset was observed up to the given fluence.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.5e-08,
+          "xs_at_let_mev_cm2_mg": 76.0,
+          "xs_basis": "per device, three DUTs combined",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Lowest effective LET at which SEL events WERE observed, approximately 76 MeV*cm2/mg (x-axis read off Fig. 7). Vcc = 3.5 V, 1 kHz AC, case temperature 100 C. Together with the no-event point at 69.8 this brackets the empirical SEL threshold between 69.8 and approximately 76 MeV*cm2/mg, consistent with the best-fit LETth of 75.5.",
+          "source_quotes": [
+            {
+              "quote": "Figure 7. SEL cross section vs. time for the 54LVC14 irradiated with 15 MeV/amu heavy ions. The operating conditions are: Vcc = 3.5 V, Vin_H = 2.2 V, Vin_L = 0.55 V, frequency = 1 kHz, and case temperature = 100oC. The error bars indicate the 90% confidence level Poisson upper bound.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.7e-07,
+          "xs_at_let_mev_cm2_mg": 93.0,
+          "xs_basis": "per device, three DUTs combined",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Measured SEL cross section at effective LET approx. 93 MeV*cm2/mg (Xe at angle). Vcc = 3.5 V, 1 kHz AC, case temperature 100 C. Not a saturated value - the plotted points do not plateau within the LET range tested.",
+          "source_quotes": [
+            {
+              "quote": "Figure 7. SEL cross section vs. time for the 54LVC14 irradiated with 15 MeV/amu heavy ions. The operating conditions are: Vcc = 3.5 V, Vin_H = 2.2 V, Vin_L = 0.55 V, frequency = 1 kHz, and case temperature = 100oC. The error bars indicate the 90% confidence level Poisson upper bound.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.5e-07,
+          "xs_at_let_mev_cm2_mg": 107.0,
+          "xs_basis": "per device, three DUTs combined",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Measured SEL cross section at effective LET 107 MeV*cm2/mg (Xe at 60 deg incidence). Vcc = 3.5 V, 1 kHz AC, case temperature 100 C. Highest cross section observed; the report does not describe it as saturated.",
+          "source_quotes": [
+            {
+              "quote": "Figure 6. Supply current vs. time for the 54LVC14 irradiated with 15 MeV/amu Xe ions at 60o incident angle for an effective LET of 107 MeV·cm2/mg. The operating conditions are: Vcc = 3.5 V, Vin_H = 2.2 V, Vin_L = 0.55 V, frequency = 1 kHz, and case temperature = 100oC.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.7e-07,
+          "xs_at_let_mev_cm2_mg": 127.0,
+          "xs_basis": "per device, three DUTs combined",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Measured SEL cross section at the highest effective LET tested, 127 MeV*cm2/mg (Xe at 65 deg incidence). Vcc = 3.5 V, 1 kHz AC, case temperature 100 C.",
+          "source_quotes": [
+            {
+              "quote": "Figure 5. Output voltage vs. time for the 54LVC14 irradiated with 15 MeV/amu Xe ions at 65o incident angle for an effective LET of 127 MeV·cm2/mg. The operating conditions are: Vcc = 3.5 V, Vin_H = 2.2 V, Vin_L = 0.55 V, frequency = 1 kHz, and case temperature = 100oC.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 127.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "TEMPERATURE-DEPENDENT NO-EVENT CONDITION. No high-current (SEL) event at case temperature 70 C or at 17 C ambient, at any LET up to the maximum effective LET tested (127 MeV*cm2/mg). Events occurred ONLY at 100 C, in AC mode, with Vcc = 3.5 V. The SEL temperature threshold is therefore above 70 C and at or below 100 C.",
+          "source_quotes": [
+            {
+              "quote": "The high current state only occurred with the device operating in AC mode, with Vcc = 3.5 V, and case temperature = 100oC.",
+              "page": 4
+            },
+            {
+              "quote": "The event was sensitive to temperature, with a threshold equal to or less than 100oC but greater than 70oC. The temperature sensitivity and the current characteristics of the event are consistent with localized single event latchup (SEL).",
+              "page": 4
+            },
+            {
+              "quote": "Case Temperature:           17oC (ambient), 70oC, and 100oC",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 127.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "No single event transients observed at any condition tested, up to the maximum effective LET of 127 MeV*cm2/mg, across case temperatures 17 C, 70 C and 100 C, Vcc = 3.135 V (SEU screen) and 3.465-3.5 V, 1 kHz operation.",
+          "source_quotes": [
+            {
+              "quote": "We observed incidences of heavy ion-induced high current state during the test. We did not observe any other error mode, such as single event transients (SET) or upsets (SEU).",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 127.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "No single event upsets observed at any condition tested, up to the maximum effective LET of 127 MeV*cm2/mg. SEU testing used Vcc = 3.135 V per the test plan.",
+          "source_quotes": [
+            {
+              "quote": "We observed incidences of heavy ion-induced high current state during the test. We did not observe any other error mode, such as single event transients (SET) or upsets (SEU).",
+              "page": 4
+            },
+            {
+              "quote": "The DUT will be biased with supply voltage Vcc = 3.135 V for SEU testing, and Vcc = 3.465 V for SEL testing.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Weibull parameters and both LET thresholds come from Table III (text, high confidence). The four per-LET cross-section points (approx. 4.0e-8 at 69.8 limiting, 5.5e-8 at approx. 76, 2.7e-7 at approx. 93, 3.5e-7 at 107, 2.7e-7 at 127 cm2) were read off the log axis of Fig. 7 on PDF page 6 to 2 significant figures; those records are figure-derived and drive the part-level 'low' confidence.",
+        "The x-axis positions of the two intermediate Fig. 7 points (approx. 76 and approx. 93 MeV*cm2/mg) were read off the axis and are not tabulated anywhere; only 69.8, 107 and 127 are stated in text or captions.",
+        "The report's conclusion calls sigma0 = 8.7e-6 cm2 a 'limiting cross section'. It is the Weibull saturation parameter of the 90% CL upper-bound fit, an order of magnitude above every measured point (max approx. 3.5e-7 cm2). It is recorded in saturated_xs_cm2 as the fit's saturation value but MUST NOT be read as a measured saturated cross section.",
+        "The measured points do not plateau within the LET range tested, so no measured saturated cross section exists; per-LET values are recorded in xs_at_let_cm2.",
+        "Vcc contradiction: the test-plan sections state Vcc = 3.465 V for SEL testing, while the results narrative and all figure captions state Vcc = 3.5 V. Recorded as 3.5 V (results/captions), flagged.",
+        "Document is titled a 'Test Plan' but contains a completed results section (section V) and conclusions; it is a results report in substance.",
+        "The events were not immediately destructive (recoverable by power cycling) but the parts had not been examined for latent damage at the time of writing.",
+        "The irradiation run summary is only an embedded spreadsheet attachment (54LVC14_TAMU_May2013_attachement.xls) that is not extractable from the PDF, so per-run fluences and event counts are unavailable.",
+        "Reference [1] points to the datasheet for a different part (sn54lvth16244a), not the 54LVC14.",
+        "No TID data of any kind in this document."
+      ],
+      "notes": "SMD 5962-9761501Q2A, package marking 9AKR T HA Q / 596209761501Q2A / SNJ54LVC14AFK / 1137B, 20-pin LCC, 3 samples. High-current events occurred only in AC mode at Vcc = 3.5 V and 100 C case temperature. Supply current rose from a nominal 110 uA to 675 mA in under 2.5 ms, then stabilised near 396 mA and remained stable for a 25-minute dwell; output high fell from 3.5 V to about 1.5 V with significant noise. The state persisted through input toggling and DC-mode switching and cleared only on power cycling. With a current-limiting resistor in circuit the current clamped near 100 mA. Angles of incidence 0 to 65 deg; beam time 8 hours."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index lists two part numbers for this document ('54LVC14' and 'SNJ54LVC14AFK'); they are the generic and the ordering part number for the SAME device, so a single parts[] entry is emitted, not two. parts_claimed_by_index recorded as 2 to match the index, with this note.",
+      "Per-LET cross sections are figure-derived (v2.1 addendum): read from Fig. 7 to 2 significant figures, confidence 'low'.",
+      "Page numbers are 1-based PDF page indices; the document's printed page numbers happen to match for pages 1-6."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

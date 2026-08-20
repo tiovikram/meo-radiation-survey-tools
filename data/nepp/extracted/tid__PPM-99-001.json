@@ -1,0 +1,72 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-001.pdf",
+    "title": "Radiation Report on OP07 (Analog Devices) (LDC 9724A)",
+    "date": "1998-11-18",
+    "document_number": "PPM-99-001",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 15
+  },
+  "parts": [
+    {
+      "part_number": "OP07",
+      "manufacturer": "Analog Devices",
+      "function": "Low Power, High Precision Operational Amplifier",
+      "technology": null,
+      "lot_date_code": "9724A",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "failed_at",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Low dose rate 0.14 rad(Si)/s, biased: +IN = 3.0 V, V+ = +15 V, V- = -15 V, RL = 402 ohm (SNs 119, 121, 122, 123)",
+          "dose_rate_rad_s": 0.14,
+          "dose_rate_range_rad_s": null,
+          "annealing": "144 h under bias at 25C after 200 krad - some recovery in VOS, IIB, CMRR, AOL, Slew Rate but all parts still outside specification limits",
+          "source_quotes": [
+            {"quote": "After the 20.0 kRad irradiation, SN119 fell below the specification limit of -25µV for VOS with a reading of -35µV. All parts exceeded the specification limit of 2.0nA for P_IIB and N_IIB with readings in the range of 4.2 to 6.8nA for both.", "page": 1},
+            {"quote": "During the radiation testing, eight parts were irradiated under bias, four at 0.14R(Si)/s and four at 0.58R(Si)/s", "page": 1},
+            {"quote": "The parts also showed significant degradation in IIB and AOL from 20 to 200kRads, CMRR from 40 to 200kRads, Slew Rate from 60 to 200kRads, and IIOS from 150 to 200kRads.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "failed_at",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "High dose rate 0.58 rad(Si)/s, biased: +IN = 3.0 V, V+ = +15 V, V- = -15 V, RL = 402 ohm (SNs 130, 131, 138, 139)",
+          "dose_rate_rad_s": 0.58,
+          "dose_rate_range_rad_s": null,
+          "annealing": "96 h and 168 h at 25C after 200 krad - significant recovery in VOS/CMRR/PSRR/VOUT/AOL/Slew Rate but all parts remained significantly outside specification limits; IIB and IIOS degraded further",
+          "source_quotes": [
+            {"quote": "After the 50kRad irradiation, all parts exceeded the specification limit of 25µV for VOS with readings in the range of 154 to 697µV.", "page": 2},
+            {"quote": "When irradiated at 0.58R/s, the parts showed significant degradation in VOS, IIB, CMRR, PSRR, VOUT, AOL, and Slew Rate from 50 to 200kRads. The rate of degradation was dramatically higher than at the lower dose rate.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "no passing dose level exists below either failure point: 20 krad (low rate) and 50 krad (high rate) were the first levels measured, so the true tolerance is below those values and is not bracketed by this test",
+        "part-to-part spread is large at the low dose rate: SN 122 read 3148 uV VOS at 40 krad while one part stayed within limits through 150 krad; a single lot-level tolerance is not well defined",
+        "dose_rate_rad_s values 0.14 and 0.58 rad/s are the document's effective dose rates (dose divided by total elapsed test time); instantaneous irradiation rates in Table IIA range 0.308-1.220 krad/hour (0.086-0.339 rad/s) for the low-rate leg",
+        "ATE saturates at 25600 uV for VOS, so 150 and 200 krad low-rate VOS readings are censored"
+      ],
+      "notes": "Classic ELDRS-style dose-rate dependence but inverted in the usual direction of concern: degradation was dramatically WORSE at the higher dose rate (0.58 rad/s) than at 0.14 rad/s. 10 parts total: 4 low rate, 4 high rate, 2 controls (SNs 95, 106). Parameters affected: VOS, P_IIB/N_IIB, IIOS, CMRR, PSRR, VOUT, AOL, Slew Rate."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Both dose-rate conditions failed at the lowest dose step tested, so neither entry brackets a pass/fail boundary."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

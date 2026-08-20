@@ -1,0 +1,198 @@
+{
+  "document": {
+    "reference": "T11022012_K4T1G084QF_M470T2863FB3.pdf",
+    "title": "Samsung K4T1G084QF-BCE7 DDR2 SDRAM Heavy-Ion Single-Event Effects Characterization Report",
+    "date": "2012-12-28",
+    "document_number": "T11022012_K4T1G084QF_M470T2863FB3",
+    "authors": ["Raymond Ladbury", "Melanie Berg", "Ted Wilcox", "Anthony Phan", "Hak Kim"],
+    "test_facility": "Texas A&M University Cyclotron Facility (TAMU), 25 MeV/nucleon tune",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "M470T6464QZ3-CE6 (K4T1G084QF-BCE7DDR2)",
+      "manufacturer": "Samsung",
+      "function": "1 Gb DDR2 SDRAM die on a 200-pin SODIMM module",
+      "technology": "DRAM, flip-chip BGA (die thinned to 140-200 microns for backside irradiation)",
+      "lot_date_code": "N/A",
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 21.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "DUT4, dose accumulated during heavy-ion exposure (6.5e6 cm-2 Xe plus 3.1e7 cm-2 Kr); after this exposure DUT4 exhibited stuck bits down to low LET, whereas DUT3 (no prior high-LET exposure) did not",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "DUT4 exhibited stuck bits down to low LETs after exposure to a significant heavy ion exposure (6.5106 cm‐2 of Xe ions and 3.1107 cm‐2 of Kr ions, or about 21 krad(Si)), while DUT 3 did not exhibit low LET stuck bits having not previously experienced a high‐LET exposure.", "page": 10}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 0.6,
+          "let_threshold_upper_mev_cm2_mg": 0.7,
+          "saturated_xs_cm2": 2.1e-3,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (1 Gb die)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Vdd = 1.5 V, ~25 C, 266 MHz, dynamic counter pattern; ions N/Ne/Ar/Kr/Xe at incident LET 0.9-38.9, tilt and roll angles used; 'best fit' onset LET",
+          "source_quotes": [
+            {"quote": "SEUs were seen for every test ion including N, with LET~0.9 MeVcm2/mg, and the saturated cross section was about 2.110‐3 cm2. However, the angular dependence of the cross section deviated from the standard effective LET dependence, especially for low LET ions. (See figure 3.) The best fit to the onset LET for SEUs was 0.6‐0.7 MeVcm2/mg.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 0.96,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.0e-4,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (1 Gb die)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Vdd = 1.5 V, ~25 C, 266 MHz; SEFI classified as a rapid succession of errors that did not recover until the tester FIFO overflowed. One event observed at LET 0.96; best-fit onset 0.9. Cross section followed effective LET conventionally.",
+          "source_quotes": [
+            {"quote": "SEFI were also seen down to quite low LETs, including one event seen at 0.96 MeVcm2/mg with a best fit value of 0.9 MeVcm2/mg and a saturated cross section of 1.010‐4 cm2.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 9.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Hard-reset-persistent SEFI requiring a full power cycle for recovery. At least two instances: one with Ne at 70 deg (effective LET ~9.6), one with Kr. Rate not quantifiable; 'significantly lower than the total SEFI rate'.",
+          "source_quotes": [
+            {"quote": "At least two instances were seen where a SEFI persisted across a hard reset of the DRAM, and a power cycle was required for recovery. One of these errors was seen under irradiation with Ne incident at 70 degrees to the normal for an effective LET of ~9.6 MeVcm2/mg. The other was seen with Kr ions.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.2,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.0e-4,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (1 Gb die)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "BLOCK ERRORS (row/column errors affecting 2 to over 1000 addresses, recovering spontaneously; distinguished from SEFI by spontaneous recovery). Vdd = 1.5 V, ~25 C, 266 MHz. Seen for all ions down to Ne at ~2.2; best-fit onset 1.6. Conformed to conventional effective-LET angular dependence.",
+          "source_quotes": [
+            {"quote": "Block errors were seen for all test ions down to Neon (~2.2 MeVcm2/mg). The best fit to the onset for block errors was 1.6 MeVcm2/mg and the saturated cross section was 1.010‐4 cm2.", "page": 8},
+            {"quote": "Block errors were identified using the same criteria as for SEFIs, but recovered spontaneously. In many cases, a block error corresponded to a row or column error. Block errors affected from 2 to over 1000 errors.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 0.7,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 4.0e-5,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (1 Gb die)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "STUCK BITS (errors uncorrectable across at least two runs and not fixed by rewriting even after power cycling). Vdd = 1.5 V, ~25 C. Onset LET 0.7 best fit, conditional on the stuck bits being true single-event effects.",
+          "source_quotes": [
+            {"quote": "As such, the stuck bits at low LET in figure 6 may not be true single‐event effects. If they are true single‐event effects, then the onset LET best fit was 0.7 MeVcm2/mg. The saturated cross section is on the order of 4.010‐5 cm2.", "page": 10}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 38.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Vdd = 1.5 V, room temperature (~25 C) only; highest incident LET 38.9 (Xe), angles up to 45 deg on DUT2. Tester shared power with the DUT so per-die current could not be monitored - SEL detection capability was limited.",
+          "source_quotes": [
+            {"quote": "No destructive SEE was seen during irradiation of the DDR2s.", "page": 8},
+            {"quote": "For the current testing, no SEL was seen, and SEFI requiring a power cycle were fairly rare.", "page": 6},
+            {"quote": "It is not possible to monitor the current draw of the specific DDR2 die exposed to radiation. This means that this approach would likely not be appropriate for parts susceptible to SEL.", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SEL lower bound is recorded at the highest INCIDENT LET (38.9, Xe). DUT2 was tested at up to 45 deg, implying an effective LET near 55, but the document does not state a maximum effective LET for SEL runs. The result is further weakened because the tester could not monitor DUT current individually and could not heat the part for a worst-case SEL test.",
+        "Block errors and stuck bits have no dedicated effect code in the schema; both are recorded as effect 'SEE' with the error mode named in 'condition'. Do not merge them with the SEU or SEFI records.",
+        "SEU threshold 0.6-0.7 is a FIT value; SEUs were actually observed at the lowest ion tested (N, LET 0.9), so the observed upper bound on the threshold is 0.9.",
+        "Stuck-bit results are explicitly qualified by the authors: high fluxes mean a few thousand double hits and over 100 triple hits likely occurred, so low-LET stuck bits may not be true single-event effects.",
+        "SEU angular dependence deviated from standard effective-LET scaling, especially at low LET - the saturated cross section 2.1e-3 cm2 should be used with that caveat.",
+        "Figures 3-6 present the cross-section data; the numeric values recorded here are those stated in the narrative text, not read off the plots."
+      ],
+      "notes": "1->0 bit flips outnumbered 0->1 by over 200x at low LET and over 7x at high LET, suggesting 0 is the uncharged capacitor state. All multi-bit errors within one logical word occurred during block errors or SEFIs. Estimated GEO rates given by the authors: ~3 SEU/day, ~0.0002 block errors/day, up to 0.00006 SEFI/device-day, up to 0.00007 stuck bits/device-day. Only 3 of 10 DIMMs survived die thinning (~30% yield)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

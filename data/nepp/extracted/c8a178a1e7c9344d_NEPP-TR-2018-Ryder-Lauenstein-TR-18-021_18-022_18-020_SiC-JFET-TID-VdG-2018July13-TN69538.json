@@ -1,0 +1,438 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/docs/tasks/070-Test-Reports/NEPP-TR-2018-Ryder-Lauenstein-TR-18-021_18-022_18-020_SiC-JFET-TID-VdG-2018July13-TN69538.pdf",
+    "title": "Room Temperature Total-Ionizing Dose Testing of Glenn Research Center (GRC) 500 degC Durable 4H-SiC JFET IC Technology",
+    "date": "2018-07-24",
+    "document_number": "NEPP-TR-2018-Ryder-Lauenstein-TR-18-021_18-022_18-020 (REAG IDs 18-020 amplifiers, 18-021 JFETs, 18-022 oscillators); TN69538",
+    "authors": [
+      "Kaitlyn Ryder",
+      "Jean-Marie Lauenstein",
+      "Ted Wilcox",
+      "Marty Carts",
+      "Philip Neudeck",
+      "Susan Wrbanek",
+      "Robert Buttler",
+      "Liangyu Chen",
+      "Danny Spina"
+    ],
+    "test_facility": "Co-60 gamma cell, NASA GSFC; dose rate 152.6 krad(Si)/hr daytime and 74.9 krad(Si)/hr overnight; dose steps to 7000 krad(Si); room temperature, all parts biased during irradiation inside a PbAl box",
+    "modality": "text",
+    "pages": 29
+  },
+  "parts": [
+    {
+      "part_number": "SiC Ring Oscillator",
+      "manufacturer": "NASA Glenn Research Center (GRC)",
+      "function": "11-stage ring oscillator plus two output buffer stages, 6 I/Os, 28 JFETs; provides in-package signal conditioning for capacitive pressure sensors, outputting an approximately 1 MHz, 100 mV triangular wave (frequency-coded pressure measurement)",
+      "technology": "4H-SiC n-channel epilayer-channel JFET IC with integrated resistors and two levels of metal interconnect, IC Version 10.1 process, GRC wafer 10.2; rated for prolonged 500 C operation",
+      "lot_date_code": "IC10.2pp0054-21 (wafer 10.2, run 10)",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 7000.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma, room temperature, biased throughout irradiation. Dose steps 100, 200, 300, 500, 1000, 2000, 2500, 3000, 4100, 5000, 6171 and 7000 krad(Si); dose rate 152.6 krad(Si)/hr daytime and 74.9 krad(Si)/hr overnight (42.4 and 20.8 rad(Si)/s, converted). Parts on a custom test board inside a PbAl box in the chamber, addressed through 50 ft BNC cables and a Keithley 7001 switch box; unirradiated control parts on an ESD mat outside the chamber. FUNCTIONAL SURVIVAL. Oscillators VDD = +25 V, VSS = VSubstrate = -25 V. All four irradiated oscillators (O1-O4) remained operational through the terminal 7000 krad(Si) step, oscillating throughout.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            20.8,
+            42.4
+          ],
+          "annealing": "15 minutes under bias after every dose step (prompt anneal) before characterisation; then a TWO-WEEK UNBIASED anneal during shipping from GSFC to GRC, followed by re-characterisation at GRC after 24 hours under bias and again after 1 week under bias.",
+          "source_quotes": [
+            {
+              "quote": "The circuits included ring oscillators and operational amplifiers\nas well as individual n-channel JFETs, and were irradiated in steps up to 7 Mrad(Si). Overall, devices remained\noperational and exhibited minimal change as a result of this high level of total ionizing dose. This technology is\ntherefore promising for extreme environments such as that of Jupiter, where 7 Mrad(Si) would be expected (with 2x\ndesign margin) outside of a high-mass \u201cvault\u201d, within standard 100-mil Al electronics box walls instead.",
+              "page": 29
+            },
+            {
+              "quote": "5. Radiation Source and Dose Steps\n                            60\n Source:                         Co\n Total Dose:                100, 200, 300, 500, 1000, 2000, 2500, 3000, 4100, 5000, 6171, and 7000\n                            krad(Si)\n Dose Rate:                 152.3 krad(Si)/hr (daytime dose rate)\n                            74.9 krad(Si)/hr (overnight dose rate)",
+              "page": 5
+            },
+            {
+              "quote": "6. Test Conditions and Measurements\n Test Temperature:          Room temperature\n Bias Conditions           JFETs:       VDS=+25V,        VSubstrate=-25V,     VG=0V\n (Figure 3):               Oscillators: VDD=+25V,        VSS=VSubstrate=-25V\n                           Amplifiers: VDD=+25V,         VSS=VSubstrate=-25V, VIN=0V",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 7000.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma, room temperature, biased throughout irradiation. Dose steps 100, 200, 300, 500, 1000, 2000, 2500, 3000, 4100, 5000, 6171 and 7000 krad(Si); dose rate 152.6 krad(Si)/hr daytime and 74.9 krad(Si)/hr overnight (42.4 and 20.8 rad(Si)/s, converted). Parts on a custom test board inside a PbAl box in the chamber, addressed through 50 ft BNC cables and a Keithley 7001 switch box; unirradiated control parts on an ESD mat outside the chamber. AC FREQUENCY. Mean frequency rose about 4 percent after the FIRST dose step (100 krad(Si)) and then stabilised with no more than 1 percent further variability all the way to 7000 krad(Si). Per-DUT values at 0 / 7000 krad(Si): O1 1.15 / 1.18 MHz, O2 1.07 / 1.12, O3 1.08 / 1.15, O4 1.09 / 1.14. The unirradiated control O6 varied far more (dipping to 0.87 MHz, a 14 percent excursion, at the 4100 krad measurement point) than any irradiated part.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            20.8,
+            42.4
+          ],
+          "annealing": "15 minutes under bias after every dose step (prompt anneal) before characterisation; then a TWO-WEEK UNBIASED anneal during shipping from GSFC to GRC, followed by re-characterisation at GRC after 24 hours under bias and again after 1 week under bias.",
+          "source_quotes": [
+            {
+              "quote": "Overall, the oscillators exhibited little change as a function of total dose, with both the AC frequency and AC\namplitude remaining within 6% of the initial values for the test parts. The AC frequency increased after the first\ndose step (100 krad(Si)), then stabilized with no more than 1% variability upon subsequent dosing.",
+              "page": 10
+            },
+            {
+              "quote": "                           Table 5: Oscillator AC Frequency vs Dose\n                                     AC Frequency (MHz)\n                       O1      O2         O3        O4      O6-Ctl\n    Dose (krad(Si))                                                 Mean Change Std Dev\n                    12.4 mm 21.2 mm 21.2 mm 21.8 mm 24.2 mm\n           0          1.15    1.07        1.08     1.09      1.00       0%        0%\n         7000         1.18    1.12        1.15     1.14      1.02       4%        1%",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "value_krad": 7000.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma, room temperature, biased throughout irradiation. Dose steps 100, 200, 300, 500, 1000, 2000, 2500, 3000, 4100, 5000, 6171 and 7000 krad(Si); dose rate 152.6 krad(Si)/hr daytime and 74.9 krad(Si)/hr overnight (42.4 and 20.8 rad(Si)/s, converted). Parts on a custom test board inside a PbAl box in the chamber, addressed through 50 ft BNC cables and a Keithley 7001 switch box; unirradiated control parts on an ESD mat outside the chamber. AC AMPLITUDE. Up to 5 percent variability (positive or negative) with NO TREND with dose. Per-DUT values at 0 / 7000 krad(Si): O1 21.70 / 22.64 mV, O2 22.66 / 21.79, O3 22.34 / 23.12, O4 22.59 / 22.66. The unirradiated control O6 fell from 68.87 to 62.25 mV over the same series, a much larger excursion than any irradiated part, and showed a gradual downward drift attributed to its clip-lead mounting and mechanical vibration.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            20.8,
+            42.4
+          ],
+          "annealing": "15 minutes under bias after every dose step (prompt anneal) before characterisation; then a TWO-WEEK UNBIASED anneal during shipping from GSFC to GRC, followed by re-characterisation at GRC after 24 hours under bias and again after 1 week under bias.",
+          "source_quotes": [
+            {
+              "quote": "The amplitude\nshowed up to 5% (positive or negative) variability but with no trend with dose. O6, the unirradiated control part, on\nthe other hand, demonstrated a large amount of variability, with the frequency dipping by as much as 14% and the\namplitude by as much as 19%.",
+              "page": 10
+            },
+            {
+              "quote": "                              Table 6: Oscillator AC Amplitude vs Dose\n                                        AC Amplitude (mV)\n                          O1      O2         O3        O4      O6-Ctl\n       Dose (krad(Si))                                                 Mean Change Std Dev\n                       12.4 mm 21.2 mm 21.2 mm 21.8 mm 24.2 mm\n              0         21.70   22.66       22.34     22.59     68.87      0%        0%\n            7000        22.64   21.79       23.12     22.66     62.25      1%        4%",
+              "page": 12
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "DOSE RATE CONTRADICTION: section 5 states the daytime dose rate as 152.3 krad(Si)/hr while every row of the Table 4 test sequence gives 152.6 krad(Si)/hr. Table 4's 152.6 is used. Both convert to about 42.4 rad(Si)/s. The overnight rate of 74.9 krad(Si)/hr (20.8 rad(Si)/s) is consistent between the two.",
+        "NO SPECIFICATION LIMITS EXIST for these research prototypes and the report declares no pass/fail. Parametric entries therefore use bound 'characterised_to' at the terminal 7000 krad(Si), with the observed drift described in condition, per the v2.2 addendum. Only the functional-survival entry uses 'at_least'.",
+        "The 7000 krad(Si) terminal level is where the campaign STOPPED (end of beam time on 13 July 2018), not where anything failed. No part of any type failed at any dose.",
+        "IRRADIATION IRREGULARITIES recorded in Table 4: at the 500 krad step a math error stopped the irradiation prematurely and the devices annealed for 12 minutes before it resumed; during the 2000 krad overnight run 1.3 krad was added UNBIASED while low-dose-rate dosimetry was performed; during the 6171 krad overnight run a fire alarm closed the shutter and the devices annealed 23 min 9 s under bias (accounted for in the dose calculation).",
+        "CONTROL-PART VARIABILITY EXCEEDS RADIATION EFFECT for several parameters. The unirradiated controls sat outside the chamber on an ESD mat with clip leads rather than on the test board with 50 ft coaxial cables, and were subject to more mechanical vibration. For the oscillators the control varied by up to 14 percent in frequency and 19 percent in amplitude while the IRRADIATED parts varied by under 6 percent. Any 'radiation effect' in this document smaller than the control's own scatter is not established.",
+        "Radial distance of each die from the wafer centre (+/- 3 mm) is tabulated for every DUT because the technology is known to vary radially, but the report finds NO obvious correlation between radial position and either amplifier or JFET response.",
+        "These are custom-built RESEARCH PROTOTYPES from NASA GRC wafers 10.1 and 10.2, IC Version 10.1 process - not a commercial part with a manufacturer part number. The index part names are descriptive.",
+        "No SEE or displacement-damage data of any kind in this document; it is a TID-only campaign.",
+        "Ring oscillator O5 was DAMAGED DURING TRANSPORT (unresponsive at the pre-radiation measurement) and was never measured. Six oscillators were provided; O6 was the control; so only FOUR (O1-O4) were irradiated and characterised.",
+        "The control O6's amplitude reads about 69 mV against roughly 22 mV for the irradiated parts - a factor of three - because the control was measured through clip leads while the irradiated parts were measured through 50 ft coaxial cables with different capacitive loading. Amplitudes are NOT comparable between control and test parts. The report notes this explicitly in the Figure 8 caption.",
+        "The only clear radiation signature is the roughly 4 percent frequency step at the FIRST 100 krad(Si) point, after which the response is flat to 7 Mrad(Si).",
+        "No post-anneal oscillator measurements are tabulated (unlike the amplifiers and JFETs), so the effect of the two-week unbiased anneal on the oscillators is unknown."
+      ],
+      "notes": "Diced from GRC prototype wafer 10.2, packaged in 12-pin metal cans. Radial die positions from wafer centre: O1 12.4 mm, O2 21.2 mm, O3 21.2 mm, O4 21.8 mm, control O6 24.2 mm. Irradiation ran 8:03 AM 10 July to 1:24 PM 13 July 2018."
+    },
+    {
+      "part_number": "SiC Prototype Differential Amplifier",
+      "manufacturer": "NASA Glenn Research Center (GRC)",
+      "function": "Two-stage differential-input operational amplifier, 10 JFETs, voltage gain up to 50 with on-chip resistors; analog building block for amplifying low-level piezoelectric and SiC pressure-sensor signals",
+      "technology": "4H-SiC n-channel epilayer-channel JFET IC with integrated resistors and two levels of metal interconnect, IC Version 10.1 process, GRC wafer 10.1; rated for prolonged 500 C operation",
+      "lot_date_code": "IC10.1pp0054-11 (wafer 10.1, run 10)",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 7000.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma, room temperature, biased throughout irradiation. Dose steps 100, 200, 300, 500, 1000, 2000, 2500, 3000, 4100, 5000, 6171 and 7000 krad(Si); dose rate 152.6 krad(Si)/hr daytime and 74.9 krad(Si)/hr overnight (42.4 and 20.8 rad(Si)/s, converted). Parts on a custom test board inside a PbAl box in the chamber, addressed through 50 ft BNC cables and a Keithley 7001 switch box; unirradiated control parts on an ESD mat outside the chamber. FUNCTIONAL SURVIVAL. Amplifiers VDD = +25 V, VSS = VSubstrate = -25 V, VIN = 0 V. All five irradiated amplifiers (A1-A5) remained operational through the terminal 7000 krad(Si) step and through the subsequent anneal.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            20.8,
+            42.4
+          ],
+          "annealing": "15 minutes under bias after every dose step (prompt anneal) before characterisation; then a TWO-WEEK UNBIASED anneal during shipping from GSFC to GRC, followed by re-characterisation at GRC after 24 hours under bias and again after 1 week under bias.",
+          "source_quotes": [
+            {
+              "quote": "The circuits included ring oscillators and operational amplifiers\nas well as individual n-channel JFETs, and were irradiated in steps up to 7 Mrad(Si). Overall, devices remained\noperational and exhibited minimal change as a result of this high level of total ionizing dose. This technology is\ntherefore promising for extreme environments such as that of Jupiter, where 7 Mrad(Si) would be expected (with 2x\ndesign margin) outside of a high-mass \u201cvault\u201d, within standard 100-mil Al electronics box walls instead.",
+              "page": 29
+            },
+            {
+              "quote": "5. Radiation Source and Dose Steps\n                            60\n Source:                         Co\n Total Dose:                100, 200, 300, 500, 1000, 2000, 2500, 3000, 4100, 5000, 6171, and 7000\n                            krad(Si)\n Dose Rate:                 152.3 krad(Si)/hr (daytime dose rate)\n                            74.9 krad(Si)/hr (overnight dose rate)",
+              "page": 5
+            },
+            {
+              "quote": "6. Test Conditions and Measurements\n Test Temperature:          Room temperature\n Bias Conditions           JFETs:       VDS=+25V,        VSubstrate=-25V,     VG=0V\n (Figure 3):               Oscillators: VDD=+25V,        VSS=VSubstrate=-25V\n                           Amplifiers: VDD=+25V,         VSS=VSubstrate=-25V, VIN=0V",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 7000.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma, room temperature, biased throughout irradiation. Dose steps 100, 200, 300, 500, 1000, 2000, 2500, 3000, 4100, 5000, 6171 and 7000 krad(Si); dose rate 152.6 krad(Si)/hr daytime and 74.9 krad(Si)/hr overnight (42.4 and 20.8 rad(Si)/s, converted). Parts on a custom test board inside a PbAl box in the chamber, addressed through 50 ft BNC cables and a Keithley 7001 switch box; unirradiated control parts on an ESD mat outside the chamber. DC VOLTAGE GAIN. Mean gain fell 11 percent by 7000 krad(Si); the worst DUT (A1) fell from 23.7 to 18.6, about 21 percent. A1 and A2 gains first ROSE slightly at low dose, then fell and saturated; the other DUTs only fell. The report attributes the non-monotonic behaviour to competing negative and positive charge-trap formation at different rates. By 1 Mrad(Si) every DUT was below its pre-rad gain. Per-DUT gain at 0 / 7000 krad(Si): A1 23.7 / 18.6, A2 50.3 / 44.7, A3 40.4 / 37.3, A4 45.3 / 41.8, A5 39.0 / 35.4. Unirradiated control A6 varied within 1 percent (57.7 to 58.5) over the same series.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            20.8,
+            42.4
+          ],
+          "annealing": "15 min biased after each dose step; then 2 weeks UNBIASED during shipping plus 1 week biased at GRC. The anneal had little impact and for A1 and A2 the gain fell FURTHER (A1 18.6 -> 16.3, A2 44.7 -> 44.0); A3, A4 and A5 recovered slightly (A3 37.3 -> 38.3, A4 41.8 -> 42.5, A5 35.4 -> 36.0). Post-anneal mean change -13 percent versus -11 percent at end of irradiation.",
+          "source_quotes": [
+            {
+              "quote": "The gain in DUTs A1 and A2 increased slightly at the beginning of irradiation, decreased, and then saturated as\ndose continued to increase; the gain of the other DUTs only decreased with dose. For these latter DUTs, an initial\nincrease in gain may have occurred prior to the overall decrease measured at the first dose step of 100 krad(Si). The\ninitial gain increase followed by decrease suggests competing mechanisms where negative charge traps and positive\ncharge traps are formed at different rates. By 1 Mrad(Si), the gain of all DUTs had dropped below pre-rad levels.\nThe variability in the gain of the test parts remained within 21% of the initial values, whereas the variability of the\nunirradiated control part remained within 1% of the initial value.",
+              "page": 12
+            },
+            {
+              "quote": "                              Table 7: Amplifier DC Gain vs Dose\n                                          DC Gain\n                   A1      A2        A3        A4      A5       A6-Ctl\nDose (krad(Si))                                                        Mean Change Std Dev\n                22.8 mm 30.0 mm 6.0 mm 3.0 mm 29.5 mm 15.0 mm\n        0         23.7    50.3      40.4      45.3    39.0       57.7      0%        0%\n      7000        18.6    44.7      37.3      41.8    35.4       58.5     -11%       6%\nPost in-chamber    --      --         --       --       --       40.49\n  2 wk anneal     16.3    44.0      38.3      42.5    36.0         --     -13%       11%",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "value_krad": 7000.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma, room temperature, biased throughout irradiation. Dose steps 100, 200, 300, 500, 1000, 2000, 2500, 3000, 4100, 5000, 6171 and 7000 krad(Si); dose rate 152.6 krad(Si)/hr daytime and 74.9 krad(Si)/hr overnight (42.4 and 20.8 rad(Si)/s, converted). Parts on a custom test board inside a PbAl box in the chamber, addressed through 50 ft BNC cables and a Keithley 7001 switch box; unirradiated control parts on an ESD mat outside the chamber. OFFSET VOLTAGE. Minimally affected by dose: mean change 0 percent at 7000 krad(Si), all test parts within 9 percent of their initial values, with different DUTs trending in different directions. Per-DUT offset at 0 / 7000 krad(Si): A1 358.8 / 342.2 mV, A2 438.3 / 439.7, A3 204.5 / 199.4, A4 257.4 / 259.1, A5 396.5 / 419.2. Gain change was NO indication of offset trend - A2 lost 11 percent of its gain with no significant offset change.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            20.8,
+            42.4
+          ],
+          "annealing": "15 minutes under bias after every dose step (prompt anneal) before characterisation; then a TWO-WEEK UNBIASED anneal during shipping from GSFC to GRC, followed by re-characterisation at GRC after 24 hours under bias and again after 1 week under bias.",
+          "source_quotes": [
+            {
+              "quote": "The offset voltage was minimally affected by dose. The different DUTs showed different trends in offset voltage\nwith dose, such that some parts showed a slightly decreasing offset voltage trend and others showing minimal\nchange or increasing offset voltage with dose. The variability of the test parts remaining within 9% of the initial\nvalues.",
+              "page": 12
+            },
+            {
+              "quote": "                          Table 8: Amplifier Offset Voltage vs Dose\n                                    Offset Voltage (mV)\n                   A1      A2       A3       A4        A5       A6-Ctl\nDose (krad(Si))                                                        Mean Change Std Dev\n                22.8 mm 30.0 mm 6.0 mm 3.0 mm 29.5 mm 15.0 mm\n        0        358.8   438.3     204.5    257.4     396.5      13.7      0%        0%\n      7000       342.2   439.7     199.4    259.1     419.2       7.0      0%        4%\nPost in-chamber    --      --        --       --        --        3.1\n  2 wk anneal    318.1   436.9     192.5    251.9     424.7        --     -3%        7%",
+              "page": 14
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "DOSE RATE CONTRADICTION: section 5 states the daytime dose rate as 152.3 krad(Si)/hr while every row of the Table 4 test sequence gives 152.6 krad(Si)/hr. Table 4's 152.6 is used. Both convert to about 42.4 rad(Si)/s. The overnight rate of 74.9 krad(Si)/hr (20.8 rad(Si)/s) is consistent between the two.",
+        "NO SPECIFICATION LIMITS EXIST for these research prototypes and the report declares no pass/fail. Parametric entries therefore use bound 'characterised_to' at the terminal 7000 krad(Si), with the observed drift described in condition, per the v2.2 addendum. Only the functional-survival entry uses 'at_least'.",
+        "The 7000 krad(Si) terminal level is where the campaign STOPPED (end of beam time on 13 July 2018), not where anything failed. No part of any type failed at any dose.",
+        "IRRADIATION IRREGULARITIES recorded in Table 4: at the 500 krad step a math error stopped the irradiation prematurely and the devices annealed for 12 minutes before it resumed; during the 2000 krad overnight run 1.3 krad was added UNBIASED while low-dose-rate dosimetry was performed; during the 6171 krad overnight run a fire alarm closed the shutter and the devices annealed 23 min 9 s under bias (accounted for in the dose calculation).",
+        "CONTROL-PART VARIABILITY EXCEEDS RADIATION EFFECT for several parameters. The unirradiated controls sat outside the chamber on an ESD mat with clip leads rather than on the test board with 50 ft coaxial cables, and were subject to more mechanical vibration. For the oscillators the control varied by up to 14 percent in frequency and 19 percent in amplitude while the IRRADIATED parts varied by under 6 percent. Any 'radiation effect' in this document smaller than the control's own scatter is not established.",
+        "Radial distance of each die from the wafer centre (+/- 3 mm) is tabulated for every DUT because the technology is known to vary radially, but the report finds NO obvious correlation between radial position and either amplifier or JFET response.",
+        "These are custom-built RESEARCH PROTOTYPES from NASA GRC wafers 10.1 and 10.2, IC Version 10.1 process - not a commercial part with a manufacturer part number. The index part names are descriptive.",
+        "No SEE or displacement-damage data of any kind in this document; it is a TID-only campaign.",
+        "The CONTROL amplifier A6's offset voltage fell steadily from 13.7 to 7.0 mV over the measurement series - almost 50 percent - larger in relative terms than any irradiated part's change. Its absolute offset is more than an order of magnitude below the test parts, so the absolute drift is small, but it shows the measurement is not stable to better than tens of percent at low offsets.",
+        "The control A6's gain reads 58.5 through the whole series but 40.49 when finally re-measured ON THE TEST BOARD through the 50 ft coaxial cables - a 31 percent apparent change caused purely by the measurement path. Gains measured through the two setups are NOT directly comparable, and the report shows this explicitly in Figure 16.",
+        "ANNEALING MADE THE GAIN WORSE for A1 and A2, which is the opposite of the usual TID recovery. Recorded in the annealing field.",
+        "No correlation was found between gain or offset response and die radial position on the wafer.",
+        "The report recommends that for precision op amps, bias current and offset current be added as parameters to monitor - they were NOT measured here."
+      ],
+      "notes": "Five irradiated (A1-A5) plus one control (A6), diced from GRC prototype wafer 10.1, 12-pin metal cans. Radial die positions from wafer centre: A1 22.8 mm, A2 30.0 mm, A3 6.0 mm, A4 3.0 mm, A5 29.5 mm, control A6 15.0 mm. Output-voltage and gain-vs-input-voltage curves (Figures 11-16) show slight stretching of the output curves and a decrease in the gain curves, with part-to-part variation in whether the gain curve narrows or widens."
+    },
+    {
+      "part_number": "SiC IC JFET",
+      "manufacturer": "NASA Glenn Research Center (GRC)",
+      "function": "Discrete n-channel junction field effect transistor from the SiC IC process",
+      "technology": "4H-SiC n-type epilayer-channel JFET, IC Version 10.1 process, GRC wafer 10.1; rated for prolonged 500 C operation; no gate or isolation oxide, majority-carrier device",
+      "lot_date_code": "IC10.1pp0054-11 (wafer 10.1, run 10)",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 7000.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma, room temperature, biased throughout irradiation. Dose steps 100, 200, 300, 500, 1000, 2000, 2500, 3000, 4100, 5000, 6171 and 7000 krad(Si); dose rate 152.6 krad(Si)/hr daytime and 74.9 krad(Si)/hr overnight (42.4 and 20.8 rad(Si)/s, converted). Parts on a custom test board inside a PbAl box in the chamber, addressed through 50 ft BNC cables and a Keithley 7001 switch box; unirradiated control parts on an ESD mat outside the chamber. FUNCTIONAL SURVIVAL. JFETs VDS = +25 V, VSubstrate = -25 V, VG = 0 V. All five irradiated JFETs (J1-J5) remained operational through the terminal 7000 krad(Si) step and through the subsequent anneal. The report attributes the hardness to the absence of gate or isolation oxides and to the majority-carrier nature of the device.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            20.8,
+            42.4
+          ],
+          "annealing": "15 minutes under bias after every dose step (prompt anneal) before characterisation; then a TWO-WEEK UNBIASED anneal during shipping from GSFC to GRC, followed by re-characterisation at GRC after 24 hours under bias and again after 1 week under bias.",
+          "source_quotes": [
+            {
+              "quote": "The circuits included ring oscillators and operational amplifiers\nas well as individual n-channel JFETs, and were irradiated in steps up to 7 Mrad(Si). Overall, devices remained\noperational and exhibited minimal change as a result of this high level of total ionizing dose. This technology is\ntherefore promising for extreme environments such as that of Jupiter, where 7 Mrad(Si) would be expected (with 2x\ndesign margin) outside of a high-mass \u201cvault\u201d, within standard 100-mil Al electronics box walls instead.",
+              "page": 29
+            },
+            {
+              "quote": "The test results are in keeping with expected performance of JFET-based technologies due to the absence of gate or\nisolation oxides and due to being a majority carrier device.",
+              "page": 29
+            },
+            {
+              "quote": "5. Radiation Source and Dose Steps\n                            60\n Source:                         Co\n Total Dose:                100, 200, 300, 500, 1000, 2000, 2500, 3000, 4100, 5000, 6171, and 7000\n                            krad(Si)\n Dose Rate:                 152.3 krad(Si)/hr (daytime dose rate)\n                            74.9 krad(Si)/hr (overnight dose rate)",
+              "page": 5
+            },
+            {
+              "quote": "6. Test Conditions and Measurements\n Test Temperature:          Room temperature\n Bias Conditions           JFETs:       VDS=+25V,        VSubstrate=-25V,     VG=0V\n (Figure 3):               Oscillators: VDD=+25V,        VSS=VSubstrate=-25V\n                           Amplifiers: VDD=+25V,         VSS=VSubstrate=-25V, VIN=0V",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 7000.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma, room temperature, biased throughout irradiation. Dose steps 100, 200, 300, 500, 1000, 2000, 2500, 3000, 4100, 5000, 6171 and 7000 krad(Si); dose rate 152.6 krad(Si)/hr daytime and 74.9 krad(Si)/hr overnight (42.4 and 20.8 rad(Si)/s, converted). Parts on a custom test board inside a PbAl box in the chamber, addressed through 50 ft BNC cables and a Keithley 7001 switch box; unirradiated control parts on an ESD mat outside the chamber. IDSS (shorted-gate drain current, ID at VGS = 0 V and VDS = 25 V). Change within +/-1.5 percent of initial across all five irradiated JFETs, with a general trend to INCREASING current (J1 alone dipped first before rising above pre-rad). Per-DUT IDSS at 0 / 7000 krad(Si): J1 4.11 / 4.12 mA, J2 5.03 / 5.08, J3 6.16 / 6.20, J4 6.97 / 7.03, J5 7.72 / 7.81.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            20.8,
+            42.4
+          ],
+          "annealing": "15 min biased after each dose step; 2 weeks unbiased in shipping, then 24 h and 1 week under bias at GRC. IDSS rose slightly further after the anneal (J1 4.12 -> 4.19 mA, J5 7.81 -> 7.94 mA), i.e. no recovery toward pre-rad.",
+          "source_quotes": [
+            {
+              "quote": "Overall, the change the JFETs saw as a function of total dose was minimal. The change in IDSS was within \u00b11.5% of\nthe initial values, with a general trend toward increasing values (note that DUT J1 showed initially decreasing IDSS\nbefore the current rose above pre-rad levels).",
+              "page": 17
+            },
+            {
+              "quote": "                         Table 9: JFET IDSS vs Dose\n                                  IDSS (mA)\n                     J1      J2          J3       J4          J5        J6\nDose (krad(Si))\n                  9.0 mm 12.7 mm 18.0 mm 20.1 mm           25.5 mm   25.5 mm\n       0            4.11    5.03        6.16     6.97        7.72      8.76\n     7000           4.12    5.08        6.20     7.03        7.81      8.77\n   50' coax          --      --          --       --          --       8.62\n2 wk unbiased       4.20    5.11        6.29     7.15        7.93       --\n+ 24 hrs biased     4.18    5.17        6.31     7.16        7.95       --\n+ 1 wk biased       4.19    5.16        6.30     7.15        7.94       --",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "value_krad": 7000.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma, room temperature, biased throughout irradiation. Dose steps 100, 200, 300, 500, 1000, 2000, 2500, 3000, 4100, 5000, 6171 and 7000 krad(Si); dose rate 152.6 krad(Si)/hr daytime and 74.9 krad(Si)/hr overnight (42.4 and 20.8 rad(Si)/s, converted). Parts on a custom test board inside a PbAl box in the chamber, addressed through 50 ft BNC cables and a Keithley 7001 switch box; unirradiated control parts on an ESD mat outside the chamber. Ioff (off-state gate leakage, ID at VGS = -12 V and VDS = 20 V). Varied by AS MUCH AS 91 PERCENT, but the UNIRRADIATED control fluctuated by up to 50 percent, so measurement precision dominates. Per-DUT Ioff at 0 / 7000 krad(Si): J1 1.31 / 1.05 nA, J2 1.32 / 1.01, J3 0.57 / 0.15, J4 0.42 / 0.10, J5 0.42 / 0.11. Every irradiated part shows LOWER leakage after irradiation than before, with a non-monotonic excursion in between (J5 peaked at 0.66 nA at 1000 krad). The report notes the Ioff change is most prevalent in J3, J4 and J5.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            20.8,
+            42.4
+          ],
+          "annealing": "After the two-week unbiased anneal Ioff returned essentially to its PRE-RAD value on every part (J1 1.34, J2 1.33, J3 0.57, J4 0.51, J5 0.54 nA), then fell again under bias. The leakage change is therefore reversible and bias-dependent, not permanent damage.",
+          "source_quotes": [
+            {
+              "quote": "Ioff varied by as much as 91%, with the control part fluctuating by as much as 50%,\ndemonstrating that measurement precision contributed to this variability.",
+              "page": 17
+            },
+            {
+              "quote": "                       Table 10: JFET Ioff vs Dose\n                                Ioff (nA)\n                   J1      J2           J3       J4   J5   J6\nDose (krad(Si))\n                9.0 mm 12.7 mm 18.0mm 20.1 mm 25.5 mm 25.5 mm\n        0         1.31    1.32         0.57     0.42 0.42 0.03\n     7000         1.05    1.01         0.15     0.10 0.11 0.02\n 2 wk unbiased    1.34    1.33         0.57     0.51 0.54  --\n + 1 wk biased    0.80    1.03         0.31     0.25 0.31  --",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "value_krad": 7000.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma, room temperature, biased throughout irradiation. Dose steps 100, 200, 300, 500, 1000, 2000, 2500, 3000, 4100, 5000, 6171 and 7000 krad(Si); dose rate 152.6 krad(Si)/hr daytime and 74.9 krad(Si)/hr overnight (42.4 and 20.8 rad(Si)/s, converted). Parts on a custom test board inside a PbAl box in the chamber, addressed through 50 ft BNC cables and a Keithley 7001 switch box; unirradiated control parts on an ESD mat outside the chamber. PINCH-OFF VOLTAGE Vp, extrapolated to ID = 0 A from ID = IDSS*(1 - VGS/Vp)^2. Small increase in magnitude with dose, staying within 2 percent, and MOST of the change occurred below 1 Mrad(Si). Per-DUT Vp at 0 / 2000 krad(Si): J1 -7.10 / -7.23 V, J2 -7.65 / -7.80, J3 -8.90 / -9.02, J4 -9.20 / -9.32, J5 -9.18 / -9.29. Control J6 was flat at -10.98 V throughout.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            20.8,
+            42.4
+          ],
+          "annealing": "15 minutes under bias after every dose step (prompt anneal) before characterisation; then a TWO-WEEK UNBIASED anneal during shipping from GSFC to GRC, followed by re-characterisation at GRC after 24 hours under bias and again after 1 week under bias.",
+          "source_quotes": [
+            {
+              "quote": "Pinch-off voltage showed a small increase with dose but the change remained within 2%.\nMost of the increase in pinch-off voltage occurred below 1 Mrad(Si).",
+              "page": 17
+            },
+            {
+              "quote": "                Table 11: JFET Pinch-Off Voltage vs Dose\n                                 Vp (V)\n                   J1       J2        J3       J4         J5     J6\nDose (krad(Si))\n                9.0 mm 12.7 mm 18.0 mm 20.1 mm 25.5 mm 25.5 mm\n        0        -7.10     -7.65     -8.90    -9.20      -9.18 -10.98\n     2000        -7.23     -7.80     -9.02    -9.32      -9.29 -10.99",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "value_krad": 7000.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma, room temperature, biased throughout irradiation. Dose steps 100, 200, 300, 500, 1000, 2000, 2500, 3000, 4100, 5000, 6171 and 7000 krad(Si); dose rate 152.6 krad(Si)/hr daytime and 74.9 krad(Si)/hr overnight (42.4 and 20.8 rad(Si)/s, converted). Parts on a custom test board inside a PbAl box in the chamber, addressed through 50 ft BNC cables and a Keithley 7001 switch box; unirradiated control parts on an ESD mat outside the chamber. SUBTHRESHOLD REGION of the ID vs VGS curve, quantified as VGS at ID = 15 nA with VDS = 20 V. THIS IS THE MOST NOTABLE RADIATION EFFECT in the JFETs: a subthreshold 'hump' developed and a NEGATIVE shift in VGS occurred at subthreshold drain currents in ALL parts. The report attributes it to positive charge trapping in the oxide reducing the depletion of the channel along the gate-width termination, partly compensated by negative trapping at the high-trap-density oxide/SiC interface - which is why the overall dose effect is so small.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            20.8,
+            42.4
+          ],
+          "annealing": "The subthreshold hump DISAPPEARED after the two-week unbiased anneal and RE-EMERGED in subsequent measurements once the JFETs were held under bias again - a reversible, bias-dependent signature.",
+          "source_quotes": [
+            {
+              "quote": "The most notable change occurred in the\nsubthreshold region of the ID vs. VGS curves, where a subthreshold \u201chump\u201d developed. This signature suggests\ncharge trapping effects in the oxide, likely lessening the depletion of the channel region along the termination of the\ngate width due to excess positive charge buildup. The interface of the oxide and SiC material typically has a high\nconcentration of traps \u2013 possible negative charge trapping at the interface could mitigate much of the positive\ntrapped charge in the bulk of the oxide, resulting in the minimal overall effects of dose to the JFETs.",
+              "page": 17
+            },
+            {
+              "quote": "Examining the ID vs VGS curves for the test devices shows that in all parts a negative shift\nin VGS occurred at subthreshold values of drain current (this effect is quantified in Table 12 for ID = 15 nA).",
+              "page": 17
+            }
+          ]
+        },
+        {
+          "value_krad": 7000.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Co-60 gamma, room temperature, biased throughout irradiation. Dose steps 100, 200, 300, 500, 1000, 2000, 2500, 3000, 4100, 5000, 6171 and 7000 krad(Si); dose rate 152.6 krad(Si)/hr daytime and 74.9 krad(Si)/hr overnight (42.4 and 20.8 rad(Si)/s, converted). Parts on a custom test board inside a PbAl box in the chamber, addressed through 50 ft BNC cables and a Keithley 7001 switch box; unirradiated control parts on an ESD mat outside the chamber. TRANSCONDUCTANCE at VGS = 0 V (gm0): UNCHANGED by dose across the whole 0 to 7000 krad(Si) range. Values are tabulated in Table 13 but the narrative reports no change.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            20.8,
+            42.4
+          ],
+          "annealing": "15 minutes under bias after every dose step (prompt anneal) before characterisation; then a TWO-WEEK UNBIASED anneal during shipping from GSFC to GRC, followed by re-characterisation at GRC after 24 hours under bias and again after 1 week under bias.",
+          "source_quotes": [
+            {
+              "quote": "Transconductance\nremained unchanged.",
+              "page": 17
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "DOSE RATE CONTRADICTION: section 5 states the daytime dose rate as 152.3 krad(Si)/hr while every row of the Table 4 test sequence gives 152.6 krad(Si)/hr. Table 4's 152.6 is used. Both convert to about 42.4 rad(Si)/s. The overnight rate of 74.9 krad(Si)/hr (20.8 rad(Si)/s) is consistent between the two.",
+        "NO SPECIFICATION LIMITS EXIST for these research prototypes and the report declares no pass/fail. Parametric entries therefore use bound 'characterised_to' at the terminal 7000 krad(Si), with the observed drift described in condition, per the v2.2 addendum. Only the functional-survival entry uses 'at_least'.",
+        "The 7000 krad(Si) terminal level is where the campaign STOPPED (end of beam time on 13 July 2018), not where anything failed. No part of any type failed at any dose.",
+        "IRRADIATION IRREGULARITIES recorded in Table 4: at the 500 krad step a math error stopped the irradiation prematurely and the devices annealed for 12 minutes before it resumed; during the 2000 krad overnight run 1.3 krad was added UNBIASED while low-dose-rate dosimetry was performed; during the 6171 krad overnight run a fire alarm closed the shutter and the devices annealed 23 min 9 s under bias (accounted for in the dose calculation).",
+        "CONTROL-PART VARIABILITY EXCEEDS RADIATION EFFECT for several parameters. The unirradiated controls sat outside the chamber on an ESD mat with clip leads rather than on the test board with 50 ft coaxial cables, and were subject to more mechanical vibration. For the oscillators the control varied by up to 14 percent in frequency and 19 percent in amplitude while the IRRADIATED parts varied by under 6 percent. Any 'radiation effect' in this document smaller than the control's own scatter is not established.",
+        "Radial distance of each die from the wafer centre (+/- 3 mm) is tabulated for every DUT because the technology is known to vary radially, but the report finds NO obvious correlation between radial position and either amplifier or JFET response.",
+        "These are custom-built RESEARCH PROTOTYPES from NASA GRC wafers 10.1 and 10.2, IC Version 10.1 process - not a commercial part with a manufacturer part number. The index part names are descriptive.",
+        "No SEE or displacement-damage data of any kind in this document; it is a TID-only campaign.",
+        "The Ioff 'change' of up to 91 percent is NOT established as a radiation effect: the unirradiated control fluctuated by up to 50 percent over the same measurement series and the report says explicitly that measurement precision contributed. Furthermore Ioff returned to its pre-rad value after the unbiased anneal on every part, which is inconsistent with permanent damage.",
+        "The subthreshold hump is REVERSIBLE and BIAS-DEPENDENT: it vanished after two weeks unbiased and returned once bias was restored. It is therefore a trapped-charge/bias effect rather than a permanent parametric shift, and a database entry that records it as a fixed shift at 7 Mrad would be misleading.",
+        "The control J6's IDSS reads 8.76-8.77 mA throughout but 8.62 mA when measured through the 50 ft coaxial cables, and its Ioff reads 0.02-0.03 nA versus 0.09 nA through the coax - a factor of three on the leakage. Measurements through the two paths are not interchangeable.",
+        "At VGS = -10 V the ID vs VDS signal was mostly noise for the irradiated parts and is not shown (the control J6, whose pinch-off is below -10 V, is the exception).",
+        "The report recommends that noise and gate leakage be characterised for discrete JFETs used as pre-amplifiers - noise was NOT measured here.",
+        "Table 12 (VGS at ID = 15 nA) and Table 13 (gm0) are referenced and exist in the document but their numeric contents were not transcribed into these records; the narrative statements about them are quoted instead."
+      ],
+      "notes": "Five irradiated (J1-J5) plus one control (J6), diced from GRC prototype wafer 10.1, 12-pin metal cans. Radial die positions from wafer centre: J1 9.0 mm, J2 12.7 mm, J3 18.0 mm, J4 20.1 mm, J5 25.5 mm, control J6 25.5 mm. Measurements: ID vs VGS at VDS = 20 V and ID vs VDS at VGS = 0, -2, -4, -6, -8, -10 V, all at VSubstrate = -25 V. Equipment: Agilent E3647A dual power supply, Tektronix TDS3014 oscilloscope, Keithley 2410 and 2400 source meters, Keithley 7001 switch system."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "3 parts[] entries emitted, matching the index (SiC IC JFET, SiC Prototype Differential Amplifier, SiC Ring Oscillator). These are three distinct circuit types from the same NASA GRC prototype SiC JFET IC process, not three commercial part numbers.",
+      "18 parts were provided (6 of each type); 3 were unirradiated controls (A6, O6, J6) and ring oscillator O5 was damaged in transport and never measured, leaving 5 amplifiers, 4 oscillators and 5 JFETs irradiated. sample_size records the irradiated count.",
+      "NO FAILURES OCCURRED. Every parametric tid[] record uses bound 'characterised_to' at the terminal 7000 krad(Si) because the report states no specification limits and declares no pass/fail for these research prototypes (v2.2 addendum). One 'at_least' record per part captures functional survival to 7 Mrad(Si).",
+      "The document's stated daytime dose rate disagrees between section 5 (152.3 krad(Si)/hr) and Table 4 (152.6 krad(Si)/hr); Table 4 is used. Both rates have been CONVERTED from krad/hr to rad/s for dose_rate_range_rad_s (152.6 krad/hr = 42.4 rad/s; 74.9 krad/hr = 20.8 rad/s).",
+      "For several parameters the UNIRRADIATED CONTROL varied more than the irradiated parts (oscillator frequency and amplitude, JFET Ioff, amplifier offset voltage), and the control was measured through a different cable path. Those 'effects' are not established as radiation-induced and are flagged per part.",
+      "Two anneal stages are recorded in the annealing field where the document tabulates them: a 15-minute biased prompt anneal after every dose step, and a two-week UNBIASED shipping anneal followed by roughly a week under bias at GRC. Notably the amplifier gain degraded FURTHER during the anneal (A1, A2), while the JFET Ioff and subthreshold hump recovered fully and then re-appeared under bias.",
+      "Page numbers are 1-based PDF page indices; the document's printed page numbers are one lower than the PDF index throughout (PDF page 29 is printed page 28).",
+      "No SEE or displacement-damage data in this document.",
+      "Slug taken from the local filename stem for this external http reference, per the task instructions; document.reference carries the exact URL from the work list."
+    ],
+    "parts_claimed_by_index": 3
+  }
+}

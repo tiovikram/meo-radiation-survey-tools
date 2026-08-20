@@ -1,0 +1,95 @@
+{
+  "document": {
+    "reference": "G07APR_RADFET_TID.pdf",
+    "title": "Calibration of RADFET Dosimeters for SET-1 Part I: Co-60 Gamma Rays (462-RPT-XXXX)",
+    "date": "2007-04-30",
+    "document_number": "462-RPT-XXXX",
+    "authors": ["Michael Xapsos", "Robert F. Stone", "Kenneth LaBel", "Kenneth Li", "Craig Stauffer", "John Hoge", "Susan Ritter", "Scott Kniffin"],
+    "test_facility": "Low intensity Co-60 source at NASA Goddard Space Flight Center",
+    "modality": "text",
+    "pages": 14
+  },
+  "parts": [
+    {
+      "part_number": "SR-ESAPMOS4/RAD",
+      "manufacturer": "Tyndall/NMRC (National Microelectronics Research Center), Cork, Ireland; custom packaged by Chip Supply, Orlando FL",
+      "function": "RADFET dosimeter die (4 P-channel MOSFETs) plus SET-1 readout circuitry on a dosimeter card",
+      "technology": "P-channel MOSFET, channel width 300 um, channel length 50 um, gate oxide thickness 400 nm; wafer #2",
+      "lot_date_code": "0608",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 115.9,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Set-up 1: circuitry powered on at all times during irradiation. All pins of the RADFET die grounded during irradiation. 8 dosimeter cards; the response of one of the eight was well outside the other seven and was excluded from the calibration analysis.",
+          "dose_rate_rad_s": 0.1,
+          "dose_rate_range_rad_s": [0.09, 0.10],
+          "annealing": "1 week at room temperature with all RADFET pins grounded; ~7% change in threshold voltage while powered",
+          "source_quotes": [
+            {"quote": "As long as power was applied to the circuitry during irradiation, the dosimeters and circuitry remained\nfully functional to doses of about 116 krad(Si) and after the 1-week room temperature anneal.", "page": 8},
+            {"quote": "         Totals                                                       321.58     13.40                    115.9", "page": 8},
+            {"quote": "Three set-ups containing 8 dosimeter cards each were irradiated at a dose rate of 0.1 rad(Si)/sec using\nthe low intensity Co-60 source at NASA Goddard Space Flight Center.", "page": 7}
+          ]
+        },
+        {
+          "value_krad": 33.6,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 56.4,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Set-up 3: circuitry powered off at all times during irradiation. All 8 RADFETs failed to function beyond 33.6 krad(Si).",
+          "dose_rate_rad_s": 0.1,
+          "dose_rate_range_rad_s": [0.09, 0.10],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Figure 3 shows threshold voltage shifts of the 8 RADFETs in setup 3 as a function of dose. This setup\nalways had power off during irradiation. All 8 RADFETs failed to function beyond a dose of 33.6\nkrad(Si). This indicates that the circuitry should not be without power for an extended time during the\nmission.", "page": 10},
+            {"quote": "            8     4/20/07 7:30 AM    4/20/07 3:30 PM     8.00      0.333       2.9          33.6          0.10       Setup2 Power On", "page": 8},
+            {"quote": "            9     4/20/07 4:10 PM    4/23/07 7:00 AM    62.83      2.618       22.8         56.4          0.10       Setup2 Power On", "page": 8}
+          ]
+        },
+        {
+          "value_krad": 73.3,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 82.4,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Set-up 2: circuitry powered on during most irradiations but powered off during runs 1, 6 and 12 (Table 1). Seven of the 8 RADFETs failed to function beyond 73.3 krad(Si); RADFET operation was also more erratic (larger spread in responses).",
+          "dose_rate_rad_s": 0.1,
+          "dose_rate_range_rad_s": [0.09, 0.10],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Seven of the 8 RADFETs failed to function beyond a dose of 73.3 krad(Si). In addition, the RADFET\noperation for this situation appeared to be more erratic, i.e., there was a larger spread in the dosimeter\nresponses.", "page": 12},
+            {"quote": "           11     4/24/07 7:50 AM    4/25/07 7:00 AM    23.17      0.965       8.5          73.3          0.10       Setup2 Power On", "page": 8},
+            {"quote": "           12     4/25/07 7:50 AM    4/26/07 9:15 AM    25.42      1.059       9.1          82.4          0.10      Setup2 Power Off", "page": 8}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Failure levels are stated as 'failed to function beyond a dose of X'; the upper edge of each bracket (56.4 and 82.4 krad(Si)) is taken from the next cumulative dose step in Table 1 and is inferred, not printed as a failure level.",
+        "The document states 'the dosimeters and circuitry remained fully functional to doses of about 116 krad(Si)'; Table 1 totals 115.9 krad(Si). 115.9 recorded.",
+        "RADFET dose calibration (no schema slot for fit parameters): delta_Vt = a * D^b with Vt in volts and D in rad(Si). Power On: a = 0.01747, b = 0.5072. Power Off: a = 0.005893, b = 0.6470 (Table 2).",
+        "Threshold voltage is read out as a digitized value N (0-4095) with Vt = 10 - N/409.5 volts; measured at a channel current of 13 microamperes.",
+        "Requirement stated in the introduction: the readout circuitry 'is required to operate up to a dose of 100 krad(Si)'.",
+        "Per-run dose rates in Table 1 are 0.09 rad(Si)/s (run 1) and 0.10 rad(Si)/s (runs 2-14); the stated nominal rate is 0.1 rad(Si)/s.",
+        "Page headers are inconsistent: the running header from page 7 onward reads 'SET-1 Backplane Assembly #2087725 Safe to Mate Test Procedure LWSSET-PROC-0062' although the document is the RADFET calibration report 462-RPT-XXXX."
+      ],
+      "notes": "The part under test is both a dosimeter die and its SET-1 readout circuitry; the reported failures are failures of the dosimeter card to function, not of a generic device parameter. Radiation test samples are marked SR-ESAPMOS4/RAD and come from the same lot as the flight devices (p/n SR-ESAPMOS4). Recommendation: SET-1 carrier unpowered for no more than 1 month after launch and no more than 1.5 months total, keeping unpowered dose below 10 krad(Si)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Three bias-condition entries are separate tid[] records per the condition-separation rule; they are three parallel set-ups of the same part type in one campaign, not three independent parts."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

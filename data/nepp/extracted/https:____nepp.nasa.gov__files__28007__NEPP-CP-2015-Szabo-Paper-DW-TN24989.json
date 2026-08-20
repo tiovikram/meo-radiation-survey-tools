@@ -1,0 +1,232 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/28007/NEPP-CP-2015-Szabo-Paper-DW-TN24989.pdf",
+    "title": "Preliminary Radiation Testing of a State-of-the-Art Commercial 14nm CMOS Processor / System-on-a-Chip",
+    "date": "2015-07-15",
+    "document_number": "NEPP-CP-2015-Szabo-Paper-DW-TN24989",
+    "authors": ["Carl M. Szabo, Jr.", "Adam Duncan", "Kenneth A. LaBel", "Matt Kay", "Pat Bruner", "Mike Krzesniak", "Lei Dong"],
+    "test_facility": "Northstar X5000 225 keV X-ray CT chamber at NAVSEA Crane (TID); SCRIPPS Medical Proton Facility, San Diego (protons)",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "FH8065801884006 (Core i3-5005U, Broadwell-U)",
+      "manufacturer": "Intel",
+      "function": "2.0 GHz dual-core dual-thread processor / System-on-a-Chip with integrated graphics, DDR3L controller, PCIe and PCH",
+      "technology": "14 nm, 2nd generation Tri-gate (FinFET) CMOS",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 4000.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "225 keV X-rays focused on the computational and graphical die (not the whole package), DUT powered and booted, non-stress in-situ exposure alternating with LINPACK / FurMark stress steps; control part irradiated alongside. Dose steps 50k, 100k, 200k, 300k, 400k, 500k, 750k, 1M, 1.5M, 2M, 2.5M, 3M, 4M rad(Si)",
+          "dose_rate_rad_s": 180.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Post-rad measurements at 12 hours and 8 days after exposure",
+          "source_quotes": [
+            {
+              "quote": "Due to time constraints at the facility, we were unable to achieve a total dose beyond 4 Mrad(Si). The authors plan to reconvene and test additional DUTs beyond 4 Mrad(Si) to observe more behaviors and/or until a failure is achieved.",
+              "page": 4
+            },
+            {
+              "quote": "No failures with the DUT or control samples were encountered, and no failures occurred on any supporting hardware, such as the DDR3L memory, SSD, power supply, or battery.",
+              "page": 4
+            },
+            {
+              "quote": "The test data suggests that this device, at least up to 4 Mrad(Si) TID, is able to perform computations accurately despite incorrect thermal die readings and paradoxically decreasing voltage alongside increasing power consumption levels.",
+              "page": 4
+            },
+            {
+              "quote": "The goal was to achieve a rate of at least 10 krad(Si) per minute, so the beam was focused on the computational and graphical die instead of the entire package. Calculation of the TLD readings confirmed that the DUT target was receiving ~10.8 krad(Si) per minute.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "value_krad": 4000.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "On-die thermal sensor and core voltage identifier (VID) readings: the sensor reports progressively higher (incorrect) temperatures from early in the non-stress exposure steps while the reported core voltage falls, with elevated readings persisting 12 hours and 8 days post-rad. No specification limits are declared for these reported values",
+          "dose_rate_rad_s": 180.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Elevated temperature reporting persisted 12 hours and 8 days after exposure",
+          "source_quotes": [
+            {
+              "quote": "Specifically, the DUT's on-die thermal sensor began to report incorrectly high temperatures early into the non-stress exposure steps (figure 7a). The sensor continued to report progressively higher temperatures, while, paradoxically, the DUT reported decreasing voltage levels as exposure levels increased (figure 8a).",
+              "page": 4
+            },
+            {
+              "quote": "Prior to exposure, the DUT and control parts behave in similar fashion (figures 7b and 8b), whereas post exposure, the DUT continues to report that its temperature is elevated (figure 7c).",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.0e-9,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Fatal Error (system crash) cross-section, Method 1: OS running at idle (non-stress), mostly 200 MeV protons with no scattering (two final runs used 220 MeV with a 7 mm lead scatter)",
+          "source_quotes": [
+            {
+              "quote": "As one would expect, when the test fixture was operating the DUT at idle (non-stress), when there is little to no activity taking place within the processor, this part is least susceptible to proton exposure, giving a FE cross section of around 10-9cm2.",
+              "page": 7
+            },
+            {
+              "quote": "As time allowed, a series of test runs were performed, mostly with 200 MeV protons and no scattering. Two final runs used 220MeV protons with a 7mm lead scatter.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 2.0e-8,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Fatal Error (system crash) cross-section under stress: Method 2 (LINPACK only) and Method 3 (LINPACK plus periodically cycled FurMark graphical stress); reported as 1 to 2e-8 cm2, about an order of magnitude above idle",
+          "source_quotes": [
+            {
+              "quote": "By contrast, both stress test types revealed about an order of magnitude higher sensitivity cross sections bordering on 1 to 2x10-8cm2.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 3.0e-9,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Non-Fatal (recoverable) Error cross-section for the idle and math-only (LINPACK) test methods; most NFEs were L1 and L2 instruction-fetch cache errors",
+          "source_quotes": [
+            {
+              "quote": "NFE cross-sections for idle and math-only tests were approximately 3x10-9cm2 with the combined math and graphics stress test results approximately 1x10-8cm2.",
+              "page": 7
+            },
+            {
+              "quote": "Most of the NFEs encountered were Level 1 and Level 2 instruction fetch operations of the processor cache. Meanwhile, many of the FEs were revealed to be Level 0 data eviction errors.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.0e-8,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Non-Fatal (recoverable) Error cross-section for the combined math and graphics stress test (Method 3: LINPACK plus cycled FurMark)",
+          "source_quotes": [
+            {
+              "quote": "NFE cross-sections for idle and math-only tests were approximately 3x10-9cm2 with the combined math and graphics stress test results approximately 1x10-8cm2.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "No hard (destructive) device failures under 200/220 MeV protons despite many fatal-error conditions; supporting hardware (DDR3L, SSD, power supplies, fan) also unaffected. Total proton fluence not stated",
+          "source_quotes": [
+            {
+              "quote": "At the end of testing, despite the DUT (and test platform) encountering many FE conditions, no hard device failures occurred. Environment and performance statistics suggested no tendency toward unusual thermal, voltage, or power readings. Surprisingly, the supporting hardware (DDR3L, SSD, power supplies, and fan) also continued to function nominally.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Proton cross-sections are given only to one significant figure as approximate values ('around 10-9 cm2', 'bordering on 1 to 2x10-8 cm2'). The 1-to-2e-8 stress-test range is recorded at its upper edge, 2.0E-08.",
+        "No proton fluences, fluxes or event counts are tabulated anywhere in the paper, so the cross-sections cannot be checked or refined. The authors explicitly call the SEE data 'somewhat simplistic' owing to limited test time and statistics.",
+        "The authors note that events may have escaped detection (fatal errors coincident with an immediate reset cannot be logged by the OS), so the reported cross-sections are lower bounds in practice.",
+        "Graphical 'glitches' were a third observed event category but could not be accurately counted; no record is emitted for them.",
+        "TID dose rate 180 rad(Si)/s converted from the measured ~10.8 krad(Si) per minute; the source is 225 keV X-rays, not Co-60, and no MIL-STD-883 Method 1019 compliance is claimed.",
+        "The dose-response is anomalous: the irradiated DUT completed the LINPACK stress test FASTER than the control on all but 3 of 16 iterations, with increasing battery drain."
+      ],
+      "notes": "Preliminary hardness-assurance results, submitted to the 2015 NSREC Radiation Effects Data Workshop. One DUT plus one control, on commercial Dell Inspiron 3000 motherboards; neither the processor nor PCH die was thinned. TID and proton campaigns were run on separate devices/facilities. Table I of the paper lists historical processor TID results from other references (80386-20, 80486DX2-66, Pentium III, AMD K7, AMD Llano); these are quoted heritage for other parts and are not recorded here."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

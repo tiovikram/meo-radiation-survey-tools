@@ -1,0 +1,90 @@
+{
+  "document": {
+    "reference": "tid/PPM-94-012.pdf",
+    "title": "Radiation Report on GPEP/PPL Part No. 1280A, Control No. 8990",
+    "date": "1994-05-20",
+    "document_number": "PPM-94-012",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray source",
+    "modality": "scanned",
+    "pages": 25
+  },
+  "parts": [
+    {
+      "part_number": "1280A",
+      "manufacturer": "Actel",
+      "function": "Gate Array (antifuse FPGA)",
+      "technology": "CMOS",
+      "lot_date_code": "9328 (SN 2, 3) and 9337 (SN 1, 4-8)",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated under bias per Table V (VCC = 5.0 +/-0.5 V, VCC/2 = 2.5 +/-0.25 V, outputs through 2.2 kohm to VCC/2). All six irradiated parts exceeded the 25 mA maximum specification limit for ICCL and ICCH at 10 krad, with readings 96 to 512 mA. All parts passed all electrical and functional tests to 5 krad.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.014, 0.031],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All parts passed initial electrical measurements at all three temperatures. All irradiated parts passed all electrical and functional tests up to the 5 krad level.", "page": 1},
+            {"quote": "After the 10-krad irradiation, all irradiated parts exceeded the maximum specification limit of 25 mA for both ICCL and ICCH, with readings ranging from 96 to 512 mA.", "page": 1},
+            {"quote": "The total dose radiation levels were 5, 10, 15 and 20 krads*. The dose rate was between 0.05 and 0.11 krads/hour, depending on the total dose level", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Single unit S/N 5 of 6: failed all three functional tests (1.0 MHz at VCC = 4.50, 5.00 and 5.50 V) after the 10 krad irradiation, recovered after 24 h at 25 C, then failed again after the 15 krad irradiation. Irradiated under bias per Table V.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.014, 0.031],
+          "annealing": "24 h at 25 C: S/N 5 recovered from functional failure",
+          "source_quotes": [
+            {"quote": "In addition, S/N 5 failed all three functional tests.", "page": 1},
+            {"quote": "After 24 hours, S/N 5 recovered from functional failure. ... After the 15-krad irradiation, ICCL and ICCH readings increased to between 119 and 512 mA and S/N 5 again failed all three functional tests.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 15.0,
+          "bound": "between",
+          "failed_at_krad": 20.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Whole lot: all six irradiated parts failed all three functional tests after the 20 krad irradiation. Irradiated under bias per Table V. Full recovery to within all specification limits after 336 h at 25 C.",
+          "dose_rate_rad_s": 0.031,
+          "dose_rate_range_rad_s": null,
+          "annealing": "336 h at 25 C under bias: all six parts read within specification limits for all parameters and passed all functional tests. Subsequent 168 h at 100 C produced no rebound effects.",
+          "source_quotes": [
+            {"quote": "After the 20-krad irradiation, All six irradiated parts failed all three functional tests. After annealing for 336 hours at 25°C, all six irradiated parts read within specification limits for all parameters and passed all functional tests.", "page": 1},
+            {"quote": "After annealing for 168 hours at 100°C, no rebound effects were observed.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Table IV footnote * (pages 6-7) states 'At the 10 krad and 15 krad irradiation levels, one part failed functionally and was out of specification limits for most other parameters. All other irradiated parts continued to read within specification limits for all parameters.' This directly contradicts the page 1 narrative that ALL irradiated parts exceeded the 25 mA ICCL/ICCH limit at 10 krad. Figures 1 and 2 (pages 11-12) corroborate the narrative: every unit reads roughly 96-125 mA at 10 krad, with S/N 5 at ~512 mA. Recorded the narrative; the footnote is flagged.",
+        "Complete recovery after 336 h at 25 C and no rebound after 168 h at 100 C means the observed failures are annealable ICC leakage, not permanent damage. The failure doses therefore depend strongly on dose rate and should not be treated as a hard mission limit.",
+        "S/N 5 is a clear outlier, failing functionally at 10 and 15 krad while the other five did not, and reading ~512 mA where the others read ~100 mA. Its lot date code is 9337.",
+        "Dose rate varied by step (0.11 krad/hour for the 5, 15 and 20 krad steps; 0.05 krad/hour for the 10 krad step per Table II). Recorded as a range of 0.014 to 0.031 rad/s.",
+        "Functional failures prevented accurate measurement of several parameters: VOL1, IIH, TPLH and TPHL at the 10 and 15 krad levels (S/N 5), and VOH1, VOL1, IIH, TPLH and TPHL at the 20 krad level (all parts).",
+        "AC measurements were not performed at the 10 krad level due to equipment problems (Table IV footnote).",
+        "Table I footnote states no radiation tolerance/hardness was guaranteed by the manufacturer for this part.",
+        "Table I lists the technology as 'CMOS, 10 um', which is implausible for a 1993 Actel gate array and is most likely a transcription of 1.0 um. Recorded as CMOS only.",
+        "Scanned document read visually; Table IV numerics are degraded and only values repeated in the narrative or legible in Figures 1-2 were used."
+      ],
+      "notes": "8 samples: 6 irradiated (SN 3, 4, 5, 6, 7, 8), 2 controls (SN 1, 2). 176-pin CPGA. Test equipment S-50; test engineer A. Karygiannis. Initial electrical measurements at -55 C, +25 C and +125 C; all passed. Dose steps 5, 10, 15, 20 krad(Si) with 24 h, 168 h and 336 h 25 C anneals inserted after the 10 krad step. Three functional tests at 1.0 MHz with VCC = 4.50, 5.00 and 5.50 V. All parts programmed with the same test chip pattern before irradiation; the pattern has four sections - combinatorial logic, basic flip-flop characteristics, input/output data latches, and a long shift register plus a 12-bit counter with enable, load and reset (Appendix A). Radiation-sensitive parameters per Table IV: VOL1, IIH, IIL, ICCL, ICCH, TPLH, TPHL. Schedule ran 03/08/94 to 04/25/94."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": ["Scanned document with no text layer; pages 1-12 read visually with the Read tool. Pages 13-25 are Appendix A test chip pattern documentation with no radiation results."],
+    "parts_claimed_by_index": 1
+  }
+}

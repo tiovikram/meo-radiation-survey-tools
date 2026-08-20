@@ -1,0 +1,534 @@
+{
+  "document": {
+    "reference": "d050595.pdf",
+    "title": "Test Report for Proton SEU Results of 16 Mbit Drams at UCD Cyclotron Facility 5/5-6/95",
+    "date": "1995-05-05",
+    "document_number": "d050595 (Version 1.0, report date 12 June 1995)",
+    "authors": [
+      "Kenneth A. LaBel",
+      "Hak S. Kim"
+    ],
+    "test_facility": "University of California at Davis Cyclotron facility; maximum energy 63 MeV; three proton energies used: tuned 63 MeV, degraded 38.2 MeV and degraded 26.6 MeV (energies incident to the device or device package)",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "0116400J1C-70",
+      "manufacturer": "IBM",
+      "function": "16 Mbit (4M x 4) dynamic random access memory, Luna ES DD3, 5.0 V version",
+      "technology": "DRAM",
+      "lot_date_code": "43G6569",
+      "sample_size": 3,
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "memory cell error cross section, per device (divide by 16 Mbit for a per-bit value)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 2e-9,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "MEMORY CELL SEU UPPER EDGE at the highest energy tested. Vcc = 5.0 V and Vcc-10% (4.5 V), both dynamic and static test modes, flux 1e8 p/cm2/s, fluence 1e10 p/cm2 per run. The report states 'Memory cell cross sections were less than 2E-9 cm2 per device'. All memory cell SEUs seen were single bit errors (one bit in error in a logical address). The device showed little difference between 4.5 V and 3.0/5.0 V test runs, which the report attributes to the internal regulator converting Vcc to 3.3 V.",
+          "source_quotes": [
+            {
+              "quote": "No SEUs were seen at the lowest tested energy (26.6 MeV). The device, as one might expect with an internal regulator converting Vcc to 3.3 V, showed little difference between 4.5V and 5.0V test runs. Memory cell cross sections were less than 2E-9 cm2 per device (for per bit, divide by 16 Mbits).",
+              "page": 2
+            },
+            {
+              "quote": "IBM Luna ES 5V version - Figure 1 shows the memory cell error cross section as a function of proton energy and device power supply voltage for the dynamic and static modes of operation. All memory cell SEUs seen were single bit errors (i.e., one bit in error in a logical address).",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "memory cell error cross section, per device; derived as 1/fluence for a zero-event run",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 1e-10,
+          "proton_energy_mev": 26.6,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "ENERGY THRESHOLD. No SEUs at all were seen at the lowest tested proton energy, 26.6 MeV (degraded beam). The proton SEU energy threshold therefore lies between 26.6 and 38.2 MeV. Limiting cross section derived as 1/1e10 = 1.0e-10 cm2 from the stated IBM fluence of 1e10 p/cm2 per run, per the v2.7 addendum. There is no LET in a proton test, so the LET fields are null and 'lower_bound' here qualifies the ENERGY threshold, not an LET threshold.",
+          "source_quotes": [
+            {
+              "quote": "No SEUs were seen at the lowest tested energy (26.6 MeV).",
+              "page": 2
+            },
+            {
+              "quote": "Fluxes: IBM: 1E8 protons/cm2/sec, all others: 1E7 protons/cm2/sec\nFluences: IBM: 1E10 protons/cm2, all others: 1E9 protons/cm2",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; derived as 1/fluence for a zero-event run",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 1e-10,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No signs of Single Event Functional Interrupt were seen on any device tested at any energy, where SEFI is defined in the report as an operational error requiring a reset or power reset to return to normal operating conditions. No block errors such as column or row address SEUs were observed on this 5 V version. Limiting cross section derived as 1/1e10 = 1.0e-10 cm2 per run at the IBM fluence.",
+          "source_quotes": [
+            {
+              "quote": "No signs of Single Event Functional Interrupt (SEFI) were seen on any device tested. SEFI is defined as an operational error of a device requiring a reset or power reset to return to normal operating conditions. An example might be, an SEU causing a device to enter a self-test state.",
+              "page": 2
+            },
+            {
+              "quote": "No block errors such as column or row address SEUs were observed.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; derived as 1/fluence for a zero-event run",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 1e-10,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Latchup was a stated objective of the study ('determine the cross sections for Single Event Upset (SEU) and latchup due to protons'), but no latchup result appears anywhere in the results or conclusions for any device. The absence is recorded as a no-event limit at the IBM run fluence of 1e10 p/cm2 with LOW confidence, because the report never explicitly states that no latchup occurred.",
+          "source_quotes": [
+            {
+              "quote": "The objective of this study was to determine the cross sections for Single Event Upset (SEU) and latchup due to protons of candidate spacecraft 16 Mbit (4Mx4) dynamic random access memories (DRAMS).",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated during the proton SEU runs, not a TID characterisation. 'Test samples were irradiated with over 30 kRads(Si) without any obvious parametric or functional errors.' Same exposure as dd[0]. No specification limits were checked and no formal parametric characterisation was performed.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Test samples were irradiated with over 30 kRads(Si) without any obvious parametric or functional errors.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "dd": [
+        {
+          "proton_fluence_p_cm2": null,
+          "proton_energy_mev": 63.0,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "Parametric and functional operation",
+          "degradation": "No obvious parametric or functional errors after over 30 krad(Si) accumulated from 26.6-63 MeV protons. The total fluence corresponding to the 30 krad figure is not stated in the report - individual runs used 1e10 p/cm2 and the number of runs is given only as '42 known good test runs' for the 3.3 V version, so no total fluence is recorded. Same exposure as tid[0].",
+          "source_quotes": [
+            {
+              "quote": "Test samples were irradiated with over 30 kRads(Si) without any obvious parametric or functional errors.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "confidence": "low",
+      "flags": [
+        "FIGURE 1 IS MISSING FROM THE DOCUMENT: the text layer contains the placeholder '(Figure 1 graphic was lost/damaged)' where the memory-cell cross-section-versus-energy plot for this part should be. No per-energy, per-mode or per-voltage cross sections could be read for the 5 V version; only the narrative statement 'less than 2E-9 cm2 per device' survives. This drives the low confidence.",
+        "The recorded 2e-9 cm2 is an UPPER EDGE stated in the text ('less than 2E-9'), not a measured point. It is recorded in proton_xs_cm2 rather than limiting_proton_xs_cm2 because it is a bound on a population of runs in which SEUs WERE observed, not a no-event limit.",
+        "The part number in the work-list index for this document is given as '0116400JIC-70', an OCR-type corruption of the document's '0116400J1C-70' (digit one, not letter I).",
+        "Test-voltage inconsistency in the source: the part table lists Vcc = 5.0 V and the methods say 'Vcc and Vcc-10% were used for testing', which gives 4.5 V, but the 3.3 V section then refers to '3.0 and 3.3V test runs' for the other part. The 5 V discussion mentions '4.5V and 5.0V test runs', which is self-consistent.",
+        "Sample size is stated only as '2 to 3 samples, typically, per device type were tested'; 3 is recorded as the upper end of that range and is not certain.",
+        "No latchup result is reported for any device even though latchup was a stated objective of the study."
+      ],
+      "notes": "IBM Luna ES DD3, 5.0 V version, date code 43G6569. Two test modes: dynamic (device written with checkerboard then read and compared for SEUs, three cycles, then reverse checkerboard, repeat) and static (device loaded with test pattern before irradiation, refreshed RAS-only during irradiation, read after the beam ends). GSFC categorisation: Category 2 - recommended for usage in spaceflight applications but may require some SEE mitigation techniques (no chance of block errors, fairly low cell error rate)."
+    },
+    {
+      "part_number": "0116400PT1C-70",
+      "manufacturer": "IBM",
+      "function": "16 Mbit (4M x 4) dynamic random access memory, Luna ES DD3, 3.3 V version",
+      "technology": "DRAM",
+      "lot_date_code": "43G6545",
+      "sample_size": 3,
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "memory cell error cross section, per device (divide by 16 Mbit for a per-bit value); static mode",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.5e-9,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "STATIC MODE memory cell address error cross section at 63 MeV, read off Figure 2 (log axis spanning 1e-11 to 1e-8). The static-mode points cluster between approximately 6e-10 and 2e-9 cm2 at 63 MeV across the Vcc values tested (3.0 and 3.3 V), with 3.0 V being the more sensitive. Flux 1e8 p/cm2/s, fluence 1e10 p/cm2 per run. All memory cell SEUs seen were single bit errors.",
+          "source_quotes": [
+            {
+              "quote": "Figure 2:  Memory cell error cross section as a function of proton energy for the dynamic and static modes of operation.",
+              "page": 3
+            },
+            {
+              "quote": "IBM Luna ES 3.3V version - Figure 2 shows the memory cell error cross section as a function of proton energy for the dynamic and static modes of operation. All memory cell SEUs seen were single bit errors (i.e., one bit in error in a logical address).",
+              "page": 3
+            },
+            {
+              "quote": "The device showed only a slight difference between 3.0 and 3.3V test runs with 3.3V being the less sensitive and 3.0V being the most sensitive. Memory cell cross sections were comparable to the 5V versions with the lower Vcc test runs being more sensitive.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "memory cell error cross section, per device; dynamic mode",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 4e-10,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DYNAMIC MODE memory cell address error cross section at 63 MeV, read off Figure 2. The dynamic-mode points sit roughly a factor of 3-4 below the static-mode points, consistent with the shorter effective storage time per cell in dynamic operation. Vcc 3.0 and 3.3 V, flux 1e8 p/cm2/s, fluence 1e10 p/cm2 per run.",
+          "source_quotes": [
+            {
+              "quote": "Figure 2:  Memory cell error cross section as a function of proton energy for the dynamic and static modes of operation.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "memory cell error cross section, per device; static mode",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1e-9,
+          "proton_xs_at_energy_mev": 38.2,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 38.2,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "STATIC MODE memory cell address error cross section at the intermediate degraded energy of 38.2 MeV, read off Figure 2. Dynamic-mode points at the same energy sit at approximately 3e-10 cm2. The cross section rises only modestly between 38.2 and 63 MeV.",
+          "source_quotes": [
+            {
+              "quote": "Figure 2:  Memory cell error cross section as a function of proton energy for the dynamic and static modes of operation.",
+              "page": 3
+            },
+            {
+              "quote": "Three proton energies were used for testing:\n - tuned 63 MeV\n - degraded 38.2 MeV\n - degraded 26.6 MeV",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "block (row/column address) error cross section, per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 1e-10,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "BLOCK ERRORS - the distinguishing feature of the 3.3 V version. Six of 42 known good test runs saw non-traditional cell errors or block errors: two dynamic-mode runs saw ROW address errors (an entire row with incorrect data), at row addresses 369H and 69CH; the other four (three dynamic, one static) were COLUMN errors appearing as a single bit error in a row address, at column addresses 06CH, x76H, x72H and 272H. All were cleared by the next device write cycle - power did NOT have to be removed - so they are not SEFIs in the report's own definition, and the report separately states no SEFI was seen on any device. The report concludes 'the device block error cross-section is << 1E-10cm2/device' from the 1e10 fluence per run. The recorded 1.0e-10 is that stated upper limit; the true value is well below it.",
+          "source_quotes": [
+            {
+              "quote": "6 out of 42 known good test runs saw non-traditional cell errors or block errors. Two test runs (dynamic mode) saw row address errors (i.e., an entire row having incorrect data either from being missed during a write cycle or being programmed incorrectly during a write cycle). The two rowaddresses in error were: 369H and 69CH. The remaining four block errors (3 dynamic mode, 1 static mode) were column errors.",
+              "page": 3
+            },
+            {
+              "quote": "It should be noted that fluence on these \"anomalous\" runs was 1E10, hence there is a fairly low probability of occurrence especially considering the 36 out of 42 runs that did not see such events. Therefore, the device block error cross-section is << 1E-10cm2/device.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; derived as 1/fluence for a zero-event run",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 1e-10,
+          "proton_energy_mev": 26.6,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "ENERGY THRESHOLD. No SEUs at all were seen at the lowest tested proton energy, 26.6 MeV (degraded beam), the same as for the 5 V version. The proton SEU energy threshold lies between 26.6 and 38.2 MeV. Limiting cross section derived as 1/1e10 = 1.0e-10 cm2 from the stated IBM fluence.",
+          "source_quotes": [
+            {
+              "quote": "No SEUs were seen at the lowest tested energy (26.6 MeV). The device showed only a slight difference between 3.0 and 3.3V test runs with 3.3V being the less sensitive and 3.0V being the most sensitive.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "tid": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "The three per-energy, per-mode SEU cross sections (1.5e-9 and 4e-10 at 63 MeV, 1e-9 at 38.2 MeV) were READ OFF FIGURE 2, whose y-axis is logarithmic from 1e-11 to 1e-8, at 2 significant figures. Figure-derived per the v2.1 addendum; this drives the low confidence for this part. The figure plots four series (dynamic address, dynamic block, static address, static block) but does not label individual points by Vcc, so the recorded values are representative of the cluster at each energy rather than tied to a specific supply voltage.",
+        "The part number in the work-list index for this document is given as '011640 0PTIC-70', an OCR-type corruption with a spurious space of the document's '0116400PT1C-70'.",
+        "Test-voltage inconsistency: the part table lists Vcc = 3.3 V and the methods say Vcc and Vcc-10% were used, giving 2.97 V, but the results narrative refers to '3.0 and 3.3V test runs'.",
+        "The block/row/column errors are NOT SEFIs by the report's own definition (they cleared on the next write cycle without a power cycle), but they are the reason this part is categorised worse than the 5 V version. They are recorded as a SEFI-effect record because the schema has no separate block-error slot; the condition text explains the distinction.",
+        "The 'known good test runs' phrasing (6 out of 42) implies some runs were discarded as not good, but the report does not say how many or why.",
+        "Sample size is stated only as '2 to 3 samples, typically, per device type were tested'.",
+        "The report suggests but does not perform a follow-up: 'It is worth checking on the physical locations of the block errors: were they on the outer ring of the device or, perhaps, on a location with a redundant row or column latched into place.'"
+      ],
+      "notes": "IBM Luna ES DD3, 3.3 V version, date code 43G6545. Memory cell cross sections comparable to the 5 V version, with the lower-Vcc runs being the more sensitive in both cases. GSFC categorisation: Category 3 - recommended for usage in some spaceflight applications but requires extensive SEE mitigation techniques or SEL recovery mode (finite chance of block errors, fairly low cell error rate). The only difference from the 5 V version's Category 2 rating is the block-error behaviour."
+    },
+    {
+      "part_number": "D4216400G3-70",
+      "manufacturer": "NEC",
+      "function": "16 Mbit (4M x 4) dynamic random access memory (also identified in the Figure 3 title as D4216400G3-70-75D)",
+      "technology": "DRAM",
+      "lot_date_code": "9449",
+      "sample_size": 3,
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "memory cell error cross section, per device (divide by 16 Mbit for a per-bit value); both dynamic and static modes",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.5e-7,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Memory cell cross section at 63 MeV, read off Figure 3 (log axis spanning 1e-8 to 1e-6). Dynamic and static mode points lie essentially on top of each other at approximately 1.5e-7 cm2, unlike the IBM parts where the two modes differ by a factor of 3-4. Vcc = 5.0 V and Vcc-10%, flux 1e7 p/cm2/s, fluence 1e9 p/cm2 per run. All memory cell SEUs were single bit errors. This device is more than two orders of magnitude more sensitive than the IBM parts.",
+          "source_quotes": [
+            {
+              "quote": "Figure 3: Memory cell cross section for both test modes at a proton energy of 63 MeV.",
+              "page": 4
+            },
+            {
+              "quote": "NEC 4Mx4 DRAM - Figure 3 shows the memory cell cross section for both test modes at a proton energy of 63 MeV. All memory cell SEUs seen were single bit errors (i.e., one bit in error in a logical address).",
+              "page": 4
+            },
+            {
+              "quote": "This device, while seeing no anomalous conditions such as block errors, was over 2 orders or magnitude worse than the IBM's.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; derived as 1/fluence for a zero-event run",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 1e-9,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEFI was seen on any device tested, and this device saw no anomalous conditions such as block errors. Limiting cross section derived as 1/1e9 = 1.0e-9 cm2 from the stated non-IBM fluence of 1e9 p/cm2 per run.",
+          "source_quotes": [
+            {
+              "quote": "No signs of Single Event Functional Interrupt (SEFI) were seen on any device tested.",
+              "page": 2
+            },
+            {
+              "quote": "This device, while seeing no anomalous conditions such as block errors, was over 2 orders or magnitude worse than the IBM's.",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "tid": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "The 1.5e-7 cm2 cross section was READ OFF FIGURE 3, whose y-axis is logarithmic from 1e-8 to 1e-6 and whose x-axis is a categorical mode axis (dynamic / static), at 2 significant figures. Figure-derived per the v2.1 addendum; this drives the low confidence.",
+        "This device was tested at only ONE proton energy (63 MeV). No energy dependence and no threshold energy could be determined for it, in contrast to the two IBM parts which were tested at 26.6, 38.2 and 63 MeV.",
+        "PART NOT IN THE WORK-LIST INDEX. The index lists two parts for this document, both of which are the IBM devices; this NEC device is a third distinct part reported with its own results. See extraction warnings.",
+        "The part number is given as D4216400G3-70 in the introduction table and as D4216400G3-70-75D in the Figure 3 title; the -75D suffix appears only in the figure.",
+        "The conclusions list four categories and then assign Category 2 and Category 3 to the two IBM parts, but assign NO category to the NEC part - it is listed after the categorised entries with only the remark that EDAC would need to be used more extensively.",
+        "Sample size is stated only as '2 to 3 samples, typically, per device type were tested'.",
+        "No incidental TID figure is reported for this part; the 'over 30 kRads(Si)' statement appears in the IBM 5 V section only."
+      ],
+      "notes": "NEC 16 Mbit (4M x 4) DRAM, date code 9449, Vcc = 5.0 V. Flux 1e7 p/cm2/s and fluence 1e9 p/cm2 per run - a factor of 10 lower than the IBM parts in both cases, consistent with its much higher error rate. Both dynamic and static test modes give essentially the same cross section. The report's closing remark is that this device is two orders more sensitive than the IBM for cell upsets and would require device EDAC to be used more extensively."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "PART COUNT DISAGREES WITH THE INDEX. The index claims 2 parts ('011640 0PTIC-70' and '0116400JIC-70', both OCR-corrupted IBM part numbers). The document actually reports results for THREE distinct devices: IBM 0116400J1C-70 (Luna ES 5.0 V, date code 43G6569), IBM 0116400PT1C-70 (Luna ES 3.3 V, date code 43G6545) and NEC D4216400G3-70 (5.0 V, date code 9449). The NEC part has its own results section, its own figure and its own conclusion remark, and is emitted as a third parts[] entry.",
+      "Figure 1 (the IBM 5 V cross-section plot) is MISSING from the PDF - the text layer carries the placeholder '(Figure 1 graphic was lost/damaged)'. Only the narrative bound 'less than 2E-9 cm2 per device' survives for that part.",
+      "Cross sections for the IBM 3.3 V and NEC parts are figure-derived from Figures 2 and 3 at 2 significant figures with confidence 'low', per the v2.1 addendum.",
+      "Page numbers are 1-based PDF page indices and coincide with the printed page numbers 1-5.",
+      "Latchup was a stated objective of the study but no latchup result is reported for any of the three devices. Recorded as a low-confidence no-event limit for the IBM 5 V part only, where the absence is most clearly implied by the 'no obvious parametric or functional errors' statement."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

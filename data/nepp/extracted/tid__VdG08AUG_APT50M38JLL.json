@@ -1,0 +1,187 @@
+{
+  "document": {
+    "reference": "tid/VdG08AUG_APT50M38JLL.pdf",
+    "title": "TID Test Report: Total ionizing dose testing of the Advanced Power Technology APT50M38JLL Power MOSFET",
+    "date": "2008-10-06",
+    "document_number": "VdG08AUG_APT50M38JLL",
+    "authors": ["Jean-Marie Lauenstein", "Hak Kim", "Alix Duvalsaint", "Lang Hua"],
+    "test_facility": "Goddard Space Flight Center Radiation Effects Facility, Co-60 gamma source, Greenbelt MD",
+    "modality": "text",
+    "pages": 10
+  },
+  "parts": [
+    {
+      "part_number": "APT50M38PLL",
+      "manufacturer": "Advanced Power Technology (now Microsemi Corp.)",
+      "function": "88 A, 500 V n-channel vertical power MOSFET (MOS 7 family), aluminium metal gate",
+      "technology": "Vertical power MOSFET, aluminium metal gate",
+      "lot_date_code": "0735",
+      "sample_size": 11,
+      "tid": [
+        {
+          "value_krad": 2.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 2.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Gate threshold voltage VGSth (spec min 3 V at Vds = Vgs, Id = 5 mA), ON-STATE bias during irradiation, ambient temperature, case <= 33 C. All three on-state biased parts (SN 208, 210, 211) out of spec at the first dose point, 2 krad(Si): 2.21, 2.26, 2.01 V (pre-irradiation 3.40-3.59 V). No dose point below 2 krad was taken on these parts, so the failure level is bounded only from above.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [4.17, 5.0],
+          "annealing": "7 days at 25 C under bias; VGSth recovered only to 1.67-1.90 V at 165 h and remained out of specification",
+          "source_quotes": [
+            {"quote": "After 2 krad (Si), all three of the on-state biased devices failed to meet the specification limits for gate threshold voltage (VGSth), and the three off-state biased devices showed degradation of VGSth.", "page": 3},
+            {"quote": "     2         3.52      3.50      2.21       2.26      2.01       2.16     0.13", "page": 5},
+            {"quote": "Dose Rate: 250-300 rad/min depending on actual distance from the source.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 2.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 4.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Zero-gate-voltage drain current Idss (spec max 100 uA at Vds = 500 V, Vgs = 0 V), ON-STATE bias. In spec at 2 krad (1.06e-6 to 1.64e-5 A); all three on-state parts out of spec at 4 krad (1.02e-4, 2.11e-3, 3.42e-3 A).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [4.17, 5.0],
+          "annealing": "7 days at 25 C under bias; only one of the three on-state parts recovered to within specification",
+          "source_quotes": [
+            {"quote": "In addition, two of the three on-state biased devices failed to meet the drain-source breakdown voltage (BVdss) specification, and all three failed to meet the off-state drain leakage current (Idss) specification.", "page": 3},
+            {"quote": "     4       5.97E-05 7.95E-07    3.42E-03 1.02E-04 2.11E-03 1.88E-03 1.67E-03", "page": 6},
+            {"quote": "Only one of the on-state biased devices' Idss recovered to within specification, and both devices having out-of-specification BVdss showed some recovery of this parameter but were still below specification.", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 2.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 4.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Drain-source breakdown voltage BVdss (spec min 500 V at Vgs = 0 V, Id = 250 uA), ON-STATE bias. 510 V for all parts at 0 and 2 krad; at 4 krad two of three on-state parts fell to 218.1 V (SN 208) and 274.7 V (SN 211) while SN 210 stayed at 510 V.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [4.17, 5.0],
+          "annealing": "7 days at 25 C under bias; partial recovery to 411.3 V and 486.6 V at 165 h, still below specification",
+          "source_quotes": [
+            {"quote": "     4         510       510      218.1      510      274.7   3.34E+02 1.55E+02", "page": 7},
+            {"quote": "In addition, two of the three on-state biased devices failed to meet the drain-source breakdown voltage (BVdss) specification", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 2.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 4.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Gate threshold voltage VGSth (spec min 3 V), OFF-STATE bias during irradiation, case <= 27 C. In spec at 2 krad (3.10-3.22 V, degraded from 3.42-3.56 V); all three off-state parts (SN 212, 214, 222) out of spec at 4 krad (2.83, 2.92, 2.95 V).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [4.17, 5.0],
+          "annealing": "7 days at 25 C under bias; VGSth continued to drift down to 2.73-2.93 V, still out of specification",
+          "source_quotes": [
+            {"quote": "After 4 krad (Si), all three of the off-state biased devices also failed to meet VGSth specification limits.", "page": 3},
+            {"quote": "     4         3.51      3.49      2.92       2.95      2.83       2.90     0.06", "page": 5},
+            {"quote": "Following a seven-day room-temperature anneal under bias, VGSth was still out of specification for all six irradiated parts.", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 4.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Zero-gate-voltage drain current Idss and drain-source breakdown voltage BVdss under OFF-STATE bias: no degradation through 4 krad(Si) and through 165 h of anneal (Idss 2.2e-7 to 7.7e-5 A, unchanged; BVdss 510 V at every point).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [4.17, 5.0],
+          "annealing": "7 days at 25 C under bias, no change",
+          "source_quotes": [
+            {"quote": "C2: Drain-Source Breakdown Voltage as a Function of Total Dose and Anneal Time: Off-State Bias Condition\nTotal Dose     Control part #       Off-state Biased part #   Average Std. Dev.\n krad (Si)     234       192       212        214       222     (V)      (V)\n     0         510       510       510        510       510     510.00     0.00\n     2         510       510       510        510       510     510.00     0.00\n     4         510       510       510        510       510     510.00     0.00", "page": 7},
+            {"quote": "     4       5.97E-05 7.95E-07    8.02E-07 2.44E-06 7.71E-05     0.00     0.00", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 4.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Gate-source leakage current, drain-source on-state resistance and source-drain diode forward voltage: no degradation observed through the primary test to 4 krad(Si) under either bias condition.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [4.17, 5.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "No degradation was seen in the gate-source leakage current, drain-source on-state resistance, or source-drain diode forward voltage; these parameters are therefore not included in this test report.", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 0.55,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 1.05,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Supplementary test, single new device SN 186 under ON-STATE bias: VGSth (spec min 3 V) degraded from 3.46 V to 3.12 V at 0.55 krad(Si) (still in spec) and fell below specification to 2.77 V at 1.05 krad(Si). This is the lowest failure level in the document. No annealing performed in supplementary testing.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [4.17, 5.0],
+          "annealing": "none",
+          "source_quotes": [
+            {"quote": "Finally, one new device was tested following a dose of 0.55 krad (Si) and 1.05 krad (Si). The VGSth degraded at 0.55 krad (Si) and fell below specification limits at the next dose point.", "page": 3},
+            {"quote": "      0          3.511   5.98E-05      510        3.46   7.95E-07     510\n    0.55          3.51   5.95E-05      510        3.12   1.50E-07     510\n    1.05          3.51   5.98E-05      510        2.77   1.47E-07     510", "page": 10}
+          ]
+        },
+        {
+          "value_krad": 6.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 8.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Supplementary test, part SN 210 (the on-state biased device that had not shown BVdss degradation at 4 krad) dosed further under ON-STATE bias after the anneal: at 6 krad(Si) severe degradation with VGSth = 0.659 V, Idss = 1.41e-1 A and BVdss collapsed to 2.059 V; at 8 krad(Si) VGSth = 0.011 V, BVdss = 0.03051 V, Idss too high to measure, and the part lost its switching capability.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [4.17, 5.0],
+          "annealing": "none (post-anneal continuation of a previously annealed part)",
+          "source_quotes": [
+            {"quote": "The on-state biased part that did not show degradation of BVdss at 4 krad (Si) during the primary testing was further dosed to 6 krad (Si) and 8 krad (Si). At 6 krad (Si), this part showed severe degradation of VGSth, Idss, and the BVdss fell to 2 volts. After 8 krad (Si), the part lost its switching capability.", "page": 3},
+            {"quote": "      6           3.51   5.98E-05      510       0.659   1.41E-01    2.059\n      8           3.51   5.98E-05      510       0.011       *      0.03051", "page": 9}
+          ]
+        },
+        {
+          "value_krad": 2.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 2.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Supplementary test, former control part SN 192 subsequently irradiated under ON-STATE bias: VGSth fell out of specification at 2 krad(Si) (3.49 V -> 1.95 V); at 4 krad(Si) Idss = 7.20e-2 A (spec max 100 uA) and BVdss = 3.189 V (spec min 500 V).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [4.17, 5.0],
+          "annealing": "none",
+          "source_quotes": [
+            {"quote": "One of the prior control devices was dosed to 2 krad (Si) and 4 krad (Si) under on-state bias. In addition to this part showing the same failure pattern of VGSth and Idss as was seen in the primary testing, its BVdss fell from within specification at 2 krad (Si) to just 3 volts following 4 krad (Si).", "page": 3},
+            {"quote": "      0           3.52   5.98E-05      510        3.49   5.19E-07     510\n      2           3.50   5.98E-05      510        1.95   1.48E-05     510\n      4           3.51   5.98E-05      510       0.767   7.20E-02    3.189", "page": 9}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Dose rate converted from rad/min to rad/s: 250-300 rad(Si)/min -> 4.17-5.0 rad(Si)/s",
+        "Part number differs between filename/index reference and document body: filename VdG08AUG_APT50M38JLL, document text and Table I say APT50M38PLL (index also says APT50M38PLL). Recorded as APT50M38PLL",
+        "Strong bias dependence: on-state bias fails VGSth at 2 krad while off-state bias passes at 2 krad and fails at 4 krad - entries deliberately kept separate, never averaged",
+        "Marked part-to-part variability is called out by the authors as the reason for the negative recommendation; supplementary part SN 186 failed VGSth by 1.05 krad(Si)",
+        "Idss table B2 (off-state) prints Average and Std. Dev. columns as 0.00 despite non-zero per-part values - a spreadsheet formatting artifact",
+        "AC parameter degradation (turn-on delay halved, fall time and turn-off delay up ~50% by 4 krad under on-state bias) was tracked against APPLICATION conditions, not vendor test conditions, so no pass/fail level exists for those parameters and none is recorded"
+      ],
+      "notes": "Sample size 11 = 8 primary (3 on-state, 3 off-state, 2 control) plus 3 supplementary. Conclusion: 'Based upon these test results and part-to-part variability, we do not recommend the use of the APT50M38PLL power MOSFET for space-based missions.' Parts intended for LEO power switching."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/29161/NEPP-TR-2017-Topper-17-054-LM193-VdGAug2017-TID-TN50586.pdf",
+    "title": "LM193 Dual Differential Comparator Total Ionizing Dose Test Report",
+    "date": "2017-09-19",
+    "document_number": "NEPP-TR-2017-Topper-17-054",
+    "authors": ["Alyson Topper", "James Forney", "Michael Campola"],
+    "test_facility": "Room air gamma ray source, MIL-STD-883 Method 1019 Condition D, NIST-traceable dosimetry",
+    "modality": "text",
+    "pages": 10
+  },
+  "parts": [
+    {
+      "part_number": "LM193",
+      "manufacturer": "Texas Instruments",
+      "function": "Dual differential comparator",
+      "technology": "Bipolar",
+      "lot_date_code": "0624A",
+      "sample_size": 7,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All measured parameters (VIO, IIB, IIO, ICC, VOL, IOL) within LM193 datasheet limits; 6 parts biased at VCC = +30 V, 1IN+/2IN+ = +5 V, 1IN-/2IN- = GND; low dose rate irradiation, ambient temperature; exposure steps 0, 2.5, 5, 7.5, 10, 12, 15, 20 krad(Si)",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The parameter limits are defined as those listed in the LM193 datasheet. All parameters remained within specification. Input bias current showed degradation but remained with specification up to 20 krads.", "page": 7},
+            {"quote": "Based on these results, 5962-9452601Q2A appears to be TID tolerant up to 20 krads.", "page": 10},
+            {"quote": "Radiation testing was done by exposing the parts to gamma radiation at a dose rate of 10 mrad(Si)/s.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input bias current (IIB, datasheet limit -100 nA): degraded with dose but stayed within specification; worst DUT (DUT 2a) went from -36.2 nA pre-rad to -96.7 nA at 20 krad(Si). Low dose rate, biased.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Only input bias current showed degradation close to its maximum specification. Supply current stayed within specification and showed no degradation over dose. All other measured parameters stayed within specification or degraded insignificantly.", "page": 7},
+            {"quote": "2a    IIB                 A                -36.2E-9          -46.8E-9       -52.4714E-9       -57.9387E-9       -64.4502E-9      -72.2289E-9     -83.5162E-9        -96.7213E-9", "page": 9},
+            {"quote": "Input Bias\n                          IIB                      -100     nA    VOUT = 1.4 V\n    Current", "page": 7}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Index lists the part as LM139; the document is titled and reports on the LM193 (SMD part number 5962-9452601Q2A). Figure 1 is captioned 'Pinout of LM139', apparently a typo in the source document",
+        "dose_rate_rad_s = 0.01 rad(Si)/s converted from the stated 10 mrad(Si)/s (Table 5 also quotes 0.6 rad/min = 36 rad/hr, consistent)",
+        "Table 2 lists exposure level steps 0, 2.5, 5, 7.5, 10, 12, 15, 20 krad(Si) but the Table 5 raw data columns show cumulative doses of 0, 3500, 5200, 7000, 10000, 12000, 15000, 20000 rad - the planned and actual step levels differ",
+        "IIB at 20 krad(Si) reached -96.7 nA against a -100 nA limit: within spec but within 4% of it"
+      ],
+      "notes": "Low dose rate (ELDRS) irradiation performed as radiation lot acceptance test for LDC 0624A. Seven parts: six irradiated under bias, one control. No failures observed; test stopped at 20 krad(Si)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": ["Index part list says LM139; document reports LM193."],
+    "parts_claimed_by_index": 1
+  }
+}

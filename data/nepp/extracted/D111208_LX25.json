@@ -1,0 +1,271 @@
+{
+  "document": {
+    "reference": "D111208_LX25.pdf",
+    "title": "Xilinx Virtex 4 LX25 Proton Accelerated Radiation Test Report",
+    "date": "2009-02-01",
+    "document_number": "D111208_LX25",
+    "authors": ["Melanie Berg", "Paul Marshall", "Hak Kim", "Chris Perez", "Anthony Phan"],
+    "test_facility": "University of California at Davis Crocker Laboratory Cyclotron Facility",
+    "modality": "text",
+    "pages": 23
+  },
+  "parts": [
+    {
+      "part_number": "XC4VLX25FF668",
+      "manufacturer": "Xilinx",
+      "function": "Virtex-4 LX25 FPGA; DUT designs are 300-bit windowed shift-register strings with 8 inverters of combinatorial logic between DFFs, in XTMR (data, I/O and clocks triplicated) and DTMR (data and I/O triplicated, clocks not) variants, with external configuration scrubbing",
+      "technology": "90 nm copper CMOS (printed in the report as \"0.9nm\")",
+      "lot_date_code": "FF668CNQ0553 / DD1386619A1 #10C",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 150.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Speed degradation test: DUT configured, scrubbed and clocked while irradiated with protons; outputs monitored for failure to operate at the 100 MHz string speed; room temperature, 1.2 V core / 2.5 V aux / 3.3 V I/O",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {"quote": "DUTs were tested up to 150krads (Si). No speed degradation on the 100MHz strings was observed during testing.", "page": 22},
+            {"quote": "19. Keep testing until 150krads (Si) is reached", "page": 22}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (clock tree)",
+          "xs_bound": "limiting",
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": 1.0e-9,
+          "proton_energy_mev": 63.8,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic clock sensitivity test, both XTMR and DTMR architectures, configuration scrubbed at 25 Hz with bit error rate held below 2/s; no clock upsets observed. Limiting cross section derived from the stated run fluence of >1e9 p/cm2.",
+          "source_quotes": [
+            {"quote": "Both the XTMR and DTMR architectures were tested. No clock upsets were observed during dynamic testing of the device for either architecture. Therefore the Xilinx V4 internal clock trees are apparently immune to 63MeV (and below) protons.", "page": 22},
+            {"quote": "Tests were run until a fluence greater than 1e9 was reached or unrecoverable error was detected (from LabView user interface).", "page": 19}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per configuration memory bit (977488 bits)",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 1.5e-16,
+          "proton_xs_at_energy_mev": 2.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 2.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static configuration-memory bit-error cross section; DUT configured then irradiated, readback via JTAG; sigma = #errors / (977488 * fluence)",
+          "source_quotes": [
+            {"quote": "Figure 20: Linear-Linear Configuration Memory Error Cross Section", "page": 23},
+            {"quote": "There are 977488 bits in the configuration memory. Therefore the static bit error cross section is calculated as:", "page": 19}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per configuration memory bit",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 1.5e-15,
+          "proton_xs_at_energy_mev": 7.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 7.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static configuration-memory bit-error cross section at an estimated proton energy of ~7 MeV (degraded tune)",
+          "source_quotes": [
+            {"quote": "Figure 20: Linear-Linear Configuration Memory Error Cross Section", "page": 23}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per configuration memory bit",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 4.1e-15,
+          "proton_xs_at_energy_mev": 13.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 13.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static configuration-memory bit-error cross section at an estimated proton energy of ~13 MeV",
+          "source_quotes": [
+            {"quote": "Figure 20: Linear-Linear Configuration Memory Error Cross Section", "page": 23}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per configuration memory bit",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 1.5e-14,
+          "proton_xs_at_energy_mev": 63.8,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.8,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static configuration-memory bit-error cross section at full-energy 63.8 MeV protons",
+          "source_quotes": [
+            {"quote": "Figure 20: Linear-Linear Configuration Memory Error Cross Section", "page": 23}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per BRAM bit",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 4.0e-16,
+          "proton_xs_at_energy_mev": 2.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 2.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static BRAM bit-error cross section at an estimated proton energy of ~2 MeV",
+          "source_quotes": [
+            {"quote": "Figure 20: Linear-Linear Configuration Memory Error Cross Section", "page": 23}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per BRAM bit",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 3.3e-15,
+          "proton_xs_at_energy_mev": 7.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 7.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static BRAM bit-error cross section at an estimated proton energy of ~7 MeV",
+          "source_quotes": [
+            {"quote": "Figure 20: Linear-Linear Configuration Memory Error Cross Section", "page": 23}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per BRAM bit",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 8.2e-15,
+          "proton_xs_at_energy_mev": 13.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 13.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static BRAM bit-error cross section at an estimated proton energy of ~13 MeV",
+          "source_quotes": [
+            {"quote": "Figure 20: Linear-Linear Configuration Memory Error Cross Section", "page": 23}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per BRAM bit",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 2.4e-14,
+          "proton_xs_at_energy_mev": 63.8,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.8,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static BRAM bit-error cross section at full-energy 63.8 MeV protons",
+          "source_quotes": [
+            {"quote": "Figure 20: Linear-Linear Configuration Memory Error Cross Section", "page": 23}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "all configuration-memory and BRAM cross sections are read from Figures 20 and 21 (plot only, 2 significant figures); the report tabulates no values",
+        "the report states the low proton energies were ESTIMATED because the available device cross-section did not support accurate transport calculations, and that the energies will be refined and the graphs updated later; the energy axis is therefore provisional",
+        "no direct ionization was apparent, but the configuration memory is reported sensitive to very low-energy protons - the two statements are in tension and the report does not resolve them",
+        "clock-tree SEU limiting cross section of 1e-9 cm2/device is derived from the stated run fluence of >1e9 p/cm2 and is not printed in the document",
+        "technology is printed as \"0.9nm copper CMOS Process Technology\", an obvious typo for 90 nm",
+        "the 150 krad(Si) TID exposure and the SEE runs are the same proton beam, so the TID entry and the SEE entries are not independent findings",
+        "no parametric TID data: the speed-degradation test only checks whether the part still runs at its 100 MHz string speed",
+        "figure numbering is broken in the source: the second plot is captioned \"Figure 121}\" and the text references \"Figure and Figure\" with missing numbers",
+        "index part label is \"LX25_XC4VLX25-10FF668\"; the document part is XC4VLX25FF668 (speed grade -10 implied by the lot marking #10C)",
+        "sample size is not stated; the report names a single serialised device (XC4VLX25FF668_1) but refers to \"DUTs\" in the plural"
+      ],
+      "notes": "Three objectives: direct ionization within a 90 nm process from low-energy protons, Virtex-4 clock-tree sensitivity below 64 MeV, and FPGA speed degradation below 150 krad(Si). All three returned negative results (no direct ionization signature, no clock upsets in XTMR or DTMR, no speed degradation). Facility flux 3.0e9 p/cm2/s, energies 2 to 63.8 MeV, operating frequency 60-100 MHz, room temperature."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": ["Most of the document is test-setup and command-protocol description; results occupy pages 22-23 and consist of two plots plus three short paragraphs."],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "document": {
+    "reference": "G05SEP_2N2222_TID.pdf",
+    "title": "Total Ionizing Dose Test Report - 2N2222 (NPN Switching Transistor) from Microsemi",
+    "date": "2005-10",
+    "document_number": "G05SEP_2N2222_TID",
+    "authors": ["Jim Forney", "Becky DiBari", "Stephen Buchner"],
+    "test_facility": "NASA/GSFC Co60 gamma ray source",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "2N2222",
+      "manufacturer": "Microsemi",
+      "function": "NPN switching transistor",
+      "technology": "Bipolar",
+      "lot_date_code": "0315",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated under bias (Figure 1 bias circuit). Critical parameter: Forward-Current Transfer Ratio HFE at Ic = 1 mA, VCE = 10 V, spec min 75 / max 325. At 30 krad(Si) DUT1 read 71.41, 3.59 below the minimum; the other three devices and the mean (83.42) stayed in spec.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 hours under bias at 25 C after the 30 krad(Si) step; DUT1 degraded further to 70.48 (4.52 below minimum); mean 83.19, all other devices in spec",
+          "source_quotes": [
+            {"quote": "All devices met the datasheet specification up to 20krads (Si). At 30krads (Si), one device, DUT1, had a value less than 75, the data sheet specification for Forward-Current Transfer Ratio with a measured value of 71.41. The device continued to degrade after a 168-hour biased anneal, with a value of 70.48.", "page": 2},
+            {"quote": "At 30 krads (Si) DUT1 fell below the specified minimum by 3.59, but the remaining devices and the mean remained within specifications.", "page": 2},
+            {"quote": "the total dose radiation levels were 5, 10, 20, and 30 krads (Si). The average dose rate was 0.02rad (Si)/sec. After the 30krads(Si) irradiation, the parts were annealed under bias at 25°C for 168 hours.", "page": 2},
+            {"quote": "Dose         Mean            Standard deviation\n                            0krads(Si) 135.85                 9.33\n                            5krads(Si) 115.33                21.54\n                           10krads(Si) 106.40                17.40\n                           20krads(Si) 93.73                 12.51\n                           30krads(Si) 83.42                 9.46\n                          Post Anneal 83.19                  9.41", "page": 5}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Only 1 of 4 irradiated devices went out of spec at 30 krad(Si); the mean stayed in spec. The 20/30 krad bracket is a worst-device result, not a lot-mean result.",
+        "Test stopped at 30 krad(Si), so no upper failure level is known for the other three devices.",
+        "Per-step dose rates in Table II (0.019, 0.019, 0.018, 0.018 rad(Si)/s) differ slightly from the stated 0.02 rad(Si)/s average; 0.02 is recorded here.",
+        "Spec limits are the manufacturer's pre-irradiation datasheet limits; the manufacturer guaranteed no radiation tolerance/hardness.",
+        "Full part number is JS2222A; the index and report title use the generic 2N2222."
+      ],
+      "notes": "Five parts total: SN5 was the control, SN1-SN4 irradiated. Only one critical parameter was tracked (HFE at Ic = 1 mA). Fig. 2 additionally plots hfe3 (VCE = 10 V, Ic = 10 mA) versus dose but no spec limit is given for it. Case markings CDWR 0315 / JS2222A."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

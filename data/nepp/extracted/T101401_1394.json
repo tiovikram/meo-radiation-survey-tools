@@ -1,0 +1,564 @@
+{
+  "document": {
+    "reference": "T101401_1394.pdf",
+    "title": "Single-Event Effects Test Report on IEEE 1394",
+    "date": "2001-10-14",
+    "document_number": "T101401_1394",
+    "authors": [
+      "Hak S. Kim",
+      "Christina Seidleck",
+      "Stephen Buchner",
+      "Paul Marshall",
+      "Ken Label"
+    ],
+    "test_facility": "Texas A&M University Cyclotron Facility; 55 MeV/amu and 15.2 MeV/amu ions in air; effective LETs 3, 4.2 (Ar 55 MeV/amu at 0/45 deg), 8.39, 11.9 (Ar 15.2), 27.7, 39.2 (Kr 15.3), 51.5, 59.6, 73 (Xe 15.2) MeV*cm2/mg, corrected for 25.4 um Aramica window and 4.5 cm air; flux approximately 1000 particles/cm2/s for high-LET ions; run terminated at communications halt or 1.0e6 particles/cm2",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "TSB12LV26PZT",
+      "manufacturer": "Texas Instruments",
+      "function": "IEEE 1394 OHCI Link Layer Controller (LLC)",
+      "technology": null,
+      "lot_date_code": "CA-OAAO45T",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 2.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 3.0e-04,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": 2.5, "w": 30.0, "s": 1.1},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Weibull fit to 'soft' errors (register error, self-corrected, no change in supply current) for the LLC in ASYNCHRONOUS mode, printed in the Fig. 3 legend as y=0.0003*(1-exp(-((x-2.5)/30)^1.1)). 100 Mbps ping-pong communication between two PCs over a 10 ft IEEE 1394 cable; register values continuously polled and scrubbed after each detected soft error.",
+          "source_quotes": [
+            {"quote": "eqn: y=0.0003*(1-exp(-((x-2.5)/30) ))\n                                                                                                                1.15\n                                                                              eqn: y=0.0001*(1-exp(-((x-2.5)/30) ))\n                                                                              Isochronous\n                                                                              Asynchronous", "page": 8},
+            {"quote": "Fig. 3. Cross-section per device for “soft” errors as a function of ion LET for the LLC. Included are Weibull fits to\nthe data.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 2.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.0e-04,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": 2.5, "w": 30.0, "s": 1.15},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Weibull fit to 'soft' errors for the LLC in ISOCHRONOUS mode, printed in the Fig. 3 legend as y=0.0001*(1-exp(-((x-2.5)/30)^1.15)).",
+          "source_quotes": [
+            {"quote": "eqn: y=0.0003*(1-exp(-((x-2.5)/30) ))\n                                                                                                                1.15\n                                                                              eqn: y=0.0001*(1-exp(-((x-2.5)/30) ))\n                                                                              Isochronous\n                                                                              Asynchronous", "page": 8},
+            {"quote": "Fig. 3. Cross-section per device for “soft” errors as a function of ion LET for the LLC. Included are Weibull fits to\nthe data.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 2.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 6.0e-05,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device, all 'hard' error categories combined",
+          "xs_bound": "measured",
+          "weibull": {"l0": 2.0, "w": 20.0, "s": 1.15},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Weibull fit to combined 'hard' errors (SEFIs: communications interrupted, software or hardware reboot required, no permanent damage) for the LLC in ASYNCHRONOUS mode, printed in the Fig. 2 legend as y=6e-5*(1-exp(-((x-2)/20)^1.15)). Mode assignment inferred - see flags.",
+          "source_quotes": [
+            {"quote": "y=6e-5*(1-exp(-((x-2)/20) ))\n                                                                                                        0.645\n                                                                               y=2e-5*(1-exp(-((x-2)/40)     ))\n                                                                               Isochronous\n                                                                               Asynchronous", "page": 8},
+            {"quote": "Fig. 2. Cross-section per device for “hard” errors as a function of ion LET for the LLC.", "page": 8},
+            {"quote": "It appears from figures 2 and 3 that\nboth hard errors and soft error are more prevalent in the LLC for the asynchronous mode than for the isochronous\nmode.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 2.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2.0e-05,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device, all 'hard' error categories combined",
+          "xs_bound": "measured",
+          "weibull": {"l0": 2.0, "w": 40.0, "s": 0.645},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Weibull fit to combined 'hard' errors (SEFIs) for the LLC in ISOCHRONOUS mode, printed in the Fig. 2 legend as y=2e-5*(1-exp(-((x-2)/40)^0.645)). Mode assignment inferred - see flags.",
+          "source_quotes": [
+            {"quote": "y=6e-5*(1-exp(-((x-2)/20) ))\n                                                                                                        0.645\n                                                                               y=2e-5*(1-exp(-((x-2)/40)     ))\n                                                                               Isochronous\n                                                                               Asynchronous", "page": 8},
+            {"quote": "Fig. 2. Cross-section per device for “hard” errors as a function of ion LET for the LLC.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.1e-07,
+          "xs_at_let_mev_cm2_mg": 3.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "LLC ISOCHRONOUS mode, 'soft' error category 2 (register error, self-corrected, no change in current) - the only non-zero soft-error category in Table III. Ar 55 MeV/amu at 0 deg, effective LET 3 MeV*cm2/mg.",
+          "source_quotes": [
+            {"quote": "  2 Register error, self-corrected and no change in current           9.1E-07 3.0E-06 1.2E-05     2.6E-05   4.9E-05 7.8E-06    7.4E-05      x     x", "page": 4},
+            {"quote": "Table III. Cross-sections (cm2/device) for both soft and hard errors as a function of ion LET (MeV.cm2/mg) for LLC running in Isochronous Mode.\n\n    ERRORS IN LLC RUNNING ISOCHRONOUS MODE                              3       4.2      8.39      11.9      27.7     39.2      51.6      59.6    73", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 3.0e-06, "xs_at_let_mev_cm2_mg": 4.2,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "LLC ISOCHRONOUS mode, soft-error category 2, Ar 55 MeV/amu at 45 deg, effective LET 4.2 MeV*cm2/mg.",
+          "source_quotes": [
+            {"quote": "  2 Register error, self-corrected and no change in current           9.1E-07 3.0E-06 1.2E-05     2.6E-05   4.9E-05 7.8E-06    7.4E-05      x     x", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 1.2e-05, "xs_at_let_mev_cm2_mg": 8.39,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "LLC ISOCHRONOUS mode, soft-error category 2, Ar 15.2 MeV/amu at 0 deg, effective LET 8.39 MeV*cm2/mg.",
+          "source_quotes": [
+            {"quote": "  2 Register error, self-corrected and no change in current           9.1E-07 3.0E-06 1.2E-05     2.6E-05   4.9E-05 7.8E-06    7.4E-05      x     x", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 2.6e-05, "xs_at_let_mev_cm2_mg": 11.9,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "LLC ISOCHRONOUS mode, soft-error category 2, Ar 15.2 MeV/amu at 45 deg, effective LET 11.9 MeV*cm2/mg.",
+          "source_quotes": [
+            {"quote": "  2 Register error, self-corrected and no change in current           9.1E-07 3.0E-06 1.2E-05     2.6E-05   4.9E-05 7.8E-06    7.4E-05      x     x", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 4.9e-05, "xs_at_let_mev_cm2_mg": 27.7,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "LLC ISOCHRONOUS mode, soft-error category 2, Kr 15.3 MeV/amu at 0 deg, effective LET 27.7 MeV*cm2/mg.",
+          "source_quotes": [
+            {"quote": "  2 Register error, self-corrected and no change in current           9.1E-07 3.0E-06 1.2E-05     2.6E-05   4.9E-05 7.8E-06    7.4E-05      x     x", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 7.8e-06, "xs_at_let_mev_cm2_mg": 39.2,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "LLC ISOCHRONOUS mode, soft-error category 2, Kr 15.3 MeV/amu at 45 deg, effective LET 39.2 MeV*cm2/mg. NOTE this point is a factor of 6 BELOW the 27.7 MeV*cm2/mg point, i.e. the tabulated curve is non-monotonic here.",
+          "source_quotes": [
+            {"quote": "  2 Register error, self-corrected and no change in current           9.1E-07 3.0E-06 1.2E-05     2.6E-05   4.9E-05 7.8E-06    7.4E-05      x     x", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 7.4e-05, "xs_at_let_mev_cm2_mg": 51.6,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "LLC ISOCHRONOUS mode, soft-error category 2, Xe 15.2 MeV/amu at 0 deg, effective LET 51.6 MeV*cm2/mg (the ion table on page 2 gives 51.5 for this exposure). Highest isochronous soft-error cross section measured; LETs 59.6 and 73 were not tested in this mode.",
+          "source_quotes": [
+            {"quote": "  2 Register error, self-corrected and no change in current           9.1E-07 3.0E-06 1.2E-05     2.6E-05   4.9E-05 7.8E-06    7.4E-05      x     x", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 1.3e-04, "xs_at_let_mev_cm2_mg": 3.0,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "LLC ASYNCHRONOUS mode, soft-error category 2, Ar 55 MeV/amu at 0 deg, effective LET 3 MeV*cm2/mg. This point is an order of magnitude ABOVE the 4.2 MeV*cm2/mg point and above the Weibull saturation of the fit, i.e. a strong outlier - see flags.",
+          "source_quotes": [
+            {"quote": "  2 Register error, self-corrected and no change in current           1.3E-04 1.0E-05 4.6E-05   2.5E-05   8.8E-05 3.1E-04    2.4E-04 1.3E-04      x", "page": 5},
+            {"quote": "Table IV. Cross-sections (cm2/device) for both soft and hard errors as a function of ion LET (MeV.cm2/mg) for LLC running in Asynchronous Mode.\n\n    ERRORS IN LLC RUNNING ASYNCHRONOUS MODE                             3       4.2    8.39      11.9      27.7      39.2     51.6      59.6      73", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 1.0e-05, "xs_at_let_mev_cm2_mg": 4.2,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "LLC ASYNCHRONOUS mode, soft-error category 2, Ar 55 MeV/amu at 45 deg, effective LET 4.2 MeV*cm2/mg.",
+          "source_quotes": [
+            {"quote": "  2 Register error, self-corrected and no change in current           1.3E-04 1.0E-05 4.6E-05   2.5E-05   8.8E-05 3.1E-04    2.4E-04 1.3E-04      x", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 4.6e-05, "xs_at_let_mev_cm2_mg": 8.39,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "LLC ASYNCHRONOUS mode, soft-error category 2, Ar 15.2 MeV/amu at 0 deg, effective LET 8.39 MeV*cm2/mg.",
+          "source_quotes": [
+            {"quote": "  2 Register error, self-corrected and no change in current           1.3E-04 1.0E-05 4.6E-05   2.5E-05   8.8E-05 3.1E-04    2.4E-04 1.3E-04      x", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 2.5e-05, "xs_at_let_mev_cm2_mg": 11.9,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "LLC ASYNCHRONOUS mode, soft-error category 2, Ar 15.2 MeV/amu at 45 deg, effective LET 11.9 MeV*cm2/mg.",
+          "source_quotes": [
+            {"quote": "  2 Register error, self-corrected and no change in current           1.3E-04 1.0E-05 4.6E-05   2.5E-05   8.8E-05 3.1E-04    2.4E-04 1.3E-04      x", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 8.8e-05, "xs_at_let_mev_cm2_mg": 27.7,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "LLC ASYNCHRONOUS mode, soft-error category 2, Kr 15.3 MeV/amu at 0 deg, effective LET 27.7 MeV*cm2/mg.",
+          "source_quotes": [
+            {"quote": "  2 Register error, self-corrected and no change in current           1.3E-04 1.0E-05 4.6E-05   2.5E-05   8.8E-05 3.1E-04    2.4E-04 1.3E-04      x", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 3.1e-04, "xs_at_let_mev_cm2_mg": 39.2,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "LLC ASYNCHRONOUS mode, soft-error category 2, Kr 15.3 MeV/amu at 45 deg, effective LET 39.2 MeV*cm2/mg. Highest soft-error cross section measured anywhere in this campaign; matches the 3e-4 saturation of the asynchronous Weibull fit.",
+          "source_quotes": [
+            {"quote": "  2 Register error, self-corrected and no change in current           1.3E-04 1.0E-05 4.6E-05   2.5E-05   8.8E-05 3.1E-04    2.4E-04 1.3E-04      x", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 2.4e-04, "xs_at_let_mev_cm2_mg": 51.6,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "LLC ASYNCHRONOUS mode, soft-error category 2, Xe 15.2 MeV/amu at 0 deg, effective LET 51.6 MeV*cm2/mg.",
+          "source_quotes": [
+            {"quote": "  2 Register error, self-corrected and no change in current           1.3E-04 1.0E-05 4.6E-05   2.5E-05   8.8E-05 3.1E-04    2.4E-04 1.3E-04      x", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 1.3e-04, "xs_at_let_mev_cm2_mg": 59.6,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "LLC ASYNCHRONOUS mode, soft-error category 2, Xe 15.2 MeV/amu at 30 deg, effective LET 59.6 MeV*cm2/mg (highest LET tested for the LLC).",
+          "source_quotes": [
+            {"quote": "  2 Register error, self-corrected and no change in current           1.3E-04 1.0E-05 4.6E-05   2.5E-05   8.8E-05 3.1E-04    2.4E-04 1.3E-04      x", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": null, "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null, "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "POSSIBLE, UNCONFIRMED latchup. Two events in the whole campaign had large current excursions beyond the routine 18 mA -> 44 mA step: 18 mA -> 104 mA at LET 51.6 MeV*cm2/mg, and 18 mA -> 450 mA at LET 8.9 MeV*cm2/mg. Neither led to chip damage and the report only says 'these may have been latchups'. The lower of the two LETs is recorded as an upper bound on any SEL threshold. The report does not say which of the two devices (LLC or PHY) was being irradiated for either event, so the same alternative record appears on both parts - see flags.",
+          "source_quotes": [
+            {"quote": "There were\ntwo occasions on which the system stopped functioning and the current increased; in one case it jumped from 18 mA\nto 104 mA during irradiation with ions having an LET of 51.6 MeV.cm2/mg, and in the other case to 450 mA when\nirradiated with ions having an LET of 8.9 MeV.cm2/mg.. These may have been latchups but they did not lead to\nchip damage.", "page": 3},
+            {"quote": "The increase in current from 18 mA to 44 mA does not necessarily indicate latchup even though the system\n“crashed” and power had to be cycled, a standard indication of latchup. In most cases we believe that the increase in\ncurrent was caused by a single-event functional interrupt (SEFI) although the exact cause is unknown.", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "MUTUALLY EXCLUSIVE READINGS of the current-jump events. The routine 18 mA -> 44 mA supply-current step accompanies many tabulated 'hard' error categories (rows 5, 13, 15). The report says this does NOT necessarily indicate latchup and attributes it to SEFI. The same events are therefore recorded here as SEFI, not SEL. Only the two extreme excursions (104 mA and 450 mA) are recorded as a possible SEL, and even those are stated as 'may have been'. These must not be counted as independent SEL and SEFI findings.",
+        "The SEL record is duplicated on the LLC and PHY entries because the report does not attribute the two large current excursions to either device. Count once, not twice.",
+        "MODE ASSIGNMENT of the two Fig. 2 Weibull fits is INFERRED, not stated. The legend lists two unlabelled equations followed by 'Isochronous' and 'Asynchronous'. The assignment used here (6e-5 saturation = asynchronous, 2e-5 = isochronous) follows (a) the narrative that hard errors are more prevalent in asynchronous mode, and (b) the same equation ordering that Fig. 3 requires, where 3e-4 must be asynchronous to match the 3.1e-4 measured maximum in Table IV. If the equations are in fact listed in legend order (iso first), the two saturations swap.",
+        "The per-LET SEU records use ONLY soft-error category 2 ('register error, self-corrected and no change in current'), which is the only non-zero soft-error category in Tables III and IV; categories 1 and 3 are zero at every tested LET for the LLC.",
+        "The 14 'hard' error categories (rows 4-17 of Tables III and IV) are NOT recorded individually - that would be 28 mostly-zero LLC records. The report itself says statistics per category are poor and that the meaningful quantity is the combined hard-error cross section, which is what the Fig. 2 Weibull fits describe. Non-zero LLC isochronous hard-error cells: row 4 5.2E-06@8.39; row 5 1.6E-06@27.7, 3.7E-06@39.2, 4.8E-06@51.6; row 6 9.1E-07@11.9, 3.2E-06@27.7; row 7 4.5E-08@3, 4.8E-08@8.39, 1.4E-06@11.9; row 11 4.5E-07@11.9, 4.8E-06@51.6; row 12 4.8E-07@8.39, 9.1E-07@11.9, 3.2E-06@27.7, 1.9E-06@39.2, 7.1E-06@51.6; row 13 9.5E-07@8.39, 2.3E-06@11.9, 3.2E-06@27.7, 5.6E-06@39.2; row 14 1.0E-06@4.2; row 17 4.5E-07@3, 2.0E-06@4.2, 4.8E-07@8.39. Non-zero LLC asynchronous: row 4 8.3E-07@11.9, 6.8E-06@51.6; row 5 2.6E-05@39.2; row 6 4.3E-06@8.39, 8.3E-07@11.9, 2.3E-06@27.7; row 7 4.3E-06@8.39, 4.2E-06@11.9, 1.3E-05@39.2; row 8 2.3E-06@27.7; row 10 6.8E-06@51.6; row 11 2.3E-06@27.7, 5.7E-05@59.6; row 12 8.3E-07@11.9, 4.5E-06@27.7, 2.6E-05@39.2, 1.4E-05@51.6; row 13 2.2E-06@8.39, 1.7E-06@11.9, 4.5E-06@27.7, 1.4E-05@51.6; row 17 4.3E-06@8.39, 6.8E-06@51.6. Units cm2/device.",
+        "Soft-error category 1 in Table III ('no errors observed but current jumped from 18mA->44mA') has a non-zero entry of 1.0E-06 at LET 4.2 in isochronous mode, i.e. a current step with no register error. Classed by the report as a soft error, though nothing was upset.",
+        "The tabulated soft-error curves are NOT monotonic in LET in either mode (isochronous drops from 4.9E-05 at LET 27.7 to 7.8E-06 at 39.2; asynchronous starts at 1.3E-04 at LET 3, an order of magnitude above the 4.2 point). Both anomalies are unexplained in the report and undercut the Weibull fits at low LET.",
+        "'x' in the tables means the condition was not tested (time constraints); '0' means no error of that kind was seen. LET 73 was never tested on the LLC and LETs 59.6/73 not tested in isochronous mode. No fluences are given per run (only the 1.0e6 particles/cm2 cutoff), so no limiting cross sections could be derived for the zero cells.",
+        "LET is written 51.5 in the ion table (page 2) and 51.6 in every results table and in the narrative. 51.6 used.",
+        "The document has TWO tables numbered 'Table II' (ions used, page 2; and SEFI recovery steps, page 3), and the results section is numbered 'IV' twice.",
+        "The software could not identify soft errors in the PHY registers, so the absence of PHY soft errors is a measurement limitation, not a device property.",
+        "No TID data of any kind in this document.",
+        "Only one sample of each device was tested (a single manufacturer development board)."
+      ],
+      "notes": "Link Layer Controller half of a two-chip TI IEEE 1394 OHCI chipset, mounted with the PHY on a TI TSBKOHCI403 development board. Only one DUT at a time was in the beam. Supply current to the DUT board was measured through a PCI bus isolation card with an HP34401A DMM. 'Hard' errors caused no permanent damage; they are SEFIs requiring software or hardware reboot, categorised by the 12-step recovery ladder of the second Table II. A previous report found NSC-manufactured 1394 OHCI parts latchup-prone and they were dropped."
+    },
+    {
+      "part_number": "TSB41AB3PFP",
+      "manufacturer": "Texas Instruments",
+      "function": "IEEE 1394 Physical Layer (PHY)",
+      "technology": null,
+      "lot_date_code": "OCC4RTT",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 5.5e-06, "xs_at_let_mev_cm2_mg": 3.0,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "PHY ISOCHRONOUS mode, hard-error category 10 (disconnect/reconnect cable, reload bus and DUT software), Ar 55 MeV/amu at 0 deg, effective LET 3 MeV*cm2/mg. Only non-zero PHY category at this LET.",
+          "source_quotes": [
+            {"quote": " 10 Disconnect/reconnect cable, reload bus and DUT software.          5.5E-06 4.5E-06 2.2E-06      x         X         x        x         0       0", "page": 6},
+            {"quote": "Table V. Cross-sections (cm2/device) for both soft and hard errors as a function of ion LET (MeV.cm2/mg) for PHY running in Isochronous Mode.\n\n    ERRORS IN PHY RUNNING ISOCHRONOUS MODE                              3       4.2     8.39      11.9     27.7      39.2      51.6     59.6     73", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 4.5e-04, "xs_at_let_mev_cm2_mg": 59.6,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "PHY ISOCHRONOUS mode, hard-error category 17 (reboot BOTH computers and reset all software - the most disruptive recovery in the ladder, approximately 10 minutes), Xe 15.2 MeV/amu at 30 deg, effective LET 59.6 MeV*cm2/mg. Every other PHY category is zero at this LET, so this is also the total PHY hard-error cross section there.",
+          "source_quotes": [
+            {"quote": " 17 Reboot both computers, reset all software                            0       0    3.7E-07      x         X         x        x      4.5E-04 4.7E-04", "page": 6},
+            {"quote": "    12      Reboot both controller and DUT PCs, followed by steps 3, 2 and 1.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 4.7e-04, "xs_at_let_mev_cm2_mg": 73.0,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "PHY ISOCHRONOUS mode, hard-error category 17 (reboot both computers, reset all software), Xe 15.2 MeV/amu at 45 deg, effective LET 73 MeV*cm2/mg - the highest LET used in the campaign. Every other PHY category is zero at this LET. The value is essentially flat against the 59.6 point (4.5e-4), so the PHY hard-error curve has plateaued near 5e-4 cm2/device.",
+          "source_quotes": [
+            {"quote": " 17 Reboot both computers, reset all software                            0       0    3.7E-07      x         X         x        x      4.5E-04 4.7E-04", "page": 6},
+            {"quote": "Fig. 4. Cross-section per device for “hard” errors for the PHY. The data for isochronous and asynchronous modes\nwere combined because the mode of operation does not have any effect on the hard errors.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 2.0e-04, "xs_at_let_mev_cm2_mg": 39.2,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "PHY ASYNCHRONOUS mode, hard-error category 17 (reboot both computers, reset all software), Kr 15.3 MeV/amu at 45 deg, effective LET 39.2 MeV*cm2/mg. Category 12 (cold reboot DUT after lockup, no current change) is also 2.0E-04 at this LET and category 5 is 1.0E-04, so the total PHY hard-error cross section at 39.2 is several times this single-category value.",
+          "source_quotes": [
+            {"quote": " 17 Reboot both computers, reset all software                            0      0        x     2.5E-06   3.6E-05 2.0E-04    2.6E-04      x        x", "page": 7},
+            {"quote": " 12 Cold reboot DUT after lockup, but no change in current              0      0        x        0         0    2.0E-04       0         x        x", "page": 7},
+            {"quote": " 5 Software bus reset current jumped from 18mA to 44mA.                 0      0        x        0         0    1.0E-04    6.4E-05      x        x", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 2.6e-04, "xs_at_let_mev_cm2_mg": 51.6,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "PHY ASYNCHRONOUS mode, hard-error category 17 (reboot both computers, reset all software), Xe 15.2 MeV/amu at 0 deg, effective LET 51.6 MeV*cm2/mg. Category 5 adds 6.4E-05 at the same LET.",
+          "source_quotes": [
+            {"quote": " 17 Reboot both computers, reset all software                            0      0        x     2.5E-06   3.6E-05 2.0E-04    2.6E-04      x        x", "page": 7},
+            {"quote": "Table VI. Cross-sections (cm2/device) for both soft and hard errors as a function of ion LET (MeV.cm2/mg) for PHY running in Asynchronous Mode.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 3.6e-05, "xs_at_let_mev_cm2_mg": 27.7,
+          "xs_basis": "per device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "PHY ASYNCHRONOUS mode, hard-error category 17 (reboot both computers, reset all software), Kr 15.3 MeV/amu at 0 deg, effective LET 27.7 MeV*cm2/mg. Category 6 adds 9.1E-06 at the same LET.",
+          "source_quotes": [
+            {"quote": " 17 Reboot both computers, reset all software                            0      0        x     2.5E-06   3.6E-05 2.0E-04    2.6E-04      x        x", "page": 7},
+            {"quote": " 6 Reset Controller and/or DUT software                                 0      0        x        0      9.1E-06    0          0         x        x", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": null, "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null, "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "NO SOFT-ERROR (SEU) RESULT EXISTS for the PHY at any LET, in either mode: the test software could not identify soft errors in the PHY registers. Every soft-error cell in Tables V and VI is 0 or 'x'. This is an instrumentation limitation, NOT evidence that the PHY is SEU-immune. bound and all cross-section fields left null deliberately.",
+          "source_quotes": [
+            {"quote": "The software did not allow for identifying “soft” errors in the PHY registers. . Those errors that did\ncause a failure in communications were assigned to the “hard” error category.", "page": 2},
+            {"quote": "Only hard errors were detected when the PHY was irradiated, regardless of whether it\nwas operating in the isochronous or asynchronous mode.", "page": 2},
+            {"quote": "There were no soft errors observable when the PHY was irradiated, and it was assumed that the mode of\noperation, i.e., asynchronous or isochronous, did not matter as far as SEFI cross-section was concerned. Hence, the\ndata from the two modes were combined into a single plot.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": null, "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null, "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null, "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null,
+          "provenance": "measured",
+          "condition": "POSSIBLE, UNCONFIRMED latchup. Same two campaign-wide events as the LLC record: 18 mA -> 104 mA at LET 51.6 and 18 mA -> 450 mA at LET 8.9 MeV*cm2/mg, neither causing chip damage. The report does not attribute them to the LLC or to the PHY.",
+          "source_quotes": [
+            {"quote": "There were\ntwo occasions on which the system stopped functioning and the current increased; in one case it jumped from 18 mA\nto 104 mA during irradiation with ions having an LET of 51.6 MeV.cm2/mg, and in the other case to 450 mA when\nirradiated with ions having an LET of 8.9 MeV.cm2/mg.. These may have been latchups but they did not lead to\nchip damage.", "page": 3},
+            {"quote": "On two occasions large\nincreases in current were observed that could be attributed to SEL.", "page": 9}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The SEL record duplicates the one on the LLC entry - the report does not say which device was in the beam. Count once.",
+        "LET 8.9 MeV*cm2/mg appears ONLY in the sentence about the 450 mA current excursion and matches no entry in the ion table (nearest is 8.39). Probably a transcription of 8.39; recorded as printed.",
+        "No LET threshold and no Weibull fit are given for the PHY: Fig. 4 plots the combined isochronous/asynchronous hard-error cross section but carries no fit equation, and the report notes large error bars because few SEFIs were recorded (each recovery took up to 10 minutes of beam time).",
+        "Only the largest single hard-error category is recorded per LET; the full breakdown is 17 rows x 9 LETs across Tables V and VI. Remaining non-zero PHY isochronous cells: row 7 1.5E-06@4.2; row 8 7.4E-07@8.39; row 10 4.5E-06@4.2, 2.2E-06@8.39; row 17 3.7E-07@8.39. Remaining non-zero PHY asynchronous cells: row 5 1.0E-04@39.2, 6.4E-05@51.6; row 6 9.1E-06@27.7; row 9 9.1E-08@3, 8.3E-07@11.9; row 10 3.3E-06@11.9; row 12 2.0E-04@39.2; row 17 2.5E-06@11.9. Units cm2/device.",
+        "PHY isochronous testing skipped LETs 11.9, 27.7, 39.2 and 51.6 ('x'); PHY asynchronous testing skipped 8.39, 59.6 and 73. Neither mode covers the full LET range, which is why the report combines them in Fig. 4.",
+        "The PHY hard-error cross section jumps roughly three orders of magnitude between LET 8.39 (approximately 3.7E-07 to 2.2E-06) and LET 39.2-73 (2E-04 to 4.7E-04), with the intermediate isochronous points untested.",
+        "No fluences per run are reported, so the zero cells yield no derivable limiting cross sections.",
+        "No TID data of any kind in this document.",
+        "Only one PHY sample was tested."
+      ],
+      "notes": "Physical Layer half of the TI IEEE 1394 OHCI chipset, on the same TSBKOHCI403 development board as the LLC and irradiated separately. Because the test software could not see PHY register errors, only communication-breaking SEFIs ('hard' errors) are characterised for this part."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "PART COUNT DISAGREES WITH THE INDEX. The index claims 6 parts (CS4103VHG, CS4210A-DK, CS4210VJG, TSB12LV26PZT, TSB41AB3PFP, TSBKOHCI403). This document tests exactly TWO devices - the TI TSB12LV26PZT link layer controller and the TI TSB41AB3PFP physical layer - and names no Cirrus/CS4xxx part anywhere. TSBKOHCI403 is the TI development BOARD carrying the two DUTs, not a device under test, so it is not emitted as a part. 2 parts[] entries emitted against 6 claimed.",
+      "Page numbers are 1-based PDF page indices: Table 1 and the setup on page 1, ion table and software on page 2, SEFI recovery ladder and the current-excursion narrative on page 3, Tables III-VI on pages 4-7, Figs 2 and 3 on page 8, Fig. 4 and the conclusions on page 9.",
+      "The document numbers two different tables 'Table II' and has two sections numbered IV.",
+      "Weibull fits are printed as equations in the figure legends and are recovered from the text layer, not read off the plots; the mode-to-equation assignment in Fig. 2 is inferred and flagged."
+    ],
+    "parts_claimed_by_index": 6
+  }
+}

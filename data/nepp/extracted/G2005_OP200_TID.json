@@ -1,0 +1,68 @@
+{
+  "document": {
+    "reference": "G2005_OP200_TID.pdf",
+    "title": "Total Ionizing Dose Test of OP200 Operational Amplifier (Analog Devices)",
+    "date": "2006-02-01",
+    "document_number": "G2005_OP200_TID",
+    "authors": ["Jim Forney", "Hak Kim", "Stephen Buchner"],
+    "test_facility": "NASA/GSFC Co60 gamma ray source",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "OP200",
+      "manufacturer": "Analog Devices",
+      "function": "Operational Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "0245A",
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Biased, voltage follower configuration, supply +/-15 V, I(in)+ grounded and output floating; parameter: input bias current (spec max 2 nA)",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The input bias current went out of specification for all three parts between 20 and 30 krad(Si).", "page": 4},
+            {"quote": "The target dose rate was approximately 0.02 rads/s.", "page": 3},
+            {"quote": "Input Bias Current (A) as a Function of Total Dose (Max. = 2 nA)", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 75.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Biased, voltage follower, supply +/-15 V; parameter: supply current (spec max 1.4 mA) - remained in spec through the maximum tested dose of 75 krad(Si)",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Supply Current (A) as a Function of Total Dose (Max. = 1.4 mA)", "page": 3},
+            {"quote": "75       1.02E-03    1.05E-03     1.03E-03    1.04E-03      1.14E-05", "page": 3}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Table IV lists input offset voltage max = 75 uV; DUT#3 reads -8.00E-05 V (-80 uV) at 75 krad, which exceeds that limit, but the report's conclusion cites only input bias current as going out of specification.",
+        "Maximum dose reached was 75 krad(Si); no dose beyond that was applied."
+      ],
+      "notes": "3 parts irradiated under bias, no control samples. Full part number 5962-8859301M2A, LCC package."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

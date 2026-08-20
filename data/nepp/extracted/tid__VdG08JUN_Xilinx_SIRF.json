@@ -1,0 +1,76 @@
+{
+  "document": {
+    "reference": "tid/VdG08JUN_Xilinx_SIRF.pdf",
+    "title": "Total Ionizing Dose Test Results for SIRF Test Chip Transistors",
+    "date": "2008-01-25",
+    "document_number": null,
+    "authors": ["Mike Xapsos", "Craig Stauffer"],
+    "test_facility": "Co-60 gamma ray high dose rate source, Goddard Space Flight Center Radiation Effects Facility",
+    "modality": "text",
+    "pages": 19
+  },
+  "parts": [
+    {
+      "part_number": "Xilinx SIRF Test Transistors",
+      "manufacturer": "Xilinx",
+      "function": "NMOS and PMOS test transistors on the SEU Immune Reconfigurable FPGA (SIRF) test chip; 9 NMOS and 9 PMOS per chip in thin, mid and thick gate-oxide variants",
+      "technology": "65 nm CMOS",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 1789.8,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All 18 transistors biased 'on' during irradiation (source, drain and substrate grounded; gate at +1.0/+1.5/+2.5 V for NMOS thin/mid/thick and -1.0/-1.5/-2.5 V for PMOS thin/mid/thick). Parameters: threshold voltage, maximum transconductance, subthreshold swing.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [2.85, 3.66],
+          "annealing": "1 week at room temperature under the same bias conditions used during irradiation",
+          "source_quotes": [
+            {"quote": "The test data can be summarized by stating that the SIRF 65 nm transistors can withstand doses in excess of 1 Mrad(Si) with only minor changes in their I-V characteristics and parameters derived from them.", "page": 15},
+            {"quote": "All 18 transistors on each of the 2 irradiated test chips were functional. I-V curves were measured for each transistor prior to irradiation and at total dose values of 40, 258.1, 530.1, 883.2 and 1789.8 krad(Si).", "page": 3},
+            {"quote": "Table 4. Parametric test results for Co-60 testing of SIRF 65 nm transistors. Devices were biased \"on\" during irradiations.", "page": 14}
+          ]
+        },
+        {
+          "value_krad": 1789.8,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All 18 transistors biased 'off' during irradiation (all source, drain, gate and substrate connections held at ground). Parameters: threshold voltage, maximum transconductance, subthreshold swing.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [2.85, 3.66],
+          "annealing": "1 week at room temperature under the same bias conditions used during irradiation",
+          "source_quotes": [
+            {"quote": "All the SIRF transistor I-V curves showed only minor changes with irradiation, even at the highest doses and after the 1 week anneal period. This was true for all device types and was true whether the transistors were in the \"on\" or \"off\" state during irradiation.", "page": 3},
+            {"quote": "Table 5. Parametric test results for Co-60 testing of SIRF 65 nm transistors. Devices were biased \"off\" during irradiations.", "page": 14}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "No specification limits and no pass/fail criteria are stated anywhere in the report; only parametric drift is recorded. Hence bound 'characterised_to' rather than 'at_least' (v2.2).",
+        "Worst measured parametric change to 1.79 Mrad(Si) is small: biased-on thick NMOS2 threshold voltage 0.424 V -> 0.382 V (-42 mV) and subthreshold swing 78.6 -> 89.6 mV/decade; biased-off thick NMOS3 threshold 0.448 -> 0.502 V (+54 mV). Report states 'The observed differences are generally close to the measurement accuracy of the test equipment.'",
+        "Dose rate range 2.85 to 3.66 rad(Si)/s taken from the Appendix run-by-run average dose rate column (runs 1-5); dose uniformity varies by up to 10% across the bias board.",
+        "Testing conformed to MIL-STD-883F Method 1019.6 EXCEPT that the dose rate used was lower than specified in the procedure.",
+        "The per-transistor Table 4 and Table 5 values are only reported pre-irradiation and at the highest dose (1.79 Mrad); intermediate-dose parametric values are not tabulated.",
+        "Sample size 2 refers to irradiated test chips (18 transistors each); a third chip was used as a control."
+      ],
+      "notes": "Only DUT1 (biased) figures are shown for subthreshold and forward characteristics (Figs. 2-13); the biased-'off' chip is reported only through Table 5. All 18 transistors on both irradiated chips remained functional after 1.79 Mrad(Si). The Xilinx FPGAs are stated to use mainly the thin gate oxides."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Report states no specification limits, so no pass/fail tolerance can be derived; the 1.79 Mrad(Si) figure is the highest dose characterised, not a demonstrated pass level against a spec."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

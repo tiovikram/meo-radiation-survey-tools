@@ -1,0 +1,3054 @@
+{
+  "document": {
+    "reference": "T120809_RTAX2000S.pdf",
+    "title": "RTAX2000-S Field Programmable Gate Array Single Event Effects (SEE) High-Speed Test - Phase I",
+    "date": "2011-01",
+    "document_number": "T120809_RTAX2000S",
+    "authors": [
+      "Melanie Berg",
+      "HAK Kim",
+      "Mark Friendlich",
+      "Chris Perez",
+      "Christina Seidlick",
+      "Ken LaBel"
+    ],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility (15 MeV/amu tune)",
+    "modality": "text",
+    "pages": 78
+  },
+  "parts": [
+    {
+      "part_number": "RTAX2000S",
+      "manufacturer": "Actel (Microsemi)",
+      "function": "Radiation-tolerant antifuse FPGA",
+      "technology": "0.15 um CMOS antifuse process, 7 layers of metal; LTMR-hardened DFFs (RCELLs), hardened global routes, embedded EDAC/scrub on block RAM",
+      "lot_date_code": "A-Series DUT1/DUT2: CQ352B 0526 (5962-0422101QXC); B-Series DUT1: CQ352B 0311; B-Series DUT2 (marked RTAX2000SL): CQ352B 0838 (5962-0 22105QXC)",
+      "sample_size": 4,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 74.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature; 3.3 V I/O, 1.5 V core; irradiated to 1e7 ions/cm2 per run",
+          "source_quotes": [
+            {
+              "quote": "During our experiment, no Single Event latchup events occurred, yielding a threshold SEL LET for latchup of > 74.5 MeV•cm2/mg.",
+              "page": 51
+            },
+            {
+              "quote": "The RTAXS devices were monitored for Single Event latchup under the above conditions. Each part was placed in the beam until a Single Event latch (SEL) event occurred or 107 ions/cm2 – the beam fluence was then recorded.",
+              "page": 50
+            }
+          ],
+          "flags": [
+            "highest tabulated effective LET in Table 28 is 75.09 MeV*cm2/mg (Xe 45 deg); text states the SEL bound as 74.5"
+          ],
+          "confidence": "high"
+        },
+        {
+          "effect": "SEE",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Core current (Icc) observed to increase over time during December 2009 A-Series heavy-ion runs; not identified by the authors as SEL",
+          "source_quotes": [
+            {
+              "quote": "During December 2009 heavy ion testing with the A-Series DUT1 and DUT2 devices, core current (Icc) was observed to increase overtime. This is not normal behavior. Icc should stay steady. The increase in core current began to occur at LET = 8.6MeV*cm2/mg.",
+              "page": 51
+            }
+          ],
+          "flags": [
+            "ALTERNATIVE READING of the SEL record (see[0]): the document reports no SEL up to LET 74.5 yet also reports an anomalous progressive core-current increase from LET 8.6; these are alternative interpretations of the same runs and must not be counted as two independent findings",
+            "document classifies this under 'TESTING DIFFICULTIES', not as a confirmed destructive event"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 5.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Windowed shift register, N=0 inverters (no CCELLs between DFFs), checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "As the LET value increases, so does the transient width. For the N=0 WSR strings, a LETth<5.6MeV*cm2/mg has been observed. The saturation LET value is > 80MeV*cm2/mg. LET versus SEU Cross Section is illustrated in Figure 43.",
+              "page": 56
+            }
+          ],
+          "flags": [
+            "document also states 'The saturation LET value is > 80MeV*cm2/mg' for the N=0 WSR; no saturated cross-section value is given, so saturated_xs_cm2 left null (v2.6)"
+          ],
+          "confidence": "high"
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 75.09,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static WSR test: strings loaded with a pattern, all clocks stopped during irradiation, read after irradiation",
+          "source_quotes": [
+            {
+              "quote": "Static WSR tests were performed by loading the WSR strings with a given pattern. Afterwards the all WSR clocks are stopped. During irradiation all clocks are stopped. After irradiation, the clocks are turned on to read the WSRs. No upsets were observed during the static testing across all LET values.",
+              "page": 67
+            }
+          ],
+          "flags": [
+            "'across all LET values' interpreted as up to the highest effective LET in Table 28 (75.09 MeV*cm2/mg)",
+            "no per-run fluence stated for the static WSR runs specifically, so no limiting cross-section derived"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.5e-11,
+          "xs_at_let_mev_cm2_mg": 5.6,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "WSR chain N=0 (no inverters), 160 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 43: LET versus SEU Cross Section for 160MHz N=0 WSR",
+              "page": 56
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 43, p.56)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-09,
+          "xs_at_let_mev_cm2_mg": 8.6,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "WSR chain N=0 (no inverters), 160 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 43: LET versus SEU Cross Section for 160MHz N=0 WSR",
+              "page": 56
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 43, p.56)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.9e-09,
+          "xs_at_let_mev_cm2_mg": 12.2,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "WSR chain N=0 (no inverters), 160 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 43: LET versus SEU Cross Section for 160MHz N=0 WSR",
+              "page": 56
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 43, p.56)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.4e-09,
+          "xs_at_let_mev_cm2_mg": 17.2,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "WSR chain N=0 (no inverters), 160 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 43: LET versus SEU Cross Section for 160MHz N=0 WSR",
+              "page": 56
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 43, p.56)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.1e-08,
+          "xs_at_let_mev_cm2_mg": 28.8,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "WSR chain N=0 (no inverters), 160 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 43: LET versus SEU Cross Section for 160MHz N=0 WSR",
+              "page": 56
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 43, p.56)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.7e-08,
+          "xs_at_let_mev_cm2_mg": 40.7,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "WSR chain N=0 (no inverters), 160 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 43: LET versus SEU Cross Section for 160MHz N=0 WSR",
+              "page": 56
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 43, p.56)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.4e-08,
+          "xs_at_let_mev_cm2_mg": 53.1,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "WSR chain N=0 (no inverters), 160 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 43: LET versus SEU Cross Section for 160MHz N=0 WSR",
+              "page": 56
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 43, p.56)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.9e-08,
+          "xs_at_let_mev_cm2_mg": 75.1,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "WSR chain N=0 (no inverters), 160 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 43: LET versus SEU Cross Section for 160MHz N=0 WSR",
+              "page": 56
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 43, p.56)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-08,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "A-Series WSR chain N=20 INV, 1 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: SEU Cross Sections at LET=75MeV*cm2/mg per A-Series WSR Chains. Three Frequencies are shown (100MHz, 50MHz, and 1MHz). Only N=0,N=2, and N=4 can be operated at 100MHz. All WSRs can operate at 50MHz and 1MHz",
+              "page": 57
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 44 bar chart, p.57)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.3e-08,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "A-Series WSR chain N=20 INV, 50 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: SEU Cross Sections at LET=75MeV*cm2/mg per A-Series WSR Chains. Three Frequencies are shown (100MHz, 50MHz, and 1MHz). Only N=0,N=2, and N=4 can be operated at 100MHz. All WSRs can operate at 50MHz and 1MHz",
+              "page": 57
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 44 bar chart, p.57)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.6e-09,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "A-Series WSR chain N=16 INV, 1 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: SEU Cross Sections at LET=75MeV*cm2/mg per A-Series WSR Chains. Three Frequencies are shown (100MHz, 50MHz, and 1MHz). Only N=0,N=2, and N=4 can be operated at 100MHz. All WSRs can operate at 50MHz and 1MHz",
+              "page": 57
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 44 bar chart, p.57)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.7e-08,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "A-Series WSR chain N=16 INV, 50 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: SEU Cross Sections at LET=75MeV*cm2/mg per A-Series WSR Chains. Three Frequencies are shown (100MHz, 50MHz, and 1MHz). Only N=0,N=2, and N=4 can be operated at 100MHz. All WSRs can operate at 50MHz and 1MHz",
+              "page": 57
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 44 bar chart, p.57)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.2e-09,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "A-Series WSR chain N=8 INV, 1 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: SEU Cross Sections at LET=75MeV*cm2/mg per A-Series WSR Chains. Three Frequencies are shown (100MHz, 50MHz, and 1MHz). Only N=0,N=2, and N=4 can be operated at 100MHz. All WSRs can operate at 50MHz and 1MHz",
+              "page": 57
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 44 bar chart, p.57)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.5e-08,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "A-Series WSR chain N=8 INV, 50 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: SEU Cross Sections at LET=75MeV*cm2/mg per A-Series WSR Chains. Three Frequencies are shown (100MHz, 50MHz, and 1MHz). Only N=0,N=2, and N=4 can be operated at 100MHz. All WSRs can operate at 50MHz and 1MHz",
+              "page": 57
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 44 bar chart, p.57)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8e-09,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "A-Series WSR chain N=4 INV, 1 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: SEU Cross Sections at LET=75MeV*cm2/mg per A-Series WSR Chains. Three Frequencies are shown (100MHz, 50MHz, and 1MHz). Only N=0,N=2, and N=4 can be operated at 100MHz. All WSRs can operate at 50MHz and 1MHz",
+              "page": 57
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 44 bar chart, p.57)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.7e-08,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "A-Series WSR chain N=4 INV, 50 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: SEU Cross Sections at LET=75MeV*cm2/mg per A-Series WSR Chains. Three Frequencies are shown (100MHz, 50MHz, and 1MHz). Only N=0,N=2, and N=4 can be operated at 100MHz. All WSRs can operate at 50MHz and 1MHz",
+              "page": 57
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 44 bar chart, p.57)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6e-08,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "A-Series WSR chain N=4 INV, 100 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: SEU Cross Sections at LET=75MeV*cm2/mg per A-Series WSR Chains. Three Frequencies are shown (100MHz, 50MHz, and 1MHz). Only N=0,N=2, and N=4 can be operated at 100MHz. All WSRs can operate at 50MHz and 1MHz",
+              "page": 57
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 44 bar chart, p.57)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.5e-09,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "A-Series WSR chain N=2 INV, 1 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: SEU Cross Sections at LET=75MeV*cm2/mg per A-Series WSR Chains. Three Frequencies are shown (100MHz, 50MHz, and 1MHz). Only N=0,N=2, and N=4 can be operated at 100MHz. All WSRs can operate at 50MHz and 1MHz",
+              "page": 57
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 44 bar chart, p.57)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.1e-08,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "A-Series WSR chain N=2 INV, 50 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: SEU Cross Sections at LET=75MeV*cm2/mg per A-Series WSR Chains. Three Frequencies are shown (100MHz, 50MHz, and 1MHz). Only N=0,N=2, and N=4 can be operated at 100MHz. All WSRs can operate at 50MHz and 1MHz",
+              "page": 57
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 44 bar chart, p.57)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.3e-08,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "A-Series WSR chain N=2 INV, 100 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: SEU Cross Sections at LET=75MeV*cm2/mg per A-Series WSR Chains. Three Frequencies are shown (100MHz, 50MHz, and 1MHz). Only N=0,N=2, and N=4 can be operated at 100MHz. All WSRs can operate at 50MHz and 1MHz",
+              "page": 57
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 44 bar chart, p.57)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-09,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "A-Series WSR chain N=0, 1 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: SEU Cross Sections at LET=75MeV*cm2/mg per A-Series WSR Chains. Three Frequencies are shown (100MHz, 50MHz, and 1MHz). Only N=0,N=2, and N=4 can be operated at 100MHz. All WSRs can operate at 50MHz and 1MHz",
+              "page": 57
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 44 bar chart, p.57)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.6e-08,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "A-Series WSR chain N=0, 50 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: SEU Cross Sections at LET=75MeV*cm2/mg per A-Series WSR Chains. Three Frequencies are shown (100MHz, 50MHz, and 1MHz). Only N=0,N=2, and N=4 can be operated at 100MHz. All WSRs can operate at 50MHz and 1MHz",
+              "page": 57
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 44 bar chart, p.57)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.1e-08,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "A-Series WSR chain N=0, 100 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: SEU Cross Sections at LET=75MeV*cm2/mg per A-Series WSR Chains. Three Frequencies are shown (100MHz, 50MHz, and 1MHz). Only N=0,N=2, and N=4 can be operated at 100MHz. All WSRs can operate at 50MHz and 1MHz",
+              "page": 57
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 44 bar chart, p.57)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.2e-09,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "B-Series WSR chain N=16 INV, 1 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 45: SEU Cross Sections at LET=75MeV*cm2/mg per B-Series WSR Chains. Four Frequencies are shown (160MHz, 80MHz, 40MHz, and 1MHz). Only N=0 can be operated at 160MHz. Only N=0 and N=8 can be operated at 80MHz. All WSRs can operate at 40MHz and 1MHz.",
+              "page": 58
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 45 bar chart, p.58)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.6e-08,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "B-Series WSR chain N=16 INV, 40 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 45: SEU Cross Sections at LET=75MeV*cm2/mg per B-Series WSR Chains. Four Frequencies are shown (160MHz, 80MHz, 40MHz, and 1MHz). Only N=0 can be operated at 160MHz. Only N=0 and N=8 can be operated at 80MHz. All WSRs can operate at 40MHz and 1MHz.",
+              "page": 58
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 45 bar chart, p.58)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.6e-09,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "B-Series WSR chain N=8 INV, 1 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 45: SEU Cross Sections at LET=75MeV*cm2/mg per B-Series WSR Chains. Four Frequencies are shown (160MHz, 80MHz, 40MHz, and 1MHz). Only N=0 can be operated at 160MHz. Only N=0 and N=8 can be operated at 80MHz. All WSRs can operate at 40MHz and 1MHz.",
+              "page": 58
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 45 bar chart, p.58)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.2e-08,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "B-Series WSR chain N=8 INV, 40 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 45: SEU Cross Sections at LET=75MeV*cm2/mg per B-Series WSR Chains. Four Frequencies are shown (160MHz, 80MHz, 40MHz, and 1MHz). Only N=0 can be operated at 160MHz. Only N=0 and N=8 can be operated at 80MHz. All WSRs can operate at 40MHz and 1MHz.",
+              "page": 58
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 45 bar chart, p.58)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.3e-08,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "B-Series WSR chain N=8 INV, 80 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 45: SEU Cross Sections at LET=75MeV*cm2/mg per B-Series WSR Chains. Four Frequencies are shown (160MHz, 80MHz, 40MHz, and 1MHz). Only N=0 can be operated at 160MHz. Only N=0 and N=8 can be operated at 80MHz. All WSRs can operate at 40MHz and 1MHz.",
+              "page": 58
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 45 bar chart, p.58)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.4e-09,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "B-Series WSR chain N=0, 1 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 45: SEU Cross Sections at LET=75MeV*cm2/mg per B-Series WSR Chains. Four Frequencies are shown (160MHz, 80MHz, 40MHz, and 1MHz). Only N=0 can be operated at 160MHz. Only N=0 and N=8 can be operated at 80MHz. All WSRs can operate at 40MHz and 1MHz.",
+              "page": 58
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 45 bar chart, p.58)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.45e-08,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "B-Series WSR chain N=0, 80 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 45: SEU Cross Sections at LET=75MeV*cm2/mg per B-Series WSR Chains. Four Frequencies are shown (160MHz, 80MHz, 40MHz, and 1MHz). Only N=0 can be operated at 160MHz. Only N=0 and N=8 can be operated at 80MHz. All WSRs can operate at 40MHz and 1MHz.",
+              "page": 58
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 45 bar chart, p.58)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.8e-08,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "B-Series WSR chain N=0, 160 MHz, checkerboard data pattern",
+          "source_quotes": [
+            {
+              "quote": "Figure 45: SEU Cross Sections at LET=75MeV*cm2/mg per B-Series WSR Chains. Four Frequencies are shown (160MHz, 80MHz, 40MHz, and 1MHz). Only N=0 can be operated at 160MHz. Only N=0 and N=8 can be operated at 80MHz. All WSRs can operate at 40MHz and 1MHz.",
+              "page": 58
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 45 bar chart, p.58)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array (200 x 24-bit counters), 120 MHz",
+          "source_quotes": [
+            {
+              "quote": "As shown in Figure 60, as LET increases, the cross sections seem to merge. This is because the ration of SET widths to clock frequency is larger. During 120MHz heavy ion tests upsets were observed at LET=2.8MeV*cm2/mg. This is the lowest LETth ever recorded.",
+              "page": 68
+            },
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [],
+          "confidence": "high"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.2e-11,
+          "xs_at_let_mev_cm2_mg": 8.6,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 30 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.5e-11,
+          "xs_at_let_mev_cm2_mg": 12.2,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 30 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.8e-10,
+          "xs_at_let_mev_cm2_mg": 17.2,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 30 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-09,
+          "xs_at_let_mev_cm2_mg": 28.8,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 30 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.9e-09,
+          "xs_at_let_mev_cm2_mg": 40.7,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 30 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.8e-09,
+          "xs_at_let_mev_cm2_mg": 53.1,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 30 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.4e-08,
+          "xs_at_let_mev_cm2_mg": 75.1,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 30 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.5e-11,
+          "xs_at_let_mev_cm2_mg": 8.6,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 60 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.4e-10,
+          "xs_at_let_mev_cm2_mg": 12.2,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 60 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4e-10,
+          "xs_at_let_mev_cm2_mg": 17.2,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 60 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.5e-09,
+          "xs_at_let_mev_cm2_mg": 28.8,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 60 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8e-09,
+          "xs_at_let_mev_cm2_mg": 40.7,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 60 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.8e-08,
+          "xs_at_let_mev_cm2_mg": 53.1,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 60 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.5e-12,
+          "xs_at_let_mev_cm2_mg": 2.8,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 120 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.5e-11,
+          "xs_at_let_mev_cm2_mg": 8.6,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 120 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-10,
+          "xs_at_let_mev_cm2_mg": 12.2,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 120 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-09,
+          "xs_at_let_mev_cm2_mg": 17.2,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 120 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.5e-09,
+          "xs_at_let_mev_cm2_mg": 28.8,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 120 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.4e-08,
+          "xs_at_let_mev_cm2_mg": 53.1,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 120 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.5e-08,
+          "xs_at_let_mev_cm2_mg": 75.1,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 counter array, 120 MHz, mean over all 4800 counter bits",
+          "source_quotes": [
+            {
+              "quote": "Figure 60: Counter SEU Cross Sections 30MHz-120MHz. LETth at 120MHz was observed to be <2.8MeV*cm2/mg",
+              "page": 68
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 60, p.68)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 50.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Global routing (clock / reset / enable trees); DUT1 and DUT2",
+          "source_quotes": [
+            {
+              "quote": "Global route upsets were observed at LET>50MeV*cm2/mg. The probability was very low. More testing is suggested to hone in on actual rates.",
+              "page": 75
+            }
+          ],
+          "flags": [
+            "'observed at LET>50' read as: no global-route upsets below 50 MeV*cm2/mg; the next tabulated effective LET above 50 is 53.1, so the true onset lies between 40.73 and 53.1",
+            "no cross-section given for global-route upsets"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.9e-08,
+          "xs_at_let_mev_cm2_mg": 28.8,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT1 embedded block SRAM (4 x 4K x 8), all data patterns (dynamic all-patterns, static 00, static AA, static count) statistically equivalent",
+          "source_quotes": [
+            {
+              "quote": "Figure 68: SEU Error Cross Sections. Static and dynamic memory reads were evaluated for several patterns for memory structures with and without EDAC controls",
+              "page": 75
+            },
+            {
+              "quote": "Figure 68 illustrates that the memory bit-cell SEU cross sections over all data patterns were statistically equivalent. Dynamic tests consisted of read-write-modify cycles. Regarding memory cell SEU-cross sections, there was no statistical difference between dynamic memory operations during DUT irradiation versus static memory operation.",
+              "page": 76
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 68, p.75)",
+            "the static/dynamic pattern curves overlie one another in Fig. 68; a single value is read for the overlapping set"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.8e-08,
+          "xs_at_let_mev_cm2_mg": 53.1,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT1 embedded block SRAM (4 x 4K x 8), all data patterns (dynamic all-patterns, static 00, static AA, static count) statistically equivalent",
+          "source_quotes": [
+            {
+              "quote": "Figure 68: SEU Error Cross Sections. Static and dynamic memory reads were evaluated for several patterns for memory structures with and without EDAC controls",
+              "page": 75
+            },
+            {
+              "quote": "Figure 68 illustrates that the memory bit-cell SEU cross sections over all data patterns were statistically equivalent. Dynamic tests consisted of read-write-modify cycles. Regarding memory cell SEU-cross sections, there was no statistical difference between dynamic memory operations during DUT irradiation versus static memory operation.",
+              "page": 76
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 68, p.75)",
+            "the static/dynamic pattern curves overlie one another in Fig. 68; a single value is read for the overlapping set"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.3e-08,
+          "xs_at_let_mev_cm2_mg": 75.1,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT1 embedded block SRAM (4 x 4K x 8), all data patterns (dynamic all-patterns, static 00, static AA, static count) statistically equivalent",
+          "source_quotes": [
+            {
+              "quote": "Figure 68: SEU Error Cross Sections. Static and dynamic memory reads were evaluated for several patterns for memory structures with and without EDAC controls",
+              "page": 75
+            },
+            {
+              "quote": "Figure 68 illustrates that the memory bit-cell SEU cross sections over all data patterns were statistically equivalent. Dynamic tests consisted of read-write-modify cycles. Regarding memory cell SEU-cross sections, there was no statistical difference between dynamic memory operations during DUT irradiation versus static memory operation.",
+              "page": 76
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 68, p.75)",
+            "the static/dynamic pattern curves overlie one another in Fig. 68; a single value is read for the overlapping set"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.4e-07,
+          "xs_at_let_mev_cm2_mg": 28.8,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT1 embedded EDAC (SECDED) circuitry on block memory; EDAC becomes stuck and can no longer correct data",
+          "source_quotes": [
+            {
+              "quote": "Figure 68: SEU Error Cross Sections. Static and dynamic memory reads were evaluated for several patterns for memory structures with and without EDAC controls",
+              "page": 75
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 68 'EDAC SEFI' series, p.75)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-07,
+          "xs_at_let_mev_cm2_mg": 40.7,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT1 embedded EDAC (SECDED) circuitry on block memory; EDAC becomes stuck and can no longer correct data",
+          "source_quotes": [
+            {
+              "quote": "Figure 68: SEU Error Cross Sections. Static and dynamic memory reads were evaluated for several patterns for memory structures with and without EDAC controls",
+              "page": 75
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 68 'EDAC SEFI' series, p.75)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.9e-07,
+          "xs_at_let_mev_cm2_mg": 53.1,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT1 embedded EDAC (SECDED) circuitry on block memory; EDAC becomes stuck and can no longer correct data",
+          "source_quotes": [
+            {
+              "quote": "Figure 68: SEU Error Cross Sections. Static and dynamic memory reads were evaluated for several patterns for memory structures with and without EDAC controls",
+              "page": 75
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 68 'EDAC SEFI' series, p.75)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.5e-07,
+          "xs_at_let_mev_cm2_mg": 75.1,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT1 embedded EDAC (SECDED) circuitry on block memory; EDAC becomes stuck and can no longer correct data",
+          "source_quotes": [
+            {
+              "quote": "Figure 68: SEU Error Cross Sections. Static and dynamic memory reads were evaluated for several patterns for memory structures with and without EDAC controls",
+              "page": 75
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 68 'EDAC SEFI' series, p.75)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 30.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT1 embedded EDAC circuitry on block memory",
+          "source_quotes": [
+            {
+              "quote": "The LET threshold for EDAC SEFI rates is greater than 30MeV*cm2/mg. This evaluation will be verified by further testing.",
+              "page": 77
+            },
+            {
+              "quote": "For LET > 20MeV*cm2/mg, EDAC SEFI’s also occurred. An EDAC SEFI pertains to the event of the EDAC circuitry becoming stuck in a state where it can not correct data and eventually corrupts good data. EDAC SEFIs at LETs>20MeV*cm2/mg were significant",
+              "page": 76
+            }
+          ],
+          "flags": [
+            "CONTRADICTION: conclusions (p.77) say EDAC SEFI LET threshold > 30 MeV*cm2/mg; results section (p.76) says EDAC SEFIs occurred for LET > 20 MeV*cm2/mg. Primary value taken from the conclusions."
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.8e-12,
+          "xs_at_let_mev_cm2_mg": 8.6,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT1 block memory, dynamic (read-modify-write) operation, multiple-bit upsets per address through the embedded SECDED EDAC",
+          "source_quotes": [
+            {
+              "quote": "Figure 68: SEU Error Cross Sections. Static and dynamic memory reads were evaluated for several patterns for memory structures with and without EDAC controls",
+              "page": 75
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 68 'Dynamic EDAC MBU' series, p.75)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.2e-11,
+          "xs_at_let_mev_cm2_mg": 28.8,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT1 block memory, dynamic (read-modify-write) operation, multiple-bit upsets per address through the embedded SECDED EDAC",
+          "source_quotes": [
+            {
+              "quote": "Figure 68: SEU Error Cross Sections. Static and dynamic memory reads were evaluated for several patterns for memory structures with and without EDAC controls",
+              "page": 75
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 68 'Dynamic EDAC MBU' series, p.75)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3e-10,
+          "xs_at_let_mev_cm2_mg": 40.7,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT1 block memory, dynamic (read-modify-write) operation, multiple-bit upsets per address through the embedded SECDED EDAC",
+          "source_quotes": [
+            {
+              "quote": "Figure 68: SEU Error Cross Sections. Static and dynamic memory reads were evaluated for several patterns for memory structures with and without EDAC controls",
+              "page": 75
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 68 'Dynamic EDAC MBU' series, p.75)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8e-10,
+          "xs_at_let_mev_cm2_mg": 53.1,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT1 block memory, dynamic (read-modify-write) operation, multiple-bit upsets per address through the embedded SECDED EDAC",
+          "source_quotes": [
+            {
+              "quote": "Figure 68: SEU Error Cross Sections. Static and dynamic memory reads were evaluated for several patterns for memory structures with and without EDAC controls",
+              "page": 75
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 68 'Dynamic EDAC MBU' series, p.75)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.4e-10,
+          "xs_at_let_mev_cm2_mg": 58.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT1 block memory, dynamic (read-modify-write) operation, multiple-bit upsets per address through the embedded SECDED EDAC",
+          "source_quotes": [
+            {
+              "quote": "Figure 68: SEU Error Cross Sections. Static and dynamic memory reads were evaluated for several patterns for memory structures with and without EDAC controls",
+              "page": 75
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 68 'Dynamic EDAC MBU' series, p.75)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.5e-10,
+          "xs_at_let_mev_cm2_mg": 75.1,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT1 block memory, dynamic (read-modify-write) operation, multiple-bit upsets per address through the embedded SECDED EDAC",
+          "source_quotes": [
+            {
+              "quote": "Figure 68: SEU Error Cross Sections. Static and dynamic memory reads were evaluated for several patterns for memory structures with and without EDAC controls",
+              "page": 75
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 68 'Dynamic EDAC MBU' series, p.75)"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT1 block memory MBU per address, dynamic read-modify-write",
+          "source_quotes": [
+            {
+              "quote": "With dynamic testing, multiple bit failures (MBUs) per address did occur at 8.5MeVcm2/mg. Because the EDAC structures are Single Error Correct Double Error Detect (SECDED), memory reads that utilized the embedded EDAC structures had failures. No testing was performed below 8.5MeV*cm2/mg, therefore no on-set for memory MBU and EDAC failure has been determined.",
+              "page": 76
+            }
+          ],
+          "flags": [
+            "MBUs seen at the lowest LET tested (8.5); true onset not determined"
+          ],
+          "confidence": "high"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-07,
+          "xs_at_let_mev_cm2_mg": 8.6,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 embedded (non-hardened) FIFO memories, 16 MHz",
+          "source_quotes": [
+            {
+              "quote": "Figure 69: Embedded FIFO SEU Cross Sections. Upsets appear to be near saturation for LET>30MeV*cm2/mg",
+              "page": 76
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 69, p.76)",
+            "Fig. 69 y-axis is mislabelled 'SEU Cross Section (cm2/mg)'; the quantity is a cross-section in cm2 (per embedded FIFO / per device), not per mg",
+            "caption says 'Upsets appear to be near saturation for LET>30MeV*cm2/mg' but no fit and no stated saturated value, so saturated_xs_cm2 left null per v2.6"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.3e-06,
+          "xs_at_let_mev_cm2_mg": 12.2,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 embedded (non-hardened) FIFO memories, 16 MHz",
+          "source_quotes": [
+            {
+              "quote": "Figure 69: Embedded FIFO SEU Cross Sections. Upsets appear to be near saturation for LET>30MeV*cm2/mg",
+              "page": 76
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 69, p.76)",
+            "Fig. 69 y-axis is mislabelled 'SEU Cross Section (cm2/mg)'; the quantity is a cross-section in cm2 (per embedded FIFO / per device), not per mg",
+            "caption says 'Upsets appear to be near saturation for LET>30MeV*cm2/mg' but no fit and no stated saturated value, so saturated_xs_cm2 left null per v2.6"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.05e-06,
+          "xs_at_let_mev_cm2_mg": 28.8,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 embedded (non-hardened) FIFO memories, 16 MHz",
+          "source_quotes": [
+            {
+              "quote": "Figure 69: Embedded FIFO SEU Cross Sections. Upsets appear to be near saturation for LET>30MeV*cm2/mg",
+              "page": 76
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 69, p.76)",
+            "Fig. 69 y-axis is mislabelled 'SEU Cross Section (cm2/mg)'; the quantity is a cross-section in cm2 (per embedded FIFO / per device), not per mg",
+            "caption says 'Upsets appear to be near saturation for LET>30MeV*cm2/mg' but no fit and no stated saturated value, so saturated_xs_cm2 left null per v2.6"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.9e-06,
+          "xs_at_let_mev_cm2_mg": 40.7,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 embedded (non-hardened) FIFO memories, 16 MHz",
+          "source_quotes": [
+            {
+              "quote": "Figure 69: Embedded FIFO SEU Cross Sections. Upsets appear to be near saturation for LET>30MeV*cm2/mg",
+              "page": 76
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 69, p.76)",
+            "Fig. 69 y-axis is mislabelled 'SEU Cross Section (cm2/mg)'; the quantity is a cross-section in cm2 (per embedded FIFO / per device), not per mg",
+            "caption says 'Upsets appear to be near saturation for LET>30MeV*cm2/mg' but no fit and no stated saturated value, so saturated_xs_cm2 left null per v2.6"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.2e-06,
+          "xs_at_let_mev_cm2_mg": 53.1,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 embedded (non-hardened) FIFO memories, 16 MHz",
+          "source_quotes": [
+            {
+              "quote": "Figure 69: Embedded FIFO SEU Cross Sections. Upsets appear to be near saturation for LET>30MeV*cm2/mg",
+              "page": 76
+            }
+          ],
+          "flags": [
+            "figure-derived: value read off plot to 2 significant figures (Fig. 69, p.76)",
+            "Fig. 69 y-axis is mislabelled 'SEU Cross Section (cm2/mg)'; the quantity is a cross-section in cm2 (per embedded FIFO / per device), not per mg",
+            "caption says 'Upsets appear to be near saturation for LET>30MeV*cm2/mg' but no fit and no stated saturated value, so saturated_xs_cm2 left null per v2.6"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 embedded (non-hardened) FIFO control logic: address counter disturbance, FULL flag stuck low, EMPTY flag stuck low; all correctable by reset",
+          "source_quotes": [
+            {
+              "quote": "The most significant observation from the current point of analysis is that the embedded FIFO memories have observed SEFIs at all LETs and tests. The following list SEFI types:\n   Address counter disturbed hence data is lost\n   FULL flag becomes stuck low and never activates as expected\n   Empty flag becomes stuck low and never activates as expected",
+              "page": 76
+            }
+          ],
+          "flags": [
+            "'SEFIs at all LETs' — 8.6 MeV*cm2/mg is the lowest LET at which FIFO data appear in Fig. 69, so the threshold is at or below that; no onset determined",
+            "no SEFI cross-section published for the FIFO"
+          ],
+          "confidence": "low"
+        },
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 75.09,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT2 custom FIFO controls implemented in the LTMR-hardened user fabric (AFIFO with custom controls and SFIFO)",
+          "source_quotes": [
+            {
+              "quote": "Full and Empty SEFIs were not observed in the FIFOs that were implemented in the LTMR’d hardened fabric.",
+              "page": 76
+            }
+          ],
+          "flags": [
+            "applies to FULL/EMPTY flag SEFIs only; 'all LETs' taken as up to the highest effective LET tested (75.09 MeV*cm2/mg)"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 37.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "Actel RTAX-S/SL datasheet bit error rate, derived from shift-register SEE data (vendor-cited, not measured here)",
+          "source_quotes": [
+            {
+              "quote": "The Actel datasheet lists a bit error rate <10-10. This SEU rate is based off of shift register SEE data with LET thresholds > 37MeV*cm2/mg. This does not correspond to the results of this study.",
+              "page": 77
+            }
+          ],
+          "flags": [
+            "the quoted '<1e-10' is an error RATE (errors/bit-day), not a cross-section, so no cross-section field is populated",
+            "this document's own measurements contradict the vendor threshold: LETth < 5.6 for N=0 WSR and < 2.8 for counters at 120 MHz"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "ALL cross-sections in this report are published only as plots (Figures 43-69); no numeric cross-section table exists in the document. Every cross-section record here is figure-derived to 2 significant figures with confidence 'low'.",
+        "B-Series DUT2 is marked RTAX2000SL, a different (low-power) orderable part from the RTAX2000S of the other three DUTs; results are reported by A-Series/B-Series, not by S vs SL, so both are merged into this one parts[] entry",
+        "Test conditions: room temperature, 3.3 V I/O and 1.5 V core, operating frequency 15 MHz to 150 MHz (individual figures cite 1 MHz to 160 MHz), flux 1e4 to 2e5 particles/cm2/s, all runs to 1e7 p/cm2",
+        "Ions and effective LETs (Table 28, p.50): He 0.016; Ne 2.8/3.96/5.6; Ar 8.5/12.6; Cu 12.1/17.8; Kr 28.7/40.73; Xe 52.7/75.09 MeV*cm2/mg. Figure axes use slightly different roundings (8.6, 12.2, 17.2, 28.8, 40.7, 53.1, 75.1) which have been kept as printed on the figures.",
+        "Figure 43 is captioned '160MHz N=0 WSR' without naming the series; Table 6 (A-Series) and Table 7 (B-Series) both allow N=0 at 120-160 MHz, so the series is ambiguous",
+        "no TID and no displacement-damage testing in this document"
+      ],
+      "notes": "Phase-I heavy-ion SEE characterisation of four DUT designs: windowed shift registers (WSRs) with 0-20 inverters between DFFs, a 200 x 24-bit counter array, four 4K x 8 embedded block memories (two with embedded EDAC/scrub), and four embedded FIFOs (two unhardened AFIFO, one AFIFO with custom LTMR controls, one SFIFO with LTMR controls). Tests span December 2009, May 2010, August 2010 and December 2010."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "parts_claimed_by_index = 1 and one merged parts[] entry is emitted, but the document actually irradiated two orderable variants: RTAX2000S (A-Series DUT1/DUT2, B-Series DUT1) and RTAX2000SL (B-Series DUT2). They are merged because all results are reported by series, never split by S vs SL.",
+      "Every cross-section in the document is figure-only; there is no numeric results table anywhere in the 78 pages. All cross-section records carry confidence 'low' and a figure-derived flag.",
+      "Contradiction recorded: EDAC SEFI LET threshold given as >30 MeV*cm2/mg in the conclusions (p.77) and >20 MeV*cm2/mg in the results (p.76).",
+      "Mutually exclusive readings recorded for see[0] (no SEL to LET 74.5) and see[1] (progressive core-current increase from LET 8.6): they describe the same runs and must not be counted as two independent findings.",
+      "Figures 46-48, 51-59, 61-63, 65-67 contain further cross-section points (additional LETs, data patterns, inverter-vs-buffer comparisons, counter-bit bins, A-vs-B series routing comparisons) that were not individually digitised; the extracted set covers the full LET sweep for the N=0 WSR and the counters, the full frequency/N matrix at LET=75, and every memory/FIFO/EDAC series."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

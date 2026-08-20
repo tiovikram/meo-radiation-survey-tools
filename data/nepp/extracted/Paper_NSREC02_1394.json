@@ -1,0 +1,435 @@
+{
+  "document": {
+    "reference": "Paper_NSREC02_1394.pdf",
+    "title": "Test Methodology for Characterizing the SEE Response of a Commercial IEEE 1394 Serial Bus (FireWire)",
+    "date": "2002",
+    "document_number": "Paper_NSREC02_1394",
+    "authors": [
+      "C. Seidleck",
+      "S. Buchner",
+      "H. Kim",
+      "P. W. Marshall",
+      "K. LaBel"
+    ],
+    "test_facility": null,
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "TSB12LV26PZT",
+      "manufacturer": "Texas Instruments",
+      "function": "IEEE 1394 (FireWire) link layer / transaction layer controller (OHCI), on TSBKOHCI403 development board",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 3.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 0.0003,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": 2.5,
+            "w": 30.0,
+            "s": 1.1
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "LINK chip, ASYNCHRONOUS mode. 'Soft' errors (SEUs) in the 42 of 102 OHCI registers and 21 of 22 PCI registers that were monitored, plus the FIFO. Weibull fit y = 0.0003*(1-exp(-((x-2.5)/30)^1.1)) from the Figure 5 legend; sigma_sat 3e-4 cm2/device, LETth 2.5, W 30, s 1.1. The narrative separately states the SEU LET threshold was 'below 3 MeV.cm2/mg', which is the upper_bound recorded here. Effective LET varied 0 to ~60 MeV.cm2/mg.",
+          "source_quotes": [
+            {
+              "quote": "Figure 1 shows the cross-section for soft errors as a function of ion LET for both isochronous and asynchronous modes when the link was irradiated. The LET threshold for soft errors in the link running both asynchronous and isochronous modes was below 3 MeV.cm2/mg. These SEUs occurred only in the 21 PCI and 42 OHCI registers monitored as well as in the FIFO. Because the registers on the physical chip were not monitored, it was not possible to construct a curve of SEU cross-section as a function of ion effective LET.",
+              "page": 4
+            },
+            {
+              "quote": "Figure 5. Cross-section per device for \"soft\" errors as a function of ion effective LET for the link. Included are Weibull fits to the data.  Legend: eqn: y=0.0003*(1-exp(-((x-2.5)/30)^1.1)) ; eqn: y=0.0001*(1-exp(-((x-2.5)/30)^1.15)) ; Isochronous ; Asynchronous",
+              "page": 4
+            },
+            {
+              "quote": "Figure 5 shows that the LET threshold for SEUs was below 3 MeV.cm2/mg, which is lower than the LET threshold for SEFIs (3 - 4.2 MeV.cm2/mg). Evidently, the more SEU sensitive registers are those that do not result in SEFIs. Also the SEU cross-section for the asynchronous mode exceeds that for the isochronous mode, a not surprising result given the more complicated nature of asynchronous transmissions.",
+              "page": 6
+            },
+            {
+              "quote": "Testing was done for both asynchronous and isochronous modes. For both modes, the contents of 42 of the 102 OHCI and 21 of the 22 PCI registers in the DUT computer's Link chip were polled. The remaining registers were too volatile to monitor, as were all the registers in the physical layer chip.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 3.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 0.0001,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": 2.5,
+            "w": 30.0,
+            "s": 1.15
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "LINK chip, ISOCHRONOUS mode. Weibull fit y = 0.0001*(1-exp(-((x-2.5)/30)^1.15)) from the Figure 5 legend; sigma_sat 1e-4 cm2/device, LETth 2.5, W 30, s 1.15. Same monitored register set as the asynchronous record. The narrative states the SEU LET threshold was 'below 3 MeV.cm2/mg' for BOTH modes.",
+          "source_quotes": [
+            {
+              "quote": "Figure 1 shows the cross-section for soft errors as a function of ion LET for both isochronous and asynchronous modes when the link was irradiated. The LET threshold for soft errors in the link running both asynchronous and isochronous modes was below 3 MeV.cm2/mg. These SEUs occurred only in the 21 PCI and 42 OHCI registers monitored as well as in the FIFO. Because the registers on the physical chip were not monitored, it was not possible to construct a curve of SEU cross-section as a function of ion effective LET.",
+              "page": 4
+            },
+            {
+              "quote": "Figure 5. Cross-section per device for \"soft\" errors as a function of ion effective LET for the link. Included are Weibull fits to the data.  Legend: eqn: y=0.0003*(1-exp(-((x-2.5)/30)^1.1)) ; eqn: y=0.0001*(1-exp(-((x-2.5)/30)^1.15)) ; Isochronous ; Asynchronous",
+              "page": 4
+            },
+            {
+              "quote": "Figure 5 shows that the LET threshold for SEUs was below 3 MeV.cm2/mg, which is lower than the LET threshold for SEFIs (3 - 4.2 MeV.cm2/mg). Evidently, the more SEU sensitive registers are those that do not result in SEFIs. Also the SEU cross-section for the asynchronous mode exceeds that for the isochronous mode, a not surprising result given the more complicated nature of asynchronous transmissions.",
+              "page": 6
+            },
+            {
+              "quote": "Testing was done for both asynchronous and isochronous modes. For both modes, the contents of 42 of the 102 OHCI and 21 of the 22 PCI registers in the DUT computer's Link chip were polled. The remaining registers were too volatile to monitor, as were all the registers in the physical layer chip.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 3.0,
+          "let_threshold_upper_mev_cm2_mg": 4.2,
+          "saturated_xs_cm2": 6e-05,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": 2.0,
+            "w": 20.0,
+            "s": 1.15
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "LINK chip, ASYNCHRONOUS mode. All nine categories of SEFI counted as one. Weibull fit y = 6e-5*(1-exp(-((x-2)/20)^1.15)) from the Figure 6 legend; sigma_sat 6e-5 cm2/device, LETth 2, W 20, s 1.15. The narrative brackets the SEFI LET threshold at 3-4.2 MeV.cm2/mg, and the abstract states 'below 4'.",
+          "source_quotes": [
+            {
+              "quote": "Figure 6 shows the SEFI cross-section as a function of ion effective LET for the link. All the different kinds of SEFIs are counted as one type because the lack of statistics on each type would give very poor quality curves. Treating all the SEFIs as one results in a relatively smooth curve that can easily be fit with a Weibull function for use in SEFI rate predictions. As for the case of SEUs, the SEFI cross-section is greater when running in asynchronous than in isochronous mode. The very low LET threshold for SEFIs (below 4 MeV.cm2/mg) suggests that this implementation of the IEEE 1394 bus is not suitable for space applications.",
+              "page": 6
+            },
+            {
+              "quote": "Figure 6. SEFI cross-section per device as a function of ion effective LET for the link chip.  Legend: y=6e-5*(1-exp(-((x-2)/20)^1.15)) ; y=2e-5*(1-exp(-((x-2)/40)^0.645)) ; Isochronous ; Asynchronous",
+              "page": 5
+            },
+            {
+              "quote": "Figure 5 shows that the LET threshold for SEUs was below 3 MeV.cm2/mg, which is lower than the LET threshold for SEFIs (3 - 4.2 MeV.cm2/mg). Evidently, the more SEU sensitive registers are those that do not result in SEFIs. Also the SEU cross-section for the asynchronous mode exceeds that for the isochronous mode, a not surprising result given the more complicated nature of asynchronous transmissions.",
+              "page": 6
+            },
+            {
+              "quote": "The measured SEFI LET threshold of below 4 MeV.cm2/mg is sufficiently low to render this part in its current form unsuitable for use in a space radiation environment.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 3.0,
+          "let_threshold_upper_mev_cm2_mg": 4.2,
+          "saturated_xs_cm2": 2e-05,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": 2.0,
+            "w": 40.0,
+            "s": 0.645
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "LINK chip, ISOCHRONOUS mode. All nine categories of SEFI counted as one. Weibull fit y = 2e-5*(1-exp(-((x-2)/40)^0.645)) from the Figure 6 legend; sigma_sat 2e-5 cm2/device, LETth 2, W 40, s 0.645. The narrative brackets the SEFI LET threshold at 3-4.2 MeV.cm2/mg for the link chip.",
+          "source_quotes": [
+            {
+              "quote": "Figure 6 shows the SEFI cross-section as a function of ion effective LET for the link. All the different kinds of SEFIs are counted as one type because the lack of statistics on each type would give very poor quality curves. Treating all the SEFIs as one results in a relatively smooth curve that can easily be fit with a Weibull function for use in SEFI rate predictions. As for the case of SEUs, the SEFI cross-section is greater when running in asynchronous than in isochronous mode. The very low LET threshold for SEFIs (below 4 MeV.cm2/mg) suggests that this implementation of the IEEE 1394 bus is not suitable for space applications.",
+              "page": 6
+            },
+            {
+              "quote": "Figure 6. SEFI cross-section per device as a function of ion effective LET for the link chip.  Legend: y=6e-5*(1-exp(-((x-2)/20)^1.15)) ; y=2e-5*(1-exp(-((x-2)/40)^0.645)) ; Isochronous ; Asynchronous",
+              "page": 5
+            },
+            {
+              "quote": "Figure 5 shows that the LET threshold for SEUs was below 3 MeV.cm2/mg, which is lower than the LET threshold for SEFIs (3 - 4.2 MeV.cm2/mg). Evidently, the more SEU sensitive registers are those that do not result in SEFIs. Also the SEU cross-section for the asynchronous mode exceeds that for the isochronous mode, a not surprising result given the more complicated nature of asynchronous transmissions.",
+              "page": 6
+            },
+            {
+              "quote": "The measured SEFI LET threshold of below 4 MeV.cm2/mg is sufficiently low to render this part in its current form unsuitable for use in a space radiation environment.",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "LEGEND-PAIRING AMBIGUITY (drives the 'low' confidence). Figures 5 and 6 list their two Weibull equations as one legend block and their two data-symbol labels ('Isochronous', 'Asynchronous') as a second block, so the equations are not positionally paired with the mode labels. The assignment used here comes from the NARRATIVE, which states twice that the asynchronous cross section EXCEEDS the isochronous one ('the SEU cross-section for the asynchronous mode exceeds that for the isochronous mode'; 'the SEFI cross-section is greater when running in asynchronous than in isochronous mode'), and from the plotted curves, where the upper curve tracks the circle symbols. Asynchronous therefore gets the larger sigma_sat in each pair (3e-4 vs 1e-4 for SEU; 6e-5 vs 2e-5 for SEFI). If the legend is instead read in listed order, the two assignments in each figure swap.",
+        "The Weibull sigma_sat values are FITTED asymptotes read from the printed equations, not measured plateaux. Per the v2.6 clarification they belong in saturated_xs_cm2, but the SEU data in Fig. 5 still appear to be rising at the highest LET (~60) and the fits are the paper's own, not independently validated.",
+        "The Weibull LETth parameters (2.5 for SEU, 2.0 for SEFI) come from the fit equations and are LOWER than the narrative thresholds ('below 3' for SEU, '3 - 4.2' for SEFI). Both are recorded: the fit parameter in weibull.l0 and the narrative bracket in let_threshold_mev_cm2_mg / let_threshold_upper_mev_cm2_mg.",
+        "Internal inconsistency on the SEFI threshold: the discussion says '3 - 4.2 MeV.cm2/mg', the same section later says 'below 4 MeV.cm2/mg', and the abstract says 'below 4 MeV.cm2/mg'. The 3-4.2 bracket is recorded as the primary value.",
+        "Figure numbering error in the paper: the text says 'Figure 1 shows the cross-section for soft errors as a function of ion LET', but the figure it describes is captioned Figure 5.",
+        "No SEU data exist for the physical chip: 'Because the registers on the physical chip were not monitored, it was not possible to construct a curve of SEU cross-section as a function of ion effective LET.' A null SEU entry for the PHY is therefore correct, not a gap.",
+        "Board current increases from 18 mA to 44 mA accompanied some soft errors and sometimes occurred with no error at all. The paper does not know the cause: 'It could have been due to a mini-latch that had no effect on communications, or it could be due to a change in the operating conditions that did not manifest itself in any other way.' No SEL record is emitted because the paper does not identify these as latchup.",
+        "The abstract says the bus 'was tested with heavy ions and protons', but NO proton results appear anywhere in the paper - every figure and every threshold is heavy-ion. All proton fields are null.",
+        "No fluences, event counts, ion species, energies or facility are stated anywhere in the paper, so no cross section can be independently checked and no limiting cross section can be derived.",
+        "No TID or displacement damage testing in this document."
+      ],
+      "notes": "The link chip carries the OHCI, PCI and FIFO registers. 42 of 102 OHCI and 21 of 22 PCI registers were polled; the rest were too volatile to monitor. Some FIFO SEUs were identified from upsets in quadlet padding bits that could not have come from a register. Nine distinct SEFI categories were defined by the recovery action required, from restarting the software loop (step 1) up to cold-rebooting both the CNTRL and DUT computers (step 9); SEFI types 3 and 7 originated ONLY in the link chip. At low LET (2-10 MeV.cm2/mg) the common SEFIs were the easily recovered types 1-3; above 10 MeV.cm2/mg a greater proportion required rebooting one or both computers, with no explanation offered. Board current was monitored via a PCI bus isolation card and a digital multimeter."
+    },
+    {
+      "part_number": "TSB41AB3PFP",
+      "manufacturer": "Texas Instruments",
+      "function": "IEEE 1394 (FireWire) physical layer transceiver, on TSBKOHCI403 development board",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0005,
+          "xs_at_let_mev_cm2_mg": 55.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "PHYSICAL layer chip, ASYNCHRONOUS mode. Cross section read off Figure 7 near the top of the asynchronous (square-symbol) data at an effective LET of approximately 55 MeV.cm2/mg. FIGURE-DERIVED, 2 significant figures. All nine SEFI categories counted as one; the paper made no Weibull fit to these data because the statistics were poor.",
+          "source_quotes": [
+            {
+              "quote": "Figure 7. SEFI cross-section per device as a function of ion effective LET for the physical chip.",
+              "page": 5
+            },
+            {
+              "quote": "Figure 7 shows the SEFI cross-section as a function of ion effective LET for the physical chip. As for Figure 6, all the SEFIs are treated as one, but the statistics are not as good. Therefore, no attempt was made to fit a Weibull function to the data. The data in the figure indicate that the cross-sections for the physical chip running asynchronous and isochronous modes are comparable over the entire LET range.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0007,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "PHYSICAL layer chip, ISOCHRONOUS mode. Cross section read off Figure 7 at the highest effective LET plotted, approximately 75 MeV.cm2/mg (circle symbol). FIGURE-DERIVED, 2 significant figures. The paper states the asynchronous and isochronous cross sections for the PHY are comparable over the entire LET range.",
+          "source_quotes": [
+            {
+              "quote": "Figure 7. SEFI cross-section per device as a function of ion effective LET for the physical chip.",
+              "page": 5
+            },
+            {
+              "quote": "Figure 7 shows the SEFI cross-section as a function of ion effective LET for the physical chip. As for Figure 6, all the SEFIs are treated as one, but the statistics are not as good. Therefore, no attempt was made to fit a Weibull function to the data. The data in the figure indicate that the cross-sections for the physical chip running asynchronous and isochronous modes are comparable over the entire LET range.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-06,
+          "xs_at_let_mev_cm2_mg": 4.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "PHYSICAL layer chip, lowest-LET SEFI points on Figure 7, at an effective LET of approximately 4 MeV.cm2/mg. FIGURE-DERIVED, 2 significant figures; the asynchronous and isochronous points overlap here at roughly 2e-6 to 3e-6 cm2/device. This is the empirical low-LET end of the PHY SEFI curve.",
+          "source_quotes": [
+            {
+              "quote": "Figure 7. SEFI cross-section per device as a function of ion effective LET for the physical chip.",
+              "page": 5
+            },
+            {
+              "quote": "Figure 7 shows the SEFI cross-section as a function of ion effective LET for the physical chip. As for Figure 6, all the SEFIs are treated as one, but the statistics are not as good. Therefore, no attempt was made to fit a Weibull function to the data. The data in the figure indicate that the cross-sections for the physical chip running asynchronous and isochronous modes are comparable over the entire LET range.",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "ALL three PHY cross sections are FIGURE-DERIVED from Figure 7 on PDF page 5, read off a log axis spanning 1e-6 to 1e-3 with an x-axis of 0-80 MeV.cm2/mg. Values are given to 2 significant figures per the v2.1 addendum and carry confidence 'low'. No numeric table of PHY cross sections exists anywhere in the paper.",
+        "The paper made NO Weibull fit to the PHY data ('the statistics are not as good. Therefore, no attempt was made to fit a Weibull function to the data'), so weibull fields are null and no saturated cross section is claimed - the plotted points do not clearly plateau.",
+        "No LET threshold is stated separately for the physical chip. The narrative bracket of '3 - 4.2 MeV.cm2/mg' for SEFIs is written about SEFIs generally, immediately after discussing the link chip, so it is NOT attributed to the PHY here. The lowest LET at which PHY SEFIs were plotted is about 3-4 MeV.cm2/mg, which is consistent with but not the same as a stated threshold.",
+        "Registers on the physical chip were NOT monitored for SEUs at all, so the absence of PHY SEU data is a deliberate limitation of the experiment: 'The remaining registers on the link chip as well as all the registers on the physical chip were not checked for SEUs. This does not imply that SEUs did not occur in those registers or that they had no effect, only that they were not recorded as soft errors.'",
+        "SEFI types 4 and 5 (power-cycle the CNTRL computer; disconnect/reconnect the 1394 cable) originated ONLY in the physical chip. Table IV also shows the SEFI type mix depends on transmission mode for the PHY: rebooting the DUT alone was never necessary in asynchronous mode, while resending a data solicit packet was never effective in isochronous mode.",
+        "No fluences, event counts, ion species, energies or facility are stated anywhere in the paper.",
+        "No TID or displacement damage testing in this document."
+      ],
+      "notes": "The physical layer chip provides the interface between the link layer and the cable. For heavy-ion testing the plastic over both the link and physical chips was etched away so ions could reach the sensitive regions. The PCI backplane holding the 1394 board was removed from the DUT computer case and secured on top of it so the physical and link chips could be irradiated separately."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "PART COUNT DISAGREES WITH THE INDEX. The index claims 1 part ('1394'). The document actually reports separate, separately-irradiated results for TWO distinct devices - the link layer chip TSB12LV26PZT and the physical layer chip TSB41AB3PFP (Table I) - each with its own SEFI cross-section figure. Two parts[] entries are emitted. A third item in Table I, the TSBKOHCI403 development board, is the carrier for both chips and is not itself a tested device, so it gets no entry.",
+      "THE TEST FACILITY IS NEVER NAMED. The paper says only 'the accelerator test vault' and 'the costs of accelerator time'. No ion species, ion energies, fluences, fluxes, flight-lot information, lot date codes, sample sizes or test dates appear anywhere in the document. document.test_facility, and every part-level lot_date_code and sample_size, are therefore null.",
+      "The abstract claims heavy-ion AND proton testing, but the paper presents heavy-ion results only. No proton data are extractable.",
+      "The link-chip Weibull assignments to asynchronous/isochronous mode rest on the narrative rather than on legend order; see the part-level flags. If a downstream consumer needs the mode attribution to be certain, this paper cannot supply it.",
+      "Cross-section values for the physical chip are read off Figure 7 (PDF page 5) to 2 significant figures and carry confidence 'low'.",
+      "Page numbers are 1-based PDF page indices and happen to match the printed page numbers 1-7."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

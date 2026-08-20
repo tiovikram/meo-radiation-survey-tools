@@ -1,0 +1,110 @@
+{
+  "document": {
+    "reference": "tid/PPM-95-141.pdf",
+    "title": "Radiation Report on: 28C256, Project AXAF, Control # 12737, Project part # 5962-88525032A",
+    "date": "1995-03-28",
+    "document_number": "PPM-95-141",
+    "authors": [
+      "K. Sahu"
+    ],
+    "test_facility": "60Co gamma ray source (NASA/GSFC)",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "28C256",
+      "manufacturer": "SEEQ",
+      "function": "EEPROM (32K x 8)",
+      "technology": "MOSFET",
+      "lot_date_code": "9133A",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 2.5,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Write/read functional tests. All four irradiated parts failed Functional Tests 3, 4, 6 and 7 (write/read ZEROES and write/read ONES at VCC = 4.5 V and 5.5 V, 0.5 MHz); two of the four also failed Functional Test 8 (write/read CHECKERBOARD at VCC = 5.5 V).",
+          "dose_rate_rad_s": 0.036,
+          "dose_rate_range_rad_s": null,
+          "annealing": "96 h at 25 C under bias; no recovery, parts continued to fail a number of write/read tests",
+          "source_quotes": [
+            {
+              "quote": "However, all parts failed Functional Tests 3, 4, 6 and 7, which consisted of writing and reading zeroes and ones into the parts, indicating that the checkerboard pattern could not be written over, but was permanently imprinted in the parts. Two of the four parts also failed Functional Test 8, which involved writing and reading a checkerboard pattern into the parts.",
+              "page": 1
+            },
+            {
+              "quote": "After annealing for 96 hours at 25°C, no recovery was observed, and the parts continued to faill a number of write/read tests.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 2.5,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "READ-ONLY retention of the pre-irradiation checkerboard pattern. All four parts passed Functional Tests 1 and 2 (read checkerboard at VCC = 4.5 V and 5.5 V, 0.5 MHz) after 2.5 krad and after the 96 h anneal - the stored pattern survived.",
+          "dose_rate_rad_s": 0.036,
+          "dose_rate_range_rad_s": null,
+          "annealing": "96 h at 25 C under bias; read tests still pass",
+          "source_quotes": [
+            {
+              "quote": "Prior to irradiation, a checkerboard pattern was written into the parts. At the 2.5 krad irradiation level, all parts passed Functional Tests 1 and 2, indicating that the checkerboard pattern remained intact in the parts after irradiation.",
+              "page": 1
+            },
+            {
+              "quote": "1 Func1, Vcc=4.5V, Vil=0.0V, Vih=4.5V, Freq.=0.5MHz READ CHKBD /3 P P",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 2.5,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Bias per Figure 1 (VCC = +5.0 VDC +/-0.5, VCC/2 = 2.5 VDC, 2.0 kOhm resistors). All four parts fell below the -100 nA IIL minimum (-344 to -114 nA), exceeded the 500 nA IOZH maximum (641 to 10320 nA), exceeded the 3.0 mA ICCL2/ICCH2 maximum (5.99 to 8.96 mA) and the 350 uA ICCL3/ICCH3 maximum (4.54 to 7.63 mA). S/N 3, 5 and 6 also exceeded the 500 nA IOZL maximum (537 to 2225 nA).",
+          "dose_rate_rad_s": 0.036,
+          "dose_rate_range_rad_s": null,
+          "annealing": "96 h at 25 C under bias; no recovery",
+          "source_quotes": [
+            {
+              "quote": "After the 2.5 krad irradiation, the parts also failed the following parametric tests: All irraiated parts fell below the minimum specification limit of -100 nA for IIL, with readings ranging from -344 to -114 nA and exceeded the maximum specification limit of 500 nA for IOZH, with readings ranging from 641 to 10320 nA. In addition, all irradiated parts also exceeded the maximum specification limit of 3.0 mA for both ICCL2 and ICCH2, with readings ranging from 5.99 to 8.96 mA, and exceeded the maximum specification limit of 350 µA for both ICCL3 and ICCH3, with readings ranging from 4.54 to 7.63 mA. S/N 3, 5 and 6 also exceeded the maximum specification limit of 500 nA for IOZL, with readings ranging from 537 to 2225 nA..",
+              "page": 1
+            },
+            {
+              "quote": "The total dose radiation level was 2.5 krads. The dose rate was 0.13 krads/hour (see Table II for radiation schedule).",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "dose_rate_rad_s 0.036 is CONVERTED from the stated 0.13 krads/hour.",
+        "ONLY ONE DOSE STEP was delivered (2.5 krad). There is no passing step below it, so no lower bracket edge exists - the tolerance is at most 2.5 krad(Si) and could be far lower.",
+        "SAMPLE-COUNT CONTRADICTION: Table I says 'Quantity Tested: 8' but lists only 6 serial numbers (control 1, 2; radiation 3, 4, 5, 6), and the narrative and Table IV Note 1 both say four parts were irradiated with two controls. sample_size 4 follows the narrative.",
+        "The narrative reports ICCL3/ICCH3 readings 'ranging from 4.54 to 7.63 mA' against a 350 uA limit, i.e. a units-mixed comparison (mA versus uA) in the source; Table IV confirms mean ICCL3 = 5990 uA and ICCH3 = 5997 uA at 2.5 krad, consistent with mA-scale readings.",
+        "Table IV shows IOZL and IOZH means of 421 and 2031 nA with standard deviations of 732 and 2976 nA - part-to-part scatter exceeds the mean, so the mean is not representative.",
+        "Specification limits are the manufacturer's pre-irradiation data sheet limits; no post-irradiation limits existed at test time. The manufacturer guaranteed no radiation tolerance/hardness.",
+        "This is a SCANNED document with no text layer; all quotes were transcribed by eye from the page images."
+      ],
+      "notes": "The failure signature is specific: the pre-irradiation checkerboard pattern REMAINS READABLE after 2.5 krad (read tests pass) but the array can no longer be written over - the pattern is 'permanently imprinted'. Write capability, not retention, is the limiting mechanism at this dose. Radiation-sensitive parameters listed by the report: IIL, IOZL, IOZH, ICCL2, ICCH2, ICCL3, ICCH3 and the functional tests."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "document": {
+    "reference": "B111700.pdf",
+    "title": "SYNOPSIS V1.0: Heavy Ion Latch-up Test Results for the Maxim MAX4617 CMOS Analog Multiplexer",
+    "date": "2000-11-21",
+    "document_number": "B111700",
+    "authors": ["Ray Ladbury", "Jim Howard", "Jim Forney", "Hak Kim"],
+    "test_facility": "Brookhaven National Laboratory Single Event Upset Test Facility",
+    "modality": "text",
+    "pages": 2
+  },
+  "parts": [
+    {
+      "part_number": "MAX4617",
+      "manufacturer": "Maxim",
+      "function": "Eight-channel CMOS analog multiplexer",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 119.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 119.8,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Vcc = 3.6 V (nominal application supply voltage), ambient temperature, equivalent normal-incidence fluence of at least 1e7 ions/cm2 per test condition. Effective LETs up to 119.8 MeV*cm2/mg obtained by tilting the beam; highest normal-incidence ion was I at LET 59.8 MeV*cm2/mg.",
+          "source_quotes": [
+            {"quote": "The MAX4617 exhibited no SEL events for effective LETs up to 119.8 MeVcm2/mg and for and particle fluences up to 1.0E7 particles per cm2.", "page": 2},
+            {"quote": "An equivalent normal-incidence fluence of at least 1x107 ions/cm2 was used at each test condition unless an SEL occurred.", "page": 2},
+            {"quote": "The devices were tested at their nominal application supply voltage of 3.6 V and at ambient temperature.", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "xs_at_let_cm2 = 1.0e-7 cm2 is a DERIVED limiting cross-section: 1/fluence for the zero-event run at fluence 1.0e7 ions/cm2 (per schema v2.7). The document does not print a cross-section.",
+        "Only SEL was screened. The report explicitly notes the parts may still be susceptible to single-event transients: 'Although the switches did not exhibit SEL or any other hard failure mechanism, they may be susceptible to single-event transient upsets.'",
+        "No TID testing was performed and no TID heritage level is cited.",
+        "Ion table lists normal-incidence LETs of 11.4 (Cl), 26.6 (Ni), 37.4 (Br) and 59.8 (I) MeV*cm2/mg; 119.8 is exactly 2x the I LET, i.e. 60 degrees incidence."
+      ],
+      "notes": "Latch-up detection was by supply-current jump above a preset limiting current IL with automatic power-supply shutdown; functionality was verified by toggling inputs and observing the output. Process information for the device was not available to the test team. The report notes the REA group does not recommend flight use of devices exhibiting SEL at LET <= 37 MeV*cm2/mg; this part cleared that bar."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

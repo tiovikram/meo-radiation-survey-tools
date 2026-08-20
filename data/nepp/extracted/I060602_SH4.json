@@ -1,0 +1,242 @@
+{
+  "document": {
+    "reference": "I060602_SH4.pdf",
+    "title": "Proton Testing of the Hitachi SH-4 Processor (Synopsis V1.0)",
+    "date": "2002-07-31",
+    "document_number": "I060602_SH4",
+    "authors": [
+      "Jim Howard",
+      "Linh Nguyen",
+      "Lamar Dougherty",
+      "Austin Lanham",
+      "Joe Roman",
+      "Tim Irwin"
+    ],
+    "test_facility": "Indiana University Cyclotron Facility (IUCF), 189.9 MeV protons incident on DUT, flux 8.2e7 to 1.3e8 p/cm2/s",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "SH-4",
+      "manufacturer": "Hitachi",
+      "function": "Microprocessor",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 10.7,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 11.2,
+          "failure_mode": "functional",
+          "provenance": "incidental",
+          "condition": "Dose accumulated during 189.9 MeV proton SEE runs at IUCF; device biased and operating on its commercial motherboard, room ambient. Single part. The report cannot distinguish this permanent failure from a destructive proton-induced SEL because supply current could not be monitored.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Power cycling and 'cooling off' periods were attempted after the final failure; normal operation was never restored.",
+          "source_quotes": [
+            {
+              "quote": "It is possible that the failure was simply due to total dose buildup. There was no evidence, however, on any previous runs that the processor operation was degraded. Other state-of-the-art processors have demonstrated this same normal operation to complete failure from total dose. Therefore, if this is considered a total dose failure, then the single part failure level was between 10.7 and 11.2 krads(Si).",
+              "page": 4
+            },
+            {
+              "quote": "Because processor current could not be monitored throughout the testing, no comment can be made on whether this event stemmed from a Single Event Latchup (SEL) or from total dose failure. The total proton fluence to through this last run was 1.91 x 1011 protons/cm2.",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 2.04e-10,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Total SEFI (sum of watchdog-detected stoppages and operator-detected stoppages), average over the campaign; 189.9 MeV protons, device biased and running the cache/RTC, DMA and FPU test suite. 39 total SEFI events.",
+          "source_quotes": [
+            {
+              "quote": "Table 1. Summary of Results\n\n                   Total SEFI       Watchdog SEFI      Hard Reset SEFI\n                  Average Cross     Average Cross      Average Cross\n                  Section (cm2)      Section (cm2)      Section (cm2)\n\n                    2.04 x 10-10      3.14 x 10-11        6.81 x 10-11",
+              "page": 3
+            },
+            {
+              "quote": "Therefore, the total SEFI cross section will be defined as the sum of these two types of events and the watchdog SEFI cross section will just be those events that the watchdog timer caught the problem. There were 39 total SEFI events detected.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 3.14e-11,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Watchdog SEFI subset only - the 6 of 39 events the software watchdog timer detected and from which a warm reboot recovered normal operation; 189.9 MeV protons.",
+          "source_quotes": [
+            {
+              "quote": "Of those 39, six events were caught by the watchdog timer and a warm reboot of the processor recovered normal operation.",
+              "page": 3
+            },
+            {
+              "quote": "Table 1. Summary of Results\n\n                   Total SEFI       Watchdog SEFI      Hard Reset SEFI\n                  Average Cross     Average Cross      Average Cross\n                  Section (cm2)      Section (cm2)      Section (cm2)\n\n                    2.04 x 10-10      3.14 x 10-11        6.81 x 10-11",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 6.81e-11,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Hard-reset SEFI subset only - the 13 events that required a power cycle rather than a warm reboot to recover; 189.9 MeV protons.",
+          "source_quotes": [
+            {
+              "quote": "Of the remaining 33 events, thirteen events required that the processor go through a power cycle to recover normal operations. However, the last of these thirteen power cycles did not, in fact, recover to normal operation.",
+              "page": 3
+            },
+            {
+              "quote": "Table 1. Summary of Results\n\n                   Total SEFI       Watchdog SEFI      Hard Reset SEFI\n                  Average Cross     Average Cross      Average Cross\n                  Section (cm2)      Section (cm2)      Section (cm2)\n\n                    2.04 x 10-10      3.14 x 10-11        6.81 x 10-11",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SEUs observed (address errors, floating-point unit errors) under 189.9 MeV protons, but no cross section could be extracted because the SEFI event rate truncated every run. Qualitative record: occurrence confirmed, magnitude not quantified.",
+          "source_quotes": [
+            {
+              "quote": "Single Event Upsets (SEU) and Single Event Functional Interrupts (SEFI) were seen on this part. SEUs were observed through Address errors, Floating Point Units (FPU) errors, etc. However, accurate estimate of their cross sections was overshadowed by the SEFI event rate. Therefore, only SEFI data will be presented in this report.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 5.2e-12,
+          "proton_xs_at_energy_mev": 189.9,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "CONDITIONAL. Single unrecoverable failure at the end of the campaign after a cumulative fluence of 1.91e11 p/cm2. The 5.2e-12 cm2 single-point latchup cross section holds only if that failure was a proton-induced SEL rather than a total-dose failure; the report cannot tell which, because supply current was not monitored.",
+          "source_quotes": [
+            {
+              "quote": "The total proton fluence to through this last run was 1.91 x 1011 protons/cm2. If the event was a proton-induced SEL, the single point latchup cross section would be approximately 5.2 x 10-12 cm2 and the latchup would be considered destructive.",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "The single unrecoverable failure has two mutually exclusive interpretations in the document itself: a destructive proton-induced SEL (proton cross section 5.2e-12 cm2) OR a total-dose failure between 10.7 and 11.2 krad(Si). Both are recorded - the SEL as a see[] entry and the TID as a tid[] entry with bound 'between' - and BOTH carry the same caveat. They must not be counted as two independent findings.",
+        "The TID number is dose accumulated during proton SEE runs, not a TID characterisation; provenance set to 'incidental'. No gamma TID test was performed and no dose rate is stated.",
+        "The 10.7-11.2 krad(Si) figure is a derived proton-to-dose conversion; the document does not show the conversion factor used.",
+        "SEU occurrence is confirmed but no cross section is reported; the SEU see[] record carries bound null and all numeric fields null deliberately.",
+        "n = 1. A single sample provides no part-to-part variation, and the failure level is explicitly called a 'single part failure level'.",
+        "Neutron secondaries were present in the test area and could cause events in other motherboard devices; the report notes but does not quantify this."
+      ],
+      "notes": "One commercial part, no lot date code available. Beam collimated by a copper plate with a 1 in x 1 in aperture so only the SH-4 was directly exposed. Test software exercised cache and real-time clock, DMA controller, and FPU, with a software watchdog timer. Every run ended in one of the two SEFI types. Approximately one in three SEFIs required a hard reset. Report assigns the SH-4 GSFC Category 4 (not recommended for any NASA/GSFC spaceflight application) on the basis of the high SEFI rate plus either the destructive SEL mode or the very low total dose tolerance."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "The document contains no heavy-ion data and no LET thresholds; all cross sections are 189.9 MeV proton cross sections recorded in proton_xs_cm2 per the v2.2 addendum.",
+      "One see[] record (SEU) carries bound null because occurrence is reported without any quantity; a null-valued record was preferred over omission so that 'tested and seen' is distinguishable from 'never tested'.",
+      "Page numbers are 1-based PDF page indices."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

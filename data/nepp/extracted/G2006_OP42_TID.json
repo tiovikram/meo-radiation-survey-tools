@@ -1,0 +1,112 @@
+{
+  "document": {
+    "reference": "G2006_OP42_TID.pdf",
+    "title": "Total Dose Test Results: OP42 High-Speed, Precision Operation Amplifier (Analog Devices)",
+    "date": "2006-01",
+    "document_number": "G2006_OP42_TID",
+    "authors": [
+      "Jim Forney",
+      "Hak Kim",
+      "Stephen Buchner"
+    ],
+    "test_facility": "NASA-GSFC Co60 gamma source",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "OP-42A",
+      "manufacturer": "Analog Devices",
+      "function": "High-Speed, Precision Operational Amplifier",
+      "technology": "Linear Bipolar",
+      "lot_date_code": "0223A",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "failed_at",
+          "failed_at_krad": 5.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Biased (see Fig. 2), room temperature; Input Offset Voltage, spec max 1 mV. 4 of 6 DUTs exceeded 1 mV at 5 krad(Si) (-1.20 to -2.20 mV); all 6 exceeded at 10 krad(Si).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": "None - no final annealing step was done because the part was tested at low dose rate",
+          "source_quotes": [
+            {
+              "quote": "Input Offset Voltage (mV) as a Function of Total Dose (Max. = 1 mV)   TID DUT#1 DUT#2 DUT#3 DUT#4 DUT#5 DUT#6 Average St. Dev.",
+              "page": 3
+            },
+            {
+              "quote": "0 -0.80 0.30 0.70 0.50 0.00 -0.20 0.08 0.54  5 -2.20 -0.40 -0.60 -2.00 -1.20 -1.60 -1.33 0.73  10 -3.25 -1.30 -1.60 -2.90 -2.00 -2.60 -2.28 0.77",
+              "page": 3
+            },
+            {
+              "quote": "Some of the parametric values exceed the specified values at doses between 5 krad(Si) and 10 krad(Si).",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Biased, room temperature; Input Bias Current, spec max 200 pA. At 10 krad(Si) DUT#6 reached 221 pA (average 198 pA); at 15 krad(Si) all DUTs exceeded 200 pA.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": "None",
+          "source_quotes": [
+            {
+              "quote": "Input Bias Current (A) as a Function of Total Dose (Max. = 200 pA)  TID ...",
+              "page": 4
+            },
+            {
+              "quote": "5 1.17E-10 1.18E-10 1.41E-10 1.32E-10 1.28E-10 1.36E-10 1.29E-10 9.67E-12  10 1.84E-10 1.73E-10 2.11E-10 1.99E-10 1.99E-10 2.21E-10 1.98E-10 1.73E-11  15 2.69E-10 1.97E-10 2.45E-10 2.67E-10 2.40E-10 2.79E-10 2.49E-10 2.97E-11",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Biased, room temperature; Supply Current, spec max 6 mA. Readings stayed near 5.1 mA at 0-10 krad(Si) and at 50 krad(Si); the 15/20/30 krad(Si) readings of ~9.5 mA that exceed spec are declared suspect by the authors.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": "None",
+          "source_quotes": [
+            {
+              "quote": "Supply Current (A) as a Function of Total Dose (Max.= 6 mA )  TID ... 10 5.01E-03 5.04E-03 5.13E-03 5.14E-03 5.19E-03 5.10E-03 5.10E-03 6.82E-05  15 9.08E-03 9.37E-03 9.52E-03 9.78E-03 9.98E-03 9.68E-03 9.57E-03 3.18E-04",
+              "page": 3
+            },
+            {
+              "quote": "(The values at 15, 20 and 30 krad(Si) are suspect and due most likely to a bad connection. Unfortunately, the control device was not measured for these runs.)",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Dose rate self-inconsistent: Table I column header reads 'Dose rate (rad (Si)/min)' but the entry reads '0.02 krad(Si)/s' (= 20 rad(Si)/s), while the text states the part 'was tested at low dose rate'. Dose rate left null rather than guessing which reading is intended.",
+        "Supply-current readings at 15, 20 and 30 krad(Si) declared suspect by the authors (bad connection, no control measurement).",
+        "Table II (Input Offset Voltage) has no 50 krad(Si) row; the offset-voltage data stop at 40 krad(Si)."
+      ],
+      "notes": "7 devices: 6 irradiated under bias (#1-#6), 1 control (#7). Dose levels 0, 5, 10, 15, 20, 30, 40, 50 krad(Si). Full part number 5962-8851301VPA. Vos drifted from ~0 mV to -34.65 mV average at 40 krad(Si); Ib rose from 73 pA to 699 pA at 50 krad(Si)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

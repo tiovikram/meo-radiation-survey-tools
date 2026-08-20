@@ -1,0 +1,139 @@
+{
+  "document": {
+    "reference": "tid/2019-Casey-TR-19-007-HSYE117RH-TID-20205004068.pdf",
+    "title": "HSYE-117RH Voltage Linear Regulator Total Ionizing Dose Test Report",
+    "date": "2019-08-23",
+    "document_number": "TR-19-007 / REAG ID 19-007",
+    "authors": ["Megan Casey", "Anthony Phan", "Alyson Topper"],
+    "test_facility": "Room air gamma-ray facility compliant with MIL-STD-883 Method 1019, Condition D (low dose rate); NIST-traceable dosimetry",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "HSYE-117RH",
+      "manufacturer": "Intersil",
+      "function": "Adjustable positive voltage linear regulator (1.25 V to 37 V out, 5 mA to 1.25 A)",
+      "technology": "Bipolar",
+      "lot_date_code": "1830",
+      "sample_size": 22,
+      "tid": [
+        {
+          "value_krad": 125.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Reference Voltage (VREF) never exceeded its datasheet threshold (1.20-1.30 V); combined biased (+36 V in, VOUT = 12.02 V) and unbiased groups, dose steps 0, 25, 50, 75, 100, 125 krad(Si)",
+          "dose_rate_rad_s": 0.010,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Reference Voltage and Adjust Pin Current thresholds were not exceeded during any of the irradiation steps.",
+              "page": 7
+            },
+            {
+              "quote": "Reference voltage and adjustment pin current parameters did not go out of specification during the entire irradiation up to 128 krad(Si).",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "value_krad": 125.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Adjust Pin Current (IADJ) never exceeded its 100 uA datasheet maximum; combined biased (+36 V in) and unbiased groups",
+          "dose_rate_rad_s": 0.010,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Reference Voltage and Adjust Pin Current thresholds were not exceeded during any of the irradiation steps.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 75.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 100.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Line Regulation (RLINE) rises above the +/-0.02% maximum specification; began degrading immediately but crossed the limit after 75 krad(Si); biased and unbiased groups, 10 mrad(Si)/s",
+          "dose_rate_rad_s": 0.010,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Both Line and Load Regulation parameters increased above the maximum specification after 75 krad(Si). Line regulation began degrading immediately.",
+              "page": 7
+            },
+            {
+              "quote": "Line and Load regulation parameters went above maximum specifications after 75 krad(Si).",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "value_krad": 75.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 100.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Load Regulation (RLOAD) rises above the +/-1.5% maximum specification; essentially unchanged through the 75 krad(Si) measurement, above the limit at the 100 krad(Si) measurement; biased and unbiased groups, 10 mrad(Si)/s",
+          "dose_rate_rad_s": 0.010,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Load regulation remained essentially unchanged to the 75 krad(Si) measurement. At 100 krad(Si), load regulation measured above the maximum specification.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "Manufacturer's own low-dose-rate (LDR) irradiations, cited by this report as prior work; no pass/fail result quoted",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Low dose rate (LDR) irradiations have been performed by the manufacturer, but only to 100 krad(Si). This test determined the enhanced low dose rate sensitivity (ELDRS) of the device up to the mission specific dose of 125 krad(Si).",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "CONTRADICTION on maximum dose: Table 2 and section 7 give the last exposure step as 125 krad(Si); the section 8 summary says 'up to 128 krad(Si)'. 125 krad recorded as primary.",
+        "CONTRADICTION on sample count: section 2.2 says eleven (11) parts were provided, one used as a control; section 4.1 says 'Twenty-four (24) parts were tested, twenty-two (22) exposed to radiation and one as a control'; Table 2 lists 11 unbiased + 11 biased + 2 control = 24. sample_size recorded as 22 irradiated per Table 2 and section 4.1.",
+        "CONDITION MERGING: the report irradiated a biased group (+36 V, VOUT = 12.02 V, IOUT = 20.7 mA) and an unbiased group under identical 10 mrad(Si)/s conditions but reports RESULTS WITHOUT SEPARATING THE TWO GROUPS. The tid[] entries therefore carry a merged condition; per-bias tolerances cannot be recovered from this document.",
+        "Full-lot RLAT for the Europa Clipper Propulsion subsystem, wafer lot G3X3CQC.",
+        "After the 125 krad(Si) measurements, load regulation was remeasured with smaller loads and plotted as separate datapoints; those remeasured values are not tabulated in the text.",
+        "Part number in Table 1 is HSYE-117RH-Q; index and title use HSYE-117RH."
+      ],
+      "notes": "Parametric-only test (voltage regulator); no functional-failure criterion is stated. Entries are per-parameter (v2.7 parameter-scope guidance) - group by condition before summarising."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

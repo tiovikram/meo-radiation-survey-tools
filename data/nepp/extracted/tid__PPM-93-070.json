@@ -1,0 +1,83 @@
+{
+  "document": {
+    "reference": "tid/PPM-93-070.pdf",
+    "title": "Radiation Report on SWAS/MUE Part No. OMH3075SA",
+    "date": "1993-07-13",
+    "document_number": "PPM-93-070",
+    "authors": [
+      "K. Sahu"
+    ],
+    "test_facility": "Cobalt-60 gamma ray source; testing performed by Paramax Systems Corporation (A Unisys Company), Lanham MD, for NASA GSFC. Test equipment Sentry S-50; test engineer T. Mondy.",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "OMH3075S",
+      "manufacturer": "Optek",
+      "function": "Hall Effect Sensor (Latch)",
+      "technology": "CMOS",
+      "lot_date_code": "9217",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "ALL PARAMETERS, all 8 irradiated parts. Every part passed every electrical test at every cumulative dose step (5, 10, 20, 40, 60 and 100 krad(Si)) and after both annealing steps. Parameters tested per Table III: ICC (VCC=24V, B<250G, 0-7.0 mA), BOP1 (VCC=4.5V, 50-250 G), BOP2 (VCC=24V, 50-250 G), BRP1 (VCC=4.5V, -250 to -50 G), BRP2 (VCC=24V, -250 to -50 G), BHYS1 (VCC=4.5V, 100-500 G), BHYS2 (VCC=24V, 100-500 G), VSAT (VCC=4.5V, B>250G, IOUT=20mA, 0-400 mV), IOH (VCC=24V, VOUT=24V, B<250G, 0-1.0 uA). Irradiated and annealed under bias: VCC = 24.0 V +/-0.5 V with R = 5.1 kOhm, 1/4 W on the output (Figure 1). Test stopped at 100 krad; this is a stop-of-test level, not a failure level.",
+          "dose_rate_rad_s": 0.1556,
+          "dose_rate_range_rad_s": [
+            0.0194,
+            0.2778
+          ],
+          "annealing": "168 h at 25 C under bias after 60 krad (all parts still in spec), then irradiation continued to 100 krad cumulative, followed by 168 h at 100 C under bias (accelerated TDE/rebound screen per MIL-STD-883D Method 1019 Para. 3.10.1). All parts passed after both anneals; no rebound reported.",
+          "source_quotes": [
+            {
+              "quote": "All parts passed initial electrical measurements. All eight irradiated parts passed all electrical tests throughout all irradiation and annealing steps. No significant sensitivity to radiation was observed in any test parameters.",
+              "page": 1
+            },
+            {
+              "quote": "The total dose radiation levels were 5, 10, 20, 40, and 60 krads*. The dose rate was between 0.07 and 1.00 krads/hour, depending on the total dose level (see Table II for radiation schedule). After 60 krads, parts were annealed at 25°C for 168 hours, after which the parts were irradiated to a total dose of 100 krads (cumulative). After the 100-krad irradiation, the parts were annealed at 100°C for 168 hours.",
+              "page": 1
+            },
+            {
+              "quote": "8) 100 KRAD IRRADIATION (0.56 KRADS/HOUR)\nPOST-100 KRAD ELECTRICAL MEASUREMENT",
+              "page": 4
+            },
+            {
+              "quote": "*The term rads, as used in this document, means rads(silicon). All radiation levels cited are cumulative.",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Part-number discrepancy: the memo SUBJECT line reads 'Part No. OMH3075SA' while Table I gives Generic Part Number 'OMH3075S' and Part Number 'OMH3075S*' (the asterisk is a footnote marker, not a suffix). Index says OMH3075S. Recorded as OMH3075S; the trailing 'A' in the subject line is unexplained.",
+        "Sample-size contradiction: Table I states 'Quantity Tested: 5', but the same table lists EIGHT radiation-sample serial numbers (254, 275, 293, 709, 722, 750, 771, 792), the page-1 narrative says 'eight parts were irradiated under bias', and the Table IV footnote says values 'were calculated over the eight parts irradiated in this testing'. Recorded sample_size = 8; the Table I '5' appears to be a typo or scan artefact.",
+        "Cross-reference error in the document: page 1 says 'Table III provides a summary of the mean and standard deviation values for each parameter after different irradiation exposures and annealing steps' - that summary is actually Table IV (page 6); Table III (page 5) is the electrical-characteristics limits table.",
+        "Specification limits are the manufacturer's NON-irradiated data-sheet limits; no post-irradiation limits were provided and no radiation tolerance/hardness was guaranteed by the manufacturer for this part.",
+        "Per-step dose rates are stated individually in Table II (0.24, 0.07, 0.50, 1.00, 1.00 and 0.56 krad/h). dose_rate_rad_s is the rate of the final 100 krad step that defines the bound; dose_rate_range_rad_s is the document-wide 0.07-1.00 krad/h range stated on page 1. krad/h converted to rad/s by /3.6 (v2.7 permits both fields when both are stated).",
+        "Table IV (page 6, rotated small-font spreadsheet print) tabulates mean and sd for all nine parameters at every dose and anneal step. Individual cells were NOT transcribed - digit-level legibility is marginal and no cell is load-bearing given the reported all-pass result.",
+        "No SEE and no displacement-damage data in this document; Co-60 gamma TID only.",
+        "100 krad is the highest dose reached, so the true failure level is unknown and above 100 krad. Do not read this as a measured tolerance limit."
+      ],
+      "notes": "SWAS/MUE control number 7343, charge number C33580, 3-pin ceramic package. 8 irradiated samples (S/N 254, 275, 293, 709, 722, 750, 771, 792) plus 2 control samples (S/N 213, 223). Schedule (Table II, 05/27/93 to 07/07/93): initial electricals, then cumulative 5, 10, 20, 40, 60 krad with post-step electricals, a 168 h 25 C bias anneal, irradiation to 100 krad cumulative, then a 168 h 100 C bias anneal. The part is a magnetic-field latch, so the radiation-relevant parameters are the operate/release flux densities BOP/BRP and their hysteresis BHYS at both 4.5 V and 24 V supply. The report states no significant sensitivity in any parameter; Table IV drift over 100 krad is small relative to the specification windows."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Scanned document with no text layer; read visually. Pages 1, 3, 4, 5 and 7 are legible; page 6 (Table IV) is a rotated small-font spreadsheet print with partially shaded cells and was not transcribed cell-by-cell.",
+      "parts_claimed_by_index is 1 and one parts[] entry is emitted; index and document agree.",
+      "This is an all-pass report: the single tid[] record is an 'at_least' stop-of-test bound at 100 krad, not a measured failure level.",
+      "Page numbers are 1-based PDF page indices and match the document's printed page numbers 1-7."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

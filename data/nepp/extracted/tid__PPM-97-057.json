@@ -1,0 +1,113 @@
+{
+  "document": {
+    "reference": "tid/PPM-97-057.pdf",
+    "title": "Radiation Report on: AD652 (Analog Devices) (LDC 9434A)",
+    "date": "1997-01-05",
+    "document_number": "PPM-97-057",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source (Unisys / GSFC)",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "AD652",
+      "manufacturer": "Analog Devices",
+      "function": "Synchronous Voltage-to-Frequency Converter",
+      "technology": "Bipolar",
+      "lot_date_code": "9434A",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 5.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Parameter scope = REF_OUT (test 1), IREF = 0 mA, spec limit 4.950 to 5.050 V. Seven of eight parts fell marginally below the 4.950 V minimum at the first dose step (5.0 krad), readings 4.887 to 4.938 V; mean 4.920 V. Irradiated under bias per Figure 1 (R1 = 10k, R2 = 2.05k; +18 V on pins 2/12/14, -18 V on pin 10, +2.5 V on pin 13); TA = 25 C, +/-VS = +/-15 V for electrical test",
+          "dose_rate_rad_s": 0.072,
+          "dose_rate_range_rad_s": [0.035, 0.174],
+          "annealing": "336 hours at 25 C under bias: some recovery in REF_OUT (mean 4.553 V) but all parts remained below the 4.950 V specification limit",
+          "source_quotes": [
+            {"quote": "After the 5.0 kRad irradiation, seven parts fell marginally below the specification limit of 4.950V for REF_OUT with readings in the range of 4.887 to 4.938V. All parts passed all other tests.", "page": 1},
+            {"quote": "After the 10.0, 15.0, 20.0, 30.0, and 50.0 kRad irradiations, all parts continued to fall below the specification limit for REF_OUT with readings in the range of 4.738 to 4.865V at 10kRads and dropping to 4.465 to 4.650V at 50kRads. All parts passed all other tests.", "page": 1},
+            {"quote": "1 REF_OUT V 4.950 5.050 | Initial 5.007 | 5.0 kRad 4.920 | 10.0 4.801 | 15.0 4.718 | 20.0 4.644 | 30.0 4.550 | 50.0 4.543 | 100.0 4.370 | Anneal 336 h @25C 4.553", "page": 7},
+            {"quote": "Radiation sensitive parameters: REF_OUT, I_BIAS_POS.", "page": 7}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 100.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Parameter scope = I_BIAS_POS (test 37), VIN = 0 V, noninverting input, spec limits -50 to +50 nA. Passed at 50 krad (mean 42 nA); all parts exceeded the 50 nA limit after 100 krad with readings 54 to 102 nA (mean 74 nA). Irradiated under bias per Figure 1",
+          "dose_rate_rad_s": 0.072,
+          "dose_rate_range_rad_s": [0.035, 0.174],
+          "annealing": "336 hours at 25 C under bias: modest recovery in I_BIAS_POS (mean 59 nA) with several parts passing",
+          "source_quotes": [
+            {"quote": "After the 100.0 kRad irradiation, all parts fell below the specification limit for REF_OUT with readings in the range of 4.285 to 4.486V. All parts exceeded the specification limit of 50nA for I_BIAS_POS with readings in the range of 54 to 102nA. All parts passed all other tests.", "page": 1},
+            {"quote": "37 I_BIAS_POS nA -50 50 | Initial 12 | 5.0 18 | 10.0 24 | 15.0 28 | 20.0 32 | 30.0 41 | 50.0 42 | 100.0 74 | Anneal 59", "page": 7},
+            {"quote": "After annealing the parts for 336 hours at 25°C, parts showed modest recovery in I_BIAS_POS with several parts passing. There was some recovery in REF_OUT, however all parts continued to fall below the specification limit. All parts passed all other tests.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameter scope = ALL Table III parameters OTHER than REF_OUT and I_BIAS_POS: freq_2.0V/5.0V/8.0V/10.0V, Lin_ERROR and GAIN_ERROR at 200 kHz / 1 MHz / 2 MHz (internal and external reference), PSRR, AOL, CMRR, COMP_BIAS_P/N, IIL, IIH, IOL, I_SUPPLY_POS, I_SUPPLY_NEG. All passed through the 100 krad step and through the 336 h anneal. Irradiated under bias per Figure 1",
+          "dose_rate_rad_s": 0.072,
+          "dose_rate_range_rad_s": [0.035, 0.174],
+          "annealing": "336 hours at 25 C under bias; all these parameters continued to pass",
+          "source_quotes": [
+            {"quote": "All parts exceeded the specification limit of 50nA for I_BIAS_POS with readings in the range of 54 to 102nA. All parts passed all other tests.", "page": 1},
+            {"quote": "Radiation sensitive parameters: REF_OUT, I_BIAS_POS.", "page": 7}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameter scope = linearity of the frequency output with input voltage swept from 0.5 to 10 V (25 kHz/V ideal). Measured on SN 160 at 0, 20, 50 and 100 krad; maximum deviation from the ideal linear response 8.0% or less at every dose. No significant degradation to 100 krad",
+          "dose_rate_rad_s": 0.072,
+          "dose_rate_range_rad_s": [0.035, 0.174],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "No significant degradation was observed in the linearity of the frequency output with the input voltage varying from 0.5 to 10V up to 100kRads.", "page": 1},
+            {"quote": "Note: The 'linear' line plots the ideal frequency response (25kHz/V). The A540 measurements are within 8% of the ideal frequency before and after irradiation exposures up to 100kRads. This data indicates that the frequency does not degrade with radiation exposure.", "page": 9},
+            {"quote": "Table VI: Frequency Data for SN160\nVoltage Linear Initial 20kRads 50kRads 100kRads Max deviation from linear\n10 250 250 250 250 250 0.0%", "page": 10}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "DOCUMENT DATE CONTRADICTION: the memo header reads 'DATE: January 05, 1997' but the radiation schedule in Table II runs from 11/26/97 (initial electrical) to 01/02/98 (post-anneal). The memo is almost certainly dated January 5, 1998. document.date records the header value as printed",
+        "REF_OUT was already out of spec at the FIRST dose step (5 krad), so the true failure level is somewhere between 0 and 5 krad and is not resolved by this test; 5 krad is an upper bound on the REF_OUT tolerance",
+        "REF_OUT degradation was anticipated: Table V note 4 says 'The REF_OUT parameter was expected to show degradation at low radiation levels', so tests 30-36 were repeated with an external voltage reference and showed no degradation",
+        "Spec limits are the manufacturer's PRE-irradiation data-sheet limits; no post-irradiation limits existed at test time",
+        "Manufacturer guaranteed no radiation tolerance/hardness for this part",
+        "The I_SUPPLY_POS/NEG limits in Table III were widened by Unisys from the manufacturer's 15 mA to 20 mA because the one-shot pin (pin 12) could not be fully disabled in the test fixture (Appendix 1). Supply-current pass/fail is therefore against a relaxed limit",
+        "Appendix 1 records that ATE (A540) frequency and supply-current measurements differed from the requestor's bench measurements due to different measurement techniques, with up to about +/-10% absolute frequency error on the ATE",
+        "IIL drifts from -6.9 uA initial to -19.9 uA by 10 krad and then rails there against a -20.0 uA limit; the report counts it as passing, but it is effectively pinned at the limit. Not recorded as a failure",
+        "Report body refers to 'Tables I through IV and Figure 1' but the document actually contains Tables I-VI and Figures 1-2",
+        "MAP INST. part number AD652SE/883B; index part number is the generic AD652"
+      ],
+      "notes": "Quantity tested 10 (8 irradiated SN 153-160, 2 controls SN 151-152); sample_size records the 8 irradiated units. Two radiation-sensitive parameters: REF_OUT (fails immediately, at or below 5 krad) and I_BIAS_POS (fails between 50 and 100 krad). Everything else survives 100 krad(Si). Per-step dose rates from Table II were 0.125 to 0.625 krad/hour."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

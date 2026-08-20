@@ -1,0 +1,164 @@
+{
+  "document": {
+    "reference": "2018-Austin-TR-19-018-BSS123-2018Aug02-TID-20205006208.pdf",
+    "title": "Goddard Modular SmallSat Architecture (GMSA) Adapter Board H-Bridge MOSFET ICs Total Ionizing Dose Characterization Report",
+    "date": "2018-08-02",
+    "document_number": "TR-19-018",
+    "authors": ["Rebekah Austin"],
+    "test_facility": "NASA Goddard Space Flight Center Radiation Effects Facility, gamma source",
+    "modality": "text",
+    "pages": 13
+  },
+  "parts": [
+    {
+      "part_number": "BSS123",
+      "manufacturer": null,
+      "function": "COTS n-channel MOSFET, low-side switch in a 5-circuit H-bridge driving an inductive magnetorquer load",
+      "technology": "n-channel MOSFET (NFET), SOT-23-3 package",
+      "lot_date_code": null,
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 250.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Average supply current of the H-bridge circuit, measured at 1 kHz with 10% and 90% duty cycle after each dose step. Circuit-level measurement across 5 H-bridge circuits, each containing 2 BSS123 NFETs and 2 Si1013 PFETs. All five circuits powered during irradiation with inputs and outputs floating; room temperature, no vacuum; load = four 1 mH inductors in series with a 50 ohm 1 W resistor.",
+          "dose_rate_rad_s": 20.83,
+          "dose_rate_range_rad_s": [19.0, 21.2],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Changes in the supply current were not seen till 50 krad(Si) and this was a slight increase in the drain and ground voltages. At 100 krad(Si), the average supply current also started to increase. The output load current did not change noticeably over dose. The circuits also exhibited little part to part variability.", "page": 9},
+            {"quote": "Facility: NASA GSFC Radiation Effects Facility / Source: Gamma / Total Dose: 1.14, 3.27, 5, 10, 20, 30, 50, 100, and 250 krad(Si) / Dose Rate: 75 krad(Si)/hr (daytime dose rate)", "page": 2},
+            {"quote": "Table 5: Supply Current vs Dose ... 0 | 53 53 53 54 53 | 54 53 53 54 54 ... 250 | 57 56 57 57 56 | 57 57 57 57 57", "page": 10}
+          ]
+        },
+        {
+          "value_krad": 250.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Maximum drain voltage and minimum ground voltage of the H-bridge circuit, measured at 1 kHz with 10% and 90% duty cycle. Circuit-level measurement; same bias and load as above.",
+          "dose_rate_rad_s": 20.83,
+          "dose_rate_range_rad_s": [19.0, 21.2],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Changes in the supply current were not seen till 50 krad(Si) and this was a slight increase in the drain and ground voltages.", "page": 9},
+            {"quote": "Table 6: Maximum Drain Voltage vs Dose ... 0 | 2.5 2.5 2.8 2.8 2.8 | 2.7 2.8 2.6 2.6 2.8 ... 250 | 3.3 3.2 3.2 3.2 3.2 | 3.2 3.2 3.1 3.2 3.3", "page": 11},
+            {"quote": "Table 7: Minimum Ground Voltage vs Dose ... 0 | -2.4 -2.4 -2.3 -2.5 -2.6 | -2.4 -2.2 -2.6 -2.3 -2.6 ... 250 | -0.8 -0.8 -0.8 -0.8 -1 | -0.8 -0.8 -0.8 -0.8 -0.7", "page": 12}
+          ]
+        },
+        {
+          "value_krad": 250.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "RMS output load current of the H-bridge circuit, measured at 1 kHz with 10% and 90% duty cycle. Circuit-level measurement; same bias and load as above.",
+          "dose_rate_rad_s": 20.83,
+          "dose_rate_range_rad_s": [19.0, 21.2],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The output load current did not change noticeably over dose. The circuits also exhibited little part to part variability.", "page": 9},
+            {"quote": "Table 8: RMS Output Current vs Dose ... 0 | 62.6 62.8 62.7 63.2 62.8 | -63.6 -63.8 -63.7 -63.2 -63.4 ... 250 | 64 64 64 64.2 64.1 | -63.8 -63.8 -64 -63.8 -64", "page": 13}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "bound is 'characterised_to' because the report declares no specification limits and no pass/fail criteria - it records parametric drift only. The maximum dose reached was 250 krad(Si).",
+        "CIRCUIT-LEVEL, NOT PART-LEVEL: every measurement is of a complete H-bridge containing two BSS123 NFETs AND two Si1013 PFETs. The report does not separate the contribution of the two device types, so the identical tid[] records appear on both parts and must NOT be counted as independent findings.",
+        "Onset doses (buried in the drift narrative rather than in value_krad, which records the level reached): the first change in drain and ground voltages appears at 50 krad(Si); the average supply current first increases at 100 krad(Si); the RMS output load current never changes noticeably.",
+        "Section 5 'Test Conditions and Error Modes' lists bias conditions and measurements for 'JFETs, Oscillators, Amplifiers' (Idss/Ioff, frequency/amplitude, voltage gain, VDS=+25V/VSubstrate=-25V etc.). None of that applies to the MOSFET H-bridge circuits actually tested at 5 V - it appears to be unedited boilerplate from a different report template. The real conditions come from Section 8 and Figure 4.",
+        "Per-run dose rates in Table 4 range from 68.4 to 76.19 krad(Si)/hr, giving the recorded range 19.0-21.2 rad/s; the stated nominal is 75 krad(Si)/hr (20.83 rad/s). Both recorded.",
+        "The manufacturer is not named for either device type in the report."
+      ],
+      "notes": "Drift magnitudes over 0 to 250 krad(Si): average supply current 53-54 mA to 56-57 mA; maximum drain voltage 2.5-2.8 V to 3.1-3.3 V; minimum ground voltage -2.2 to -2.6 V to -0.7 to -1.0 V (the largest relative change); RMS output current 62.6-63.2 mA to 64.0-64.2 mA. Five circuits (C1-C5), ten BSS123 and ten Si1013 parts total. Irradiation ran from 08:25 to 16:16 on 1 August 2018 in nine dose steps."
+    },
+    {
+      "part_number": "Si1013",
+      "manufacturer": null,
+      "function": "COTS p-channel MOSFET, high-side switch in a 5-circuit H-bridge driving an inductive magnetorquer load",
+      "technology": "p-channel MOSFET (PFET), SC-89-3 package",
+      "lot_date_code": null,
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 250.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Average supply current of the H-bridge circuit, measured at 1 kHz with 10% and 90% duty cycle after each dose step. Circuit-level measurement across 5 H-bridge circuits, each containing 2 BSS123 NFETs and 2 Si1013 PFETs. All five circuits powered during irradiation with inputs and outputs floating; room temperature, no vacuum.",
+          "dose_rate_rad_s": 20.83,
+          "dose_rate_range_rad_s": [19.0, 21.2],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Changes in the supply current were not seen till 50 krad(Si) and this was a slight increase in the drain and ground voltages. At 100 krad(Si), the average supply current also started to increase. The output load current did not change noticeably over dose. The circuits also exhibited little part to part variability.", "page": 9},
+            {"quote": "P1 Si1013 PFET 1 1 / P2 Si1013 PFET 1 2 / ... / N1 BSS123 NFET 1 3 / N2 BSS123 NFET 1 4", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 250.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Maximum drain voltage and minimum ground voltage of the H-bridge circuit, measured at 1 kHz with 10% and 90% duty cycle. Circuit-level measurement.",
+          "dose_rate_rad_s": 20.83,
+          "dose_rate_range_rad_s": [19.0, 21.2],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Changes in the supply current were not seen till 50 krad(Si) and this was a slight increase in the drain and ground voltages.", "page": 9},
+            {"quote": "Table 7: Minimum Ground Voltage vs Dose ... 0 | -2.4 -2.4 -2.3 -2.5 -2.6 | -2.4 -2.2 -2.6 -2.3 -2.6 ... 250 | -0.8 -0.8 -0.8 -0.8 -1 | -0.8 -0.8 -0.8 -0.8 -0.7", "page": 12}
+          ]
+        },
+        {
+          "value_krad": 250.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "RMS output load current of the H-bridge circuit, measured at 1 kHz with 10% and 90% duty cycle. Circuit-level measurement.",
+          "dose_rate_rad_s": 20.83,
+          "dose_rate_range_rad_s": [19.0, 21.2],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The output load current did not change noticeably over dose. The circuits also exhibited little part to part variability.", "page": 9},
+            {"quote": "Table 8: RMS Output Current vs Dose ... 0 | 62.6 62.8 62.7 63.2 62.8 | -63.6 -63.8 -63.7 -63.2 -63.4 ... 250 | 64 64 64 64.2 64.1 | -63.8 -63.8 -64 -63.8 -64", "page": 13}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "This part is NOT in the index part list for this document (the index names only BSS123), but the report tests ten Si1013 PFETs alongside ten BSS123 NFETs and its title refers to 'H-Bridge MOSFET ICs' (plural device types).",
+        "bound is 'characterised_to' because the report declares no specification limits and no pass/fail criteria.",
+        "CIRCUIT-LEVEL, NOT PART-LEVEL: the three tid[] records are identical to those on the BSS123 entry because the measurement is of the whole H-bridge. Do NOT count these as findings independent of the BSS123 entry.",
+        "Onset doses: drain and ground voltage drift first appears at 50 krad(Si); average supply current first increases at 100 krad(Si); RMS output load current never changes noticeably.",
+        "Section 5 bias conditions are unedited boilerplate for JFETs/oscillators/amplifiers and do not describe this test.",
+        "The manufacturer is not named in the report."
+      ],
+      "notes": "See the BSS123 entry for the full drift magnitudes; the two device types cannot be separated from the circuit-level data."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "The index claims 1 part; this extraction reports 2. The document is a circuit-level H-bridge characterisation covering two COTS MOSFET types (BSS123 NFET and Si1013 PFET) and cannot attribute the measured drift to either type individually. The same three tid[] records therefore appear on both parts[] entries and are flagged so the reducer does not double-count them.",
+      "Only 4 of the 13 pages carry results; pages 3-7 are photographs of the test board and the circuit schematic and pages 1-2 are front matter."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

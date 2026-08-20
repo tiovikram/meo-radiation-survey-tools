@@ -1,0 +1,85 @@
+{
+  "document": {
+    "reference": "tid/PPM-93-101.pdf",
+    "title": "Radiation Report on FAST/MUE Part No. G311P759-4M194304 (S311-P-759), Control No. 6013",
+    "date": "1993-11-24",
+    "document_number": "PPM-93-101",
+    "authors": [
+      "K. Sahu"
+    ],
+    "test_facility": "Cobalt-60 gamma ray source (GSFC)",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "G311P759-4M194304",
+      "manufacturer": "Monitor Products Co., Inc.",
+      "function": "4.194304 MHz Oscillator",
+      "technology": "HCMOS",
+      "lot_date_code": "9315",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 75.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "ALL parameters in Table III (Icc ≤ 50 mA, tr ≤ 10 ns, tf ≤ 10 ns, VoH 4.5-5.0 V, VoL 0-0.5 V, frequency shift ±1 PPM over 0-40°C, duty cycle 45-55%) at Vdd = 5.0 V ±10%, irradiated under bias per Figure 1 (CCL = 30 pF, RCL = 100 kΩ).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.00694,
+            0.1
+          ],
+          "annealing": "168 h at 25°C then 168 h at 100°C, under bias; all parts still passed. S/N 27, 28 and 32 showed slight output-frequency shifts after the 100°C step, possibly thermal aging rather than radiation.",
+          "source_quotes": [
+            {
+              "quote": "All parts passed initial electrical measurements. All four irradiated parts passed all electrical tests throughout all irradiation and annealing steps. No significant sensitivity to radiation was observed in any test parameters. After the 100°C annealing step, S/N 27, 28 and 32 exhibited slight shifts in the output frequency. This shift may be due to thermal aging rather than the effects of the radiation.",
+              "page": 1
+            },
+            {
+              "quote": "The total dose testing was performed using a cobalt-60 gamma ray source. During the radiation testing, four parts were irradiated under bias (see Figure 1 for bias configuration), and one part was used as a control sample. The total dose radiation levels were 5, 10, 15, 25 and 75 krads. The dose rate was between .025 and 0.36 krads/hour, depending on the total dose level (see Table II for radiation schedule). After the 75 krad irradiation, parts were annealed at 25°C for 168 hours, after which the parts were annealed at 100°C for 168 hours.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 60.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "Manufacturer's guaranteed radiation hardness level for this part, cited by the report as a footnote to Table I. NOT a measurement made in this document.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "*These are radiation-hardened parts, guaranteed to 60 krads.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Dose-rate contradiction: the narrative states 'The dose rate was between .025 and 0.36 krads/hour', but Table II lists per-step rates of 0.28, 0.03, 0.07, 0.50 and 0.37 krads/hour - two of which (0.50 and 0.37) lie ABOVE the stated upper bound. dose_rate_range_rad_s is recorded from the Table II actuals (0.025-0.36 krad/h would be 0.00694-0.1 rad/s; the Table II span 0.03-0.50 krad/h is 0.00833-0.139 rad/s). The narrative range is recorded; the table disagreement is flagged.",
+        "Irradiation interruption: 'The Co-60 irradiator was down for 18 days during this irradiation. Parts were kept under bias at 25°C during this period.' (25 krad step). The effective dose rate for that step is therefore not comparable to the others.",
+        "The 100°C anneal is a deliberate rebound test per MIL-STD-883D Method 1019 Para. 3.10.1, not a recovery measurement: 'High temperature annealing is performed to accelerate long term time dependent effects (TDE), namely, the \"rebound\" effect due to the growth of interface states after the radiation exposure.'",
+        "Frequency shifts after the 100°C anneal (Table IV note 2): S/N 27 4.194293 -> 4.194312 MHz, S/N 28 4.194298 -> 4.194295 MHz, S/N 32 4.194300 -> 4.194298 MHz, control S/N 24 4.194302 -> 4.194301 MHz. These are ~1-5 parts in 4.2e6 (0.2-4.5 ppm) and the report attributes them to thermal aging. Not recorded as a TID failure because the report states all parts passed all tests.",
+        "No SEE or displacement damage testing in this document."
+      ],
+      "notes": "Paramax Systems Corporation memorandum PPM-93-101 for FAST/MUE, K. Sahu/300.1. Generic part number S311-P-759; FAST/MUE Control No. 6013; Charge No. C33703. 4-pin metal package; bench test; test engineer T. Mondy. Radiation samples S/N 26, 27, 28, 32; control sample S/N 24. Initial frequencies: S/N 24 4.194302 MHz (control), 26 4.194303, 27 4.194293, 28 4.194298, 32 4.194300 MHz. A clean pass to 75 krad(Si) with no measurable radiation sensitivity."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

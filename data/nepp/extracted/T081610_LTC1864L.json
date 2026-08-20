@@ -1,0 +1,728 @@
+{
+  "document": {
+    "reference": "T081610_LTC1864L.pdf",
+    "title": "LTC1864L Single Event Effects (SEE) Test Report",
+    "date": "2011-03-01",
+    "document_number": "T081610_LTC1864L",
+    "authors": [
+      "Melanie Berg",
+      "Hak Kim",
+      "Mark Friendlich",
+      "Chris Perez",
+      "Christina Seidlick",
+      "Ken LaBel"
+    ],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune (Ne, Ar, Cu at 0 and 45 degrees)",
+    "modality": "text",
+    "pages": 26
+  },
+  "parts": [
+    {
+      "part_number": "LTC1864L",
+      "manufacturer": "Linear Technology",
+      "function": "16-bit 150 ksps serial (SPI/MICROWIRE) Analog-to-Digital Converter, single 3 V supply, MSOP package; full part number LTC1864LAIMS8HPBF, marking LTC7E3",
+      "technology": null,
+      "lot_date_code": "9D17",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": 3.96,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Static 0 V and 2 V analog input; SEL detected as a sharp (~100x) rise in supply current. No SEL at LET 2.8 MeV*cm2/mg (Ne, 0 deg); SEL observed at effective LET 3.96 (Ne, 45 deg), 12.16 and 28.71 MeV*cm2/mg. Texas A&M 15 MeV/amu tune; Ne (LET 2.8 at 0 deg, 3.96 at 45 deg), Ar (8.5 / 12.6), Cu (20.3 / 28.71); room temperature; 3.3 V I/O and 1.5 V core; flux 1e4-2e5 p/cm2/s; runs to 1e7 p/cm2 or until a destructive/functional event. Cross-sections are per device with no separation of analog and digital upsets.",
+          "source_quotes": [
+            {
+              "quote": "Each part was placed in the beam until a Single Event latch (SEL) event occurred or 107 ions/cm2 \u2013 the beam fluence was then recorded. During our experiment, Single Event latchup events occurred, yielding a threshold SEL LET for latchup\u2248 3.9 MeV\u2022cm 2/mg. No SEL was observed at 2.8 MeV\u2022cm2/mg.",
+              "page": 16
+            },
+            {
+              "quote": "The LTC1864 has a SEL LETth \u2248 3.9 MeV\u2022cm2/mg.",
+              "page": 26
+            },
+            {
+              "quote": "Figure 9: Single Event Latchup at LET=3.96MeV*cm2/mg. Static analog input = 0V. SEL current increase is approximately 100x.",
+              "page": 17
+            },
+            {
+              "quote": "Figure 12: Event Latchup at LET=28.71MeV*cm2/mg. Static analog input = 0V. SEL current increase is approximately 100x",
+              "page": 19
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.00015,
+          "xs_at_let_mev_cm2_mg": 2.8,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Single Point (SP) method, static 0 V analog input, 0 ms sleep time, UNFILTERED (user error bound 5-8 LSB, i.e. 76.3-122 uV). Texas A&M 15 MeV/amu tune; Ne (LET 2.8 at 0 deg, 3.96 at 45 deg), Ar (8.5 / 12.6), Cu (20.3 / 28.71); room temperature; 3.3 V I/O and 1.5 V core; flux 1e4-2e5 p/cm2/s; runs to 1e7 p/cm2 or until a destructive/functional event. Cross-sections are per device with no separation of analog and digital upsets.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13: Static 0V Analog Data Input with 0ms Sleep Time. LET versus SEU Cross Section. Because of the small error bound, the unfiltered SEU curve is significantly higher than the filtered curves.",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0002,
+          "xs_at_let_mev_cm2_mg": 3.96,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Single Point (SP) method, static 0 V analog input, 0 ms sleep time, UNFILTERED (user error bound 5-8 LSB, i.e. 76.3-122 uV). Texas A&M 15 MeV/amu tune; Ne (LET 2.8 at 0 deg, 3.96 at 45 deg), Ar (8.5 / 12.6), Cu (20.3 / 28.71); room temperature; 3.3 V I/O and 1.5 V core; flux 1e4-2e5 p/cm2/s; runs to 1e7 p/cm2 or until a destructive/functional event. Cross-sections are per device with no separation of analog and digital upsets.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13: Static 0V Analog Data Input with 0ms Sleep Time. LET versus SEU Cross Section. Because of the small error bound, the unfiltered SEU curve is significantly higher than the filtered curves.",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.00026,
+          "xs_at_let_mev_cm2_mg": 12.16,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Single Point (SP) method, static 0 V analog input, 0 ms sleep time, UNFILTERED (user error bound 5-8 LSB, i.e. 76.3-122 uV). Texas A&M 15 MeV/amu tune; Ne (LET 2.8 at 0 deg, 3.96 at 45 deg), Ar (8.5 / 12.6), Cu (20.3 / 28.71); room temperature; 3.3 V I/O and 1.5 V core; flux 1e4-2e5 p/cm2/s; runs to 1e7 p/cm2 or until a destructive/functional event. Cross-sections are per device with no separation of analog and digital upsets.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13: Static 0V Analog Data Input with 0ms Sleep Time. LET versus SEU Cross Section. Because of the small error bound, the unfiltered SEU curve is significantly higher than the filtered curves.",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.00022,
+          "xs_at_let_mev_cm2_mg": 28.71,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Single Point (SP) method, static 0 V analog input, 0 ms sleep time, UNFILTERED (user error bound 5-8 LSB, i.e. 76.3-122 uV). Texas A&M 15 MeV/amu tune; Ne (LET 2.8 at 0 deg, 3.96 at 45 deg), Ar (8.5 / 12.6), Cu (20.3 / 28.71); room temperature; 3.3 V I/O and 1.5 V core; flux 1e4-2e5 p/cm2/s; runs to 1e7 p/cm2 or until a destructive/functional event. Cross-sections are per device with no separation of analog and digital upsets.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13: Static 0V Analog Data Input with 0ms Sleep Time. LET versus SEU Cross Section. Because of the small error bound, the unfiltered SEU curve is significantly higher than the filtered curves.",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.5e-06,
+          "xs_at_let_mev_cm2_mg": 2.8,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Single Point (SP) method, static 0 V analog input, 0 ms sleep time, filter 128 (1.95 mV) - only upsets larger than 1.95 mV counted. Texas A&M 15 MeV/amu tune; Ne (LET 2.8 at 0 deg, 3.96 at 45 deg), Ar (8.5 / 12.6), Cu (20.3 / 28.71); room temperature; 3.3 V I/O and 1.5 V core; flux 1e4-2e5 p/cm2/s; runs to 1e7 p/cm2 or until a destructive/functional event. Cross-sections are per device with no separation of analog and digital upsets.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13: Static 0V Analog Data Input with 0ms Sleep Time. LET versus SEU Cross Section. Because of the small error bound, the unfiltered SEU curve is significantly higher than the filtered curves.",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-05,
+          "xs_at_let_mev_cm2_mg": 3.96,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Single Point (SP) method, static 0 V analog input, 0 ms sleep time, filter 128 (1.95 mV) - only upsets larger than 1.95 mV counted. Texas A&M 15 MeV/amu tune; Ne (LET 2.8 at 0 deg, 3.96 at 45 deg), Ar (8.5 / 12.6), Cu (20.3 / 28.71); room temperature; 3.3 V I/O and 1.5 V core; flux 1e4-2e5 p/cm2/s; runs to 1e7 p/cm2 or until a destructive/functional event. Cross-sections are per device with no separation of analog and digital upsets.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13: Static 0V Analog Data Input with 0ms Sleep Time. LET versus SEU Cross Section. Because of the small error bound, the unfiltered SEU curve is significantly higher than the filtered curves.",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.4e-05,
+          "xs_at_let_mev_cm2_mg": 12.16,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Single Point (SP) method, static 0 V analog input, 0 ms sleep time, filter 128 (1.95 mV) - only upsets larger than 1.95 mV counted. Texas A&M 15 MeV/amu tune; Ne (LET 2.8 at 0 deg, 3.96 at 45 deg), Ar (8.5 / 12.6), Cu (20.3 / 28.71); room temperature; 3.3 V I/O and 1.5 V core; flux 1e4-2e5 p/cm2/s; runs to 1e7 p/cm2 or until a destructive/functional event. Cross-sections are per device with no separation of analog and digital upsets.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13: Static 0V Analog Data Input with 0ms Sleep Time. LET versus SEU Cross Section. Because of the small error bound, the unfiltered SEU curve is significantly higher than the filtered curves.",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-05,
+          "xs_at_let_mev_cm2_mg": 28.71,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Single Point (SP) method, static 0 V analog input, 0 ms sleep time, filter 128 (1.95 mV) - only upsets larger than 1.95 mV counted. Texas A&M 15 MeV/amu tune; Ne (LET 2.8 at 0 deg, 3.96 at 45 deg), Ar (8.5 / 12.6), Cu (20.3 / 28.71); room temperature; 3.3 V I/O and 1.5 V core; flux 1e4-2e5 p/cm2/s; runs to 1e7 p/cm2 or until a destructive/functional event. Cross-sections are per device with no separation of analog and digital upsets.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13: Static 0V Analog Data Input with 0ms Sleep Time. LET versus SEU Cross Section. Because of the small error bound, the unfiltered SEU curve is significantly higher than the filtered curves.",
+              "page": 20
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.2e-05,
+          "xs_at_let_mev_cm2_mg": 2.8,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Single Point (SP) method, static 0 V analog input, 4 ms sleep time, UNFILTERED. Texas A&M 15 MeV/amu tune; Ne (LET 2.8 at 0 deg, 3.96 at 45 deg), Ar (8.5 / 12.6), Cu (20.3 / 28.71); room temperature; 3.3 V I/O and 1.5 V core; flux 1e4-2e5 p/cm2/s; runs to 1e7 p/cm2 or until a destructive/functional event. Cross-sections are per device with no separation of analog and digital upsets.",
+          "source_quotes": [
+            {
+              "quote": "Figure 14: Static 0V Analog Data Input with 4ms Sleep Time. LET versus SEU Cross Section. Because there is not a significant difference between unfiltered and the other filters, upsets had relatively large values with 4ms. Upsets are assumed to be more digital than analog.",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3e-05,
+          "xs_at_let_mev_cm2_mg": 3.96,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Single Point (SP) method, static 0 V analog input, 4 ms sleep time, UNFILTERED. Texas A&M 15 MeV/amu tune; Ne (LET 2.8 at 0 deg, 3.96 at 45 deg), Ar (8.5 / 12.6), Cu (20.3 / 28.71); room temperature; 3.3 V I/O and 1.5 V core; flux 1e4-2e5 p/cm2/s; runs to 1e7 p/cm2 or until a destructive/functional event. Cross-sections are per device with no separation of analog and digital upsets.",
+          "source_quotes": [
+            {
+              "quote": "Figure 14: Static 0V Analog Data Input with 4ms Sleep Time. LET versus SEU Cross Section. Because there is not a significant difference between unfiltered and the other filters, upsets had relatively large values with 4ms. Upsets are assumed to be more digital than analog.",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-05,
+          "xs_at_let_mev_cm2_mg": 12.16,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Single Point (SP) method, static 0 V analog input, 4 ms sleep time, UNFILTERED. Texas A&M 15 MeV/amu tune; Ne (LET 2.8 at 0 deg, 3.96 at 45 deg), Ar (8.5 / 12.6), Cu (20.3 / 28.71); room temperature; 3.3 V I/O and 1.5 V core; flux 1e4-2e5 p/cm2/s; runs to 1e7 p/cm2 or until a destructive/functional event. Cross-sections are per device with no separation of analog and digital upsets.",
+          "source_quotes": [
+            {
+              "quote": "Figure 14: Static 0V Analog Data Input with 4ms Sleep Time. LET versus SEU Cross Section. Because there is not a significant difference between unfiltered and the other filters, upsets had relatively large values with 4ms. Upsets are assumed to be more digital than analog.",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-05,
+          "xs_at_let_mev_cm2_mg": 28.71,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Single Point (SP) method, static 0 V analog input, 4 ms sleep time, UNFILTERED. Texas A&M 15 MeV/amu tune; Ne (LET 2.8 at 0 deg, 3.96 at 45 deg), Ar (8.5 / 12.6), Cu (20.3 / 28.71); room temperature; 3.3 V I/O and 1.5 V core; flux 1e4-2e5 p/cm2/s; runs to 1e7 p/cm2 or until a destructive/functional event. Cross-sections are per device with no separation of analog and digital upsets.",
+          "source_quotes": [
+            {
+              "quote": "Figure 14: Static 0V Analog Data Input with 4ms Sleep Time. LET versus SEU Cross Section. Because there is not a significant difference between unfiltered and the other filters, upsets had relatively large values with 4ms. Upsets are assumed to be more digital than analog.",
+              "page": 21
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.35e-05,
+          "xs_at_let_mev_cm2_mg": 2.8,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Single Point (SP) method, static 0 V analog input, 40 ms sleep time, UNFILTERED. Texas A&M 15 MeV/amu tune; Ne (LET 2.8 at 0 deg, 3.96 at 45 deg), Ar (8.5 / 12.6), Cu (20.3 / 28.71); room temperature; 3.3 V I/O and 1.5 V core; flux 1e4-2e5 p/cm2/s; runs to 1e7 p/cm2 or until a destructive/functional event. Cross-sections are per device with no separation of analog and digital upsets.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15: Static 0V Analog Data Input with 40ms Sleep Time. LET versus SEU Cross Section. Because there is not a significant difference between unfiltered and the other filters, upsets had relatively large values with 40ms. Upsets are assumed to be more digital than analog",
+              "page": 22
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.6e-05,
+          "xs_at_let_mev_cm2_mg": 3.96,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Single Point (SP) method, static 0 V analog input, 40 ms sleep time, UNFILTERED. Texas A&M 15 MeV/amu tune; Ne (LET 2.8 at 0 deg, 3.96 at 45 deg), Ar (8.5 / 12.6), Cu (20.3 / 28.71); room temperature; 3.3 V I/O and 1.5 V core; flux 1e4-2e5 p/cm2/s; runs to 1e7 p/cm2 or until a destructive/functional event. Cross-sections are per device with no separation of analog and digital upsets.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15: Static 0V Analog Data Input with 40ms Sleep Time. LET versus SEU Cross Section. Because there is not a significant difference between unfiltered and the other filters, upsets had relatively large values with 40ms. Upsets are assumed to be more digital than analog",
+              "page": 22
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.9e-05,
+          "xs_at_let_mev_cm2_mg": 12.16,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Single Point (SP) method, static 0 V analog input, 40 ms sleep time, UNFILTERED. Texas A&M 15 MeV/amu tune; Ne (LET 2.8 at 0 deg, 3.96 at 45 deg), Ar (8.5 / 12.6), Cu (20.3 / 28.71); room temperature; 3.3 V I/O and 1.5 V core; flux 1e4-2e5 p/cm2/s; runs to 1e7 p/cm2 or until a destructive/functional event. Cross-sections are per device with no separation of analog and digital upsets.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15: Static 0V Analog Data Input with 40ms Sleep Time. LET versus SEU Cross Section. Because there is not a significant difference between unfiltered and the other filters, upsets had relatively large values with 40ms. Upsets are assumed to be more digital than analog",
+              "page": 22
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.1e-05,
+          "xs_at_let_mev_cm2_mg": 2.8,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Differencing (DP) method, 10 Hz ramp analog input, 0 ms sleep time, UNFILTERED (difference window 86 LSB = 1.31 mV). Texas A&M 15 MeV/amu tune; Ne (LET 2.8 at 0 deg, 3.96 at 45 deg), Ar (8.5 / 12.6), Cu (20.3 / 28.71); room temperature; 3.3 V I/O and 1.5 V core; flux 1e4-2e5 p/cm2/s; runs to 1e7 p/cm2 or until a destructive/functional event. Cross-sections are per device with no separation of analog and digital upsets.",
+          "source_quotes": [
+            {
+              "quote": "Figure 18: DP Method 0ms sleeptime with filtering.",
+              "page": 25
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.65e-05,
+          "xs_at_let_mev_cm2_mg": 3.96,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Differencing (DP) method, 10 Hz ramp analog input, 0 ms sleep time, UNFILTERED (difference window 86 LSB = 1.31 mV). Texas A&M 15 MeV/amu tune; Ne (LET 2.8 at 0 deg, 3.96 at 45 deg), Ar (8.5 / 12.6), Cu (20.3 / 28.71); room temperature; 3.3 V I/O and 1.5 V core; flux 1e4-2e5 p/cm2/s; runs to 1e7 p/cm2 or until a destructive/functional event. Cross-sections are per device with no separation of analog and digital upsets.",
+          "source_quotes": [
+            {
+              "quote": "Figure 18: DP Method 0ms sleeptime with filtering.",
+              "page": 25
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "No SEU LET threshold could be determined: upsets were observed at every LET tested, including the lowest (2.8 MeV*cm2/mg).",
+          "source_quotes": [
+            {
+              "quote": "SEUs were observed at all LET values, hence no SEUI LETth can be assumed from this testing.",
+              "page": 26
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Every cross-section value is read from a plot (Figs. 13-15, 18); no numeric cross-section table is given anywhere in the report. Values are to 2 significant figures on log axes (Figs. 13-15) or a linear axis (Fig. 18); confidence low.",
+        "Cross-section axis units are inconsistent across the report: Fig. 13 is labelled 'cm2/device' (matching the text) while Figs. 14, 15, 18 and 19 are labelled 'cm2/mg', which is not a cross-section unit. All values here are treated as cm2/device per Section 9.2.1.",
+        "The SP and DP cross-sections are NOT directly comparable at face value: each test type used a different user-set error bound (76.3-122 uV for SP 0V, 656 uV for SP 2V, 1.31 mV for DP), and the report states this error bound, not the device, drives the difference between the 0 V and 2 V curves.",
+        "The report states a SEL LETth of approximately 3.9 MeV*cm2/mg; strictly the result is bracketed - no SEL at 2.8 and SEL observed at effective LET 3.96 - so it is recorded as bound 'between' with 2.8 and 3.96 as the edges.",
+        "Table 6 lists the 45 deg effective LET for Ar as 12.6, but Figs. 10, 11 and the plotted data points use 12.16 MeV*cm2/mg. The figure value is used for the cross-section records.",
+        "Because parts latched up, runs were terminated early at some conditions; the report notes fluence must be adjusted for burst periods (Eq. 4) but does not tabulate the adjusted fluences.",
+        "No fluence, run count or per-run error count is tabulated anywhere in the report, so the cross-sections cannot be independently checked."
+      ],
+      "notes": "3 DUTs tested. SEL threshold is very low (~3.9 MeV*cm2/mg) with a ~100x current increase. SEUs occur at every LET tested, so no SEU threshold exists. At 0 ms sleep time the unfiltered cross-section is an order of magnitude above the filtered curves, implying most upsets are small (<1.95 mV) analog transients; at 4 ms and 40 ms sleep times the filtered and unfiltered curves converge, implying the analog transients dissipate during sleep and the remaining upsets are digital. The report's methodological conclusion is that the SP 0 V static-input scheme with varying sleep time is the best test setup for this serial ADC."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 2 parts (AD7872 and LTC1864L). The string 'AD7872' does not appear anywhere in this document; it covers the LTC1864L only. One parts[] entry is emitted."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

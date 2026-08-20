@@ -1,0 +1,1087 @@
+{
+  "document": {
+    "reference": "IU0600.pdf",
+    "title": "Proton Dose and Single Event Effects Testing of the Intel Pentium III (P3) and AMD K7 Microprocessors (Synopsis V1.3)",
+    "date": "2000-10-27",
+    "document_number": "IU0600",
+    "authors": [
+      "Jim Howard",
+      "Evan Webb",
+      "Ken LaBel",
+      "Marty Carts",
+      "Ron Stattel",
+      "Charlie Rogers"
+    ],
+    "test_facility": "Indiana University Cyclotron Facility (IUCF), 189.9 MeV protons incident on the DUT structure",
+    "modality": "text",
+    "pages": 18
+  },
+  "parts": [
+    {
+      "part_number": "Pentium III",
+      "manufacturer": "Intel",
+      "function": "Microprocessor, 550/650/700 MHz rated, 256 kB on-die L2 cache, 100 MHz bus, 1.65 V",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 7,
+      "tid": [
+        {
+          "value_krad": 25.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "650 MHz P3, unbiased (in motherboard socket, no power); 189.9 MeV protons in 5 krad(Si) increments; functional tests plus monitored voltages and currents",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "Three Intel P3 parts were exposed to the total dose environment. The first part was a 650 MHz P3 and it was exposed to protons in an unbiased state (it was placed in the motherboard socket but no power was supplied to the motherboard). It was exposed to 25 krad (Si) of protons in 5 krad (Si) increments. After each dose point, the P3 passed all functional tests and the monitored voltages and currents did not change.",
+              "page": 12
+            },
+            {
+              "quote": "This testing seems to indicate that this generation of P3 and K7 processors are TID hard to greater than 100 krad (Si). It should be pointed out that no effort was made at this point to do parametric timing measurements. It is these that are expected to be the most sensitive to dose.",
+              "page": 12
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "650 MHz P3, biased and in nominal operation; 189.9 MeV protons in 9 increments; functional tests plus monitored voltages and currents",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "The second part to be exposed was a 650 MHz P3 that was biased and in nominal operation. It was exposed to 50 krad (Si) of protons in 9 increments. After each dose point, the P3 passed all functional tests and the monitored voltages and currents did not change. Functional testing consisted of booting the processor and executing every option in the program executive code.",
+              "page": 12
+            },
+            {
+              "quote": "This testing seems to indicate that this generation of P3 and K7 processors are TID hard to greater than 100 krad (Si). It should be pointed out that no effort was made at this point to do parametric timing measurements. It is these that are expected to be the most sensitive to dose.",
+              "page": 12
+            }
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "700 MHz P3, biased and in nominal operation; 189.9 MeV protons in 20 krad(Si) increments; functional tests plus monitored voltages and currents",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "The final P3 part tested was a biased, operating 700 MHz processor. It was exposed to 100 krad (Si) of protons in 20 krad (Si) increments. After each dose point, the P3 passed all functional tests and the monitored voltages and currents did not change.",
+              "page": 12
+            },
+            {
+              "quote": "This testing seems to indicate that this generation of P3 and K7 processors are TID hard to greater than 100 krad (Si). It should be pointed out that no effort was made at this point to do parametric timing measurements. It is these that are expected to be the most sensitive to dose.",
+              "page": 12
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 3e-12,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; 5 devices (one 550 MHz, two 650 MHz, two 700 MHz) run at 8 clock speeds across 107 test conditions (speed, cache on/off, software); no evidence of latchup and no statistically significant current increase. Limiting cross section derived as 1/(largest per-run fluence, 3.3e11 p/cm2).",
+          "source_quotes": [
+            {
+              "quote": "Five different P3 processors (one 550 MHz, two 650 MHz and two 700 MHz) run at eight different clock speeds (one each of the 550, 650 and 700 MHz were clocked down to 366, 433 and 466 MHz, respectively). During these tests the processors were running one of the tests in the test executive (tests were varied) and exposed to proton fluences (per run) that varied from 2.7 x 105 to 3.3 x 1011 protons/cm2. The P3 parts were tested in 107 different conditions (processor speed, cache on/off, and software executing) and the K7 parts were tested in 7 different conditions. In all of the testing, no evidence of latchup was observed (presence of latchup would be indicated by a sharp increase in I_Vcc_core).",
+              "page": 12
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 3.43e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed 366, 550 MHz, cache state \"All SEFIs\", DUT rated speed 550 MHz; standard deviation 5.41E-09 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       3.43E-09        5.41E-09       366, 550 MHz     All SEFIs            550 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 3.5e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed 433, 650 MHz, cache state \"All SEFIs\", DUT rated speed 650 MHz; standard deviation 5.56E-09 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       3.50E-09        5.56E-09       433, 650 MHz     All SEFIs            650 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 7.58e-10,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed 466, 700 MHz, cache state \"All SEFIs\", DUT rated speed 700 MHz; standard deviation 7.43E-10 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       7.58E-10        7.43E-10       466, 700 MHz     All SEFIs            700 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 2.71e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed All Speeds, cache state \"All SEFIs\", DUT rated speed 550, 650, 700 MHz; standard deviation 4.74E-09 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       2.71E-09        4.74E-09       All Speeds     All SEFIs            550, 650, 700 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 1.83e-10,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed 366 MHz, cache state \"Cache Off\", DUT rated speed 550 MHz; standard deviation 5.04E-11 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       1.83E-10        5.04E-11       366 MHz     Cache Off            550 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 5.76e-10,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed 433 MHz, cache state \"Cache Off\", DUT rated speed 650 MHz; standard deviation 2.10E-10 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       5.76E-10        2.10E-10       433 MHz     Cache Off            650 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 1.03e-10,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed 466 MHz, cache state \"Cache Off\", DUT rated speed 700 MHz; standard deviation 7.93E-11 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       1.03E-10        7.93E-11       466 MHz     Cache Off            700 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 2.68e-10,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed 550 MHz, cache state \"Cache Off\", DUT rated speed 550 MHz; standard deviation 1.70E-10 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       2.68E-10        1.70E-10       550 MHz     Cache Off            550 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 4.41e-10,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed 650 MHz, cache state \"Cache Off\", DUT rated speed 650 MHz; standard deviation 2.95E-10 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       4.41E-10        2.95E-10       650 MHz     Cache Off            650 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 2.51e-10,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed 700 MHz, cache state \"Cache Off\", DUT rated speed 700 MHz; standard deviation 3.64E-10 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       2.51E-10        3.64E-10       700 MHz     Cache Off            700 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 3.24e-10,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed All Speeds, cache state \"Cache Off\", DUT rated speed 550, 650, 700 MHz; standard deviation 2.97E-10 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       3.24E-10        2.97E-10       All Speeds     Cache Off            550, 650, 700 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 4.89e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed 366 MHz, cache state \"Cache On\", DUT rated speed 550 MHz; standard deviation 6.28E-09 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       4.89E-09        6.28E-09       366 MHz     Cache On            550 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 6.41e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed 433 MHz, cache state \"Cache On\", DUT rated speed 650 MHz; standard deviation 8.95E-09 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       6.41E-09        8.95E-09       433 MHz     Cache On            650 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 9.72e-10,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed 466 MHz, cache state \"Cache On\", DUT rated speed 700 MHz; standard deviation 3.19E-10 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       9.72E-10        3.19E-10       466 MHz     Cache On            700 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 6.05e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed 550 MHz, cache state \"Cache On\", DUT rated speed 550 MHz; standard deviation 6.44E-09 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       6.05E-09        6.44E-09       550 MHz     Cache On            550 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 4.94e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed 650 MHz, cache state \"Cache On\", DUT rated speed 650 MHz; standard deviation 6.99E-09 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       4.94E-09        6.99E-09       650 MHz     Cache On            650 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 1.35e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed 700 MHz, cache state \"Cache On\", DUT rated speed 700 MHz; standard deviation 6.20E-10 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       1.35E-09        6.20E-10       700 MHz     Cache On            700 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 4.41e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed All Speeds, cache state \"Cache On\", DUT rated speed 550, 650, 700 MHz; standard deviation 5.94E-09 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       4.41E-09        5.94E-09       All Speeds     Cache On            550, 650, 700 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 5.92e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed 433 MHz, cache state \"L1 Cache\", DUT rated speed 650 MHz; standard deviation 0.00E+00 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       5.92E-09        0.00E+00       433 MHz     L1 Cache            650 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 1.53e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed 550 MHz, cache state \"L1 Cache\", DUT rated speed 550 MHz; standard deviation 0.00E+00 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       1.53E-09        0.00E+00       550 MHz     L1 Cache            550 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 5.52e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed 650 MHz, cache state \"L1 Cache\", DUT rated speed 650 MHz; standard deviation 5.58E-10 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       5.52E-09        5.58E-10       650 MHz     L1 Cache            650 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 3.19e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed All Speeds, cache state \"L1 Cache\", DUT rated speed 550, 650, 700 MHz; standard deviation 2.77E-09 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       3.19E-09        2.77E-09       All Speeds     L1 Cache            550, 650, 700 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "all exposures are 189.9 MeV protons at IUCF; a proton run is simultaneously a dose and a fluence, so the TID entries and SEE entries derive from the same beam (the report gives no separate displacement-damage measurement, so dd[] is empty)",
+        "SEFI cross sections are derived as 1/fluence for a single event per run, then averaged per category; the reported standard deviations are comparable to or larger than the means, and the report states solid statistically significant conclusions are not possible",
+        "the report notes the SEFI definition is uncertain: the test software had no exception handling, so an exception dumped the program; a later version showed at least some exceptions were not fatal",
+        "no SEU (non-SEFI) cross sections were obtained: SEFIs interrupted SEU monitoring at random times, limiting the collection of SEU rates",
+        "no parametric or timing measurements were made during the TID exposures; pass/fail is functional only",
+        "DUT table lists 7 Pentium III units (one 550 MHz, three 650 MHz, three 700 MHz); TID used 3 of them and SEL/SEFI testing used 5",
+        "TID levels are test-stop levels, not failure levels: no failure was reached at 25, 50 or 100 krad(Si)",
+        "SEFI cross sections are proton cross sections at 189.9 MeV recorded in proton_xs_cm2; the categories overlap (per-speed rows are subsets of the \"All Speeds\" and \"All SEFIs\" rows) and must not be summed",
+        "SEL limiting cross section of 3e-12 cm2 is derived from the largest stated per-run fluence (3.3e11 p/cm2) and is not printed in the document",
+        "clocked-down speeds: 366 MHz is a clocked-down 550 MHz part, 433 MHz a clocked-down 650 MHz part, 466 MHz a clocked-down 700 MHz part"
+      ],
+      "notes": "Cache Off is the least SEFI-prone configuration; Cache Off and L1-Cache-only results are similar, implying the on-die L2 cache dominates the SEFI cross section. The 466/700 MHz points are the lowest in the Cache On comparison, hinting the 700 MHz part's on-die L2 differs from the 550/650 MHz parts, but the statistics do not support the claim. Reboot-under-beam tests: reboots succeeded consistently at 3e6 p/cm2/s, began failing at 5e6 p/cm2/s, and gave zero successes out of five at 3e7 p/cm2/s; most SEE runs used ~1e8 p/cm2/s."
+    },
+    {
+      "part_number": "K7",
+      "manufacturer": "Advanced Micro Devices (AMD)",
+      "function": "Microprocessor, 650 and 700 MHz (AMD-K7650MTR51B A and AMD-K7700MTR51B A)",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "650 MHz K7, unbiased (clamped in place in the beam line); 189.9 MeV protons in 8 increments; functional tests after each step",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "One AMD K7 part was used for a total dose determination. The 650 MHz K7 was exposed to protons in an unbiased state (it was just clamped in place in the beam line). It was exposed to 100 krad (Si) of protons in 8 increments. After each dose point, the K7 passed all functional tests.",
+              "page": 12
+            },
+            {
+              "quote": "This testing seems to indicate that this generation of P3 and K7 processors are TID hard to greater than 100 krad (Si). It should be pointed out that no effort was made at this point to do parametric timing measurements. It is these that are expected to be the most sensitive to dose.",
+              "page": 12
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 3e-12,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; K7 parts tested in 7 different conditions; no evidence of latchup. Limiting cross section derived as 1/(largest per-run fluence quoted for the campaign, 3.3e11 p/cm2); per-run K7 fluences are not separately stated.",
+          "source_quotes": [
+            {
+              "quote": "Five different P3 processors (one 550 MHz, two 650 MHz and two 700 MHz) run at eight different clock speeds (one each of the 550, 650 and 700 MHz were clocked down to 366, 433 and 466 MHz, respectively). During these tests the processors were running one of the tests in the test executive (tests were varied) and exposed to proton fluences (per run) that varied from 2.7 x 105 to 3.3 x 1011 protons/cm2. The P3 parts were tested in 107 different conditions (processor speed, cache on/off, and software executing) and the K7 parts were tested in 7 different conditions. In all of the testing, no evidence of latchup was observed (presence of latchup would be indicated by a sharp increase in I_Vcc_core).",
+              "page": 12
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "proton_xs_cm2": 3e-09,
+          "proton_xs_at_energy_mev": 189.9,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 189.9,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "189.9 MeV protons, room temperature; operating speed K7 700 MHz, cache state \"Cache On\", DUT rated speed K7 700 MHz; standard deviation 3.50E-09 cm2 (0.00E+00 indicates a single data point). A SEFI is defined as the executive program terminating with an exception or failing to send telemetry; cross section is 1/fluence for the single event in each run.",
+          "source_quotes": [
+            {
+              "quote": "       3.00E-09        3.50E-09       K7 700 MHz     Cache On            K7 700 MHz",
+              "page": 15
+            },
+            {
+              "quote": "SEFI Cross Section Results\n       Average        Standard          Operating         Case         Device Under Test\n         (cm2)        Deviation           Speed                              Speed",
+              "page": 15
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "all exposures are 189.9 MeV protons at IUCF; a proton run is simultaneously a dose and a fluence, so the TID entries and SEE entries derive from the same beam (the report gives no separate displacement-damage measurement, so dd[] is empty)",
+        "SEFI cross sections are derived as 1/fluence for a single event per run, then averaged per category; the reported standard deviations are comparable to or larger than the means, and the report states solid statistically significant conclusions are not possible",
+        "the report notes the SEFI definition is uncertain: the test software had no exception handling, so an exception dumped the program; a later version showed at least some exceptions were not fatal",
+        "no SEU (non-SEFI) cross sections were obtained: SEFIs interrupted SEU monitoring at random times, limiting the collection of SEU rates",
+        "no parametric or timing measurements were made during the TID exposures; pass/fail is functional only",
+        "K7 was a last-minute addition: only 2 units, 7 test conditions, and a single SEFI category (700 MHz, Cache On)",
+        "TID level of 100 krad(Si) is a test-stop level, not a failure level",
+        "SEL limiting cross section of 3e-12 cm2 is derived from the campaign-wide maximum per-run fluence (3.3e11 p/cm2); per-run K7 fluences are not stated",
+        "no Cache Off or L1-only SEFI data for the K7"
+      ],
+      "notes": "K7 700 MHz Cache On SEFI cross section 3.00e-9 cm2 (sd 3.50e-9), comparable to the Pentium III Cache On values."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "The SEFI cross-section table gives overlapping category averages (per-speed, per-cache-state, and all-device rollups). Every row is recorded because each is a distinct reported quantity, but they are not independent measurements and must be grouped by condition before summarising.",
+      "Figures 10-12 replot the same table and add no new numbers, so no figure-derived values were extracted."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "document": {
+    "reference": "T101401_MDI05.pdf",
+    "title": "Single Event Transient and Destructive Single Event Effects Re-Testing of the MDI3051RES05ZF Modular Devices, Inc. DC/DC Converters (with radiation hardened MOSFET)",
+    "date": "2001-11-06",
+    "document_number": null,
+    "authors": [
+      "Jim Howard",
+      "Margaret Bruce",
+      "Richard Altstatt",
+      "Chris Palor"
+    ],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "MDI3051RES05ZF",
+      "manufacturer": "Modular Devices, Inc.",
+      "function": "DC/DC Converter (modified with more radiation tolerant power MOSFET)",
+      "technology": null,
+      "lot_date_code": "0130",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEB",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 37.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "126 V input, 75% load (75 W), Region #1 power MOSFET, energy-degraded Kr LET 37 MeVcm2/mg, 20-25 C",
+          "source_quotes": [
+            {
+              "quote": "However, the device did experience a destructive event when the MOSFET was exposed under the 126 volt, 75% loading condition and an LET of 37.",
+              "page": 2
+            },
+            {
+              "quote": "That event resulted in the output dropping to zero volts and a loss of functionality that was not recovered after a power cycle.",
+              "page": 2
+            },
+            {
+              "quote": "The cross section for this one failure was approximately 5 x 10-7 cm2. However, due to the sample size being only one device there could be substantial variation in this number.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 37.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "120 V at 25% (18.75 W) and 50% (56.25 W) load, and 126 V at 25% and 50% load; Kr LET 28.4 and energy-degraded Kr LET 37; ~1e7 ions/cm2 fluence with no failure",
+          "source_quotes": [
+            {
+              "quote": "Prior to that failure, the device successfully ran through approximately 107 cm-2 ions at the other four test conditions for both an LET of 28.4 and 37 MeV-cm2/mg.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 37.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "All bias/load conditions (120 V and 126 V, 25-75% load) and all three regions; Kr LET 28.4 and 37 MeVcm2/mg",
+          "source_quotes": [
+            {
+              "quote": "For all of the conditions and all regions, no single event transients were observed at the output voltage port.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "SEB threshold is an upper bound: highest LET tested was 37 and failure occurred there; document notes no load >50% was run below LET 37, so the true threshold at high load may be much lower.",
+        "Cross section 5e-7 cm2 derived from a single event on a single sample."
+      ],
+      "notes": "Sample size 1, serial number 2006. Flux 4e4 to 6e4 particles/cm2/s. Device de-lidded, active area divided into three regions. Rated Category 3. Re-test of the part covered by B080100e.pdf after MOSFET change."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

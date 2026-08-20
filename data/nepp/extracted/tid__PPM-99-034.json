@@ -1,0 +1,136 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-034.pdf",
+    "title": "Radiation Report on LM117K (National Semiconductor) (LDC 9808)",
+    "date": "1999-11-08",
+    "document_number": "PPM-99-034",
+    "authors": [
+      "K. Sahu",
+      "S. Kniffin"
+    ],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "LM117K",
+      "manufacturer": "National Semiconductor",
+      "function": "3-Terminal Adjustable Voltage Regulator",
+      "technology": "Bipolar",
+      "lot_date_code": "9808",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "ALL 14 parameters in Table III. Irradiated under bias per Figure 1: VIN = +15 V, R1 = 240 Ω, R2 = 1.8 kΩ, IADJ ≈ 7 mA, case is VOUT.",
+          "dose_rate_rad_s": 0.146,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All parts passed all tests through 10kRads. After the 20 and 30kRad irradiations, all parts exceeded the specification limit for V_Line_1. After annealing the parts at 25°C for 168 hours, the parts showed no significant recovery in V_Line_1.",
+              "page": 1
+            },
+            {
+              "quote": "2) 10.0 KRAD IRRADIATION (0.526 KRADS/HOUR)",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "V_Line_1 (line regulation, 3.0 V ≤ VIN ≤ 40 V), spec limits ±9.00 mV. All eight parts exceeded it after the 20 krad irradiation; readings across the 20 and 30 krad steps ranged 9.2 to 18.2 mV (Table IV mean 11.13 mV, sd 2.16 at 20 krads). All parts passed all other tests.",
+          "dose_rate_rad_s": 0.146,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All parts passed all tests through 10kRads. After the 20 and 30kRad irradiations, all parts exceeded the specification limit for V_Line_1. After annealing the parts at 25°C for 168 hours, the parts showed no significant recovery in V_Line_1.",
+              "page": 1
+            },
+            {
+              "quote": "After the 20 and 30kRad irradiation, all parts exceeded the specification limit of 9.00mV for V_Line_1 with readings in the range of 9.2 to 18.2mV. All parts passed all other tests.",
+              "page": 1
+            },
+            {
+              "quote": "3) 20.0 KRAD IRRADIATION (0.526 KRADS/HOUR)",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "V_Line_1 still out of specification at the maximum dose of 30 krads (Table IV mean 13.48 mV, sd 1.15 vs ±9.00 mV limit). No significant recovery after 168 h at 25°C under bias (mean 13.45 mV). All other parameters passed.",
+          "dose_rate_rad_s": 0.042,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 h at 25°C under bias; no significant recovery in V_Line_1 (13.48 -> 13.45 mV)",
+          "source_quotes": [
+            {
+              "quote": "All parts passed all tests through 10kRads. After the 20 and 30kRad irradiations, all parts exceeded the specification limit for V_Line_1. After annealing the parts at 25°C for 168 hours, the parts showed no significant recovery in V_Line_1.",
+              "page": 1
+            },
+            {
+              "quote": "After the 20 and 30kRad irradiation, all parts exceeded the specification limit of 9.00mV for V_Line_1 with readings in the range of 9.2 to 18.2mV. All parts passed all other tests.",
+              "page": 1
+            },
+            {
+              "quote": "4) 30.0 KRAD IRRADIATION (0.151 KRADS/HOUR)",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "MAP project TID requirement for this part (RDM = 2), quoted in Table I. This is a mission requirement level, NOT a measurement made in this document. The part FAILED V_Line_1 at this level.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "MAP TID Requirement    30kRads (RDM = 2)",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Table I quotes a MAP TID Requirement of 30 kRads with RDM = 2. The measured V_Line_1 failure occurs at 20 kRads, i.e. BELOW the mission requirement. Recorded as a quoted_heritage entry so the requirement is not mistaken for a measurement.",
+        "Table IV note 1 says the mean and standard deviation 'were calculated over the seven parts irradiated in this testing', while the memo text and Table I both say EIGHT parts (S/N 92-99) were irradiated. sample_size recorded as 8 (the memo/Table I value); the Table IV note disagreement is flagged.",
+        "Per-step dose rates from Table II (0.526, 0.526, 0.151 kRads/hour) converted to rad(Si)/s; the memo also states an overall average of 0.29 kRads/hour = 0.08 Rads/s. Both are recorded (per-step in each entry).",
+        "The manufacturer provided no post-irradiation specification limits; the limits used are the manufacturer's pre-irradiation data-sheet limits.",
+        "Delta_IADJ_1 drifted from 2.97 to 3.85 μA (limit ±5.00 μA) and the quiescent currents IQ_3V/IQ_13V/IQ_40V all drifted toward zero, but all stayed within spec; recorded only in notes.",
+        "No SEE or displacement damage testing in this document."
+      ],
+      "notes": "Unisys Federal Systems radiation report PPM-99-034 for the MAP project, addressed to M. Delmont/303. MAP part number M38510/11704BTA, charge number C00166. TO-3 metal can package; test equipment A540; test engineer A. Duvalsaint. Radiation samples S/N 92-99; control samples S/N 90, 91. Manufacturer guaranteed no radiation tolerance/hardness. The only radiation-sensitive parameter identified by the report is V_Line_1 (line regulation)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

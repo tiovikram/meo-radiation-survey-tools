@@ -1,0 +1,195 @@
+{
+  "document": {
+    "reference": "T062507_SA8016.pdf",
+    "title": "Single Event Effects Heavy Ion Testing of the Philips SA8016DH, 2.5GHz Low Voltage Fractional-N Synthesizer (Test Report V1.0)",
+    "date": "2007-10-30",
+    "document_number": "T062507_SA8016",
+    "authors": ["Susan R. Mackey", "Marty Carts"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility (TAMU), 15 MeV/amu tune",
+    "modality": "text",
+    "pages": 17
+  },
+  "parts": [
+    {
+      "part_number": "SA8016DH",
+      "manufacturer": "Philips",
+      "function": "2.5 GHz Low Voltage Fractional-N Synthesizer (PLL: programmable dividers, charge pumps, phase comparator)",
+      "technology": "BiCMOS",
+      "lot_date_code": "C045132",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 12.145,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated during the heavy-ion SEE runs, not a TID characterisation. Highest cumulative dose in the run table is 12,145 rad(Si) (DUT G); other devices accumulated 1141-4183 rad. Devices remained operable (recoverable by refresh or power cycle) throughout. Nominal 5.0 V, room temperature and ~85 C.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Serial   Cumulative\nNumber    Dose (Rad)\nF         2835 | G         4183 | E         3563 | G         3129 | B         1998 | F         1330 | G         12145 | E         1502 | G          307 | B         1141", "page": 16},
+            {"quote": "29    B    2.15001   15Xe    90    71.8     45      82    1.00E+07 11500       667       708       156          N      Y", "page": 17}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 71.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Xe at 45 deg, effective LET 71.8 MeV-cm2/mg, 82 C and room temperature, VDD nominal 5.0 V, fluence to 1e7 ions/cm2. Power supply current continuously monitored; no high-current mode ever seen. 4 devices, LETs 8.2 to 71.8 covered.",
+          "source_quotes": [
+            {"quote": "The last run of this test showed over 700 errors including more than 150 lockups requiring a PC reset. This signaled the end of the test. No latchups were observed.", "page": 12},
+            {"quote": "There were no indications of a high current mode, therefore no latchups occurred during the course of the test.", "page": 14}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 51.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "Destructive event reported by General Dynamics AIS in a March 2004 SEE test of this device: one of two samples showed a destructive event at LET approximately 51 MeV-cm2/mg; the other DUT did not, at that or higher LET. Test fluence in that campaign was only 1e5 ions/cm2 or less. THIS report's follow-on test with four devices at fluences up to 1e7 ions/cm2 did NOT reproduce any destructive event.",
+          "source_quotes": [
+            {"quote": "During an initial SEE (Single Event Effects) test of this device by General Dynamics AIS in March 2004, a destructive event was observed on one of the two samples irradiated. The single observed event was at an LET of approximately 51 MeV-cm2/mg. The other DUT (Device Under Test) did not show this effect at this or at higher LET values. However, the test fluence was only 105 ions/cm2 or less. This follow-on test was to investigate this possible destructive mode with a larger sample size and at higher fluences.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.2,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.98e-5,
+          "xs_at_let_mev_cm2_mg": 8.2,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "PLL lockup recoverable by a serial reconfiguration REFRESH of the DUT registers (Fig. 7a, sigma_FE). Occurred at the lowest LET tested (Ar, 0 deg, 8.2 MeV-cm2/mg), so the threshold is at or below 8.2. Nominal 5.0 V, room temperature and ~85-89 C, 2.15001 GHz operating frequency.",
+          "source_quotes": [
+            {"quote": "The lowest LET and cross-section where a Refresh was enough to clear the lockup condition was at an LET of 8.2 (MeV-cm2/mg) and a cross-section of 7.98x10-05 cm2 per device.", "page": 13},
+            {"quote": "Figure 7a – Test Results for Lock Up Cleared with Refresh", "page": 13},
+            {"quote": "6    G    2.15001   15Ar   198    8.2      0       86    3.51E+06   462                280        2           Y           +/- 37MHz ... Lockup cured with refresh.", "page": 16}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 11.6,
+          "let_threshold_upper_mev_cm2_mg": 27.4,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.82e-6,
+          "xs_at_let_mev_cm2_mg": 27.4,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Hard PLL lockup NOT recoverable by a register refresh - required a power recycle / PC reset (Fig. 7b, sigma_LE). First seen with Kr at 27.4 MeV-cm2/mg (run 16); all Ar runs at 8.2 and 11.6 were cleared by refresh alone. Text quotes the threshold LET as 27. Nominal 5.0 V, room temperature.",
+          "source_quotes": [
+            {"quote": "The lowest LET and cross-section where a Power Recycle was enough to clear the lockup condition was at an LET of 27 (MeV-cm2/mg) and a device cross-section of 3.82x10-06 cm2 per device.", "page": 14},
+            {"quote": "16    E    2.15001   15Kr   140    27.4     0      room   2.60E+05   114      12.8       ??         1           N      Y ... This device DID NOT recover with a refresh after the last lockup. Power cycle did work.", "page": 17},
+            {"quote": "Figure 7b -Test Results for Lock Up Cleared with Power Recycle", "page": 14}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.2,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.96e-7,
+          "xs_at_let_mev_cm2_mg": 8.2,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Major frequency shift greater than 25 MHz observed on the oscilloscope (Fig. 7c, sigma_FS) - an upset of the divider configuration registers seen as a steady-state frequency error. Occurred at the lowest LET tested (8.2), so threshold is at or below 8.2. Typical shift +/-37 MHz. Nominal 5.0 V, room temperature and ~85-89 C.",
+          "source_quotes": [
+            {"quote": "The lowest LET and cross-section where a Major Frequency Shift above 25 MHz occurred was at an LET of 8.2 (MeV-cm2/mg) and a device cross-section of 1.96x10-07 cm2 per device.", "page": 15},
+            {"quote": "Figure 7c – Test Results for Major Frequency Shifts Above 25 MHz", "page": 15},
+            {"quote": "SEU (Single Event Upset) of the various operating registers was seen as a steady state frequency error, as if the synthesizer had been reconfigured to a different frequency.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Supply-current shift mode: on two events at 87 C and 45 deg (Ar, LET 11.6) the DUT G power supply current dropped from the nominal configured 19 mA back to the 13 mA pre-configuration value, i.e. the device lost its configuration. Cured with a refresh. No cross-section given for this mode.",
+          "source_quotes": [
+            {"quote": "Although the number of major frequency shifts was in the 3-5 range per run, the DUT experienced 4 lockups at high temperature, 2 at 0° and 2 at 45°, which were alleviated by a refresh. The power supply indicated a shift to the pre-configuration current of 13 mA for the two events at high temperature and 45°. 19 mA had been the nominal configuration current prior to those events.", "page": 12},
+            {"quote": "8    G    2.15001   15Ar   198    11.6     45      87    3.35E+06   624                384        2           Y           +/- 37MHz ... Power supply went to pre-configure current (13mA). 19mA is nominal", "page": 16}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "LET CONTRADICTION: Section III lists the ions used as Ar 7.7, Kr 25.4, Xe 47.3 MeV-cm2/mg, but every run in the raw data table and all the results text use Ar 8.2 (0 deg) / 11.6 (45 deg), Kr 27.4 / 38.7, Xe 50.8 / 71.8. The run-table values are used here; the Section III table appears to be a different (possibly surface-incidence) LET set.",
+        "Figure 7a's y-axis tops out at 4.5e-5 cm2 yet the accompanying text quotes 7.98e-5 cm2 for the lowest-LET point on that same figure; Fig. 7b tops out at 6.0e-4 while its quoted lowest point is 3.82e-6, and Fig. 7c tops out at 9.0e-5 while its quoted lowest point is 1.96e-7. Only the numeric values stated in the text are recorded; the figure axes could not be reconciled with them.",
+        "'The maximum cross-sectional area per device was 1.17x10-2 cm2' is stated on page 12 with no accompanying LET or effect; it exceeds every plotted value by two orders of magnitude and has no field it fits. Recorded here as a flag only.",
+        "run-level error and lockup counts with fluences ARE tabulated, but many runs were terminated at an arbitrary preset error count (400, 120 or 40 errors) and several runs report EMI-induced baseline errors of 40-120 counts, so per-run cross-sections cannot be reliably derived from the table. No derived cross-sections are emitted.",
+        "temperature dependence is reported qualitatively only: major frequency shifts occurred at room but not high temperature for DUT F, while the highest event counts for DUT E were at 45 deg + high temperature. No separate cross-sections per temperature are given.",
+        "the sigma_FE / sigma_LE / sigma_FS values are quoted only at the LOWEST LET at which each effect appeared; the full LET dependence exists only as Figs. 7a-7c whose axes contradict the quoted values, so no higher-LET cross-sections are recorded",
+        "cumulative-dose column in the raw data table lists serial numbers out of order relative to the run rows, so the mapping of dose to device is uncertain; the 12,145 rad maximum is taken at face value"
+      ],
+      "notes": "Follow-on to a March 2004 General Dynamics AIS test that saw one destructive event at LET ~51; with four devices and fluences up to 1e7 ions/cm2 this test saw NO destructive events and no latchup. Failure modes seen, in order of increasing severity: major frequency shift (>25 MHz, register upset), lockup cured by register refresh, lockup requiring power cycle / PC reset. The refresh-recoverable mode dominates at low LET (Ar); above Kr LET 27.4 lockups increasingly required a power cycle. A new lock mode appeared at run 23 (locked 442 kHz off frequency) and from run 18 lock could shift to a LOWER rather than higher frequency. Configuration registers do not survive power cycling, so recovery requires reconfiguration."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index part number is SA8016; the device tested is the SA8016DH."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "document": {
+    "reference": "G07DEC_54AC273_TID.pdf",
+    "title": "Total Dose Test of the 54AC273 Octal Flip-Flop Manufactured by National Semiconductor",
+    "date": "2007-12-19",
+    "document_number": "G07DEC_54AC273_TID",
+    "authors": ["Hak Kim", "Pei Wan Kiang", "Stephen Buchner"],
+    "test_facility": "NASA/GSFC Co60 source",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "54AC273",
+      "manufacturer": "National Semiconductor",
+      "function": "Octal D-type flip-flop (Microcircuit, Digital, ACMOS)",
+      "technology": "ACMOS",
+      "lot_date_code": "0502A",
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Clock threshold voltages VIH_MIN and VIL_MAX for latching data, all eight flip-flops, Vcc = 4.5 / 5.0 / 5.5 V, 22 C. Irradiated at Vdd = 5 V with all inputs grounded and outputs floating",
+          "dose_rate_rad_s": 10.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The 54AC273 exhibits shifts of no more than 30 mV in the clock threshold voltages following a total ionizing dose of 10 krad(Si).", "page": 6},
+            {"quote": "The parts were irradiated to a total dose of 10 krad(Si) at a dose rate of 10 rads(Si)/s.", "page": 3},
+            {"quote": "The test showed that both Vth(H) and Vth(L) changed by at most 20 mV after a TID of 10 krad(Si), a value that is well within the specifications for the subsystem.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Contradiction: the Introduction states 'both Vth(H) and Vth(L) changed by at most 20 mV after a TID of 10 krad(Si)' while the Results and Conclusions state maximum shifts of 30 mV. Primary value recorded as 30 mV (Results/Conclusions); 20 mV noted here.",
+        "Maximum measured threshold shift 30 mV at 10 krad(Si); the shifts generally lowered VIL and VIH, improving margin against the 3.3 V FPGA clock driver.",
+        "No pass/fail spec limits were applied and no failure was declared; bound is characterised_to rather than at_least."
+      ],
+      "notes": "Only a single dose point (10 krad(Si)) was applied; the test was a subsystem-margin check for the SDO Low Power Switch Card, not a tolerance characterisation. Two parts irradiated (SN 145, 142) and two controls (SN 144, 143); lot quantity 4."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "document": {
+    "reference": "tid/PPM-93-105.pdf",
+    "title": "Radiation Report on GGS/WIND/TGRS Part No. 54HC123, Control No. 2020C",
+    "date": "1993-12-21",
+    "document_number": "PPM-93-105",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray source (GSFC)",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "54HC123",
+      "manufacturer": "Harris",
+      "function": "Dual Monostable Multivibrator, 16-pin DIP",
+      "technology": "CMOS",
+      "lot_date_code": "9019B",
+      "sample_size": 4,
+
+      "tid": [
+        {
+          "value_krad": 2.5,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "ALL parametric tests passed on all irradiated parts up to and including the 2.5 krad level. Parts irradiated and annealed under bias per Figure 1 (VCC = +5.0 VDC +/-500 mV, all R = 2 kohm +/-10%, C = 0.01 uF). Electrical tests included six functional tests at 2.0 MHz: one at VCC = 2.0 V, three at VCC = 4.5 V and two at VCC = 6.0 V.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.010, 0.0417],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All parts passed initial electrical measurements. All irradiated parts passed all parametric tests up to and including the 2.5 krad irradiation level.", "page": 1},
+            {"quote": "The dose rate was between .036 and 0.15 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 2.5,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 5.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Quiescent supply current ICC1 vs the 160 uA maximum specification (VCC = 6.0 V, VIN = 6.00 V / 0.00 V): ALL irradiated parts exceeded the limit at 5 krad with readings from 219 to 412 uA. Degradation continued monotonically: Table IV ICC1 means 367 uA at 5 krad, 1001 uA at 7.5 krad, 17755 uA at 10 krad, 37609 uA at 15 krad, 51823 uA at 20 krad and 99188 uA (~99 mA) at 30 krad.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.010, 0.0417],
+          "annealing": "168 h at 25 C then 168 h at 100 C, both under bias. Table IV shows ICC1 still at 86036 uA after the 25 C anneal and 73731 uA after the 100 C anneal - far above the 160 uA limit, i.e. essentially no recovery.",
+          "source_quotes": [
+            {"quote": "At the 5 krad irradiation level, all irradiated parts exceeded the maximum specification limit of 160 uA for ICC1, with readings ranging from 219 to 412 uA. All parts continued to exceed the maximum specification limit for ICC1 throughout all subsequent irradiation and annealing steps, with readings exceeding 10 mA at the 30 krad level.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "The 2 V functional test (FUNC2: VCC = 2.0 V, VIL = 0.5 V, VIH = 1.50 V, FREQ = 2 MHz, all I/O, VOH > 1.9 V and VOL < 0.1 V; tabulated at 1 MHz in Table IV): all parts PASSED at 20 krad and FAILED at 30 krad, and continued to fail after both anneals.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.010, 0.0417],
+          "annealing": "168 h at 25 C and 168 h at 100 C, both under bias - the 2 V functional test still FAILED after both",
+          "source_quotes": [
+            {"quote": "All parts failed the 2V functional test at the 30 krad level and continued to fail this test after annealing at 25°C and 100°C.", "page": 1},
+            {"quote": "FUNC2, 2.0V, 1 MHz   PASS PASS PASS PASS PASS PASS PASS FAIL FAIL FAIL", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "The 4.5 V functional tests (FUNC1, FUNC3, FUNC4) and the 6.0 V functional tests (FUNC5, FUNC6) all passed on every part throughout all irradiation and annealing steps, to the maximum dose of 30 krad. Only the 2 V test failed.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.010, 0.0417],
+          "annealing": "168 h at 25 C and 168 h at 100 C, both under bias - still passing",
+          "source_quotes": [
+            {"quote": "All parts passed all other electrical tests, including the 4.5V and 6V functional tests, throughout all irradiation and annealing steps.", "page": 1}
+          ]
+        }
+      ],
+
+      "see": [],
+      "dd": [],
+
+      "confidence": "medium",
+      "flags": [
+        "INTERNAL CONTRADICTION on post-anneal recovery: page 1 says 'All parts continued to exceed the maximum specification limit for ICC1 throughout all subsequent irradiation and annealing steps' and then, two sentences later, 'After annealing for 168 hours at 100°C, all parts passed all electrical tests except for the 2V functional test.' Table IV settles it in favour of the first statement: ICC1 after the 100 C anneal is 73731 uA against a 160 uA limit. The ICC1 entry is recorded as still failing after anneal; confidence lowered accordingly.",
+        "SAMPLE COUNT CONTRADICTION: page 1 says 'two parts were irradiated under bias... and one part was used as a control sample', but Table I lists four radiation serial numbers (8, 9, 10, 11) plus one control (SN 7) with quantity tested 5, and Table IV note 1/ states the statistics were 'calculated over the four parts irradiated in this testing'. Recorded sample_size = 4.",
+        "DOSE-STEP CONTRADICTION: page 1 lists the levels as '2, 5, 7.5, 10, 15, 20 and 30 krads' but Table II gives the first step as 2.5 KRAD and page 1 itself later refers to 'the 2.5 krad irradiation level'. Recorded 2.5.",
+        "Supply-voltage dependent functional failure: the part fails functionally only at VCC = 2.0 V; it still works at 4.5 V and 6.0 V at the same 30 krad level. A single-number TID tolerance for this part is meaningless without stating VCC.",
+        "The ICC1 parametric failure (2.5-5 krad) precedes the functional failure (20-30 krad) by nearly an order of magnitude in dose. Both are recorded as separate entries; they are per-parameter results from one irradiation sequence, not independent tolerances.",
+        "Table III note 5 records that external components (RX = 10 kohm, CX = 0.1 uF on a socket adapter 'MV 3') were part of the test fixture, and note 4 records that DUT pins 7 and 15 were NOT tested for IIL and IIH because the external R and C could not be removed from the fixture. Note 6 records that the active-state supply current test ICC was not performed. Note 7: the tests have NOT been verified at the temperature extremes.",
+        "Dose rate stated as 0.036 to 0.15 krad/hour; Table II per-step rates are 0.036, 0.05, 0.05, 0.04, 0.11, 0.12 and 0.15 krad/hr. Converted range 0.010 to 0.0417 rad(Si)/s - a low dose rate.",
+        "Quantity tested 5 (4 irradiated SNs 8-11, 1 control SN 7).",
+        "Scanned document; Table IV is rotated 90 degrees. The large ICC1 values (51823, 99188, 86036, 73731 uA) are read visually and should be treated as approximate, but the order of magnitude (tens of mA) is consistent with the narrative's 'exceeding 10 mA at the 30 krad level'."
+      ],
+      "notes": "Co-60 total dose only; no SEE or displacement damage data. Cumulative steps 2.5, 5, 7.5, 10, 15, 20, 30 krad(Si), then 168 h anneal at 25 C and 168 h anneal at 100 C, both under bias. The 100 C anneal is the MIL-STD-883D Method 1019 para 3.10.1 rebound/time-dependent-effects screen. The term 'rads' in this document means rads(silicon) and all levels cited are cumulative."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

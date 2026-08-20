@@ -1,0 +1,464 @@
+{
+  "document": {
+    "reference": "T062507_Memtek_17302-001.pdf",
+    "title": "Test Report V1.0: Single Event Effects (SEE) Testing of the Memtek Asynchronous EEPROM 4096x16",
+    "date": "2007-11-09",
+    "document_number": "T062507_Memtek_17302-001",
+    "authors": [
+      "Michael Campola",
+      "Jim Howard",
+      "Hak Kim",
+      "Anthony Phan",
+      "Steve Buchner"
+    ],
+    "test_facility": "Texas A&M University Cyclotron SEE Test Facility, 15 MeV/amu tune (Ar 8.6, Kr 29.1, Xe 53.5 MeV.cm2/mg)",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "17302-001",
+      "manufacturer": "Memtek, LLC",
+      "function": "Asynchronous non-volatile EEPROM, 4096 x 16 (pseudo-SRAM interface, 5 MHz max read cycle, ~10 ms write, internal 13-14 V charge pump)",
+      "technology": "0.35 um embedded flash (process flow C35E), run B23266.L1, wafer 6",
+      "lot_date_code": "Fabrication date 2005-02-28",
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 16.3,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "dose_unit": "rad(Si)",
+          "condition": "DUT 105 - total dose accumulated during the heavy-ion SEE runs at Texas A&M. Not a TID characterisation; no TID parametric measurements were made. The report notes two of the four Memtek parts were reserved for separate total-dose testing not covered here.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Results For 105 | static: 8.6 No Errors Recorded, 29.1 No Errors Recorded, 53.5 2 SELs, 0 SEUs, 0 SEFIs | dynamic: 8.6 21 SEUs, 0 SEFIs, 0 SELs; 29.1 230 SEUs, 2 SEFIs, 0 SELs; 53.5 316 SEUs, 5 SEFIs, 4 SELs | Total Dose 16.3 krad. Results For 106 | static: No Errors Recorded at all three LETs | dynamic: 8.6 14 SEUs, 0 SEFIs, 0 SELs; 29.1 136 SEUs, 4 SEFIs, 0 SELs; 53.5 807 SEUs, 8 SEFIs, 2 SELs | Total Dose 20.1 krad.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 20.1,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "dose_unit": "rad(Si)",
+          "condition": "DUT 106 - total dose accumulated during the heavy-ion SEE runs at Texas A&M. Not a TID characterisation.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Results For 105 | static: 8.6 No Errors Recorded, 29.1 No Errors Recorded, 53.5 2 SELs, 0 SEUs, 0 SEFIs | dynamic: 8.6 21 SEUs, 0 SEFIs, 0 SELs; 29.1 230 SEUs, 2 SEFIs, 0 SELs; 53.5 316 SEUs, 5 SEFIs, 4 SELs | Total Dose 16.3 krad. Results For 106 | static: No Errors Recorded at all three LETs | dynamic: 8.6 14 SEUs, 0 SEFIs, 0 SELs; 29.1 136 SEUs, 4 SEFIs, 0 SELs; 53.5 807 SEUs, 8 SEFIs, 2 SELs | Total Dose 20.1 krad.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total addresses in error / total fluence)",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Texas A&M cyclotron, 15 MeV/amu tune, normal incidence, room temperature (25 C), nominal Vdd = 3.0 V. Latch-up trip set at 300 mA supply current. DYNAMIC test (memory exercised during exposure). SEUs already present at the lowest LET tested (Ar, 8.6): 21 errors on DUT 105 and 14 on DUT 106, so the threshold lies at or below 8.6 MeV.cm2/mg.",
+          "source_quotes": [
+            {
+              "quote": "Results For 105 | static: 8.6 No Errors Recorded, 29.1 No Errors Recorded, 53.5 2 SELs, 0 SEUs, 0 SEFIs | dynamic: 8.6 21 SEUs, 0 SEFIs, 0 SELs; 29.1 230 SEUs, 2 SEFIs, 0 SELs; 53.5 316 SEUs, 5 SEFIs, 4 SELs | Total Dose 16.3 krad. Results For 106 | static: No Errors Recorded at all three LETs | dynamic: 8.6 14 SEUs, 0 SEFIs, 0 SELs; 29.1 136 SEUs, 4 SEFIs, 0 SELs; 53.5 807 SEUs, 8 SEFIs, 2 SELs | Total Dose 20.1 krad.",
+              "page": 7
+            },
+            {
+              "quote": "Facility: Texas A&M University Cyclotron Single Event Effects Test Facility using the 15 MeV/amu tune. Beam Time: 8 hours. Flux Used: 1 x 104 to 1.3 x 105 p/cm2/s. Minimum Fluence Achieved per Part: 3.25 x 107 p/cm2. Ions used / LET (MeV.cm2/mg): Ar 8.6, Kr 29.1, Xe 53.5",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.3e-06,
+          "xs_at_let_mev_cm2_mg": 8.6,
+          "xs_basis": "per device (total addresses in error / total fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Texas A&M cyclotron, 15 MeV/amu tune, normal incidence, room temperature (25 C), nominal Vdd = 3.0 V. Latch-up trip set at 300 mA supply current. DUT 105, dynamic, Ar. Read from Figure 6 (plot-only data); error bar spans roughly 1.3E-06 to 7E-06.",
+          "source_quotes": [
+            {
+              "quote": "Figure 6: Dynamic Error Cross Section",
+              "page": 8
+            },
+            {
+              "quote": "Results For 105 | static: 8.6 No Errors Recorded, 29.1 No Errors Recorded, 53.5 2 SELs, 0 SEUs, 0 SEFIs | dynamic: 8.6 21 SEUs, 0 SEFIs, 0 SELs; 29.1 230 SEUs, 2 SEFIs, 0 SELs; 53.5 316 SEUs, 5 SEFIs, 4 SELs | Total Dose 16.3 krad. Results For 106 | static: No Errors Recorded at all three LETs | dynamic: 8.6 14 SEUs, 0 SEFIs, 0 SELs; 29.1 136 SEUs, 4 SEFIs, 0 SELs; 53.5 807 SEUs, 8 SEFIs, 2 SELs | Total Dose 20.1 krad.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.5e-06,
+          "xs_at_let_mev_cm2_mg": 8.6,
+          "xs_basis": "per device (total addresses in error / total fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Texas A&M cyclotron, 15 MeV/amu tune, normal incidence, room temperature (25 C), nominal Vdd = 3.0 V. Latch-up trip set at 300 mA supply current. DUT 106, dynamic, Ar. Read from Figure 6 (plot-only data).",
+          "source_quotes": [
+            {
+              "quote": "Figure 6: Dynamic Error Cross Section",
+              "page": 8
+            },
+            {
+              "quote": "Results For 105 | static: 8.6 No Errors Recorded, 29.1 No Errors Recorded, 53.5 2 SELs, 0 SEUs, 0 SEFIs | dynamic: 8.6 21 SEUs, 0 SEFIs, 0 SELs; 29.1 230 SEUs, 2 SEFIs, 0 SELs; 53.5 316 SEUs, 5 SEFIs, 4 SELs | Total Dose 16.3 krad. Results For 106 | static: No Errors Recorded at all three LETs | dynamic: 8.6 14 SEUs, 0 SEFIs, 0 SELs; 29.1 136 SEUs, 4 SEFIs, 0 SELs; 53.5 807 SEUs, 8 SEFIs, 2 SELs | Total Dose 20.1 krad.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.6e-05,
+          "xs_at_let_mev_cm2_mg": 29.1,
+          "xs_basis": "per device (total addresses in error / total fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Texas A&M cyclotron, 15 MeV/amu tune, normal incidence, room temperature (25 C), nominal Vdd = 3.0 V. Latch-up trip set at 300 mA supply current. DUT 105, dynamic, Kr. Read from Figure 6 (plot-only data).",
+          "source_quotes": [
+            {
+              "quote": "Figure 6: Dynamic Error Cross Section",
+              "page": 8
+            },
+            {
+              "quote": "Results For 105 | static: 8.6 No Errors Recorded, 29.1 No Errors Recorded, 53.5 2 SELs, 0 SEUs, 0 SEFIs | dynamic: 8.6 21 SEUs, 0 SEFIs, 0 SELs; 29.1 230 SEUs, 2 SEFIs, 0 SELs; 53.5 316 SEUs, 5 SEFIs, 4 SELs | Total Dose 16.3 krad. Results For 106 | static: No Errors Recorded at all three LETs | dynamic: 8.6 14 SEUs, 0 SEFIs, 0 SELs; 29.1 136 SEUs, 4 SEFIs, 0 SELs; 53.5 807 SEUs, 8 SEFIs, 2 SELs | Total Dose 20.1 krad.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.3e-05,
+          "xs_at_let_mev_cm2_mg": 29.1,
+          "xs_basis": "per device (total addresses in error / total fluence)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Texas A&M cyclotron, 15 MeV/amu tune, normal incidence, room temperature (25 C), nominal Vdd = 3.0 V. Latch-up trip set at 300 mA supply current. DUT 106, dynamic, Kr. Read from Figure 6 (plot-only data).",
+          "source_quotes": [
+            {
+              "quote": "Figure 6: Dynamic Error Cross Section",
+              "page": 8
+            },
+            {
+              "quote": "Results For 105 | static: 8.6 No Errors Recorded, 29.1 No Errors Recorded, 53.5 2 SELs, 0 SEUs, 0 SEFIs | dynamic: 8.6 21 SEUs, 0 SEFIs, 0 SELs; 29.1 230 SEUs, 2 SEFIs, 0 SELs; 53.5 316 SEUs, 5 SEFIs, 4 SELs | Total Dose 16.3 krad. Results For 106 | static: No Errors Recorded at all three LETs | dynamic: 8.6 14 SEUs, 0 SEFIs, 0 SELs; 29.1 136 SEUs, 4 SEFIs, 0 SELs; 53.5 807 SEUs, 8 SEFIs, 2 SELs | Total Dose 20.1 krad.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.5e-05,
+          "xs_at_let_mev_cm2_mg": 53.5,
+          "xs_basis": "per device (total addresses in error / total fluence)",
+          "xs_bound": "greater_than",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Texas A&M cyclotron, 15 MeV/amu tune, normal incidence, room temperature (25 C), nominal Vdd = 3.0 V. Latch-up trip set at 300 mA supply current. DUT 105, dynamic, Xe. Highest LET tested; the curve is still rising, so this is not a saturated cross-section. Read from Figure 6 (plot-only data).",
+          "source_quotes": [
+            {
+              "quote": "Figure 6: Dynamic Error Cross Section",
+              "page": 8
+            },
+            {
+              "quote": "Results For 105 | static: 8.6 No Errors Recorded, 29.1 No Errors Recorded, 53.5 2 SELs, 0 SEUs, 0 SEFIs | dynamic: 8.6 21 SEUs, 0 SEFIs, 0 SELs; 29.1 230 SEUs, 2 SEFIs, 0 SELs; 53.5 316 SEUs, 5 SEFIs, 4 SELs | Total Dose 16.3 krad. Results For 106 | static: No Errors Recorded at all three LETs | dynamic: 8.6 14 SEUs, 0 SEFIs, 0 SELs; 29.1 136 SEUs, 4 SEFIs, 0 SELs; 53.5 807 SEUs, 8 SEFIs, 2 SELs | Total Dose 20.1 krad.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.5e-05,
+          "xs_at_let_mev_cm2_mg": 53.5,
+          "xs_basis": "per device (total addresses in error / total fluence)",
+          "xs_bound": "greater_than",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Texas A&M cyclotron, 15 MeV/amu tune, normal incidence, room temperature (25 C), nominal Vdd = 3.0 V. Latch-up trip set at 300 mA supply current. DUT 106, dynamic, Xe. Highest LET tested; curve still rising. Read from Figure 6 (plot-only data).",
+          "source_quotes": [
+            {
+              "quote": "Figure 6: Dynamic Error Cross Section",
+              "page": 8
+            },
+            {
+              "quote": "Results For 105 | static: 8.6 No Errors Recorded, 29.1 No Errors Recorded, 53.5 2 SELs, 0 SEUs, 0 SEFIs | dynamic: 8.6 21 SEUs, 0 SEFIs, 0 SELs; 29.1 230 SEUs, 2 SEFIs, 0 SELs; 53.5 316 SEUs, 5 SEFIs, 4 SELs | Total Dose 16.3 krad. Results For 106 | static: No Errors Recorded at all three LETs | dynamic: 8.6 14 SEUs, 0 SEFIs, 0 SELs; 29.1 136 SEUs, 4 SEFIs, 0 SELs; 53.5 807 SEUs, 8 SEFIs, 2 SELs | Total Dose 20.1 krad.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 53.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total addresses in error / total fluence)",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Texas A&M cyclotron, 15 MeV/amu tune, normal incidence, room temperature (25 C), nominal Vdd = 3.0 V. Latch-up trip set at 300 mA supply current. STATIC test (pattern written, device unpowered-exercised during exposure, read afterwards). Zero errors recorded on both DUTs at all three LETs up to 53.5 MeV.cm2/mg; memory read at least three times post-exposure to confirm no stuck bits.",
+          "source_quotes": [
+            {
+              "quote": "Results For 105 | static: 8.6 No Errors Recorded, 29.1 No Errors Recorded, 53.5 2 SELs, 0 SEUs, 0 SEFIs | dynamic: 8.6 21 SEUs, 0 SEFIs, 0 SELs; 29.1 230 SEUs, 2 SEFIs, 0 SELs; 53.5 316 SEUs, 5 SEFIs, 4 SELs | Total Dose 16.3 krad. Results For 106 | static: No Errors Recorded at all three LETs | dynamic: 8.6 14 SEUs, 0 SEFIs, 0 SELs; 29.1 136 SEUs, 4 SEFIs, 0 SELs; 53.5 807 SEUs, 8 SEFIs, 2 SELs | Total Dose 20.1 krad.",
+              "page": 7
+            },
+            {
+              "quote": "There are no static upsets in the memory cells; however this does not mean that the cells are immune to radiation",
+              "page": 7
+            },
+            {
+              "quote": "The EEPROM memory cells are susceptible to SEUs at various LET. However, the errors that occur have no stuck bits recorded up to 53.5 MeV.cm2/mg.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 8.6,
+          "let_threshold_upper_mev_cm2_mg": 29.1,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total addresses in error / total fluence)",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Texas A&M cyclotron, 15 MeV/amu tune, normal incidence, room temperature (25 C), nominal Vdd = 3.0 V. Latch-up trip set at 300 mA supply current. Dynamic runs only. Zero SEFIs at LET 8.6 on both DUTs; first SEFIs at LET 29.1 (2 on DUT 105, 4 on DUT 106), rising to 5 and 8 at LET 53.5. SEFI signature is continuous repeating errors in all addresses, recoverable by power cycle.",
+          "source_quotes": [
+            {
+              "quote": "Results For 105 | static: 8.6 No Errors Recorded, 29.1 No Errors Recorded, 53.5 2 SELs, 0 SEUs, 0 SEFIs | dynamic: 8.6 21 SEUs, 0 SEFIs, 0 SELs; 29.1 230 SEUs, 2 SEFIs, 0 SELs; 53.5 316 SEUs, 5 SEFIs, 4 SELs | Total Dose 16.3 krad. Results For 106 | static: No Errors Recorded at all three LETs | dynamic: 8.6 14 SEUs, 0 SEFIs, 0 SELs; 29.1 136 SEUs, 4 SEFIs, 0 SELs; 53.5 807 SEUs, 8 SEFIs, 2 SELs | Total Dose 20.1 krad.",
+              "page": 7
+            },
+            {
+              "quote": "SEFIs: Functional interrupts were found to occur only in dynamic runs, similar to the SEUs that were recorded. However, the functional interrupts were reflected in the data as continuous errors in all addresses in a repeating fashion. This result is most likely from an incident on circuitry external to the memory cells.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 29.1,
+          "let_threshold_upper_mev_cm2_mg": 53.5,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device (total addresses in error / total fluence)",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Texas A&M cyclotron, 15 MeV/amu tune, normal incidence, room temperature (25 C), nominal Vdd = 3.0 V. Latch-up trip set at 300 mA supply current. Zero SELs at LET 8.6 and 29.1 on both DUTs (static and dynamic); SELs only at LET 53.5 (Xe): DUT 105 - 2 in static and 4 in dynamic runs; DUT 106 - 2 in dynamic runs. Supply-current spike auto-cut power; no part failed after power cycling.",
+          "source_quotes": [
+            {
+              "quote": "SELs: Latching only occurred at an LET of 53.5 MeV.cm2/mg. Latch-up was observed on the current monitor for the device's power supply. A spike in the current automatically discontinued power supply to the device and is shown in the data as can be seen below.",
+              "page": 6
+            },
+            {
+              "quote": "Results For 105 | static: 8.6 No Errors Recorded, 29.1 No Errors Recorded, 53.5 2 SELs, 0 SEUs, 0 SEFIs | dynamic: 8.6 21 SEUs, 0 SEFIs, 0 SELs; 29.1 230 SEUs, 2 SEFIs, 0 SELs; 53.5 316 SEUs, 5 SEFIs, 4 SELs | Total Dose 16.3 krad. Results For 106 | static: No Errors Recorded at all three LETs | dynamic: 8.6 14 SEUs, 0 SEFIs, 0 SELs; 29.1 136 SEUs, 4 SEFIs, 0 SELs; 53.5 807 SEUs, 8 SEFIs, 2 SELs | Total Dose 20.1 krad.",
+              "page": 7
+            },
+            {
+              "quote": "There are no static upsets in the memory cells; however this does not mean that the cells are immune to radiation, there are latch-ups at the highest LET, and this could be occurring because of either the memory cells and/or the address circuitry. ... Latch-up occurrences limit the use of this part in hostile environments and could damage the parts although none failed after being power cycled. ... To find the threshold for latch-up would require further testing",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "All cross-sections are read off Figure 6 (plot only, log axis) at 2 significant figures - the report gives event counts in Table 2 but no per-run fluences, so the cross-sections cannot be recomputed from the text.",
+        "Per-run fluence is not stated; only 'Minimum Fluence Achieved per Part: 3.25 x 10^7 p/cm2' is given, so no limiting cross-section could be derived for the zero-event static runs.",
+        "'Operating Frequency: 4.347 GHz' in Section IV is implausible for a part whose stated maximum read-cycle frequency is 5 MHz - almost certainly a typo (4.347 MHz).",
+        "Two different figures are both labelled 'Figure 4' (the memory-space error map and the functional-interrupt plot), and the SEFI plot carries the SEU plot's axis title.",
+        "TID values 16.3 and 20.1 krad are incidental dose accumulated during the SEE beam runs, NOT a total-dose tolerance; the dedicated TID samples (2 of 4 parts) were not tested in this report. Dose unit is stated only as 'krad'; rad(Si) assumed.",
+        "SEL threshold is bracketed only (29.1 < LETth <= 53.5); the report explicitly says finding the true latch-up threshold would require further testing.",
+        "Cross-section curve had not saturated at the highest LET tested (53.5), so saturated_xs_cm2 is null throughout.",
+        "Objectives not met: no testing at 2.7 V / 3.3 V, no high-temperature testing (so SEL results are room-temperature only and likely non-worst-case), and no external 14 V programming supply."
+      ],
+      "notes": "Two devices tested (package marking 17302-001, referred to as DUT/part 105 and 106). Static reads produced zero errors and no stuck bits at any LET; all SEU and SEFI activity was in dynamic mode. Multi-bit upsets were not observed after mapping errors to the physical layout. SELs occurred only at the highest LET (Xe, 53.5) and were non-destructive under the 300 mA over-current cut-off, but the report warns they could damage parts without such protection. Repairable: SEU, SEFI (with power cycle); non-repairable: SEL."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "document": {
+    "reference": "tid/PPM-92-181.pdf",
+    "title": "Radiation Report GDS/CS2 Project, Part No. M38510/14801BPA (Control No. 5105), Generic Part No. TL431",
+    "date": "1992-06-09",
+    "document_number": "PPM-92-181",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "TL431",
+      "manufacturer": "Motorola Inc.",
+      "function": "Programmable Voltage Regulator (adjustable shunt voltage reference)",
+      "technology": "Silicon Monolithic",
+      "lot_date_code": "9148",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Irradiated under bias per Figure 1: I(cathode) = 5 mA per DUT, R(in) = 2 kohm 1/4 W 10 %, VCC = 12.5 V +/- 0.5 V, VOUT = 2.5 V unloaded. All parameters of Table III within spec: VREF (2.44-2.55 V), VKA10 (8.00-12.00 V, R2 = 3.33 kohm), VKA36 (31.00-36.00 V, R2 = 746 ohm), dVR/dVK (max -2.70 and -2.00 mV/V), IREF (-0.1 to 4.00 uA), IMIN (2.40-2.60 V), IOFF (-0.1 to 1.00 uA), ZKA (max 0.50 ohm). Electrical measurements performed off-site at +25 C.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0417, 0.1431],
+          "annealing": "168 hours at 25 C under bias; all parts still passed, no significant degradation",
+          "source_quotes": [
+            {"quote": "All parts passed all parametric tests through 50 krads of exposure and after annealing at 25°C for 168 hours. No significant degradation of the parts due to radiation exposures was observed.", "page": 2},
+            {"quote": "The total dose radiation steps were 10, 20, 30, 40, and 50 krads*. After 50 krads, the parts were annealed at 25°C for 168 hours. The dose rate was between 150 and 515 rads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 2},
+            {"quote": "* In this report, the term \"rads\" is used as an abbreviation for rads (Si).", "page": 2},
+            {"quote": "- All parts were radiated under bias at the cobalt-60 gamma ray facility at GSFC.  - All electrical measurements were performed off-site at +25°C.  - All annealing steps were performed under bias.", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "dose_rate_range_rad_s converted from the stated 150-515 rads/hour to rad/s; no single effective rate is given, so dose_rate_rad_s is left null. Table II per-step rates are 512, 500, 500, 150 and 500 rads/hour for the 10, 20, 30, 40 and 50 krad steps respectively.",
+        "The narrative says the dose rate was 'between 150 and 515 rads/hour' but the highest per-step rate printed in Table II is 512 rads/hour; the 515 figure does not appear in the schedule.",
+        "Table IV omits the post-30 krad statistics ('This data is available upon request'), so the 30 krad step has no tabulated result even though the irradiation was performed.",
+        "Largest observed drift is IREF, rising monotonically from 1764.3 nA pre-rad to 1942.6 nA at 50 krad (+10 %) and recovering to 1927.0 nA after anneal, all far inside the 4000 nA spec maximum. IOFF rises from 18.2 nA to 25.3 nA against a 1000 nA maximum.",
+        "50 krad(Si) is the highest level applied with no failure, so this is a floor and not a measured tolerance.",
+        "Scanned document; table values read from a low-quality scan. Some Table IV digits are partially obscured (notably the IREF 20/40 krad means and the D(VR1) 40 krad mean); the flagged drift figures are the legible extremes.",
+        "Noise test was not performed (Table III exception 1)."
+      ],
+      "notes": "CDS/CS2 part number M38510/14801BPA, control number 5105, charge number C23723. 8-pin DIP. 7 parts total: SN 62-67 irradiated, SN 61 control. Test engineer T. Mondy. Report from Paramax Systems Corporation (a Unisys company) to S. Pszcolka/311."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

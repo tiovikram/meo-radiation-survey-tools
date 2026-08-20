@@ -1,0 +1,137 @@
+{
+  "document": {
+    "reference": "B080100g.pdf",
+    "title": "Single Event Transient and Destructive Single Event Effects Testing of the MDI3051RES15ZF Modular Devices, Inc. DC/DC Converters (Draft Synopsis V1.0)",
+    "date": "2000-08-24",
+    "document_number": "B080100g",
+    "authors": [
+      "Jim Howard",
+      "Robert Reed",
+      "Barry Willits",
+      "Jim Forney",
+      "Hak Kim"
+    ],
+    "test_facility": "Brookhaven National Laboratory Single Event Effects Test Facility (heavy ion)",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "MDI3051RES15ZF",
+      "manufacturer": "Modular Devices, Inc.",
+      "function": "DC/DC Converter",
+      "technology": null,
+      "lot_date_code": "0013",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 28.0,
+          "saturated_xs_cm2": 1.9e-07,
+          "xs_basis": "cm2/device, single destructive event on a sample of one",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Destructive (hard, non-recoverable) event: 120 V input, ~38 W load, region #2 (power MOSFETs), Ni beam LET 28 MeVcm2/mg, case 10-30 C",
+          "source_quotes": [
+            {
+              "quote": "the device did experience a destructive event when region #2 was exposed to the Nickel beam under 120 volts and 38 watts.",
+              "page": 2
+            },
+            {
+              "quote": "That event resulted in the output dropping to zero volts and a loss of functionality that was not recovered after a power cycle.",
+              "page": 2
+            },
+            {
+              "quote": "The calculated cross section for this one event is approximately 1.9 x 10-7 cm2, but since this is on a sample size of one, no statistical significance can be placed on this number.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 12.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "No destructive event at Cl beam LET 12 MeVcm2/mg, 120 V input, loads ~8.2, 19.4, 38.3 and 56.6 W; document states the LET threshold lies between 12 and 28",
+          "source_quotes": [
+            {
+              "quote": "This destructive condition occurred at the LET = 28 and did not occur under similar conditions at an LET = 12. Therefore, the LET threshold is between 12 and 28.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 28.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "No output-voltage transients at any tested condition up to LET 28; the failing unit's first event was destructive with no preceding transient",
+          "source_quotes": [
+            {
+              "quote": "no single event transients were observed at the output voltage port and no destructive events were observed for region #2 (other testing indicated that region #1 has no sensitivity)",
+              "page": 2
+            },
+            {
+              "quote": "No indication was seen of any transient event, the device's first event was destructive.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Sample size is one device (SN 2035); the 1.9e-7 cm2 cross section rests on a single event and the report itself says no statistical significance can be placed on it.",
+        "Destructive event type is not named (no SEB/SEGR designation given), so effect is recorded as generic SEE.",
+        "Results sentence is garbled in the source: 'For the all but the 120 volt and highest loading case and the Nickel beam, no single event transients were observed...' - read as: no SETs and no destructive events except in the 120 V / Ni / region #2 case."
+      ],
+      "notes": "Only Cl (LET 12) and Ni (LET 28) beams used; flux 1e4 to 6e4 particles/cm2/s. Device de-lidded, active area split into two regions; region #1 shown insensitive by other testing. GSFC categorisation: Category 3."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

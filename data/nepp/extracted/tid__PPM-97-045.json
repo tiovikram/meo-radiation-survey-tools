@@ -1,0 +1,72 @@
+{
+  "document": {
+    "reference": "tid/PPM-97-045.pdf",
+    "title": "Radiation Report on: SD5000A",
+    "date": "1997-10-17",
+    "document_number": "PPM-97-045",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "SD5000A",
+      "manufacturer": "Cal-Logic",
+      "function": "High-Speed DMOS Quad",
+      "technology": "Hybrid",
+      "lot_date_code": "93-2629W#1",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 2.5,
+          "bound": "between",
+          "failed_at_krad": 5.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Biased, VG = 24.0 V through 47 kohm resistors (Figure 1 bias circuit); 16 Pin DIP",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.007, 0.017],
+          "annealing": "168 h at 25C after 5.0 krad - full recovery of VGSth (0.26 to 0.30 V, all tests passed)",
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 2.5 kRads.", "page": 1},
+            {"quote": "After the 5.0 kRad irradiation, all parts fell below the specification limit of 0.1V for VGSth with readings in the range of 0.03 to 0.08V. All parts passed all other tests.", "page": 1},
+            {"quote": "The dose rate was between 0.025 and 0.062 kRads/hour (0.007 to 0.017 Rads/s).", "page": 1},
+            {"quote": "After the annealing the parts for 168 hours at 25°C, all parts recovered in VGSth with readings in the range of 0.26 to 0.30V. All parts passed all tests.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 6.0,
+          "bound": "between",
+          "failed_at_krad": 7.5,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Biased, VG = 24.0 V through 47 kohm resistors; after 168 h / 25C anneal following the 5.0 krad step (cumulative dose)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.007, 0.017],
+          "annealing": "216 h at 25C after 7.5 krad - partial recovery of VGSth (0.11 to 0.15 V, all tests passed)",
+          "source_quotes": [
+            {"quote": "After the 6.0 kRad irradiation, all parts passed all tests.", "page": 1},
+            {"quote": "After the 7.5 kRad irradiation, all parts failed VGSth with readings of 0.002V. All parts passed all other tests.", "page": 1},
+            {"quote": "After the annealing the parts for 216 hours at 25°C, all parts recovered in VGSth with readings in the range of 0.11 to 0.15V. All parts passed all tests.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "part number differs from index: doc=SD5000A index=SD500A",
+        "second tid entry follows a room-temperature anneal, so its pass at 6.0 krad is not directly comparable to the unannealed 5.0 krad failure; recorded separately rather than averaged"
+      ],
+      "notes": "Only VGSth degraded; all other parameters passed at every level. Failures anneal out at 25C, so the part shows recoverable rather than permanent parametric degradation. Manufacturer guaranteed no radiation tolerance/hardness. 5 parts total: 4 irradiated, 1 control."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index part string 'SD500A' appears to be a typo for the document's SD5000A."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

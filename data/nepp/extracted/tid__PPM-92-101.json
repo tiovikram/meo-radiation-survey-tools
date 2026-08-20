@@ -1,0 +1,100 @@
+{
+  "document": {
+    "reference": "tid/PPM-92-101.pdf",
+    "title": "Radiation Report on HCC4011BM2RB, GGS/WIND/WAVES Control No. 5730",
+    "date": "1992-03-09",
+    "document_number": "PPM-92-101",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray facility, GSFC",
+    "modality": "scanned",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "HCC4011BM2RB",
+      "manufacturer": "SGS Thomson",
+      "function": "Quad 2-Input NAND Gate",
+      "technology": "CMOS",
+      "lot_date_code": "8719",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Vdd = 5 V; functional tests at 100 kHz, irradiated under bias",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0206, 0.0319],
+          "annealing": "168 hours at 25C then 168 hours at 100C, both under bias; parts continued to fail the Vdd=5V functional test after both anneals",
+          "source_quotes": [
+            {
+              "quote": "All four parts passed all three functional tests on irradiation to 10 krads. However, after 15 krads of exposure, all four parts failed functionally at Vdd = 5 V. The parts continued to fail this functional test on irradiation to 20 krads and on the subsequent annealing steps at 25'C for 168 hours and at 100'C for 168 hours.",
+              "page": 2
+            },
+            {
+              "quote": "The dose rate was between 74 and 115 rads/hour, depending on the total dose level (see Table II for radiation schedule).",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Vdd = 10 V and Vdd = 15 V; functional tests at 100 kHz, irradiated under bias",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0206, 0.0319],
+          "annealing": "168 hours at 25C then 168 hours at 100C under bias; functional tests still passed",
+          "source_quotes": [
+            {
+              "quote": "However, the parts passed functional tests at Vdd = 10 V and Vdd = 15 V throughout the radiation testing and annealing treatments.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 5.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Supply current IDD1 (Vdd=5V), IDD2 (Vdd=10V), IDD3 (Vdd=15V); max limits 0.25, 0.50 and 1.00 uA respectively",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0206, 0.0319],
+          "annealing": "168 h at 25C and 168 h at 100C gave partial recovery; final maxima 69/70/72/78 uA for IDD1-IDD4, still well above the specification limits",
+          "source_quotes": [
+            {
+              "quote": "Parametrically, the parts passed every test through 5 krads of exposure. However, after 10 krads of exposure, all four parts exceeded the specification limit for at least one of the following three tests: IDD1 (@ Vdd = 5 V), IDD2 (@ Vdd = 10 V) and IDD3 (@ Vdd = 15 V). The maximum readings were 1.85 uA for IDD1, 1.88 uA for IDD2, and 1.94 uA for IDD3 with maximum limits of 0.25 uA, 0.50 uA, and 1.00 uA respectively.",
+              "page": 2
+            },
+            {
+              "quote": "The parts degraded further upon continued irradiation to 15 and 20 krads with all four devices exceeding the specification limits for IDD1, IDD2, IDD3 and IDD4 (@ Vdd = 20 V). After 20 krads the maximum readings for these parameters were 184 uA for IDD1, 187.5 uA for IDD2, 191.5 uA for IDD3, and 205 uA for IDD4. The maximum limit for IDD4 is 5 uA.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "part number differs from index: doc=HCC4011BM2RB index=HC4011BM2RB",
+        "Dose rate converted from the stated 74-115 rads/hour to 0.021-0.032 rad(Si)/s.",
+        "Table I lists Quantity Tested = 4 but also names four radiation samples (SN 2-5) plus one control sample (SN 1), i.e. five devices in total."
+      ],
+      "notes": "TID tolerance is strongly bias dependent: functional failure at Vdd=5V between 10 and 15 krad, but no functional failure at Vdd=10V or 15V through 20 krad. Entries are kept separate per rule 4."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

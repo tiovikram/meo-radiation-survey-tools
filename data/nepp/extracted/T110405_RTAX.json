@@ -1,0 +1,226 @@
+{
+  "document": {
+    "reference": "T110405_RTAX.pdf",
+    "title": "RTAXS Field Programmable Gate Array Single Event Effects (SEE) High-Speed Test Plan - Phase I",
+    "date": "2006-06-06",
+    "document_number": "T110405_RTAX",
+    "authors": [
+      "Melanie Berg",
+      "Hak Kim",
+      "Mark Friendlich",
+      "Anthony Phan",
+      "Ken LaBel"
+    ],
+    "test_facility": "Texas A&M University Cyclotron SEE Test Facility (15 MeV/amu heavy ions); Crocker Nuclear Laboratory UC Davis (63 MeV protons); Indiana University Cyclotron Facility (195 MeV protons)",
+    "modality": "text",
+    "pages": 22
+  },
+  "parts": [
+    {
+      "part_number": "RTAX-S",
+      "manufacturer": "Actel",
+      "function": "Antifuse Field Programmable Gate Array (RTAX1000S and RTAX2000S)",
+      "technology": "0.15 um CMOS antifuse process, 7 layers of metal",
+      "lot_date_code": "0506, 0543",
+      "sample_size": 12,
+      "tid": [
+        {
+          "value_krad": 200.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated during 63 MeV proton SEE runs at CNL/UC Davis (fluence to 7.14E11 p/cm2); room temperature, 3.3 V I/O and 1.5 V core; not a TID characterisation",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "7.1 Proton dose levels (63 MeV protons) of 100 to 200 krads(Si) per device.",
+              "page": 22
+            }
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated during 195 MeV proton SEE runs at IUCF (fluence to 1.0E12 p/cm2); room temperature, 3.3 V I/O and 1.5 V core; not a TID characterisation",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "7.2 Proton dose levels (195 MeV protons) of 300 krads(Si) per device",
+              "page": 22
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 74.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Room temperature, 3.3 V I/O and 1.5 V core; Ar/Cu/Kr/Xe at 0 and 45 degrees; each part exposed to 1E7 ions/cm2 or until a latch-up occurred",
+          "source_quotes": [
+            {
+              "quote": "Each part was placed in the beam until a Single Event latch (SEL) event occurred or 107 ions/cm2 - the beam fluence was then recorded.",
+              "page": 12
+            },
+            {
+              "quote": "During our experiment, no Single Event latchup events occurred, yielding a threshold SEL LET for latchup of > 74.5 MeV.cm2/mg.",
+              "page": 12
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Shift-register strings (700/800/8000 DFF) clocked at 150 MHz; faults seen at every LET tested including Ar at LET 8.5 (lowest LET tested), where the count was very low",
+          "source_quotes": [
+            {
+              "quote": "Faults from the RTAXS devices were encountered at all LETs at 150MHZ. However, the number of SEUs was very low at Argon.",
+              "page": 12
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 6.65e-16,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "63 MeV protons at CNL/UC Davis, 4F4L architecture at 150 MHz (worst case); per-device cross-section; no SEUs at 15 MHz on any string and none on other strings at 150 MHz",
+          "source_quotes": [
+            {
+              "quote": "No SEUs observed at 15 MHz for any string. Few SEUs observed at worst case 150 MHz. SEU Cross-section of 6.65E-16 cm2 per device for 4F4L. There is roughly an order of magnitude confidence level on results (low statistics).",
+              "page": 22
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 8.5e-16,
+          "proton_energy_mev": 195.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "195 MeV protons at IUCF, 0F0L architecture (no extra combinatorial logic) at 150 MHz; per-device cross-section; no SEUs at 18.75 MHz on any string",
+          "source_quotes": [
+            {
+              "quote": "There were no SEUs observed at 18.75 MHz for any string. Just a few SEUs observed at worst case 150 MHz.",
+              "page": 22
+            },
+            {
+              "quote": "A SEU Cross-section of 8.5E-16 cm2 was calculated per device for 0F0L and a SEU Cross-section of 2.8E-16 cm2 was calculated per device for 4F4L",
+              "page": 22
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 2.8e-16,
+          "proton_energy_mev": 195.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "195 MeV protons at IUCF, 4F4L architecture (4 extra levels of combinatorial logic) at 150 MHz; per-device cross-section",
+          "source_quotes": [
+            {
+              "quote": "A SEU Cross-section of 8.5E-16 cm2 was calculated per device for 0F0L and a SEU Cross-section of 2.8E-16 cm2 was calculated per device for 4F4L",
+              "page": 22
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "proton cross-sections are measured values, not no-event limits; they are stored in limiting_proton_xs_cm2 because the schema has no other proton cross-section field, with xs_bound set to 'measured'",
+        "195 MeV proton result is internally counter-intuitive: 0F0L (8.5E-16) exceeds 4F4L (2.8E-16), the opposite of the heavy-ion architectural trend; reported as printed",
+        "63 MeV proton cross-section carries roughly an order-of-magnitude uncertainty by the authors' own statement (low statistics)",
+        "all heavy-ion cross-section data are presented only in figures (Figures 10, 12, 15, 16, 17, 18); no numeric heavy-ion cross-sections are stated in text, so none were extracted",
+        "index part number is 'RTAX-S'; the document tests both RTAX1000S and RTAX2000S dies and reports results at family level"
+      ],
+      "notes": "Six architectures, two parts each (12 devices). Heavy-ion SEU cross-section rises linearly with clock frequency and with the amount of combinatorial logic between flip-flops: about two orders of magnitude between 15 MHz/0F0L and 150 MHz/4F4L. Static data patterns give lower cross-sections than alternating patterns. Bursts were seen only above LET 53, attributed to reset-line upsets; some non-recoverable SHIFT_CLK losses (recoverable only by system reset) had no determined source. CREME96 worst-case GEO bit error rates quoted: <5E-9 errors/bit/day at 15 MHz 0F0L and <5E-8 at 150 MHz 4F4L, versus Actel's data-sheet value of <4E-11. A non-destructive residual supply-current increase with accumulated particles was observed and traced to Actel back-end programming software, since fixed. Device categorised as Category 2."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "TID entries are incidental proton dose accumulated during SEE runs, not a total-dose characterisation; no pass/fail criteria or parametric TID data are given"
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

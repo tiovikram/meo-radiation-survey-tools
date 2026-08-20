@@ -1,0 +1,622 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/docs/tasks/044a-Power-MOSFETs/2014-NASA-TM-Lauenstein-TR-12-080-CMF10120D-2014Sept19-TM-20210014977.pdf",
+    "title": "Single-Event Effect Testing of the Cree CMF10120D SiC Power MOSFET",
+    "date": "2014-12-09",
+    "document_number": "NASA/TM-20210014977",
+    "authors": [
+      "Jean-Marie Lauenstein",
+      "Magan Casey",
+      "Edward Wilcox",
+      "Alyson Topper",
+      "Hak Kim"
+    ],
+    "test_facility": "Lawrence Berkeley National Laboratory (LBNL) Berkeley Accelerator Space Effects (BASE) Facility 88\" Cyclotron, 10 MeV/u tune, under vacuum",
+    "modality": "text",
+    "pages": 20
+  },
+  "parts": [
+    {
+      "part_number": "CMF10120D",
+      "manufacturer": "Cree, Inc.",
+      "function": "SiC Power MOSFET, 1200 V / 24 A / 160 mOhm (Z-FET), REAG 12-080",
+      "technology": "SiC VDMOS, Gen 1.0",
+      "lot_date_code": "W52812",
+      "sample_size": 11,
+      "tid": [
+        {
+          "value_krad": 0.01043,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Cumulative dose accumulated during the heavy-ion beam runs (996-MeV Xe, fluence 1000 cm-2 per run except one extended run at 1.01e4 cm-2). Maximum cumulative dose in Table B1 = 1.043E+01 rad(Si) (DUT 3, run 29); all other runs <= 2.833 rad(Si).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Table B1: Raw Test Data from 19 September 2014 ... column \"Cum. Dose [rad(Si)]\": run 29 (DUT 3, 182 Vds, fluence 1.04E+04 cm-2) = 1.043E+01; run 38 (DUT 6, 500 Vds, 100 C) = 2.833E+00; run 43 (DUT 11, 300 Vds, 50 C) = 2.832E+00; all remaining runs between 1.718E-01 and 1.892E+00.",
+              "page": 11
+            },
+            {
+              "quote": "It is designed to perform a parametric analysis of each DUT prior to irradiation and following each beam run, recording if selected: gate threshold voltage (Vth), Id as a function of Vgs at various fixed Vds values for evaluation of total ionizing dose effects, drain-source breakdown voltage (BVdss), zero gate voltage drain current (Idss), and Ig and Id as a function of Vgs (PIGS test to test the integrity of the gate dielectric).",
+              "page": 8
+            },
+            {
+              "quote": "Gate threshold voltage did not change after irradiation with the exception of the 800 Vds bias condition.",
+              "page": 9
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 65.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SUMMARY RESULT: SEE safe operating area not found; SOA is less than 182 Vds. 996-MeV Xe (LET in SiC = 65 MeV-cm2/mg after 1-mil parylene), Vgs = 0 V, gate and source grounded, normal incidence, ambient. Failure at 182 Vds appeared only when total fluence was extended to 1.1e4 cm-2.",
+          "source_quotes": [
+            {
+              "quote": "The single-event effect (SEE) safe operating area was not found, but is less than 182 V for 996-MeV xenon (LET in SiC = 65 MeV-cm2/mg).",
+              "page": 5
+            },
+            {
+              "quote": "An initial test at a drain bias of 182 V revealed no damage during the run or during the post-irradiation gate stress (PIGS) test, but elevated drain-source leakage current that remained well within specification. The run was therefore repeated to increase the total fluence to 11000 cm-2. During this second run, a nA-level increase in gate current occurred during the run and post-run stress tests revealed the drain-source leakage current and gate-source leakage current to be well out of speci...",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 65.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SUMMARY RESULT: single-event-induced gate current increase above the 250 nA Igss specification at 400 Vds, having passed at 300 Vds. Low total fluence 1000 cm-2 per run, 996-MeV Xe, LET(SiC) = 65 MeV-cm2/mg, Vgs = 0 V, ambient.",
+          "source_quotes": [
+            {
+              "quote": "Under low (1000 cm-2) total ion fluence, the device was susceptible during the beam run to single-ion induced catastrophic failure at about 700 Vds, and to single event induced gate current increase above specification at 400 Vds, having passed at 300 Vds.",
+              "page": 5
+            },
+            {
+              "quote": "Failure was defined as the gate current exceeding the manufacturer gate-source leakage current (Igss) specification of 250 nA during the beam run or during the PIGS test, and/or a sudden, sustained increase in the drain current during the beam run or an out-of-spec Idss/BVdss.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 65.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SUMMARY RESULT: single-ion induced catastrophic failure (leakage currents reaching SMU compliance limits) at about 700 Vds; no catastrophic single-ion failure at 600 Vds and below. 996-MeV Xe, LET(SiC) = 65 MeV-cm2/mg, Vgs = 0 V, ambient. Primary failure mode believed to be SEB.",
+          "source_quotes": [
+            {
+              "quote": "Under low (1000 cm-2) total ion fluence, the device was susceptible during the beam run to single-ion induced catastrophic failure at about 700 Vds, and to single event induced gate current increase above specification at 400 Vds, having passed at 300 Vds.",
+              "page": 5
+            },
+            {
+              "quote": "The primary failure mode is believed to be single-event burnout (SEB) due to increases in drain current during the beam run often exceeding those of the gate current and in some cases, drain current increases occurring without change in gate current.",
+              "page": 5
+            },
+            {
+              "quote": "In the table, a catastrophic event is defined as a single ion strike resulting in leakage currents reaching the compliance limits set on the source measurement units (SMUs) - that is, levels limited only by external means.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 65.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "PASS: Vds = 182 V, Vgs = 0 V, ambient (RT), sample size 1 (DUT 3, run 28), 996-MeV Xe, LET(SiC) = 65 MeV-cm2/mg, fluence 1042 cm-2. No events during run; post-run Igss no change; Idss/BVdss in spec (elevated Idss, 12 nA pre to 293 nA post).",
+          "source_quotes": [
+            {
+              "quote": "Table I: Summary of Heavy-Ion Test Results; Note: Fluence per Beam Run = 1000 cm-2 | 124Xe | Applied Vds 182 | Temp. Ambient | Sample Size 1 | Beam Run Current Change: no events | Post-Run Igss: no change | Post-Run Idss/BVdss: in spec - elevated Idss",
+              "page": 6
+            },
+            {
+              "quote": "Figure D 1. Strip tape data from DUT 3, run 28. Bias conditions: 0 Vgs, 182 Vds. There was no measureable change in gate current; DUT was in spec after irradiation. Average beam flux = 53 cm-2*s; fluence = 1042 cm-2.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 65.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "FAIL: Vds = 182 V, Vgs = 0 V, ambient (RT), sample size 1 (DUT 3, run 29), extended fluence 1.01e4 cm-2, 996-MeV Xe, LET(SiC) = 65 MeV-cm2/mg. ~1 nA gate-current event during run (in spec during run); post-run Igss out of spec and Idss/BVdss out of spec (BVdss 15 V, Idss >100,000 nA).",
+          "source_quotes": [
+            {
+              "quote": "Table I | Applied Vds 182 | Sample Size 1 (extended fluence) | Temp. Ambient | Beam Run Current Change: Ig event: in spec | Post-Run Igss: out of spec | Post-Run Idss/BVdss: out of spec",
+              "page": 6
+            },
+            {
+              "quote": "Figure D 2. Strip tape data from DUT 3, run 29. Bias conditions: 0 Vgs, 182 Vds. Gate current change shown on smaller scale in right plot without the drain current data. DUT failed post-irradiation tests. Average beam flux = 58 cm-2*s; fluence = 1.01x104 cm-2.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 65.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "PASS: Vds = 300 V, Vgs = 0 V, ambient (RT), sample size 1 (DUT 4, run 30), fluence 1006 cm-2, 996-MeV Xe, LET(SiC) = 65 MeV-cm2/mg. No events; Igss no change; Idss/BVdss in spec (Idss elevated 9 nA to 188 nA).",
+          "source_quotes": [
+            {
+              "quote": "Table I | Applied Vds 300 | Temp. Ambient | Sample Size 1 | Beam Run Current Change: no events | Post-Run Igss: no change | Post-Run Idss/BVdss: in spec - elevated Idss",
+              "page": 6
+            },
+            {
+              "quote": "Figure D 3. Strip tape data from DUT 4, run 30. Bias conditions: 0 Vgs, 300 Vds. There was no measurable change in gate current; DUT passed post-irradiation tests. Average beam flux = 7 cm-2*s; fluence = 1006 cm-2.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 65.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "FAIL: Vds = 400 V, Vgs = 0 V, ambient (RT), sample size 2 (DUT 4 run 31, DUT 1 run 32), fluence ~1006-1012 cm-2 each, 996-MeV Xe, LET(SiC) = 65 MeV-cm2/mg. Single Ig+Id event, just out of spec during run; post-run Igss out of spec; Idss/BVdss in spec - elevated Idss.",
+          "source_quotes": [
+            {
+              "quote": "Table I | Applied Vds 400 | Temp. Ambient | Sample Size 2 | Beam Run Current Change: single Ig, Id event; just out of spec | Post-Run Igss: out of spec | Post-Run Idss/BVdss: in spec - elevated Idss",
+              "page": 6
+            },
+            {
+              "quote": "Figure D 4. Strip tape data from DUT 4, run 31. Bias conditions: 0 Vgs, 400 Vds. Gate current change shown on smaller scale in right plot without the drain current data; DUT failed during run and PIGS test. Average beam flux = 8 cm-2*s; fluence = 1006 cm-2.",
+              "page": 14
+            },
+            {
+              "quote": "Figure D 5. Strip tape data from DUT 1, run 32. Bias conditions: 0 Vgs, 400 Vds. Gate current change shown on smaller scale in right plot without the drain current data. DUT failed PIGS test. Average beam flux = 9 cm-2*s; fluence = 1012 cm-2.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 65.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "FAIL: Vds = 500 V, Vgs = 0 V, ambient (RT), sample size 1 (DUT 2, runs 33 and 34), fluence 1007 cm-2 on run 34 (run 33 beam lost at 8.08e2 cm-2), 996-MeV Xe, LET(SiC) = 65 MeV-cm2/mg. Many Ig, Id events; 1st Ig just in spec; post-run Igss and Idss/BVdss out of spec (BVdss 335 V).",
+          "source_quotes": [
+            {
+              "quote": "Table I | Applied Vds 500 | Temp. Ambient | Sample Size 1 | Beam Run Current Change: many Ig, Id events; 1st Ig just in spec | Post-Run Igss: out of spec | Post-Run Idss/BVdss: out of spec",
+              "page": 6
+            },
+            {
+              "quote": "Figure D 7. Strip tape data from DUT 2, run 34. Bias conditions: 0 Vgs, 500 Vds. On left, drain current hits 1 mA compliance at the end of the run. Smaller scale in right plot shows the two-order of magnitude change in gate current upon the first increase in drain current, but many subsequent increments in drain current are not accompanied by changes in gate current. DUT failed during run and post-irradiation tests. Average beam flux = 9 cm-2*s; fluence = 1007 cm-2.",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 65.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "FAIL: Vds = 600 V, Vgs = 0 V, ambient (RT), sample size 1 (DUT 5, run 35), fluence 1004 cm-2, 996-MeV Xe, LET(SiC) = 65 MeV-cm2/mg. Many Ig, Id events; 1st Ig out of spec; post-run Igss and Idss/BVdss out of spec (BVdss 138 V).",
+          "source_quotes": [
+            {
+              "quote": "Table I | Applied Vds 600 | Temp. Ambient | Sample Size 1 | Beam Run Current Change: many Ig, Id events; 1st Ig out of spec | Post-Run Igss: out of spec | Post-Run Idss/BVdss: out of spec",
+              "page": 6
+            },
+            {
+              "quote": "Figure D 8. Strip tape data from DUT 5, run 35. Bias conditions: 0 Vgs, 600 Vds. Smaller scale in right plot shows changes in drain current often precede changes in gate current. DUT failed during run and post-irradiation tests. Average beam flux = 7 cm-2*s; fluence = 1004 cm-2.",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 65.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "FAIL (catastrophic): Vds = 700 V, Vgs = 0 V, ambient (RT), sample size 1 (DUT 7, run 39), fluence 183 cm-2 (run terminated by the event), 996-MeV Xe, LET(SiC) = 65 MeV-cm2/mg. Catastrophic on 2nd event; drain and gate currents both hit compliance; post-run Igss and Idss/BVdss out of spec (BVdss 143 V).",
+          "source_quotes": [
+            {
+              "quote": "Table I | Applied Vds 700 | Temp. Ambient | Sample Size 1 | Beam Run Current Change: Catastrophic 2nd event | Post-Run Igss: out of spec | Post-Run Idss/BVdss: out of spec",
+              "page": 6
+            },
+            {
+              "quote": "Figure D 12. Strip tape data from DUT 7, run 39. Bias conditions: 0 Vgs, 700 Vds. Smaller scale in right plot shows no change in gate current when drain current initially rose to 1 mA. Both drain and gate currents hit compliance upon the second heavy-ion single event. Average beam flux = 7 cm-2*s; fluence = 183 cm-2.",
+              "page": 17
+            }
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 65.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "FAIL (catastrophic): Vds = 800 V, Vgs = 0 V, ambient (RT), sample size 1 (DUT 8, run 40), fluence 185 cm-2 (run terminated by the event, 23 s after start), 996-MeV Xe, LET(SiC) = 65 MeV-cm2/mg. Catastrophic on 1st event; post-run Igss and Idss/BVdss out of spec (BVdss <1 V, Vth dropped to 0.02 V).",
+          "source_quotes": [
+            {
+              "quote": "Table I | Applied Vds 800 | Temp. Ambient | Sample Size 1 | Beam Run Current Change: Catastrophic 1st event | Post-Run Igss: out of spec | Post-Run Idss/BVdss: out of spec",
+              "page": 6
+            },
+            {
+              "quote": "Figure D 13. Strip tape data from DUT 8, run 40. Bias conditions: 0 Vgs, 800 Vds. In left plot, drain current hit compliance. Smaller scale in right plot shows a slight delay in change in gate current. Average beam flux = 8 cm-2*s; fluence = 185 cm-2.",
+              "page": 17
+            },
+            {
+              "quote": "Gate threshold voltage did not change after irradiation with the exception of the 800 Vds bias condition.",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 65.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "PASS: Vds = 300 V, Vgs = 0 V, DUT temperature 100 C, sample size 1 (DUT 6, run 36), fluence 1003 cm-2, 996-MeV Xe, LET(SiC) = 65 MeV-cm2/mg. No events; Igss no change; Idss/BVdss no change.",
+          "source_quotes": [
+            {
+              "quote": "Table I | Applied Vds 300 | Temp. 100 | Sample Size 1 | Beam Run Current Change: no events | Post-Run Igss: no change | Post-Run Idss/BVdss: no change",
+              "page": 6
+            },
+            {
+              "quote": "Figure D 9. Strip tape data from DUT 6, run 36. Bias conditions: 0 Vgs, 300 Vds. DUT temperature = 100 C. As with run 30 performed at room temperature, there was no measurable change in gate or drain current, although at room temperature, the post-run Idss increased by a factor of 20, which was not found after this elevated temperature run. Average beam flux = 8 cm-2*s; fluence = 1003 cm-2.",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 65.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "FAIL: Vds = 400 V, Vgs = 0 V, DUT temperature 100 C, sample size 3 (DUT 6 run 37, DUT 9 run 41, DUT 10 run 42), fluence ~1003-1006 cm-2 each, 996-MeV Xe, LET(SiC) = 65 MeV-cm2/mg. 1-2 Ig, Id events; 1st Ig out of spec; post-run Igss out of spec; Idss/BVdss in spec - elevated Idss.",
+          "source_quotes": [
+            {
+              "quote": "Table I | Applied Vds 400 | Temp. 100 | Sample Size 3 | Beam Run Current Change: 1-2 Ig, Id events; 1st Ig out of spec | Post-Run Igss: out of spec | Post-Run Idss/BVdss: in spec - elevated Idss",
+              "page": 6
+            },
+            {
+              "quote": "The predominant failure mode was SEB, although at elevated temperature (100 C), the failure signature suggests SEGR.",
+              "page": 9
+            },
+            {
+              "quote": "Figure D 14. Strip tape data from DUT 9, run 41. Bias conditions: 0 Vgs, 400 Vds. DUT temperature = 100 C. Gate current change shown on smaller scale in right plot. DUT failed PIGS test. Average beam flux = 7 cm-2*s; fluence = 1003 cm-2.",
+              "page": 17
+            }
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 65.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "FAIL: Vds = 500 V, Vgs = 0 V, DUT temperature 100 C, sample size 1 (DUT 6, run 38), fluence 1003 cm-2, 996-MeV Xe, LET(SiC) = 65 MeV-cm2/mg. 3 Ig, Id events, out of spec; post-run Igss out of spec; Idss/BVdss in spec - elevated Idss. This DUT had already failed the PIGS test after run 37.",
+          "source_quotes": [
+            {
+              "quote": "Table I | Applied Vds 500 | Temp. 100 | Sample Size 1 | Beam Run Current Change: 3 Ig, Id events; out of spec | Post-Run Igss: out of spec | Post-Run Idss/BVdss: in spec - elevated Idss",
+              "page": 6
+            },
+            {
+              "quote": "Figure D 11. Strip tape data from DUT 6, run 38. Bias conditions: 0 Vgs, 500 Vds. DUT temperature = 100 C. Smaller scale in right plot shows change in gate current is concurrent with the first two increments in drain current. This run shows smaller changes in gate and drain currents than run 34 performed at room temperature. This DUT failed PIGS test following the previous run. Average beam flux = 8 cm-2*s; fluence = 1003 cm-2.",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 65.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Vds = 300 V, Vgs = 0 V, DUT temperature 50 C, sample size 1 (DUT 11, run 43), fluence 1004 cm-2, 996-MeV Xe, LET(SiC) = 65 MeV-cm2/mg. ~750 nA gate break plus drain break observed during run; post-run Igss out of spec (8437 nA post-PIGS Idss reading). Authors state this DUT's data are questionable (out-of-family pre-rad Igss/Idss) and this run is NOT included in Table I.",
+          "source_quotes": [
+            {
+              "quote": "Figure D 16. Strip tape data from DUT 11, run 43. Bias conditions: 0 Vgs, 300 Vds. DUT temperature = 50 C. In pre-rad tests, part was within specification although exhibited out-of-family Igss and Idss values (see Appendix C). The data are thus questionable and are included only for completeness. Average beam flux = 6 cm-2*s; fluence = 1004 cm-2.",
+              "page": 18
+            },
+            {
+              "quote": "Table B1 run 43, DUT 11, socket 3, Vgs 0 V, Vds 300 V, Temp 51 C, Xe 1233 MeV, LET 58.78, fluence 1.00E+03, SEE Observed on Run: Yes. Event Notes: \"Saw ~750 nA break in the gate and drain.\" ... \"Currents were a little high to begin with but gate current seems to be steadily decreasing\". Post Vth 2.28 V, Post Idss 8.73E-06 A, Post Ig @ 20 Vgs 1.00E-03 A, Post BVdss > 1200 V.",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Table I is a raster table in the PDF; its rows were transcribed by visual reading of PDF page 6.",
+        "Two LET values appear in the document: Table B1 lists 58.78 MeV-cm2/mg (LBNL value for a pure silicon target, before the parylene coating) while the narrative and Table III give 61 MeV-cm2/mg surface-incident and 65 MeV-cm2/mg after the coating, in SiC. The SiC after-coating value 65 was used for let_threshold_mev_cm2_mg.",
+        "Table I note states fluence per beam run = 1000 cm-2, but Table B1 / Figures D12-D13 show the 700 V and 800 V runs terminated at 183 and 185 cm-2 respectively, and one 182 V run was extended to 1.01e4 cm-2.",
+        "The 600 V ambient run failed the out-of-spec criterion but was not catastrophic; vds_last_pass_volts = 600 in the catastrophic-SEB summary record refers only to absence of a catastrophic single-ion failure, not to a pass.",
+        "Effect assignment at ambient uses the authors' statement that the primary/predominant failure mode is SEB; the pass/fail criterion actually triggered at 400-600 V was out-of-spec gate (Igss) and/or drain (Idss/BVdss) leakage. Effect at 100 C recorded as SEGR per the authors' statement that the elevated-temperature failure signature suggests SEGR.",
+        "Run 43 (300 Vds, 50 C, DUT 11) shows a failure at a bias that passed at ambient and at 100 C; the authors exclude it from Table I and call the data questionable. Recorded with an explicit flag rather than dropped.",
+        "No cross-sections are reported: total fluences (1000 cm-2) are far below the MIL-STD-750 TM1080 minimum of 1e5 cm-2, and the report derives no sigma. All xs fields left null deliberately.",
+        "Sample size 11 is the total device count; per-condition sample sizes are given in each see[] record's condition."
+      ],
+      "notes": "Generation 1.0 Cree SiC VDMOS, 1200 V / 24 A / 160 mOhm, die 3.2 mm x 3.2 mm (0.102 cm2), decapsulated and coated with 1 mil parylene-C. All irradiations: 996-MeV (post-coating) 124Xe at normal incidence, gate and source grounded (Vgs = 0 V), drain biased, flux 6-50 ions/cm2/s, in vacuum. Failure criterion: gate current exceeding the 250 nA Igss specification during the beam run or PIGS test, and/or a sudden sustained drain-current increase or out-of-spec Idss/BVdss. Key results: SEE safe operating area not found and is below 182 Vds; out-of-spec gate current at 400 Vds after passing at 300 Vds; catastrophic single-ion failure at about 700 Vds. Authors caution that with the small sample and sparse strikes (average 100 per run) catastrophic or out-of-spec changes could occur at lower biases. Cumulative TID during the runs was at most ~10 rad(Si), i.e. negligible and incidental."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Table I, Table B1 and Table C1 are images without a text layer; they were read visually from PDF pages 6, 11 and 12 respectively.",
+      "Bias-swept destructive-SEE test at a single fixed LET: v2.5 vds_threshold_* fields carry the result; let_threshold_mev_cm2_mg holds the fixed test LET (65 MeV-cm2/mg in SiC), which is NOT a measured LET threshold.",
+      "Three summary see[] records (SEE SOA < 182 V; gate-leakage threshold between 300 and 400 V; catastrophic SEB between 600 and 700 V) restate the same measurements as the 12 per-bias-point records; do not double-count when aggregating.",
+      "Non-schema per-record bias fields (vds_volts, vgs_volts, vds_threshold_volts, vds_threshold_bound, vds_first_fail_volts, vds_last_pass_volts) were removed to conform to schema v2.2; every VDS/VGS value they carried is stated verbatim in the corresponding see[].condition string. This document's key result is a DRAIN-BIAS threshold at a single fixed LET, which schema v2.2 has no dedicated field for."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

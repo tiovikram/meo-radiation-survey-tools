@@ -1,0 +1,84 @@
+{
+  "document": {
+    "reference": "tid/PPM-98-005.pdf",
+    "title": "Radiation Report on: AD524 (Analog Devices) (LDC 9650A), MAP Subsystems, Project part # AD524SD/883",
+    "date": "1998-04-10",
+    "document_number": "PPM-98-005",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "AD524",
+      "manufacturer": "Analog Devices",
+      "function": "Precision Instrumentation Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "9650",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated under bias (Figure 1, 2 kohm +/-5% resistor). All 8 parts passed all tests through 20 krad; after 30 krad SN 162, 163, 164 fell marginally below the -3.0 mV VOSO_0V limit (-3.4, -3.4, -4.0 mV), SN 162, 163, 164 fell below the -100.0 uV VOSI_0V limit (-104, -103, -103 uV), and SN 162, 163, 165 exceeded the 50 nA P_IIB/N_IIB limit (51-55 nA).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.035, 0.174],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 20.0kRads.", "page": 1},
+            {"quote": "After the 30.0 kRad irradiation, SN's 162, 163 and 164 fell marginally below the specification limit of -3.0mV for VOSO_0V with readings of -3.4, -3.4 and -4.0mV respectively. SN's 162, 163 and 164 also fell marginally below the specification limit of -100.0uV for VOSI_0V with readings of -104, -103 and -103uV respectively. SN's 162, 163 and 165 marginally exceeded the specification limit of 50nA for P_IIB and N_IIB with readings in the range of 51 to 55nA for both. All parts passed all other tests.", "page": 1},
+            {"quote": "The total dose radiation levels were 5.0, 10.0, 15.0, 20.0, 30.0, 50.0, 75.0, and 100.0 kRads.* The dose rate was between 0.125 and 0.625 Rads/hour (0.035 to 0.174 Rads/s).", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "failed_at",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "After 50 krad all 8 parts fell below the VOSO_0V limit (-3.15 to -4.05 mV) and all parts exceeded the P_IIB/N_IIB limit (50-87 nA); several parts exceeded the VOSI_0V limit at 103 uV. Under bias.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.035, 0.174],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "After the 50.0 kRad irradiation, all parts fell below the specification limit for VOSO_0V with readings in the range of -3.15 to -4.05mV. Several parts exceeded the specification limit for VOSI_0V, all with readings of 103uV. All parts exceeded the specification limit for P_IIB and N_IIB with readings in the range of 50 to 87nA for both. All parts passed all other tests.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "failed_at",
+          "failed_at_krad": 100.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "After the 75.0 and 100.0 krad irradiations all parts fell below the VOSO_0V limit (-3.4 to -5.9 mV) and all parts exceeded the P_IIB/N_IIB limit (94-136 nA). Under bias.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.035, 0.174],
+          "annealing": "168 h at 25 C under bias: VOSO_0V recovered with all parts passing, only one part still exceeded VOSI_0V (103 uV), but P_IIB/N_IIB increased further to 120-161 nA",
+          "source_quotes": [
+            {"quote": "After the 75.0 and 100.0 kRad irradiations, all parts fell below the specification limit for VOSO_0V with readings in the range of -3.4 to -5.9mV. Several parts continued to exceed the specification limit for VOSI_0V, all with readings of 103uV. All parts exceeded the specification limit for P_IIB and N_IIB with readings in the range of 94 to 136nA for both. All parts passed all other tests.", "page": 1},
+            {"quote": "After annealing the parts for 168 hours at 25C, parts showed some recovery in VOSO_0V with all parts passing and only one part exceeded the specification limit for VOSI_0V with a reading of 103uV. All parts however, showed some increase in P_IIB and N_IIB with readings in the range of 120 to 161nA for both. This implies that there may be a more significant increase in these parameters at a lower dose rate than that used in this testing.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Effective dose rate is stated two ways: the narrative says 'The effective dose rate over all testing was 0.072 Rads/sec' while the Table II footer computes 'Effective Dose Rate = 100,000 RADS/20 DAYS=208.3 RADS/HOUR=0.058 RADS/SEC'. Recorded the per-step range instead (0.035-0.174 rad(Si)/s) and flagged the disagreement.",
+        "Input bias current (P_IIB/N_IIB) continued to increase during the 168 h room-temperature anneal, which the report notes implies worse degradation at lower dose rates (ELDRS-like behaviour). The measured tolerance here is therefore an upper bound for a low-dose-rate application.",
+        "Table II labels the post-irradiation measurements for the 5, 10, 15 and 20 krad steps all as 'POST-30.0 KRAD ELECTRICAL MEASUREMENT' - an obvious copy/paste error in the schedule table.",
+        "Specification limits are the manufacturer's pre-irradiation data sheet limits; no post-irradiation limits were provided. Table I notes 'The manufacturer for this part guaranteed no radiation tolerance/hardness.'"
+      ],
+      "notes": "Project part number AD524SD/883. Quantity tested 9 (SN 161-168 irradiated = 8 parts; SN 160 control). Package 16-pin DIP. Dose levels 5, 10, 15, 20, 30, 50, 75 and 100 krad(Si), followed by 168 h anneal at 25 C. Radiation-sensitive parameters listed in Table IV: VOSO_0V, VOSI_0V, P_IIB, N_IIB. Mean VOSI_0V drifts from +3.1 uV pre-rad to -99 uV at 50 krad; mean P_IIB from 1.8 nA to 118 nA at 100 krad and 143 nA after the anneal."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

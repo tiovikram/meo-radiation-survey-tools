@@ -1,0 +1,2678 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/30093/NEPP-TR-2017-Berg-Final-NEPPweb-TR-16-003_16-032-RT4G150-TN44754.pdf",
+    "title": "Microsemi RTG4 Rev C Field Programmable Gate Array Single Event Effects (SEE) Heavy-ion Test Report",
+    "date": "2017-09",
+    "document_number": "NEPP-TR-2017-Berg; TR-16-003, 16-032; RTG4_test_report_rev2",
+    "authors": [
+      "Melanie Berg",
+      "HAK Kim",
+      "Anthony Phan",
+      "Christina Seidleck",
+      "Ken LaBel",
+      "Jonny Pellish",
+      "Michael Campola"
+    ],
+    "test_facility": "Texas A&M University Cyclotron SEE Test Facility (25 MeV/amu tune) and Lawrence Berkeley National Laboratory 88-Inch Cyclotron (16 MeV/amu tune); flux 1e4-1e5 particles/cm2/s, room temperature",
+    "modality": "text",
+    "pages": 85
+  },
+  "parts": [
+    {
+      "part_number": "RT4G150-CB1657",
+      "manufacturer": "Microsemi",
+      "function": "Radiation-tolerant flash-based Field Programmable Gate Array (RTG4), Rev C",
+      "technology": "65 nm flash-based FPGA with localized TMR (STMRFF) flip-flops and hardened global routing",
+      "lot_date_code": "1534, 1548, 1629, 1638",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 160.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "Manufacturer (Microsemi) reported TID tolerance for the RTG4, cited in Sec. 6.1 only as a constraint on how much heavy-ion testing can be performed per device. No bias, dose rate or failure criterion given, and not measured in this study.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Microsemi reports that devices show TID tolerance up to 160 krad(Si). Although, when testing with heavy-ions, dose tolerance will be much higher. TID limits the amount of testing per device. The number of devices is expensive and is limited for radiation testing.",
+              "page": 22
+            }
+          ]
+        },
+        {
+          "value_krad": 160.0,
+          "bound": "failed_at",
+          "failed_at_krad": 160.0,
+          "failure_mode": "functional",
+          "provenance": "incidental",
+          "condition": "Loss of re-programmability after the DUT had accumulated heavy-ion dose exceeding the level at which the manufacturer indicates failure. Dose accumulated incidentally during the SEE runs, not a TID characterisation; no dosimetry is reported. The report notes heavy-ion dose effects are less severe than Co-60 or X-ray dose, so the effective heavy-ion tolerance is higher than the quoted 160 krad(Si).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "It should be noted that programmability failures were observed once the DUT was dosed to greater values than the manufacturer indicates failure. This is because manufacturer TID is based off of Cobalt 60 sources or X-ray sources. Their dosage effects are more severe than heavy-ion dose effects.",
+              "page": 70
+            },
+            {
+              "quote": "Microsemi reports that devices show TID tolerance up to 160 krad(Si). Although, when testing with heavy-ions, dose tolerance will be much higher. TID limits the amount of testing per device. The number of devices is expensive and is limited for radiation testing.",
+              "page": 22
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 20.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Device current monitored throughout every heavy-ion run. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Highest LET stated in the conclusion for the campaign is 20.6 MeVcm2/mg, although Sec. 9.1 reports tests at LET 49.3 MeVcm2/mg - see flags.",
+          "source_quotes": [
+            {
+              "quote": "No SEL or re-programmability problems observed. However, highest LET used during this test campaign was only 20.6 MeVcm2/mg. More testing to come.",
+              "page": 85
+            },
+            {
+              "quote": "Design/Device susceptibility was determined by monitoring the DUT for Single Event Transient (SET) and Single Event Upset (SEU) induced faults by exposing the DUT to a heavy ion beam. Potential Single Event Latch-up (SEL) was checked throughout heavy-ion testing by monitoring device current.",
+              "page": 8
+            },
+            {
+              "quote": "Power Supply Voltage: Vcc = 1.2V; VIO = 2.5V",
+              "page": 67
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 49.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Flash configuration cells, RTG4 Rev C. Configuration verified by read-back through Microsemi Libero, which returns pass/fail only and no error count. No configuration failure in over 600 tests. Vcc = 1.2 V, VIO = 2.5 V, room temperature.",
+          "source_quotes": [
+            {
+              "quote": "In the Rev C version of the RTG4, no configuration failures were observed over all testing (>600 tests). Tests included LETs = 49.3MeVcm2/mg.",
+              "page": 69
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 49.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Re-programmability of the flash configuration after irradiation, RTG4 Rev C. No programmability failure observed. For contrast the report notes ProASIC3 re-programmability failures at LET > 50 MeVcm2/mg.",
+          "source_quotes": [
+            {
+              "quote": "No programmability failures were observed during testing. Re-programmability failures were observed in the ProASIC3 at LETs >50MeVcm2/mg. NEPP tests included up to LETs = 49.3MeVcm2/mg. Higher LET values should be investigated to verify that the RTG4 does not experience similar behavior as the ProASIC3 at higher LETs.",
+              "page": 70
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 5.1,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "WSR halt test: the WSR chain is loaded with a checkerboard pattern, the clock is then held static at logic 0 (DFFs still enabled) while the beam is on, and the chain is read out after the beam is off. Upsets can therefore only come from the clock tree or from a broken DFF TMR; the report concludes all of them come from the clock trees. DFF SET filters made no difference. Clock source: normal I/O (acting as a clock) connected to a CLKINT. Upsets first seen at a fluence of 1e7 particles/cm2; none at fluences below 5e6. No cross-sections were calculated for the halt data.",
+          "source_quotes": [
+            {
+              "quote": "SEUs were observed starting at LET = 5.1 MeV*cm2/mg and a fluence of 107 particles/cm2 with the following WSR configurations:",
+              "page": 71
+            },
+            {
+              "quote": "No upsets were observed with fluences less than 5x106.",
+              "page": 72
+            },
+            {
+              "quote": "TMR of the DFFs does not break. All WSR string upsets come from the clock trees.",
+              "page": 72
+            },
+            {
+              "quote": "Cross sections were not calculated for this data because more testing needs to be performed to determine at which fluence the upsets start to occur.",
+              "page": 72
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 5.1,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "WSR halt test: the WSR chain is loaded with a checkerboard pattern, the clock is then held static at logic 0 (DFFs still enabled) while the beam is on, and the chain is read out after the beam is off. Upsets can therefore only come from the clock tree or from a broken DFF TMR; the report concludes all of them come from the clock trees. DFF SET filters made no difference. Clock source: internal oscillator (OSC) connected to a PLL connected to a CLKINT. Upsets first seen at a fluence of 1e7 particles/cm2; none at fluences below 5e6. No cross-sections were calculated for the halt data.",
+          "source_quotes": [
+            {
+              "quote": "SEUs were observed starting at LET = 5.1 MeV*cm2/mg and a fluence of 107 particles/cm2 with the following WSR configurations:",
+              "page": 71
+            },
+            {
+              "quote": "No upsets were observed with fluences less than 5x106.",
+              "page": 72
+            },
+            {
+              "quote": "TMR of the DFFs does not break. All WSR string upsets come from the clock trees.",
+              "page": 72
+            },
+            {
+              "quote": "Cross sections were not calculated for this data because more testing needs to be performed to determine at which fluence the upsets start to occur.",
+              "page": 72
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 20.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "WSR halt test: the WSR chain is loaded with a checkerboard pattern, the clock is then held static at logic 0 (DFFs still enabled) while the beam is on, and the chain is read out after the beam is off. Upsets can therefore only come from the clock tree or from a broken DFF TMR; the report concludes all of them come from the clock trees. DFF SET filters made no difference. Clock source: DGBIO directly connected to a CLKBUF. Upsets first seen at a fluence of 1e7 particles/cm2; none at fluences below 5e6. No cross-sections were calculated for the halt data.",
+          "source_quotes": [
+            {
+              "quote": "No SEUs were observed (up to 20 MeV*cm2/mg) for the following:",
+              "page": 71
+            },
+            {
+              "quote": "No upsets were observed with fluences less than 5x106.",
+              "page": 72
+            },
+            {
+              "quote": "Cross sections were not calculated for this data because more testing needs to be performed to determine at which fluence the upsets start to occur.",
+              "page": 72
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 20.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "WSR halt test: the WSR chain is loaded with a checkerboard pattern, the clock is then held static at logic 0 (DFFs still enabled) while the beam is on, and the chain is read out after the beam is off. Upsets can therefore only come from the clock tree or from a broken DFF TMR; the report concludes all of them come from the clock trees. DFF SET filters made no difference. Clock source: DGBIO connected to a PLL connected to a CLKINT. Upsets first seen at a fluence of 1e7 particles/cm2; none at fluences below 5e6. No cross-sections were calculated for the halt data.",
+          "source_quotes": [
+            {
+              "quote": "No SEUs were observed (up to 20 MeV*cm2/mg) for the following:",
+              "page": 71
+            },
+            {
+              "quote": "No upsets were observed with fluences less than 5x106.",
+              "page": 72
+            },
+            {
+              "quote": "Cross sections were not calculated for this data because more testing needs to be performed to determine at which fluence the upsets start to occur.",
+              "page": 72
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.5e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU. WSR16 (16 levels of combinatorial logic between DFF stages) chain, windowed shift register, 4 clock / 4 reset topology with DFF SET filters, input data pattern checkerboard, clock frequency 100 MHz. 800 DFFs per chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 44.",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: Comparing WSR Chains: 4 clk 4 rst with Filter and 4 clk 4 rst …100MHz with LET = 20.6MeVcm2/mg",
+              "page": 73
+            },
+            {
+              "quote": "Figure 44 shows the difference between turning the DFF SET filter on versus no DFF SET filter in the data path. All data patterns are shown. Data in Figure 44 are only at LET=20.6MeVcm2/mg. There is a clear improvement with using an SET filter – about a decade of difference in SEU cross sections. As LET increases, the strength of the SET filters start to decrease. However, at LET=20.6MeVcm2/mg the SET filters still provide benefits.",
+              "page": 72
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.1e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU. WSR8 (8 levels of combinatorial logic between DFF stages) chain, windowed shift register, 4 clock / 4 reset topology with DFF SET filters, input data pattern checkerboard, clock frequency 100 MHz. 800 DFFs per chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 44.",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: Comparing WSR Chains: 4 clk 4 rst with Filter and 4 clk 4 rst …100MHz with LET = 20.6MeVcm2/mg",
+              "page": 73
+            },
+            {
+              "quote": "Figure 44 shows the difference between turning the DFF SET filter on versus no DFF SET filter in the data path. All data patterns are shown. Data in Figure 44 are only at LET=20.6MeVcm2/mg. There is a clear improvement with using an SET filter – about a decade of difference in SEU cross sections. As LET increases, the strength of the SET filters start to decrease. However, at LET=20.6MeVcm2/mg the SET filters still provide benefits.",
+              "page": 72
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU. WSR4 (4 levels of combinatorial logic between DFF stages) chain, windowed shift register, 4 clock / 4 reset topology with DFF SET filters, input data pattern checkerboard, clock frequency 100 MHz. 800 DFFs per chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 44.",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: Comparing WSR Chains: 4 clk 4 rst with Filter and 4 clk 4 rst …100MHz with LET = 20.6MeVcm2/mg",
+              "page": 73
+            },
+            {
+              "quote": "Figure 44 shows the difference between turning the DFF SET filter on versus no DFF SET filter in the data path. All data patterns are shown. Data in Figure 44 are only at LET=20.6MeVcm2/mg. There is a clear improvement with using an SET filter – about a decade of difference in SEU cross sections. As LET increases, the strength of the SET filters start to decrease. However, at LET=20.6MeVcm2/mg the SET filters still provide benefits.",
+              "page": 72
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.9e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU. WSR0 (no combinatorial logic between DFF stages) chain, windowed shift register, 4 clock / 4 reset topology with DFF SET filters, input data pattern checkerboard, clock frequency 100 MHz. 800 DFFs per chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 44.",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: Comparing WSR Chains: 4 clk 4 rst with Filter and 4 clk 4 rst …100MHz with LET = 20.6MeVcm2/mg",
+              "page": 73
+            },
+            {
+              "quote": "Figure 44 shows the difference between turning the DFF SET filter on versus no DFF SET filter in the data path. All data patterns are shown. Data in Figure 44 are only at LET=20.6MeVcm2/mg. There is a clear improvement with using an SET filter – about a decade of difference in SEU cross sections. As LET increases, the strength of the SET filters start to decrease. However, at LET=20.6MeVcm2/mg the SET filters still provide benefits.",
+              "page": 72
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.3e-08,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU. WSR16 (16 levels of combinatorial logic between DFF stages) chain, windowed shift register, 4 clock / 4 reset topology without DFF SET filters, input data pattern checkerboard, clock frequency 100 MHz. 800 DFFs per chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 44.",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: Comparing WSR Chains: 4 clk 4 rst with Filter and 4 clk 4 rst …100MHz with LET = 20.6MeVcm2/mg",
+              "page": 73
+            },
+            {
+              "quote": "Figure 44 shows the difference between turning the DFF SET filter on versus no DFF SET filter in the data path. All data patterns are shown. Data in Figure 44 are only at LET=20.6MeVcm2/mg. There is a clear improvement with using an SET filter – about a decade of difference in SEU cross sections. As LET increases, the strength of the SET filters start to decrease. However, at LET=20.6MeVcm2/mg the SET filters still provide benefits.",
+              "page": 72
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.3e-08,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU. WSR8 (8 levels of combinatorial logic between DFF stages) chain, windowed shift register, 4 clock / 4 reset topology without DFF SET filters, input data pattern checkerboard, clock frequency 100 MHz. 800 DFFs per chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 44.",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: Comparing WSR Chains: 4 clk 4 rst with Filter and 4 clk 4 rst …100MHz with LET = 20.6MeVcm2/mg",
+              "page": 73
+            },
+            {
+              "quote": "Figure 44 shows the difference between turning the DFF SET filter on versus no DFF SET filter in the data path. All data patterns are shown. Data in Figure 44 are only at LET=20.6MeVcm2/mg. There is a clear improvement with using an SET filter – about a decade of difference in SEU cross sections. As LET increases, the strength of the SET filters start to decrease. However, at LET=20.6MeVcm2/mg the SET filters still provide benefits.",
+              "page": 72
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.6e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU. WSR4 (4 levels of combinatorial logic between DFF stages) chain, windowed shift register, 4 clock / 4 reset topology without DFF SET filters, input data pattern checkerboard, clock frequency 100 MHz. 800 DFFs per chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 44.",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: Comparing WSR Chains: 4 clk 4 rst with Filter and 4 clk 4 rst …100MHz with LET = 20.6MeVcm2/mg",
+              "page": 73
+            },
+            {
+              "quote": "Figure 44 shows the difference between turning the DFF SET filter on versus no DFF SET filter in the data path. All data patterns are shown. Data in Figure 44 are only at LET=20.6MeVcm2/mg. There is a clear improvement with using an SET filter – about a decade of difference in SEU cross sections. As LET increases, the strength of the SET filters start to decrease. However, at LET=20.6MeVcm2/mg the SET filters still provide benefits.",
+              "page": 72
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.2e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU. WSR0 (no combinatorial logic between DFF stages) chain, windowed shift register, 4 clock / 4 reset topology without DFF SET filters, input data pattern checkerboard, clock frequency 100 MHz. 800 DFFs per chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 44.",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: Comparing WSR Chains: 4 clk 4 rst with Filter and 4 clk 4 rst …100MHz with LET = 20.6MeVcm2/mg",
+              "page": 73
+            },
+            {
+              "quote": "Figure 44 shows the difference between turning the DFF SET filter on versus no DFF SET filter in the data path. All data patterns are shown. Data in Figure 44 are only at LET=20.6MeVcm2/mg. There is a clear improvement with using an SET filter – about a decade of difference in SEU cross sections. As LET increases, the strength of the SET filters start to decrease. However, at LET=20.6MeVcm2/mg the SET filters still provide benefits.",
+              "page": 72
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.7e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU. WSR16 (16 levels of combinatorial logic between DFF stages) chain, windowed shift register, 4 clock / 4 reset topology with DFF SET filters, input data pattern all 1's, clock frequency 100 MHz. 800 DFFs per chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 44.",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: Comparing WSR Chains: 4 clk 4 rst with Filter and 4 clk 4 rst …100MHz with LET = 20.6MeVcm2/mg",
+              "page": 73
+            },
+            {
+              "quote": "Figure 44 shows the difference between turning the DFF SET filter on versus no DFF SET filter in the data path. All data patterns are shown. Data in Figure 44 are only at LET=20.6MeVcm2/mg. There is a clear improvement with using an SET filter – about a decade of difference in SEU cross sections. As LET increases, the strength of the SET filters start to decrease. However, at LET=20.6MeVcm2/mg the SET filters still provide benefits.",
+              "page": 72
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.3e-08,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU. WSR16 (16 levels of combinatorial logic between DFF stages) chain, windowed shift register, 4 clock / 4 reset topology without DFF SET filters, input data pattern all 1's, clock frequency 100 MHz. 800 DFFs per chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 44.",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: Comparing WSR Chains: 4 clk 4 rst with Filter and 4 clk 4 rst …100MHz with LET = 20.6MeVcm2/mg",
+              "page": 73
+            },
+            {
+              "quote": "Figure 44 shows the difference between turning the DFF SET filter on versus no DFF SET filter in the data path. All data patterns are shown. Data in Figure 44 are only at LET=20.6MeVcm2/mg. There is a clear improvement with using an SET filter – about a decade of difference in SEU cross sections. As LET increases, the strength of the SET filters start to decrease. However, at LET=20.6MeVcm2/mg the SET filters still provide benefits.",
+              "page": 72
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.3e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU. WSR0 (no combinatorial logic between DFF stages) chain, windowed shift register, 4 clock / 4 reset topology without DFF SET filters, input data pattern all 1's, clock frequency 100 MHz. 800 DFFs per chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 44.",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: Comparing WSR Chains: 4 clk 4 rst with Filter and 4 clk 4 rst …100MHz with LET = 20.6MeVcm2/mg",
+              "page": 73
+            },
+            {
+              "quote": "Figure 44 shows the difference between turning the DFF SET filter on versus no DFF SET filter in the data path. All data patterns are shown. Data in Figure 44 are only at LET=20.6MeVcm2/mg. There is a clear improvement with using an SET filter – about a decade of difference in SEU cross sections. As LET increases, the strength of the SET filters start to decrease. However, at LET=20.6MeVcm2/mg the SET filters still provide benefits.",
+              "page": 72
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU. WSR16 (16 levels of combinatorial logic between DFF stages) chain, windowed shift register, 4 clock / 4 reset topology with DFF SET filters, input data pattern all 0's, clock frequency 100 MHz. 800 DFFs per chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 44.",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: Comparing WSR Chains: 4 clk 4 rst with Filter and 4 clk 4 rst …100MHz with LET = 20.6MeVcm2/mg",
+              "page": 73
+            },
+            {
+              "quote": "Figure 44 shows the difference between turning the DFF SET filter on versus no DFF SET filter in the data path. All data patterns are shown. Data in Figure 44 are only at LET=20.6MeVcm2/mg. There is a clear improvement with using an SET filter – about a decade of difference in SEU cross sections. As LET increases, the strength of the SET filters start to decrease. However, at LET=20.6MeVcm2/mg the SET filters still provide benefits.",
+              "page": 72
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.6e-08,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU. WSR16 (16 levels of combinatorial logic between DFF stages) chain, windowed shift register, 4 clock / 4 reset topology without DFF SET filters, input data pattern all 0's, clock frequency 100 MHz. 800 DFFs per chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 44.",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: Comparing WSR Chains: 4 clk 4 rst with Filter and 4 clk 4 rst …100MHz with LET = 20.6MeVcm2/mg",
+              "page": 73
+            },
+            {
+              "quote": "Figure 44 shows the difference between turning the DFF SET filter on versus no DFF SET filter in the data path. All data patterns are shown. Data in Figure 44 are only at LET=20.6MeVcm2/mg. There is a clear improvement with using an SET filter – about a decade of difference in SEU cross sections. As LET increases, the strength of the SET filters start to decrease. However, at LET=20.6MeVcm2/mg the SET filters still provide benefits.",
+              "page": 72
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.2e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU. WSR0 (no combinatorial logic between DFF stages) chain, windowed shift register, 4 clock / 4 reset topology without DFF SET filters, input data pattern all 0's, clock frequency 100 MHz. 800 DFFs per chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 44.",
+          "source_quotes": [
+            {
+              "quote": "Figure 44: Comparing WSR Chains: 4 clk 4 rst with Filter and 4 clk 4 rst …100MHz with LET = 20.6MeVcm2/mg",
+              "page": 73
+            },
+            {
+              "quote": "Figure 44 shows the difference between turning the DFF SET filter on versus no DFF SET filter in the data path. All data patterns are shown. Data in Figure 44 are only at LET=20.6MeVcm2/mg. There is a clear improvement with using an SET filter – about a decade of difference in SEU cross sections. As LET increases, the strength of the SET filters start to decrease. However, at LET=20.6MeVcm2/mg the SET filters still provide benefits.",
+              "page": 72
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.2e-09,
+          "xs_at_let_mev_cm2_mg": 20.0,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR0 data path SEU. Large Shift Register clocked from the RTG4 clock conditioning circuit (CCC), no resets, 20,000 DFFs per chain, input data pattern checkerboard, clock frequency 100 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 46, whose caption gives the LET as 20 MeV*cm2/mg (Figures 44 and 47 give 20.6 for the same Kr beam).",
+          "source_quotes": [
+            {
+              "quote": "Figure 46: Large WSRs : Comparison of WSR0 SEU Cross Sections at 100MHZ at LET = 20MeV*cm2/mg",
+              "page": 74
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.4e-10,
+          "xs_at_let_mev_cm2_mg": 20.0,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR0 data path SEU. 4 clock / 4 reset WSR0 with the clock taken directly from a DGBIO/CLKBUF (no CCC), 800 DFFs per chain, input data pattern checkerboard, clock frequency 100 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 46, whose caption gives the LET as 20 MeV*cm2/mg (Figures 44 and 47 give 20.6 for the same Kr beam).",
+          "source_quotes": [
+            {
+              "quote": "Figure 46: Large WSRs : Comparison of WSR0 SEU Cross Sections at 100MHZ at LET = 20MeV*cm2/mg",
+              "page": 74
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.4e-10,
+          "xs_at_let_mev_cm2_mg": 20.0,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR0 data path SEU. Large Shift Register with DFF SET filters, no resets, 20,000 DFFs per chain, input data pattern all 0's, clock frequency 100 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 46, whose caption gives the LET as 20 MeV*cm2/mg (Figures 44 and 47 give 20.6 for the same Kr beam).",
+          "source_quotes": [
+            {
+              "quote": "Figure 46: Large WSRs : Comparison of WSR0 SEU Cross Sections at 100MHZ at LET = 20MeV*cm2/mg",
+              "page": 74
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.1e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU versus frequency. WSR16 (16 levels of combinatorial logic between DFF stages), 4 clock / 4 reset topology with the clock taken directly from a CLKBUF, input data pattern checkerboard, clock frequency 50 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 47.",
+          "source_quotes": [
+            {
+              "quote": "Figure 47:  4 Clk 4 rst Direct CLKBUF SEU Cross Sections versus Frequency at LET = 20.6 MeVcm2/mg",
+              "page": 74
+            },
+            {
+              "quote": "Figure 47 shows data at LET=20.6MeVcm2/mg across Frequency. This look at data shows how important it is to test across frequency for this device.",
+              "page": 75
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.3e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU versus frequency. WSR16 (16 levels of combinatorial logic between DFF stages), 4 clock / 4 reset topology with the clock taken directly from a CLKBUF, input data pattern checkerboard, clock frequency 100 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 47.",
+          "source_quotes": [
+            {
+              "quote": "Figure 47:  4 Clk 4 rst Direct CLKBUF SEU Cross Sections versus Frequency at LET = 20.6 MeVcm2/mg",
+              "page": 74
+            },
+            {
+              "quote": "Figure 47 shows data at LET=20.6MeVcm2/mg across Frequency. This look at data shows how important it is to test across frequency for this device.",
+              "page": 75
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.2e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU versus frequency. WSR16 (16 levels of combinatorial logic between DFF stages), 4 clock / 4 reset topology with the clock taken directly from a CLKBUF, input data pattern all 1's, clock frequency 50 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 47.",
+          "source_quotes": [
+            {
+              "quote": "Figure 47:  4 Clk 4 rst Direct CLKBUF SEU Cross Sections versus Frequency at LET = 20.6 MeVcm2/mg",
+              "page": 74
+            },
+            {
+              "quote": "Figure 47 shows data at LET=20.6MeVcm2/mg across Frequency. This look at data shows how important it is to test across frequency for this device.",
+              "page": 75
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.1e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU versus frequency. WSR16 (16 levels of combinatorial logic between DFF stages), 4 clock / 4 reset topology with the clock taken directly from a CLKBUF, input data pattern all 1's, clock frequency 100 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 47.",
+          "source_quotes": [
+            {
+              "quote": "Figure 47:  4 Clk 4 rst Direct CLKBUF SEU Cross Sections versus Frequency at LET = 20.6 MeVcm2/mg",
+              "page": 74
+            },
+            {
+              "quote": "Figure 47 shows data at LET=20.6MeVcm2/mg across Frequency. This look at data shows how important it is to test across frequency for this device.",
+              "page": 75
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.8e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU versus frequency. WSR16 (16 levels of combinatorial logic between DFF stages), 4 clock / 4 reset topology with the clock taken directly from a CLKBUF, input data pattern all 0's, clock frequency 50 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 47.",
+          "source_quotes": [
+            {
+              "quote": "Figure 47:  4 Clk 4 rst Direct CLKBUF SEU Cross Sections versus Frequency at LET = 20.6 MeVcm2/mg",
+              "page": 74
+            },
+            {
+              "quote": "Figure 47 shows data at LET=20.6MeVcm2/mg across Frequency. This look at data shows how important it is to test across frequency for this device.",
+              "page": 75
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.2e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU versus frequency. WSR16 (16 levels of combinatorial logic between DFF stages), 4 clock / 4 reset topology with the clock taken directly from a CLKBUF, input data pattern all 0's, clock frequency 100 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 47.",
+          "source_quotes": [
+            {
+              "quote": "Figure 47:  4 Clk 4 rst Direct CLKBUF SEU Cross Sections versus Frequency at LET = 20.6 MeVcm2/mg",
+              "page": 74
+            },
+            {
+              "quote": "Figure 47 shows data at LET=20.6MeVcm2/mg across Frequency. This look at data shows how important it is to test across frequency for this device.",
+              "page": 75
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU versus frequency. WSR8 (8 levels of combinatorial logic between DFF stages), 4 clock / 4 reset topology with the clock taken directly from a CLKBUF, input data pattern checkerboard, clock frequency 50 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 47.",
+          "source_quotes": [
+            {
+              "quote": "Figure 47:  4 Clk 4 rst Direct CLKBUF SEU Cross Sections versus Frequency at LET = 20.6 MeVcm2/mg",
+              "page": 74
+            },
+            {
+              "quote": "Figure 47 shows data at LET=20.6MeVcm2/mg across Frequency. This look at data shows how important it is to test across frequency for this device.",
+              "page": 75
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.6e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU versus frequency. WSR8 (8 levels of combinatorial logic between DFF stages), 4 clock / 4 reset topology with the clock taken directly from a CLKBUF, input data pattern checkerboard, clock frequency 100 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 47.",
+          "source_quotes": [
+            {
+              "quote": "Figure 47:  4 Clk 4 rst Direct CLKBUF SEU Cross Sections versus Frequency at LET = 20.6 MeVcm2/mg",
+              "page": 74
+            },
+            {
+              "quote": "Figure 47 shows data at LET=20.6MeVcm2/mg across Frequency. This look at data shows how important it is to test across frequency for this device.",
+              "page": 75
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU versus frequency. WSR8 (8 levels of combinatorial logic between DFF stages), 4 clock / 4 reset topology with the clock taken directly from a CLKBUF, input data pattern all 1's, clock frequency 50 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 47.",
+          "source_quotes": [
+            {
+              "quote": "Figure 47:  4 Clk 4 rst Direct CLKBUF SEU Cross Sections versus Frequency at LET = 20.6 MeVcm2/mg",
+              "page": 74
+            },
+            {
+              "quote": "Figure 47 shows data at LET=20.6MeVcm2/mg across Frequency. This look at data shows how important it is to test across frequency for this device.",
+              "page": 75
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.4e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU versus frequency. WSR8 (8 levels of combinatorial logic between DFF stages), 4 clock / 4 reset topology with the clock taken directly from a CLKBUF, input data pattern all 1's, clock frequency 100 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 47.",
+          "source_quotes": [
+            {
+              "quote": "Figure 47:  4 Clk 4 rst Direct CLKBUF SEU Cross Sections versus Frequency at LET = 20.6 MeVcm2/mg",
+              "page": 74
+            },
+            {
+              "quote": "Figure 47 shows data at LET=20.6MeVcm2/mg across Frequency. This look at data shows how important it is to test across frequency for this device.",
+              "page": 75
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.6e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU versus frequency. WSR8 (8 levels of combinatorial logic between DFF stages), 4 clock / 4 reset topology with the clock taken directly from a CLKBUF, input data pattern all 0's, clock frequency 50 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 47.",
+          "source_quotes": [
+            {
+              "quote": "Figure 47:  4 Clk 4 rst Direct CLKBUF SEU Cross Sections versus Frequency at LET = 20.6 MeVcm2/mg",
+              "page": 74
+            },
+            {
+              "quote": "Figure 47 shows data at LET=20.6MeVcm2/mg across Frequency. This look at data shows how important it is to test across frequency for this device.",
+              "page": 75
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.5e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU versus frequency. WSR8 (8 levels of combinatorial logic between DFF stages), 4 clock / 4 reset topology with the clock taken directly from a CLKBUF, input data pattern all 0's, clock frequency 100 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 47.",
+          "source_quotes": [
+            {
+              "quote": "Figure 47:  4 Clk 4 rst Direct CLKBUF SEU Cross Sections versus Frequency at LET = 20.6 MeVcm2/mg",
+              "page": 74
+            },
+            {
+              "quote": "Figure 47 shows data at LET=20.6MeVcm2/mg across Frequency. This look at data shows how important it is to test across frequency for this device.",
+              "page": 75
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-10,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU versus frequency. WSR0 (no combinatorial logic between DFF stages), 4 clock / 4 reset topology with the clock taken directly from a CLKBUF, input data pattern checkerboard, clock frequency 50 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 47.",
+          "source_quotes": [
+            {
+              "quote": "Figure 47:  4 Clk 4 rst Direct CLKBUF SEU Cross Sections versus Frequency at LET = 20.6 MeVcm2/mg",
+              "page": 74
+            },
+            {
+              "quote": "Figure 47 shows data at LET=20.6MeVcm2/mg across Frequency. This look at data shows how important it is to test across frequency for this device.",
+              "page": 75
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.1e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1st-round WSR data path SEU versus frequency. WSR0 (no combinatorial logic between DFF stages), 4 clock / 4 reset topology with the clock taken directly from a CLKBUF, input data pattern checkerboard, clock frequency 100 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 47.",
+          "source_quotes": [
+            {
+              "quote": "Figure 47:  4 Clk 4 rst Direct CLKBUF SEU Cross Sections versus Frequency at LET = 20.6 MeVcm2/mg",
+              "page": 74
+            },
+            {
+              "quote": "Figure 47 shows data at LET=20.6MeVcm2/mg across Frequency. This look at data shows how important it is to test across frequency for this device.",
+              "page": 75
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.6e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "2nd-round PLL WSR data path/global route SEU. WSR_PLL_1000_SET: WSR0 chain of 1000 DFFs with resets and DFF SET filters on. Chain3, clock from the internal oscillator (OSC) through a PLL. 50 MHz DGBIO input to the CCC with 120 MHz output to a CLKINT. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 48.",
+          "source_quotes": [
+            {
+              "quote": "Figure 48: WSR_PLL_1000_SET SEU DFF cross sections across LET.  All chains are WSR0.",
+              "page": 76
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.1e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "2nd-round PLL WSR data path/global route SEU. WSR_PLL_1000_SET: WSR0 chain of 1000 DFFs with resets and DFF SET filters on. Chain2, PLL with external feedback. 50 MHz DGBIO input to the CCC with 120 MHz output to a CLKINT. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 48.",
+          "source_quotes": [
+            {
+              "quote": "Figure 48: WSR_PLL_1000_SET SEU DFF cross sections across LET.  All chains are WSR0.",
+              "page": 76
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.9e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "2nd-round PLL WSR data path/global route SEU. WSR_PLL_1000_SET: WSR0 chain of 1000 DFFs with resets and DFF SET filters on. Chain0, PLL with internal feedback. 50 MHz DGBIO input to the CCC with 120 MHz output to a CLKINT. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 48.",
+          "source_quotes": [
+            {
+              "quote": "Figure 48: WSR_PLL_1000_SET SEU DFF cross sections across LET.  All chains are WSR0.",
+              "page": 76
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.9e-09,
+          "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "2nd-round PLL WSR data path/global route SEU. WSR_PLL_1000_SET: WSR0 chain of 1000 DFFs with resets and DFF SET filters on. Chain1, DGBIO through a CLKBUF (no PLL). 50 MHz DGBIO input to the CCC with 120 MHz output to a CLKINT. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 48.",
+          "source_quotes": [
+            {
+              "quote": "Figure 48: WSR_PLL_1000_SET SEU DFF cross sections across LET.  All chains are WSR0.",
+              "page": 76
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.5e-10,
+          "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "2nd-round PLL WSR data path SEU. WSR_PLL_1000_SET: WSR0 chain of 1000 DFFs with resets, DFF SET filters on. Chain plotted first of four on the Figure 49 x-axis; the x-axis labels every group '0' (for WSR0) and does not name the chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 49.",
+          "source_quotes": [
+            {
+              "quote": "Figure 49: Comparison of WSR_PLL_1000_SET and WSR_PLL_1000 at an LET = 5.7MeVcm2/mg",
+              "page": 77
+            },
+            {
+              "quote": "Figure 48 and Figure 49 show SEU data for WSR_PLL_1000_SET and WSR_PLL_1000. Because all chains are WSR0, there is some improvement from the DFF SET filter; but not as much as if there were significant amount combinatorial logic between the DFF stages.",
+              "page": 77
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.5e-10,
+          "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "2nd-round PLL WSR data path SEU. WSR_PLL_1000_SET: WSR0 chain of 1000 DFFs with resets, DFF SET filters on. Chain plotted second of four on the Figure 49 x-axis; the x-axis labels every group '0' (for WSR0) and does not name the chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 49.",
+          "source_quotes": [
+            {
+              "quote": "Figure 49: Comparison of WSR_PLL_1000_SET and WSR_PLL_1000 at an LET = 5.7MeVcm2/mg",
+              "page": 77
+            },
+            {
+              "quote": "Figure 48 and Figure 49 show SEU data for WSR_PLL_1000_SET and WSR_PLL_1000. Because all chains are WSR0, there is some improvement from the DFF SET filter; but not as much as if there were significant amount combinatorial logic between the DFF stages.",
+              "page": 77
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-10,
+          "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "2nd-round PLL WSR data path SEU. WSR_PLL_1000_SET: WSR0 chain of 1000 DFFs with resets, DFF SET filters on. Chain plotted third of four on the Figure 49 x-axis; the x-axis labels every group '0' (for WSR0) and does not name the chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 49.",
+          "source_quotes": [
+            {
+              "quote": "Figure 49: Comparison of WSR_PLL_1000_SET and WSR_PLL_1000 at an LET = 5.7MeVcm2/mg",
+              "page": 77
+            },
+            {
+              "quote": "Figure 48 and Figure 49 show SEU data for WSR_PLL_1000_SET and WSR_PLL_1000. Because all chains are WSR0, there is some improvement from the DFF SET filter; but not as much as if there were significant amount combinatorial logic between the DFF stages.",
+              "page": 77
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-10,
+          "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "2nd-round PLL WSR data path SEU. WSR_PLL_1000_SET: WSR0 chain of 1000 DFFs with resets, DFF SET filters on. Chain plotted fourth of four on the Figure 49 x-axis; the x-axis labels every group '0' (for WSR0) and does not name the chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 49.",
+          "source_quotes": [
+            {
+              "quote": "Figure 49: Comparison of WSR_PLL_1000_SET and WSR_PLL_1000 at an LET = 5.7MeVcm2/mg",
+              "page": 77
+            },
+            {
+              "quote": "Figure 48 and Figure 49 show SEU data for WSR_PLL_1000_SET and WSR_PLL_1000. Because all chains are WSR0, there is some improvement from the DFF SET filter; but not as much as if there were significant amount combinatorial logic between the DFF stages.",
+              "page": 77
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.8e-10,
+          "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "2nd-round PLL WSR data path SEU. WSR_PLL_1000: WSR0 chain of 1000 DFFs with resets, DFF SET filters off. Chain plotted first of four on the Figure 49 x-axis; the x-axis labels every group '0' (for WSR0) and does not name the chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 49.",
+          "source_quotes": [
+            {
+              "quote": "Figure 49: Comparison of WSR_PLL_1000_SET and WSR_PLL_1000 at an LET = 5.7MeVcm2/mg",
+              "page": 77
+            },
+            {
+              "quote": "Figure 48 and Figure 49 show SEU data for WSR_PLL_1000_SET and WSR_PLL_1000. Because all chains are WSR0, there is some improvement from the DFF SET filter; but not as much as if there were significant amount combinatorial logic between the DFF stages.",
+              "page": 77
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.2e-10,
+          "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "2nd-round PLL WSR data path SEU. WSR_PLL_1000: WSR0 chain of 1000 DFFs with resets, DFF SET filters off. Chain plotted second of four on the Figure 49 x-axis; the x-axis labels every group '0' (for WSR0) and does not name the chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 49.",
+          "source_quotes": [
+            {
+              "quote": "Figure 49: Comparison of WSR_PLL_1000_SET and WSR_PLL_1000 at an LET = 5.7MeVcm2/mg",
+              "page": 77
+            },
+            {
+              "quote": "Figure 48 and Figure 49 show SEU data for WSR_PLL_1000_SET and WSR_PLL_1000. Because all chains are WSR0, there is some improvement from the DFF SET filter; but not as much as if there were significant amount combinatorial logic between the DFF stages.",
+              "page": 77
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.6e-10,
+          "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "2nd-round PLL WSR data path SEU. WSR_PLL_1000: WSR0 chain of 1000 DFFs with resets, DFF SET filters off. Chain plotted third of four on the Figure 49 x-axis; the x-axis labels every group '0' (for WSR0) and does not name the chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 49.",
+          "source_quotes": [
+            {
+              "quote": "Figure 49: Comparison of WSR_PLL_1000_SET and WSR_PLL_1000 at an LET = 5.7MeVcm2/mg",
+              "page": 77
+            },
+            {
+              "quote": "Figure 48 and Figure 49 show SEU data for WSR_PLL_1000_SET and WSR_PLL_1000. Because all chains are WSR0, there is some improvement from the DFF SET filter; but not as much as if there were significant amount combinatorial logic between the DFF stages.",
+              "page": 77
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.6e-10,
+          "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "2nd-round PLL WSR data path SEU. WSR_PLL_1000: WSR0 chain of 1000 DFFs with resets, DFF SET filters off. Chain plotted fourth of four on the Figure 49 x-axis; the x-axis labels every group '0' (for WSR0) and does not name the chain. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 49.",
+          "source_quotes": [
+            {
+              "quote": "Figure 49: Comparison of WSR_PLL_1000_SET and WSR_PLL_1000 at an LET = 5.7MeVcm2/mg",
+              "page": 77
+            },
+            {
+              "quote": "Figure 48 and Figure 49 show SEU data for WSR_PLL_1000_SET and WSR_PLL_1000. Because all chains are WSR0, there is some improvement from the DFF SET filter; but not as much as if there were significant amount combinatorial logic between the DFF stages.",
+              "page": 77
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 20.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Counter array DUA: 2 arrays of 200 8-bit counters (plus 200 8-bit snapshot registers each) sharing one clock and one synchronous global reset. Operating frequencies 1, 5 and 10 MHz (below 50 MHz). No upsets observed. Vcc = 1.2 V, VIO = 2.5 V, room temperature.",
+          "source_quotes": [
+            {
+              "quote": "Once again, the SET filter makes a significant difference. Counters were tested at 1MHz, 5MHz, 10MHz, 50MHz, and 100MHz. Upsets were not observed below 50MHz below an LET of 20MeV*cm2/mg.",
+              "page": 78
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-10,
+          "xs_at_let_mev_cm2_mg": 8.76,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Counter array single-bit SEU. 2 arrays of 200 8-bit counters, synchronous global reset, DFF SET filter off, clock frequency 50 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 50.",
+          "source_quotes": [
+            {
+              "quote": "Figure 50: Rev C Counter Arrays Single Bit sSEUs: without SET Filter versus with SET Filter at 50MHz .",
+              "page": 78
+            },
+            {
+              "quote": "Once again, the SET filter makes a significant difference. Counters were tested at 1MHz, 5MHz, 10MHz, 50MHz, and 100MHz. Upsets were not observed below 50MHz below an LET of 20MeV*cm2/mg.",
+              "page": 78
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-11,
+          "xs_at_let_mev_cm2_mg": 8.76,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Counter array single-bit SEU. 2 arrays of 200 8-bit counters, synchronous global reset, DFF SET filter on, clock frequency 50 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 50.",
+          "source_quotes": [
+            {
+              "quote": "Figure 50: Rev C Counter Arrays Single Bit sSEUs: without SET Filter versus with SET Filter at 50MHz .",
+              "page": 78
+            },
+            {
+              "quote": "Once again, the SET filter makes a significant difference. Counters were tested at 1MHz, 5MHz, 10MHz, 50MHz, and 100MHz. Upsets were not observed below 50MHz below an LET of 20MeV*cm2/mg.",
+              "page": 78
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.9e-09,
+          "xs_at_let_mev_cm2_mg": 21.42,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Counter array single-bit SEU. 2 arrays of 200 8-bit counters, synchronous global reset, DFF SET filter off, clock frequency 50 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 50.",
+          "source_quotes": [
+            {
+              "quote": "Figure 50: Rev C Counter Arrays Single Bit sSEUs: without SET Filter versus with SET Filter at 50MHz .",
+              "page": 78
+            },
+            {
+              "quote": "Once again, the SET filter makes a significant difference. Counters were tested at 1MHz, 5MHz, 10MHz, 50MHz, and 100MHz. Upsets were not observed below 50MHz below an LET of 20MeV*cm2/mg.",
+              "page": 78
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.3e-10,
+          "xs_at_let_mev_cm2_mg": 21.42,
+          "xs_basis": "cm2/DFF",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Counter array single-bit SEU. 2 arrays of 200 8-bit counters, synchronous global reset, DFF SET filter on, clock frequency 50 MHz. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 50.",
+          "source_quotes": [
+            {
+              "quote": "Figure 50: Rev C Counter Arrays Single Bit sSEUs: without SET Filter versus with SET Filter at 50MHz .",
+              "page": 78
+            },
+            {
+              "quote": "Once again, the SET filter makes a significant difference. Counters were tested at 1MHz, 5MHz, 10MHz, 50MHz, and 100MHz. Upsets were not observed below 50MHz below an LET of 20MeV*cm2/mg.",
+              "page": 78
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-08,
+          "xs_at_let_mev_cm2_mg": 49.3,
+          "xs_basis": "cm2/bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Internal Large-SRAM (LSRAM) DUA, 65536 memory locations, one read port and one write port, memory pattern = 8-bit counter equal to the lower 8 bits of the address, read/write access at 2 MHz. dynamic mode: the SRAM is continuously read and written during beam exposure. total-bit (equivalently single-bit) upsets; Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 51.",
+          "source_quotes": [
+            {
+              "quote": "Figure 51: Large SRAM SEU Cross Sections across LET.  All memory patterns are 8-bit counters.  The stored 8-bit counter is equivalent to its address’ lower 8-bits.",
+              "page": 79
+            },
+            {
+              "quote": "Referencing Figure 51 and Figure 52, it is shown that there is no difference between DFF SET turned on versus DFF SET filter turned off. It can also be seen that the total bit upsets for dynamic tests versus static tests are statistically equivalent.",
+              "page": 79
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3e-10,
+          "xs_at_let_mev_cm2_mg": 1.16,
+          "xs_basis": "cm2/bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Internal Large-SRAM (LSRAM) DUA, 65536 memory locations, one read port and one write port, memory pattern = 8-bit counter equal to the lower 8 bits of the address, read/write access at 2 MHz. dynamic mode: the SRAM is continuously read and written during beam exposure. total-bit (equivalently single-bit) upsets; Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 51.",
+          "source_quotes": [
+            {
+              "quote": "Figure 51: Large SRAM SEU Cross Sections across LET.  All memory patterns are 8-bit counters.  The stored 8-bit counter is equivalent to its address’ lower 8-bits.",
+              "page": 79
+            },
+            {
+              "quote": "Referencing Figure 51 and Figure 52, it is shown that there is no difference between DFF SET turned on versus DFF SET filter turned off. It can also be seen that the total bit upsets for dynamic tests versus static tests are statistically equivalent.",
+              "page": 79
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.5e-12,
+          "xs_at_let_mev_cm2_mg": 49.3,
+          "xs_basis": "cm2/bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Internal Large-SRAM (LSRAM) DUA, 65536 memory locations, one read port and one write port, memory pattern = 8-bit counter equal to the lower 8 bits of the address, read/write access at 2 MHz. dynamic mode: the SRAM is continuously read and written during beam exposure. multiple-bit upsets; Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 51.",
+          "source_quotes": [
+            {
+              "quote": "Figure 51: Large SRAM SEU Cross Sections across LET.  All memory patterns are 8-bit counters.  The stored 8-bit counter is equivalent to its address’ lower 8-bits.",
+              "page": 79
+            },
+            {
+              "quote": "Referencing Figure 51 and Figure 52, it is shown that there is no difference between DFF SET turned on versus DFF SET filter turned off. It can also be seen that the total bit upsets for dynamic tests versus static tests are statistically equivalent.",
+              "page": 79
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9e-13,
+          "xs_at_let_mev_cm2_mg": 1.16,
+          "xs_basis": "cm2/bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Internal Large-SRAM (LSRAM) DUA, 65536 memory locations, one read port and one write port, memory pattern = 8-bit counter equal to the lower 8 bits of the address, read/write access at 2 MHz. dynamic mode: the SRAM is continuously read and written during beam exposure. multiple-bit upsets; Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 51.",
+          "source_quotes": [
+            {
+              "quote": "Figure 51: Large SRAM SEU Cross Sections across LET.  All memory patterns are 8-bit counters.  The stored 8-bit counter is equivalent to its address’ lower 8-bits.",
+              "page": 79
+            },
+            {
+              "quote": "Referencing Figure 51 and Figure 52, it is shown that there is no difference between DFF SET turned on versus DFF SET filter turned off. It can also be seen that the total bit upsets for dynamic tests versus static tests are statistically equivalent.",
+              "page": 79
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-11,
+          "xs_at_let_mev_cm2_mg": 49.3,
+          "xs_basis": "cm2/bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Internal Large-SRAM (LSRAM) DUA, 65536 memory locations, one read port and one write port, memory pattern = 8-bit counter equal to the lower 8 bits of the address, read/write access at 2 MHz. static mode: no reads or writes occur during beam exposure. multiple-bit upsets; Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 51.",
+          "source_quotes": [
+            {
+              "quote": "Figure 51: Large SRAM SEU Cross Sections across LET.  All memory patterns are 8-bit counters.  The stored 8-bit counter is equivalent to its address’ lower 8-bits.",
+              "page": 79
+            },
+            {
+              "quote": "Referencing Figure 51 and Figure 52, it is shown that there is no difference between DFF SET turned on versus DFF SET filter turned off. It can also be seen that the total bit upsets for dynamic tests versus static tests are statistically equivalent.",
+              "page": 79
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.3e-12,
+          "xs_at_let_mev_cm2_mg": 1.16,
+          "xs_basis": "cm2/bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Internal Large-SRAM (LSRAM) DUA, 65536 memory locations, one read port and one write port, memory pattern = 8-bit counter equal to the lower 8 bits of the address, read/write access at 2 MHz. static mode: no reads or writes occur during beam exposure. multiple-bit upsets; Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 51.",
+          "source_quotes": [
+            {
+              "quote": "Figure 51: Large SRAM SEU Cross Sections across LET.  All memory patterns are 8-bit counters.  The stored 8-bit counter is equivalent to its address’ lower 8-bits.",
+              "page": 79
+            },
+            {
+              "quote": "Referencing Figure 51 and Figure 52, it is shown that there is no difference between DFF SET turned on versus DFF SET filter turned off. It can also be seen that the total bit upsets for dynamic tests versus static tests are statistically equivalent.",
+              "page": 79
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.6e-08,
+          "xs_at_let_mev_cm2_mg": 49.3,
+          "xs_basis": "cm2/bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Internal Micro-SRAM (uSRAM) DUA, 1024 memory locations, one write port and two read ports, memory pattern = 8-bit counter equal to the lower 8 bits of the address, read/write access at 2 MHz. no EDAC, dynamic and static total-bit (equivalently single-bit) upsets. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 53.",
+          "source_quotes": [
+            {
+              "quote": "Figure 53: uSRAM SEU cross sections across LET.",
+              "page": 81
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-10,
+          "xs_at_let_mev_cm2_mg": 1.16,
+          "xs_basis": "cm2/bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Internal Micro-SRAM (uSRAM) DUA, 1024 memory locations, one write port and two read ports, memory pattern = 8-bit counter equal to the lower 8 bits of the address, read/write access at 2 MHz. no EDAC, dynamic and static total-bit (equivalently single-bit) upsets. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 53.",
+          "source_quotes": [
+            {
+              "quote": "Figure 53: uSRAM SEU cross sections across LET.",
+              "page": 81
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.5e-10,
+          "xs_at_let_mev_cm2_mg": 49.3,
+          "xs_basis": "cm2/bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Internal Micro-SRAM (uSRAM) DUA, 1024 memory locations, one write port and two read ports, memory pattern = 8-bit counter equal to the lower 8 bits of the address, read/write access at 2 MHz. no EDAC, static-mode multiple-bit upsets. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 53.",
+          "source_quotes": [
+            {
+              "quote": "Figure 53: uSRAM SEU cross sections across LET.",
+              "page": 81
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.5e-11,
+          "xs_at_let_mev_cm2_mg": 10.9,
+          "xs_basis": "cm2/bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Internal Micro-SRAM (uSRAM) DUA, 1024 memory locations, one write port and two read ports, memory pattern = 8-bit counter equal to the lower 8 bits of the address, read/write access at 2 MHz. no EDAC, static-mode multiple-bit upsets. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 53.",
+          "source_quotes": [
+            {
+              "quote": "Figure 53: uSRAM SEU cross sections across LET.",
+              "page": 81
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.2e-12,
+          "xs_at_let_mev_cm2_mg": 7.3,
+          "xs_basis": "cm2/bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Internal Micro-SRAM (uSRAM) with EDAC, dynamic mode, 1024 memory locations, one write port and two read ports, read/write access at 2 MHz. Exactly one error was observed across all LET values tested; the single plotted point sits at LET of roughly 7 MeVcm2/mg. No multiple-bit upsets at all in dynamic mode. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 53.",
+          "source_quotes": [
+            {
+              "quote": "Figure 53 shows SEU data for the RTG4 internal uSRAM. Only one error was observed during dynamic testing of EDAC uSRAM. This is true across all LET.",
+              "page": 80
+            },
+            {
+              "quote": "Referencing Figure 53, there is a given number of single bit upsets and multiple bit upsets. No multiple bit upsets were observed during dynamic testing. Hence, dynamic EDAC performs as expected (practically no system errors). However, during static mode, there is a significant number of multiple bit upsets.",
+              "page": 80
+            },
+            {
+              "quote": "Figure 53: uSRAM SEU cross sections across LET.",
+              "page": 81
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.6e-09,
+          "xs_at_let_mev_cm2_mg": 1.8,
+          "xs_basis": "cm2/DSP",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Dual-redundant FIR DUA built from RTG4 hard multiplier-accumulate (HMACC/DSP) mathblocks: 2 FIR chains of 100 18x18 HMACC blocks sharing one clock and one reset. Mathblock configured as 18x18 multiply adder (no feedback within the mathblock), DFF SET filter off. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 54.",
+          "source_quotes": [
+            {
+              "quote": "Figure 54: SEU Cross-sections for DSP Blocks in configured in a variety of topologies.",
+              "page": 82
+            },
+            {
+              "quote": "Configuration (a) and configuration (b) were tested with SET filter on and SET filter off. The calculated SEU cross-sections are illustrated in Figure 54. At low LETs, there is a significant difference between SEU cross sections. As LET increases, the cross sections (SET filter on versus SET filter off) start to approach each other.",
+              "page": 81
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3e-08,
+          "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "cm2/DSP",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Dual-redundant FIR DUA built from RTG4 hard multiplier-accumulate (HMACC/DSP) mathblocks: 2 FIR chains of 100 18x18 HMACC blocks sharing one clock and one reset. Mathblock configured as 18x18 multiply adder (no feedback within the mathblock), DFF SET filter off. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 54.",
+          "source_quotes": [
+            {
+              "quote": "Figure 54: SEU Cross-sections for DSP Blocks in configured in a variety of topologies.",
+              "page": 82
+            },
+            {
+              "quote": "Configuration (a) and configuration (b) were tested with SET filter on and SET filter off. The calculated SEU cross-sections are illustrated in Figure 54. At low LETs, there is a significant difference between SEU cross sections. As LET increases, the cross sections (SET filter on versus SET filter off) start to approach each other.",
+              "page": 81
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.9e-09,
+          "xs_at_let_mev_cm2_mg": 1.8,
+          "xs_basis": "cm2/DSP",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Dual-redundant FIR DUA built from RTG4 hard multiplier-accumulate (HMACC/DSP) mathblocks: 2 FIR chains of 100 18x18 HMACC blocks sharing one clock and one reset. Mathblock configured as 18x18 multiply accumulator (feedback within the mathblock), DFF SET filter off. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 54.",
+          "source_quotes": [
+            {
+              "quote": "Figure 54: SEU Cross-sections for DSP Blocks in configured in a variety of topologies.",
+              "page": 82
+            },
+            {
+              "quote": "Configuration (a) and configuration (b) were tested with SET filter on and SET filter off. The calculated SEU cross-sections are illustrated in Figure 54. At low LETs, there is a significant difference between SEU cross sections. As LET increases, the cross sections (SET filter on versus SET filter off) start to approach each other.",
+              "page": 81
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-08,
+          "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "cm2/DSP",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Dual-redundant FIR DUA built from RTG4 hard multiplier-accumulate (HMACC/DSP) mathblocks: 2 FIR chains of 100 18x18 HMACC blocks sharing one clock and one reset. Mathblock configured as 18x18 multiply accumulator (feedback within the mathblock), DFF SET filter off. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 54.",
+          "source_quotes": [
+            {
+              "quote": "Figure 54: SEU Cross-sections for DSP Blocks in configured in a variety of topologies.",
+              "page": 82
+            },
+            {
+              "quote": "Configuration (a) and configuration (b) were tested with SET filter on and SET filter off. The calculated SEU cross-sections are illustrated in Figure 54. At low LETs, there is a significant difference between SEU cross sections. As LET increases, the cross sections (SET filter on versus SET filter off) start to approach each other.",
+              "page": 81
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.5e-09,
+          "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "cm2/DSP",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Dual-redundant FIR DUA built from RTG4 hard multiplier-accumulate (HMACC/DSP) mathblocks: 2 FIR chains of 100 18x18 HMACC blocks sharing one clock and one reset. Mathblock configured as 18x18 multiply adder (no feedback within the mathblock), DFF SET filter on. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 54.",
+          "source_quotes": [
+            {
+              "quote": "Figure 54: SEU Cross-sections for DSP Blocks in configured in a variety of topologies.",
+              "page": 82
+            },
+            {
+              "quote": "Configuration (a) and configuration (b) were tested with SET filter on and SET filter off. The calculated SEU cross-sections are illustrated in Figure 54. At low LETs, there is a significant difference between SEU cross sections. As LET increases, the cross sections (SET filter on versus SET filter off) start to approach each other.",
+              "page": 81
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.5e-11,
+          "xs_at_let_mev_cm2_mg": 1.8,
+          "xs_basis": "cm2/DSP",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Dual-redundant FIR DUA built from RTG4 hard multiplier-accumulate (HMACC/DSP) mathblocks: 2 FIR chains of 100 18x18 HMACC blocks sharing one clock and one reset. Mathblock configured as 18x18 multiply accumulator (feedback within the mathblock), DFF SET filter on. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 54.",
+          "source_quotes": [
+            {
+              "quote": "Figure 54: SEU Cross-sections for DSP Blocks in configured in a variety of topologies.",
+              "page": 82
+            },
+            {
+              "quote": "Configuration (a) and configuration (b) were tested with SET filter on and SET filter off. The calculated SEU cross-sections are illustrated in Figure 54. At low LETs, there is a significant difference between SEU cross sections. As LET increases, the cross sections (SET filter on versus SET filter off) start to approach each other.",
+              "page": 81
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.8e-09,
+          "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "cm2/DSP",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Dual-redundant FIR DUA built from RTG4 hard multiplier-accumulate (HMACC/DSP) mathblocks: 2 FIR chains of 100 18x18 HMACC blocks sharing one clock and one reset. Mathblock configured as 18x18 multiply accumulator (feedback within the mathblock), DFF SET filter on. Vcc = 1.2 V, VIO = 2.5 V, room temperature. Read from Figure 54.",
+          "source_quotes": [
+            {
+              "quote": "Figure 54: SEU Cross-sections for DSP Blocks in configured in a variety of topologies.",
+              "page": 82
+            },
+            {
+              "quote": "Configuration (a) and configuration (b) were tested with SET filter on and SET filter off. The calculated SEU cross-sections are illustrated in Figure 54. At low LETs, there is a significant difference between SEU cross sections. As LET increases, the cross sections (SET filter on versus SET filter off) start to approach each other.",
+              "page": 81
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 1.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Dual-redundant FIR DUA, mathblock configured as an 18x18 multiply adder (no feedback) with the DFF SET filter on, at LET 1.8 MeVcm2/mg: no errors observed. Figure 54 annotates the point rather than plotting it and the run fluence is not stated, so no limiting cross-section could be derived. Vcc = 1.2 V, VIO = 2.5 V, room temperature.",
+          "source_quotes": [
+            {
+              "quote": "No errors observed DSP No Feedback SET filter",
+              "page": 82
+            },
+            {
+              "quote": "Figure 54: SEU Cross-sections for DSP Blocks in configured in a variety of topologies.",
+              "page": 82
+            },
+            {
+              "quote": "Fluence:       All tests will be run to 1 x 107 particles/cm2 or until destructive or functional events occurred.",
+              "page": 66
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Maximum LET contradiction: the conclusion (p85) says 'highest LET used during this test campaign was only 20.6 MeVcm2/mg', while Sec. 9.1.1/9.1.2 (p69-70) report tests at LET = 49.3 MeVcm2/mg and Figures 51-53 plot SRAM data out to LET 49.3. The SEL record uses the conclusion's 20.6 as the conservative no-event bound and the configuration/programmability records use 49.3 as stated in their own section.",
+        "All cross-sections in this file are read off plots. The report tabulates no cross-section anywhere; Figures 43-54 are the only source. Every value is a 2-significant-figure axis reading, hence confidence low.",
+        "Figure 43 (p72, '4 CLK 4 RST FILTER versus LET at 100 MHz') plots 12 series (4 WSR depths x 3 patterns) across four LET values. Only the LET 20.6 points are separable, and they duplicate the Figure 44 filter bars (highest series 6.5e-9 cm2/DFF). Below LET 10 the markers overlap so heavily that no series can be attributed; the envelope there is at most about 1.1e-9 cm2/DFF at LET 8.76 and about 0.6e-9 at LET 5. Not recorded.",
+        "Figure 44 also plots WSR4 and WSR8 bars for the all 1's and all 0's patterns, and Figure 47 plots WSR4 series and near-zero WSR0 all 1's / all 0's points, which are not transcribed here. The WSR0-with-filter bars for the all 1's and all 0's patterns in Figure 44 are too short to resolve against the axis.",
+        "Direct-CLKBUF contradiction: Figure 46 (p74) puts the 4 clk 4 rst Direct CLKBUF WSR0 checkerboard cross-section at about 2.4e-10 cm2/DFF at 100 MHz, whereas the WSR0 inset on p73 and Figure 47 both put the same quantity at about 2.0e-9 cm2/DFF - roughly a decade apart. Both are recorded (Figure 46 and Figure 47 records respectively); they must not be treated as independent measurements.",
+        "The p73 insets ('WSR16 at 100MHz LET=20.6 Comparisons' and 'WSR0 at 100MHz LET=20.6 Comparisons') carry ratio tables of SEU cross-sections rather than cross-sections: WSR16 direct/filter 0.96, 1.24, 0.88 and direct/no filter 0.28, 0.26, 0.33 for checkerboard, all 1's, all 0's; WSR0 direct/filter 1.1, 1.0, 1.0 and direct/no filter 0.47, 0.007, 0.025. Ratios have no schema slot.",
+        "Figure numbering in the source is inconsistent: the caption 'Figure 45: Comparing 4 clk 4 rst DUT Variations...' sits at the top of p74 above the chart that is captioned Figure 46 at its foot, while the charts it describes are the two insets on p73.",
+        "LET label inconsistency: Figure 46 says LET = 20 MeV*cm2/mg while Figures 44 and 47 say 20.6 for what is the same TAMU Kr beam at 45 degrees. Values recorded as printed on each figure.",
+        "Halt-test null result with no LET bound: no SEUs at all were seen in halt tests with the all 1's and all 0's patterns, for any clock configuration, because a clock SET then captures the same data value. Not recorded as a see[] record since no LET, fluence or cross-section attaches to it.",
+        "The halt-test onset at LET 5.1 MeVcm2/mg does not match any ion in the TAMU (3.6, 8.1, 29.5 at angle) or LBNL (1.16, 2.39, 4.35, 7.27, 10.9, 16.5, 25, 49.3) LET tables in Sec. 8; 5.1 may be an angled LBNL Si or Ar point. Recorded as printed.",
+        "Figure 49's x-axis labels all four chain groups '0' (denoting WSR0) and never names the chains. Bar order is recorded as plotted; comparing against Figure 48 at LET 5.7-6 suggests the order is Chain3, Chain2, Chain1, Chain0, but that mapping is inferred and is not asserted in the condition strings.",
+        "Counter frequency sentence is ambiguous: 'Upsets were not observed below 50MHz below an LET of 20MeV*cm2/mg' reads most naturally as 'no upsets at frequencies below 50 MHz for LET below 20', which is how it is recorded. An alternative reading is 'no upsets below 50 MHz, at LETs below 20'.",
+        "Zero-event runs are not converted to limiting cross-sections anywhere in this file because no per-run fluence is reported. The only fluence statement is the test plan's 'All tests will be run to 1 x 107 particles/cm2 or until destructive or functional events occurred' (p66), which is a plan and not a per-run measurement.",
+        "Figures 51-53 have unlabelled y-axes. xs_basis 'cm2/bit' is inferred from the SRAM context and from the single-bit / multiple-bit / total-bit legend entries.",
+        "Figures 51 and 52 are the same LSRAM dataset (Figure 52 adds the DFF-SET-filter-on series). The report states there is no difference between SET filter on and off and that dynamic and static total-bit upsets are statistically equivalent, so Figure 52 contributes no separate values.",
+        "The uSRAM EDAC static-mode breakdown is a fluence effect, not an LET effect: 'If testing to a fluence lower than 5x106, in static mode, the EDAC circuitry is able to correct all data. However, at a fluence equal to 107, the EDAC breaks down.' (p80). No cross-section attaches to it.",
+        "SERDES, FDDR and the 8 PLLs as standalone blocks were not exercised as SEE test structures; the PLLs appear only as clock sources for the WSR chains. The report also notes that a TMR clock conditioning circuit 'did not appear to reduce susceptibility and might have higher susceptibility at higher frequencies. Requires a power cycle with loss of lock' (p77) - a qualitative SEFI-like observation with no number.",
+        "Devices were de-lidded and mechanically thinned (Ultra Tec ASAP-1) before test; the report cites 70-90 um as the achieved thickness for previously prepared Virtex-5QV parts rather than for these DUTs.",
+        "Early Microsemi CAD tool bugs (asynchronous resets not tied correctly, HMACC bugs, memory blocks without adequate power ties) are stated to have made some results 'useless or expected to change with upgraded CAD tools' (p22). The report does not say which results."
+      ],
+      "notes": "Independent NASA/NEPP heavy-ion SEE characterisation of the Microsemi RTG4 Rev C flash-based FPGA (65 nm flash, 158214 LUTs, 158214 DFFs with self-correcting local TMR, 210K uSRAM bits, 209 18K LSRAM blocks, 462 HMACC/DSP blocks, 8 PLLs, 48 hardened global routes, 2 FDDRs, 6 SERDES channels). Rev B data are excluded and published separately. Section 2.1 gives the generic part number as RT4G150-CG1657M and lists four tested devices by lot date code: RT4G150-CB1657MSX449 LDC 1534 (TAMU 2015 Dec, LBNL 2016 Mar); RT4G150-CB1657PROTOX463 LDC 1548 (TAMU 2016 Oct, LBNL 2016 Oct); RT4G150-CB1657PROTO LDC 1629 (TAMU 2016 Oct-Nov, LBNL 2016 Oct); RT4G150-CB1657PROTO LDC 1638 (TAMU 2017 Mar). No result anywhere in the report is attributed to a specific one of those devices, so they are merged into this single parts[] entry rather than split across the two part numbers the index lists. Test structures: windowed shift registers (WSR0/4/8/16, 800 or 1000 or 20000 DFFs per chain) with varied clock sources and DFF SET filters; PLL-clocked WSR chains; counter arrays; internal LSRAM and uSRAM with and without EDAC; dual-redundant FIR filters built from HMACC blocks. Headline findings: flash configuration is immune over 600+ tests to LET 49.3; no SEL; all WSR halt-test upsets come from the clock trees and not from broken DFF TMR; direct clock I/O is the least susceptible global route and the internal oscillator the most; DFF SET filters buy roughly a decade at LET 20.6 but weaken as LET rises; uSRAM EDAC works in dynamic mode but breaks down statically at 1e7 fluence. Section 10's ProASIC3 comparison data (Figures 55-59) are for a different device that is not in this report's parts list and are not extracted."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "The index claims 2 parts (RT4G150-CB1657 and RT4G150-CB1657PROTO) but this file emits 1. The report lists four devices by part number and lot date code in Sec. 2.1 and states test dates for each, yet no result section, figure or caption attributes any measurement to a specific device or lot. Splitting the records across the two part numbers would require guessing, and duplicating them would double-count, so all Rev C results are merged into one parts[] entry. The PROTO variants are named in parts[0].lot_date_code and parts[0].notes.",
+      "The report contains no cross-section tables at all; every numeric SEE result was read off Figures 43-54 to 2 significant figures. Part-level confidence is therefore low even where the underlying measurement is solid.",
+      "Sec. 10 compares against ProASIC3 heavy-ion data (Figures 55-59, cm2/bit, up to LET ~41). The ProASIC3 is a different device, is not in this document's parts list, and its data are prior NEPP results rather than this campaign's, so no parts[] entry was created for it.",
+      "Document date is given only as '06/2017' and '09/2017' in the revision table with no day; recorded as 2017-09 for the latest revision (RTG4_test_report_rev2, 'Inclusion of lot date codes')."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

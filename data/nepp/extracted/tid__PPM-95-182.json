@@ -1,0 +1,86 @@
+{
+  "document": {
+    "reference": "tid/PPM-95-182.pdf",
+    "title": "Radiation Report on 28C010 (AXAF/Gulton, Control # 13958, Job # EE61730, project part # 28C010TRPFE)",
+    "date": "1995-11-02",
+    "document_number": "PPM-95-182",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "scanned",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "28C010",
+      "manufacturer": "SEI/Hitachi",
+      "function": "EEPROM",
+      "technology": "CMOS",
+      "lot_date_code": "9530",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 25.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "IIL (input low current, VCC 5.5V, VIL 0.0V, VIH 5.5V, TSTV = +0.0V, input pins), specification limit -2.00 uA minimum. All four irradiated parts fell below the limit after the 25 krad step with readings -2.01 to -3.14 uA, degrading to -2.19 to -7.09 uA at 30 krads and -2.36 to -57.0 uA at 100 krads. Irradiated under bias per Figure 1 (VCC = 5.0V +/-0.5V, VCC/2 = 2.5V +/-0.25V, R1 = 10 kohm; read operation address 0AAAA, output 55).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0417, 0.408],
+          "annealing": "168 h at 25 C under bias: degradation persisted, readings -2.09 to -42.5 uA. 168 h at 100 C under bias: no rebound effects observed.",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "All irradiated parts passed all functional and parametric tests throughout all irradiation steps up to and including the 20 krad irradiation level.",
+              "page": 1
+            },
+            {
+              "quote": "After the 25 krad irradiation, all irradiated parts fell below the minimum specification limit of -2.00 uA for IIL, with readings ranging from -2.01 to -3.14 uA. All irradiated parts continued to pass all other parametric and functional tests at this level.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parameters other than IIL, and all 12 functional tests. DC parametric tests: VOL (0 to 0.45 V), VOH1 (2.4 to 4.5 V), IIH (-2 to +2 uA), IIL(RES_) (-100 to +100 uA), IIH(RES_) (-2 to +2 uA), IOZL (-100 to +100 uA), IOZH (-2 to +2 uA), ICC1 (0 to 20 uA), ICC2 (0 to 1 mA), ICC3 (0 to 15 mA at 1.0 MHz), ICC4 (0 to 50 mA at 5.0 MHz); AC tests TACCLH and TACCHL (0 to 200 ns). Functional tests at 1.0 MHz with WR/RD ZEROES, WR/RD ONES, WR/RD CHKBD and READ CHKBD patterns at VCC = 4.5, 5.0 and 5.5 V.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0417, 0.408],
+          "annealing": "168 h at 25 C then 168 h at 100 C, both under bias; all functional and other parametric tests continued to pass",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "From the 30 krad irradiation to the 100 krad irradiation, the same parametric degradation continued to be observed, with readings ranging from -2.19 to -7.09 uA at the 30 krad level, up to -2.36 to -57.0 uA at the 100 krad level. All irradiated parts continued to pass all other parametric and functional tests at this level.",
+              "page": 1
+            },
+            {
+              "quote": "Radiation-sensitive parameters: IIL.",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "DOSE RATE CONTRADICTION: the memo body says 'The dose rate was between 0.06 and 0.13 krads/hour (see Table II for radiation schedule)', but Table II lists per-step rates of 0.39, 0.15, 0.29, 0.29, 0.27, 0.29, 0.29, 1.18, 0.38 and 1.47 krads/hour - none of which fall in the stated 0.06-0.13 range, and the maximum is more than 10x the stated maximum. The Table II range (0.15 to 1.47 krads/hour = 0.0417 to 0.408 rad(Si)/s) is recorded as primary.",
+        "Table II date typos: the post-10 krad measurement is dated 07/21/95 and the post-20 krad measurement 07/26/95, both two months before their irradiations (09/21/95 and 09/26/95 respectively). Clearly month-digit errors.",
+        "The initial electrical measurements used nine functional tests (WR/RD ZEROES, WR/RD ONES, WR/RD CHKBD at VCC = 4.5, 5.0 and 5.5 V); three READ CHKBD tests were ADDED after irradiation began, giving twelve post-radiation functional tests. Pre- and post-irradiation functional coverage are therefore not identical.",
+        "Testing stopped at 100 krads with everything except IIL still passing, so 100 krad is a floor for those parameters, not a measured tolerance.",
+        "Table IV note 4: 'These are manufacturer's pre-irradiation data sheet specification limits. No post-irradiation limits were provided by the manufacturer at the time the tests were performed.' Table I footnote: 'No radiation tolerance/hardness was guaranteed by the manufacturer for this part.'",
+        "Table II footnote: the 100 C anneal is to accelerate long-term time-dependent effects (rebound from interface-state growth) per MIL-STD-8830 Method 1019 Para 3.10.1. No rebound was seen.",
+        "Table IV shows the mean IIL degrading from -1.31 uA pre-rad to -21.1 uA at 30 krads and -5.78 uA at 100 krads with a standard deviation of 12, i.e. one or two parts dominate the mean; per-part values other than the ranges quoted in the memo were not transcribed."
+      ],
+      "notes": "AXAF/Gulton project. Four radiation samples (SN 92, 93, 94, 95), two controls (SN 90, 91). 32-pin flatpack. Test equipment S-50, engineer K. Kim. Dose levels 2.5, 5, 10, 15, 20, 25, 30, 50, 75 and 100 krads cumulative, then 168 h anneal at 25 C and 168 h anneal at 100 C. A checkerboard pattern was written into the parts before the first irradiation. Test dates 09/15/95 through 10/17/95."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,340 @@
+{
+  "document": {
+    "reference": "B030402_22V10.pdf",
+    "title": "Heavy Ion Single Event Effects Test Results for Three Candidate 22V10 Reprogrammable Logic Devices",
+    "date": "2002-03-18",
+    "document_number": "B030402_22V10",
+    "authors": ["Scott Kniffin", "Chris Palor", "Mike Xapsos"],
+    "test_facility": "Brookhaven National Laboratory Single Event Upset Test Facility",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "PALCE22V10",
+      "manufacturer": "Cypress",
+      "function": "Flash erasable reprogrammable CMOS PAL device, 132x44 AND-array",
+      "technology": "CMOS",
+      "lot_date_code": "Q712201 THA0134 (marked PALC22V10D-10DMB, 5962-8984106LA)",
+      "sample_size": 2,
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 7.9,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "SEFI threshold LET = 7.9 (Si-28 at normal incidence). Vcc = +5 V nominal, DUTs driven at 1 MHz, ambient temperature in vacuum, delidded. Each SEFI occurred with ~110-130 errors on Outputs 1-6 while the High/Low rail counter counted every clock cycle; the device recovered after each reset.",
+          "source_quotes": [
+            {"quote": "The DUTs showed SEFI and one non-destructive SEL at an LET of 7.9 MeV•cm2/mg (Si-28 at normal incidence). Typically, the SEFI occurred simultaneously with ~110-130 errors from Outputs 1-6 while the counter monitoring the High and Low rail of the device counted literally every clock cycle as one of the rails had failed. Each time the device recovered after a reset.", "page": 3},
+            {"quote": "Cypress | Occurred with SEFI | LETth = 7.9 | One at LET of 7.9 | Continuous errors with SEFIs or SEL | Some occurred with SEFIs", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 7.9,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "One non-destructive latchup at LET 7.9 (Si-28 at normal incidence) on DUT C2: nominal current 76 mA, supply current rose to 110 mA, recovered after reset. Single event only - no cross-section can be derived.",
+          "source_quotes": [
+            {"quote": "Nominal current was 76mA; during one run, DUT C2 latched and the power supply current went to 110mA and recovered after a reset.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 7.9,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Mismatch SETs on the Cypress parts occurred only in company with SEFIs, so they share the SEFI onset LET of 7.9 MeV*cm2/mg. Timing-error SETs likewise 'some occurred with SEFIs'. No independent SET threshold or cross-section is reported.",
+          "source_quotes": [
+            {"quote": "Cypress | Occurred with SEFI | LETth = 7.9 | One at LET of 7.9 | Continuous errors with SEFIs or SEL | Some occurred with SEFIs", "page": 4}
+          ]
+        }
+      ],
+      "tid": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "The SEL is a single observation on one DUT at the lowest useful LET tested; no higher-LET SEL statistics or cross-section are given for the Cypress part.",
+        "7.9 MeV*cm2/mg is the lowest LET at which effects appeared but the ion table also lists O-16 at 2.57 MeV*cm2/mg, so the true threshold lies between 2.57 and 7.9. The report states LETth = 7.9 without qualification; recorded as 'measured' per the report and bracketed here.",
+        "No cross-section curves are published for the Cypress or Lattice devices; Figures 2-4 cover only the Atmel DUTs."
+      ],
+      "notes": "DUTs C1 and C2, marked PALC22V10D-10DMB 5962-8984106LA Q712201 THA0134 (top) and 125928 Thailand (bottom). Typical Icc 70-80 mA. Test dates 4-6 March 2002. Flux 8.52e3 to 1.14e5 particles/cm2/s. All three manufacturers' parts were programmed identically: outputs 1-4 count 1 to 15, output 5 carry out, output 6 flip-flop toggle, output 7 High, output 8 Low."
+    },
+    {
+      "part_number": "ATF22V10",
+      "manufacturer": "Atmel",
+      "function": "High performance EE programmable logic device (PLD)",
+      "technology": "EEPROM/CMOS",
+      "lot_date_code": "9B0127 (marked ATF22V10B-10GM/883, 5962-8984106LA)",
+      "sample_size": 2,
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 84.39,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "No SEL up to LET 84.39 MeV*cm2/mg (I-127 at 45 degrees from normal). One DUT was additionally tested at LET 84.1 (Au-197 at normal incidence) with no SEL. Vcc = +5 V, 1 MHz, ambient in vacuum.",
+          "source_quotes": [
+            {"quote": "The DUTs showed no SEL up to an LET of 84.39 MeV•cm2/mg (I-127 at 45° from normal incidence). One DUT was also tested at an LET of 84.1 MeV•cm2/mg (Au-197 at normal incidence) with no SEL.", "page": 3},
+            {"quote": "Atmel | LETth = 13.21 | None detected | LETth > 84.39 | LETth = 11.44 | LETth = 23.02", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 84.39,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "No SEFI detected at any LET tested, up to 84.39 MeV*cm2/mg.",
+          "source_quotes": [
+            {"quote": "Atmel | LETth = 13.21 | None detected | LETth > 84.39 | LETth = 11.44 | LETth = 23.02", "page": 4}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 13.21,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4e-07,
+          "xs_at_let_mev_cm2_mg": 84.4,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Mismatch SETs (test DUT output not matching the reference DUT, Outputs 1-6). Threshold LET 13.21 MeV*cm2/mg (Cl-35 at 30 degrees from normal). Cross-section at the highest LET tested (~84.4) read from Figure 2; the two DUTs give roughly 3.5e-7 and 5.5e-7 cm2 there. Cross-section tends to increase only slightly with increasing LET across the whole 13-84 range, staying between about 1e-7 and 1e-6 cm2.",
+          "source_quotes": [
+            {"quote": "There were a few SET mismatch errors, with the cross section tending to increase slightly with increasing LET (see Fig. 2). The mismatch threshold LET was 13.21 MeV•cm2/mg (Cl-35 at 30° from normal incidence).", "page": 3},
+            {"quote": "Figure 2: SETs that result from the Atmel test DUT output not matching the reference DUT.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 23.02,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7e-07,
+          "xs_at_let_mev_cm2_mg": 84.4,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Timing-error SETs (single detections of timing glitches within the Atmel test DUT), detected separately from other mismatch errors in Outputs 1-6. Threshold LET 23.02 MeV*cm2/mg (Cl-35 at 45 degrees from normal). Cross-section at the highest LET (~84.4) read from Figure 3, where the two DUTs give roughly 6.5e-7 and 8e-7 cm2.",
+          "source_quotes": [
+            {"quote": "Additionally, the software can detect timing errors when they occur separately from other mismatch errors in Outputs 1-6. These timing errors were detected in several runs with timing error threshold LET of 23.02 MeV•cm2/mg (Cl-35 at 45° from normal incidence) (see Fig. 3).", "page": 3},
+            {"quote": "Figure 3: SETs that are single detections of timing glitches within the Atmel test DUT.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 11.44,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.1e-05,
+          "xs_at_let_mev_cm2_mg": 84.4,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "High/Low rail comparator SETs (exclusive-NOR of Output 7 High and Output 8 Low). Threshold LET 11.44 MeV*cm2/mg (Cl-35 at normal incidence). The curve in Figure 4 rises from ~3e-7 cm2 at LET 16 to a plateau of about 1.1e-5 to 1.3e-5 cm2 above LET ~40; value quoted at the highest LET point (~84).",
+          "source_quotes": [
+            {"quote": "The High/Low comparator also saw an increasing number of SETs with increasing LET, (see Fig. 4) with a comparator threshold LET of 11.44 MeV•cm2/mg (Cl-35 at normal incidence) (see Fig. 4).", "page": 3},
+            {"quote": "Figure 4: SETs in the output that compares the High and Low rails of the Atmel test DUT.", "page": 5}
+          ]
+        }
+      ],
+      "tid": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "All three Atmel cross-sections are read from plot-only Figures 2, 3 and 4 - no data table is published. Values given to 2 significant figures; confidence low.",
+        "Figures 2 and 3 span only one decade (1e-7 to 1e-6) and the data are scattered with no clear trend, so those two readings are the least reliable. Figure 4 (High/Low) has a clear rising curve with an apparent plateau and is the most reliable figure reading.",
+        "The Figure 4 High/Low curve appears to saturate at about 1.2e-5 cm2 above LET ~40, but the report never calls any value a saturated cross-section, so saturated_xs_cm2 is left null.",
+        "Part number differs from index: doc = ATF22V10B, index = ATF22V10.",
+        "The maximum LET is stated two ways: 84.39 (I-127 at 45 deg) and 84.1 (Au-197 at normal incidence). Figures 2-4 have data out to ~84.",
+        "Cross-sections in Figures 2-4 are labelled only 'sigma_SET' with no per-device/per-bit basis stated; assumed per device."
+      ],
+      "notes": "DUTs A1 and A2, marked C 9B0127 A 5962-8984106LA ATF22V10B-10GM/883 (top) and 9B2398-19423K 1 Philippines-F 9B0127 (bottom). Typical Icc 70-80 mA. The Atmel part also served as the reference and compare DUT in the test circuit."
+    },
+    {
+      "part_number": "GAL22V10/883",
+      "manufacturer": "Lattice",
+      "function": "High performance E2CMOS PLD Generic Array Logic (GAL) device",
+      "technology": "E2CMOS",
+      "lot_date_code": "D0B0043B / 0043 (marked GAL22V10D-10LD 883, 5962-8984106LA)",
+      "sample_size": 2,
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 26.55,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Non-destructive SEL with LET threshold 26.55 MeV*cm2/mg (Ni-58 at normal incidence). Typical Icc ~20 mA; SEL drove the current to 99-110 mA. Vcc = +5 V, 1 MHz, ambient in vacuum, delidded.",
+          "source_quotes": [
+            {"quote": "The DUTs showed a non-destructive SEL with an LET threshold of 26.55 MeV•cm2/mg (Ni-58 at normal incidence). Typical ICC was ~20mA and the SEL took the current to 99-110mA.", "page": 4},
+            {"quote": "Lattice | LETth = 22.88 | None detected | LETth = 26.55 | Onset at LET of 11.44 but continuous errors with SELs | LETth = 22.88", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 84.39,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "No SEFI detected at any LET tested. The maximum LET applied in the test campaign was 84.39 MeV*cm2/mg (I-127 at 45 degrees); the report does not state the maximum LET reached specifically on the Lattice parts.",
+          "source_quotes": [
+            {"quote": "Lattice | LETth = 22.88 | None detected | LETth = 26.55 | Onset at LET of 11.44 but continuous errors with SELs | LETth = 22.88", "page": 4}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 22.88,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Mismatch-error SETs, threshold LET 22.88 MeV*cm2/mg (Cl-35 at 60 degrees from normal). Very few events - typically one or two per run - so no cross-section curve was produced. Timing errors were detected in four runs with the same onset LET (22.88).",
+          "source_quotes": [
+            {"quote": "There were very few SET mismatch errors, typically one or two per run. The threshold for mismatch errors was at an LET of 22.88 MeV•cm2/mg (Cl-35 at 60° from normal incidence). Additionally, timing errors were detected in four runs with the same onset as that of the mismatch errors.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 11.44,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "High/Low rail comparator SETs: onset at LET 11.44 MeV*cm2/mg, but at higher LETs the counter registered continuous errors accompanying the SELs, so the individual event counts above SEL threshold are not meaningful. No cross-section published.",
+          "source_quotes": [
+            {"quote": "Lattice | LETth = 22.88 | None detected | LETth = 26.55 | Onset at LET of 11.44 but continuous errors with SELs | LETth = 22.88", "page": 4},
+            {"quote": "These events also led to the High/Low rail counter monitor to count all clock cycles as in the case of the Cypress parts.", "page": 4}
+          ]
+        }
+      ],
+      "tid": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "No cross-section curves are published for the Lattice device; only threshold LETs are given.",
+        "The Lattice SEFI 'None detected' entry has no explicit maximum LET attached in the text; 84.39 (the campaign maximum) is used as the bound and this assumption is noted."
+      ],
+      "notes": "DUTs L1 and L2, marked 5962-8984106LA GAL22V10D-10LD 883 D0B0043B (top) and 0043 5F36AM1 Philippines (bottom). Typical Icc ~20 mA, much lower than the Cypress and Atmel parts due to differences in chip architecture."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 4 parts (22V10, ATF22V10, GAL22V10/883, PALCE22V10) but the document reports results for only 3 distinct devices: Cypress PALCE22V10 (PALC22V10D-10DMB), Atmel ATF22V10B and Lattice GAL22V10/883 (GAL22V10D-10LD). '22V10' is the generic family designation used in the title, not a fourth tested device. Reported as 3 parts.",
+      "Ions used: O-16 LET 2.57, Si-28 7.88, Cl-35 11.44, Ti-48 18.6, Ni-58 26.69, Br-79 37.43, I-127 59.39 MeV*cm2/mg at normal incidence, plus tilted-angle effective LETs up to 84.39 and Au-197 at 84.1. Note the narrative quotes 7.9 and 26.55 while Table 1 gives 7.88 and 26.69 for the same normal-incidence ions."
+    ],
+    "parts_claimed_by_index": 4
+  }
+}

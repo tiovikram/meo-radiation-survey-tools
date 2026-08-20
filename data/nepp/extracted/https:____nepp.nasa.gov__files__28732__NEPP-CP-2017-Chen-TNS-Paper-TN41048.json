@@ -1,0 +1,170 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/28732/NEPP-CP-2017-Chen-TNS-Paper-TN41048.pdf",
+    "title": "Heavy Ion Irradiation Fluence Dependence for Single-Event Upsets in a NAND Flash Memory",
+    "date": "2017-01",
+    "document_number": "IEEE Trans. Nucl. Sci., vol. 64, no. 1, January 2017 (TN41048)",
+    "authors": [
+      "Dakai Chen",
+      "Edward Wilcox",
+      "Raymond L. Ladbury",
+      "Hak Kim",
+      "Anthony Phan",
+      "Christina Seidleck",
+      "Kenneth LaBel"
+    ],
+    "test_facility": "Lawrence Berkeley National Laboratory (LBNL) Berkeley Accelerator Space Effects (BASE) Facility, 10 MeV/amu",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "MT29F128G08CBECBH6",
+      "manufacturer": "Micron",
+      "function": "128 Gb single-die multi-level-cell (MLC) NAND Flash memory",
+      "technology": "16 nm CMOS",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 0.89,
+          "saturated_xs_cm2": 1.5e-10,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": 0.89,
+            "w": 40.0,
+            "s": 0.9
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Unpowered (static off), ambient temperature, Vcc = Vccq = 3.3 V, 10 MeV/amu heavy ions in vacuum; cross-section averaged over ion fluences 1e5 to 1e7 ions/cm2",
+          "source_quotes": [
+            {
+              "quote": "Fig. 3. Single-event upset cross section vs. effective LET for the Micron 128 Gb NAND flash. The error bars from Poisson errors are smaller than the symbol size.",
+              "page": 2
+            },
+            {
+              "quote": "Weibull fitting parameters: LET0 = 0.89 MeV·cm2/mg, Sigma = 1.5 × 10−10 cm2, S = 0.9, W = 40.",
+              "page": 2
+            },
+            {
+              "quote": "Figure 3 shows the SEU cross section as a function of effective LET for devices that were irradiated in the unpowered (static off) condition.",
+              "page": 2
+            },
+            {
+              "quote": "The data points represent the average cross section for ion fluence ranging from 105 to 107 ions/cm2.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2.6e-11,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Ar irradiation to a fluence of 5e6 ions/cm2, at fluxes of 6.4e3 and 7.1e4 ions/cm2/s (783 s and 70 s exposures); both gave the same cross-section",
+          "source_quotes": [
+            {
+              "quote": "irradiation with Ar to a fluence of 5 × 106 ions/cm2, at a flux of 6.4 × 103 ions/cm2/sec. and 7.1 × 104 ions/cm2/sec. for a duration of 783 and 70 seconds, respectively, produced an identical cross section of 2.6 × 10−11 cm2/bit.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Observed during static ON (standby) and dynamic tests; no LET threshold or cross-section reported",
+          "source_quotes": [
+            {
+              "quote": "We also observed single-event functional interrupt (SEFI) during static ON and dynamic tests, and two functional failures during dynamic read/write/erase tests.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 21.2,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Two block-level functional failures during dynamic read/write/erase tests, at tested LETs of 21.2 and 58.8 MeV·cm2/mg; no failure for dynamic read or statically biased tests",
+          "source_quotes": [
+            {
+              "quote": "The functional failures were isolated to the block level. They occurred at tested LETs of 21.2 and 58.8 MeV·cm2/mg. No failure was observed for dynamic read or statically biased tests.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The headline finding is that the SEU cross-section is NOT constant: it falls by 20% to 80% between fluences of 1e5 and 1e7 ions/cm2 depending on LET. Any single saturated cross-section from this device is fluence-dependent and the Weibull fit above is an average over that fluence range.",
+        "The Weibull sigma of 1.5e-10 cm2 in the Fig. 3 caption is not explicitly given per-bit, but all other cross-sections in the paper are quoted in cm2/bit; recorded as per bit.",
+        "Table I (ion species, LET, range, energy) has no text layer and could not be read; LETs cited in the narrative are 3.5 (Ne), 9.7 (Ar), 19.5, 21.2 (Cu) and 58.8 (Xe) MeV·cm2/mg.",
+        "LET0 = 0.89 MeV·cm2/mg is a Weibull fit parameter, well below the lowest LET actually tested (3.5, Ne); it is not a measured onset.",
+        "The 21.2 MeV·cm2/mg functional-failure record covers two events reported jointly at 21.2 and 58.8 MeV·cm2/mg; the lower LET is recorded as the value."
+      ],
+      "notes": "Study of fluence dependence rather than a qualification test. Intrinsic (pre-irradiation) error rate is ~0.05% (4,000-5,000 errors per 67 Mb block) and its proportion stayed constant through irradiation, confirming negligible cumulative-dose contribution - hence no tid[] entries. MBU cross-section is nearly fluence-independent (~5% reduction) while SBU falls ~60% from 1e5 to 1e7 ions/cm2 at LET 9.7. Angled Ar at 60 degrees produced more upset bits per byte than normal-incidence Cu at similar effective LET."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Numeric results in this paper are presented almost entirely in figures (Figs. 3-9); only the Weibull fit parameters, the 2.6e-11 cm2/bit flux-check value, and the functional-failure LETs are stated in text. No cross-section table exists to extract."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

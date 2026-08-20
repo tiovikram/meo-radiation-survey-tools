@@ -1,0 +1,101 @@
+{
+  "document": {
+    "reference": "42MX36_BNL0999.pdf",
+    "title": "A42MX36 Heavy Ion Test",
+    "date": null,
+    "document_number": null,
+    "authors": [],
+    "test_facility": "Brookhaven National Laboratory (heavy ion); NASA/GSFC Co-60 (TID figures)",
+    "modality": "text",
+    "pages": 1
+  },
+  "parts": [
+    {
+      "part_number": "A42MX36",
+      "manufacturer": "Actel",
+      "function": "FPGA (antifuse, direct descendant of A32200DX, with SRAM)",
+      "technology": null,
+      "lot_date_code": "D/C 9826, lot code 2ACT\\4014.1",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 38.1,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Bromine at normal incidence, LET = 38.1 MeV-cm2/mg, Vcc = 5.0 VDC nominal, flux ~1.2e5 p/cm2/s, PQFP208 package. All runs latched almost instantly; latchup currents exceeded two amps on some runs.",
+          "source_quotes": [
+            {"quote": "These devices was tested at Brookhaven National Lab in September, 1999. Bromine was used at normal incidence, for an LET= 38. l MeV-cm2/mg. Vcc was set to a nominal 5.0 VDC. All runs resulted in the device latching, almost instantly.", "page": 1},
+            {"quote": "Because of the low LET latchup, cross-section information and latchup threshold was not measured.", "page": 1},
+            {"quote": "A flux of approximately 1.2 x 105 p/cm2/sec was used for all runs. Latchup currents, for some runs, exceeded two amps.", "page": 1}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Document explicitly states the latchup threshold and cross-section were NOT measured; the recorded value is the single LET at which latchup was observed, so the true threshold is <= 38.1 MeV-cm2/mg.",
+        "An attempt to localise the latchup-sensitive region by masking the part failed."
+      ],
+      "notes": "Heritage context cited: previous heavy ion tests showed the A32200DX (with dual-port RAM) was highly susceptible to SEL, while no SEL was detected in the A32140DX (no SRAM). Those are prior-test statements about different parts and are not recorded as results for the A42MX36."
+    },
+    {
+      "part_number": "A54SX32A",
+      "manufacturer": "Actel (UMC 0.22 um)",
+      "function": "FPGA prototype",
+      "technology": "0.22 um UMC",
+      "lot_date_code": "D/C 9951, L/C 07584.8 #23",
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 150.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "UKJ1822 TID test, 1 krad(Si)/hour, NASA/GSFC, March 12 2000; S/Ns LAN3101, LAN3102, LAN3103",
+          "dose_rate_rad_s": 0.278,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "UKJ1822 TIO TEST / A54SX32A Prototype (0.22 um. UMC) / D/C 9951 - L/C 07584.8 #23 / 1 krad (Si) / Hour / NASA/GSFC / March 12, 2000", "page": 1},
+            {"quote": "3. SIN LAN310t FliedFU'\\ndSol\"IIIITfttl. Potl Tut / , s,NlN-D10lFtiledFUtdonlllTntituil.l", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "read from the two embedded TID plots on page 1, plot only; OCR of the figure annotations is badly degraded",
+        "The two TID figures on this page belong to a different device (A54SX32A) than the narrative text (A42MX36); this part is NOT in the index part list for this document.",
+        "Figure notes appear to read 'S/N LAN3101 Failed Functional Test at Post Test' and 'S/N LAN3103 failed functional test initial'; the exact dose at failure is not resolvable from the plot. The first plot x-axis extends to 150 krad(Si), the second to ~80 krad(Si).",
+        "dose_rate_rad_s converted from the stated 1 krad(Si)/hour"
+      ],
+      "notes": "Only the axis ranges and the annotation text are recoverable; y-axis label is illegible. Recorded as characterised_to the maximum dose shown on the plot with a functional failure noted post-test."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Single-page document. Page 1 mixes narrative text about the A42MX36 heavy-ion test with two TID plots for an unrelated device (A54SX32A). Both are reported; the index claims 1 part, this extraction reports 2.",
+      "No date is printed for the A42MX36 report itself; the heavy-ion test is stated as September 1999 and the embedded TID figures are dated March 12, 2000."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

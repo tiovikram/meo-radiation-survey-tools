@@ -1,0 +1,398 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/docs/etw/2023/14-JUN-WED/1000_Berg_v4_20230009399.pdf",
+    "title": "NEPP ETW 2023 presentation: SoC/FPGA SEE test methods, bounding vs test-as-you-fly, and 2023 campaign updates (Melanie Berg)",
+    "date": "2023-06-14",
+    "document_number": "20230009399",
+    "authors": ["Melanie D. Berg"],
+    "test_facility": "Texas A&M University Cyclotron Facility (RTProASIC3 test-as-you-fly); heavy-ion facility not named for the Lattice Avant and Versal campaigns",
+    "modality": "text",
+    "pages": 31
+  },
+  "parts": [
+    {
+      "part_number": "RTProASIC3 (A3PE3000 family)",
+      "manufacturer": "Microchip (formerly Microsemi/Actel)",
+      "function": "Flash-based FPGA, mission-critical application with NASA flight image",
+      "technology": "Flash-configuration FPGA",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 2.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 6.0e-5,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per design (6000 um^2 converted to cm^2)",
+          "xs_bound": "measured",
+          "weibull": {"l0": 2.0, "w": 30.0, "s": 2.8},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEF (single event failure) of the actual NASA flight image, 'test-as-you-fly' fluence-to-failure (FTF) heavy-ion campaign at the Texas A&M Cyclotron Facility, DUT controlled and operated at speed as in flight. Weibull curve fit to the measured FTF data: LETonset 2.0 MeV-cm2/mg, sigma_SAT 6000 um^2 per design, W 30 MeV-cm2/mg, S 2.8. Predicted application error rate 2.3e-3 errors/day, which meets the mission requirement of <= 0.01 ground interventions/day through the worst week.",
+          "source_quotes": [
+            {"quote": "Parameter Linear Bounding                                       Test-As-You-Fly\nLETonset                0.5 MeV*cm2/mg                          2.0 MeV*cm2/mg\nsigmaSAT                    60 um2                                  6000 um2\nW                       42.58 MeV*cm2/mg                        30 MeV*cm2/mg\nS                       2.0                                     2.8\nMultiplier              15200                                   1\nError rate              2.1x10-1 errors/day                     2.3x10-3 errors/day", "page": 18},
+            {"quote": "DUT: Microchip RTProASIC3 mission critical. Mission Requirement: work through worst week with ground intervention restricted to 0.01/day. DUT area constraints limit mitigation. Linear bounding predicted error rates do not meet requirements (use of shift register data). Test-as-you-fly heavy-ion testing required (FTF data refinement).", "page": 16},
+            {"quote": "FTF experiments were RMA-Test-as-you-fly. Linear bounding data do not meet requirements while Test-as-you-fly data do.", "page": 18}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 0.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 6.0e-7,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per flip-flop (60 um^2 converted to cm^2); multiply by 15200 DFFs for the design-level bound",
+          "xs_bound": "measured",
+          "weibull": {"l0": 0.5, "w": 42.58, "s": 2.0},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "LINEAR-BOUNDING characterisation from conventional shift-register (all-DFF) data, linearly extrapolated to the design by a multiplier of 15200 flip-flops. Weibull: LETonset 0.5 MeV-cm2/mg, sigma_SAT 60 um^2 per DFF, W 42.58 MeV-cm2/mg, S 2.0. Predicted error rate 2.1e-1 errors/day, which does NOT meet the mission requirement. This is an upper-bounding envelope, not a measurement of the flight design.",
+          "source_quotes": [
+            {"quote": "Parameter Linear Bounding                                       Test-As-You-Fly\nLETonset                0.5 MeV*cm2/mg                          2.0 MeV*cm2/mg\nsigmaSAT                    60 um2                                  6000 um2\nW                       42.58 MeV*cm2/mg                        30 MeV*cm2/mg\nS                       2.0                                     2.8\nMultiplier              15200                                   1\nError rate              2.1x10-1 errors/day                     2.3x10-3 errors/day", "page": 18},
+            {"quote": "Linear-bounding data cannot be refined to specific function.", "page": 17}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Weibull sigma_SAT units are um^2 in the source and were converted: 6000 um^2 = 6.0e-5 cm^2, 60 um^2 = 6.0e-7 cm^2. Note the conversion",
+        "The two Weibull fits have DIFFERENT normalisation bases: linear bounding is per FLIP-FLOP (multiplier 15200 to reach the design) while test-as-you-fly is per DESIGN (multiplier 1). Do not compare the sigma_SAT values directly",
+        "Both are fitted asymptotes (Weibull sigma_SAT), not observed plateaus; the linear-bounding fit is explicitly a bounding envelope, not a best fit to the flight design",
+        "Part number: the presentation says only 'Microchip RTProASIC3'; the index says A3PE3000. RTProASIC3 covers RT3PE3000L. Association with A3PE3000 is inferred from the index, not stated in the document",
+        "No individual cross-section data points, LET values, fluences or run logs are given for this device - only the two fitted Weibull parameter sets and the SEF-vs-LET plots (slides 17, 18)",
+        "'Fluence/Day' table on slide 17 (1.8e6 per day for LET 0.1-0.5 down to 8.4 per day for LET 10-20) describes the worst-week space environment, not a test fluence"
+      ],
+      "notes": "The point of this case study is that the conventional shift-register-based linear bound over-predicts by roughly two orders of magnitude (2.1e-1 vs 2.3e-3 errors/day) and would have failed the mission requirement, while the test-as-you-fly FTF campaign passed it. Multi-use test platform, NASA flight image, at-speed operation."
+    },
+    {
+      "part_number": "RTPolarFire",
+      "manufacturer": "Microchip",
+      "function": "Radiation-tolerant flash-based FPGA",
+      "technology": "28 nm flash-based FPGA",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "SEL found and reported as non-destructive, from MICROCHIP's own 2022-2023 test campaigns, not from a NEPP test. No LET, fluence or cross section is given. Microchip is re-spinning the device (revision Z, availability 2024) with the SEL expected to be fixed. Users must follow board design rules concerning capacitors, otherwise the SEL can be destructive.",
+          "source_quotes": [
+            {"quote": "No NEPP tests performed for 2022-2023 (2021 data uploaded to NEPP radhome). From Microchip test campaigns (2022-2023): SEL found... non-destructive. Microchip is re-spinning the RTdevice. Availability: 2024. For space applications, users are encouraged to target the respin. The respin version of the device is referred to revision(Z)... SEL is expected to be fixed. Users must follow board design rules concerning capacitors. Otherwise SEL can be destructive.", "page": 21}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "System-controller SEFI. Turning off the system controller significantly reduces the SEFI probability; system-controller SEFIs are stated to be unlikely for many environments but not necessarily for all (e.g. space weather). Manufacturer analysis ongoing. No numeric cross section given.",
+          "source_quotes": [
+            {"quote": "Turning off the system controller significantly reduces the probability of the system controller SEFI. Depending on the environment (and length of the mission), system controller SEFIs are unlikely. However, this may not the case for every environment/mission (e.g., space weather). Analysis is currently being performed by the manufacturer.", "page": 21}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Both records are MANUFACTURER-REPORTED (Microchip 2022-2023 campaigns) relayed in a NEPP status slide, not measurements made in this work - provenance quoted_heritage. No LET, fluence or cross section is quoted",
+        "This device is NOT in the index part list for this document",
+        "SEL destructiveness is conditional on board-level capacitor design rules - the 'non-destructive' finding does not transfer to arbitrary boards"
+      ],
+      "notes": "Slide 20-21 'Microchip RTPolarFire Update'. Advice: implement TMR'd applications at speed at board level; do not trust static timing analysis for inserted TMR designs."
+    },
+    {
+      "part_number": "LAV-AT-500E-3LFG1156C (Avant-E)",
+      "manufacturer": "Lattice Semiconductor",
+      "function": "FPGA",
+      "technology": "TSMC 16 nm FinFET",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 58.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.7e-8,
+          "xs_at_let_mev_cm2_mg": 58.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEL observed at the maximum LET tested, 58 MeV-cm2/mg (20 MeV/amu tune), normal incidence, room temperature, device thinned to 76 um. Fluence at 58 MeV-cm2/mg greater than 3.7e7 particles/cm2. High-temperature SEL tests had not yet been performed.",
+          "source_quotes": [
+            {"quote": "No single event latch up (SEL) observed: Fluence at 58 MeV*cm2/mg > 3.7x107. High temperature tests will be performed (test date not set).", "page": 23},
+            {"quote": "Device under test (DUT): Avant-E FPGA (LAV-AT-500E-3LFG1156C). DUT technology: TSMC 16 nm FinFET. Test campaign dates: May 6th-May 7th. Test type: first look. Number of tests: 62. Device thinned to 76 um. Test structures: Shift registers. LET range: 1.4 MeV*cm2/mg - 58 MeV*cm2/mg at 20 MeV. All tests were performed at normal incidence. All tests were performed at room temperature.", "page": 23}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 1.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No shift-register SEUs observed at LET = 1.3 MeV-cm2/mg, so the shift-register SEU onset LET is above 1.3. Four SR chains: SR1 2000 flip-flop stages, SR2 1000, SR3 100, SR4 100. Fluence at this LET is not stated, so no limiting cross section can be derived.",
+          "source_quotes": [
+            {"quote": "No SR SEUs observed at LET = 1.3 MeV*cm2/mg", "page": 24}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-8,
+          "xs_at_let_mev_cm2_mg": 22.5,
+          "xs_basis": "per shift-register stage (normalised: sigma_SEF / number of stages)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Normalised shift-register SEF cross section at the highest LET point plotted (approximately 22.5 MeV-cm2/mg), read from the slide-24 chart. All four chains (SR1-SR4) cluster between about 1e-8 and 2e-8 per stage at this LET, confirming that the unnormalised cross section scales linearly with the number of flip-flops. Lower-LET clusters read approximately 9e-10 at LET ~3.5, 2e-9 at ~5.5, 6e-9 at ~10 and 1e-8 at ~14.5.",
+          "source_quotes": [
+            {"quote": "Normalized sigmaSEF: shift register SEF cross-section = sigmaSEF / #stages ... Normalized sigmaSEF show that cross-sections grow linearly with the number of flip-flops for a simple shift register design. No frequency effects observed. Additional data will be provided in the test report.", "page": 24}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-6,
+          "xs_at_let_mev_cm2_mg": 22.5,
+          "xs_basis": "per PLL (#/fluence)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "PLL SEF cross section at the highest LET point plotted (approximately 22.5 MeV-cm2/mg), read from the slide-24 chart. PLL points rise from approximately 9e-8 at LET ~1.4 to ~1.3e-6 at LET ~10 and flatten near 1.5e-6 at 14.5 and 22.5. Note the PLL cross section is per PLL while the SR values are per stage, so the slide's remark that 'PLL has relative low cross-sections' refers to the unnormalised comparison.",
+          "source_quotes": [
+            {"quote": "PLL has relative low cross-sections.", "page": 24},
+            {"quote": "Normalized sigmaSEF: shift register SEF cross-section = sigmaSEF / #stages", "page": 24}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Cross sections at LET ~22.5 and the lower-LET values are READ FROM THE SLIDE-24 LOG-AXIS CHART; the chart's x-axis tick values are not annotated, so the LET assignments (~1.4, 3.5, 5.5, 10, 14.5, 22.5) are estimated from tick positions. 2 significant figures at best",
+        "The chart's y-axis is labelled 'sigmaSEF(#/fluence)' with no area unit; the cross sections are taken to be cm2 because fluence is in particles/cm2",
+        "Slide 23 states the tested LET range extends to 58 MeV-cm2/mg but the slide-24 chart only extends to ~22.5; no data are shown between 22.5 and 58 except the SEL null result",
+        "Limiting SEL cross section 2.7e-8 cm2 derived as 1/3.7e7 from the stated fluence lower bound; the true fluence is greater than 3.7e7 so the real limit is lower",
+        "Configuration read-back was not available at the time of test, so NO configuration cross sections exist for this device",
+        "First-look campaign, single thinned device, 62 tests; full test report was scheduled for 30 June 2023 and supersedes these preliminary numbers",
+        "This device is NOT in the index part list for this document",
+        "No angular data taken; slide explicitly notes 'Need angular data'"
+      ],
+      "notes": "Test campaign 6-7 May 2023. Test structures were four shift-register chains (2000, 1000, 100, 100 stages) plus a PLL, run on the multi-use test platform. No frequency dependence observed."
+    },
+    {
+      "part_number": "Versal AI (AI Engine; specific ordering part number not stated)",
+      "manufacturer": "AMD/Xilinx",
+      "function": "Adaptive SoC with AI Engines, programmable logic, dual-core ARM Cortex-A72 and Cortex-R5F",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.28,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.63e-8,
+          "xs_at_let_mev_cm2_mg": 1.28,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "High-current (HC) event, run 1, O ion at LET 1.28 MeV-cm2/mg, run time 147.00 s, fluence 1.31e7 particles/cm2; core current jumped from 5 A to 21 A on the internal Vccint power plane. Dynamic test with programmable logic and AI Engines actively processing data. Flux approximately 1.0e5 particles/cm2/s.",
+          "source_quotes": [
+            {"quote": "ION               Run #                LET                 RunTime                    Fluence                      Section                  Current Event\n O                  1                  1.28                 147.00                   1.31E+07                     7.63E-08                       21 A", "page": 26},
+            {"quote": "Run 1: Data start clean and SEUs are observant. 5A (initial current) jumped to 21A (internal power plane).", "page": 28},
+            {"quote": "The HC events appear to be destructive.", "page": 26}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.86e-8,
+          "xs_at_let_mev_cm2_mg": 1.28,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "High-current event, run 3, O ion at LET 1.28 MeV-cm2/mg, run time 381.40 s, fluence 4.00e7 particles/cm2; 5 A jumped to 17 A on the internal Vccint power plane. Test began in an unstable state (bad data before beam on).",
+          "source_quotes": [
+            {"quote": " O                  3                  1.28                 381.40                   4.00E+07                     2.86E-08                       17 A", "page": 26},
+            {"quote": "Run 3: After power cycle, unable to get good data prior to beam. Removed tester and allowed DUT to run on its own. Test begins in an unstable state... data are not good... curious if there will be another current jump. 5A jumped to 17 A (internal power plane).", "page": 28}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-8,
+          "xs_at_let_mev_cm2_mg": 1.28,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Run 2, O ion at LET 1.28 MeV-cm2/mg, run time 892.90 s, fluence 1.00e8 particles/cm2 - NO high-current event (run log lists 0.00E+00). Limiting cross section 1/fluence = 1.0e-8 cm2. Note this run began in an unstable state after a power cycle with erroneous data before beam on.",
+          "source_quotes": [
+            {"quote": " O                  2                  1.28                 892.90                   1.00E+08                     0.00E+00                    No Event", "page": 26},
+            {"quote": "Run 2: After power cycle, data begin erroneous (spotty errors), prior to beam. Test begins in an unstable state... data are not good... curious if there will be another current jump. No high current jump.", "page": 28}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.02e-7,
+          "xs_at_let_mev_cm2_mg": 3.5,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "High-current event, run 63, Al ion at LET 3.5 MeV-cm2/mg, run time 197.74 s, fluence 1.66e6 particles/cm2. Current value not tabulated ('High current').",
+          "source_quotes": [
+            {"quote": " Al                63                   3.5                 197.74                   1.66E+06                     6.02E-07                   High current", "page": 26}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "MUTUALLY EXCLUSIVE READINGS: the presentation states 'The HC events appear to be destructive' (slide 26) but also that additional testing is needed 'to validate or debunk the high current event' and gives a personal assumption that the cause is 'likely board power distribution (Vccint: 6 regulators in parallel for one voltage domain)' (slide 30). These SEL records may not be device SEE at all - do not count them as established latchup data",
+        "Preliminary, unvalidated data: single thinned device, first-look, 4 experiments, follow-up tests scheduled 29-30 June 2023",
+        "Flux ~1.0e5 particles/cm2/s is questioned by the author as possibly too high for LET 1.28; slide 29 also prints 'Fluence: 1.37 Particles/cm2', which is inconsistent with the 1.31e7 in the run log and appears to be a typo",
+        "Runs 2 and 3 began in an unstable state with erroneous data before beam on; slide 28 hypothesises stuck or hysteretic bits in the AI Engine SRAM, explicitly labelled an assumption",
+        "Effect classified as SEL because the signature is a sustained high-current state; the document never uses the term SEL for these events, calling them 'high current (HC) events'",
+        "No high-current jumps were observed in the I/O domain, only in Vccint",
+        "This device is NOT in the index part list for this document",
+        "No SEU or SEFI cross sections are reported for this device"
+      ],
+      "notes": "First dynamic test of programmable-logic-to-AI-Engine activity. Slide 27 shows data-error traces at the start and end of runs 001 and 002."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "INDEX PART COUNT DISAGREEMENT: the index claims 1 part (A3PE3000) but this NEPP ETW presentation reports on FOUR distinct devices - Microchip RTProASIC3 (the A3PE3000-family device), Microchip RTPolarFire, Lattice Avant-E LAV-AT-500E-3LFG1156C, and an AMD/Xilinx Versal AI device. All four are emitted.",
+      "Device roster built from the slide deck before extraction: slides 16-18 RTProASIC3 (FTF vs linear-bounding Weibull); slides 20-21 RTPolarFire update (manufacturer-reported SEL and system-controller SEFI); slides 22-24 Lattice Avant SEE campaign; slides 25-30 Versal AI high-current investigation. Slides 1-15 are methodology; slide 31 is a closing slide.",
+      "Slide 14 shows 'MicroBlaze SEF Cross Sections' and 'Aurora SERDES SEF Cross Sections' plots used to illustrate the FTF statistical method. No device, LET values or numbers are attributed to them anywhere in the deck, so no parts[] entry was created for them - they are unattributable and would be fabrication if assigned to a device.",
+      "This is a conference presentation, not a test report. Several results are explicitly preliminary and are superseded by test reports promised for June 2023 (Lattice Avant) and by follow-up campaigns (Versal)."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

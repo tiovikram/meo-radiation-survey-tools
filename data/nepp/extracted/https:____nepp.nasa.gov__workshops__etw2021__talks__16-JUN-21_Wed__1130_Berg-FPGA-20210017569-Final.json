@@ -1,0 +1,439 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/workshops/etw2021/talks/16-JUN-21_Wed/1130_Berg-FPGA-20210017569-Final.pdf",
+    "title": "NEPP 2021 FPGA Radiation Effects Update: Microchip PolarFire (Single Event Effects) and Lattice Crosslink-NX (Total Ionizing Dose)",
+    "date": "2021-06-16",
+    "document_number": "20210017569",
+    "authors": ["Melanie Berg", "Michael Campola", "Hak Kim", "Jonathan Pellish", "Scott Linton", "Anthony Phan"],
+    "test_facility": "Lawrence Berkeley National Laboratory 88-inch Cyclotron (16 MeV/amu tune) for heavy ions; Co-60 for TID",
+    "modality": "text",
+    "pages": 34
+  },
+  "parts": [
+    {
+      "part_number": "MPF300TS-1FCG1152I",
+      "manufacturer": "Microsemi / Microchip",
+      "function": "PolarFire SONOS non-volatile-configuration FPGA",
+      "technology": "28 nm SONOS NV-based FPGA",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Voltage-drop SEFI originating in the embedded system controller (not placed in suspend mode); Vcc = 1.0 V, VIO = 1.8 V, room temperature. LBNL had no ions below 1.0 MeV.cm2/mg available, so the onset was not bracketed from below.",
+          "source_quotes": [
+            {"quote": "LETonset < 1.0 MeV∙cm2/mg", "page": 13},
+            {"quote": "LBNL did not have ions available below 1.0 MeV∙cm2/mg at the time of the campaign. Will test at another time.", "page": 13}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-7,
+          "xs_at_let_mev_cm2_mg": 1.16,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Voltage-drop SEFI, N ion at 16 MeV/nucleon (LET 1.16 MeV.cm2/mg); value read off the plot on slide 13",
+          "source_quotes": [
+            {"quote": "Voltage-Drop SEFI Cross Sections ... SEFI Cross-Section (SEFI/fluence∙Device) ... LET (MeV∙cm2/mg)", "page": 13},
+            {"quote": "N 16 1.16", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.0e-7,
+          "xs_at_let_mev_cm2_mg": 2.39,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Voltage-drop SEFI, Ne ion at 16 MeV/nucleon (LET 2.39 MeV.cm2/mg); value read off the plot on slide 13",
+          "source_quotes": [
+            {"quote": "Voltage-Drop SEFI Cross Sections ... SEFI Cross-Section (SEFI/fluence∙Device)", "page": 13},
+            {"quote": "Ne 16 2.39", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.1e-6,
+          "xs_at_let_mev_cm2_mg": 7.27,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Voltage-drop SEFI, Ar ion at 16 MeV/nucleon (LET 7.27 MeV.cm2/mg); value read off the plot on slide 13. Saturation was not reached.",
+          "source_quotes": [
+            {"quote": "Voltage-Drop SEFI Cross Sections ... SEFI Cross-Section (SEFI/fluence∙Device)", "page": 13},
+            {"quote": "Ar 16 7.27", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.0e-10,
+          "xs_at_let_mev_cm2_mg": 1.2,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "LSRAM embedded memory, no ECC, continuous read/write with data inversion each cycle; N ion, LET 1.2 MeV.cm2/mg",
+          "source_quotes": [
+            {"quote": "LSRAM no ECC 3.0×10-10 cm2/bit 5.3×10-10 cm2/bit 7.3×10-10 cm2/bit Not tested", "page": 16},
+            {"quote": "N 1.2 MeV∙cm2/mg O 1.5 MeV∙cm2/mg Ne 2.5 MeV∙cm2/mg Ar 7.3 MeV∙cm2/mg", "page": 16}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.3e-10,
+          "xs_at_let_mev_cm2_mg": 1.5,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "LSRAM embedded memory, no ECC; O ion, LET 1.5 MeV.cm2/mg",
+          "source_quotes": [
+            {"quote": "LSRAM no ECC 3.0×10-10 cm2/bit 5.3×10-10 cm2/bit 7.3×10-10 cm2/bit Not tested", "page": 16}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.3e-10,
+          "xs_at_let_mev_cm2_mg": 2.5,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "LSRAM embedded memory, no ECC; Ne ion, LET 2.5 MeV.cm2/mg",
+          "source_quotes": [
+            {"quote": "LSRAM no ECC 3.0×10-10 cm2/bit 5.3×10-10 cm2/bit 7.3×10-10 cm2/bit Not tested", "page": 16}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.8e-10,
+          "xs_at_let_mev_cm2_mg": 1.2,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "URAM (distributed/synchronous RAM) embedded memory; N ion, LET 1.2 MeV.cm2/mg",
+          "source_quotes": [
+            {"quote": "URAM 1.8×10-10 cm2/bit Not Tested 5.1×10-10 cm2/bit Not Tested", "page": 16}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.1e-10,
+          "xs_at_let_mev_cm2_mg": 2.5,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "URAM (distributed/synchronous RAM) embedded memory; Ne ion, LET 2.5 MeV.cm2/mg",
+          "source_quotes": [
+            {"quote": "URAM 1.8×10-10 cm2/bit Not Tested 5.1×10-10 cm2/bit Not Tested", "page": 16}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 7.3,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "LSRAM WITH ECC enabled: zero upsets at all four LETs tested (1.2, 1.5, 2.5 and 7.3 MeV.cm2/mg). One anomalous write failure at LET 1.2 was attributed to a glitch, not to ECC.",
+          "source_quotes": [
+            {"quote": "LSRAM with ECC 0 0 0 0", "page": 16},
+            {"quote": "No ECC related upsets were observed testing LSRAM with ECC through 7.3 MeV∙cm2/mg", "page": 16}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.0e-10,
+          "xs_at_let_mev_cm2_mg": 2.2,
+          "xs_basis": "per shift register bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Windowed shift registers clocked at 160 MHz; highest LET plotted on slide 17 (~2.2 MeV.cm2/mg). Value read off the plot.",
+          "source_quotes": [
+            {"quote": "Microsemi PolarFire ® SEU Data ... Shift Registers ... SEU Cross-Section(cm2/shiftregbit) ... LET (MeV·cm2/mg)", "page": 17}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.0e-10,
+          "xs_at_let_mev_cm2_mg": 2.2,
+          "xs_basis": "per counter bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Counter arrays; highest LET plotted on slide 17 (~2.2 MeV.cm2/mg). Value read off the plot.",
+          "source_quotes": [
+            {"quote": "Microsemi PolarFire ® SEU Data ... Counter Arrays ... SEU Cross-section Counters (cm2/counterbit)", "page": 17}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "At temperature extremes with GPIO at 1.8 V. NOT measured in this campaign - the slide cites Microsemi's own data. NEPP only states that device current was monitored for SEL throughout its own heavy-ion testing (max LET 7.27 MeV.cm2/mg).",
+          "source_quotes": [
+            {"quote": "SEL (at extremes) > 80 MeV∙cm2/mg with GPIO at 1.8V (See Microsemi for data*).", "page": 6},
+            {"quote": "Potential SEL is checked throughout heavy-ion testing by monitoring device current.", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "SEFI, shift-register and counter cross-section values are read off log-axis plots (slides 13 and 17) to 2 significant figures; the presentation gives no numeric table for them.",
+        "The SEL lower bound of 80 MeV.cm2/mg is quoted heritage from Microsemi, not measured in this campaign; the highest LET used here was 7.27 MeV.cm2/mg.",
+        "SONOS configuration memory was not expected to upset; only pass/fail configuration readbacks were performed, so no configuration cross-section is reported.",
+        "Testing was limited because the embedded system controller could not be fully placed in suspend mode; every experiment with enough fluence saw a voltage-drop SEFI.",
+        "Saturation was not reached for any SEU or SEFI curve; the highest LET available was 7.27 MeV.cm2/mg.",
+        "Index lists this document as covering only 'LIFCL-40-8BG400CE82 (CrossLink)'; the presentation actually reports on two distinct devices."
+      ],
+      "notes": "Phase I extension study. Most voltage-drop SEFIs lasted 1.7 ms; some lasted 100-400 s. All SEFIs were self-clearing (configuration never lost) but required a reset because state-space was lost, flip-flops went metastable and PLLs became unstable. Fluence per run: 1e7 particles/cm2 or until a destructive/functional event; flux 1e3-1e5 particles/cm2/s."
+    },
+    {
+      "part_number": "LIFCL-40-8BG400CES2",
+      "manufacturer": "Lattice Semiconductor",
+      "function": "CrossLink-NX SRAM-based FPGA",
+      "technology": "28 nm FD-SOI",
+      "lot_date_code": "10512H15",
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "DUT 4, shift-register test structure, input-rise to output-rise I/O delay change; delay increase becomes significant at 50 krad and above, reaching 4.5 ns < dt < 9 ns over the dose range. GPIO pins at 3.3 V.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.236, 3.832],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Rise to rise ∆t are significant at 50 krads dose and greater", "page": 24},
+            {"quote": "4.5 ns < ∆t <9 ns (∆t is significant for source-synchronous designs)", "page": 24}
+          ]
+        },
+        {
+          "value_krad": 25.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "DUT 5, shift-register test structure, input-rise to output-rise I/O delay change; delay increase becomes significant at 25 krad and above and reaches the 10 ns range by ~300 krad",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.236, 3.832],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Rise to rise ∆t are significant at 25 krad dose and greater", "page": 25},
+            {"quote": "DUT 5 experienced greater in ∆t. In the 10 ns range!!!", "page": 25}
+          ]
+        },
+        {
+          "value_krad": 200.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "DUT 5, dial-down measurement of internal critical-path delay on two chains of DSP FIR filters; critical-path time change reaches 10% near 200 krad, which is the typical design slack allowance",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.236, 3.832],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The DUT test-structure for the dial down experiment was 2 chains of DSP finite impulse response filters. Graph shows percentage ∆t for internal critical path. ∆t reaches 10% close to 200 krads (for this design and this DUT).", "page": 30}
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input-fall to output-fall I/O delay change for DUT 4 and DUT 5; overall change within 3 ns with little change after the first irradiation step",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.236, 3.832],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Overall ∆t are within 3 ns. Not much change after the first irradiation.", "page": 27}
+          ]
+        },
+        {
+          "value_krad": 275.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUT 4: evaluation-board voltage regulator died after 275 krad(Si), ending the test. This is a board-level, not necessarily a DUT-level, failure.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.236, 3.832],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Voltage regulator died after 275 krads(Si)", "page": 24}
+          ]
+        },
+        {
+          "value_krad": 330.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "DUT 5: evaluation-board voltage regulator died at 330 krad(Si), ending the test. This is a board-level, not necessarily a DUT-level, failure.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.236, 3.832],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Voltage regulator died at 330 krad(Si)", "page": 26},
+            {"quote": "3/29/2021 10 3/30/2021 26.69 330", "page": 26}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Index lists the part number as 'LIFCL-40-8BG400CE82'; the presentation gives 'LIFCL-40-8BG400CES2' (slides 19 and 20). Treated as an index transcription error.",
+        "Tests were run on a Lattice evaluation board whose voltage regulators are known to be a TID problem; the terminating failures at 275 and 330 krad(Si) were regulator failures, not documented DUT failures.",
+        "The delay-vs-dose curves show non-monotonic 'dips' (150 krad for DUT 4, 300 krad for DUT 5) that the authors suspect are dose-rate artefacts; dose rate alternated between ~14-31 rad/min and ~196-230 rad/min between steps.",
+        "This was described as a 'first-look' investigation; the full report was promised for July 2021.",
+        "No pass/fail specification limits were declared, so all TID entries use bound 'characterised_to'."
+      ],
+      "notes": "Dose-rate range converted from the DUT 5 rate table (14.17-229.92 Rad/Min). Three test structures were loaded into each DUT: shift register with PLL and delay lines, shift register without PLL and delay lines, and a DSP FIR filter chain."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 1 part for this document; 2 distinct devices are actually reported (Microsemi PolarFire MPF300TS-1FCG1152I for SEE and Lattice CrossLink-NX LIFCL-40-8BG400CES2 for TID).",
+      "Several cross-section values were read off log-axis plots and carry confidence 'low'.",
+      "Page numbers are PDF page indices, which coincide with the printed slide numbers in this deck."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

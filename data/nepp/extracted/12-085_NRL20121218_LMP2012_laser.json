@@ -1,0 +1,67 @@
+{
+  "document": {
+    "reference": "12-085_NRL20121218_LMP2012_laser.pdf",
+    "title": "Pulsed-laser Test Report of the LMP2012 Precision Rail-to-Rail Input and Output Dual Operational Amplifier",
+    "date": "2012-12-18",
+    "document_number": "12-085",
+    "authors": ["Michael Campola", "Anthony Phan"],
+    "test_facility": "Naval Research Laboratory pulsed YLF laser (590 nm, 1/e penetration depth 2 um, beam diameter 1.7 um)",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "LMP2012",
+      "manufacturer": "Texas Instruments (originally National Semiconductor)",
+      "function": "Dual, high precision, rail-to-rail input and output operational amplifier, 3 MHz GBW, self-correcting input offset (no 1/f noise). DSCC drawing 5962L0620602VZA, surface mount.",
+      "technology": "Bipolar",
+      "lot_date_code": "H9B1150A",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": 176.0,
+          "set_amplitude_volts": -3.3,
+          "set_duration_us": 8.7,
+          "provenance": "measured",
+          "condition": "Worst-case pulsed-laser SET. Both A and B op-amps in voltage-follower configuration, Vin = 3.3 V, DC operation, room temperature. Transients are negative-going and drive the output to the negative rail. Two sensitive die regions identified (Region 1 and Region 2, Figure 5).",
+          "source_quotes": [
+            {"quote": "The worst case SET showed amplitude of -3.3 V and pulse width of 8.7 µs, for Vin of 3.3V, and laser energy of 176 pJ.", "page": 4},
+            {"quote": "Transients were found on the device. These transients are negative going and bring the output in a voltage follower configuratioin to the negative rail of the application.", "page": 3},
+            {"quote": "Figure 6. Amplitude vs. time for a pulsed laser-induced SETs and laser energy = 176 pJ.", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Pulsed-laser test only - no heavy-ion beam, so there is no LET threshold and no cross-section. No laser energy threshold was reported, only the worst-case energy of 176 pJ.",
+        "Figure 1 is captioned 'Pin configuration for the VRG8661' in a report about the LMP2012 - copy/paste error from a companion report.",
+        "Table I lists Part Technology as 'Bipolar' for a device the datasheet describes as a CMOS auto-zero (chopper-stabilised) amplifier; the technology entry is likely wrong but is recorded as printed.",
+        "No total ionizing dose testing was performed and no vendor heritage TID level is quoted."
+      ],
+      "notes": "Two sensitive regions on the die were located at 20x magnification and characterised at 100x. Only the worst-case SET amplitude and width are quantified; no per-location table, no energy threshold sweep, and no SET cross-section are given."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-021.pdf",
+    "title": "Radiation Report on QT22AC10M (Q-Tech) (LDC 9842)",
+    "date": "1999-04-21",
+    "document_number": "PPM-99-021",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source (GSFC)",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "QT22AC10M",
+      "manufacturer": "Q-Tech",
+      "function": "36 MHz Crystal Oscillator",
+      "technology": "Hybrid",
+      "lot_date_code": "9842",
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "10 parts irradiated under bias (Figure 1: +5V, R = 10 kohm, C = 0.1 uF); all six tested parameters (Icc, Frequency, Freq. Dev., Duty cycle, Rise time, Fall time) within the manufacturer's pre-irradiation spec limits at every step up to 100 krad. Radiation sensitive parameters: None.",
+          "dose_rate_rad_s": 0.083,
+          "dose_rate_range_rad_s": [0.034, 0.163],
+          "annealing": "Under bias at 25C for 96 and 168 hours, then at 100C for 96 and 168 hours; no significant change in any parameter and no rebound effects.",
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 100kRads. No significant changed was noted in any parameter after any annealing step. No rebound effects were noted.", "page": 1},
+            {"quote": "A radiation evaluation was performed on QT22AC10M 36MHz Crystal Oscillator (Q-Tech) to determine the total dose tolerance of these parts. The total dose testing was performed using a Co60 gamma ray source. During the radiation testing, ten parts were irradiated under bias (see Figure 1 for bias configuration) and one part was used as a control sample. The total dose radiation levels were 5.0, 10.0, 15.0, 20.0, 25.0, 30.0, 40.0, 50.0, and 100.0kRads.", "page": 1},
+            {"quote": "Effective Dose Rate = 100,000 RADS/14 DAYS=297.6 RADS/HOUR=0.083 RADS/SEC", "page": 5},
+            {"quote": "Radiation sensitive parameters: None.", "page": 7}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Dose-rate contradiction: narrative says 'The dose rate was 0.030 kRads/hour (0.08 Rads/s)', but 0.030 krad/hour is 0.0083 rad/s, and Table II gives the effective rate as 297.6 rad/hour = 0.083 rad/s. Recorded 0.083 rad/s; the '0.030 kRads/hour' figure appears to be a typo for 0.30 kRads/hour.",
+        "dose_rate_range_rad_s converted from the per-step rates in Table II (0.121 to 0.588 kRads/hour) = 0.034 to 0.163 rad/s.",
+        "Narrative says parts were annealed at 25C for 48, 96 and 168 hours and at 100C for 48, 96 and 168 hours, but Table II and Table IV list only the 96 h and 168 h anneals at each temperature.",
+        "Sample-number inconsistency in the source: the narrative says 'Six samples (SN's 7103, 7103, 7105, 7106, 7107, 7109, 7115, 7116, 7117, and 7118)' - ten SNs are listed and Table I lists ten radiation samples starting at 7102, so 'Six' and the duplicated 7103 are errors in the report.",
+        "Table II irradiation dates are 1998 while the post-irradiation electrical measurement dates are 1999 - internally inconsistent dating in the source."
+      ],
+      "notes": "Manufacturer guaranteed no radiation tolerance/hardness. Spec limits used are the manufacturer's pre-irradiation data sheet limits; no post-irradiation limits existed at the time."
+    }
+  ],
+  "extraction": {"status": "ok", "warnings": [], "parts_claimed_by_index": 1}
+}

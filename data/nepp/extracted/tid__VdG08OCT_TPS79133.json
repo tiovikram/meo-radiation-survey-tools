@@ -1,0 +1,121 @@
+{
+  "document": {
+    "reference": "tid/VdG08OCT_TPS79133.pdf",
+    "title": "Total Ionizing Dose Test Report for the TPS79133 Voltage Regulator",
+    "date": "2008-11-18",
+    "document_number": "VdG08OCT_TPS79133",
+    "authors": ["Dakai Chen", "James Forney"],
+    "test_facility": "Gamma ray source (Co-60), room temperature",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "TPS79133",
+      "manufacturer": "Texas Instruments",
+      "function": "Low-dropout low-power linear voltage regulator, fixed output",
+      "technology": "BiCMOS",
+      "lot_date_code": "0710",
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Dropout voltage VDO at 100 mA load (spec max 90 mV); DUT1 and DUT2; VI = 3.5 V during irradiation, room temperature",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Two other parts showed parametric failures in the dropout voltage after 20 krad(Si).", "page": 3},
+            {"quote": "Dropout Voltage (VDO)                IO = 100 mA                        50 (25oC)    90     mV", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Output voltage VO out of specification (3.01 V at 100 uA load vs 3.234 V min) plus elevated leakage current; DUT3 only, described as possibly a rogue device",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "One part failed to produce the correct output voltage after 20 krad(Si). The part also showed higher leakage currents relative to the other parts.", "page": 3},
+            {"quote": "One part failed after 20 krad(Si). This device showed significant increases in the leakage current (IQ), load regulation, and dropout voltage (VDO) immediately after 20 krad(Si). It's possible that this is a rogue device.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Output voltage VO for DUT1 and DUT2 (spec 3.234-3.36 V); in spec through 40 krad(Si)",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "However the VO for these 2 parts remained within specification until after 40 krad(Si).", "page": 3},
+            {"quote": "With the exception of one part, the devices showed good regulation until 40 krad(Si).", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "All three parts; dropout voltage measurement returns Fail at 50 krad(Si) for all DUTs at 100 mA load",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All three parts failed after 50 krad(Si) of ionizing dose.", "page": 3},
+            {"quote": "The devices had fallen out of specification after 50 krad(Si).", "page": 2},
+            {"quote": "50          0 Fail     Fail      Fail    Fail    Fail       78.6     6.4      29.6", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 60.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Final dose step from 50 to 60 krad(Si) taken at the elevated dose rate ~1.5 rad(Si)/s; all parts already failed",
+          "dose_rate_rad_s": 1.5,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Also, since ELDRS are most significant at relatively lower total doses, the dose-rate was increased to ~ 1.5 rad(Si)/sec to reach a final dose of 60 krad(Si).", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Table 3 dose-rate column is headed 'krad-Si/min' but the values are consistent with rad(Si)/min (e.g. 1.9 krad over 26.4 h = 1.2 rad/min = 0.02 rad/s); header appears to be a unit error",
+        "Table 3 run 10 gives 11 krad in 11 h = 0.28 rad(Si)/s, which disagrees with the narrative statement of ~1.5 rad(Si)/s for the final step; arithmetic inconsistent",
+        "Introduction/Table 1 list dose levels through 50 krad(Si) while the test description and Table 4 go to 60 krad(Si)",
+        "Data for the 10 and 12 krad(Si) steps were lost to a hard-drive failure",
+        "IQ measurement definition differs from the datasheet, so the 250 uA datasheet limit may not apply (stated in footnote 2)",
+        "part number differs from index: doc full part = TPS79133MDBVTEP / V62/03644-05XE, generic TPS79133"
+      ],
+      "notes": "Three devices, no control irradiated. Sample of 3 called insufficient by the authors. DUT3 behaved as an outlier from 20 krad(Si) onward."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

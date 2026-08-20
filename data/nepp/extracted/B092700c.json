@@ -1,0 +1,105 @@
+{
+  "document": {
+    "reference": "B092700c.pdf",
+    "title": "Heavy Ion Latch-up Test Results for the Maxim MAX4528, MAX4583 CMOS Analog Switches (SYNOPSIS V1.0)",
+    "date": "2000-10-11",
+    "document_number": null,
+    "authors": ["Ray Ladbury", "Robert Reed", "Jim Forney", "Steve Cox", "Anthony Sanders"],
+    "test_facility": "Brookhaven National Laboratory Single Event Upset Test Facility (BNL SEUTF)",
+    "modality": "text",
+    "pages": 2
+  },
+  "parts": [
+    {
+      "part_number": "MAX4528",
+      "manufacturer": "Maxim",
+      "function": "Low-voltage (2.7 V < Vcc < 12 V, or +/-2.7 to +/-6 V dual supply) phase-reversal CMOS analog switch",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 59.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 59.9,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Nominal application supply voltage 3.6 V, ambient temperature. Effective LETs obtained by tilting the beam; equivalent normal-incidence fluence of at least 1E7 ions/cm2 at each condition. Ions available: Cl (11.4), Ni (26.6), Br (37.4), I (59.8 MeV*cm2/mg).",
+          "source_quotes": [
+            {"quote": "The MAX4528 exhibited no SEL events for effective LETs up to 59.9 MeVcm2/mg and for and particle fluences up to 1.0E7 particles per cm2.", "page": 2},
+            {"quote": "The devices were tested at their nominal application supply voltage of 3.6 V and at ambient temperature. An equivalent normal-incidence fluence of at least 1x107 ions/cm2 was used at each test condition unless an SEL occurred.", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Cross-section 1.0E-7 cm2 is DERIVED as 1/fluence from the zero-event run at a stated fluence of 1.0E7 ions/cm2; it is an upper limit, not a measurement.",
+        "Section III lists the heaviest available ion (I) at LET 59.8 MeV*cm2/mg while Section V reports 'effective LETs up to 59.9'. The 0.1 discrepancy is unexplained.",
+        "Only SEL was screened. The report explicitly notes the devices may still be susceptible to single-event transients, which were not tested.",
+        "No process/technology detail beyond 'CMOS' - 'More detailed process information is not available for these devices at this time.'"
+      ],
+      "notes": "SEL screen only, 2 samples. Supply current monitored at 10 ms intervals with 100 pA accuracy; DUT functionality verified by toggling the input and observing the output. The REA group's general guidance quoted in the report is that devices latching at LET <= 37 MeV*cm2/mg are not recommended for spaceflight; this part passed well above that."
+    },
+    {
+      "part_number": "MAX4583",
+      "manufacturer": "Maxim",
+      "function": "CMOS analog switch, dual supplies +/-2 V to +/-6 V or single supply 2.0 V < Vcc < 12 V",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 119.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 119.8,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Nominal application supply voltage 3.6 V, ambient temperature. Effective LET of 119.8 MeV*cm2/mg reached by tilting the I beam (LET 59.8 at normal incidence) to ~60 degrees. Equivalent normal-incidence fluence of at least 1E7 ions/cm2 at each condition.",
+          "source_quotes": [
+            {"quote": "The MAX4583 exhibited no SEL events for effective LETs up to 119.8 MeVcm2/mg and for and particle fluences up to 1.0E7 particles per cm2. Effective LETs were obtained by varying the angle of incidence of the particle beam relative to the die surface's normal, thus allowing testing at LET values other those given in the table in section III.", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Cross-section 1.0E-7 cm2 is DERIVED as 1/fluence from the zero-event run at a stated fluence of 1.0E7 ions/cm2; it is an upper limit, not a measurement.",
+        "119.8 MeV*cm2/mg is an EFFECTIVE (angle-corrected) LET, exactly 2 x 59.9, i.e. a 60-degree tilt of the heaviest ion. Effective-LET latch-up limits from tilted beams are less reliable than normal-incidence results because the SEL charge collection volume is not thin.",
+        "Only SEL was screened; single-event transients were not tested."
+      ],
+      "notes": "SEL screen only, 2 samples, tested together with the MAX4528 in the same campaign. No SEL or other hard failure observed at any condition."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 2
+  }
+}

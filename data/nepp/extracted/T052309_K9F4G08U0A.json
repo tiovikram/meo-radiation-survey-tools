@@ -1,0 +1,286 @@
+{
+  "document": {
+    "reference": "T052309_K9F4G08U0A.pdf",
+    "title": "Heavy Ion SEE Test Report for the Samsung 4Gbit NAND Flash Memory for MMS (DRAFT)",
+    "date": "2009-06-18",
+    "document_number": "T052309_K9F4G08U0A",
+    "authors": ["Tim Oldham", "Mark Friendlich", "Anthony B. Sanders", "Hak Kim", "Melanie Berg"],
+    "test_facility": "Texas A&M University Cyclotron",
+    "modality": "text",
+    "pages": 15
+  },
+  "parts": [
+    {
+      "part_number": "K9F4G08U0A-PCB0",
+      "manufacturer": "Samsung",
+      "function": "4 Gbit NAND Flash memory, 512M x 8 organisation, 128Kx8 blocks with 64 pages/block, page size 2112x8 including 64 redundant columns, single die SLC",
+      "technology": "63 nm CMOS NAND Flash",
+      "lot_date_code": "840, 843, 846, 901, 907",
+      "sample_size": 23,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "dose_unit": "rad(SiO2)",
+          "condition": "Prior total-dose testing on the same part type, cited in the Further Test Requirements section. No TID testing was performed in this report and no dose rate, bias or facility is given for the cited result.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "These Samsung parts have also been tested for total dose (TID) response, and the response has been excellent, passing well past 100 krads (SiO2).", "page": 13}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 7.5e-11,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": 2.8, "w": 37.0, "s": 5.0},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Bounding Weibull used for the CREME96 geosynchronous rate calculation, chosen to envelope all five lot date codes across all five test modes: threshold LET 2.8, width 37, exponent 5, saturation cross-section 7.5e-11 per BIT. Room temperature for SEU; 3.3 V nominal supply (deliberately NOT nominal-minus-10%, because flash retains data at zero volts and the relevant mechanisms are control-logic ones that reduced voltage would understate). Test patterns all-0s, all-1s, checkerboard and inverse checkerboard; checkerboard (AA) used for most testing. Clock 40 MHz.",
+          "source_quotes": [
+            {"quote": "To estimate the error rate expected in space, given the cross sections in Figs. 4-8, we did one CRÈME96 run for geosynchronous orbit, using the following Weibull parameters: threshold LET=2.8, Width =37, exponent = 5, and saturation cross section = 7.5e-11 square microns. This curve bounds all five of the measured cross sections, with some margin in all cases.", "page": 12},
+            {"quote": "The result was a bit error rate of 6.35e-12 errors/bit-day, which is approximately five orders of magnitude better than a typical volatile memory. For a 4G memory, this is equivalent to 0.025 errors/chip-day, or about 50 bit-errors per day for a system with 2000 chips.", "page": 12},
+            {"quote": "Power Supply Voltage: (3.3V for SEU and SEFI, 3.6V (3.3+10%) for SEL).", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-1,
+          "xs_at_let_mev_cm2_mg": 87.5,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static mode WITH bias applied, room temperature, 3.3 V. Bit-error cross-section per device at the highest effective LETs tested (Au 87.5 at normal incidence and Xe at 45 degrees, effective LET 75-79), read off Fig. 5. Consistent across all five lot date codes.",
+          "source_quotes": [
+            {"quote": "Fig. 5. SEU, SEFI, and Destructive results for static mode, with bias applied.", "page": 6},
+            {"quote": "The results for static mode with bias applied are shown in Fig. 5. The main effect is single bit upsets, along with a few SEFIs, but no destructive events. Again, the results for LDC 840 and LDC 907 are very consistent, with each other, and with the other LDCs.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-5,
+          "xs_at_let_mev_cm2_mg": 11.8,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static mode with bias applied, room temperature, 3.3 V. Bit-error cross-section per device at effective LET 11.8 MeV*cm2/mg (Ar at 45 degrees), read off Fig. 5.",
+          "source_quotes": [
+            {"quote": "Fig. 5. SEU, SEFI, and Destructive results for static mode, with bias applied.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.0e-7,
+          "xs_at_let_mev_cm2_mg": 2.8,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static mode with bias applied, room temperature, 3.3 V. Bit-error cross-section per device at the lowest LET tested, 2.8 MeV*cm2/mg (Ne at normal incidence), read off Fig. 5.",
+          "source_quotes": [
+            {"quote": "Fig. 5. SEU, SEFI, and Destructive results for static mode, with bias applied.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-4,
+          "xs_at_let_mev_cm2_mg": 87.5,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEFI observed at the lowest LET tested (Ne, LET 2.8, 1e7/shot): one SEFI in ten shots on LDC 840 sample 3 and one in ten on LDC 843 sample 2, so the SEFI LET threshold is at or below 2.8 MeV*cm2/mg. Cross-section value read off the SEFI markers in Fig. 5 at high LET. SEFIs were cases where the DUT stopped responding to commands until power was cycled, or produced large numbers of non-random errors.",
+          "source_quotes": [
+            {"quote": "840-March  3  10  Ne  1e7  0  25  1 SEFI, still functional", "page": 9},
+            {"quote": "843-March  2  10  Ne  1e7/shot  5@0, 5@45  25  1 SEFI, but still functional", "page": 9},
+            {"quote": "SEFIs are more difficult to correct, but, as Figs. 4-8 show, the cross section is typically 3-4 orders of magnitude less than the bit error cross section, even on shots where SEFIs occur. However, most shots have no SEFIs, so the average cross-section is really much lower than the Figures indicate.", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 79.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-5,
+          "xs_at_let_mev_cm2_mg": 79.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dedicated SEL screen: four shots at 70 C and 3.6 V (nominal +10%), all in R/E/W test mode with Xe ions. One shot at 45 degrees (effective LET 79 MeV*cm2/mg) survived a fluence of 1e5 particles/cm2 with no latchup. No SEL was observed in any shot of the campaign. The high currents that did occur were NOT latchup: 'current returned to normal when the DUT was told to stop writing - no power cycle was necessary.'",
+          "source_quotes": [
+            {"quote": "In addition to the room temperature results shown in Fig. 8, there were four shots at elevated temperature (70º C) and increased voltage (3.6 V) to test for SEL, in the March test. All were using the R/E/W test mode, with Xe ions incident. In one shot, the ions were at 45º incidence, and the DUT survived at a fluence of 105 particles/cm2.", "page": 10},
+            {"quote": "In the previous test, latchup (SEL) testing was conducted at 70 C, and 3.6 V. There were no cases where SEL was observed, but there were other destructive failures at high temperature.", "page": 3},
+            {"quote": "This high current was not the result of SEL, because current returned to normal when the DUT was told to stop writing—no power cycle was necessary.", "page": 10}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 30.1,
+          "let_threshold_upper_mev_cm2_mg": 54.8,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DESTRUCTIVE hard failure of the write circuit at ELEVATED TEMPERATURE (40-70 C) and NORMAL INCIDENCE ONLY, in Read/Write or Read/Erase/Write modes. Bracketed: all high-temperature failures occurred with Xe (LET 54.8 at normal incidence) and none with Kr (next lowest LET 30.1); no lower-LET ions were tried once Kr showed nothing. No failures at any oblique angle. No failures if the high-voltage erase and write operations were not being performed.",
+          "source_quotes": [
+            {"quote": "all the high T failures were with Xe ions (LET=56), none were observed with Kr (next lowest LET=31). Because there were no failure with Kr, no testing was done with other, lower LET ions. All the high temperature failures were at normal incidence—there was not a single failure at high angles. All the failures occurred in either the R/E/W test mode or the R/W mode—there were no failures if the high voltage erase and write operations were not being performed.", "page": 11},
+            {"quote": "Test Temperature: Room Temperature for SEU, 70 C for SEL, 40-70º C for other high temperature destructive events.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.4,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DESTRUCTIVE hard failure of the ERASE circuit at ROOM TEMPERATURE. LDC 843 sample 4 suffered an erase failure in R/E/W mode with Ar ions at 45 degrees incidence (normal-incidence LET 8.4, effective LET 11.8 MeV*cm2/mg) after 5 shots at 1e6/shot. This is the lowest-LET destructive event in the campaign, so the room-temperature destructive threshold is at or below LET 8.4 at normal incidence.",
+          "source_quotes": [
+            {"quote": "843-March  4  5  Ar  1e6/shot  5@45  25  Erase fail—R/E/W", "page": 9},
+            {"quote": "In the earlier March test, one SEFI and one destructive event occurred with Ar ions incident at 45 degrees (LDC 0843). Immediately after the shot, the DUT did not respond to commands. After power was cycled, the part responded to commands, except that the write circuit had failed.", "page": 8},
+            {"quote": "There were occasional destructive failures at room temperature, but these were failures of the erase circuit, and not the write circuit, with one exception.", "page": 11}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 87.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DESTRUCTIVE hard failure with Au ions (LET 87.5) at normal incidence and ROOM TEMPERATURE. Four separate instances in Table II: LDC 840 sample 2 erase failure in unbiased static mode at fluence 9e6; LDC 843 sample 1 erase failure in Dynamic Read at total fluence 1.2e5; LDC 846 sample 4 write failure in R/W mode at 1e4/shot; LDC 901 sample 1 write failure in R/E/W at total fluence 3.5e4. The unbiased-static Au failure is the single destructive event visible in Fig. 4.",
+          "source_quotes": [
+            {"quote": "840-March  2  1  Au  9e6  0  25  Unbiased static, erase failure", "page": 9},
+            {"quote": "843-March  1  3  Au  1.2E5 total  0  25  Erase fail—Dyn. Read", "page": 9},
+            {"quote": "846-March  4  2  Au  1e4/shot  0  25  R/W—write fail", "page": 9},
+            {"quote": "901-March  1  2  Au  3.5e4 total  0  25  Write fail—R/E/W", "page": 9},
+            {"quote": "The one destructive event occurred with Au ion, (LET = 87).", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "UNIT ERROR IN THE PUBLISHED WEIBULL. The document gives 'saturation cross section = 7.5e-11 square microns'. Square microns is wrong; the value is consistent with cm2 PER BIT: the figure-derived device cross-section of ~2e-1 cm2 at LET 87.5 divided by 4e9 bits gives ~5e-11 cm2/bit. xs_basis is recorded as 'bit' and the unit is treated as cm2 on that basis. The quoted rate (6.35e-12 errors/bit-day, 0.025 errors/chip-day for a 4 Gbit part) is self-consistent with a per-bit reading.",
+        "THE WEIBULL IS A BOUNDING ENVELOPE, NOT A FIT. 'This curve bounds all five of the measured cross sections, with some margin in all cases.' It deliberately overestimates every measured cross-section and must not be treated as a best-fit characterisation.",
+        "All device-level cross-sections above are FIGURE-DERIVED from Fig. 5 (static mode with bias, page 6), read to 2 significant figures off a log axis spanning 1e-10 to 1e0 cm2/device. Figures 4, 6, 7 and 8 (unbiased static, dynamic read, dynamic R/W and dynamic R/E/W) contain further per-LDC curves that were not digitised; the report states the bit-error cross-section is similar across all five LDCs and across test modes.",
+        "DESTRUCTIVE FAILURES DEPEND ON THREE VARIABLES SIMULTANEOUSLY - LET, temperature and angle - and no single threshold characterises them. High-temperature write-circuit failures need Xe-level LET (>= ~55) AND normal incidence AND 40-70 C AND an active erase/write operation. Room-temperature erase-circuit failures occurred at LET as low as 8.4 (Ar at 45 degrees). Three separate see[] records capture these distinct regimes; they are NOT independent findings about a single threshold.",
+        "ACCUMULATED DAMAGE APPEARS TO CONTRIBUTE, which undermines any single-event cross-section interpretation of the destructive failures. LDC 907's sole sample survived 31 shots with write current already risen from 15-16 mA to above 25 mA before the failing shot: 'Damage on the shot where failure actually occurred was only a small part of the story, for this part.' LDC 843's May failure was an incomplete write (159 stuck bits at 53 mA) rather than a clean circuit failure.",
+        "The authors conclude no existing physical model explains the results: neither the Brews gate-rupture model (which explains the angular dependence but not the accumulated damage or the temperature dependence) nor the Choi percolation model (which explains accumulation but neither the angle nor the temperature dependence).",
+        "THE TID VALUE IS QUOTED HERITAGE with no provenance detail - no dose rate, bias, facility, sample or date is given for the '>100 krad(SiO2)' claim, and the unit is rad(SiO2) not rad(Si).",
+        "MEAN FLUENCE TO DESTRUCTIVE FAILURE is estimated in the text but each estimate is explicitly approximate: ~52,000 particles/cm2 for the three March 70 C normal-incidence Xe failures; ~3e4 for the one May failure, giving 'four total failures with a mean fluence between failures a little over 2x104 particles/cm2'; including the three lower-temperature failures gives 'seven failures in about 1.2x105 particles/cm2, or about 1.7x104 particles/cm2 between failures'. No numeric field fits a mean-fluence-to-failure, so these are recorded here.",
+        "The predicted GEO destructive-failure interval (>600 million chip-years, i.e. one failure per 3e5 years for a 2000-chip system) depends on two assumed correction factors the authors apply by hand: multiplying by 4-pi steradians for the angular dependence, and a 2% (certainly <5%) program/erase duty cycle. Neither is measured.",
+        "The document is marked DRAFT on page 1.",
+        "This report covers TWO campaigns, a March test and a May test, and Table II merges them. The March data are the same authors' own earlier work, reported here as primary results, so provenance is 'measured' throughout rather than 'quoted_heritage'.",
+        "sample_size = 23 is the combined total across both tests and five lot date codes ('We tested a combine total of 23 Samsung parts in both test runs'). Per-LDC usage is given in the text: LDC 840 3+2, LDC 843 5+2, LDC 846 2+2, LDC 901 4+2, LDC 907 1. Not all delidded parts worked at TAMU. LDC 907 had only one usable sample, believed due to lead corrosion on the others.",
+        "Table I gives approximate incident LETs of 2.7 (Ne), 8.4 (Ar), 30.1 (Kr), 54.8 (Xe) and 87.5 (Au) MeV*cm2/mg, with 45-degree effective LETs of 3.9, 11.8, 41, 75 and n/a. The narrative variously quotes Xe as LET 54.8, 56 and 'LET=56', and Au as 87 and 87.5 - minor internal rounding inconsistencies.",
+        "The authors caution against reading physical meaning into effective LET: 'It is not done because effective LET is expected to be a useful concept for other reasons.'"
+      ],
+      "notes": "Five bias/operating conditions were tested: static unbiased, static biased, dynamic read, dynamic read/write, and dynamic read/erase/write. Destructive events occurred only in R/W and R/E/W (the modes exercising the high-voltage charge pump). Angular orientation mattered for error signature: with the beam incident along the columns ('45 North') paired errors in successive pages at the same column address were common; total cross-sections were the same for 45 North and 45 East. Estimated system SEFI rate 0.005-0.05 events/day (one event every 20-200 days) based only on the shots where SEFIs occurred, and perhaps an order of magnitude lower based on all shots. Recommendation: use these Samsung parts on MMS, preferring LDC 907 and 901, avoiding LDC 840; LDCs 843 and 846 fall in between. The 2009 lot date codes showed better resistance to destructive effects than the 2008 codes. Failure analysis of the failed parts was the only additional testing recommended."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

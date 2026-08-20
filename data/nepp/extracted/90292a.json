@@ -1,0 +1,369 @@
+{
+  "document": {
+    "reference": "90292a.pdf",
+    "title": "Test Report for Hitachi 4Mbit SRAM Heavy Ion Tests at BNL, 9-2-92, Version 2.0 (SEP-20, Heavy Ion Test Report for Hitachi 4Mbit SRAM)",
+    "date": "1992-09-02",
+    "document_number": "SEP-20",
+    "authors": [
+      "K. A. LaBel"
+    ],
+    "test_facility": "Brookhaven National Laboratories (BNL) Single Event Upset Test Facility (SEUTF), Tandem Van de Graaff accelerator, September 2-3 1992. Devices delidded and mounted on a DUT board inside a vacuum chamber. Ions used: C 98.6 MeV (LET 1.45), F 141.9 MeV (3.45), Cl 211.6 MeV (11.4), Ni 263.9 MeV (26.6), I 309 MeV (59.6) MeV*cm2/mg at 0 deg; additional LETs obtained by tilting, giving a range of 1.45 to 90. Over 130 test runs; maximum fluence 1E7 particles/cm2.",
+    "modality": "scanned",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "HM628512",
+      "manufacturer": "Hitachi",
+      "function": "512K x 8 Static RAM (4 Mbit SRAM)",
+      "technology": "0.5 um Hi-CMOS/EPI",
+      "lot_date_code": null,
+      "sample_size": 3,
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 90.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 90.0,
+          "xs_basis": "per device; derived as 1/fluence for a zero-event run",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "NO LATCHUP on any of the more than 130 test runs, at a maximum LET of 90 MeV*cm2/mg and a maximum fluence of 1E7 particles/cm2, across all three delidded DUTs. Power was monitored throughout each run specifically to look for latchup, and pre- and post-run currents were recorded. Room-temperature vacuum chamber; no elevated-temperature or high-voltage latchup screen is reported. The limiting cross section of 1E-7 cm2 per device is derived as 1/1E7 cm-2 for the zero-event run, per the v2.7 addendum; the report itself quotes no latchup cross section.",
+          "source_quotes": [
+            {
+              "quote": "1.   No latchup was seen on any test run (maximum LET of 90, Maximum fluence of 1E7 particles/cm2) during this experiment.",
+              "page": 6
+            },
+            {
+              "quote": "Additional LET values were attained by varying the angle of incidence of the ion beam to the device. The values used in this test ranged from 1.45 to 90.",
+              "page": 6
+            },
+            {
+              "quote": "The test data for this device is promising. No SEL is a key for spaceflight usage.",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 3e-07,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit (about 3E-7 cm2/bit); the report gives the equivalent per-device value as 1.25 cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "BIT UPSETS, all three DUTs pooled, checkerboard (AA or 55) pattern for most runs, 32K addresses read per pass, room temperature in vacuum. The upset LET threshold is an UPPER bound: the report states the LET threshold for zero upsets is <1.5, i.e. upsets were already seen at the lowest LET tested (1.45 MeV*cm2/mg, C at normal incidence), so the true threshold lies below 1.5 and was never bracketed from below. The maximum (saturation) cross section per bit of about 3E-7 cm2 is a plateau actually observed in Figure 2, where the points are flat from roughly LET 40 to LET 90. The report also gives a 10 percent-of-saturation LET of about 5 MeV*cm2/mg, which has no schema field - see flags.",
+          "source_quotes": [
+            {
+              "quote": "DUTs versus the test LET value. The maximum (saturation) cross section per bit is ~3E-7 cm2 (1.25 cm2/device). The LET threshold for zero upsets is <1.5. The 10% (of saturation cross section) LET threshold is ~5.",
+              "page": 9
+            },
+            {
+              "quote": "2.   Figures 2 and 3 show the cross section per bit for all three",
+              "page": 6
+            },
+            {
+              "quote": "Hitachi 4Mbit SRAM (Xsection per bit)   LET in Mev*cm2/mg   Figure 2",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-11,
+          "xs_at_let_mev_cm2_mg": 1.45,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "FIGURE-DERIVED. Bit upset cross section at the lowest LET tested, 1.45 MeV*cm2/mg (C at 98.6 MeV, normal incidence), read off Figure 3 (the low-LET expansion, PDF page 8). The cluster of points at the left edge sits just above the 1E-11 decade gridline, giving about 2E-11 cm2/bit. This is the datum behind the report's statement that the zero-upset LET threshold is below 1.5.",
+          "source_quotes": [
+            {
+              "quote": "Hitachi 4Mbit SRAM (Xsection per bit - low LETs)   LET in Mev*cm2/mg   Figure 3",
+              "page": 8
+            },
+            {
+              "quote": "The LET threshold for zero upsets is <1.5.",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-08,
+          "xs_at_let_mev_cm2_mg": 11.4,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "FIGURE-DERIVED. Bit upset cross section at LET 11.4 MeV*cm2/mg (Cl at 211.6 MeV, normal incidence), read off Figure 3 (PDF page 8) where the two right-most points sit between the 1E-8 and 1E-7 decade gridlines, nearer the top, giving about 5E-8 cm2/bit. Corroborated by the same LET region of Figure 2 (PDF page 7). At this point the curve is still climbing and is roughly a factor of 6 below the 3E-7 cm2/bit saturation value.",
+          "source_quotes": [
+            {
+              "quote": "Hitachi 4Mbit SRAM (Xsection per bit - low LETs)   LET in Mev*cm2/mg   Figure 3",
+              "page": 8
+            },
+            {
+              "quote": "Cl        35            211.6            11.4",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-07,
+          "xs_at_let_mev_cm2_mg": 26.6,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "FIGURE-DERIVED. Bit upset cross section at LET 26.6 MeV*cm2/mg (Ni at 263.9 MeV, normal incidence), read off Figure 2 (PDF page 7), where the points near LET 26-27 sit between the 1E-7 and 1E-6 gridlines a little above the 1E-7 line, giving about 1.5E-7 cm2/bit, i.e. roughly half of the 3E-7 cm2/bit saturation value. The curve has not yet plateaued at this LET.",
+          "source_quotes": [
+            {
+              "quote": "Hitachi 4Mbit SRAM (Xsection per bit)   LET in Mev*cm2/mg   Figure 2",
+              "page": 7
+            },
+            {
+              "quote": "Ni        58            263.9            26.6",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 90.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "STUCK BITS (bits unable to have their value changed - a hard, non-recoverable failure distinct from the soft SEU bit flips) observed on DUT 1 at LET 90 MeV*cm2/mg. Recorded as an upper bound because stuck bits WERE seen at this LET, so any threshold lies at or below it; the report does not state whether 90 is the lowest LET at which DUT 1 showed stuck bits. NO CROSS SECTION IS REPORTABLE: the report says the counts were 'onesies and twosies' and that no cross section could be determined, and it gives no event count or per-run fluence, so nothing is derived. The report does not classify the mechanism; the generic SEE code is used rather than guessing between microdose, SEFI or a hard SEU.",
+          "source_quotes": [
+            {
+              "quote": "5.   Stuck bits (i.e., bits that were unable to have there value changed) were seen at LET values 90, 40, and 26.6 for DUTs 1, 2 and 3, respectively. These were \"onesies and twosies\" numbers of errors and no cross section was able to be determined.",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 40.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "STUCK BITS observed on DUT 2 at LET 40 MeV*cm2/mg (an angled LET, since 40 is not one of the five normal-incidence beam LETs). Upper bound: stuck bits were seen at this LET. 'Onesies and twosies' counts; no cross section determinable and none derived.",
+          "source_quotes": [
+            {
+              "quote": "5.   Stuck bits (i.e., bits that were unable to have there value changed) were seen at LET values 90, 40, and 26.6 for DUTs 1, 2 and 3, respectively. These were \"onesies and twosies\" numbers of errors and no cross section was able to be determined.",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 26.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "STUCK BITS observed on DUT 3 at LET 26.6 MeV*cm2/mg (Ni at 263.9 MeV, normal incidence). This is the LOWEST LET at which stuck bits were seen on any DUT, so it is the most binding upper bound on a stuck-bit threshold for this device type. 'Onesies and twosies' counts; no cross section determinable and none derived.",
+          "source_quotes": [
+            {
+              "quote": "5.   Stuck bits (i.e., bits that were unable to have there value changed) were seen at LET values 90, 40, and 26.6 for DUTs 1, 2 and 3, respectively. These were \"onesies and twosies\" numbers of errors and no cross section was able to be determined.",
+              "page": 9
+            },
+            {
+              "quote": "Ni        58            263.9            26.6",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "tid": [
+        {
+          "value_krad": 38.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "DUT 1 only. Dose accumulated INCIDENTALLY during the heavy-ion SEE runs at BNL, not a total-dose characterisation. No signs of failure at approximately 38 krad(Si). The report explicitly states this does not replace a proper total dose test. No dose rate, bias condition during accumulation, anneal or parameter set is given.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "6.   DUT 1 received ~ 38Krad (Si) of total dose during this testing without showing any signs of failure. This is encouraging, but does not replace a proper total dose test.",
+              "page": 9
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "THREE OF THE FIVE SEU CROSS-SECTION RECORDS ARE FIGURE-DERIVED and are individually LOW confidence: the records at LET 1.45 (2E-11), 11.4 (5E-8) and 26.6 (1.5E-7) cm2/bit are read off Figures 2 and 3 on PDF pages 7-8. Those plots are a scanned log-scale chart with DECADE gridlines only and no intermediate ticks, and the axis titles are handwritten, so each reading should be treated as good to roughly a factor of 2. They are given to 2 significant figures per the v2.1 addendum. The text-stated values - no latchup to LET 90, saturation cross section 3E-7 cm2/bit, zero-upset LET threshold <1.5, stuck-bit LETs, 38 krad(Si) incidental dose - are stated plainly in the narrative and are high confidence. The part-level confidence of medium reflects that mixture.",
+        "NO SCHEMA FIELD FOR THE 10 PERCENT LET. The report gives 'The 10% (of saturation cross section) LET threshold is ~5', i.e. the cross section reaches about 3E-8 cm2/bit at LET about 5 MeV*cm2/mg. There is no field for a fractional-saturation LET, so the number is recorded here rather than being converted into a fabricated threshold or an arithmetically derived cross-section point.",
+        "NO WEIBULL OR EDMONDS FIT IS PUBLISHED. Figures 2 and 3 are scatter plots of the measured points with no fitted curve, so weibull{l0,w,s} is null throughout. The saturation cross section of 3E-7 cm2/bit is an OBSERVED plateau (the points are flat from about LET 40 to 90 in Figure 2), not a fitted asymptote.",
+        "NO PER-RUN DATA TABLE. Over 130 test runs were performed but the report publishes no run-by-run table of ion, angle, LET, fluence and error count - only the two summary plots and six narrative bullets. Individual run fluences are therefore unknown, which is why no limiting cross sections are derived for the stuck-bit runs.",
+        "THE SEL LIMITING CROSS SECTION OF 1E-7 cm2/device IS DERIVED, not quoted. It is 1/fluence for the stated maximum fluence of 1E7 particles/cm2, per the v2.7 addendum. The report quotes no latchup cross section.",
+        "PER-BIT VERSUS PER-DEVICE ARITHMETIC CHECKS OUT: 3E-7 cm2/bit x 4,194,304 bits = 1.26 cm2/device, consistent with the report's stated 1.25 cm2/device. No unit conversion was needed.",
+        "HERITAGE COMPARISON, NOT A MEASUREMENT OF THIS PART: the summary states this device is 'a factor of two smaller (better) than Hitachi's 1 Mbit SRAM for saturation cross section per bit with a similar LET threshold curve'. That 1 Mbit result belongs to a different part and no source is cited for it, so nothing is recorded from it.",
+        "NO PROTON DATA. The report recommends proton testing be performed in the near future because of the low LET threshold, but none was done here; all proton fields are null.",
+        "Report bullet 3 states no statistical difference between 0-to-1 and 1-to-0 bit flips, and bullet 4 states no statistical difference for test patterns other than the checkerboard (all zeroes). Neither carries a number, so neither generates a record.",
+        "Only three devices were tested and they were delidded to meet the beam penetration limits of the facility. No lot date code is given anywhere in the document.",
+        "The document has two front pages: an unnumbered SEP-20 cover sheet with the GSFC advisory, then the actual title page. The body is not paginated, so all page references are 1-based PDF page indices."
+      ],
+      "notes": "Packaged in 32-pin DIP; three samples delidded for beam penetration. Purpose was to determine threshold LETs and cross sections for SEU and latchup for an SRAM under consideration by NASA's X-Ray Timing Explorer (XTE), Tropical Rainfall Measuring Mission (TRMM) and Far Ultraviolet Spectroscopic Explorer (FUSE) programs. Test method: pattern written and verified with the beam off, then addresses read sequentially with the beam on, comparing against expected data and counting bit upsets; 32K addresses were used per pass out of the 512K available, and the beam was stopped on latchup, on reaching a maximum error count, or on reaching the target fluence. Supply current was monitored throughout each run for latchup, with pre- and post-run currents recorded. Test controller was a PC-based Orion Omnilab. The headline results are that the device shows NO latchup up to LET 90 but is very soft to upset, with the zero-upset LET threshold below 1.45 and a saturation cross section of about 3E-7 cm2/bit (1.25 cm2/device); the author concludes that proton upsets are therefore also to be expected and recommends proton testing. Test team members C. Crabtree and C. Schneider; project support from FUSE. Support at the SEUTF was provided by engineers working under Dr. Stassinopoulos."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers are 1-based PDF page indices. PDF page 1 = SEP-20 cover and advisory, page 2 = title page, page 3 = sections I-III (introduction, test samples, facility, hardware), page 4 = Figure 1 test hardware block diagram, page 5 = first half of the device test procedure table, page 6 = rest of the procedure table plus the ion beam table and results items 1 and the start of 2, page 7 = Figure 2 (cross section per bit, full LET range), page 8 = Figure 3 (cross section per bit, low LETs), page 9 = rest of results items 2-6, summary and acknowledgements. The document body carries no printed page numbers.",
+      "This is a heavy-ion SEE report, not a TID report, despite the single tid[] entry. That entry is an INCIDENTAL dose accumulated during the SEE runs on DUT 1 and is flagged as such; it is the same exposure as the see[] records and must not be counted as an independent total-dose finding or as a TID tolerance.",
+      "Eight see[] entries are emitted for the single part: one SEL no-event bound, four SEU records for the pooled DUTs (one carrying the narrative upper-bound LET threshold and the saturation cross section, plus three figure-derived cross-section points at LET 1.45, 11.4 and 26.6), and three stuck-bit records, one per DUT. The SEU records all come from the same pooled set of more than 130 runs and are not independent findings; likewise the SEL bound covers every run in the campaign, including the runs that produced the SEU and stuck-bit records.",
+      "Scanned document with no text layer; read visually with the Read tool. The typescript body is clean and legible. The two figures are legible as plots but have decade-only log axes and handwritten axis titles - see the part flags for the resulting uncertainty on the three figure-derived records.",
+      "The index claims 1 part (HM628512); this document reports 1 part type, agreeing with the index."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

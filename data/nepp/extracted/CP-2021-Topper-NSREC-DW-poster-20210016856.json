@@ -1,0 +1,938 @@
+{
+  "document": {
+    "reference": "CP-2021-Topper-NSREC-DW-poster-20210016856.pdf",
+    "title": "Compendium of Radiation Effects Test Results from NASA Goddard Space Flight Center",
+    "date": "2021",
+    "document_number": "CP-2021-Topper-NSREC-DW-poster-20210016856",
+    "authors": [
+      "Alyson D. Topper",
+      "Megan C. Casey",
+      "Edward P. Wilcox",
+      "Michael J. Campola",
+      "Donna J. Cochran",
+      "Martha V. O'Bryan",
+      "Jonathan A. Pellish",
+      "Peter J. Majewicz"
+    ],
+    "test_facility": "GSFC gamma chamber (TID, MIL-STD-883 TM 1019.9, dose rates 10 mrad(Si)/s to 2.6 krad(Si)/s); GSFC 2 MeV Van de Graaff (low-energy electrons); University of Massachusetts Lowell Fast Neutron Irradiation Facility (neutron DDD); Texas A&M University Cyclotron and Brookhaven NASA Space Radiation Laboratory (heavy ion SEE); NRL pulsed laser facility (single-photon absorption)",
+    "modality": "text",
+    "pages": 1
+  },
+  "parts": [
+    {
+      "part_number": "22FDX SRAM-based Line-Monitor Test Vehicle",
+      "manufacturer": "Global Foundries",
+      "function": "SRAM-based line-monitor test vehicle",
+      "technology": "22FDX Global SOI (22 nm fully-depleted SOI)",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "Low-energy electron SEE testing at GSFC using the 2 MeV Van de Graaff, October 2020. Upsets were measured at EVERY electron energy tested, from 130 keV to 1.6 MeV, caused by DIRECT IONIZATION from the electrons. There is no LET threshold to quote for an electron beam; the bound records only that upsets occurred at the lowest energy tried.",
+          "source_quotes": [
+            {
+              "quote": "Measured SEUs due to direct ionization of low-energy electrons. Upsets were measured at all electron energies tested from 130 keV to 1.6 MeV. [8]",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Electron-induced SEU has no home in the schema: there is no electron-energy or electron-fluence field on see[] records (electron fields exist only on dd[]). The tested electron energy range, 130 keV to 1.6 MeV, is recorded in the condition text and here: 0.130 to 1.6 MeV electrons at the GSFC 2 MeV Van de Graaff.",
+        "No cross section, fluence or upset count is reported on the poster; the data are in reference [8] (M. Casey, 'Direct Ionization from Low-Energy Electrons in a Highly-Scaled CMOS Process', NSREC 2020).",
+        "let_threshold_mev_cm2_mg is null because the irradiating particles were electrons, not heavy ions - a null here means 'not applicable', not 'not measured'.",
+        "This is a research test vehicle, not a procurable part; the 'part number' is a description."
+      ],
+      "notes": "REAG ID 18-007. PI: Megan C. Casey. Test facility GSFC 2 MeV Van de Graaff (electron), October 2020."
+    },
+    {
+      "part_number": "61055-305",
+      "manufacturer": "Micropac",
+      "function": "Phototransistor",
+      "technology": "Si",
+      "lot_date_code": "2018",
+      "sample_size": 12,
+      "tid": [],
+      "see": [],
+      "dd": [
+        {
+          "proton_fluence_p_cm2": null,
+          "proton_energy_mev": null,
+          "neutron_fluence_n_cm2": 455000000000.0,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "All monitored parameters (not enumerated on the poster)",
+          "degradation": "No degradation noted to 4.55e11 n/cm2, the highest fluence applied; unbiased during irradiation",
+          "source_quotes": [
+            {
+              "quote": "No degradation noted to 4.55 x 1011 n/cm2",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "flags": [
+        "The neutron energy is not stated; the facility is the University of Massachusetts Lowell Fast Neutron Irradiation Facility (FNI), whose spectrum is not specified on the poster. neutron_energy_mev is null for that reason.",
+        "Devices were UNBIASED during irradiation.",
+        "No degradation was seen at the only fluence reported, so this is a stopping point rather than a measured degradation level.",
+        "The poster reports no TID or SEE result for this part."
+      ],
+      "notes": "REAG ID 21-003. PI: Edward (Ted) Wilcox. UML FNI, December 2020. Tested as a pair with the 62087-305 LED."
+    },
+    {
+      "part_number": "62087-305",
+      "manufacturer": "Micropac",
+      "function": "Light Emitting Diode",
+      "technology": "GaAs",
+      "lot_date_code": "2018",
+      "sample_size": 12,
+      "tid": [],
+      "see": [],
+      "dd": [
+        {
+          "proton_fluence_p_cm2": null,
+          "proton_energy_mev": null,
+          "neutron_fluence_n_cm2": 455000000000.0,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "All monitored parameters (not enumerated on the poster)",
+          "degradation": "No degradation noted to 4.55e11 n/cm2, the highest fluence applied; unbiased during irradiation",
+          "source_quotes": [
+            {
+              "quote": "No degradation noted to 4.55 x 1011 n/cm2",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "flags": [
+        "The neutron energy is not stated (UML Fast Neutron Irradiation Facility); neutron_energy_mev is null for that reason.",
+        "Devices were UNBIASED during irradiation.",
+        "No degradation at the only fluence reported - a stopping point, not a degradation level.",
+        "The poster reports no TID or SEE result for this part."
+      ],
+      "notes": "REAG ID 21-004. PI: Edward (Ted) Wilcox. UML FNI, December 2020. Companion part to the 61055-305 phototransistor."
+    },
+    {
+      "part_number": "80SCLQ060SCS",
+      "manufacturer": "International Rectifier",
+      "function": "Schottky Diode",
+      "technology": "Si",
+      "lot_date_code": "1839",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEB",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 42.7,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 42.7,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": 61.5,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "TAMU 25 MeV/amu tune, Xe at normal incidence, LET 42.7 MeV-cm2/mg, ion range 220 um, fluence 1e7/cm2, reverse voltage Vr = 61.5 V. No single-event burnout.",
+          "source_quotes": [
+            {
+              "quote": "SEB LETth > 42.7 (Vr: 61.5 V, 25 MeV/amu Xe, normal incidence, range: 220 um, fluence: 1x107/cm2)",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 60.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-06,
+          "xs_at_let_mev_cm2_mg": 60.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": 65.0,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "TAMU, Xe at normal incidence THROUGH BEAM DEGRADERS to raise the LET to 60 MeV-cm2/mg (ion range reduced to 88 um), fluence 1e6/cm2, reverse voltage Vr = 65 V. No single-event burnout.",
+          "source_quotes": [
+            {
+              "quote": "SEB LETth > 60 (Vr: 65 V, 25 MeV/amu Xe, normal incidence with beam degraders, range: 88 µm, fluence: 1x106/cm2). [9]",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Limiting cross sections (1e-7 and 1e-6 cm2) are derived as 1/fluence from the two zero-event runs; they are not printed on the poster.",
+        "The two records are separate BIAS points (Vr = 61.5 V and Vr = 65 V) as well as separate LETs, so the higher-LET bound is not simply a superset of the lower-LET one - the SOA point differs.",
+        "Voltage was not swept at fixed LET, so no vds_threshold_volts can be given; vds_volts holds the reverse voltage at which each bound was demonstrated.",
+        "The 60 MeV-cm2/mg run used beam degraders, cutting the ion range to 88 um; whether that range is sufficient for the diode's sensitive depth is not addressed on the poster."
+      ],
+      "notes": "REAG ID 20-007. PI: Edward (Ted) Wilcox. TAMU heavy ion, December 2020. Full report reference [9], NEPP-TR-2020-Wilcox-NASA-TM-TR-20-007."
+    },
+    {
+      "part_number": "ACPL-785E",
+      "manufacturer": "Avago",
+      "function": "Analog Isolation Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "1649",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "Heavy ion testing at Brookhaven's NASA Space Radiation Laboratory (NSRL), December 2020. With a DC input the largest observed transient was 5 V in amplitude and 40 us in duration. With a square-wave input a varied response was seen, including delays in one and/or both output channels. No destructive SEEs.",
+          "source_quotes": [
+            {
+              "quote": "No destructive SEEs or SETs observed. Largest observed transisent was 5V, 40µs with a DC input. A varied response was seen using an input square wave including delays in one and/or both output channels. [10]",
+              "page": 1
+            }
+          ],
+          "set_amplitude_volts": 5.0,
+          "set_duration_us": 40.0
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "INTERNAL CONTRADICTION in the one-line result: 'No destructive SEEs or SETs observed' is immediately followed by 'Largest observed transient was 5V, 40us with a DC input'. Transients clearly WERE observed; the most likely reading is that no transient exceeded the application's SET criterion. Both readings are recorded here and the record is low confidence.",
+        "No LET, no fluence and no cross section are given for this part anywhere on the poster - only the transient amplitude and width. NSRL delivers high-energy heavy ions but no ion or energy is named.",
+        "The delays seen in one or both output channels with a square-wave input are a distinct failure signature from the amplitude transient, with no numeric characterisation.",
+        "Data are in reference [10] (Ryder et al., 'Single Event Effects Testing of a Vertical Optocoupler with Unmodified Packaging', REDW 2021)."
+      ],
+      "notes": "REAG ID 17-047. PI: Michael J. Campola. NSRL heavy ion, December 2020."
+    },
+    {
+      "part_number": "AD9814",
+      "manufacturer": "Analog Devices",
+      "function": "Analog Processor",
+      "technology": "CMOS",
+      "lot_date_code": "1531A",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 16.3,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Low dose rate (LDR) gamma at the GSFC Radiation Effects Facility, MIL-STD-883 Test Method 1019.9. All parameters tested remained within specification up to the highest level applied.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            2600.0
+          ],
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "TID LDR, All parameters tested remained within specification up to 16.3 krad(Si).",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "16.3 krad(Si) is a stopping point, not a failure level - no parameter went out of specification.",
+        "'LDR' is not quantified for this part; the poster states only that gamma dose rates used across the whole campaign were between 10 mrad(Si)/s and 2.6 krad(Si)/s. dose_rate_rad_s is therefore null and the campaign-wide span is recorded in dose_rate_range_rad_s.",
+        "Bias conditions during irradiation are not stated for this part.",
+        "The poster reports no SEE or DDD result for this part."
+      ],
+      "notes": "REAG ID 19-051. PI: Megan C. Casey. GSFC gamma, September 2020."
+    },
+    {
+      "part_number": "ADG201",
+      "manufacturer": "Analog Devices",
+      "function": "Analog CMOS Switch (quad SPST)",
+      "technology": "CMOS",
+      "lot_date_code": "1635",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 75.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "TAMU 25 MeV/amu Xe at 45 degrees (effective LET 75 MeV-cm2/mg), fluence 1e7/cm2, VDD = 16.5 V, case temperature 90 C - i.e. worst-case bias and temperature. No single-event latchup.",
+          "source_quotes": [
+            {
+              "quote": "SEL LETth > 75 (VDD: 16.5 V, Temp: 90 °C, 25 MeV/amu Xe at 45 degrees, fluence: 1x107/cm2). [11]",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Only ONE sample was tested (sample size 1), which is thin evidence for a no-latchup claim.",
+        "Limiting cross section 1e-7 cm2 derived as 1/fluence from the zero-event run; not printed on the poster.",
+        "Bound demonstrated at elevated bias (16.5 V) and elevated temperature (90 C), which is the correct worst case for SEL.",
+        "The poster reports no TID or DDD result for this part."
+      ],
+      "notes": "REAG ID 21-002. PI: Edward (Ted) Wilcox. TAMU heavy ion, December 2020. Full report reference [11]."
+    },
+    {
+      "part_number": "DS25BR100",
+      "manufacturer": "Texas Instruments",
+      "function": "LVDS Buffer (COTS)",
+      "technology": "BiCMOS / CMOS",
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 21.3,
+          "let_threshold_upper_mev_cm2_mg": 30.8,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.18e-06,
+          "xs_at_let_mev_cm2_mg": 42.7,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "TAMU 25 MeV/amu tune. Three tests to a total of 5e6/cm2 at LET 21.3 MeV-cm2/mg and ambient temperature produced NO latchup; at LET 30.8 and ambient temperature SEL WAS observed, bracketing the threshold. The cross section 2.18e-6 cm2 is the average over four runs at LET 42.7 (Xe, 220 um range) for which fluence-to-failure was recorded, at ambient temperature and nominal 3.3 V. Latchup was detected as the supply current jumping to the 500 mA hardware compliance limit.",
+          "source_quotes": [
+            {
+              "quote": "SEL Observed: 20 < LETth < 31 MeV-cm2/mg.",
+              "page": 1
+            },
+            {
+              "quote": "The DS25BR100 was first irradiated with 42.7 MeVcm2/mg Xe, with a range of 220 µm in silicon. At ambient temperature and nominal voltage (3.3 V), single-event latchup was observed. The power supply current jumped to the hardware limit of 500 mA (see Fig 2). This was repeated on several runs and several devices, and for the four runs on which fluence-to-failure was noted, the average cross-section was 2.18x10-6cm2.",
+              "page": 1
+            },
+            {
+              "quote": "Finally, at an LET of 21.3 MeVcm2/mg, three tests to a total of 5x106/cm2 at ambient temperature did not result in any single-event latchup, but time did not allow for additional testing at elevated temperature.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 60.4,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "A sample heated to 85 C and exposed to more than 1e7/cm2 at an effective LET of 60.4 MeV-cm2/mg (achieved with beam degraders): single-event latchup was again observed, limited by the 500 mA supply compliance. No parts were catastrophically damaged during this phase.",
+          "source_quotes": [
+            {
+              "quote": "A sample was heated to 85°C and exposed to greater than 1x107/cm2 at an effective LET of 60.4 MeVcm2/mg by use of beam degraders to reduce energy. Single-event latchup was again observed, limited by the 500mA power supply compliance. No parts were catastrophically damaged during this phase of testing.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 30.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "At LET 30.8 MeV-cm2/mg and ambient temperature SEL was observed; after one test to 2.3e6/cm2 the device was CATASTROPHICALLY DESTROYED and could not be restored to functionality (current remained high). This is the destructive outcome behind the table's 'Parts failed catastrophically'.",
+          "source_quotes": [
+            {
+              "quote": "At an LET of 30.8 MeVcm2/mg and ambient temperature, SEL was observed. After one test to 2.3x106/cm2, the device was catastrophically destroyed and could not be restored to functionality (current remained high).",
+              "page": 1
+            },
+            {
+              "quote": "Parts failed catastrophically.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "SEU was a secondary objective. Many runs were obscured by SEL producing a near-infinite number of recorded errors. The poster states that no clear cross-section versus LET curve is possible from the limited dataset.",
+          "source_quotes": [
+            {
+              "quote": "Single-event upset data was a secondary objective of this test. Many runs were obscured by SEL that caused a near-infinite number of errors to be recorded. No clear cross-section vs LET curve is possible from the limited dataset, but it may be useful in understanding the relative magnitude of possible errors from this device (see test report).",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The summary table gives the SEL bracket as '20 < LETth < 31' while the discussion gives the actual measured points as 21.3 (no SEL) and 30.8 (SEL). The discussion's measured points are recorded; the table's rounded 20-31 is the same result.",
+        "The 2.18e-6 cm2 cross section was measured at LET 42.7, well above the threshold, and averaged over only four runs; it is not a saturation value and no plateau was demonstrated.",
+        "SEL is destructive for this part at LET 30.8 and ambient temperature (one device destroyed after 2.3e6/cm2) but was NON-destructive at LET 60.4 and 85 C. The destructive/non-destructive distinction does not follow LET monotonically, which the poster does not explain.",
+        "Testing at 21.3 MeV-cm2/mg was done only at ambient temperature - 'time did not allow for additional testing at elevated temperature' - so the lower bracket edge is NOT established at the worst-case temperature and the true threshold may be below 21.3.",
+        "No SEU cross section can be extracted: the poster explicitly says no clear cross-section versus LET curve is possible.",
+        "Testing was done both with all three evaluation-board devices in series (only one buffer actively irradiated) and with individual devices isolated, to confirm the attached buffers were not influencing the result."
+      ],
+      "notes": "REAG ID 20-016. PI: Edward (Ted) Wilcox. TAMU heavy ion, December 2020. Highest nominal LET available was 42.7 MeV-cm2/mg (25 MeV/amu Xe); higher effective LETs were reached with beam degraders. Worst-case SEL conditions targeted VDD = 3.6 V with case temperature above 85 C. Figure 1 shows the COTS evaluation board; Figure 2 shows the supply-current spike."
+    },
+    {
+      "part_number": "JANS2N2222",
+      "manufacturer": "Semicoa",
+      "function": "NPN Bipolar Transistor",
+      "technology": "Bipolar",
+      "lot_date_code": "2013, 2006, 2006A",
+      "sample_size": 22,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "LDC 2013 (REAG ID 20-012), 22 parts: all within specification at 20 krad(Si); hFE3 below specification at 30 krad(Si), minimum gain observed 94. Low dose rate gamma at GSFC.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            2600.0
+          ],
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "TID LDR, All parts within specification at 20 krad(Si) hFE3 below specification at 30 krad(Si) (minimum gain observed: 94)",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "LDC 2006 (REAG ID 20-013), 22 parts: all within specification at 20 krad(Si); hFE3 below specification at 30 krad(Si), minimum gain observed 96. Low dose rate gamma at GSFC.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            2600.0
+          ],
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "TID LDR, All parts within specification at 20 krad(Si) hFE3 below specification at 30 krad(Si) (minimum gain observed: 96)",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "LDC 2006A (REAG ID 20-014), 22 parts: all within specification at 20 krad(Si); hFE3 below specification at 30 krad(Si), minimum gain observed 91. Low dose rate gamma at GSFC.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            2600.0
+          ],
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "TID LDR, All parts within specification at 20 krad(Si) hFE3 below specification at 30 krad(Si) (minimum gain observed: 91)",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "hFE3 (forward current gain at the third measurement condition) is the only parameter reported out of specification; the measurement condition behind 'hFE3' is not defined on the poster.",
+        "'LDR' is not quantified for this part; the campaign-wide gamma dose-rate span (10 mrad(Si)/s to 2.6 krad(Si)/s) is recorded in dose_rate_range_rad_s instead.",
+        "The poster reports no SEE or DDD result for this part.",
+        "Three separate lot date codes of the same part number were tested with near-identical results; they are merged into one parts[] entry, with the lot stated in each tid[] condition."
+      ],
+      "notes": "REAG IDs 20-012 (LDC 2013), 20-013 (LDC 2006) and 20-014 (LDC 2006A). PI: Edward (Ted) Wilcox. GSFC gamma, January 2021. 22 samples per lot. Lot-to-lot spread in minimum surviving gain is small: 91, 94 and 96."
+    },
+    {
+      "part_number": "LP2951",
+      "manufacturer": "Texas Instruments",
+      "function": "Adjustable micropower Voltage Regulator (input up to 30 V, fixed or adjustable output)",
+      "technology": "Bipolar",
+      "lot_date_code": "1911A",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 2.5,
+          "bound": "between",
+          "failed_at_krad": 5.9,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Output voltage below specification, parts BIASED AT 5 V during irradiation (3 DUTs). Low dose rate gamma at the GSFC gamma chamber, MIL-STD-883 TM 1019.9. See Figure 3.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            2600.0
+          ],
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Output voltage went below specification between 2.5 and 5.9 krad(Si) when biased with 5 V (see Fig. 3) and between 5.9 and 7.5 krad(Si) when biased with 3.3 V.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 5.9,
+          "bound": "between",
+          "failed_at_krad": 7.5,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Output voltage below specification, parts BIASED AT 3.3 V during irradiation (3 DUTs). Low dose rate gamma at GSFC.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            2600.0
+          ],
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Output voltage went below specification between 2.5 and 5.9 krad(Si) when biased with 5 V (see Fig. 3) and between 5.9 and 7.5 krad(Si) when biased with 3.3 V.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 8.5,
+          "bound": "between",
+          "failed_at_krad": 12.4,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Ground current above specification, measurement conditions 5 V and IL = 100 mA.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            2600.0
+          ],
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Ground current (with conditions 5 V and IL = 100 mA) went above specification between 8.5 and 12.4 krad(Si) and (with conditions 3.3 V and IL = 100 mA) between 8.5 and 10.8 krad(Si).",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 8.5,
+          "bound": "between",
+          "failed_at_krad": 10.8,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Ground current above specification, measurement conditions 3.3 V and IL = 100 mA.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            2600.0
+          ],
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Ground current (with conditions 5 V and IL = 100 mA) went above specification between 8.5 and 12.4 krad(Si) and (with conditions 3.3 V and IL = 100 mA) between 8.5 and 10.8 krad(Si).",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 10.8,
+          "bound": "between",
+          "failed_at_krad": 12.4,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Load regulation above specification, measurement conditions 3.3 V and IL = 100 mA.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            2600.0
+          ],
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "The load regulation (with conditions 5 V and IL = 100 mA) went above specification between 12.4 and 14 krad(Si) and 10.8 and 12.4 krad(Si) with the conditions 3.3 V and IL = 100 mA.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 12.4,
+          "bound": "between",
+          "failed_at_krad": 14.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Load regulation above specification, measurement conditions 5 V and IL = 100 mA.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            2600.0
+          ],
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "The load regulation (with conditions 5 V and IL = 100 mA) went above specification between 12.4 and 14 krad(Si) and 10.8 and 12.4 krad(Si) with the conditions 3.3 V and IL = 100 mA.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 14.0,
+          "bound": "between",
+          "failed_at_krad": 16.3,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Load regulation above specification for the UNBIASED parts (2 DUTs), measurement conditions 3.3 V and IL = 75 mA. All other parts stayed within specification for this parameter/condition.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            2600.0
+          ],
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "The load regulation for the unbiased parts also went above specification (for conditions 3.3 V and IL = 75 mA) between 14 and 16.3 krad(Si), but all of the other parts stayed in specification.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 16.3,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All remaining measured specifications (i.e. every parameter other than output voltage, load regulation and ground current) stayed within specification up to the highest level applied, 16.3 krad(Si).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            2600.0
+          ],
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All remaining measured specifications stayed within specification up to 16.3 krad(Si).",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Sample bookkeeping is internally inconsistent: 'Eight parts were irradiated with two used as controls' followed by '3 biased at 5 V, 3 biased at 3.3 V, and the remaining two unbiased' - that accounts for 8 irradiated parts with no controls left over. Sample size recorded as 8 per Table III.",
+        "Bias during irradiation is load-bearing and must not be collapsed: output voltage fails at 2.5-5.9 krad(Si) at 5 V bias but at 5.9-7.5 krad(Si) at 3.3 V bias.",
+        "The MEASUREMENT conditions (5 V or 3.3 V, IL = 100 mA or 75 mA) are distinct from the IRRADIATION bias. For load regulation and ground current the poster gives measurement conditions; which irradiation-bias group each applies to is stated only for the unbiased load-regulation entry.",
+        "'LDR' is not quantified for this part; the campaign-wide gamma dose-rate span (10 mrad(Si)/s to 2.6 krad(Si)/s) is recorded in dose_rate_range_rad_s.",
+        "The Table III summary and the discussion text give the same numbers, so there is no contradiction here - but the table omits the 'minimum gain'-style detail and the discussion omits the reference to Fig. 3.",
+        "This is the most TID-sensitive part on the poster: first out-of-specification parameter at 2.5-5.9 krad(Si).",
+        "The poster reports no SEE or DDD result for this part."
+      ],
+      "notes": "REAG ID 19-049. PI: Megan C. Casey. GSFC gamma chamber, August 2020, low dose rate to 16.3 krad(Si). Figure 3 plots output voltage against total dose for the control, 5 V-biased, 3.3 V-biased and unbiased groups with specification minimum and maximum lines. Datasheet reference [15]."
+    },
+    {
+      "part_number": "MAX4651EUE",
+      "manufacturer": "Maxim Semiconductor",
+      "function": "Quad SPST CMOS Analog Switch",
+      "technology": "CMOS",
+      "lot_date_code": "1831",
+      "sample_size": 12,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "HIGH dose rate (HDR) gamma at GSFC, MIL-STD-883 TM 1019.9. All parameters tested remained within specification up to the highest level applied.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            2600.0
+          ],
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "TID HDR, All parameters tested remained within specification up to 50 krad(Si). [12]",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "50 krad(Si) is a stopping point, not a failure level.",
+        "HIGH dose rate only - no low-dose-rate comparison, so no ELDRS statement is possible (though this is a CMOS part, where ELDRS is not the usual concern).",
+        "'HDR' is not quantified; the campaign-wide gamma dose-rate span (10 mrad(Si)/s to 2.6 krad(Si)/s) is recorded in dose_rate_range_rad_s.",
+        "Bias during irradiation is not stated.",
+        "The poster reports no SEE or DDD result for this part."
+      ],
+      "notes": "REAG ID 21-001. PI: Edward (Ted) Wilcox. GSFC gamma, February 2021. Full report reference [12], Osheroff and Wilcox, 'Total Ionizing Dose Test Report MAX4651 Quad SPST Analog Switch'."
+    },
+    {
+      "part_number": "QI-SWIR-VGA15XS",
+      "manufacturer": "Semi Conductor Devices (SCD)",
+      "function": "SWIR camera module",
+      "technology": "InGaAs / CMOS",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 17.7,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "HIGH dose rate (HDR) gamma at GSFC. All parameters tested remained within specification up to the highest level applied.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.01,
+            2600.0
+          ],
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "TID HDR, All parameters tested remained within specification up to 17.7 krad(Si).",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "MANUFACTURER UNCERTAIN. The poster is a multi-column layout and the manufacturer cell for this row extracts as the fragments 'Semi', 'Conductor', 'Devices' interleaved with neighbouring columns. 'Semi Conductor Devices' (SCD) is the reading recorded; it could not be confirmed from the text layer.",
+        "Only ONE unit was tested (sample size 1) - a camera module, i.e. a multi-component assembly, so a module-level 'within specification' statement does not localise the sensitivity to any component.",
+        "17.7 krad(Si) is a stopping point, not a failure level. The odd non-round value suggests the test ended on a schedule rather than at a planned level.",
+        "'HDR' is not quantified; the campaign-wide gamma dose-rate span is recorded in dose_rate_range_rad_s.",
+        "The poster reports no SEE or DDD result for this part."
+      ],
+      "notes": "REAG ID 20-008. PI: Megan C. Casey. GSFC gamma, September 2020."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 12 parts; 12 parts[] entries emitted - counts agree. Table III has 12 device rows, but the JANS2N2222 row covers three separate lot date codes (2013, 2006, 2006A) with separate REAG IDs and separate results; those are merged into one entry with three tid[] records, one per lot.",
+      "This is a single-page NSREC Data Workshop poster. Only two parts (DS25BR100 and LP2951) have a discussion section; the other ten are one-line Table III summaries. Every result digests a separate full test report available at radhome.gsfc.nasa.gov and nepp.nasa.gov.",
+      "Gamma dose rates are given only as a campaign-wide range (10 mrad(Si)/s to 2.6 krad(Si)/s) with each part labelled 'LDR' or 'HDR'. No part has a stated numeric dose rate, so dose_rate_rad_s is null throughout and dose_rate_range_rad_s carries the campaign span - this is a document limitation, not an extraction gap.",
+      "The neutron DDD tests (61055-305 and 62087-305) give no neutron energy or spectrum, so neutron_energy_mev is null for both.",
+      "The 22FDX electron SEU result has no schema home for the electron energy on a see[] record; the 130 keV - 1.6 MeV range is carried in the condition text and in flags[].",
+      "The poster lists laser SEE testing among its facilities but reports no laser result for any part, so no laser_pulse_energy_pj value appears anywhere in this extraction.",
+      "All tests were performed between March 2020 and February 2021 (the Abstract says February 2020 through February 2021 in one place and March 2020 in another - a one-month internal inconsistency in the document)."
+    ],
+    "parts_claimed_by_index": 12
+  }
+}

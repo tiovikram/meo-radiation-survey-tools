@@ -1,0 +1,119 @@
+{
+  "document": {
+    "reference": "tid/PPM-92-237.pdf",
+    "title": "Radiation Report GGS/WIND/3D PLASMA Project, Part No. SNJ54HC4066J (Control No. 6301)",
+    "date": "1992-09-18",
+    "document_number": "PPM-92-237",
+    "authors": [
+      "K. Sahu"
+    ],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC",
+    "modality": "scanned",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "SNJ54HC4066J",
+      "manufacturer": "Texas Instruments",
+      "function": "Quad Analog Switch",
+      "technology": "CMOS",
+      "lot_date_code": "9031A",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated under bias (Figure 1: VCC = 12 V +/-10%, VCC/2 = 6 V, switches 1 and 2 ON, switches 3 and 4 OFF, Iswitch 3 mA max). ICCH specification limit 40 uA exceeded by five parts, maximum reading 122 uA.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.021,
+            0.066
+          ],
+          "annealing": "168 h at 25 C under bias; parametrically all parts showed no significant recovery",
+          "source_quotes": [
+            {
+              "quote": "However, after 5 krads of exposure five parts exceeded the maximum specification limit of 40 uA for ICCH with a maximum reading of 122 uA.",
+              "page": 2
+            },
+            {
+              "quote": "Upon further irradiation to 10 krads the ICCH parameter continued to degrade with all six irradiated parts exceeding the specification limit.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 15.0,
+          "bound": "between",
+          "failed_at_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional test FUNCT 1 at VCC = 2.0 V, VIL 0.0 V, VIH 1.5 V, 1 MHz. Three of six parts failed after 20 krad (Table IV row FUNC1: 'Pass' at 15 krad, '3 Fail' at 20 krad).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.021,
+            0.066
+          ],
+          "annealing": "168 h at 25 C under bias; the three functional failures showed NO recovery",
+          "source_quotes": [
+            {
+              "quote": "After 20 krads of exposure three parts failed functionally at 2 V, however, all parts passed functionally at 4.5 V and 9 V. The three functional failures were accompanied by ICCH and ICCL readings over 8 mA.",
+              "page": 2
+            },
+            {
+              "quote": "After 168 hours of annealing at 25°C under bias, the three functional failures showed no recovery.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional tests FUNCT 2 (VCC = 4.5 V) and FUNCT 3 (VCC = 9.0 V) at 1 MHz; all six irradiated parts passed at 20 krad, the highest dose delivered.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.021,
+            0.066
+          ],
+          "annealing": "168 h at 25 C under bias; functional testing at 4.5 V and 9 V was NOT repeated after annealing due to ATE problems",
+          "source_quotes": [
+            {
+              "quote": "After 20 krads of exposure three parts failed functionally at 2 V, however, all parts passed functionally at 4.5 V and 9 V.",
+              "page": 2
+            },
+            {
+              "quote": "3/ Functional testing at 4.5 V and 9 V was not performed after the annealing step due to ATE problems.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SAMPLE-COUNT CONTRADICTION: the narrative says 'four parts were irradiated under bias ... and one part was used as a control sample', but Table I lists six radiation samples (S/N 69, 80, 81, 82, 83, 84) and two controls (S/N 70, 203), and Table IV Note 1 says the statistics cover 'the six parts irradiated'. Six is used here.",
+        "dose_rate_range_rad_s [0.021, 0.066] is CONVERTED from the stated 74-238 rads/hour. Table II per-step rates: 238, 74, 115 and 119 rads/hour. No single effective rate is stated, so dose_rate_rad_s is null.",
+        "The functional result is STRONGLY VOLTAGE DEPENDENT: failure at VCC = 2.0 V but passing at 4.5 V and 9.0 V at the same 20 krad step. Recorded as two separate entries; they must not be merged or averaged.",
+        "Control sample S/N 70 exceeded the ICCH specification limit at every electrical step, including pre-irradiation - a control that was out of spec throughout.",
+        "Specification limits are the manufacturer's; no post-irradiation limits existed. Table III comment (5) notes the ISON leakage limits were set at 10 uA rather than the datasheet limits and 'should be used to detect any drift only'.",
+        "Testing stopped at 20 krad; the 4.5 V / 9 V functional 'at_least 20 krad' is a stop-point, not a demonstrated ceiling.",
+        "This is a SCANNED document with no text layer; all quotes were transcribed by eye from the page images."
+      ],
+      "notes": "ICCH degraded catastrophically: mean 15.87 uA pre-rad, 81.50 uA at 5 krad, 184.52 uA at 10 krad, 305.77 uA at 15 krad and about 1.02e4 uA (10 mA) at 20 krad against a 40 uA limit. R_ON_1 also rose from 93.89 to 116.71 Ohm (limit 220) and R_ON_2 from 40.06 to 45.50 Ohm (limit 120). Annealing produced no meaningful recovery in any parameter."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

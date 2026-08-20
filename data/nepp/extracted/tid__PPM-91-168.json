@@ -1,0 +1,94 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-168.pdf",
+    "title": "Radiation Report on SMEX Common Buy Part No. FRL130R3",
+    "date": "1991-03-15",
+    "document_number": "PPM-91-168",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC; parts irradiated and annealed under bias, electrical measurements off-site at 25 C",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "FRL130R3",
+      "manufacturer": "Harris",
+      "function": "N-Channel Power MOSFET",
+      "technology": "NMOS",
+      "lot_date_code": "C9021",
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 300.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Seven of the eight irradiated parts passed EVERY electrical test through the maximum cumulative dose of 300 krad(Si) with no significant degradation in any parameter: BVDSS (100 V min at VGS = 0, ID = 1 mA), VGS(th) (2-4 V at VGS = VDS, ID = 1 mA), IGSSF (100 nA max at VGS = 20 V), IGSSR (-100 nA at VGS = -20 V), IDSS (25 uA max at VGS = 0, VDS = 100 V), VDS(on) (1.51 V max at VGS = 10 V, ID = 8 A pulsed) and RDS(on) (180 mohm max at VGS = 10 V, ID = 5 A pulsed, 300 us pulse). Irradiation bias per Fig. 1: VDS = 80 Vdc through a 10 kohm 1/2 W resistor with the gate tied to the source (VGS = 0), i.e. OFF-state bias.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.4167, 1.389],
+          "annealing": "96 h and 168 h at 25 C under bias after the 100 krad step, before continuing to 200 and 300 krad",
+          "source_quotes": [
+            {"quote": "All parts except one passed all tests on irradiation up to 300 krads without any significant degradation in any of the electrical parameters.", "page": 2},
+            {"quote": "VBDSS  V  100  - | Initials 100.1 0 | 50: 100.1 0 | 100: 100.1 0 | 96 hrs: 100.1 0 | 168 hrs: 100.1 0 | 200: 100.1 0 | 300: 100.1 0   (Table IV)", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "bound": "failed_at",
+          "failed_at_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "PART SN 203 ONLY: RDS(on), VGS = 10 V, ID = 5 A pulsed (300 us pulse width), specification limit 180.0 mohm maximum. SN 203 read 192.0 mohm at 50 krad and 180.8 mohm at 100 krad - both above the limit - then PASSED all subsequent tests on irradiation to 200 and 300 krad(Si). The value_krad of 300 records that this same part ultimately passed at 300 krad; the failure occurred transiently at 50 and 100 krad.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.4167, 1.389],
+          "annealing": "96 h and 168 h at 25 C under bias after 100 krad; SN 203 passed all tests thereafter",
+          "source_quotes": [
+            {"quote": "The failing part (SN 203) exceeded the specification limit of RDS on at 50 and 100 krads (the readings were 192.0 mOhm and 180.8 mOhm, respectively, against the specification limit of 180.0 mOhm), and exceeded the specification limit of VDS on at 50 krads (the reading was 1.56V against the specification limit of 1.51V). However, SN 203 passed all subsequent tests on irradiation to 300 krads.", "page": 2},
+            {"quote": "7 | RDS(ON) | VGS=10V, ID=5A, PULSED* | .180 | ohm | 3421   (Table III, Electrical Characteristics of FRL130R3; * t_pulse = 300 uS)", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "bound": "failed_at",
+          "failed_at_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "PART SN 203 ONLY: VDS(on), VGS = 10 V, ID = 8 A pulsed (300 us pulse width), specification limit 1.51 V maximum. SN 203 read 1.56 V at 50 krad, above the limit, then passed at 100 krad and at every subsequent level to 300 krad(Si).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.4167, 1.389],
+          "annealing": "96 h and 168 h at 25 C under bias after 100 krad; SN 203 passed all tests thereafter",
+          "source_quotes": [
+            {"quote": "and exceeded the specification limit of VDS on at 50 krads (the reading was 1.56V against the specification limit of 1.51V). However, SN 203 passed all subsequent tests on irradiation to 300 krads.", "page": 2},
+            {"quote": "6 | VDS(ON) | VGS=10V, ID=8A, PULSED* | 1.51 | V | 3405   (Table III)", "page": 5}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "NON-MONOTONIC RESULT that an auditor must see: the single failing part (SN 203) exceeded RDS(on) and VDS(on) limits at 50 krad, exceeded RDS(on) again at 100 krad, and then PASSED every test at 200 and 300 krad. A part that fails at a lower dose and passes at a higher one is more consistent with measurement variability or a marginal contact than with real radiation damage, but the document offers no explanation. Both readings were marginal (192.0 vs 180.0 mohm; 1.56 vs 1.51 V).",
+        "Because of that non-monotonicity, the SN 203 entries use bound 'failed_at' with value_krad 300 and failed_at_krad 50; they are NOT a between-style bracket, because the part did not stay failed above 50 krad.",
+        "Table IV is a low-contrast scan with shaded cells; the per-parameter means are only partly legible. Only the BVDSS row (100.1 V flat at every level) was transcribed with confidence. The RDS(on) and VDS(on) mean rows appear to hover near 165-174 mohm and 1.36-1.42 V respectively across all levels, i.e. inside the 180 mohm / 1.51 V limits, consistent with the narrative, but those digits are not certain and no entry rests on them.",
+        "Table IV reports MEANS AND STANDARD DEVIATIONS over the eight irradiated parts, so the SN 203 failures (192.0 mohm, 1.56 V) are individual-part readings quoted only in the narrative and are averaged away in the table.",
+        "Dose rate varied by more than 3x: 2.5 krad/hour for the 50 and 100 krad steps, 1.5 krad/hour at 200 and 5.0 krad/hour at 300 (Table II). Recorded as a range. The narrative's 'between 1.5 - 5.0 krads/hour' omits the 2.5 krad/hour steps but spans them.",
+        "Only two dose steps (50 and 100 krad) preceded the anneal, so there is no resolution below 50 krad; the part's actual parametric onset dose could be anywhere below 50 krad.",
+        "The 200 and 300 krad exposures followed 96 h and 168 h biased anneals at 25 C, so those levels are not a clean continuation of the pre-anneal dose sequence.",
+        "THIS IS A POWER MOSFET BUT NO SEE TESTING WAS PERFORMED - no SEGR, no SEB, no SOA (Vds, Vgs) versus LET table. Only total dose. A null see[] here means 'not tested in this document', not 'immune'.",
+        "Bias during irradiation was off-state only (VDS = 80 Vdc, VGS = 0). No on-state or negative-gate-bias irradiation was performed, and TID response of power MOSFETs is strongly gate-bias dependent, so this result does not cover other bias conditions.",
+        "Table III carries handwritten annotations including 'DELTA LIMITS' (blank) and a reference to 'attached memo on 01-03-91' for the 300 us pulse width; that memo is not included in this document.",
+        "Scanned document; all values transcribed visually."
+      ],
+      "notes": "10 parts: SNs 202-209 irradiated under bias (8 parts), SNs 200 and 201 held as unirradiated controls which remained constant throughout. Dose steps 50 and 100 krad(Si), then 96 h and 168 h anneals at 25 C under bias, then further irradiation to 200 and 300 krad(Si) cumulative. Part is a SMEX Common Buy item, control number 1635, 203 procured, TO-205A package."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

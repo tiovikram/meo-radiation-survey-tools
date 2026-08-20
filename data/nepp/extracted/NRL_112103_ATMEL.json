@@ -1,0 +1,108 @@
+{
+  "document": {
+    "reference": "NRL_112103_ATMEL.pdf",
+    "title": "Pulsed Laser Test of Atmel Chip",
+    "date": "2003-11-21",
+    "document_number": null,
+    "authors": ["Stephen Buchner", "Elionex Rodriguez"],
+    "test_facility": "Pulsed Laser SEE Facility, Naval Research Laboratory, Washington DC",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "TSS901E",
+      "manufacturer": "Atmel (part marked Dornier / TSS901EMA-E / SMCS332 / 0013Z24429H)",
+      "function": "SpaceWire protocol ASIC (SMCS332), 3 links",
+      "technology": null,
+      "lot_date_code": "0013Z24429H",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Pulsed laser, 1 ps pulses at 590 nm, 10 Hz-1 kHz rate, 20X lens giving ~10 um spot; SpaceWire link at ~2 Mbps, 1 kbit packets; data miscompares identified by parity checks, no halt in communications; observed both inside and outside the PLL",
+          "source_quotes": [
+            {
+              "quote": "Miscompares identified by parity checks that do not cause a halt in communications. The identity of the link in which the miscompare occurred was written to a log file.",
+              "page": 4
+            },
+            {
+              "quote": "All three types of errors occurred in the PLL and outside the PLL.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Pulsed laser, 590 nm, ~10 um spot; link errors - a link is disconnected causing loss of communications, restorable by software 'Reset' and 'Start'; and system crashes stopping communications. Crashes were the only effect seen in the PLL when pulse energy was lowered to just above threshold.",
+          "source_quotes": [
+            {
+              "quote": "Link Errors, in which a link is disconnected resulting, in most cases, in a loss of communications that can be restored by software commands \"Reset\" and \"Start\".",
+              "page": 4
+            },
+            {
+              "quote": "Only crashes were observed in the PLL when the laser energy was lowered to just above threshold. There were no miscompares. This suggests that the PLL is the most sensitive part of the circuit, and that it causes only crashes, as would be expected if one considers that disruptions to the clock can have major effects.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Laser SET/SEE test: no numeric pulse-energy thresholds are reported anywhere in the document, so laser_pulse_energy_pj is null. Thresholds are described only qualitatively ('lowered to just above threshold').",
+        "The report states explicitly that laser threshold energies could not be converted to ion LET: 'Because of the size of the beam, it was impossible to compare the threshold energies with ion LETs.'",
+        "No cross-sections, event counts or fluence-equivalents are reported.",
+        "Test conditions acknowledged as non-ideal by the authors: 2 Mbps link rate vs 150 Mbps intended for SDO; packets contained no headers so control errors could not be evaluated.",
+        "Part identified in the index as TSS901E; the die label reads TSS901EMA-E."
+      ],
+      "notes": "Qualitative pulsed-laser SEE screen. Three failure modes observed: data miscompares (SEU), link losses and system crashes (SEFI). The PLL had the lowest laser-energy threshold and produced only crashes. No quantitative radiation data of any kind is reported."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Document contains no numeric radiation results. SEE records are emitted with all numeric fields null to record that the part WAS tested and which effects were observed, rather than emitting no records at all."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

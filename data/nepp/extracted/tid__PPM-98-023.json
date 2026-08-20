@@ -1,0 +1,92 @@
+{
+  "document": {
+    "reference": "tid/PPM-98-023.pdf",
+    "title": "Radiation Report on 28C256 (SEEQ/AMTEL) (LDC 9133)",
+    "date": "1998-07-16",
+    "document_number": "PPM-98-023",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source (GSFC), parts irradiated and annealed under bias",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "28C256",
+      "manufacturer": "SEEQ/AMTEL",
+      "function": "32k x 8 EEPROM",
+      "technology": "CMOS",
+      "lot_date_code": "9133",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 15.0,
+          "bound": "between",
+          "failed_at_krad": 25.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "W/R All Ones functional test (tests 100-130), VCC = 5 V, VIL = 0 V, VIH = 3 V, VOL = VOH = 1.5 V. Irradiated under bias per Fig. 1 (VCC = +5.0 V +/-0.5 V, VCC/2 = +2.5 V +/-0.25 V, R = 3.3 kohm). One part of four (SN 84) failed; the other three passed. Highest all-pass level was 15.0 krad(Si).",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": [0.0125, 0.163],
+          "annealing": "Failing part recovered fully after 168 h at 25 C under bias",
+          "source_quotes": [
+            {"quote": "All parts stayed within the specification limits for all tests through 20kRads. After 25kRads, one part failed the W/R All Ones Functional test. After annealing for 168 hours at 25°C the failing part recovered and all parts passed all functional and parametric tests.", "page": 1},
+            {"quote": "After the 25.0 kRad irradiation, SN 84 failed W/R All Ones functional tests. All parts passed all other tests.", "page": 1},
+            {"quote": "100-130 W/R All Ones              P/F                        P                        P               P               P                   P             P               P                 P                 P           3P/1F           P", "page": 7}
+          ]
+        },
+        {
+          "value_krad": 25.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All tests OTHER than W/R All Ones: Read Checkerboard, W/R All Zeros, W/R Checkerboard, and every parametric measurement (Icc1, Icc2, Icc3, IIH, IIL, IOZH, IOZL, VOH, VOL). All four irradiated parts passed at the maximum applied dose of 25.0 krad(Si), under the same Fig. 1 bias.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": [0.0125, 0.163],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "After the 25.0 kRad irradiation, SN 84 failed W/R All Ones functional tests. All parts passed all other tests.", "page": 1},
+            {"quote": "  340    Icc1                      mA      0       80       6.3         0.2       6.3     0.2     6.3     0.2     6.2      0.1        6.4      0.2     6.5     0.2     6.7      0.2      6.9      0.2      7.0    0.2     7.3   0.2     7.3    0.2", "page": 7}
+          ]
+        },
+        {
+          "value_krad": 25.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Post-anneal state at the same cumulative 25.0 krad(Si): after 168 hours at 25 C under bias, SN 84 recovered and ALL parts passed ALL functional and parametric tests. Same exposure as the two entries above, re-measured after annealing - not an additional independent dose.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": [0.0125, 0.163],
+          "annealing": "168 hours at 25 C under bias",
+          "source_quotes": [
+            {"quote": "After annealing the parts for 168 hours at 25°C, SN 84 recovered and passed the W/R All One functional test.", "page": 1},
+            {"quote": "After the 25.0 kRad irradiation, the parts were annealed under bias at 25°C and tested after 168 hours.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Dose-level contradiction: the executive summary twice cites '20 kRads' ('All parts stayed within the specification limits for all tests through 20kRads', 'All parts passed all tests up to 20 kRads') but NO 20 krad step exists. The dose schedule is 1.0, 2.0, 3.0, 4.5, 6.0, 10.0, 12.5, 15.0, 25.0 krad(Si). The highest all-pass level is therefore 15.0 krad(Si), which is what is recorded; 20 is an error in the source document.",
+        "Dose-rate contradiction, three-way: the cover memo says '0.048 kRads/hour (0.01 Rads/s)' - and 0.048 krad/h is actually 0.0133 rad/s, so that parenthetical is itself wrong. Table II lists per-step rates of 0.059, 0.088, 0.045, 0.147 and 0.588 krad/hour (= 0.0164, 0.0244, 0.0125, 0.0408, 0.163 rad/s) and computes an effective rate of 74.4 rad/hour = 0.02 rad/s over 14 days. dose_rate_rad_s = 0.02 (the stated effective rate) and dose_rate_range_rad_s = [0.0125, 0.163] (the per-step span) are both populated; the memo's 0.048 krad/h matches nothing.",
+        "The final 25.0 krad step ran at 0.588 krad/hour - more than 10x the rate of the first steps and 13x the step immediately before it. The single functional failure occurred at exactly this step, so the failure is confounded with a large dose-rate change.",
+        "Specification limits are the MANUFACTURER'S PRE-IRRADIATION data sheet limits; 'The manufacturer provided no post-irradiation limits at the time these tests were performed', and 'The manufacturer for this part guaranteed no radiation tolerance/hardness'. Pass/fail is therefore against unirradiated specs.",
+        "Only one part of four failed at 25 krad, so the tolerance is a 1-of-4 sample statistic, not a lot-qualified level. The document names 'W/R All Ones' as the radiation sensitive parameter.",
+        "No parametric drift approached a spec limit: the largest movement was Icc1 rising from 6.3 mA to 7.3 mA against an 80 mA maximum. No parametric tid[] entry is emitted for that reason.",
+        "The post-anneal entry describes the SAME 25 krad exposure re-measured after annealing, not a further 25 krad; it must not be counted as an independent finding.",
+        "Manufacturer is given as 'SEEQ/AMTEL' (probably Atmel); part number carries no manufacturer suffix."
+      ],
+      "notes": "5 samples: SN 80 control (unirradiated, remained constant throughout), SNs 81-84 irradiated under bias. Functional tests were Read Checkerboard, Write/Read Zeros, Write/Read Ones and Write/Read Checkerboard, with Write/Read Checkerboard repeated after the parametric tests so a checkerboard pattern was resident in memory during each irradiation step. Total irradiation campaign 06/25/98 to 07/09/98; post-anneal measurement 07/16/98. No SEE or displacement damage testing in this document."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

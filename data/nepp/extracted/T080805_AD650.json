@@ -1,0 +1,85 @@
+{
+  "document": {
+    "reference": "T080805_AD650.pdf",
+    "title": "Heavy Ion SEE test of AD650 from Analog Devices (Synopsis V1.0)",
+    "date": "2005-09-09",
+    "document_number": "T080805_AD650",
+    "authors": ["Christian Poivey", "Ray Ladbury", "Jim Forney"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility (15 MeV/amu tune)",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "AD650",
+      "manufacturer": "Analog Devices",
+      "function": "Voltage to Frequency Converter",
+      "technology": "2.5 um bipolar",
+      "lot_date_code": "0518A",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 107.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature, +/-10 V supplies, 4 V input; effective LETs to 107.8 MeV.cm2/mg (Xe at 60 deg); fluence 1e7 p/cm2 per run",
+          "source_quotes": [
+            {"quote": "During our experiment, no latchup events or other destructive conditions occurred, yielding a threshold LET for latchup > 107 MeV•cm2/mg.", "page": 3},
+            {"quote": "Test Temperature:     Room Temperature\nPower Supply Voltage: +/-10V\nInput Voltage: 4V", "page": 2}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 5.0e-3,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature, +/-10 V supplies, 4 V input, nominal output 80 kHz; scope triggered on output pulse widths outside +/-200 ns envelope",
+          "source_quotes": [
+            {"quote": "The LET threshold for transient is lower than 2.8 MeV•cm2/mg and the saturation cross section is approximately 5.0 x 10-3 cm2.", "page": 3},
+            {"quote": "Transients from the AD650 devices were encountered with all beams. An average cross section was determined for a given LET as the number of transient events observed divided by the total fluence of all the runs at that LET. The cross section results are presented in Figure 2.", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "SET threshold is an upper bound only: the lowest LET available (Ne, 2.8 MeV.cm2/mg) already produced transients, so no threshold was resolved.",
+        "Saturated cross-section 5.0e-3 cm2 is the document's own stated saturation value from the Fig. 2 curve; the text states it as approximate."
+      ],
+      "notes": "GSFC categorisation: Category 2 (recommended for NASA/GSFC spaceflight use, may require mitigation techniques). Two device types of transient observed; the dominant one shortens then lengthens successive output cycles."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

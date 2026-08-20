@@ -1,0 +1,115 @@
+{
+  "document": {
+    "reference": "G07FEB_AD7821_TID.pdf",
+    "title": "AD7821 TID Test Report V2",
+    "date": "2007-02",
+    "document_number": "G07FEB_AD7821_TID",
+    "authors": [
+      "Jim Forney",
+      "Anthony Sanders"
+    ],
+    "test_facility": "GSFC Co60 gamma source, per MIL-STD-883 Method 1019.6",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "AD7821",
+      "manufacturer": "Analog Devices",
+      "function": "High speed 8-bit analog to digital converter with track/hold function (tested for the Lunar Orbiter Laser Altimeter, LOLA, instrument)",
+      "technology": "CMOS",
+      "lot_date_code": "0449B",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Conversion errors (total unadjusted error). Bias during exposure: Vdd = 5 V, Vref = 5 V. Dose levels 5, 10, 15, 20 and 30 krad(Si); five parts irradiated, one control. The report states conversion errors 'began after 10k dose', i.e. the parts were still error-free at 10 krad(Si) and errors had appeared by the next characterisation level, 15 krad(Si).",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "The AD7821 conversion errors began after 10k dose slight drop (approx 2% per 5k dose) in supply current meets all specifications for supply current and output saturation voltage up to a TID of 30krad (Si).",
+              "page": 5
+            },
+            {
+              "quote": "The dose levels were 5,10,15,20, and 30(Si), at a dose rate of approximately 0.02 rad (Si)/sec.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Power supply current (Idd). Met all specifications to the maximum dose tested, 30 krad(Si), with a slight monotonic drop of approximately 2% per 5 krad(Si) step. Bias during exposure: Vdd = 5 V, Vref = 5 V.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "The AD7821 conversion errors began after 10k dose slight drop (approx 2% per 5k dose) in supply current meets all specifications for supply current and output saturation voltage up to a TID of 30krad (Si).",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Output saturation voltage (logic output levels VOH / VOL). Met all specifications to the maximum dose tested, 30 krad(Si). Bias during exposure: Vdd = 5 V, Vref = 5 V.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "The AD7821 conversion errors began after 10k dose slight drop (approx 2% per 5k dose) in supply current meets all specifications for supply current and output saturation voltage up to a TID of 30krad (Si).",
+              "page": 5
+            },
+            {
+              "quote": "The following electrical parameters are to be measured according to Table II:\n              Total unadjusted error\n\n                 Logic Input current\n                        Iinh\n                 Logic Output Level\n                        VOH\n                        VOL\n                 Power supply current\n                        Idd",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "NO NUMERIC RESULTS ARE PRESENT IN THE DOCUMENT. Table II ('AD7821 Electrical Characteristics') is an embedded image with no extractable text and contains no measured data columns; the entire results content of the report is the single-sentence Conclusion on page 5. No pre/post parameter values, no spec limits, and no per-DUT data exist anywhere in the file.",
+        "The Conclusion sentence is ungrammatical and runs two findings together ('conversion errors began after 10k dose slight drop (approx 2% per 5k dose) in supply current meets all specifications...'). It has been read as: (a) conversion errors began above 10 krad(Si); (b) supply current dropped ~2% per 5 krad step; (c) supply current and output saturation voltage met all specs to 30 krad(Si). Confidence low on that parsing.",
+        "'Conversion errors began AFTER 10k dose' does not name the failing level. Recorded as bound 'between' with value_krad 10 (last passing characterisation) and failed_at_krad 15 (the next scheduled characterisation level). The alternative reading - that errors first appeared at 20 or 30 krad - is not excluded by the text.",
+        "The ~2% per 5 krad supply-current drift is a percentage with no absolute Idd value anywhere in the document, so it is recorded only in condition text; no numeric field fits a relative drift.",
+        "SAMPLE SIZE CONTRADICTION: Table I says 'Quantity Tested: 5' but lists 1 control sample (S/N 1) plus 5 radiation samples (S/N 2,3,4,5,6) = 6 devices, and the Test Method text says 'There were six devices. Five devices were exposed'. Recorded sample_size 6 (5 irradiated + 1 control).",
+        "PACKAGE CONTRADICTION: Table I gives 'Package Style: 8 pin TO can', which is impossible for a device whose bias and test schematics show a 20-pin part labelled 'AD7821/LCC' with 8 data outputs DB0-DB7. The Table I package entry is almost certainly wrong.",
+        "Table I lists Logic Input current (Iinh) among the parameters to be measured, but the Conclusion says nothing about it - no result is reported for that parameter.",
+        "No annealing step is described anywhere in the report, despite MIL-STD-883 Method 1019.6 being cited.",
+        "Document date taken from the filename stem (G07FEB = February 2007); the report itself is undated. Lot date code 0449B implies parts from week 49 of 2004.",
+        "The report is labelled 'V2' but no earlier version or change record is referenced.",
+        "No SEE or displacement damage testing of any kind in this document."
+      ],
+      "notes": "Thin TID report: the device was characterised at 5, 10, 15, 20 and 30 krad(Si) at approximately 0.02 rad(Si)/s under Vdd = 5 V, Vref = 5 V bias, using a parametric analyzer at each level, but only a one-sentence qualitative conclusion was written up. Parameters listed for measurement were total unadjusted error, logic input current Iinh, logic output levels VOH/VOL, and power supply current Idd. The failure mode of interest is conversion error (the ADC's transfer function), which degrades above 10 krad(Si), while the supply and output-drive parameters survive to at least 30 krad(Si). Package marking/part: AD7821TE. Datasheet reference given as http://www.analog.com/UploadedFiles/Data_Sheets/AD7821.pdf"
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers are 1-based PDF page indices: p1 introduction + Table I + test method, p2 device photo and block diagram, p3 Table II (image, no extractable data), p4 parameter list + bias circuit, p5 test circuit + Conclusion.",
+      "Index claims 1 part; document reports 1 part. Agreement.",
+      "All three tid[] entries derive from a single ambiguous Conclusion sentence; they are per-parameter scopes of one test campaign, not independent tolerances. The reducer must group by condition."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

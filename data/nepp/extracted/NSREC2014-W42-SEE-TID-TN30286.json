@@ -1,0 +1,4230 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/26880/NSREC2014-W42-SEE-TID-TN30286.pdf",
+    "title": "Compendium of Single Event Effects, Total Ionizing Dose, and Displacement Damage for Candidate Spacecraft Electronics for NASA",
+    "date": "2014-07-14",
+    "document_number": "NSREC 2014 Radiation Effects Data Workshop W-42 (preprint, TN30286)",
+    "authors": [
+      "Kenneth A. LaBel",
+      "Martha V. O'Bryan",
+      "Dakai Chen",
+      "Michael J. Campola",
+      "Megan C. Casey",
+      "Jonathan A. Pellish",
+      "Jean-Marie Lauenstein",
+      "Edward P. Wilcox",
+      "Alyson D. Topper",
+      "Raymond L. Ladbury",
+      "Melanie D. Berg",
+      "Robert A. Gigliuto",
+      "Alvin J. Boutte",
+      "Donna J. Cochran",
+      "Stephen P. Buchner",
+      "Daniel P. Violette"
+    ],
+    "test_facility": "Heavy ions: LBNL 88-inch cyclotron (10 MeV/amu) and Texas A&M University Cyclotron (15 and 25 MeV/amu), LET 0.6 to 120 MeV-cm2/mg, flux 1e2 to 1e5 p/cm2/s. Pulsed laser: NRL two-photon absorption, 1260 nm, 140 fs, ~1.3 um spot, 1 kHz. Protons: UC Davis Crocker Nuclear Laboratory 76-inch cyclotron, 6.5 to 63 MeV, flux 8e7 to 1e9 p/cm2/s. TID: 60Co, 0.0005 to 50 rad(Si)/s.",
+    "modality": "text",
+    "pages": 12
+  },
+  "parts": [
+    {
+      "part_number": "ACT4468",
+      "manufacturer": "Aeroflex Plainview",
+      "function": "Dual Transceiver",
+      "technology": "Bipolar",
+      "lot_date_code": "1210 (REAG 13-039)",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": 4.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0007,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU heavy ions, 15 MeV/amu, May 2013. Vcc = 5 V. Input square wave VIL = 0.4 V, VIH = 2.7 V, 200 kHz, 50% duty cycle. Receiver (RX) output configuration was the most susceptible; oscilloscope trigger set at 1 V with a 200 ns pulse-width trigger at the 0 V threshold. SETs are high-to-low or low-to-high signal distortions affecting half a clock cycle.",
+          "source_quotes": [
+            {
+              "quote": "SET 2.8<LETth<4.0\nσmaxm=7×10-4 cm2 [13]",
+              "page": 4
+            },
+            {
+              "quote": "The receiver (RX) configuration was most susceptible to SETs, with an 2.8 < LETth < 4.0 MeV•cm2/mg, for an oscilloscope trigger set at 1 V.",
+              "page": 9
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "'sigma maxm' in Table VII is defined in section II.B.1 as the cross section at the MAXIMUM MEASURED LET, not a saturated cross section; the maximum measured LET is not stated for this device, so xs_at_let_mev_cm2_mg is null and saturated_xs_cm2 is left null.",
+        "SET cross sections vs effective LET for the different trigger conditions are plotted in Fig. 1 (page 9) with 95% Poisson error bars, but only the single sigma_maxm value is given numerically."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "SNJ54LVC14AFK",
+      "manufacturer": "Texas Instruments",
+      "function": "Hex Schmitt-Trigger Inverter",
+      "technology": "BiCMOS",
+      "lot_date_code": "1137B (REAG 13-029)",
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parameters within specification; 60Co at 50 rad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Parameters within specification. [49]",
+              "page": 7
+            },
+            {
+              "quote": "> 30",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 70.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7e-06,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU heavy ions, May 2013, supply 3.5 V, elevated temperature 100 C. Latchup was NOT immediately destructive.",
+          "source_quotes": [
+            {
+              "quote": "SELth~70\nσmaxm =7 × 10-6 cm2 at 100oC\nNot immediately destructive. [14]",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SEL threshold is written 'SELth~70', an APPROXIMATE value; recorded as 70 with bound = measured.",
+        "'sigma maxm' in Table VII is defined in section II.B.1 as the cross section at the MAXIMUM MEASURED LET, not a saturated cross section; the maximum measured LET is not stated for this device, so xs_at_let_mev_cm2_mg is null and saturated_xs_cm2 is left null.",
+        "SEL cross section 7e-6 cm2 was measured at 100 C, not room temperature.",
+        "The index lists this device twice, as '54LVC14' and as 'SNJ54LVC14AFK'; merged into this single entry.",
+        "SEE (Table VII, page 4) and TID (Table VIII, page 7) rows refer to the same REAG ID 13-029 and are merged here."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "GB20SLT12",
+      "manufacturer": "GeneSiC",
+      "function": "Schottky Diode",
+      "technology": "SiC",
+      "lot_date_code": "1209 (REAG 13-032)",
+      "sample_size": 14,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEB",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": 500.0,
+          "vds_threshold_bound": "upper_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU June 2013, 1110 MeV Ag. Immediate catastrophic SEB at 500 V reverse bias (VR). Devices tested up to 1100 VR.",
+          "source_quotes": [
+            {
+              "quote": "Immediate catastrophic SEB at 500 VR with 1110 MeV Ag. VRRM and IR severely degraded at lower VR.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEDR",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": 350.0,
+          "vds_threshold_bound": "upper_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU June 2013, 1110 MeV Ag. Threshold for degradation of reverse repetitive maximum voltage (VRRM) and reverse current (IR) below 350 V reverse bias.",
+          "source_quotes": [
+            {
+              "quote": "1110 MeV Ag: threshold for degradation < 350 V; 709 MeV Cu: < 375 V; 267 MeV Ne: 550 V<VR<600 V. [15]",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEDR",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": 375.0,
+          "vds_threshold_bound": "upper_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU June 2013, 709 MeV Cu. Threshold for degradation below 375 V reverse bias.",
+          "source_quotes": [
+            {
+              "quote": "1110 MeV Ag: threshold for degradation < 350 V; 709 MeV Cu: < 375 V; 267 MeV Ne: 550 V<VR<600 V. [15]",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEDR",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": 550.0,
+          "vds_threshold_bound": "between",
+          "vds_last_pass_volts": 550.0,
+          "vds_first_fail_volts": 600.0,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU June 2013, 267 MeV Ne. Degradation threshold bracketed between 550 V and 600 V reverse bias.",
+          "source_quotes": [
+            {
+              "quote": "1110 MeV Ag: threshold for degradation < 350 V; 709 MeV Cu: < 375 V; 267 MeV Ne: 550 V<VR<600 V. [15]",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Ion LETs are not given for the degraded-energy beams (1110 MeV Ag, 709 MeV Cu, 267 MeV Ne); the LET fields are null. Table II lists 109Ag at 1634 MeV as LET 38.5 at full energy.",
+        "Reverse bias (VR) is recorded in the vds_threshold fields because these are diodes with reverse voltage as the swept variable; there is no drain in the MOSFET sense."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "C4D40120D",
+      "manufacturer": "CREE",
+      "function": "Schottky Diode",
+      "technology": "SiC",
+      "lot_date_code": "Wafer E23312 (REAG 13-033)",
+      "sample_size": 9,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEDR",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": 150.0,
+          "vds_threshold_bound": "upper_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU May 2013, 1110 MeV Ag. SEE-induced degradation observed at reverse bias VR <= 150 V. Devices tested up to 650 VR.",
+          "source_quotes": [
+            {
+              "quote": "1110 MeV Ag: SEE-induced degradation VR<=150 V; VR threshold for catastrophic failure (SEB) < 500 V. [16]",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": 500.0,
+          "vds_threshold_bound": "upper_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU May 2013, 1110 MeV Ag. Reverse-bias threshold for catastrophic failure (SEB) below 500 V.",
+          "source_quotes": [
+            {
+              "quote": "1110 MeV Ag: SEE-induced degradation VR<=150 V; VR threshold for catastrophic failure (SEB) < 500 V. [16]",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Ion LET not stated for the 1110 MeV Ag beam; LET fields null."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "CPM-1200-0025B",
+      "manufacturer": "CREE",
+      "function": "Power MOSFET",
+      "technology": "SiC",
+      "lot_date_code": "1327 (REAG 13-069)",
+      "sample_size": 8,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEB",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": 0.0,
+          "vds_threshold_volts": 650.0,
+          "vds_threshold_bound": "upper_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "LBNL September 2013, 996 MeV Xe, VGS = 0 V. Immediate catastrophic SEB at VDS below 650 V; the report states the threshold was NOT found. At all other voltages tested, degradation in both gate and drain currents was observed, suggestive of SEB damage.",
+          "source_quotes": [
+            {
+              "quote": "996 MeV Xe: Immediate catastrophic SEB at VDS < 650 V; threshold not found. At all other voltages tested, degradation in both gate and drain currents was observed suggestive of SEB damage. [17]",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The document explicitly says the SEB threshold was NOT found; 650 V is only an upper bound at which catastrophic failure occurred.",
+        "Sub-catastrophic gate/drain current degradation was observed at all other voltages tested but no voltage is given for its onset.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "MSK1852P",
+      "manufacturer": "CREE (packaged by M.S. Kennedy)",
+      "function": "Power MOSFET",
+      "technology": "SiC",
+      "lot_date_code": "1332 (REAG 13-070)",
+      "sample_size": 13,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEB",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": 0.0,
+          "vds_threshold_volts": 500.0,
+          "vds_threshold_bound": "lower_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "LBNL September 2013, VGS = 0 V. No IMMEDIATE catastrophic failure at voltages up to 500 VDS at any beam condition tested.",
+          "source_quotes": [
+            {
+              "quote": "At voltages up to 500 VDS and at all beam conditions tested, no immediate catastrophic failure was observed but degradation in both gate and drain currents was observed. Failures were suggestive of SEGR damage. [18]",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": 0.0,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "LBNL September 2013, VGS = 0 V, VDS up to 500 V. Degradation in both gate and drain currents was observed at all beam conditions tested; the failure signature was suggestive of SEGR damage. No threshold voltage or LET is given for the onset of degradation.",
+          "source_quotes": [
+            {
+              "quote": "At voltages up to 500 VDS and at all beam conditions tested, no immediate catastrophic failure was observed but degradation in both gate and drain currents was observed. Failures were suggestive of SEGR damage. [18]",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "'No immediate catastrophic failure up to 500 VDS' is NOT a pass: gate and drain current degradation was observed at all beam conditions, so the part was damaged below 500 V.",
+        "Ion species, energies and LETs are not stated for this row."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "MSK1852PN",
+      "manufacturer": "CREE (packaged by M.S. Kennedy)",
+      "function": "Power MOSFET",
+      "technology": "SiC",
+      "lot_date_code": "1332 (REAG 13-071)",
+      "sample_size": 11,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEB",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": 0.0,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "LBNL September 2013, VGS = 0 V. At ALL voltages and beam conditions tested, no immediate catastrophic failure was observed, but degradation in both gate and drain currents was observed; failures were suggestive of SEB damage. No maximum voltage, ion or LET is given.",
+          "source_quotes": [
+            {
+              "quote": "At all voltages and beam conditions tested, no immediate catastrophic failure was observed but degradation in both gate and drain currents were observed. Failures were suggestive of SEB damage. [19]",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "No voltage, ion species, energy or LET is given for this row - only the qualitative statement. No numeric result could be extracted.",
+        "Same LDC (1332) as MSK1852P but a different REAG ID (13-071) and a different suggested damage mechanism (SEB vs SEGR)."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "CHTPLA8543C",
+      "manufacturer": "Cissoid",
+      "function": "Power MOSFET",
+      "technology": "SiC",
+      "lot_date_code": "1312, 1324 (REAG 13-044)",
+      "sample_size": 8,
+      "tid": [],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Table VII gives no results: 'Contact PI for test results.' Tested at TAMU June 2013 and LBNL September 2013 at 0 VGS, 8 samples. No radiation data is published in this document.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "IDW40G65C5FKSA1",
+      "manufacturer": "Infineon",
+      "function": "Schottky Diode",
+      "technology": "SiC",
+      "lot_date_code": "HAA249 (REAG 13-038)",
+      "sample_size": 13,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEDR",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": 200.0,
+          "vds_threshold_bound": "upper_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU May-June 2013, 1289 MeV Ag. SEB-induced degradation at reverse bias VR below 200 V. Devices tested up to 300 VR.",
+          "source_quotes": [
+            {
+              "quote": "1289 MeV Ag: SEB induced degradation VR<200 V; immediate catastrophic failure observed at VR=300 V. [20]",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": 300.0,
+          "vds_threshold_bound": "upper_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU May-June 2013, 1289 MeV Ag. Immediate catastrophic failure observed at VR = 300 V.",
+          "source_quotes": [
+            {
+              "quote": "1289 MeV Ag: SEB induced degradation VR<200 V; immediate catastrophic failure observed at VR=300 V. [20]",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Row appears on page 5 of the PDF although it belongs to the 'SiC' block that starts on page 4.",
+        "Ion LET not stated for the 1289 MeV Ag beam."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "IPW65R019C7",
+      "manufacturer": "Infineon",
+      "function": "MOSFET",
+      "technology": "Superjunction VDMOS",
+      "lot_date_code": "HAA249 (REAG 13-060)",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEB",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": 0.0,
+          "vds_threshold_volts": 300.0,
+          "vds_threshold_bound": "between",
+          "vds_last_pass_volts": 300.0,
+          "vds_first_fail_volts": 325.0,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU June 2013, 1289 MeV Ag, VGS = 0 V. SEB threshold bracketed: 300 V < VDS < 325 V.",
+          "source_quotes": [
+            {
+              "quote": "SEB. 1289 MeV Ag:300 V < VDS < 325 V [21]",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Ion LET not stated for the 1289 MeV Ag beam."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "MOS-250-2",
+      "manufacturer": "FUJI",
+      "function": "Power MOSFET",
+      "technology": "VDMOS",
+      "lot_date_code": "Test Chip (REAG 13-061)",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEGR",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 59.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": 0.0,
+          "vds_threshold_volts": 250.0,
+          "vds_threshold_bound": "lower_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "LBNL September 2013, 1233 MeV Xe at LET = 59 MeV-cm2/mg. Passed 250 VDS at VGS = 0 V.",
+          "source_quotes": [
+            {
+              "quote": "SEGR. 1233 MeV Xe (LET = 59) pass 250 VDS at 0 to -10 VGS; fail < 200 VDS at -15 VGS. [22]",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 59.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": -10.0,
+          "vds_threshold_volts": 250.0,
+          "vds_threshold_bound": "lower_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "LBNL September 2013, 1233 MeV Xe at LET = 59 MeV-cm2/mg. Passed 250 VDS at VGS = -10 V.",
+          "source_quotes": [
+            {
+              "quote": "SEGR. 1233 MeV Xe (LET = 59) pass 250 VDS at 0 to -10 VGS; fail < 200 VDS at -15 VGS. [22]",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 59.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": -15.0,
+          "vds_threshold_volts": 200.0,
+          "vds_threshold_bound": "upper_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "LBNL September 2013, 1233 MeV Xe at LET = 59 MeV-cm2/mg. Failed below 200 VDS at VGS = -15 V.",
+          "source_quotes": [
+            {
+              "quote": "SEGR. 1233 MeV Xe (LET = 59) pass 250 VDS at 0 to -10 VGS; fail < 200 VDS at -15 VGS. [22]",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Gate-bias dependent SEGR: the VDS capability collapses from >250 V at VGS = 0 to -10 V, to <200 V at VGS = -15 V. Three separate bias points, never merged.",
+        "LET was fixed at 59 MeV-cm2/mg and VDS/VGS were the swept variables, so these are bias thresholds and the LET field is the fixed test LET, not a threshold."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "B1230-X18, CA18HA",
+      "manufacturer": "JAZZ Semiconductor",
+      "function": "MOSFET",
+      "technology": "LDMOS",
+      "lot_date_code": "Test Chip (REAG A613)",
+      "sample_size": null,
+      "tid": [],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Table VII gives no results: 'Contact PI for test results.' Tested at TAMU June 2013 and LBNL September 2013 at 0 VGS. Sample size listed as N/A.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "IXDI630CI",
+      "manufacturer": "IXYS",
+      "function": "MOSFET Gate Driver",
+      "technology": "CMOS",
+      "lot_date_code": "1209 (REAG 13-034)",
+      "sample_size": 4,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 8.6,
+          "let_threshold_upper_mev_cm2_mg": 20.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU June 2013, supply 35 V. SEL threshold bracketed: 8.6 < LETth < 20 MeV-cm2/mg.",
+          "source_quotes": [
+            {
+              "quote": "SEL 8.6 < LETth < 20. [23]",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": null
+    },
+    {
+      "part_number": "ADUM3223AR7",
+      "manufacturer": "Analog Devices",
+      "function": "Half-Bridge Driver (isolated)",
+      "technology": "CMOS",
+      "lot_date_code": "1251 (REAG 13-031)",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU May 2013, supply 5 V. SEL observed at the lowest LET tested, so LETth < 8.3 MeV-cm2/mg.",
+          "source_quotes": [
+            {
+              "quote": "SEL LETth < 8.3. [24]",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": null
+    },
+    {
+      "part_number": "K4T1G084QF-BCE6 die on M470T2863FB3-CE6 DIMM",
+      "manufacturer": "Samsung",
+      "function": "DDR2 SDRAM DIMM (1 Gb die)",
+      "technology": "CMOS",
+      "lot_date_code": "LDC N/A (REAG 12-036)",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "NRL pulsed-laser two-photon-absorption facility, January 2014, 1.5 V supply. SEU were observed when the DDR2 memory array was irradiated. Laser: 1260 nm, 140 fs pulse width, ~1.3 um spot, 1 kHz repetition rate, incident from the polished back side.",
+          "source_quotes": [
+            {
+              "quote": "SEU were seen when the DDR2 memory array was irradiated with laser at NRL two-photon absorption facility. [25]",
+              "page": 4
+            },
+            {
+              "quote": "Laser: 1260 nm, 140 fs pulse width, beam spot size ~1.3 μm and repetition rate of 1 KHz.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Laser SET/SEU test: there is no LET and no pulse energy is reported for this device (the facility table gives only wavelength, pulse width, spot size and repetition rate), so laser_pulse_energy_pj is null.",
+        "No cross section, upset count or threshold energy is given - only the qualitative statement that SEU were seen.",
+        "index lists this device as 'M470T2863FB3-CE6 (K4T1G084QF-BCE6)'."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "K4B2G0846-HCH9 (2 Gb die) and K4B4G0846B-HCH9 (4 Gb die) on M471B5773DH0-CH9 DIMMs",
+      "manufacturer": "Samsung",
+      "function": "DDR3 SDRAM DIMM",
+      "technology": "CMOS",
+      "lot_date_code": "LDC N/A (REAG 13-015 and 12-037)",
+      "sample_size": 4,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0008,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU heavy ions May 2013, 1.5 V. SEU seen down to the lowest LET tested (~1.5); sigma_maxm ~8e-4 cm2 per device. Four parts tested: 2 Rev. C die and 2 Rev. D die.",
+          "source_quotes": [
+            {
+              "quote": "H: SEU and SEFI seen down to lowest test 1.5< LET>2.5; Onset LET for block errors~5; Onset LET for SEFI~ 2.",
+              "page": 5
+            },
+            {
+              "quote": "maxm ~8x10-4 cm2 per device for SEU, ~1E-4 cm2 per device for block errors and~1x10-5 cm2 per device SEFI.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 2.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-05,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU heavy ions May 2013, 1.5 V. Onset LET for SEFI approximately 2 MeV-cm2/mg; sigma_maxm ~1e-5 cm2 per device.",
+          "source_quotes": [
+            {
+              "quote": "Onset LET for SEFI~ 2.",
+              "page": 5
+            },
+            {
+              "quote": "maxm ~8x10-4 cm2 per device for SEU, ~1E-4 cm2 per device for block errors and~1x10-5 cm2 per device SEFI.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 5.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0001,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU heavy ions May 2013, 1.5 V. BLOCK ERRORS: onset LET approximately 5 MeV-cm2/mg; sigma_maxm ~1e-4 cm2 per device.",
+          "source_quotes": [
+            {
+              "quote": "Onset LET for block errors~5;",
+              "page": 5
+            },
+            {
+              "quote": "maxm ~8x10-4 cm2 per device for SEU, ~1E-4 cm2 per device for block errors and~1x10-5 cm2 per device SEFI.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "NRL pulsed laser (two-photon absorption), March 2013, 1.5 V. Reported jointly with the heavy-ion campaign; no separate laser result is tabulated.",
+          "source_quotes": [
+            {
+              "quote": "H: (TAMU13May) RL; L: (NRL13Mar) RL",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "The LET range in the source is GARBLED: 'SEU and SEFI seen down to lowest test 1.5< LET>2.5'. Read as 'the lowest LETs tested were 1.5 to 2.5 MeV-cm2/mg and effects were seen there', hence SEU bound = upper_bound at 1.5. This reading is uncertain.",
+        "The source reports the 2 Gb die (K4B2G0846-HCH9, REAG 13-015) and the 4 Gb die (K4B4G0846B-HCH9, REAG 12-037) in ONE combined table row, so the results cannot be attributed to either die individually. The index counts them as two parts; they are kept as one merged entry here to avoid double-counting the same measurements.",
+        "'Onset LET' values (~2 for SEFI, ~5 for block errors) are approximate as printed.",
+        "Die revision variance in stuck-bit susceptibility is noted but not quantified; see the referenced test report.",
+        "'sigma maxm' in Table VII is defined in section II.B.1 as the cross section at the MAXIMUM MEASURED LET, not a saturated cross section; the maximum measured LET is not stated for this device, so xs_at_let_mev_cm2_mg is null and saturated_xs_cm2 is left null."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "MN101L",
+      "manufacturer": "Panasonic",
+      "function": "Embedded Resistive Memory (ReRAM)",
+      "technology": "ReRAM, 180 nm CMOS",
+      "lot_date_code": "LDC N/A (REAG 13-075)",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 70.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU heavy ions December 2013, 3.3 V. The ReRAM array itself is reported immune to upsets; the highest LET at which data is reported is 70 MeV-cm2/mg.",
+          "source_quotes": [
+            {
+              "quote": "H: ReRAM array is immune to upsets. SEFI LETth ~ 3.1;",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "NRL pulsed laser. No SEU were observed.",
+          "source_quotes": [
+            {
+              "quote": "L: No SEU were observed.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 3.1,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4e-05,
+          "xs_at_let_mev_cm2_mg": 70.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU heavy ions December 2013, 3.3 V. SEFI LETth approximately 3.1 MeV-cm2/mg; cross section 4e-5 cm2/device at LET = 70.",
+          "source_quotes": [
+            {
+              "quote": "SEFI LETth ~ 3.1;\n = 4 × 10-5 cm2/device at LET of 70. [27]",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "'ReRAM array is immune to upsets' is a qualitative claim; the lower_bound of 70 is taken from the highest LET at which a cross section is reported (the SEFI point), not from an explicit statement.",
+        "SEFI LETth ~3.1 is approximate as printed.",
+        "The 4e-5 cm2/device value IS tied to a stated LET (70), so it is recorded as xs_at_let_cm2 with xs_at_let_mev_cm2_mg = 70, not as a saturated cross section."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "120720A",
+      "manufacturer": "Crane Aerospace & Electronics",
+      "function": "Schottky Diode",
+      "technology": "Si",
+      "lot_date_code": "Wafer 1-T33 (REAG 12-078)",
+      "sample_size": 4,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": 45.0,
+          "vds_threshold_bound": "lower_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU May 2013, 2076 MeV Ta. No failures observed at 100% of rated reverse voltage (rated/supply voltage column: 45 V) when irradiated with 2076 MeV Ta.",
+          "source_quotes": [
+            {
+              "quote": "No failures observed at 100% of reverse voltage when irradiated with 2076 MeV Ta. [28]",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Ion LET is not stated for the degraded-energy beam; LET fields are null.",
+        "Reverse bias is recorded in the vds_threshold fields (these are diodes, so the swept variable is reverse voltage, not drain-source voltage).",
+        "Effect recorded as generic 'SEE' because the document says only 'no failures observed' without naming SEB, SEGR or degradation."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "1N5819UB1",
+      "manufacturer": "STMicroelectronics",
+      "function": "Schottky Diode",
+      "technology": "Si",
+      "lot_date_code": "Wafer 31244A (REAG 13-035)",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": 45.0,
+          "vds_threshold_bound": "lower_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU June 2013, 1512 MeV Xe. No failures observed at 100% of rated reverse voltage (rated/supply voltage column: 45 V) when irradiated with 1512 MeV Xe.",
+          "source_quotes": [
+            {
+              "quote": "No failures observed at 100% of reverse voltage when irradiated with 1512 MeV Xe. [28]",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Ion LET is not stated for the degraded-energy beam; LET fields are null.",
+        "Reverse bias is recorded in the vds_threshold fields (these are diodes, so the swept variable is reverse voltage, not drain-source voltage).",
+        "Effect recorded as generic 'SEE' because the document says only 'no failures observed' without naming SEB, SEGR or degradation."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "95-9942U",
+      "manufacturer": "International Rectifier/Vishay",
+      "function": "Schottky Diode",
+      "technology": "Si",
+      "lot_date_code": "Wafer 23 (REAG 13-048)",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": 150.0,
+          "vds_threshold_bound": "lower_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU June 2013, 1512 MeV Xe. No failures observed at 100% of rated reverse voltage (rated/supply voltage column: 150 V) when irradiated with 1512 MeV Xe.",
+          "source_quotes": [
+            {
+              "quote": "No failures observed at 100% of reverse voltage when irradiated with 1512 MeV Xe. [28]",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Ion LET is not stated for the degraded-energy beam; LET fields are null.",
+        "Reverse bias is recorded in the vds_threshold fields (these are diodes, so the swept variable is reverse voltage, not drain-source voltage).",
+        "Effect recorded as generic 'SEE' because the document says only 'no failures observed' without naming SEB, SEGR or degradation."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "95-9951U",
+      "manufacturer": "International Rectifier/Vishay",
+      "function": "Schottky Diode",
+      "technology": "Si",
+      "lot_date_code": "Wafer 7 (REAG 13-047)",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": 45.0,
+          "vds_threshold_bound": "lower_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU June 2013, 1366 MV Xe. No failures observed at 100% of rated reverse voltage (rated/supply voltage column: 45 V) when irradiated with 1366 MV Xe.",
+          "source_quotes": [
+            {
+              "quote": "No failures observed at 100% of reverse voltage when irradiated with 1366 MV Xe. [28]",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Ion LET is not stated for the degraded-energy beam; LET fields are null.",
+        "Reverse bias is recorded in the vds_threshold fields (these are diodes, so the swept variable is reverse voltage, not drain-source voltage).",
+        "Effect recorded as generic 'SEE' because the document says only 'no failures observed' without naming SEB, SEGR or degradation."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "95-9953U",
+      "manufacturer": "International Rectifier/Vishay",
+      "function": "Schottky Diode",
+      "technology": "Si",
+      "lot_date_code": "Wafer 320 (REAG 13-049)",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": 100.5,
+          "vds_threshold_bound": "lower_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU June 2013, 1512 MeV Xe. No failures observed at 67% of rated reverse voltage (rated/supply voltage column: 150 V) when irradiated with 1512 MeV Xe.",
+          "source_quotes": [
+            {
+              "quote": "No failures observed at 67% of reverse voltage when irradiated with 1512 MeV Xe. [28]",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Ion LET is not stated for the degraded-energy beam; LET fields are null.",
+        "Reverse bias is recorded in the vds_threshold fields (these are diodes, so the swept variable is reverse voltage, not drain-source voltage).",
+        "Effect recorded as generic 'SEE' because the document says only 'no failures observed' without naming SEB, SEGR or degradation.",
+        "Tested only to 67% of rated reverse voltage (the supply column gives 150 V rated, so ~100 V applied); the 100 V threshold value is DERIVED as 0.67 x 150 and is not printed in the document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "96-1052U",
+      "manufacturer": "International Rectifier/Vishay",
+      "function": "Schottky Diode",
+      "technology": "Si",
+      "lot_date_code": "Wafer 1 (REAG 13-046)",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": 60.0,
+          "vds_threshold_bound": "lower_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU June 2013, 1366 MeV Xe. No failures observed at 100% of rated reverse voltage (rated/supply voltage column: 60 V) when irradiated with 1366 MeV Xe.",
+          "source_quotes": [
+            {
+              "quote": "No failures observed at 100% of reverse voltage when irradiated with 1366 MeV Xe. [28]",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Ion LET is not stated for the degraded-energy beam; LET fields are null.",
+        "Reverse bias is recorded in the vds_threshold fields (these are diodes, so the swept variable is reverse voltage, not drain-source voltage).",
+        "Effect recorded as generic 'SEE' because the document says only 'no failures observed' without naming SEB, SEGR or degradation."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "96-1063U",
+      "manufacturer": "International Rectifier/Vishay",
+      "function": "Schottky Diode",
+      "technology": "Si",
+      "lot_date_code": "Wafer 4 (REAG 13-045)",
+      "sample_size": 4,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": 45.0,
+          "vds_threshold_bound": "lower_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU June 2013, 1366 MeV Xe. No failures observed at 100% of rated reverse voltage (rated/supply voltage column: 45 V) when irradiated with 1366 MeV Xe.",
+          "source_quotes": [
+            {
+              "quote": "No failures observed at 100% of reverse voltage when irradiated with 1366 MeV Xe. [28]",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Ion LET is not stated for the degraded-energy beam; LET fields are null.",
+        "Reverse bias is recorded in the vds_threshold fields (these are diodes, so the swept variable is reverse voltage, not drain-source voltage).",
+        "Effect recorded as generic 'SEE' because the document says only 'no failures observed' without naming SEB, SEGR or degradation."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "STPS1045CS1FR",
+      "manufacturer": "STMicroelectronics",
+      "function": "Schottky Diode",
+      "technology": "Si",
+      "lot_date_code": "Wafer 31203A (REAG 13-036)",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": 45.0,
+          "vds_threshold_bound": "lower_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU June 2013, 1512 MeV Xe. No failures observed at 100% of rated reverse voltage (rated/supply voltage column: 45 V) when irradiated with 1512 MeV Xe.",
+          "source_quotes": [
+            {
+              "quote": "No failures observed at 100% of reverse voltage when irradiated with 1512 MeV Xe. [28]",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Ion LET is not stated for the degraded-energy beam; LET fields are null.",
+        "Reverse bias is recorded in the vds_threshold fields (these are diodes, so the swept variable is reverse voltage, not drain-source voltage).",
+        "Effect recorded as generic 'SEE' because the document says only 'no failures observed' without naming SEB, SEGR or degradation.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "STPS20100CFSY1FR",
+      "manufacturer": "STMicroelectronics",
+      "function": "Schottky Diode",
+      "technology": "Si",
+      "lot_date_code": "Wafer 31013A (REAG 13-037)",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEDR",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": 100.0,
+          "vds_threshold_bound": "upper_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU May 2013, 1512 MeV Xe. Electrical characteristic degradation observed at 100% of rated reverse voltage (100 V).",
+          "source_quotes": [
+            {
+              "quote": "Electrical characteristic degradation at 100% of rated voltage when irradiated with 1512 MeV Xe. Immediate catastrophic failure with 2076 MeV Ta. [28]",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": 100.0,
+          "vds_threshold_bound": "upper_bound",
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU May 2013, 2076 MeV Ta. Immediate catastrophic failure at 100% of rated reverse voltage (100 V).",
+          "source_quotes": [
+            {
+              "quote": "Electrical characteristic degradation at 100% of rated voltage when irradiated with 1512 MeV Xe. Immediate catastrophic failure with 2076 MeV Ta. [28]",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The 100 V value is the supply/rated voltage column entry; the document says failure occurred AT 100% of rated voltage, so 100 V is an upper bound on the threshold, not a measured threshold.",
+        "Ion LETs are not stated for the degraded-energy beams.",
+        "The only diode in this group that failed; the other eight Schottky diodes in the same campaign showed no failures.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "Virtex 5QV",
+      "manufacturer": "Xilinx",
+      "function": "Virtex-5 FPGA",
+      "technology": "CMOS",
+      "lot_date_code": "1217 (REAG 12-003, 12-004)",
+      "sample_size": 2,
+      "tid": [],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Table VII gives no results: 'Contact PI for test results.' Tested at TAMU in May, June and December 2013 at 4.5 V, 2 samples. No radiation data is published in this document.",
+        "index lists this device as 'V5QV'."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "A3PE3000L",
+      "manufacturer": "Actel/Microsemi",
+      "function": "ProASIC3 FPGA",
+      "technology": "CMOS (flash-based)",
+      "lot_date_code": "1108 (REAG 12-052)",
+      "sample_size": 2,
+      "tid": [],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Table VII gives no numeric results: 'Ongoing research investigating different mitigation strategies.' Tested at TAMU December 2013 at 1.5, 2.5 and 3.3 V, 2 samples."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "IS2981",
+      "manufacturer": "Intersil",
+      "function": "Source Driver",
+      "technology": "CMOS",
+      "lot_date_code": "0124 (REAG 13-043)",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 15.3,
+          "let_threshold_upper_mev_cm2_mg": 18.4,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.001,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU May 2013, supply 28 V. SET threshold bracketed 15.3 < LETth < 18.4 MeV-cm2/mg.",
+          "source_quotes": [
+            {
+              "quote": "SET 15.3<LETth<18.4\nσmaxm=1×10-3 cm2 [32]",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "'sigma maxm' in Table VII is defined in section II.B.1 as the cross section at the MAXIMUM MEASURED LET, not a saturated cross section; the maximum measured LET is not stated for this device, so xs_at_let_mev_cm2_mg is null and saturated_xs_cm2 is left null."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "LM6172",
+      "manufacturer": "Texas Instruments",
+      "function": "Operational Amplifier (dual, high-speed)",
+      "technology": "Bipolar",
+      "lot_date_code": "1208A (REAG 13-076)",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 0.14,
+          "let_threshold_upper_mev_cm2_mg": 0.87,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.001,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU December 2013, supply +/-5 V. SET threshold bracketed 0.14 < LETth < 0.87 MeV-cm2/mg - extremely low, essentially any ion produces transients.",
+          "source_quotes": [
+            {
+              "quote": "SET 0.14<LETth<0.87\nσmaxm=1×10-3 cm2 [33]",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "'sigma maxm' in Table VII is defined in section II.B.1 as the cross section at the MAXIMUM MEASURED LET, not a saturated cross section; the maximum measured LET is not stated for this device, so xs_at_let_mev_cm2_mg is null and saturated_xs_cm2 is left null.",
+        "LETth bracket (0.14 to 0.87) is below the lowest LET listed in the facility ion tables (TAMU 14-N at 1.3, LBNL 18-O at 2.2); these low effective LETs must have been reached by tilting, which the document does not state."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "ADV212",
+      "manufacturer": "Analog Devices",
+      "function": "JPEG2000 Video Codec",
+      "technology": "Hybrid 0.18 um CMOS",
+      "lot_date_code": "1216, 1220 (REAG 13-050, 13-051, 13-052, 13-053)",
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "All parts functional to 50 krad(Si); 60Co at 56 rad(Si)/s. Application-specific bias condition (App. Spec. = Y). REAG IDs 13-050 and 13-051.",
+          "dose_rate_rad_s": 56.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All parts functional to 50 krad(Si).\nLeakage current increased > 50 krad(Si). [34]",
+              "page": 7
+            },
+            {
+              "quote": "50",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Leakage current increased above 50 krad(Si); no specification limit or failure level is stated for leakage. 60Co at 56 rad(Si)/s.",
+          "dose_rate_rad_s": 56.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Leakage current increased > 50 krad(Si). [34]",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 1.3,
+          "let_threshold_upper_mev_cm2_mg": 2.7,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU June 2013, supplies 1.5 V and 3.3 V. SEL threshold bracketed 1.3 < LETth < 2.7 MeV-cm2/mg.",
+          "source_quotes": [
+            {
+              "quote": "SEL 1.3< LETth <2.7;\nSEFI LETth < 1.3;\nFrame Upsets LETth < 1.3 [34]",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU June 2013, supplies 1.5 V and 3.3 V. SEFI observed at the lowest LET tested, so LETth < 1.3 MeV-cm2/mg.",
+          "source_quotes": [
+            {
+              "quote": "SEFI LETth < 1.3;",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "TAMU June 2013, supplies 1.5 V and 3.3 V. FRAME UPSETS observed at the lowest LET tested, so LETth < 1.3 MeV-cm2/mg.",
+          "source_quotes": [
+            {
+              "quote": "Frame Upsets LETth < 1.3 [34]",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "SEE (Table VII, REAG 13-052/13-053) and TID (Table VIII, REAG 13-050/13-051) rows are merged into this single device entry; they are different REAG IDs for the same part number.",
+        "SEL threshold of 1.3-2.7 MeV-cm2/mg is extremely low - the device latches up under almost any heavy ion.",
+        "The Degradation Level column reads simply '50' with no inequality, unlike every other row in Table VIII."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "32 nm SOI (Deneb)",
+      "manufacturer": "IBM",
+      "function": "SET Pulse Width Measurement test chip",
+      "technology": "32 nm SOI CMOS",
+      "lot_date_code": "Test Chip (REAG 13-067)",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "LBNL September 2013, 0.9 V supply. SET pulse width data gathered over LET 2 to 59 MeV-cm2/mg. The document states this was an INITIAL test and follow-up testing is required to complete the data set. No pulse widths, cross sections or thresholds are published here.",
+          "source_quotes": [
+            {
+              "quote": "SET pulse width data gathered from 2-59 MeV•cm2/mg. This was an initial test of the device; follow-up testing will be required to complete the data set. [35]",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "No numeric SET result is published; only the LET range covered (2 to 59 MeV-cm2/mg). set_duration_us and set_amplitude_volts could not be populated."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "32nm SOI (Hogwarts)",
+      "manufacturer": "IBM",
+      "function": "SRAM test chip",
+      "technology": "32 nm SOI",
+      "lot_date_code": "2291, 2109, 2210 (REAG 12-033, A617)",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 0.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.001,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per Mbit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "LBNL January 2013 (10 MeV/amu cocktail) and TAMU May 2013 (25 MeV/amu tune); 0.77 V and 1.05 V supplies. SEU observed at the lowest LET tested, so LETth < 0.9 MeV-cm2/mg; sigma_maxm ~1e-3 cm2/Mbit.",
+          "source_quotes": [
+            {
+              "quote": "σmaxm ~1×10-3 cm2/Mbit with an SEU LETth < 0.9. The SRAM was sensitive to low-energy protons. [36]",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 64.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "vds_threshold_volts": null,
+          "vds_threshold_bound": null,
+          "vds_last_pass_volts": null,
+          "vds_first_fail_volts": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "UCD Crocker Nuclear Laboratory, November 2013: protons from 64 MeV down to stopping, and alpha particles from 30 MeV down to stopping. The SRAM was sensitive to LOW-ENERGY protons. No proton cross section is published.",
+          "source_quotes": [
+            {
+              "quote": "SRAM tested with the 10 MeV/amu cocktail at LBNL, the 25 MeV/amu tune at TAMU, protons from 64 MeV down to stopping at UCD, and alpha particles from 30 MeV down to stopping.",
+              "page": 6
+            },
+            {
+              "quote": "The SRAM was sensitive to low-energy protons. [36]",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Cross section basis is cm2/Mbit, NOT cm2/device - do not compare directly with the per-device values elsewhere in this compendium.",
+        "'sigma maxm' in Table VII is defined in section II.B.1 as the cross section at the MAXIMUM MEASURED LET, not a saturated cross section; the maximum measured LET is not stated for this device, so xs_at_let_mev_cm2_mg is null and saturated_xs_cm2 is left null.",
+        "Alpha-particle exposure (30 MeV down to stopping) is mentioned but has no schema field and no result; noted here.",
+        "No proton cross section is given despite the explicit statement of low-energy proton sensitivity."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "AD648",
+      "manufacturer": "Analog Devices",
+      "function": "Matched dual low-power precision Operational Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "1225 (REAG 13-005)",
+      "sample_size": 20,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input bias current (IIB) vs the 20 pA specification, parts irradiated with ALL PINS GROUNDED (unbiased, 10 parts) - the worst-case condition. 60Co at GSFC Radiation Effects Facility, 10 mrad(Si)/s, to a final dose of 100 krad(Si).",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Input bias current and open loop gain out of spec between 20 and 30 krad(Si). Parts experienced functional failure between 70 and 80 krad(Si). [37]",
+              "page": 6
+            },
+            {
+              "quote": "All parameters remained within specification to 20 krad(Si), but the input bias current and open loop gain exceeded their specifications (20 pA and 300 mV/V, respectively) between 20 and 30 krad(Si).",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Open loop gain (AVO) vs the 300 mV/V specification, parts irradiated with ALL PINS GROUNDED (unbiased, 10 parts). 60Co, 10 mrad(Si)/s.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All parameters remained within specification to 20 krad(Si), but the input bias current and open loop gain exceeded their specifications (20 pA and 300 mV/V, respectively) between 20 and 30 krad(Si).",
+              "page": 10
+            },
+            {
+              "quote": "20<IIB, AVO<30",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 40.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Slew-rate ringing: a large amount of ringing appeared on the output low-to-high transition in the UNBIASED parts between the 30 and 40 krad(Si) dose points. It worsened at every step after 40 krad(Si); the biased parts began showing the same behaviour later. At 80 krad(Si) the ringing became rail-to-rail, never attenuated, and slew rate was impossible to measure.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "During the slew rate measurements, a large amount of ringing began appearing when the output was switching from low to high in the unbiased parts between the 30 krad(Si) and 40 krad(Si) dose points.",
+              "page": 10
+            },
+            {
+              "quote": "At 80 krad(Si), the ringing became rail-to-rail, never attenuated, and the slew rate was impossible to measure.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "value_krad": 70.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 80.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional failure. After 100 krad(Si), several of the irradiated parts from the UNBIASED group were tested in the engineering boards and were nonfunctioning. Ten parts biased with +/-15 V rails, +5 V on non-inverting inputs, inverting input shorted to output with a 1 kOhm resistor to ground; ten parts with all pins grounded; two unirradiated controls.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Parts experienced functional failure between 70 and 80 krad(Si). [37]",
+              "page": 6
+            },
+            {
+              "quote": "After 100 krad(Si), several of the irradiated parts from the unbiased group were tested in the engineering boards, but they were nonfunctioning.",
+              "page": 10
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Bias dependence: 'For all parameters measured, the greatest amount of degradation was observed in the parts irradiated with all pins grounded.' The tabulated levels correspond to the unbiased (worst-case) group.",
+        "Anneal data points appear as open symbols in Figs. 3 and 4 (dose axis extends to an 'Anneal' point past 150 krad) but no anneal result is stated in the text.",
+        "The authors recommend these parts be used with caution above 30-40 krad(Si) and that lot-specific testing be performed."
+      ],
+      "notes": "Featured part, section IV.B. 20 parts irradiated (10 biased, 10 unbiased) plus 2 controls, to a final dose of 100 krad(Si)."
+    },
+    {
+      "part_number": "OP471",
+      "manufacturer": "Analog Devices",
+      "function": "Quad Operational Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "0646A (REAG 13-010)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parameters within specification; application-specific bias condition (App. Spec. = Y). 60Co at 0.01 rad(Si)/s (10 mrad(Si)/s). Input offset voltage (VOS) measurements are UNUSABLE due to an equipment failure.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All parameters within specifications up to 50 krad(Si); equipment failure led to VOS measurements being unusable [38]",
+              "page": 6
+            },
+            {
+              "quote": ">50 (VOS data invalid)",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "VOS data is explicitly INVALID for this part (equipment failure), so the '>50 krad(Si) all parameters pass' claim excludes input offset voltage.",
+        "Dose rate is printed as '0.01 rad(Si)/s' in a column headed mrad(Si)/s; taken as 10 mrad(Si)/s = 0.01 rad(Si)/s."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "OP484",
+      "manufacturer": "Analog Devices",
+      "function": "Quad Rail-to-Rail Operational Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "1039 (REAG 12-072)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 15.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input offset voltage (VIO) vs specification; application-specific bias condition (App. Spec. = Y). 60Co at 0.01 rad(Si)/s.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All parameters remained within specifications up to and including 15 krad(Si). VIO went out of specification between 15 and 20 krad(Si). All other parameters remained within specification to 40 krad(Si). [39]",
+              "page": 6
+            },
+            {
+              "quote": "15<VIO<20",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parameters OTHER than VIO remained within specification to 40 krad(Si). Application-specific bias condition. 60Co at 0.01 rad(Si)/s.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All other parameters remained within specification to 40 krad(Si). [39]",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Per-parameter entries from one irradiation sequence - group by condition, do not sum."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "OP497",
+      "manufacturer": "Analog Devices",
+      "function": "Precision picoampere-input quad Operational Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "1118A (REAG 13-041)",
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 4.5,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 7.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input offset current vs the 150 pA specification, on ONE of three devices, at the 7 krad(Si) reading. Three devices in an application-specific bias condition (App. Spec. = Y), 60Co at 10 mrad(Si)/s.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Input offset current out of spec >5 krad(Si). [40]",
+              "page": 6
+            },
+            {
+              "quote": "4.5<VCM<7",
+              "page": 6
+            },
+            {
+              "quote": "All parameters remained within specifications up to 4.5 krad(Si) after which input offset current on one device exceeded specifications (150 pA) at the 7 krad(Si) reading.",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "THREE-WAY inconsistency in the source: the Table VIII Results cell says 'Input offset current out of spec >5 krad(Si)'; the Degradation Level column says '4.5<VCM<7' (naming common mode voltage, not offset current); section IV.C says all parameters were within specification to 4.5 krad(Si) and input offset current on ONE device exceeded 150 pA at the 7 krad(Si) reading. The section IV.C reading (4.5 pass, 7 fail, parameter = input offset current) is recorded as primary.",
+        "Only ONE of three devices exceeded specification; the authors state the part can be deemed usable to 20 krad(Si) if the electrical design tolerates that level of degradation."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "SFT2369",
+      "manufacturer": "Solid State Devices, Inc. (SSDI)",
+      "function": "NPN Transistor",
+      "technology": "Bipolar",
+      "lot_date_code": "1047 (REAG 13-028)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Forward current gain (hFE) degradation observed but remained within specification. No bias dependence. 60Co at 10 mrad(Si)/s, App. Spec. = N.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Gain degradation. No bias dependence. [41]",
+              "page": 6
+            },
+            {
+              "quote": ">50",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "index lists this device as 'SFT2369 (2N2369A)'."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "SFT2907A",
+      "manufacturer": "Solid State Devices, Inc. (SSDI)",
+      "function": "PNP Transistor",
+      "technology": "Bipolar",
+      "lot_date_code": "1047 (REAG 13-027)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 40.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Forward current gain (hFE) exceeded specifications. No bias dependence. 60Co at 10 mrad(Si)/s, App. Spec. = N.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Gain exceeded specifications. No bias dependence. [42]",
+              "page": 6
+            },
+            {
+              "quote": "20<hFE<40",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": null
+    },
+    {
+      "part_number": "SFT2222A",
+      "manufacturer": "Solid State Devices, Inc. (SSDI)",
+      "function": "NPN Transistor",
+      "technology": "Bipolar",
+      "lot_date_code": "1046 (REAG 13-026)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Forward current gain (hFE) exceeded specifications. Minimal bias dependence. 60Co at 10 mrad(Si)/s, App. Spec. = N.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Gain exceeded specifications. Minimal bias dependence. [43]",
+              "page": 6
+            },
+            {
+              "quote": "30<hFE<50",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": null
+    },
+    {
+      "part_number": "SMA1031",
+      "manufacturer": "M/A-COM",
+      "function": "Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "1218 (REAG 12-051)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parameters remained in specification; application-specific bias condition (App. Spec. = Y). 60Co at 10 mrad(Si)/s.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All parameters remained in specification to 20 krad(Si). [44]",
+              "page": 6
+            },
+            {
+              "quote": "> 20",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": null
+    },
+    {
+      "part_number": "NB7L14MN",
+      "manufacturer": "ON Semiconductor",
+      "function": "Differential 1:4 LVPECL Fanout Buffer",
+      "technology": "SiGe",
+      "lot_date_code": "0936 (REAG 12-055)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parameters remained in specification; application-specific bias condition (App. Spec. = Y). 60Co at 10 mrad(Si)/s.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All parameters remained in specification to 20 krad(Si). [45]",
+              "page": 6
+            },
+            {
+              "quote": "> 20",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "part number differs from index: doc = NB7L14MN, index = NB7L14MNG."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "STAR1000",
+      "manufacturer": "Cypress Semiconductor",
+      "function": "CCD/APS Image Sensor",
+      "technology": "CMOS",
+      "lot_date_code": "1207 (REAG 13-042)",
+      "sample_size": null,
+      "tid": [],
+      "see": [],
+      "dd": [
+        {
+          "proton_fluence_p_cm2": 375000000000.0,
+          "proton_energy_mev": 63.0,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "All measured parameters",
+          "degradation": "All parameters remained in specification after a 63 MeV proton fluence of 3.75e11 p/cm2. Application-specific bias condition (App. Spec. = Y). Tested at UCD Crocker Nuclear Laboratory.",
+          "source_quotes": [
+            {
+              "quote": "All parameters remained in specification. [46]",
+              "page": 7
+            },
+            {
+              "quote": "3.75x1011",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "flags": [
+        "This is a combined proton DD + TID exposure; the document reports it only in the DD/proton-fluence column of Table VIII, with no separate ionizing dose, so no tid[] entry is emitted.",
+        "The document is called a CCD Image Sensor in Table VIII although the STAR1000 is an active-pixel (CMOS APS) sensor."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "MAX5069",
+      "manufacturer": "Maxim",
+      "function": "Pulse Width Modulator",
+      "technology": "BiCMOS",
+      "lot_date_code": "LDC N/A (REAG 13-059)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 25.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional failure (FF) between 20 and 25 krad(Si). 60Co at 50 rad(Si)/s. Application-specific bias condition (App. Spec. = Y): the part was irradiated on an APPLICATION TEST CIRCUIT containing several other active components, all of which have greater TID tolerance than the DUT.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "The part recovered functionality after 10 minutes of annealing.",
+          "source_quotes": [
+            {
+              "quote": "The part recovered functionality after 10 minutes of annealing.",
+              "page": 7
+            },
+            {
+              "quote": "The part was irradiated on an application test circuit, which contained several active components, which have greater TID tolerance than the DUT. [47]",
+              "page": 7
+            },
+            {
+              "quote": "20 < FF < 25",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Rapid anneal recovery (10 minutes) suggests the failure mechanism is not permanent damage; the failure level is therefore dose-rate and timing sensitive.",
+        "Irradiated in-circuit rather than as a bare device; other active components on the test circuit were also exposed (though stated to be more TID tolerant)."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "MT29F32G08ABAAAWP",
+      "manufacturer": "Micron",
+      "function": "32 Gbit NAND Flash Memory",
+      "technology": "NAND Flash",
+      "lot_date_code": "1106 (REAG A536)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Initial functional failure between 20 and 50 krad(Si); the failures are an inability to perform block erase. 60Co at 50 rad(Si)/s, App. Spec. = N.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Initial functional failure occurred between 20 and 50 krad(Si). All parts failed after 100 krad(Si). The failures result in an inability to perform block erase. [48]",
+              "page": 7
+            },
+            {
+              "quote": "20 < FF < 50",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 100.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "ALL parts failed after 100 krad(Si), by inability to perform block erase. 60Co at 50 rad(Si)/s.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All parts failed after 100 krad(Si). The failures result in an inability to perform block erase. [48]",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "The same device and campaign are also reported in the 2013 W-6 TID compendium (nsrec2013_W6_TID) with more detail; these are not independent measurements."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "HMC6416",
+      "manufacturer": "Hittite Microwave",
+      "function": "Latched Comparator",
+      "technology": "SiGe",
+      "lot_date_code": "0271 (REAG 12-083)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "No parametric changes observed; application-specific bias condition (App. Spec. = Y). 60Co at 10 mrad(Si)/s.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "No parametric changes observed up to 20 krad (Si) [50]",
+              "page": 7
+            },
+            {
+              "quote": "> 20",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "part number differs from index: doc = HMC6416, index = HMC6416USLC3.",
+        "Table VIII misspells the function as 'Latched Compatator'."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "LM124",
+      "manufacturer": "National Semiconductor",
+      "function": "Operational Amplifier (Ceramic DIP-14)",
+      "technology": "Bipolar",
+      "lot_date_code": "JM0591182 (REAG A010, A132, A148)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 1 mrad(Si)/s. App. Spec. = Y.",
+          "dose_rate_rad_s": 0.001,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Parameters within specification.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 60.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 0.5 mrad(Si)/s. App. Spec. = Y.",
+          "dose_rate_rad_s": 0.0005,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Parameters within specification.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Table IX is explicitly labelled 'SUMMARY OF LOW DOSE RATE TID TEST RESULTS (ON-GOING)': these levels are interim and the tests had not finished at publication.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "LM158AJRQMLV",
+      "manufacturer": "National Semiconductor",
+      "function": "Operational Amplifier (Ceramic DIP-8)",
+      "technology": "Bipolar",
+      "lot_date_code": "JM084X27 (REAG A166)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 5 mrad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 0.005,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Input bias current degradation shows dose rate sensitivity below 10 mrad(Si)/s. However parameters are within specification for all dose rates.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 1 mrad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 0.001,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Input bias current degradation shows dose rate sensitivity below 10 mrad(Si)/s. However parameters are within specification for all dose rates.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 70.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 0.5 mrad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 0.0005,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Input bias current degradation shows dose rate sensitivity below 10 mrad(Si)/s. However parameters are within specification for all dose rates.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "ELDRS observed in input bias current below 10 mrad(Si)/s, but no enhancement factor is quantified and no parameter left specification.",
+        "Table IX is explicitly labelled 'SUMMARY OF LOW DOSE RATE TID TEST RESULTS (ON-GOING)': these levels are interim and the tests had not finished at publication.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "RH1013MH",
+      "manufacturer": "Linear Technology",
+      "function": "Operational Amplifier (TO-5 Metal Can)",
+      "technology": "Bipolar",
+      "lot_date_code": "0329A (REAG A152)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 1 mrad(Si)/s. App. Spec. = Y.",
+          "dose_rate_rad_s": 0.001,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Small levels of dose rate sensitivity in the input bias current degradation. Parameters within specification.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 0.5 mrad(Si)/s. App. Spec. = Y.",
+          "dose_rate_rad_s": 0.0005,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Small levels of dose rate sensitivity in the input bias current degradation. Parameters within specification.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Both packages share REAG ID A152; the 2013 W-6 compendium reports the same part numbers at higher levels (>100 krad at 5 and 1 mrad(Si)/s), so these on-going Table IX values are earlier/interim points, not a contradiction.",
+        "Table IX is explicitly labelled 'SUMMARY OF LOW DOSE RATE TID TEST RESULTS (ON-GOING)': these levels are interim and the tests had not finished at publication.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "RH1013MJ8",
+      "manufacturer": "Linear Technology",
+      "function": "Operational Amplifier (Ceramic DIP)",
+      "technology": "Bipolar",
+      "lot_date_code": "0305A (REAG A152)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 1 mrad(Si)/s. App. Spec. = Y.",
+          "dose_rate_rad_s": 0.001,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Small levels of dose rate sensitivity in the input bias current degradation. Parameters within specification.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 0.5 mrad(Si)/s. App. Spec. = Y.",
+          "dose_rate_rad_s": 0.0005,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Small levels of dose rate sensitivity in the input bias current degradation. Parameters within specification.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Both packages share REAG ID A152; the 2013 W-6 compendium reports the same part numbers at higher levels (>100 krad at 5 and 1 mrad(Si)/s), so these on-going Table IX values are earlier/interim points, not a contradiction.",
+        "Table IX is explicitly labelled 'SUMMARY OF LOW DOSE RATE TID TEST RESULTS (ON-GOING)': these levels are interim and the tests had not finished at publication.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "RH1078MH",
+      "manufacturer": "Linear Technology",
+      "function": "Operational Amplifier (TO-5)",
+      "technology": "Bipolar",
+      "lot_date_code": "0741A (REAG A224)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 40.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 1 mrad(Si)/s. App. Spec. = Y.",
+          "dose_rate_rad_s": 0.001,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Parameters remain within post-irradiation specification.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 0.5 mrad(Si)/s. App. Spec. = Y.",
+          "dose_rate_rad_s": 0.0005,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Parameters remain within post-irradiation specification.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Pass/fail is against POST-irradiation specification limits, not pre-irradiation datasheet limits.",
+        "Table IX is explicitly labelled 'SUMMARY OF LOW DOSE RATE TID TEST RESULTS (ON-GOING)': these levels are interim and the tests had not finished at publication.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "RH1078W",
+      "manufacturer": "Linear Technology",
+      "function": "Operational Amplifier (Flatpack)",
+      "technology": "Bipolar",
+      "lot_date_code": "0325A (REAG A224)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 40.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 1 mrad(Si)/s. App. Spec. = Y.",
+          "dose_rate_rad_s": 0.001,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Parameters remain within post-irradiation specification.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 0.5 mrad(Si)/s. App. Spec. = Y.",
+          "dose_rate_rad_s": 0.0005,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Parameters remain within post-irradiation specification.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Pass/fail is against POST-irradiation specification limits, not pre-irradiation datasheet limits.",
+        "Table IX is explicitly labelled 'SUMMARY OF LOW DOSE RATE TID TEST RESULTS (ON-GOING)': these levels are interim and the tests had not finished at publication.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "RHF310",
+      "manufacturer": "STMicroelectronics",
+      "function": "Operational Amplifier (Ceramic Flat-8)",
+      "technology": "Bipolar",
+      "lot_date_code": "30849A (REAG A256)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 5 mrad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 0.005,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Input bias current and input offset voltage within specification.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 80.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 1 mrad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 0.001,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Input bias current and input offset voltage within specification.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 0.5 mrad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 0.0005,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Input bias current and input offset voltage within specification.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Table IX is explicitly labelled 'SUMMARY OF LOW DOSE RATE TID TEST RESULTS (ON-GOING)': these levels are interim and the tests had not finished at publication.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "RHF43B",
+      "manufacturer": "STMicroelectronics",
+      "function": "Operational Amplifier (Ceramic Flat-8)",
+      "technology": "Bipolar",
+      "lot_date_code": "30820A (REAG A257, A589)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 10 mrad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Minimal dose rate sensitivity. Parameters within specification.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 1 mrad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 0.001,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Minimal dose rate sensitivity. Parameters within specification.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 0.5 mrad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 0.0005,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Minimal dose rate sensitivity. Parameters within specification.",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Table IX is explicitly labelled 'SUMMARY OF LOW DOSE RATE TID TEST RESULTS (ON-GOING)': these levels are interim and the tests had not finished at publication.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "2N2222",
+      "manufacturer": "Semicoa",
+      "function": "NPN Transistor (engineering samples)",
+      "technology": "Bipolar",
+      "lot_date_code": "1001 (REAG 13-024)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 10 mrad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Minimal degradation. All parameters within specification. [43]",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 1 mrad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 0.001,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Minimal degradation. All parameters within specification. [43]",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 0.5 mrad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 0.0005,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Minimal degradation. All parameters within specification. [43]",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "ENGINEERING SAMPLES, not flight-lot parts.",
+        "Distinct from the Microsemi 2N2222 (LDC 0951) reported in the 2013 W-6 compendium.",
+        "Table IX is explicitly labelled 'SUMMARY OF LOW DOSE RATE TID TEST RESULTS (ON-GOING)': these levels are interim and the tests had not finished at publication.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "2N3811JS",
+      "manufacturer": "Semicoa",
+      "function": "NPN Transistor",
+      "technology": "Bipolar",
+      "lot_date_code": "1456 (REAG 13-063)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Forward current gain (hFE) at HIGH dose rate 50 rad(Si)/s: two devices exceeded specifications after 30 krad(Si). No bias dependence. App. Spec. = N.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "No bias dependence Two devices exceeded specifications after 30 krad(Si).",
+              "page": 8
+            },
+            {
+              "quote": "30 < hFE < 50",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "value_krad": 15.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Low dose rate 10 mrad(Si)/s leg, on-going: reached >15 krad(Si) without a reported failure.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": ">15",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Table IX is explicitly labelled 'SUMMARY OF LOW DOSE RATE TID TEST RESULTS (ON-GOING)': these levels are interim and the tests had not finished at publication.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "2N3811UX",
+      "manufacturer": "Semicoa",
+      "function": "NPN Transistor",
+      "technology": "Bipolar",
+      "lot_date_code": "1994 (REAG 13-064)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 70.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Forward current gain (hFE) at HIGH dose rate 50 rad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Flatpack devices show slightly worse degradation than TO can packaged devices in general.",
+              "page": 8
+            },
+            {
+              "quote": "50 < hFE < 70",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "value_krad": 35.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 45.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Forward current gain (hFE) at 10 mrad(Si)/s.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "35 < hFE < 45",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "ROW-ASSIGNMENT AMBIGUITY: the '10 mrad(Si)/s -> 35 < hFE < 45' line sits between the 2N3811UX and 2N2222AJSR rows in the extracted layout and could belong to either. Assigned to 2N3811UX here because 2N2222AJSR's own dose-rate legs (5, 1, 0.5 mrad(Si)/s) account for its three remaining rows. Verify against the original PDF layout before relying on it.",
+        "The results text ('Flatpack devices show slightly worse degradation than TO can packaged devices in general') is a general observation, not a statement about this lot specifically.",
+        "Table IX is explicitly labelled 'SUMMARY OF LOW DOSE RATE TID TEST RESULTS (ON-GOING)': these levels are interim and the tests had not finished at publication.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "2N2222AJSR",
+      "manufacturer": "Semicoa",
+      "function": "NPN Transistor",
+      "technology": "Bipolar",
+      "lot_date_code": "1364 (REAG 13-017)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 65.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 90.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Forward current gain (hFE) at 5 mrad(Si)/s. Low dose rate enhancement factor LDR EF = 3.9 after 100 krad(Si). App. Spec. = N.",
+          "dose_rate_rad_s": 0.005,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "LDR EF = 3.9 after 100 krad(Si).",
+              "page": 8
+            },
+            {
+              "quote": "65 < hFE < 90",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "value_krad": 15.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "1 mrad(Si)/s leg, on-going: reached >15 krad(Si).",
+          "dose_rate_rad_s": 0.001,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": ">15",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "0.5 mrad(Si)/s leg, on-going: reached >10 krad(Si).",
+          "dose_rate_rad_s": 0.0005,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": ">10",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "LDR EF = 3.9 after 100 krad(Si) has no schema field; recorded in condition text.",
+        "The same part/LDC appears in the 2013 W-6 compendium with '35 < hFE <= 40' at 10 mrad(Si)/s; this document reports different dose-rate legs, so the two are complementary rather than contradictory.",
+        "Table IX is explicitly labelled 'SUMMARY OF LOW DOSE RATE TID TEST RESULTS (ON-GOING)': these levels are interim and the tests had not finished at publication.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "2N2907",
+      "manufacturer": "Semicoa",
+      "function": "PNP Transistor",
+      "technology": "Bipolar",
+      "lot_date_code": "0932 (REAG 13-023)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 40.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Forward current gain (hFE) at 10 mrad(Si)/s. Low dose rate enhancement factor LDR EF = 1.78 after 100 krad(Si). Low dose rate testing in progress. App. Spec. = N.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Low dose rate testing in progress. LDR EF = 1.78 after 100 krad(Si).",
+              "page": 8
+            },
+            {
+              "quote": "40 < hFE < 50",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "LDC differs from the 2013 W-6 compendium's Semicoa 2N2907 (LDC 1324 there, 0932 here) although both quote LDR EF = 1.78 after 100 krad(Si) and the same 40-50 krad bracket - one of the two lot date codes is likely a transcription error.",
+        "Table IX is explicitly labelled 'SUMMARY OF LOW DOSE RATE TID TEST RESULTS (ON-GOING)': these levels are interim and the tests had not finished at publication.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "2N2857",
+      "manufacturer": "Semicoa",
+      "function": "NPN Transistor",
+      "technology": "Bipolar",
+      "lot_date_code": "1008 (REAG A538)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 50 mrad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 0.05,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All parameters within specification up to 100 krad(Si). Minimal LDR sensitivity.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 10 mrad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All parameters within specification up to 100 krad(Si). Minimal LDR sensitivity.",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Dose-rate column reads '50' under a header of mrad(Si)/s, so 50 mrad(Si)/s = 0.05 rad(Si)/s is the literal reading; the 2013 W-6 compendium gives the same part 50 rad(Si)/s. The literal Table IX value (0.05 rad(Si)/s) is used here - treat the high-rate leg's units as uncertain.",
+        "LDC differs from the 2013 W-6 compendium's 2N2857 (LDC 1523 there, 1008 here).",
+        "Table IX is explicitly labelled 'SUMMARY OF LOW DOSE RATE TID TEST RESULTS (ON-GOING)': these levels are interim and the tests had not finished at publication.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "2N2369",
+      "manufacturer": "Semicoa",
+      "function": "NPN Transistor",
+      "technology": "Bipolar",
+      "lot_date_code": "1934 (REAG A543, 13-020)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 50 rad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All parameters within specification up to 100 krad(Si). Minimal LDR sensitivity.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 10 mrad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All parameters within specification up to 100 krad(Si). Minimal LDR sensitivity.",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Same manufacturer and LDC (1934) as the 2N2369 in the 2013 W-6 compendium; not an independent measurement.",
+        "Table IX is explicitly labelled 'SUMMARY OF LOW DOSE RATE TID TEST RESULTS (ON-GOING)': these levels are interim and the tests had not finished at publication.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "LM139AWRQMLV",
+      "manufacturer": "National Semiconductor",
+      "function": "Comparator",
+      "technology": "Bipolar",
+      "lot_date_code": "JM046X13 (REAG A009, A095)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Parameters within specification at 0.5 mrad(Si)/s. App. Spec. = Y.",
+          "dose_rate_rad_s": 0.0005,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Parameters within specification.",
+              "page": 9
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The 2013 W-6 compendium reports the same part/LDC at >27 krad(Si) and 0.5 mrad(Si)/s; this is the same on-going test at a later point, not an independent result.",
+        "Table IX is explicitly labelled 'SUMMARY OF LOW DOSE RATE TID TEST RESULTS (ON-GOING)': these levels are interim and the tests had not finished at publication.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "TL750M05CKTRR",
+      "manufacturer": "Texas Instruments",
+      "function": "LDO Positive Voltage Regulator (TO263-3)",
+      "technology": "Bipolar",
+      "lot_date_code": "0707 (REAG A112)",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Output voltage (Vout) within specification at 5 mrad(Si)/s. App. Spec. = N.",
+          "dose_rate_rad_s": 0.005,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "One part irradiated at 1 mrad(Si) exceeded specification at 40 krad(Si). Vout specification for full temperature range. (Characterization performed in DC mode.) Minimal dose rate sensitivity.",
+              "page": 9
+            },
+            {
+              "quote": "> 100",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 40.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Output voltage (Vout) at 1 mrad(Si)/s: one part exceeded specification at 40 krad(Si). Vout specification applies over the full temperature range but characterisation was performed in DC mode.",
+          "dose_rate_rad_s": 0.001,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "One part irradiated at 1 mrad(Si) exceeded specification at 40 krad(Si).",
+              "page": 9
+            },
+            {
+              "quote": "30 < Vout < 40",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "value_krad": 70.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Output voltage (Vout) within specification at 0.5 mrad(Si)/s.",
+          "dose_rate_rad_s": 0.0005,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Minimal dose rate sensitivity.",
+              "page": 9
+            },
+            {
+              "quote": "> 70",
+              "page": 9
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Non-monotonic with dose rate: the 1 mrad(Si)/s leg failed at 30-40 krad(Si) while the slower 0.5 mrad(Si)/s leg reached >70 krad(Si) without failure, yet the document calls the dose-rate sensitivity 'minimal'.",
+        "The 2013 W-6 compendium reports the same part/LDC with the 0.5 mrad(Si)/s leg at >50 krad(Si); this document's >70 is a later point of the same on-going test.",
+        "Table IX is explicitly labelled 'SUMMARY OF LOW DOSE RATE TID TEST RESULTS (ON-GOING)': these levels are interim and the tests had not finished at publication.",
+        "Not listed in the index part list for this document."
+      ],
+      "notes": null
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "INDEX PART COUNT IS WRONG IN BOTH DIRECTIONS. The index claims 43 parts; this document reports 63 distinct devices across Table VII (SEE, pages 4-6), Table VIII (TID and DD, pages 6-7) and Table IX (low dose rate TID, on-going, pages 7-9).",
+      "The index DOUBLE-COUNTS one device: '54LVC14' and 'SNJ54LVC14AFK' are the same TI hex Schmitt-trigger inverter (REAG 13-029), merged into one entry here.",
+      "The index counts the Samsung DDR3 2 Gb die (K4B2G0846-HCH9) and 4 Gb die (K4B4G0846B-HCH9) as two parts, but the source reports them in ONE combined Table VII row whose results cannot be split between them; they are kept as a single merged entry to avoid duplicating the same measurements.",
+      "The index MISSES every device in Table IX (LM124, LM158AJRQMLV, RH1013MH, RH1013MJ8, RH1078MH, RH1078W, RHF310, RHF43B, 2N2222 engineering samples, 2N3811JS, 2N3811UX, 2N2222AJSR, 2N2907, 2N2857, 2N2369, LM139AWRQMLV, TL750M05CKTRR) plus CPM-1200-0025B, CHTPLA8543C, B1230-X18/CA18HA, STPS1045CS1FR and STPS20100CFSY1FR from Table VII.",
+      "Four devices have NO published results: CHTPLA8543C and B1230-X18/CA18HA ('Contact PI for test results'), Virtex 5QV ('Contact PI for test results'), and A3PE3000L ('Ongoing research'). They are emitted as parts[] entries with empty tid/see/dd so that 'tested but not published' is distinguishable from 'never tested'.",
+      "'sigma maxm' throughout Table VII is the cross section at the MAXIMUM MEASURED LET (defined in section II.B.1), which is generally NOT the saturated cross section. All such values are recorded in xs_at_let_cm2 with a null LET; saturated_xs_cm2 is left null everywhere in this document. No Weibull parameters are published.",
+      "LETth in this document is defined as the maximum LET at which NO effect was observed at an effective fluence of 1e7 particles/cm2; where events were seen at the smallest LET tested, LETth is reported as less than that LET or taken from a Weibull fit.",
+      "The SiC diode and power MOSFET rows use REVERSE BIAS (VR) or drain-source voltage as the swept variable at fixed ion; those thresholds are recorded in vds_threshold_volts and the LET fields are left null because ion LETs are not given for the degraded-energy beams used.",
+      "Table IX is explicitly labelled ON-GOING; several of its parts also appear in the 2013 W-6 compendium with different (earlier or later) levels. Those are the same tests at different points, not independent measurements.",
+      "The MT29F32G08ABAAAWP TID result also appears in the 2013 W-6 compendium; do not count it twice."
+    ],
+    "parts_claimed_by_index": 43
+  }
+}

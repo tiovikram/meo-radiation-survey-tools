@@ -1,0 +1,76 @@
+{
+  "document": {
+    "reference": "tid/PPM-98-018.pdf",
+    "title": "Radiation Report on MAX494 (LDC 9639)",
+    "date": "1998-06-15",
+    "document_number": "PPM-98-018",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co-60 gamma ray source (NASA GSFC / Unisys Federal Systems)",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "MAX494",
+      "manufacturer": "MAXIM",
+      "function": "Quad, micro-power, single-supply, rail-to-rail operational amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "9639",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input bias currents Ib_1 and Ib_2 vs the manufacturer's pre-irradiation spec limit of -60 nA; VCM = VEE to VCC, VCC = 5.0 V, VEE = GND. Irradiated under bias (R = 1 kohm, VCC = 5.0 V, VIN = 2.0 V). 3 of 5 radiation samples (SN 323, 325, 326) marginally out of spec at 15 krad with readings -61 to -79 nA; all 5 parts out of spec from 20 krad onward.",
+          "dose_rate_rad_s": 0.06,
+          "dose_rate_range_rad_s": [0.035, 0.174],
+          "annealing": "168 h at 25 C under bias after 100 krad; degradation INCREASED rather than recovered, Ib_1/Ib_2 reaching -195 to -266 nA",
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 10.0 kRads.", "page": 1},
+            {"quote": "After the 15.0 kRad irradiation, SN's 323, 325 and 326 all fell marginally below the specification limit of -60nA for Ib_1 and Ib_2 with readings in the range of -61 to -79nA for both. All parts passed all other tests.", "page": 1},
+            {"quote": "After the 20.0 to 100.0 kRad irradiations, all parts fell below the specification limit for Ib_1 and Ib_2 with readings in the range of -77 to -102nA at 15.0kRads and gradually falling to -195 to -200nA at 100.0kRads for both parameters. All parts passed all other tests.", "page": 1},
+            {"quote": "The dose rate was between 0.125 and 0.625 kRads/hour (0.035 to 0.174 Rads/s).", "page": 1},
+            {"quote": "Effective Dose Rate = 100,000 RADS/20 DAYS=208.3 RADS/HOUR=0.06 RADS/SEC", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parameters OTHER than Ib_1 and Ib_2 (Vos, Ios, P_PSRR, N_PSRR, CMRR, Gain_100k, Gain_1k, Voh/Vol at 100 kohm and 1 kohm, Icc) remained within the manufacturer's pre-irradiation spec limits through 100 krad and through the 168 h / 25 C anneal. Irradiated under bias, VCC = 5.0 V.",
+          "dose_rate_rad_s": 0.06,
+          "dose_rate_range_rad_s": [0.035, 0.174],
+          "annealing": "168 h at 25 C under bias",
+          "source_quotes": [
+            {"quote": "After the 20.0 to 100.0 kRad irradiations, all parts fell below the specification limit for Ib_1 and Ib_2 ... All parts passed all other tests.", "page": 1},
+            {"quote": "After annealing the parts for 168 hours at 25 C, parts showed some increased degradation in Ib_1 and Ib_2 with readings in the range of -195 to -266nA for both parameters. All parts passed all other tests.", "page": 1},
+            {"quote": "Radiation sensitive parameters: Ib_1, Ib_2.", "page": 7}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Sign convention differs between narrative and Table IV: the text reports Ib as negative (-60 nA spec, -61 to -79 nA at 15 krad) while Table IV lists positive means (20 initial, 66 at 15 krad, 200 at 100 krad, 237 after anneal) against a spec limit of -60/+60 nA. Magnitudes agree",
+        "Narrative says readings were '-77 to -102nA at 15.0kRads' in the sentence covering the 20-100 krad irradiations, while the preceding sentence gives -61 to -79 nA at 15 krad. Ambiguous - probably a typo for 20 krad. Recorded 15 krad as the first out-of-spec level",
+        "Both a per-step dose-rate range (0.035-0.174 rad/s) and a stated effective dose rate (0.06 rad/s) are recorded, per v2.7",
+        "Icc drifted 705 uA (initial) to 834 uA at 100 krad against a 900 uA max limit - within spec but a clear trend",
+        "Manufacturer guaranteed no radiation tolerance/hardness and provided no post-irradiation spec limits; all limits used are pre-irradiation data sheet limits"
+      ],
+      "notes": "5 radiation samples (SN 322-326) plus 1 control (SN 321). Dose steps 5, 10, 15, 20, 30, 50, 75, 100 krad(Si), each step's dose rate individually tabulated in Table II (0.077 to 0.625 krad/h). Anneal made Ib degradation worse, not better."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

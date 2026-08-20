@@ -1,0 +1,75 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/docs/tasks/070-Test-Reports/NEPP-TR-2019-Casey-19-008-RH1021BMH-10-TID-2019Aug23-TN77972.pdf",
+    "title": "RH1021BMH-10 Precision 10 V Reference Total Ionizing Dose Test Report",
+    "date": "2019-10-09",
+    "document_number": "NEPP-TR-2019-Casey-19-008 (REAG ID# 19-008)",
+    "authors": ["Megan Casey", "Anthony Phan", "Alyson Topper"],
+    "test_facility": "Room air source gamma ray facility (NASA GSFC), MIL-STD-883 Method 1019 Condition D compliant, NIST-traceable dosimetry",
+    "modality": "text",
+    "pages": 10
+  },
+  "parts": [
+    {
+      "part_number": "RH1021BMH-10",
+      "manufacturer": "Analog Devices",
+      "function": "Precision 10 V voltage reference",
+      "technology": "Bipolar",
+      "lot_date_code": "1430A",
+      "sample_size": 22,
+      "tid": [
+        {
+          "value_krad": 125.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Group 1: 11 parts unbiased during irradiation. Steps 0, 25, 50, 75, 100, 125 krad(Si). Parameters monitored: output voltage (9.935-10.065 V), line regulation (6 ppm/V for 11.5-14.5 V VIN; 3 ppm/V for 14.5-40 V VIN), load regulation (25 ppm/mA, 0-10 mA), series-mode supply current (1.7 mA max), all at TA = +25 C, VIN = 15 V, IOUT = 0 A.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "No parameters went out of specification through the entire irradiation to 125 krad(Si). All results, in graphical and raw table form, are shown below.", "page": 7},
+            {"quote": "Group        Qty            Bias              Dose Rate                        Exposure Level Steps (krad(Si))\n1          11        Unbiased            10 mrad(Si)/s                0, 25, 50, 75, 100, 125", "page": 5},
+            {"quote": "No parameter thresholds were exceeded during any of the irradiation steps.", "page": 7}
+          ]
+        },
+        {
+          "value_krad": 125.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Group 2: 11 parts biased at VIN = +15 V during irradiation, VOUT loaded with 5 kohm to ground (see Table 3 pinout, Fig. 4 bias circuit). Steps 0, 25, 50, 75, 100, 125 krad(Si). Same parameter set as the unbiased group.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Group        Qty            Bias              Dose Rate                        Exposure Level Steps (krad(Si))\n2          11          Biased            10 mrad(Si)/s                0, 25, 50, 75, 100, 125", "page": 5},
+            {"quote": "During irradiation, biased DUTs were powered to +15 V.", "page": 5},
+            {"quote": "No parameters went out of specification through the entire irradiation to 125 krad(Si).", "page": 7}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Total dose level is inconsistent between sections: Section 7 and Table 2 say 125 krad(Si); the Section 8 summary says 128.6 krad(Si). 125 krad(Si) (the planned step level, stated twice) is recorded as the primary value; 128.6 krad(Si) is presumably the delivered dose.",
+        "Sample counts are inconsistent: Section 2.2 says 25 parts provided with 2 as controls; Section 4.1 says '24 parts were tested, 22 exposed to radiation and one as a control'; Table 2 lists 11 + 11 + 2 controls = 24. sample_size recorded as 22 irradiated parts.",
+        "Datasheet revision is cited inconsistently: Section 2.2 says revision F, Section 4.2 says Rev. E 0508.",
+        "Both groups irradiated at the same 10 mrad(Si)/s low dose rate; despite the stated ELDRS objective no high-dose-rate comparison arm was run, so no ELDRS ratio can be derived from this document.",
+        "Results are shown only as plots (Figs. 6-10); the raw data table is referenced in the table of contents as 'Table 5. Raw data ... Error! Bookmark not defined.' and is absent, so no numeric parametric drift is extractable.",
+        "125 krad(Si) is the highest level applied with no failure, so this is a floor and not a measured tolerance."
+      ],
+      "notes": "Wafer lot 769658.1. 8-lead TO-5 metal can, soldered to a custom 8-pin DIP socket. Radiation lot acceptance test (RLAT) for a Europa Clipper Propulsion subsystem flight lot. Ambient laboratory temperature; parts serialized randomly. Test performed to determine ELDRS susceptibility, but only the low-dose-rate arm was run."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

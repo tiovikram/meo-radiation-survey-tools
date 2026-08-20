@@ -1,0 +1,160 @@
+{
+  "document": {
+    "reference": "102890.pdf",
+    "title": "Draft Test Report for SEEQ EEPROM Heavy Ion Tests at BNL, 10-28/29-90, Version 1.0 (SEP-9)",
+    "date": "1990",
+    "document_number": "SEP-9",
+    "authors": [
+      "Ken LaBel"
+    ],
+    "test_facility": "Brookhaven National Laboratories (BNL) Single Event Upset Test Facility (SEUTF), Tandem Van de Graaff accelerator",
+    "modality": "scanned",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "DQ28C256",
+      "manufacturer": "SEEQ Technologies",
+      "function": "32k x 8 EEPROM",
+      "technology": "CMOS/EPI",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 64.0,
+          "bound": "failed_at",
+          "failed_at_krad": 64.0,
+          "failure_mode": "functional",
+          "provenance": "incidental",
+          "condition": "Dose accumulated during the heavy-ion SEE runs, not a TID characterisation. The device began failing functionally after the Iodine ion runs began; the BNL control computer showed 64 krad(Si) accumulated at that point",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Unfortunately after we began using the Iodine ion, the device began to fail functionally, so we were unable to check the write tests at LETs higher than 55.",
+              "page": 8
+            },
+            {
+              "quote": "Checking with the BNL control computer, it was discerned that the DUT had accumulated 64 krad (Si) before functional failure. This is about three times higher than the dose level that Code 300/Unisys had indicated for a device failure level using a Co-60 source. Therefore, this is the most likely reason for device failure.",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 70.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "No latchup on any test run, up to the maximum effective LET of 70 MeV-cm2/mg. Delidded device in a vacuum chamber at BNL SEUTF; both read and write operating modes",
+          "source_quotes": [
+            {
+              "quote": "No latchup was seen on any test run (maximum LET of 70) during this experiment.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 70.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "READ mode: no upsets at any LET tested, up to 70 MeV-cm2/mg (the highest tested). Flux 1-5e5 cm-2 s-1, fluence ~1e6-1e7 cm-2, memory loaded with a mixed data pattern (00/ff/aa/55)",
+          "source_quotes": [
+            {
+              "quote": "During read operations, we were unable to cause the occurrence of an SEU. I.e., no upsets occurred at LET values up to 70 (the highest tested).",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 3.38,
+          "saturated_xs_cm2": 0.0054,
+          "xs_basis": "cm2/device, based on the number of bytes with errors",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "WRITE mode: SEUs occurred at every LET tested starting at LET 3.38 (F-19, 140 MeV, normal incidence - the lowest LET tested), so the threshold is at or below 3.38. Report calls this 'near the device LET threshold' since only a few errors occurred there; Figure 1 annotates LET_th = 3. Flux ~2e4 cm-2 s-1, fluence ~1e6-1e7 cm-2, write without verify. Asymptotic cross section based on the number of bytes with errors",
+          "source_quotes": [
+            {
+              "quote": "During write operations, SEUs occurred at every LET value tested starting at an LET of 3.38. This is near the device LET threshold since only a few errors occurred at this LET value.",
+              "page": 8
+            },
+            {
+              "quote": "The asymptotic cross-section based on the number of bytes that had errors was determined to be 5.4 E-3 cm2 per device.",
+              "page": 8
+            },
+            {
+              "quote": "SEEQ EEPROM (WRITE MODE) Average Device Cross Section for character errors vs. LET. 1 Device Sample. min. 2 runs per LET value. LET_TH = 3. Max Asymptotic cross section = 5.4 E-3 cm2",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Sample size is one device: of three initial samples only one was successfully delidded (delidding LCC packages 'proved to be rather difficult').",
+        "The 64 krad(Si) TID value is dose accumulated incidentally during SEE runs, NOT a TID characterisation. provenance is 'incidental'.",
+        "The report says the 64 krad functional-failure dose is 'about three times higher than the dose level that Code 300/Unisys had indicated for a device failure level using a Co-60 source', but never states that Co-60 level. No heritage tid[] record is emitted because the number is not given.",
+        "Write-mode testing was cut short: functional failure after the Iodine runs prevented checking write behaviour above LET 55, and prevented reproducing the permanent device errors seen around LET 60 in earlier tests.",
+        "Test date contradiction: the title page says 10-28/29-90 (and the file is named 102890) while Section III.A says the facility was used on 'Nov. 9 and 10, 1990'.",
+        "Lot date code is listed as 'TBS' (to be supplied) - unknown.",
+        "The two numbered paragraphs in Section IV are both labelled '2.'; the SEL result is paragraph 1.",
+        "Nearly every SEU turned the affected byte to FF hex rather than the programmed AA or 55, which the report hypothesises means locations were skipped due to upsets in the address/control circuits or the 64-byte write buffer, rather than true memory-cell upsets. The 5.4e-3 cm2 cross section therefore may not be a memory-cell cross section.",
+        "Document is a scan; Figure 1 is a hand-annotated semi-log plot and was not digitised beyond the handwritten LET_th and asymptotic cross-section annotations."
+      ],
+      "notes": "Parts are from the actual Small Explorer Data System (SEDS) spaceflight lot. Ions: F-19 140 MeV (LET 3.38), Ni-58 268 MeV (LET 26.5), I-127 320 MeV (LET 59.7) at 0 degrees; angle of incidence varied to reach effective LETs 3.38, 4.5, 6, 26.6, 35, 45, 55, 59.6, 62, 65 and 70. Only single-bit flips were observed within any run. Summary: 'The device may definitely be used in the read mode of operation during a spaceflight from SEE concern'; write-mode use requires study of flux-free orbit periods."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "The only TID number in the document is incidental dose accumulated during heavy-ion runs, and is flagged as such.",
+      "No displacement-damage data in this document."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

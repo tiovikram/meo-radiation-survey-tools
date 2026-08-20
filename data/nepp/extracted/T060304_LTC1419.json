@@ -1,0 +1,94 @@
+{
+  "document": {
+    "reference": "T060304_LTC1419.pdf",
+    "title": "SEE Testing of LTC1419 Analog to Digital Converter",
+    "date": "2004-06",
+    "document_number": "T060304_LTC1419",
+    "authors": ["Stephen Buchner", "Jim Forney", "Christian Poivey"],
+    "test_facility": "Texas A&M University Cyclotron (heavy ion)",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "LTC1419",
+      "manufacturer": "Linear Technology",
+      "function": "14-bit analog to digital converter, 800 ksps",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 78.2,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "+/-5 V supplies, 500 ksps, Xe at 45 deg (LETeff 78.2); fluence stated as 6.2E5 ions/cm2",
+          "source_quotes": [
+            {"quote": "No SELs were observed at the highest LET (78.2 MeV.cm2 /mg) to a total fluence of 6.2x105 ions/cm2 .", "page": 3},
+            {"quote": "8     1     2.12V Xe   1291    55.3    45      78.2    1.00E+07                               0", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 78.2,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "+/-5 V supplies, 500 ksps, all ions tested up to LETeff 78.2 MeVcm2/mg",
+          "source_quotes": [
+            {"quote": "No SEFIs were observed.", "page": 3},
+            {"quote": "Angles of 30o and 45o were also used to increase the effective LET.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "saturated_xs_cm2": 0.001,
+          "xs_basis": "per device (9 most significant bits monitored; 5 LSBs masked out due to system noise)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "+/-5 V supplies, 500 ksps, static Vin of 0.512 V / 1.19 V / 2.12 V; Ne, Ar, Cu, Kr, Xe at 0/30/45 deg, LETeff 2.8-78.2",
+          "source_quotes": [
+            {"quote": "SEUs were observed with a LET threshold below 2.8 MeV.cm2 /mg and a saturated cross-section of 1x10-3 cm2 /device.", "page": 3},
+            {"quote": "There is a small dependence on input voltage.", "page": 3},
+            {"quote": "Because of noise in the system, the 5 least significant bits were masked out and only upsets in the 9 most significant bits were monitored and logged.", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Narrative and run table disagree on SEL fluence: narrative says 'no SELs ... to a total fluence of 6.2x10^5 ions/cm2' at LETeff 78.2, but run 8 in the table alone lists 1.00E+07 ions/cm2 at LETeff 78.2 with 0 SELs, and the five 78.2 runs sum to roughly 1.05E+07. Narrative recorded as primary.",
+        "Saturated cross-section 1E-3 cm2/device is the narrative summary; the highest per-run cross-section in the table is 1.20E-03 cm2 (run 6, Xe LET 55.3, Vin 2.12 V).",
+        "SEU cross-sections in the run table depend on input voltage (e.g. 2.02E-05 at Vin 0.512 V vs 1.93E-05 at Vin 2.12 V for Ar LET 9.0); the document reports only one summary saturated value, so per-voltage records are not emitted.",
+        "No lot or date codes were marked on the parts."
+      ],
+      "notes": "42-run heavy-ion campaign, per-run cross sections tabulated on page 5. SEU rates calculated for the SDO orbit: 0.035 upsets/device/day at solar minimum and 0.0061 at solar maximum, based only on the 9 monitored MSBs. Multi-conversion-cycle SEUs (up to 30 microseconds) observed at high LET. No TID data in this document."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

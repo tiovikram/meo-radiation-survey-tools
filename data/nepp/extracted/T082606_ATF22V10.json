@@ -1,0 +1,910 @@
+{
+  "document": {
+    "reference": "T082606_ATF22V10.pdf",
+    "title": "SEE Test Report V1.0 - Heavy ion SEE test of ATF22V10B-10GM/883 from ATMEL",
+    "date": "2007-09-26",
+    "document_number": "T082606_ATF22V10",
+    "authors": [
+      "Christian Poivey",
+      "Melanie Berg",
+      "Anthony Phan",
+      "Hak Kim",
+      "Christina Seidleck"
+    ],
+    "test_facility": "Texas A&M Cyclotron Single Event Effects Test Facility. Flux 1e3 to 1e5 particles/cm2/s. For destructive events all tests run to 1e7 p/cm2 or until destructive events occurred; for non-destructive events all tests run to 1e6 p/cm2 or until >100 transient events. Ions at target: Ne 270 MeV (LET 2.8), Ar 508 MeV (LET 7.8), Kr 953 MeV (LET 28.8), Xe 1336 MeV (LET 53.1) MeV*cm2/mg; angles 0, 45 and 60 deg give effective LETs of 2.8, 5.6, 7.8, 15.6, 28.8, 40.7, 53.1, 57.6 and 106.2. Room temperature. Test performed in the frame of the HST project. Tested with the NASA-GSFC REAG Low Cost Digital Tester (LCDT), a Xilinx Spartan 3 FPGA based universal digital tester with I/O to 200 MHz.",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "ATF22V10B-10GM/883",
+      "manufacturer": "Atmel",
+      "function": "Electrically erasable programmable logic device (EEPLD / PAL). For test it was programmed as ten flip-flop shift registers with asynchronous set and reset inputs (set active high, reset active low).",
+      "technology": "CMOS flash, 24-pin ceramic DIP, delidded for test",
+      "lot_date_code": "0437 (package marking: ATMEL C 0C0437 A / 5962-8984106LA / ATF22V10B-10GM/883)",
+      "sample_size": 4,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 106.2,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 106.2,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "NO single event latchup at any LET up to the maximum effective LET of 106.2 MeV*cm2/mg (Xe at 60 deg). DUT supply current was monitored throughout; nominal current at 1 MHz is 95 mA and the programmable SEL detection level was 150 mA, at which the DUT supply would have been shut down. The three parts that failed did NOT trip this - 'Failures were not related to SEL events as DUT power supply current did not increase.' Vcc = 5.5 V was used for SEL testing. Limiting cross section derived as 1/1e7 from the stated destructive-run fluence.",
+          "source_quotes": [
+            {
+              "quote": "Three out of the four tested parts failed during the tests. Failures were not related to SEL events as DUT power supply current did not increase.",
+              "page": 4
+            },
+            {
+              "quote": "During irradiation, DUT power supply current was monitored. Nominal current at 1 MHz is 95 mA. As soon as power supply current reaches a programmable SEL detection level of 150 mA, DUT power supply is shutdown.",
+              "page": 4
+            },
+            {
+              "quote": "Fluence: For destructive events, all tests were run to 1 x 107 p/cm2 or until destructive events occurred",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 40.7,
+          "let_threshold_upper_mev_cm2_mg": 53.1,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.05e-07,
+          "xs_at_let_mev_cm2_mg": 53.1,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DESTRUCTIVE (permanent, non-latchup) FAILURES. Three of four parts failed and could not be recovered by power cycling. The three events, from the Appendix run log: run 241 SN3 at effective LET 53.1 (fluence 9.53e6, sigma 1.05e-7), run 252 SN2 at 57.6 (fluence 9.50e6, sigma 1.05e-7), run 234 SN4 at 106.2 (fluence 1.00e7, sigma 1.00e-7). The highest effective LET at which NO destructive event occurred is 40.7 (SN1, nine runs, all dest = 0), so the destructive threshold is bracketed between 40.7 and 53.1 MeV*cm2/mg. One week after the test, reprogramming was attempted on the three failed parts: SN3 recovered functionality; SN2 and SN4 failed reprogramming and are permanently lost.",
+          "source_quotes": [
+            {
+              "quote": "Failed parts stopped working and it was not possible to recover functionality even after a power cycle. Failure appeared at high LET (53, 57 and 106 MeVcm2/mg) and event cross-section is small (~ 1E-7 cm2/dev). One week after the test we tried to reprogram the three failed parts (SN2, SN2, and SN4). Part SN3 recovered functionality, but the other two (SN2 and SN4) failed reprogramming.",
+              "page": 4
+            },
+            {
+              "quote": "241  3        1         1      0           53.1                              1     9.53E+06             0.00E+00 1.05E-07",
+              "page": 7
+            },
+            {
+              "quote": "252  2        1         1     60           57.6                              1     9.50E+06             0.00E+00 1.05E-07",
+              "page": 7
+            },
+            {
+              "quote": "Atmel PAL ATF22V10 is sensitive to heavy ion induced destructive events at high LET (> 53 MeVcm2/mg). Destructive event cross-section is low (~1E-7 cm2/dev). Therefore, the risk of failure on HST will be low.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEU LET THRESHOLD IS BELOW THE LOWEST LET TESTED. Upsets were observed at the lowest effective LET run, 2.8 MeV*cm2/mg (Ne at normal incidence), at every clock frequency, so the threshold is at or below 2.8 and was never reached. Vcc = 4.5 V for SEU testing, room temperature. The authors note that because of this low threshold the part may also be sensitive to proton-induced SEU; no proton testing was performed.",
+          "source_quotes": [
+            {
+              "quote": "ATF22V10 flip-flops are sensitive to heavy ion induced SEUs with a maximum measured cross-section of ~5E-5 cm2/flip-flop and a LET threshold lower than 2.8 MeVcm2/mg. Because of low SEU LET, ATF22V10 may also be sensitive to proton induced SEUs.",
+              "page": 6
+            },
+            {
+              "quote": "199  2        1         1      0           2.8             2        2   0    0     9.99E+06 2.00E-07 0.00E+00 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-07,
+          "xs_at_let_mev_cm2_mg": 2.8,
+          "xs_basis": "per device (10 flip-flops)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SN2, effective LET 2.8 (Ne, 0 deg), clock 1 MHz, all-1 pattern (worst-case pattern), Vcc = 4.5 V. Appendix run 199: 2 SEU in 9.99e6 p/cm2.",
+          "source_quotes": [
+            {
+              "quote": "199  2        1         1      0           2.8             2        2   0    0     9.99E+06 2.00E-07 0.00E+00 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.05e-07,
+          "xs_at_let_mev_cm2_mg": 2.8,
+          "xs_basis": "per device (10 flip-flops)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SN2, effective LET 2.8 (Ne, 0 deg), clock 10 MHz, all-1 pattern, Vcc = 4.5 V. Appendix run 201: 8 SEU in 9.94e6 p/cm2. Four times the 1 MHz cross section at the same LET and pattern.",
+          "source_quotes": [
+            {
+              "quote": "201  2       10         1      0           2.8            18        8   1    0     9.94E+06 8.05E-07 1.01E-07 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.91e-06,
+          "xs_at_let_mev_cm2_mg": 2.8,
+          "xs_basis": "per device (10 flip-flops)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SN2, effective LET 2.8 (Ne, 0 deg), clock 25 MHz, all-1 pattern, Vcc = 4.5 V. Appendix run 204: 39 SEU in 9.98e6 p/cm2. Twenty times the 1 MHz cross section at the same LET and pattern - the strongest frequency effect in the data set.",
+          "source_quotes": [
+            {
+              "quote": "204  2       25         1      0           2.8            39       39   0    0     9.98E+06 3.91E-06 0.00E+00 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7e-07,
+          "xs_at_let_mev_cm2_mg": 5.6,
+          "xs_basis": "per device (10 flip-flops)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SN2, effective LET 5.6 (Ne at 60 deg), clock 1 MHz, all-1 pattern, Vcc = 4.5 V. Appendix run 206: 7 SEU in 1.00e7 p/cm2.",
+          "source_quotes": [
+            {
+              "quote": "206  2        1         1     60           5.6            17        7   1    0     1.00E+07 7.00E-07 1.00E-07 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.3e-06,
+          "xs_at_let_mev_cm2_mg": 5.6,
+          "xs_basis": "per device (10 flip-flops)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SN2, effective LET 5.6 (Ne at 60 deg), clock 10 MHz, all-1 pattern, Vcc = 4.5 V. Appendix run 209: 23 SEU in 1.00e7 p/cm2.",
+          "source_quotes": [
+            {
+              "quote": "209  2       10         1     60           5.6            42       23   2    0     1.00E+07 2.30E-06 2.00E-07 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.42e-06,
+          "xs_at_let_mev_cm2_mg": 5.6,
+          "xs_basis": "per device (10 flip-flops)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SN2, effective LET 5.6 (Ne at 60 deg), clock 25 MHz, all-1 pattern, Vcc = 4.5 V. Appendix run 212: 84 SEU in 9.98e6 p/cm2.",
+          "source_quotes": [
+            {
+              "quote": "212  2       25         1     60           5.6           104       84   2    0     9.98E+06 8.42E-06 2.00E-07 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6e-07,
+          "xs_at_let_mev_cm2_mg": 7.8,
+          "xs_basis": "per device (10 flip-flops)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SN2, effective LET 7.8 (Ar, 0 deg), clock 1 MHz, all-1 pattern, Vcc = 4.5 V. Appendix run 181: 6 SEU in 1.00e7 p/cm2. The companion SN4 run at the same condition (run 162) gives 2.97e-7, a 2x part-to-part spread.",
+          "source_quotes": [
+            {
+              "quote": "181  2        1         1      0           7.8            26        6   2    0     1.00E+07 6.00E-07 2.00E-07 0.00E+00",
+              "page": 7
+            },
+            {
+              "quote": "162  4        1         1      0           7.8           23         3   2    0     1.01E+07 2.97E-07 1.98E-07 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.8e-06,
+          "xs_at_let_mev_cm2_mg": 7.8,
+          "xs_basis": "per device (10 flip-flops)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SN2, effective LET 7.8 (Ar, 0 deg), clock 10 MHz, all-1 pattern, Vcc = 4.5 V. Appendix run 184: 68 SEU in 1.00e7 p/cm2. SN4 at the same condition (run 165) gives 5.50e-6.",
+          "source_quotes": [
+            {
+              "quote": "184  2       10         1      0           7.8           108       68   4    0     1.00E+07 6.80E-06 4.00E-07 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.85e-05,
+          "xs_at_let_mev_cm2_mg": 7.8,
+          "xs_basis": "per device (10 flip-flops)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SN2, effective LET 7.8 (Ar, 0 deg), clock 25 MHz, all-1 pattern, Vcc = 4.5 V. Appendix run 187: 185 SEU in 1.00e7 p/cm2. SN4 at the same condition (run 168) gives 1.31e-5. At this LET the all-0 pattern gives only 1.00e-7 (run 186), a factor of 185 lower than all-1 - the pattern dependence is far stronger than the frequency dependence.",
+          "source_quotes": [
+            {
+              "quote": "187  2       25         1      0           7.8           194      185   1    0     1.00E+07 1.85E-05 1.00E-07 0.00E+00",
+              "page": 7
+            },
+            {
+              "quote": "186  2       25         0      0           7.8             1        1   0    0     1.00E+07 1.00E-07 0.00E+00 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.03e-05,
+          "xs_at_let_mev_cm2_mg": 15.6,
+          "xs_basis": "per device (10 flip-flops)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SN2, effective LET 15.6 (Ar at 60 deg), clock 1 MHz, all-1 pattern, Vcc = 4.5 V. Appendix run 191: 103 SEU in 1.00e7 p/cm2. SN4 at the same condition (run 172) gives 9.70e-6 - excellent part-to-part agreement here.",
+          "source_quotes": [
+            {
+              "quote": "191  2        1         1     60           15.6          163      103   6    0     1.00E+07 1.03E-05 6.00E-07 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.46e-05,
+          "xs_at_let_mev_cm2_mg": 15.6,
+          "xs_basis": "per device (10 flip-flops)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SN2, effective LET 15.6 (Ar at 60 deg), clock 10 MHz, all-1 pattern, Vcc = 4.5 V. Appendix run 194: 246 SEU in 9.98e6 p/cm2. SN4 at the same condition (run 175) gives 2.36e-5.",
+          "source_quotes": [
+            {
+              "quote": "194  2       10         1     60           15.6          306      246   6    0     9.98E+06 2.46E-05 6.01E-07 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.09e-05,
+          "xs_at_let_mev_cm2_mg": 15.6,
+          "xs_basis": "per device (10 flip-flops)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SN4, effective LET 15.6 (Ar at 60 deg), clock 25 MHz, all-1 pattern, Vcc = 4.5 V. Appendix run 178: 509 SEU in 1.00e7 p/cm2. SN2 at the same condition (run 197) gives 4.80e-5. This is the value most consistent with the Conclusions' quoted '~5E-5', although the Conclusions label it cm2/flip-flop while the Appendix column is cm2/dev (see flags).",
+          "source_quotes": [
+            {
+              "quote": "178  4       25         1     60           15.6          528      509   2    0     1.00E+07 5.09E-05 2.00E-07 0.00E+00",
+              "page": 7
+            },
+            {
+              "quote": "197  2       25         1     60           15.6          527      480   5    0     9.99E+06 4.80E-05 5.01E-07 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.00011,
+          "xs_at_let_mev_cm2_mg": 28.8,
+          "xs_basis": "per device (10 flip-flops)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SN2, effective LET 28.8 (Kr, 0 deg), clock 25 MHz, CHECKERBOARD pattern, Vcc = 4.5 V. Appendix run 250: 1100 SEU in 1.00e7 p/cm2. No all-1 runs exist at 28.8; the checkerboard series is the sensitive one here (1 MHz 3.41e-5, 10 MHz 4.80e-5, 25 MHz 1.10e-4), against all-0 values of 3.00e-7, 2.21e-6 and 6.01e-6 at the same three frequencies.",
+          "source_quotes": [
+            {
+              "quote": "250  2       25       ckbd     0           28.8         1102      1100  1    0     1.00E+07 1.10E-04 1.00E-07 0.00E+00",
+              "page": 7
+            },
+            {
+              "quote": "248  2       25         0      0           28.8           64       60   2    0     9.98E+06 6.01E-06 2.00E-07 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.05e-05,
+          "xs_at_let_mev_cm2_mg": 40.7,
+          "xs_basis": "per device (10 flip-flops)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SN1, effective LET 40.7 (Kr at 45 deg), clock 1 MHz, all-1 pattern, Vcc = 4.5 V. Appendix run 254: 605 SEU in 1.00e7 p/cm2.",
+          "source_quotes": [
+            {
+              "quote": "254  1        1         1     45           40.7          865      605  26    0     1.00E+07 6.05E-05 2.60E-06 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.000145,
+          "xs_at_let_mev_cm2_mg": 40.7,
+          "xs_basis": "per device (10 flip-flops)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SN1, effective LET 40.7 (Kr at 45 deg), clock 10 MHz, all-1 pattern, Vcc = 4.5 V. Appendix run 257: 1447 SEU in 9.99e6 p/cm2.",
+          "source_quotes": [
+            {
+              "quote": "257  1       10         1     45           40.7         1665      1447 22    0     9.99E+06 1.45E-04 2.20E-06 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.000254,
+          "xs_at_let_mev_cm2_mg": 40.7,
+          "xs_basis": "per device (10 flip-flops)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SN1, effective LET 40.7 (Kr at 45 deg), clock 25 MHz, all-1 pattern, Vcc = 4.5 V. Appendix run 260: 2537 SEU in 1.00e7 p/cm2. Highest all-1 cross section measured at any LET where the all-1 pattern was run.",
+          "source_quotes": [
+            {
+              "quote": "260  1       25         1     45           40.7         2868      2537 40    0     1.00E+07 2.54E-04 4.00E-06 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.000323,
+          "xs_at_let_mev_cm2_mg": 106.2,
+          "xs_basis": "per device (10 flip-flops)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SN3, effective LET 106.2 (Xe at 60 deg, the maximum effective LET tested), clock 10 MHz, CHECKERBOARD pattern, Vcc = 4.5 V. Appendix run 236: 3223 SEU in 9.99e6 p/cm2. This is the LARGEST SEU cross section anywhere in the report. It is NOT recorded as saturated: only three effective LETs above 40 were run, at inconsistent frequencies and patterns, no Weibull or other fit is published, and the report never claims saturation.",
+          "source_quotes": [
+            {
+              "quote": "236  3       10       ckbd    60          106.2         3462      3223 48    0     9.99E+06 3.23E-04 4.80E-06 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.32e-05,
+          "xs_at_let_mev_cm2_mg": 106.2,
+          "xs_basis": "per device (10 flip-flops)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SN4, effective LET 106.2 (Xe at 60 deg), clock 1 MHz, ALL-0 pattern (least sensitive pattern), Vcc = 4.5 V. Appendix run 230: 132 SEU in 1.00e7 p/cm2. The corresponding all-0 points at the other two high LETs are 3.00e-6 at 53.1 (run 240, SN3) and 2.71e-6 at 57.6 (run 251, SN2).",
+          "source_quotes": [
+            {
+              "quote": "230  4        1         0     60          106.2          187      132  17    0     1.00E+07 1.32E-05 1.70E-06 0.00E+00",
+              "page": 7
+            },
+            {
+              "quote": "240  3        1         0      0           53.1           34       30   2    0     1.00E+07 3.00E-06 2.00E-07 0.00E+00",
+              "page": 7
+            },
+            {
+              "quote": "251  2        1         0     60           57.6           27       27   0    0     9.95E+06 2.71E-06 0.00E+00 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.1e-06,
+          "xs_at_let_mev_cm2_mg": 15.6,
+          "xs_basis": "per device, burst occurrences",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "BURST ERROR cross section, SN4, effective LET 15.6 (Ar at 60 deg), clock 10 MHz, all-1 pattern, Vcc = 4.5 V. Appendix run 175: 11 burst occurrences in 1.00e7 p/cm2. Bursts are caused by SETs on the device SET or RESET inputs, so a single transient can flip up to 10 flip-flops at once; the cross section is per burst occurrence, not per flipped bit.",
+          "source_quotes": [
+            {
+              "quote": "175  4       10         1     60           15.6          346      236  11    0     1.00E+07 2.36E-05 1.10E-06 0.00E+00",
+              "page": 7
+            },
+            {
+              "quote": "Figure 5 shows burst error cross-sections. Bursts are caused by SET in device set or reset inputs. Therefore we can have up to 10 flip-flops in error.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4e-06,
+          "xs_at_let_mev_cm2_mg": 40.7,
+          "xs_basis": "per device, burst occurrences",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "BURST ERROR cross section, SN1, effective LET 40.7 (Kr at 45 deg), clock 25 MHz, all-1 pattern, Vcc = 4.5 V. Appendix run 260: 40 burst occurrences in 1.00e7 p/cm2. The all-1 series at this LET shows a clear frequency effect on bursts too: 2.60e-6 at 1 MHz (run 254), 2.20e-6 at 10 MHz (run 257), 4.00e-6 at 25 MHz.",
+          "source_quotes": [
+            {
+              "quote": "260  1       25         1     45           40.7         2868      2537 40    0     1.00E+07 2.54E-04 4.00E-06 0.00E+00",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.8e-06,
+          "xs_at_let_mev_cm2_mg": 106.2,
+          "xs_basis": "per device, burst occurrences",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "BURST ERROR cross section, SN3, effective LET 106.2 (Xe at 60 deg, maximum LET), clock 10 MHz, checkerboard pattern, Vcc = 4.5 V. Appendix run 236: 48 burst occurrences in 9.99e6 p/cm2 - the largest burst cross section in the report. The all-0 run at the same LET (run 230, 1 MHz) gives 1.70e-6.",
+          "source_quotes": [
+            {
+              "quote": "236  3       10       ckbd    60          106.2         3462      3223 48    0     9.99E+06 3.23E-04 4.80E-06 0.00E+00",
+              "page": 7
+            },
+            {
+              "quote": "230  4        1         0     60          106.2          187      132  17    0     1.00E+07 1.32E-05 1.70E-06 0.00E+00",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "UNIT CONTRADICTION ON THE HEADLINE SEU NUMBER. The Conclusions state 'a maximum measured cross-section of ~5E-5 cm2/flip-flop', but every Appendix cross section is labelled cm2/dev and the largest value in the table is 3.23e-4 cm2/dev (run 236), which is 3.2e-5 cm2/flip-flop over the 10 flip-flops. The quoted 5E-5 matches instead the largest per-DEVICE all-1 values at LETeff 15.6 (5.09e-5 and 4.80e-5 cm2/dev). The Conclusions figure therefore appears to be a per-device number mislabelled per flip-flop. All records here use the Appendix values with xs_basis 'per device (10 flip-flops)'.",
+        "NO SATURATED CROSS SECTION IS RECORDED. The report publishes no Weibull or other fit and never claims saturation; the highest-LET points were taken at inconsistent frequencies and patterns (LETeff 53.1 and 57.6 only with all-0 at 1 MHz, 106.2 with all-0 at 1 MHz, all-1 at 10 MHz and checkerboard at 10 MHz), so the sigma-vs-LET curve cannot be read as plateauing. Per schema v2.6 saturated_xs_cm2 is left null throughout.",
+        "THE SEU CROSS SECTION IS A FUNCTION OF THREE VARIABLES, NOT ONE. At LETeff 7.8 and 25 MHz the all-1 pattern gives 1.85e-5 cm2/dev and the all-0 pattern 1.00e-7 - a factor of 185. Frequency contributes another factor of ~20 between 1 and 25 MHz. Any consumer taking a single SEU cross section for this part without the pattern and clock frequency will be wrong by orders of magnitude. The authors attribute the frequency dependence to SETs contributing to flip-flop errors, and the pattern dependence to flip-flops being more sensitive to 1-to-0 than 0-to-1 transitions.",
+        "DESTRUCTIVE FAILURE MECHANISM IS NOT IDENTIFIED. Effect is recorded as the generic 'SEE' because the report rules out SEL (no supply-current increase) but never names the mechanism. Given a CMOS flash EEPLD that stopped working permanently and then failed reprogramming, SEGR in the flash cells is plausible - the Test Conditions section does list SEGR among the SEE conditions sought - but the document does not claim it, so it is not recorded as SEGR.",
+        "TYPO in the results narrative: 'we tried to reprogram the three failed parts (SN2, SN2, and SN4)'. SN2 is listed twice; the next sentence names SN3 as the part that recovered, so the three failed parts are SN2, SN3 and SN4.",
+        "FLUENCE STATEMENT CONTRADICTS THE RUN LOG. Section III says non-destructive tests were run to 1e6 p/cm2, but every run in the Appendix used approximately 1e7 p/cm2. The 1e7 figure is used for the derived limiting cross sections.",
+        "SUSPECTED FLUENCE TYPOS in two Appendix rows: run 176 lists 9.98E+07 and run 226 lists 9.99E+07, an order of magnitude above every other run (all ~1e7). Their printed cross sections (1.70e-6 and 1.70e-7) are self-consistent with those inflated fluences, so both the fluence and the cross section for those two rows are suspect. Neither row is used for any record here.",
+        "ARITHMETIC INCONSISTENCY in Appendix run 218: 'Total error #' is 26 but 'SEU #' is 27, i.e. more upsets than total errors. The printed cross section 2.71e-6 corresponds to 27/9.96e6. Not used for any record here.",
+        "Appendix cross sections are plain events/fluence with no added-event correction (verified on runs 199, 204, 254, 260 among others), unlike some other reports in this corpus.",
+        "PART NUMBER SCOPE: the index lists two parts, 'AT22V10 EEPLD' and 'ATF22V10'. The document tests exactly ONE device, the Atmel ATF22V10B-10GM/883, and uses 'EEPLD' as the device-class noun ('the electrically erasable programmable logic device (EEPLD) ATF22V10B from ATMEL'). One parts[] entry is emitted; see extraction.warnings.",
+        "DATE ANOMALY: the header gives 'Test Date(s): August 2006' and 'Plan Date: September 26, 2007' - a plan date thirteen months after the test. The filename stem encodes 082606 (26 August 2006). document.date is set to the later of the two printed dates (2007-09-26); the test itself was August 2006.",
+        "FIGURE NUMBERING ERROR: two different figures are both labelled 'Figure 5' - the burst error cross-section plot on page 6 and the example data file with burst errors on page 7 (which the text calls Figure 6).",
+        "FIGURES 2, 3, 4 AND THE BURST PLOT WERE NOT READ. All four are sigma-vs-LET scatter plots of exactly the same data tabulated numerically in the Appendix; reading them off log axes would add nothing and would introduce figure-reading error over exact values. Nothing is lost.",
+        "The Appendix contains about 80 runs. The 22 SEU/SET records here are a documented selection (see extraction.warnings), not the full table.",
+        "No TID or displacement damage data of any kind in this document. Because 5.5 V was used for SEL runs and 4.5 V for SEU runs, the destructive events (which occurred on all-1 SEU-style runs at 1 and 10 MHz) took place under the 4.5 V condition.",
+        "Figure 6 (labelled Figure 5) shows the burst mechanism concretely: with an all-0 pattern the DUT logged 11 isolated 0->1 errors, then at timestamp 829854 a burst of 9 successive 0->1 transitions in one event, i.e. a transient on the SET signal reached 9 of the 10 flip-flops. With an all-0 pattern, SETs on the RESET input cannot be observed at all."
+      ],
+      "notes": "Heavy-ion SEE qualification of an Atmel flash EEPLD for the Hubble Space Telescope project. Four delidded 24-pin ceramic DIP samples, LDC 0437, programmed as ten flip-flop shift registers and exercised with the GSFC REAG Low Cost Digital Tester. Three test patterns were used (all-0, all-1, checkerboard) at 1, 10 and 25 MHz. The three headline findings are: (1) permanent, non-latchup destructive failures on three of four parts at effective LET 53 and above, at a low cross section of ~1e-7 cm2/dev, with two of the three parts unrecoverable even by reprogramming a week later; (2) SEU sensitivity with a LET threshold below the lowest LET tested (2.8 MeV*cm2/mg), implying likely proton sensitivity that was never measured; (3) strong pattern and clock-frequency dependence, indicating that SETs contribute substantially to the observed flip-flop errors, with SETs on the asynchronous set/reset lines producing bursts of up to 9 simultaneous flip-flop errors. The authors nonetheless conclude the risk on HST is low because the destructive cross section is small."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers are 1-based PDF page indices: p1 title/introduction/devices/facility, p2 Table 1 ions + test conditions + DUT pinout + test methods, p3 LCDT description + SEL detection + patterns, p4 Test Results narrative + Figure 2, p5 Figures 3-4, p6 burst discussion + Figure 5 + Conclusions, p7 example burst data file + Appendix run log.",
+      "INDEX DISAGREEMENT: the index claims 2 parts ('AT22V10 EEPLD' and 'ATF22V10'). The document tests exactly ONE device, the Atmel ATF22V10B-10GM/883; 'EEPLD' is the device-class noun used in the introduction, not a second part number, and no AT22V10 (non-F) device appears anywhere in the report. One parts[] entry is emitted and parts_claimed_by_index is recorded as 2 to preserve the disagreement.",
+      "The Appendix run log holds about 80 runs spanning 9 effective LETs x 3 clock frequencies x 3 test patterns x 4 parts. Emitting one record per row would produce ~80 near-duplicate records, so 22 SEU/SET records were selected on a stated rule: the complete all-1 (worst-case pattern) sigma-vs-LET curve at each of 1, 10 and 25 MHz; the maximum checkerboard points at the two LETs where checkerboard dominates (28.8 and 106.2); the all-0 (least sensitive pattern) points at the three highest LETs; and the three largest burst-error cross sections. Companion values from the omitted rows - the second DUT at the same condition, the other frequencies, the other patterns - are quoted verbatim inside the condition text of the record they belong to, so no measurement is silently dropped.",
+      "Confidence is 'medium' rather than 'high' because the Conclusions' headline cross section disagrees in units with the Appendix it summarises, and two Appendix rows carry fluences an order of magnitude out of family. Individual recorded values are taken directly from the tabulated run log and are themselves exact."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

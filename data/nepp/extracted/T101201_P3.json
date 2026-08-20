@@ -1,0 +1,1397 @@
+{
+  "document": {
+    "reference": "T101201_P3.pdf",
+    "title": "Synopsis V5.0: Heavy Ion Single Event Effects Testing of the Intel Pentium III (P3) Microprocessors",
+    "date": "2002-01-21",
+    "document_number": "T101201_P3",
+    "authors": [
+      "Jim Howard",
+      "Ken LaBel",
+      "Marty Carts",
+      "Ron Stattel",
+      "Charlie Rogers",
+      "Tim Irwin"
+    ],
+    "test_facility": "Texas A&M University Cyclotron Facility; 55 MeV/amu Argon, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2; effective LET 5 to 15 MeV-cm2/mg obtained by rotating the DUT motherboard (beam access to 60 deg); room temperature, water-cooled jacket thinned to 10 mils over the die",
+    "modality": "text",
+    "pages": 36
+  },
+  "parts": [
+    {
+      "part_number": "Pentium III",
+      "manufacturer": "Intel",
+      "function": "Microprocessor, rated 933 MHz and 1 GHz, PGA370 flip-chip package, on-die L2 cache",
+      "technology": "0.18 um CMOS, flip-chip solder-bump bonded die, approximately 900 um substrate above the sensitive volume",
+      "lot_date_code": null,
+      "sample_size": 4,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 15.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. NO LATCHUP in any of 407 test conditions spanning effective LET, cache on/off state and executing software, across four processors (two 933 MHz, two 1 GHz) at their rated clock speeds. Highest effective LET used was 15 MeV-cm2/mg. Per-run fluences 3.4e2 to 3.9e5 ions/cm2 - too low, and too variable, for a meaningful limiting cross section to be derived, and the report quotes none.",
+          "source_quotes": [
+            {
+              "quote": "Four different P3 processors (two 933 MHz and two 1 GHz) run at the two different\nclock speeds (No attempt to collect data at clocked down processor speed was made in\nthis testing as compared to previous tests. Previous testing indicated no difference in\nsensitivity, so the limited test time was used to further investigate the cache\nsensitivity.). During these tests, the processors were running one of the tests in the test\nexecutive (tests were varied) and exposed to heavy ion fluences (per run) that varied\nfrom 3.4 x 102 to 3.9 x 105 ion/cm2. The P3 parts were tested in 407 conditions (effective\nLinear Energy Transfer (LET), cache on/off, and software executing). In all of the\ntesting, no evidence of latchup was observed.",
+              "page": 29
+            },
+            {
+              "quote": "Facility: Texas A&M University Cyclotron Facility\nHeavy Ions: 55 MeV/amu Argon\nFlux: 3.54 x 102 to 1.42 x 105 ions/cm2/s.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.5e-05,
+          "xs_at_let_mev_cm2_mg": 5.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. Cache state: All cache on. SEFI = telemetry ceases and the system hangs; recovery ladder is up to three soft resets, then power cycles, then the DUT is declared dead. All four cache-state curves lie within the single decade 1e-5 to 1e-4 cm2 and the report notes they are the same order of magnitude, indicating the primary SEFI mechanism is NOT a cache error (the cache may contribute a second-order effect). Effective LET 5.",
+          "source_quotes": [
+            {
+              "quote": "Figure 14. SEFI cross section as a function of effective LET for varying cache states.",
+              "page": 29
+            },
+            {
+              "quote": "Figure 14 shows the SEFI cross section for all the parts tested as a function of the\neffective LET. Shown are four curves representing the four cache conditions that were\ntested: All cache on, All cache off, L1 Data on only, and L1 and L2 Data cache on only.\nThe first observation to make is that to first order the cross sections for all cache\nconditions are in the same order of magnitude. While the \u201cAll Cache Off\u201d case is\nconsistently below the other cases, it is not significantly below. This data seems to\nindicate that the primary mechanism that leads to a SEFI event is not generated with an\nerror event in the cache. The cache may play a role in a second order effect, however.",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.5e-05,
+          "xs_at_let_mev_cm2_mg": 11.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. Cache state: All cache on. SEFI = telemetry ceases and the system hangs; recovery ladder is up to three soft resets, then power cycles, then the DUT is declared dead. All four cache-state curves lie within the single decade 1e-5 to 1e-4 cm2 and the report notes they are the same order of magnitude, indicating the primary SEFI mechanism is NOT a cache error (the cache may contribute a second-order effect). Effective LET 11.",
+          "source_quotes": [
+            {
+              "quote": "Figure 14. SEFI cross section as a function of effective LET for varying cache states.",
+              "page": 29
+            },
+            {
+              "quote": "Figure 14 shows the SEFI cross section for all the parts tested as a function of the\neffective LET. Shown are four curves representing the four cache conditions that were\ntested: All cache on, All cache off, L1 Data on only, and L1 and L2 Data cache on only.\nThe first observation to make is that to first order the cross sections for all cache\nconditions are in the same order of magnitude. While the \u201cAll Cache Off\u201d case is\nconsistently below the other cases, it is not significantly below. This data seems to\nindicate that the primary mechanism that leads to a SEFI event is not generated with an\nerror event in the cache. The cache may play a role in a second order effect, however.",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.3e-05,
+          "xs_at_let_mev_cm2_mg": 15.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. Cache state: All cache on. SEFI = telemetry ceases and the system hangs; recovery ladder is up to three soft resets, then power cycles, then the DUT is declared dead. All four cache-state curves lie within the single decade 1e-5 to 1e-4 cm2 and the report notes they are the same order of magnitude, indicating the primary SEFI mechanism is NOT a cache error (the cache may contribute a second-order effect). Effective LET 15. NOTE the report warns that above effective LET 10-20 the 900 um die depth causes cross-section ROLL-OFF (a higher effective LET point reading lower than the previous one), so the LET 15 points may be depressed by penetration limits rather than by device physics.",
+          "source_quotes": [
+            {
+              "quote": "Figure 14. SEFI cross section as a function of effective LET for varying cache states.",
+              "page": 29
+            },
+            {
+              "quote": "Figure 14 shows the SEFI cross section for all the parts tested as a function of the\neffective LET. Shown are four curves representing the four cache conditions that were\ntested: All cache on, All cache off, L1 Data on only, and L1 and L2 Data cache on only.\nThe first observation to make is that to first order the cross sections for all cache\nconditions are in the same order of magnitude. While the \u201cAll Cache Off\u201d case is\nconsistently below the other cases, it is not significantly below. This data seems to\nindicate that the primary mechanism that leads to a SEFI event is not generated with an\nerror event in the cache. The cache may play a role in a second order effect, however.",
+              "page": 29
+            },
+            {
+              "quote": "For the beam used in this testing and the P3 die tested, this roll-off point is expected to\noccur somewhere between an effective LET of 10-20 MeV-cm2/mg.",
+              "page": 24
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.7e-05,
+          "xs_at_let_mev_cm2_mg": 5.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. Cache state: All cache off. SEFI = telemetry ceases and the system hangs; recovery ladder is up to three soft resets, then power cycles, then the DUT is declared dead. All four cache-state curves lie within the single decade 1e-5 to 1e-4 cm2 and the report notes they are the same order of magnitude, indicating the primary SEFI mechanism is NOT a cache error (the cache may contribute a second-order effect). Effective LET 5.",
+          "source_quotes": [
+            {
+              "quote": "Figure 14. SEFI cross section as a function of effective LET for varying cache states.",
+              "page": 29
+            },
+            {
+              "quote": "Figure 14 shows the SEFI cross section for all the parts tested as a function of the\neffective LET. Shown are four curves representing the four cache conditions that were\ntested: All cache on, All cache off, L1 Data on only, and L1 and L2 Data cache on only.\nThe first observation to make is that to first order the cross sections for all cache\nconditions are in the same order of magnitude. While the \u201cAll Cache Off\u201d case is\nconsistently below the other cases, it is not significantly below. This data seems to\nindicate that the primary mechanism that leads to a SEFI event is not generated with an\nerror event in the cache. The cache may play a role in a second order effect, however.",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.4e-05,
+          "xs_at_let_mev_cm2_mg": 11.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. Cache state: All cache off. SEFI = telemetry ceases and the system hangs; recovery ladder is up to three soft resets, then power cycles, then the DUT is declared dead. All four cache-state curves lie within the single decade 1e-5 to 1e-4 cm2 and the report notes they are the same order of magnitude, indicating the primary SEFI mechanism is NOT a cache error (the cache may contribute a second-order effect). Effective LET 11.",
+          "source_quotes": [
+            {
+              "quote": "Figure 14. SEFI cross section as a function of effective LET for varying cache states.",
+              "page": 29
+            },
+            {
+              "quote": "Figure 14 shows the SEFI cross section for all the parts tested as a function of the\neffective LET. Shown are four curves representing the four cache conditions that were\ntested: All cache on, All cache off, L1 Data on only, and L1 and L2 Data cache on only.\nThe first observation to make is that to first order the cross sections for all cache\nconditions are in the same order of magnitude. While the \u201cAll Cache Off\u201d case is\nconsistently below the other cases, it is not significantly below. This data seems to\nindicate that the primary mechanism that leads to a SEFI event is not generated with an\nerror event in the cache. The cache may play a role in a second order effect, however.",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.8e-05,
+          "xs_at_let_mev_cm2_mg": 15.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. Cache state: All cache off. SEFI = telemetry ceases and the system hangs; recovery ladder is up to three soft resets, then power cycles, then the DUT is declared dead. All four cache-state curves lie within the single decade 1e-5 to 1e-4 cm2 and the report notes they are the same order of magnitude, indicating the primary SEFI mechanism is NOT a cache error (the cache may contribute a second-order effect). Effective LET 15. NOTE the report warns that above effective LET 10-20 the 900 um die depth causes cross-section ROLL-OFF (a higher effective LET point reading lower than the previous one), so the LET 15 points may be depressed by penetration limits rather than by device physics.",
+          "source_quotes": [
+            {
+              "quote": "Figure 14. SEFI cross section as a function of effective LET for varying cache states.",
+              "page": 29
+            },
+            {
+              "quote": "Figure 14 shows the SEFI cross section for all the parts tested as a function of the\neffective LET. Shown are four curves representing the four cache conditions that were\ntested: All cache on, All cache off, L1 Data on only, and L1 and L2 Data cache on only.\nThe first observation to make is that to first order the cross sections for all cache\nconditions are in the same order of magnitude. While the \u201cAll Cache Off\u201d case is\nconsistently below the other cases, it is not significantly below. This data seems to\nindicate that the primary mechanism that leads to a SEFI event is not generated with an\nerror event in the cache. The cache may play a role in a second order effect, however.",
+              "page": 29
+            },
+            {
+              "quote": "For the beam used in this testing and the P3 die tested, this roll-off point is expected to\noccur somewhere between an effective LET of 10-20 MeV-cm2/mg.",
+              "page": 24
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.9e-05,
+          "xs_at_let_mev_cm2_mg": 5.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. Cache state: L1 Data cache on only. SEFI = telemetry ceases and the system hangs; recovery ladder is up to three soft resets, then power cycles, then the DUT is declared dead. All four cache-state curves lie within the single decade 1e-5 to 1e-4 cm2 and the report notes they are the same order of magnitude, indicating the primary SEFI mechanism is NOT a cache error (the cache may contribute a second-order effect). Effective LET 5.",
+          "source_quotes": [
+            {
+              "quote": "Figure 14. SEFI cross section as a function of effective LET for varying cache states.",
+              "page": 29
+            },
+            {
+              "quote": "Figure 14 shows the SEFI cross section for all the parts tested as a function of the\neffective LET. Shown are four curves representing the four cache conditions that were\ntested: All cache on, All cache off, L1 Data on only, and L1 and L2 Data cache on only.\nThe first observation to make is that to first order the cross sections for all cache\nconditions are in the same order of magnitude. While the \u201cAll Cache Off\u201d case is\nconsistently below the other cases, it is not significantly below. This data seems to\nindicate that the primary mechanism that leads to a SEFI event is not generated with an\nerror event in the cache. The cache may play a role in a second order effect, however.",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4e-05,
+          "xs_at_let_mev_cm2_mg": 8.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. Cache state: L1 Data cache on only. SEFI = telemetry ceases and the system hangs; recovery ladder is up to three soft resets, then power cycles, then the DUT is declared dead. All four cache-state curves lie within the single decade 1e-5 to 1e-4 cm2 and the report notes they are the same order of magnitude, indicating the primary SEFI mechanism is NOT a cache error (the cache may contribute a second-order effect). Effective LET 8.",
+          "source_quotes": [
+            {
+              "quote": "Figure 14. SEFI cross section as a function of effective LET for varying cache states.",
+              "page": 29
+            },
+            {
+              "quote": "Figure 14 shows the SEFI cross section for all the parts tested as a function of the\neffective LET. Shown are four curves representing the four cache conditions that were\ntested: All cache on, All cache off, L1 Data on only, and L1 and L2 Data cache on only.\nThe first observation to make is that to first order the cross sections for all cache\nconditions are in the same order of magnitude. While the \u201cAll Cache Off\u201d case is\nconsistently below the other cases, it is not significantly below. This data seems to\nindicate that the primary mechanism that leads to a SEFI event is not generated with an\nerror event in the cache. The cache may play a role in a second order effect, however.",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-05,
+          "xs_at_let_mev_cm2_mg": 11.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. Cache state: L1 Data cache on only. SEFI = telemetry ceases and the system hangs; recovery ladder is up to three soft resets, then power cycles, then the DUT is declared dead. All four cache-state curves lie within the single decade 1e-5 to 1e-4 cm2 and the report notes they are the same order of magnitude, indicating the primary SEFI mechanism is NOT a cache error (the cache may contribute a second-order effect). Effective LET 11.",
+          "source_quotes": [
+            {
+              "quote": "Figure 14. SEFI cross section as a function of effective LET for varying cache states.",
+              "page": 29
+            },
+            {
+              "quote": "Figure 14 shows the SEFI cross section for all the parts tested as a function of the\neffective LET. Shown are four curves representing the four cache conditions that were\ntested: All cache on, All cache off, L1 Data on only, and L1 and L2 Data cache on only.\nThe first observation to make is that to first order the cross sections for all cache\nconditions are in the same order of magnitude. While the \u201cAll Cache Off\u201d case is\nconsistently below the other cases, it is not significantly below. This data seems to\nindicate that the primary mechanism that leads to a SEFI event is not generated with an\nerror event in the cache. The cache may play a role in a second order effect, however.",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.5e-05,
+          "xs_at_let_mev_cm2_mg": 15.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. Cache state: L1 Data cache on only. SEFI = telemetry ceases and the system hangs; recovery ladder is up to three soft resets, then power cycles, then the DUT is declared dead. All four cache-state curves lie within the single decade 1e-5 to 1e-4 cm2 and the report notes they are the same order of magnitude, indicating the primary SEFI mechanism is NOT a cache error (the cache may contribute a second-order effect). Effective LET 15. NOTE the report warns that above effective LET 10-20 the 900 um die depth causes cross-section ROLL-OFF (a higher effective LET point reading lower than the previous one), so the LET 15 points may be depressed by penetration limits rather than by device physics.",
+          "source_quotes": [
+            {
+              "quote": "Figure 14. SEFI cross section as a function of effective LET for varying cache states.",
+              "page": 29
+            },
+            {
+              "quote": "Figure 14 shows the SEFI cross section for all the parts tested as a function of the\neffective LET. Shown are four curves representing the four cache conditions that were\ntested: All cache on, All cache off, L1 Data on only, and L1 and L2 Data cache on only.\nThe first observation to make is that to first order the cross sections for all cache\nconditions are in the same order of magnitude. While the \u201cAll Cache Off\u201d case is\nconsistently below the other cases, it is not significantly below. This data seems to\nindicate that the primary mechanism that leads to a SEFI event is not generated with an\nerror event in the cache. The cache may play a role in a second order effect, however.",
+              "page": 29
+            },
+            {
+              "quote": "For the beam used in this testing and the P3 die tested, this roll-off point is expected to\noccur somewhere between an effective LET of 10-20 MeV-cm2/mg.",
+              "page": 24
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.6e-05,
+          "xs_at_let_mev_cm2_mg": 5.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. Cache state: L1 and L2 Data caches on only. SEFI = telemetry ceases and the system hangs; recovery ladder is up to three soft resets, then power cycles, then the DUT is declared dead. All four cache-state curves lie within the single decade 1e-5 to 1e-4 cm2 and the report notes they are the same order of magnitude, indicating the primary SEFI mechanism is NOT a cache error (the cache may contribute a second-order effect). Effective LET 5.",
+          "source_quotes": [
+            {
+              "quote": "Figure 14. SEFI cross section as a function of effective LET for varying cache states.",
+              "page": 29
+            },
+            {
+              "quote": "Figure 14 shows the SEFI cross section for all the parts tested as a function of the\neffective LET. Shown are four curves representing the four cache conditions that were\ntested: All cache on, All cache off, L1 Data on only, and L1 and L2 Data cache on only.\nThe first observation to make is that to first order the cross sections for all cache\nconditions are in the same order of magnitude. While the \u201cAll Cache Off\u201d case is\nconsistently below the other cases, it is not significantly below. This data seems to\nindicate that the primary mechanism that leads to a SEFI event is not generated with an\nerror event in the cache. The cache may play a role in a second order effect, however.",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.7e-05,
+          "xs_at_let_mev_cm2_mg": 8.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. Cache state: L1 and L2 Data caches on only. SEFI = telemetry ceases and the system hangs; recovery ladder is up to three soft resets, then power cycles, then the DUT is declared dead. All four cache-state curves lie within the single decade 1e-5 to 1e-4 cm2 and the report notes they are the same order of magnitude, indicating the primary SEFI mechanism is NOT a cache error (the cache may contribute a second-order effect). Effective LET 8.",
+          "source_quotes": [
+            {
+              "quote": "Figure 14. SEFI cross section as a function of effective LET for varying cache states.",
+              "page": 29
+            },
+            {
+              "quote": "Figure 14 shows the SEFI cross section for all the parts tested as a function of the\neffective LET. Shown are four curves representing the four cache conditions that were\ntested: All cache on, All cache off, L1 Data on only, and L1 and L2 Data cache on only.\nThe first observation to make is that to first order the cross sections for all cache\nconditions are in the same order of magnitude. While the \u201cAll Cache Off\u201d case is\nconsistently below the other cases, it is not significantly below. This data seems to\nindicate that the primary mechanism that leads to a SEFI event is not generated with an\nerror event in the cache. The cache may play a role in a second order effect, however.",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.6e-05,
+          "xs_at_let_mev_cm2_mg": 11.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. Cache state: L1 and L2 Data caches on only. SEFI = telemetry ceases and the system hangs; recovery ladder is up to three soft resets, then power cycles, then the DUT is declared dead. All four cache-state curves lie within the single decade 1e-5 to 1e-4 cm2 and the report notes they are the same order of magnitude, indicating the primary SEFI mechanism is NOT a cache error (the cache may contribute a second-order effect). Effective LET 11.",
+          "source_quotes": [
+            {
+              "quote": "Figure 14. SEFI cross section as a function of effective LET for varying cache states.",
+              "page": 29
+            },
+            {
+              "quote": "Figure 14 shows the SEFI cross section for all the parts tested as a function of the\neffective LET. Shown are four curves representing the four cache conditions that were\ntested: All cache on, All cache off, L1 Data on only, and L1 and L2 Data cache on only.\nThe first observation to make is that to first order the cross sections for all cache\nconditions are in the same order of magnitude. While the \u201cAll Cache Off\u201d case is\nconsistently below the other cases, it is not significantly below. This data seems to\nindicate that the primary mechanism that leads to a SEFI event is not generated with an\nerror event in the cache. The cache may play a role in a second order effect, however.",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.4e-05,
+          "xs_at_let_mev_cm2_mg": 15.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. Cache state: L1 and L2 Data caches on only. SEFI = telemetry ceases and the system hangs; recovery ladder is up to three soft resets, then power cycles, then the DUT is declared dead. All four cache-state curves lie within the single decade 1e-5 to 1e-4 cm2 and the report notes they are the same order of magnitude, indicating the primary SEFI mechanism is NOT a cache error (the cache may contribute a second-order effect). Effective LET 15. NOTE the report warns that above effective LET 10-20 the 900 um die depth causes cross-section ROLL-OFF (a higher effective LET point reading lower than the previous one), so the LET 15 points may be depressed by penetration limits rather than by device physics.",
+          "source_quotes": [
+            {
+              "quote": "Figure 14. SEFI cross section as a function of effective LET for varying cache states.",
+              "page": 29
+            },
+            {
+              "quote": "Figure 14 shows the SEFI cross section for all the parts tested as a function of the\neffective LET. Shown are four curves representing the four cache conditions that were\ntested: All cache on, All cache off, L1 Data on only, and L1 and L2 Data cache on only.\nThe first observation to make is that to first order the cross sections for all cache\nconditions are in the same order of magnitude. While the \u201cAll Cache Off\u201d case is\nconsistently below the other cases, it is not significantly below. This data seems to\nindicate that the primary mechanism that leads to a SEFI event is not generated with an\nerror event in the cache. The cache may play a role in a second order effect, however.",
+              "page": 29
+            },
+            {
+              "quote": "For the beam used in this testing and the P3 die tested, this roll-off point is expected to\noccur somewhere between an effective LET of 10-20 MeV-cm2/mg.",
+              "page": 24
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.00019,
+          "xs_at_let_mev_cm2_mg": 5.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. EXCEPTION (non-SEFI): the processor detected that something went wrong and reported it; the test software handles every exception by stopping the running process, resetting all test parameters and restarting. Cache state: All cache on. Effective LET 5. Strong cache dependence - over an order of magnitude between All Cache Off and All Cache On, with the primary effect coming from the INSTRUCTION cache being enabled, not the data caches.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15. Exception cross section as a function of effective LET for varying cache states.",
+              "page": 30
+            },
+            {
+              "quote": "Unlike the SEFI cross section, it can be seen in Figure 15 that there is a strong\ndependence on the cache state for the exception rate. There is over an order of\nmagnitude difference between the cases of \u201cAll Cache Off\u201d and \u201cAll Cache On\u201d. There\nis a small difference when the data caches are enabled, but the primary effect is seen\nwhen the instruction cache is enabled.",
+              "page": 30
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.00021,
+          "xs_at_let_mev_cm2_mg": 11.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. EXCEPTION (non-SEFI): the processor detected that something went wrong and reported it; the test software handles every exception by stopping the running process, resetting all test parameters and restarting. Cache state: All cache on. Effective LET 11. Strong cache dependence - over an order of magnitude between All Cache Off and All Cache On, with the primary effect coming from the INSTRUCTION cache being enabled, not the data caches.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15. Exception cross section as a function of effective LET for varying cache states.",
+              "page": 30
+            },
+            {
+              "quote": "Unlike the SEFI cross section, it can be seen in Figure 15 that there is a strong\ndependence on the cache state for the exception rate. There is over an order of\nmagnitude difference between the cases of \u201cAll Cache Off\u201d and \u201cAll Cache On\u201d. There\nis a small difference when the data caches are enabled, but the primary effect is seen\nwhen the instruction cache is enabled.",
+              "page": 30
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9e-05,
+          "xs_at_let_mev_cm2_mg": 15.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. EXCEPTION (non-SEFI): the processor detected that something went wrong and reported it; the test software handles every exception by stopping the running process, resetting all test parameters and restarting. Cache state: All cache on. Effective LET 15. Strong cache dependence - over an order of magnitude between All Cache Off and All Cache On, with the primary effect coming from the INSTRUCTION cache being enabled, not the data caches. NOTE the report warns that above effective LET 10-20 the 900 um die depth causes cross-section ROLL-OFF (a higher effective LET point reading lower than the previous one), so the LET 15 points may be depressed by penetration limits rather than by device physics. All four exception curves fall between LET 11 and 15.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15. Exception cross section as a function of effective LET for varying cache states.",
+              "page": 30
+            },
+            {
+              "quote": "Unlike the SEFI cross section, it can be seen in Figure 15 that there is a strong\ndependence on the cache state for the exception rate. There is over an order of\nmagnitude difference between the cases of \u201cAll Cache Off\u201d and \u201cAll Cache On\u201d. There\nis a small difference when the data caches are enabled, but the primary effect is seen\nwhen the instruction cache is enabled.",
+              "page": 30
+            },
+            {
+              "quote": "One final item to note from Figure 15 is that all of the cross sections decrease\nbetween the LET 11 and 15 points. While variation can be expected in this type of\ntesting, this is also the LET regime where roll-off is expected",
+              "page": 30
+            },
+            {
+              "quote": "For the beam used in this testing and the P3 die tested, this roll-off point is expected to\noccur somewhere between an effective LET of 10-20 MeV-cm2/mg.",
+              "page": 24
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.5e-06,
+          "xs_at_let_mev_cm2_mg": 5.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. EXCEPTION (non-SEFI): the processor detected that something went wrong and reported it; the test software handles every exception by stopping the running process, resetting all test parameters and restarting. Cache state: All cache off. Effective LET 5. Strong cache dependence - over an order of magnitude between All Cache Off and All Cache On, with the primary effect coming from the INSTRUCTION cache being enabled, not the data caches.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15. Exception cross section as a function of effective LET for varying cache states.",
+              "page": 30
+            },
+            {
+              "quote": "Unlike the SEFI cross section, it can be seen in Figure 15 that there is a strong\ndependence on the cache state for the exception rate. There is over an order of\nmagnitude difference between the cases of \u201cAll Cache Off\u201d and \u201cAll Cache On\u201d. There\nis a small difference when the data caches are enabled, but the primary effect is seen\nwhen the instruction cache is enabled.",
+              "page": 30
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.7e-05,
+          "xs_at_let_mev_cm2_mg": 11.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. EXCEPTION (non-SEFI): the processor detected that something went wrong and reported it; the test software handles every exception by stopping the running process, resetting all test parameters and restarting. Cache state: All cache off. Effective LET 11. Strong cache dependence - over an order of magnitude between All Cache Off and All Cache On, with the primary effect coming from the INSTRUCTION cache being enabled, not the data caches.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15. Exception cross section as a function of effective LET for varying cache states.",
+              "page": 30
+            },
+            {
+              "quote": "Unlike the SEFI cross section, it can be seen in Figure 15 that there is a strong\ndependence on the cache state for the exception rate. There is over an order of\nmagnitude difference between the cases of \u201cAll Cache Off\u201d and \u201cAll Cache On\u201d. There\nis a small difference when the data caches are enabled, but the primary effect is seen\nwhen the instruction cache is enabled.",
+              "page": 30
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.6e-05,
+          "xs_at_let_mev_cm2_mg": 15.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. EXCEPTION (non-SEFI): the processor detected that something went wrong and reported it; the test software handles every exception by stopping the running process, resetting all test parameters and restarting. Cache state: All cache off. Effective LET 15. Strong cache dependence - over an order of magnitude between All Cache Off and All Cache On, with the primary effect coming from the INSTRUCTION cache being enabled, not the data caches. NOTE the report warns that above effective LET 10-20 the 900 um die depth causes cross-section ROLL-OFF (a higher effective LET point reading lower than the previous one), so the LET 15 points may be depressed by penetration limits rather than by device physics. All four exception curves fall between LET 11 and 15.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15. Exception cross section as a function of effective LET for varying cache states.",
+              "page": 30
+            },
+            {
+              "quote": "Unlike the SEFI cross section, it can be seen in Figure 15 that there is a strong\ndependence on the cache state for the exception rate. There is over an order of\nmagnitude difference between the cases of \u201cAll Cache Off\u201d and \u201cAll Cache On\u201d. There\nis a small difference when the data caches are enabled, but the primary effect is seen\nwhen the instruction cache is enabled.",
+              "page": 30
+            },
+            {
+              "quote": "One final item to note from Figure 15 is that all of the cross sections decrease\nbetween the LET 11 and 15 points. While variation can be expected in this type of\ntesting, this is also the LET regime where roll-off is expected",
+              "page": 30
+            },
+            {
+              "quote": "For the beam used in this testing and the P3 die tested, this roll-off point is expected to\noccur somewhere between an effective LET of 10-20 MeV-cm2/mg.",
+              "page": 24
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.3e-05,
+          "xs_at_let_mev_cm2_mg": 5.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. EXCEPTION (non-SEFI): the processor detected that something went wrong and reported it; the test software handles every exception by stopping the running process, resetting all test parameters and restarting. Cache state: L1 Data cache only. Effective LET 5. Strong cache dependence - over an order of magnitude between All Cache Off and All Cache On, with the primary effect coming from the INSTRUCTION cache being enabled, not the data caches.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15. Exception cross section as a function of effective LET for varying cache states.",
+              "page": 30
+            },
+            {
+              "quote": "Unlike the SEFI cross section, it can be seen in Figure 15 that there is a strong\ndependence on the cache state for the exception rate. There is over an order of\nmagnitude difference between the cases of \u201cAll Cache Off\u201d and \u201cAll Cache On\u201d. There\nis a small difference when the data caches are enabled, but the primary effect is seen\nwhen the instruction cache is enabled.",
+              "page": 30
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.6e-05,
+          "xs_at_let_mev_cm2_mg": 8.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. EXCEPTION (non-SEFI): the processor detected that something went wrong and reported it; the test software handles every exception by stopping the running process, resetting all test parameters and restarting. Cache state: L1 Data cache only. Effective LET 8. Strong cache dependence - over an order of magnitude between All Cache Off and All Cache On, with the primary effect coming from the INSTRUCTION cache being enabled, not the data caches.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15. Exception cross section as a function of effective LET for varying cache states.",
+              "page": 30
+            },
+            {
+              "quote": "Unlike the SEFI cross section, it can be seen in Figure 15 that there is a strong\ndependence on the cache state for the exception rate. There is over an order of\nmagnitude difference between the cases of \u201cAll Cache Off\u201d and \u201cAll Cache On\u201d. There\nis a small difference when the data caches are enabled, but the primary effect is seen\nwhen the instruction cache is enabled.",
+              "page": 30
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4e-05,
+          "xs_at_let_mev_cm2_mg": 11.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. EXCEPTION (non-SEFI): the processor detected that something went wrong and reported it; the test software handles every exception by stopping the running process, resetting all test parameters and restarting. Cache state: L1 Data cache only. Effective LET 11. Strong cache dependence - over an order of magnitude between All Cache Off and All Cache On, with the primary effect coming from the INSTRUCTION cache being enabled, not the data caches.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15. Exception cross section as a function of effective LET for varying cache states.",
+              "page": 30
+            },
+            {
+              "quote": "Unlike the SEFI cross section, it can be seen in Figure 15 that there is a strong\ndependence on the cache state for the exception rate. There is over an order of\nmagnitude difference between the cases of \u201cAll Cache Off\u201d and \u201cAll Cache On\u201d. There\nis a small difference when the data caches are enabled, but the primary effect is seen\nwhen the instruction cache is enabled.",
+              "page": 30
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-05,
+          "xs_at_let_mev_cm2_mg": 15.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. EXCEPTION (non-SEFI): the processor detected that something went wrong and reported it; the test software handles every exception by stopping the running process, resetting all test parameters and restarting. Cache state: L1 Data cache only. Effective LET 15. Strong cache dependence - over an order of magnitude between All Cache Off and All Cache On, with the primary effect coming from the INSTRUCTION cache being enabled, not the data caches. NOTE the report warns that above effective LET 10-20 the 900 um die depth causes cross-section ROLL-OFF (a higher effective LET point reading lower than the previous one), so the LET 15 points may be depressed by penetration limits rather than by device physics. All four exception curves fall between LET 11 and 15.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15. Exception cross section as a function of effective LET for varying cache states.",
+              "page": 30
+            },
+            {
+              "quote": "Unlike the SEFI cross section, it can be seen in Figure 15 that there is a strong\ndependence on the cache state for the exception rate. There is over an order of\nmagnitude difference between the cases of \u201cAll Cache Off\u201d and \u201cAll Cache On\u201d. There\nis a small difference when the data caches are enabled, but the primary effect is seen\nwhen the instruction cache is enabled.",
+              "page": 30
+            },
+            {
+              "quote": "One final item to note from Figure 15 is that all of the cross sections decrease\nbetween the LET 11 and 15 points. While variation can be expected in this type of\ntesting, this is also the LET regime where roll-off is expected",
+              "page": 30
+            },
+            {
+              "quote": "For the beam used in this testing and the P3 die tested, this roll-off point is expected to\noccur somewhere between an effective LET of 10-20 MeV-cm2/mg.",
+              "page": 24
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.9e-05,
+          "xs_at_let_mev_cm2_mg": 5.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. EXCEPTION (non-SEFI): the processor detected that something went wrong and reported it; the test software handles every exception by stopping the running process, resetting all test parameters and restarting. Cache state: L1 and L2 Data caches only. Effective LET 5. Strong cache dependence - over an order of magnitude between All Cache Off and All Cache On, with the primary effect coming from the INSTRUCTION cache being enabled, not the data caches.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15. Exception cross section as a function of effective LET for varying cache states.",
+              "page": 30
+            },
+            {
+              "quote": "Unlike the SEFI cross section, it can be seen in Figure 15 that there is a strong\ndependence on the cache state for the exception rate. There is over an order of\nmagnitude difference between the cases of \u201cAll Cache Off\u201d and \u201cAll Cache On\u201d. There\nis a small difference when the data caches are enabled, but the primary effect is seen\nwhen the instruction cache is enabled.",
+              "page": 30
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.1e-05,
+          "xs_at_let_mev_cm2_mg": 8.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. EXCEPTION (non-SEFI): the processor detected that something went wrong and reported it; the test software handles every exception by stopping the running process, resetting all test parameters and restarting. Cache state: L1 and L2 Data caches only. Effective LET 8. Strong cache dependence - over an order of magnitude between All Cache Off and All Cache On, with the primary effect coming from the INSTRUCTION cache being enabled, not the data caches.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15. Exception cross section as a function of effective LET for varying cache states.",
+              "page": 30
+            },
+            {
+              "quote": "Unlike the SEFI cross section, it can be seen in Figure 15 that there is a strong\ndependence on the cache state for the exception rate. There is over an order of\nmagnitude difference between the cases of \u201cAll Cache Off\u201d and \u201cAll Cache On\u201d. There\nis a small difference when the data caches are enabled, but the primary effect is seen\nwhen the instruction cache is enabled.",
+              "page": 30
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.4e-05,
+          "xs_at_let_mev_cm2_mg": 11.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. EXCEPTION (non-SEFI): the processor detected that something went wrong and reported it; the test software handles every exception by stopping the running process, resetting all test parameters and restarting. Cache state: L1 and L2 Data caches only. Effective LET 11. Strong cache dependence - over an order of magnitude between All Cache Off and All Cache On, with the primary effect coming from the INSTRUCTION cache being enabled, not the data caches.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15. Exception cross section as a function of effective LET for varying cache states.",
+              "page": 30
+            },
+            {
+              "quote": "Unlike the SEFI cross section, it can be seen in Figure 15 that there is a strong\ndependence on the cache state for the exception rate. There is over an order of\nmagnitude difference between the cases of \u201cAll Cache Off\u201d and \u201cAll Cache On\u201d. There\nis a small difference when the data caches are enabled, but the primary effect is seen\nwhen the instruction cache is enabled.",
+              "page": 30
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.9e-05,
+          "xs_at_let_mev_cm2_mg": 15.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. EXCEPTION (non-SEFI): the processor detected that something went wrong and reported it; the test software handles every exception by stopping the running process, resetting all test parameters and restarting. Cache state: L1 and L2 Data caches only. Effective LET 15. Strong cache dependence - over an order of magnitude between All Cache Off and All Cache On, with the primary effect coming from the INSTRUCTION cache being enabled, not the data caches. NOTE the report warns that above effective LET 10-20 the 900 um die depth causes cross-section ROLL-OFF (a higher effective LET point reading lower than the previous one), so the LET 15 points may be depressed by penetration limits rather than by device physics. All four exception curves fall between LET 11 and 15.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15. Exception cross section as a function of effective LET for varying cache states.",
+              "page": 30
+            },
+            {
+              "quote": "Unlike the SEFI cross section, it can be seen in Figure 15 that there is a strong\ndependence on the cache state for the exception rate. There is over an order of\nmagnitude difference between the cases of \u201cAll Cache Off\u201d and \u201cAll Cache On\u201d. There\nis a small difference when the data caches are enabled, but the primary effect is seen\nwhen the instruction cache is enabled.",
+              "page": 30
+            },
+            {
+              "quote": "One final item to note from Figure 15 is that all of the cross sections decrease\nbetween the LET 11 and 15 points. While variation can be expected in this type of\ntesting, this is also the LET regime where roll-off is expected",
+              "page": 30
+            },
+            {
+              "quote": "For the beam used in this testing and the P3 die tested, this roll-off point is expected to\noccur somewhere between an effective LET of 10-20 MeV-cm2/mg.",
+              "page": 24
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2e-08,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. INSTRUCTION CACHE, Test E (repeated execution of a 16 kB instruction block). The per-bit cross section is already in SATURATION over the whole effective LET range tested (5 to 15 MeV-cm2/mg), so the threshold LET is below 1. Saturation cross section on the order of 2e-8 cm2/bit. Data plotted separately for the 933 MHz and 1000 MHz parts because a speed difference appears here that does NOT appear in the SEFI or exception data; for the 1000 MHz parts roll-off may be affecting the LET 15 point.",
+          "source_quotes": [
+            {
+              "quote": "It is easy to observe in Figure 16 that the cross section is in the saturation regime over\nthe LET range tested. The possible exception to this is for the 1000 MHz parts, roll-off\nmay be coming into play for the effective LET 15 point. As in the SEFI and exception\ncases, it is difficult to say whether this is truly roll-off or just statistics. It should be\nnoted, though, that the difference in the 933 and 1000 MHz parts shown in Figure 16 is\nnot seen in the exception or SEFI data. That is why that data was not plotted as separate\ndevice speeds.\n     We can say with some confidence, though, that the threshold LET will be less than\none and the saturation cross section is on the order of 2 x 10-8 cm2/bit.",
+              "page": 31
+            },
+            {
+              "quote": "Figure 16. Data from Test E showing the instruction cache per\u2013bit cross section as a\nfunction of the effective LET. Shown is the data for both the 933 and 1000 MHz parts.",
+              "page": 31
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.5e-08,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit (data-cache TAG bits)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. DATA CACHE TAG BITS, single tag errors, Test C. Per-bit cross section is near or at saturation across the whole effective LET range tested, so the threshold is below 1. Saturation cross section in the range 1-2e-8 cm2/bit (1.5e-8 recorded as the midpoint of the stated range). Two cache cases plotted: L1 data cache only, and L1 plus L2 data cache; error bars are one-sigma across parts and speeds and are much larger for the L1-only case because far fewer errors were seen there. Consistent with the instruction-cache result, as expected since the tag bits are the same technology in the same array.",
+          "source_quotes": [
+            {
+              "quote": "It can also be seen in Figure 17 that the cross section is near, if not at, saturation\nlevels across the entire range of LETs used. This would indicate that the threshold level\nwill be small (< 1) and that the saturation cross section is in the range of 1 \u2013 2 x 10-8 cm2.\nThese numbers are consistent with the data from the instruction cache test.",
+              "page": 32
+            },
+            {
+              "quote": "Figure 17. Data from Test C showing the per\u2013bit tag cross section as a function of\neffective LET. Shown are the two cases of L1 data cache only and the L1 and L2 data\ncache.",
+              "page": 32
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-10,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. MULTIPLE TAG ERRORS (multiple tags in error within one test loop, and repeated occurrences of the same tag error across consecutive test loops), L1 DATA CACHE ONLY. Only two such events occurred across all L1-only cases at fluences of 1e5 to 1e6 cm-2, giving a cross section of 1e-10 cm2 or less. The mechanism is not understood, and it is not understood why these errors occur almost exclusively in the L1+L2 configuration.",
+          "source_quotes": [
+            {
+              "quote": "The mechanisms for the latter two of these tag errors is not yet understood or why they\nalmost exclusively only occur for the case of the L1 and L2 data cache (only two events\noccurred for all the L1 only cases as compared to 139 events for the L1 and L2 cache\ncases, with similar fluence levels of 105 to 106 cm-2). Therefore, for the L1 Data cache\nonly, the cross section for these multiple tag errors is \u2264 10-10 cm2.",
+              "page": 32
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3e-10,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. MULTIPLE TAG ERRORS, L1 AND L2 DATA CACHE. 139 events at fluences of 1e5 to 1e6 cm-2, cross section approximately 2-4e-10 cm2 for each of the two multiple-tag error types (3e-10 recorded as the midpoint of the stated range). Mechanism not understood.",
+          "source_quotes": [
+            {
+              "quote": "For the L1 and L2 Data\ncache case, the cross section for each of these multiple tag errors is approximately 2 \u2013 4 x\n10-10 cm2.",
+              "page": 32
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.5e-08,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. DATA CACHE bit upsets, Test C, alternating 1s/0s pattern with read / write-complement / read on every bit. Saturation cross section approximately 1-2e-8 cm2/bit (1.5e-8 recorded as the midpoint of the stated range), flat over the whole effective LET range, so the threshold is below 1. 0-to-1 and 1-to-0 upsets occur at statistically indistinguishable rates and are summed here. Cache fractions of 100, 50, 25 and 1 percent were run (1 percent not possible for the L1+L2 case). This value is the L1-only result, and the L1+L2 results only agree with it if the cross sections are divided by the number of bits in the FULL L1 data cache rather than by the proportional L2 bit count - an unexplained result, see flags.",
+          "source_quotes": [
+            {
+              "quote": "Assuming this is the correct situation, the per-bit cross section for the data cache is\nthe same as the instruction cache and the data cache tag bits at approximately 1-2 x 10-8",
+              "page": 35
+            },
+            {
+              "quote": "cm2/bit. All of these curves are relatively flat over the entire effective LET range tested,\nindicating that the threshold should be small. A good estimate from this and earlier\ntesting is that threshold will be at an effective Let of less than one.",
+              "page": 36
+            },
+            {
+              "quote": "The four red traces represent the four percentage cases for the L1 only case. As can\nbe seen in Figure 18, these show a saturation cross section trend across the effective LET\nregion tested and a saturation cross section of approximately 1 \u2013 2 x 10-8 cm2/bit. This\nnumber is in line with the results from Test E on the instruction cache and the results\nfrom the tag errors from Test C.",
+              "page": 34
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3e-06,
+          "xs_at_let_mev_cm2_mg": 15.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Flip-chip P3 in PGA370 with the heatsink/fan replaced by a water-cooled jacket thinned to 10 mils over the die; sensitive volume approximately 900 um below the ion incidence point through the die substrate. 55 MeV/amu Argon at TAMU, flux 3.54e2 to 1.42e5 ions/cm2/s, per-run fluence 3.4e2 to 3.9e5 ions/cm2, room temperature, junction temperature monitored by the on-die diode. Effective LET varied by rotating the motherboard about a vertical axis (beam access to 60 deg). Boot into a minimal Pharlap OS running a test executive. GENERAL-PURPOSE REGISTERS, FLOATING POINT UNIT (registers and combinatorial logic) and MMX UNIT - tests A, B, D, F and G. VERY FEW TO NO ERRORS were observed in any of these tests at fluences typically 1e5 to 1e6 ions/cm2, giving cross sections 'on the order of a few times 1e-6 cm2' per device. 3e-6 is recorded as the report's own order-of-magnitude figure; it is effectively a no-event limit set by the achieved fluence, not a measured cross section. Applies across the LET range tested, up to effective LET 15.",
+          "source_quotes": [
+            {
+              "quote": "The next in line to consider for non-SEFI events are errors during the individual\nsoftware tests (Tests A-G, see Software Section). Tests A, B, D, F, and G will be\nconsidered first as in all these cases very few to no errors were observed. Fluences\nduring these tests were typically in the range of 105 to 106 ions/cm2. Therefore, the\nregisters, the floating point unit registers and combinatorial logic and the MMX unit\nhave very small cross sections, on the order of a few time 10-6 cm2.",
+              "page": 30
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "FIGURE-DERIVED DATA: the 28 SEFI and exception cross-section records (Figures 14 and 15, PDF pages 29-30) were read off the plots to 2 significant figures by rendering those pages. Both plots are log-y with clearly marked decades and discrete symbols, so the readings are reliable to about 10 percent, but they are NOT tabulated anywhere in the document. Part confidence is set low on this account.",
+        "ROLL-OFF WARNING, load-bearing for every LET 15 point. The die is flip-chip with approximately 900 um of substrate between the ion entry point and the sensitive volume, and a water jacket thinned to 10 mils sits in the beam line. The report states roll-off is expected somewhere between effective LET 10 and 20, and observes that ALL exception cross sections drop between the LET 11 and 15 points. Any LET 15 cross section in this extraction may be depressed by ion penetration limits rather than by device response, and no cross section here should be treated as a true saturated value at high LET.",
+        "Effective LET was obtained by rotating the motherboard (beam access to 60 deg from normal). Only one ion species was used - 55 MeV/amu Argon - so the LET sweep is entirely angular, which is precisely the regime where the penetration/roll-off problem bites.",
+        "The exception records use effect code 'SEE' because an 'exception' is a processor-reported error condition, not specifically an upset, transient or functional interrupt. They are non-SEFI, non-destructive events handled by resetting and restarting the running process.",
+        "UNEXPLAINED BIT-COUNT ANOMALY in the data cache. Dividing the L1+L2 cross sections by the proportional number of L2 bits puts those curves an order of magnitude or more BELOW the L1-only curves and spreads them apart by cache percentage. Dividing instead by the total number of bits in the FULL L1 data cache collapses every curve onto the L1-only result. The report has no explanation for why the 100 percent L1 data cache size is the right divisor and says it is still under investigation. A postulated second, bit-count-independent 'mystery mechanism' (a per-device cross section about 1e5 times the per-bit values) was subtracted as an alternative but did not resolve the discrepancy. The recorded 1-2e-8 cm2/bit therefore rests on the L1-only data plus an assumption.",
+        "Recurring memory errors, seen in previous testing, were NOT observed here; the report attributes the earlier ones to a software artefact rather than a true stuck bit.",
+        "A correction factor was applied to the cache bit cross sections to account for test loops interrupted by an exception or SEFI (an interrupted loop is effectively a whole missed loop). The correction was negligible (much less than 0.1 percent) for all L1-only cases and the 25 percent L1+L2 case, and 1-3 percent for the larger L1+L2 percentages.",
+        "No SEL cross-section limit could be derived: per-run fluences varied over three orders of magnitude (3.4e2 to 3.9e5 ions/cm2) and the report quotes no aggregate fluence for the 407 conditions.",
+        "Registers, FPU and MMX cross sections are the report's own order-of-magnitude statement ('a few times 1e-6 cm2') for tests with very few to no errors; recorded as a limiting value, not a measurement.",
+        "Multiple-tag-error and single-tag-error cross sections quoted as ranges (2-4e-10 and 1-2e-8) are recorded at the midpoint of the stated range.",
+        "Clock-speed dependence: the report deliberately did NOT repeat the clocked-down-speed runs of previous campaigns (previous testing showed no sensitivity difference), so this document tests only the rated speeds. A 933 vs 1000 MHz difference appears in the instruction cache data (Fig. 16) but not in the SEFI or exception data, which is why the latter are not split by speed.",
+        "No TID data in this document; TID for the same parts is reported separately (G020802_P3_TID).",
+        "No lot date codes are given; DUTs are identified by S-code/CPUID (SL4ME/686, SL5DW/68A, SL5DE/68A) and processor serial numbers."
+      ],
+      "notes": "Four DUTs: 933_FC2 (SL4ME/686), 933_FC3 (SL5DW/68A), 1000_FC4 and 1000_FC5 (both SL5DE/68A). Test executive under Pharlap with tests A-G exercising general-purpose registers, the FPU (transfer-bound and operation-bound), data/instruction caches, multithreading, a 16 kB instruction stream and MMX. Four cache configurations were swept: all cache on, all cache off, L1 data only, L1 and L2 data only; data-cache tests were further split into 100/50/25/1 percent of the tested cache. Recovery ladder on an event: three soft resets, then power cycles, then the DUT is declared dead; telemetry is preserved in a memory card and dumped after reboot. Analysis used an annotated telemetry database queried by SQL."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "1 parts[] entry emitted, matching the index. All four DUTs are the same device type (Pentium III) at two rated speeds and are merged into one entry per the compendium rule; speed-specific findings are noted in condition and flags.",
+      "28 of the 35 see[] records are FIGURE-DERIVED (Figures 14 and 15, SEFI and exception cross sections vs effective LET for four cache states). Those pages were rendered and the points read to 2 significant figures; the values appear nowhere in the text. confidence 'low' at part level accordingly.",
+      "Figures 16, 17, 18 and 19 (instruction cache, tag bits, and the two data-cache per-bit analyses) were NOT read point by point: the report states their saturation values and thresholds explicitly in the text, and those stated values are what is recorded.",
+      "EVERY effective-LET-15 cross section in this document is suspect. The 900 um flip-chip die depth plus a 10 mil water jacket in the beam line put the expected roll-off between effective LET 10 and 20, and the report itself observes all exception cross sections falling between LET 11 and 15. No high-LET saturation claim from this document should be trusted.",
+      "This document reports no TID data; TID for the same processors is covered by tid/G020802_P3_TID.pdf.",
+      "Page numbers are 1-based PDF page indices (the document has no printed page numbers)."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

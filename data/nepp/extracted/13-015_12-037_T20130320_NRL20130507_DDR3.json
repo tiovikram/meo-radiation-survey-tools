@@ -1,0 +1,435 @@
+{
+  "document": {
+    "reference": "13-015_12-037_T20130320_NRL20130507_DDR3.pdf",
+    "title": "Samsung K4B2G0846-HCH9 DDR3 SDRAM Heavy-Ion Single-Event Effects Characterization Report",
+    "date": "2013-05-07",
+    "document_number": "13-015 / 12-037",
+    "authors": [
+      "Raymond Ladbury (PI)",
+      "Melanie Berg (tester design)",
+      "Ted Wilcox",
+      "Anthony Phan",
+      "Hak Kim"
+    ],
+    "test_facility": "Texas A&M University Cyclotron Facility (25 MeV/n tune) heavy ions; Naval Research Laboratory two-photon-absorption laser (1.26 um, 1 kHz)",
+    "modality": "text",
+    "pages": 14
+  },
+  "parts": [
+    {
+      "part_number": "K4B2G0846-HCH9",
+      "manufacturer": "Samsung",
+      "function": "2 Gb DDR3 SDRAM die, on M471B5773DH0-CH9 200-pin SODIMMs",
+      "technology": "CMOS DDR3 SDRAM, flip-chip ball-grid array",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 38.9,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "No SEL and no destructive SEE at any tested ion, up to Xe-129 at incident LET 38.9 MeVcm2/mg (higher effective LET at angle). Vdd = 1.5 V, ~25 C, 666 MHz external clock, dynamic counter pattern, backside irradiation of die thinned to 120-200 um, TAMU 25 MeV/n tune, tilt and roll angles used",
+          "source_quotes": [
+            {
+              "quote": "For the current testing, no SEL was seen, and SEFI requiring a power cycle were fairly rare.",
+              "page": 4
+            },
+            {
+              "quote": "No destructive SEE was seen during irradiation for either revision of the DDR3s.",
+              "page": 8
+            },
+            {
+              "quote": "Xe-129 3197 286 38.9",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 1.5,
+          "saturated_xs_cm2": 0.0008,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Onset LET best fit 1.5 MeVcm2/mg. SEUs absent for Ne at normal incidence (LET 1.8) but present for Ne at 45 degrees, so the true onset is bracketed between 1.8 and ~2.5 effective LET. Vdd = 1.5 V, ~25 C, 666 MHz external clock, dynamic counter pattern, backside irradiation of die thinned to 120-200 um, TAMU 25 MeV/n tune, tilt and roll angles used",
+          "source_quotes": [
+            {
+              "quote": "SEUs were not seen for Ne at normal incidence, but were seen for Ne incident at 45 degrees to the normal, indicating for both die revisions an onset LET>1.5 MeVcm2/mg, and the saturated cross section was about 8×10-4 cm2.",
+              "page": 8
+            },
+            {
+              "quote": "The best fit to the onset LET for SEUs was 1.5 MeVcm2/mg.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 1.6,
+          "saturated_xs_cm2": 0.0001,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Block errors (block and burst errors combined; errors that recovered spontaneously without reset). Onset LET best fit 1.6 MeVcm2/mg. Vdd = 1.5 V, ~25 C, 666 MHz external clock, dynamic counter pattern, backside irradiation of die thinned to 120-200 um, TAMU 25 MeV/n tune, tilt and roll angles used",
+          "source_quotes": [
+            {
+              "quote": "Block errors were seen for all test ions down to Neon at 60 degrees (LET~5.2 MeVcm2/mg). The best fit to the onset for block errors was 1.6 MeVcm 2/mg and the saturated cross section was 1.0×10-4 cm2.",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 2.0,
+          "saturated_xs_cm2": 1e-05,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SEFI (rapid succession of errors not recovering until FIFO overflow; required reset or other intervention). Onset LET best fit 2 MeVcm2/mg. Vdd = 1.5 V, ~25 C, 666 MHz external clock, dynamic counter pattern, backside irradiation of die thinned to 120-200 um, TAMU 25 MeV/n tune, tilt and roll angles used",
+          "source_quotes": [
+            {
+              "quote": "SEFI were also seen down to the same LET as SEU and block errors: ~5 MeVcm2/mg with a best fit value of 2 MeVcm2/mg and a saturated cross section of 1.0×10-5 cm2.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 30.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SEFI subclass requiring a full power cycle for recovery (persisted across a hard reset of the DRAM). Seen only above LET 30 MeVcm2/mg; rate not quantified. Vdd = 1.5 V, ~25 C, 666 MHz external clock, dynamic counter pattern, backside irradiation of die thinned to 120-200 um, TAMU 25 MeV/n tune, tilt and roll angles used",
+          "source_quotes": [
+            {
+              "quote": "Several instances were seen where a SEFI persisted across a hard reset of the DRAM, and a power cycle was required for recovery. However, these errors were only seen at high LET (>30 MeVcm2/mg).",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 30.0,
+          "saturated_xs_cm2": 4e-05,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Stuck bits, DUT1. Onset LET ~30 MeVcm2/mg; limiting cross section a factor of ~30 larger than DUT3. Attributed in the text to the 'Rev. F' die - the revision naming cannot be reconciled with the part numbers (see flags)",
+          "source_quotes": [
+            {
+              "quote": "The stuck bit behavior of the DDR3s was highly variable—both across die revisions and for the revision F die from part to part, with onsets ~30 MeVcm2/mg for DUT1 and >40 MeVcm2/mg for DUT3.",
+              "page": 13
+            },
+            {
+              "quote": "Limiting cross section for stuck bits was also a factor of 30 larger for DUT1 than for DUT3.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 40.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Stuck bits, DUT3. Onset LET >40 MeVcm2/mg (no stuck bits below that level on this unit). Same revision-naming caveat",
+          "source_quotes": [
+            {
+              "quote": "with onsets ~30 MeVcm2/mg for DUT1 and >40 MeVcm2/mg for DUT3",
+              "page": 13
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "The report is internally inconsistent about die revisions. Section 3 says the 2 Gb die come in B and D revisions, but the results text and figure captions refer to 'Rev. F' and 'Rev. D' die, and Figure 5's captions say 'Revision D Die' and 'Revision B Die' while its in-plot legend says 'Revision F Die'. Which numeric result belongs to which part number cannot be resolved from the document.",
+        "The report's own DIMM/die mapping contradicts the NEPP index: the document says the 2 Gb die are on M471B5773DH0-CH9 DIMMs and the 4 Gb die are on M471B5173DH0-CH9, while the index lists both die on M471B5773DH0-CH9.",
+        "Table 1 lists M471B5173BH0-CH9 while the Purpose section calls the same module M471B5173DH0-CH9 (B vs D revision letter).",
+        "SEU/block/SEFI onset LETs and saturated cross sections are stated once for 'both die revisions' or 'the DDR3s'. They are duplicated onto both parts[] entries because the report does not split them by part number.",
+        "Block error onset arithmetic is inconsistent: Ne-22 has incident LET 1.8 MeVcm2/mg, so at 60 degrees the effective LET is ~3.6, not the '~5.2 MeVcm2/mg' the report states.",
+        "SEFI onset is self-contradictory in one sentence: 'seen down to the same LET as SEU and block errors: ~5 MeVcm2/mg with a best fit value of 2 MeVcm2/mg'. The best-fit value is recorded.",
+        "The SEL result is weak evidence: the tester supplies power to the whole board and the DUT is one of 4-8 die on the DIMM, so the DUT's own current draw could not be monitored. The report itself says this approach 'would likely not be appropriate for parts susceptible to SEL'.",
+        "The report repeatedly says 'DDR2' where DDR3 is meant (Section 6 tester description, Table II caption 'DDR2 Test Conditions'), a copy-paste artefact from the companion DDR2 report.",
+        "Cross sections are read from the narrative; the figures are the only per-DUT breakdown and were not digitised.",
+        "Stuck-bit records are attached to this 2 Gb part because the report says stuck bits were absent for 'the Rev. D die in the 4 GB DIMMs'. The assignment is inferred, not stated, and is unreliable given the revision-naming confusion.",
+        "The 4.0e-5 cm2 saturated stuck-bit cross section is stated for the die as a whole while DUT1 and DUT3 limiting cross sections differ by a factor of 30, so it cannot apply to both units."
+      ],
+      "notes": "Ten 200-pin SODIMMs of each type obtained from BAE Systems, Manassas VA. Only 4 die survived thinning/polishing overall (DUT1 and DUT3 of the 2 Gb DIMMs and DUT1 and DUT3 of the 4 Gb DIMM). Estimated GEO rates: ~1 SEU per 200 days; block errors <0.00006/day; SEFI up to 0.0001/device-day; stuck bits up to 0.0001/device-day for the F die."
+    },
+    {
+      "part_number": "K4B4G0846B-HCH9",
+      "manufacturer": "Samsung",
+      "function": "4 Gb DDR3 SDRAM die, on M471B5173DH0-CH9 200-pin SODIMMs per the report (index says M471B5773DH0-CH9)",
+      "technology": "CMOS DDR3 SDRAM, flip-chip ball-grid array",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 38.9,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "No SEL and no destructive SEE at any tested ion, up to Xe-129 at incident LET 38.9 MeVcm2/mg (higher effective LET at angle). Vdd = 1.5 V, ~25 C, 666 MHz external clock, dynamic counter pattern, backside irradiation of die thinned to 120-200 um, TAMU 25 MeV/n tune, tilt and roll angles used",
+          "source_quotes": [
+            {
+              "quote": "For the current testing, no SEL was seen, and SEFI requiring a power cycle were fairly rare.",
+              "page": 4
+            },
+            {
+              "quote": "No destructive SEE was seen during irradiation for either revision of the DDR3s.",
+              "page": 8
+            },
+            {
+              "quote": "Xe-129 3197 286 38.9",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 1.5,
+          "saturated_xs_cm2": 0.0008,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Onset LET best fit 1.5 MeVcm2/mg. SEUs absent for Ne at normal incidence (LET 1.8) but present for Ne at 45 degrees, so the true onset is bracketed between 1.8 and ~2.5 effective LET. Vdd = 1.5 V, ~25 C, 666 MHz external clock, dynamic counter pattern, backside irradiation of die thinned to 120-200 um, TAMU 25 MeV/n tune, tilt and roll angles used",
+          "source_quotes": [
+            {
+              "quote": "SEUs were not seen for Ne at normal incidence, but were seen for Ne incident at 45 degrees to the normal, indicating for both die revisions an onset LET>1.5 MeVcm2/mg, and the saturated cross section was about 8×10-4 cm2.",
+              "page": 8
+            },
+            {
+              "quote": "The best fit to the onset LET for SEUs was 1.5 MeVcm2/mg.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 1.6,
+          "saturated_xs_cm2": 0.0001,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Block errors (block and burst errors combined; errors that recovered spontaneously without reset). Onset LET best fit 1.6 MeVcm2/mg. Vdd = 1.5 V, ~25 C, 666 MHz external clock, dynamic counter pattern, backside irradiation of die thinned to 120-200 um, TAMU 25 MeV/n tune, tilt and roll angles used",
+          "source_quotes": [
+            {
+              "quote": "Block errors were seen for all test ions down to Neon at 60 degrees (LET~5.2 MeVcm2/mg). The best fit to the onset for block errors was 1.6 MeVcm 2/mg and the saturated cross section was 1.0×10-4 cm2.",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 2.0,
+          "saturated_xs_cm2": 1e-05,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SEFI (rapid succession of errors not recovering until FIFO overflow; required reset or other intervention). Onset LET best fit 2 MeVcm2/mg. Vdd = 1.5 V, ~25 C, 666 MHz external clock, dynamic counter pattern, backside irradiation of die thinned to 120-200 um, TAMU 25 MeV/n tune, tilt and roll angles used",
+          "source_quotes": [
+            {
+              "quote": "SEFI were also seen down to the same LET as SEU and block errors: ~5 MeVcm2/mg with a best fit value of 2 MeVcm2/mg and a saturated cross section of 1.0×10-5 cm2.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 30.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "SEFI subclass requiring a full power cycle for recovery (persisted across a hard reset of the DRAM). Seen only above LET 30 MeVcm2/mg; rate not quantified. Vdd = 1.5 V, ~25 C, 666 MHz external clock, dynamic counter pattern, backside irradiation of die thinned to 120-200 um, TAMU 25 MeV/n tune, tilt and roll angles used",
+          "source_quotes": [
+            {
+              "quote": "Several instances were seen where a SEFI persisted across a hard reset of the DRAM, and a power cycle was required for recovery. However, these errors were only seen at high LET (>30 MeVcm2/mg).",
+              "page": 10
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "The report is internally inconsistent about die revisions. Section 3 says the 2 Gb die come in B and D revisions, but the results text and figure captions refer to 'Rev. F' and 'Rev. D' die, and Figure 5's captions say 'Revision D Die' and 'Revision B Die' while its in-plot legend says 'Revision F Die'. Which numeric result belongs to which part number cannot be resolved from the document.",
+        "The report's own DIMM/die mapping contradicts the NEPP index: the document says the 2 Gb die are on M471B5773DH0-CH9 DIMMs and the 4 Gb die are on M471B5173DH0-CH9, while the index lists both die on M471B5773DH0-CH9.",
+        "Table 1 lists M471B5173BH0-CH9 while the Purpose section calls the same module M471B5173DH0-CH9 (B vs D revision letter).",
+        "SEU/block/SEFI onset LETs and saturated cross sections are stated once for 'both die revisions' or 'the DDR3s'. They are duplicated onto both parts[] entries because the report does not split them by part number.",
+        "Block error onset arithmetic is inconsistent: Ne-22 has incident LET 1.8 MeVcm2/mg, so at 60 degrees the effective LET is ~3.6, not the '~5.2 MeVcm2/mg' the report states.",
+        "SEFI onset is self-contradictory in one sentence: 'seen down to the same LET as SEU and block errors: ~5 MeVcm2/mg with a best fit value of 2 MeVcm2/mg'. The best-fit value is recorded.",
+        "The SEL result is weak evidence: the tester supplies power to the whole board and the DUT is one of 4-8 die on the DIMM, so the DUT's own current draw could not be monitored. The report itself says this approach 'would likely not be appropriate for parts susceptible to SEL'.",
+        "The report repeatedly says 'DDR2' where DDR3 is meant (Section 6 tester description, Table II caption 'DDR2 Test Conditions'), a copy-paste artefact from the companion DDR2 report.",
+        "Cross sections are read from the narrative; the figures are the only per-DUT breakdown and were not digitised.",
+        "No stuck bits were observed on this die: 'Stuck bits were seen for the Rev. F die, but not for the Rev. D die in the 4 GB DIMMs' (p8). No stuck-bit see[] record is emitted because no LET or cross section accompanies the negative result."
+      ],
+      "notes": "Ten 200-pin SODIMMs of each type obtained from BAE Systems, Manassas VA. DUT1 and DUT3 of the 4 Gb DIMM survived thinning. Laser (two-photon absorption, 1.26 um, 1 kHz) testing at NRL found NO errors of any type anywhere in the memory array; all laser-induced errors came from the control logic in the centre of the die."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Die-revision naming in this report is irreconcilable ('Rev. B', 'Rev. D', 'Rev. F' used inconsistently between Section 3, the results text and the figure captions), so the mapping of numeric results to the two part numbers is uncertain. All shared results are duplicated onto both parts and every record is marked confidence low.",
+      "Ions used: N-14 (LET 0.9), Ne-22 (1.8), Ar-40 (5.5), Kr-84 (19.8), Xe-129 (38.9) MeVcm2/mg at 25 MeV/n; fluxes 100 to >10000 s-1.",
+      "No TID or displacement-damage data in this document.",
+      "Laser results are qualitative only (no cross sections): no errors anywhere in the memory array, all errors from control logic."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

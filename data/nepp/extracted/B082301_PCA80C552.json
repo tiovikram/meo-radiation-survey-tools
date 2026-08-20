@@ -1,0 +1,92 @@
+{
+  "document": {
+    "reference": "B082301_PCA80C552.pdf",
+    "title": "Single Event Latchup Testing of the PCA80C552 Phillips Processor (Synopsis V1.0)",
+    "date": "2001-10-01",
+    "document_number": "B082301_PCA80C552",
+    "authors": ["Jim Howard", "Ken LaBel", "Jim Forney", "Hak Kim"],
+    "test_facility": "Brookhaven National Laboratory Single Event Effects Test Facility",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "PCA80C552",
+      "manufacturer": "Phillips (Philips)",
+      "function": "Microprocessor",
+      "technology": "CMOS (commercial, plastic encapsulated, de-lidded)",
+      "lot_date_code": "9707",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 3.0,
+          "let_threshold_upper_mev_cm2_mg": 5.0,
+          "saturated_xs_cm2": 3.0e-3,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "VCC = 5 V, 16 MHz, idle mode, room temperature (elevated-temperature operation was not possible above ~60 C); ions F (3.3), Si (7.88), Cl (11.4), Ni (26.2) MeV-cm2/mg; flux 1.55e2 to 5.22e4 particles/cm2/s",
+          "source_quotes": [
+            {
+              "quote": "From this cross section data the LET threshold for latchup is approximately 3-5 MeV-cm2/mg and the saturation cross section is approximately 3 x 10–3 cm-2 or higher. The \"or higher\" comment comes from the fact that the data taken at the three highest LET points was limited due to the particle flux rates achievable (BNL was not able to provide a consistent ion bean with a flux of less than approximately 250 ions/cm2/sec). Hence, these measured cross-sections are LOWER than the actual cross-sections.",
+              "page": 3
+            },
+            {
+              "quote": "For all ions used, single event latchup was observed. The cross section data for this part as a function of Effective LET is shown in Figure 2. Latchup currents measured varied from approximately 13 to 90 mA, where nominal current was approximately 300 µA in the idle mode.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "VCC = 5 V, 16 MHz, idle mode; SEFIs required a reset rather than a power cycle; no SEFI cross-section data collected",
+          "source_quotes": [
+            {
+              "quote": "It should also be noted that numerous events were observed that required a reset to the 80C552 rather than a power cycle. These single event functional interrupts (SEFIs) are not noted in Figure 2 and were not gathered except to note that they occurred. The device was approximately 5-10 times more sensitive to SEFIs than to latchup.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Saturated cross-section 3e-3 cm2 is recorded with xs_bound 'greater_than': the document explicitly states the three highest-LET measured cross-sections are LOWER than the actual values because of flux limitations, i.e. saturation was not cleanly observed.",
+        "SEL becomes DESTRUCTIVE for dwell times in excess of 30 s: dwell table shows recovery at 5, 10, 15, 30 s and a hard failure (current stayed above 15 mA, unrecoverable) at 60 s.",
+        "Document body and figures consistently spell the part 'PCA80C522' while the title and index give 'PCA80C552'; treated as the same device.",
+        "Sample size is a single de-lidded commercial part; document warns 'this data must be used with extreme caution as substantial error bars can exist for this data, including destructive latchup with zero dwell time'.",
+        "SEFI sensitivity stated only as 'approximately 5-10 times more sensitive to SEFIs than to latchup'; no SEFI cross-section slot filled because no absolute number is given."
+      ],
+      "notes": "LET threshold given as a range 3-5 MeV-cm2/mg, recorded as bound 'between'. Report classifies the part as Category 3."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

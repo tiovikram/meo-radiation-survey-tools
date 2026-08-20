@@ -1,0 +1,122 @@
+{
+  "document": {
+    "reference": "L061806_ACT8601.pdf",
+    "title": "Test Report: Single Event Transient Testing of ACT8601",
+    "date": "2006-06-18",
+    "document_number": "L061806_ACT8601",
+    "authors": [
+      "Jim Forney",
+      "Stephen Buchner"
+    ],
+    "test_facility": "Lawrence Berkeley Laboratory (88-Inch Cyclotron); Xe, 1360 MeV, LET 58.72 MeV*cm2/mg; flux approximately 1000 particles/s",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "ACT8601",
+      "manufacturer": "Aeroflex",
+      "function": "Dual voltage regulator (contains an RH117 negative regulator and an RH137 positive regulator)",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 58.72,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No transients measured with 1360 MeV Xe at LET 58.72 MeV*cm2/mg (the report rounds this to 59 in the results text), the only ion used. Inputs +/-12 V; nominal outputs +9 V (RH137) and -9 V (RH117); trigger thresholds set 150 mV away from the DC output level (4.15 V for positive, 3.85 V for negative transients). Delidded part on a heat sink. Both regulator outputs monitored.",
+          "source_quotes": [
+            {"quote": "No transients were measured at an LET of 59 MeV.cm2/mg.", "page": 3},
+            {"quote": "                           Ion         Energy       LET\n                                       (MeV)    (MeV.cm2/mg)\n                           Xe           1360        58.72", "page": 3},
+            {"quote": "The trigger levels were set at 150 mV away from the DC output level, i.e., 4.15 V for positive transients and 3.85 V for negative transients. The ion flux was set at about 1,000 particles/sec to ensure that transients did not overlap.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 58.72,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No DESTRUCTIVE events (the report does not name the mechanism, so no more specific effect code is asserted) at LET 58.72 MeV*cm2/mg with Xe. Inputs +/-12 V, outputs +9 V / -9 V, delidded part on heat sink.",
+          "source_quotes": [
+            {"quote": "No destructive events were observed at an LET of 59 MeV.cm2/mg.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": 0.2,
+          "set_duration_us": 1.0,
+          "condition": "PRIOR pulsed-laser result cited by this report, not measured here: GSFC pulsed-laser testing of the ACT8601 at NRL revealed no long transients; all transients were small (< 200 mV) and short (< 1 us). Cited as motivation for the heavy-ion test because of doubts about laser validity for bipolar parts with junctions at different depths.",
+          "source_quotes": [
+            {"quote": "Initial testing, performed by GSFC using the pulsed laser facility at NRL, failed to reveal any long transients. In fact all transients were small (< 200 mV) and of short duration (< 1 µs).", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "SET amplitude 200 mV and duration 1 us on the third see[] record are UPPER LIMITS ('< 200 mV', '< 1 us') from a cited prior pulsed-laser campaign, not measurements from this test. Recorded with provenance 'quoted_heritage'.",
+        "Results text rounds the LET to 59 MeV*cm2/mg; Table I gives 58.72. Table value used in the numeric fields.",
+        "The report also cites JPL testing of the LM117 (same function as the RH117 but a different manufacturer) showing transients on the order of seconds. That is a DIFFERENT part and is not recorded as an ACT8601 result.",
+        "Sample size of 1 is inferred from 'A de-lidded part was mounted on a heat sink' (singular); the report never states a quantity explicitly.",
+        "Only one LET was used, so no threshold sweep exists; both no-event records are lower bounds at the single LET tested.",
+        "No TID data of any kind in this document.",
+        "Manufacturer is not stated in the document; 'Aeroflex' is the ACT8601's known manufacturer and is recorded on that basis only."
+      ],
+      "notes": "Test circuit shown in Fig. 1 (not extractable from the text layer). The concern motivating the test was JPL's observation of second-scale transients on the LM117, functionally equivalent to the ACT8601's internal RH117."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers are 1-based PDF page indices; page 1 is the title page.",
+      "A single-LET, no-event report: the only measurements are null results. Recorded as lower-bound records rather than omitted, so that 'tested and clean at LET 58.7' is distinguishable from 'never tested'."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

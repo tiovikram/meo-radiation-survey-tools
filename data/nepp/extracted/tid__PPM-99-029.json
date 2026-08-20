@@ -1,0 +1,97 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-029.pdf",
+    "title": "Radiation Report on AD620SQ/883B (Analog Devices) (LDC 9815)",
+    "date": "1999-09-28",
+    "document_number": "PPM-99-029",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "AD620SQ/883B",
+      "manufacturer": "Analog Devices",
+      "function": "Low Power Instrumentation Amplifier",
+      "technology": "Bipolar with super β processing in the input stage",
+      "lot_date_code": "9815",
+      "sample_size": 7,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "+Ib and -Ib vs 2.00 nA spec limit; 1 of 7 irradiated parts (SN 23) marginally exceeded; biased, VS = ±15 V, gain = 1",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.04,
+          "dose_rate_range_rad_s": [0.032, 0.063],
+          "annealing": "25C under bias, 168 h",
+          "source_quotes": [
+            {
+              "quote": "After the 5kRad irradiation, SN 23 marginally exceeded the specification limit of 2.00nA for +Ib and -Ib with readings of 2.44 and 2.64nA respectively. All parts passed all other tests.",
+              "page": 1
+            },
+            {
+              "quote": "Average Dose Rate = 25,000 RADS/174 HOURS=143.7 RADS/HOUR=0.04RADS/SEC",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "+Ib and -Ib vs 2.00 nA spec limit; all 7 irradiated parts (5.41 to 13.93 nA); SN 23 also exceeded 0.10% gain_error_x1 limit with 0.55%",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.04,
+          "dose_rate_range_rad_s": [0.032, 0.063],
+          "annealing": "25C under bias, 168 h",
+          "source_quotes": [
+            {
+              "quote": "After the 10 and 20kRad irradiations, all parts exceeded the specification limit for +Ib and -Ib with readings in the range of 5.41 to 13.93nA after 10kRads and 21.49 to 41.37nA after 20kRads. SN 23 exceeded the specification limit of 0.10% for gain_error_x1 with a reading of 0.55% after 10kRads and 0.75% after 20kRads. All parts passed all other tests.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 25.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "PSRR_pos vs 80 dB spec limit (6 of 7 parts read 75-78 dB) and +Swing vs 13.8 V limit (1 part read 9.2 V); +Ib/-Ib all > 212 nA (ATE ceiling)",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.04,
+          "dose_rate_range_rad_s": [0.032, 0.063],
+          "annealing": "25C under bias, 168 h; significant recovery in most parameters, 3 parts marginally exceeded Iio limit after anneal",
+          "source_quotes": [
+            {
+              "quote": "After the 25kRad irradiation, all parts showed significant degradation in +Ib and -Ib with all parts reading greater than 212nA, which was the maximum reading permitted by the ATE for this parameter. Six parts fell below the specification limit of 80dB for PSRR_pos with readings in the range of 75 to 78dB. One part fell below the specification limit of 13.8V for +Swing with a reading of 9.2V.",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Per-step dose rates stated as 0.122-0.227 kRads/hour; dose_rate_range_rad_s converted to rad/s (0.032-0.063). Average rate 0.04 rad/s stated directly.",
+        "GLAS TID requirement of 25 kRads (RDM = 5) is a program requirement, not a measured tolerance; not recorded in tid[].",
+        "Spec limits are manufacturer's pre-irradiation data-sheet limits; no post-irradiation limits were provided.",
+        "Parts sat unbiased for 360 hours before the post-25 kRad measurement due to tester failure; gain_error readings at that step are declared unreliable by the report."
+      ],
+      "notes": "One additional part (SN 17) was pre-irradiated to 8/16/24 kRad to determine the initial degradation level; those steps are not reported as separate pass/fail results. Radiation-sensitive parameters identified by the report: +Ib, -Ib, PSRR_pos, +Swing, gain_error (all)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

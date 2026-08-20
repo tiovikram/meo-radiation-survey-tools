@@ -1,0 +1,95 @@
+{
+  "document": {
+    "reference": "N103001_AD6640.pdf",
+    "title": "NAVSEA AD6640 Total Dose Test Report (Final Report)",
+    "date": "2001-10-30",
+    "document_number": "N103001_AD6640",
+    "authors": ["John P. Bings"],
+    "test_facility": "NAVSEA Crane Surface Warfare Center Division, Code 6054, Shepherd Model 484 Cobalt-60 tunnel irradiator",
+    "modality": "text",
+    "pages": 42
+  },
+  "parts": [
+    {
+      "part_number": "AD6640",
+      "manufacturer": "Analog Devices",
+      "function": "12-bit, 65 MSPS monolithic analog to digital converter",
+      "technology": "XFCB (high-speed complementary bipolar), 1.5 process",
+      "lot_date_code": "9951",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All 5 devices (SN 1, 3, 4, 6, 7), both static and dynamic bias. Parameters: SINAD, ENOB, aperture uncertainty jitter, THD, DNL (max and min), Vol/Voh at 6 mA and Vol2/Voh2 at 4 mA, analog and digital supply currents. No functional or parametric failures.",
+          "dose_rate_rad_s": 49.5,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "AD6640 experienced no functional or parametric failures up to 30krad(Si).", "page": 2},
+            {"quote": "No significant degradation was observed on all devices up to 30krad(Si) for all measured parameters.", "page": 4},
+            {"quote": "Power supply currents were monitored during irradiation. All testing was performed using a dose rate of 49.5 rad(Si)/sec. The dose increments of interest were 2.5, 5.0, 7.5, 10, 20, 30 and 100 krad (Si).", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "2 of the 5 devices carried on to 100 krad(Si); the document does not say which two. Same parameter set; no functional or parametric failures and no significant change in any measured parameter.",
+          "dose_rate_rad_s": 49.5,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Two AD6640s were tested to 100krad(Si) and no functional or parametric failures were observed.", "page": 2},
+            {"quote": "Two of the five tested devices were taken up to 100krad(Si) and again showed no significant degradation in any measured parameter.", "page": 4},
+            {"quote": "Even when taken to 100krad(Si) no parameter showed any significant change. No additional testing of the AD6640 is suggested.", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Aperture uncertainty (jitter) specifically: no significant change up to 30 krad(Si) for all five devices, nor up to 100 krad(Si) for the two devices carried further. Spec of interest for NASA testing was < 1.0 ns (datasheet typical 0.3 ps rms).",
+          "dose_rate_rad_s": 49.5,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "No significant changes in aperture uncertainty jitter were noted up to 30krad(Si), nor for the two devices tested up to 100krad(Si).", "page": 2},
+            {"quote": "Aperture Uncertainty (Jitter)                  0.3 ps rms typical, <1.0ns for NASA testing", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "CONTRADICTION on bias grouping: the Summary says 'three parts were statically biased, two dynamically biased', but the Test Setup bias section and every figure legend list Part #1 and #6 as static and Parts #3, #4 and #7 as dynamic, i.e. two static and three dynamic. The 2-static / 3-dynamic reading is used in the conditions above.",
+        "The document never states WHICH two devices were carried to 100 krad(Si), so the 100 krad result cannot be attributed to specific serial numbers.",
+        "The bias section gives DVdd = +3.3 V for all parts including #1, but the results narrative says 'The parametric data for Device 1 was taken at a digital supply voltage of 5.0V' and the Vol figure legend reads 'Part #1 - Static Bias (DVcc=5.0)'. Device 1's digital supply is therefore inconsistent between sections.",
+        "All results are presented only as plots (Figures 2-5 plus the Appendix A graph set); no numeric parametric values, pre-irradiation baselines or per-dose-step tables appear anywhere in the report, so no numeric drift is extractable.",
+        "No pass/fail specification limits are given for the irradiated parameters; the report asserts 'no significant degradation' without defining a significance criterion. Recorded as at_least because the report explicitly declares 'no functional or parametric failures'.",
+        "An apparent aperture-jitter spike on devices 1 and 3 in Figure 3 is attributed by the authors to a hardware timing problem in the data-capture setup, explicitly unrelated to radiation exposure.",
+        "100 krad(Si) is the highest level applied with no failure, so it is a floor and not a measured tolerance.",
+        "Commercial (non-rad-hard) part; no lot-acceptance intent stated."
+      ],
+      "notes": "44-terminal plastic TQFP. Two ADI evaluation boards modified for Co-60 use served as test fixtures; the three additional parts were swapped into these boards. Static bias: nominal DC power with clock and all other inputs grounded. Dynamic bias: same DC power plus a 62.5 MHz encode clock and a 1.0226 MHz, 1.7 Vpp sinusoidal input. Datasheet specs of interest: 12 bits, 65 MSPS, 865 mW max, 2.0 Vpp analog input, DNL +/-0.5 LSB typical, SINAD 68 dB at 2.2 MHz, ENOB 11.0 bits typical at 2.2 MHz. Appendix B holds the AD6640 datasheet and Appendix C the ADI aperture-uncertainty application note; neither contains radiation data. Report prepared for NASA GSFC/J&T Code 562.1."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Pages 7-42 are Appendix A (duplicate graph set), Appendix B (vendor datasheet) and Appendix C (ADI application note); they contain no additional radiation results."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "document": {
+    "reference": "b051397c.pdf",
+    "title": "Preliminary Heavy Ion Evaluation of the Actel A32200DX Field Programmable Gate Array",
+    "date": "1997-05",
+    "document_number": "b051397c",
+    "authors": [
+      "R. Katz",
+      "A. Feizi",
+      "J.J. Wang"
+    ],
+    "test_facility": "Brookhaven National Laboratory (BNL) heavy ion facility; 290 MeV Bromine, LET 37 MeV-cm2/mg, range 37.3 (units as printed, see flags), normal incidence; 265 MeV Nickel, LET 27 MeV-cm2/mg, range 42.2 um, normal incidence",
+    "modality": "text",
+    "pages": 2
+  },
+  "parts": [
+    {
+      "part_number": "A32200DX",
+      "manufacturer": "Actel Corporation",
+      "function": "Field Programmable Gate Array (Integrator Series, A3200DX family), 20,000 gates, 10 dual-port SRAM modules of 256 bits, 6 clocks, 202 user I/O, JTAG 1149.1",
+      "technology": "Antifuse FPGA, 10 um epi-layer, Chartered foundry; TD32200 test pattern with JTAG feature enabled; PQFP208 package",
+      "lot_date_code": "ACQ03818.1/456157 and ACQ06719.1/497634 (two different date codes)",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 27.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Lowest LET at which latchup was observed: 265 MeV Nickel, LET 27 MeV-cm2/mg, range 42.2 um, normal incidence, S/N 001. The device 'quickly latched', so the SEL threshold is at or below 27 MeV-cm2/mg. No lower LET was tested, so no lower bracket exists. TD32200 pattern with JTAG enabled, PQFP208, 10 um epi.",
+          "source_quotes": [
+            {
+              "quote": "S/N 001 was also exposed to 265 MeV Nickel, with a LET of 27 MeV-cm2/mg and a range of 42.2 um with normal incidence. The device quickly latched.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.7e-05,
+          "xs_at_let_mev_cm2_mg": 37.0,
+          "xs_basis": "per device, average over 4 runs on S/N 001",
+          "xs_bound": "greater_than",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "290 MeV Bromine, LET 37 MeV-cm2/mg, normal incidence, S/N 001, all 4 runs latched with high currents. The report gives the average latchup cross section as a lower limit ('> 3.7x10-5 cm2'), not a measured point value and not a saturated value - saturation was never established, only two LETs were run. S/N 002 behaved similarly (no separate cross section quoted). ICC vs. time strip chart in Figure 1.",
+          "source_quotes": [
+            {
+              "quote": "Initial exposures used 290 MeV Bromine, with an LET of 37 MeV-cm2/mg and a range of 37.3 mm with normal incidence. All 4 runs with S/N 001 appeared to latch with high currents. The average latchup cross section was > 3.7x10-5 cm2. S/N 002 behaved similarly.",
+              "page": 2
+            },
+            {
+              "quote": "Figure 1: Strip chart of ICC vs. time.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The Bromine range is printed as '37.3 mm' while the Nickel range is '42.2 um'. A 37.3 mm range in silicon for 290 MeV Br is physically impossible; this is almost certainly a typo for 37.3 um. Recorded verbatim in test_facility, not corrected.",
+        "The cross section 3.7e-5 cm2 is stated as a greater-than bound ('was > 3.7x10-5 cm2'), recorded with xs_bound 'greater_than'. It is NOT a saturated cross section - only two LETs (27 and 37) were run and no plateau or Weibull fit exists.",
+        "Only two LET points were run (27 and 37 MeV-cm2/mg) and the device latched at both, so no no-event lower bracket on the SEL threshold exists anywhere in the document.",
+        "Prior SEE testing on the Actel A1200XL series (0.6 and 0.8 um) is cited as showing no latchup. That is a DIFFERENT part family, not the A32200DX, so it is not recorded as a see[] record for this part.",
+        "The document is explicitly 'Preliminary' and is a test-results memo, not a full report: no fluences, no run-by-run event counts, and no per-run cross sections are given.",
+        "No TID data of any kind in this document, although the TD32200 DUT pattern was originally designed for total dose testing.",
+        "Number of devices is inferred from the two serial numbers named (S/N 001 and S/N 002); no explicit sample-size statement appears."
+      ],
+      "notes": "Destructive/latching failures. The suspected cause of latchup is the dual-port SRAM modules - the key new technology in the A3200DX family - whose circuit layout was examined and found to have no guard rings. Follow-up work planned at the time of writing: the same TD32200 pattern with JTAG disabled, and a similarly configured A32140DX (which has no SRAM modules); the failed DUTs were sent to failure analysis for verification of epi-layer thickness. Test method: during an SEE run the error monitor is run into a counter; after a run the entire DUT functionality is verified, and ICC vs. time strip charts are recorded."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers are 1-based PDF page indices; they coincide with the printed page numbers for both pages.",
+      "Index claims 1 part; document reports 1 part. Agreement."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "document": {
+    "reference": "T032803_SN74LVT244B.pdf",
+    "title": "Single Event Transient and Destructive Testing of the Texas Instrument SN74LVT244B Octal Buffer/Driver With 3-State Outputs",
+    "date": "2003-03-28",
+    "document_number": "T032803_SN74LVT244B",
+    "authors": ["Jim Howard", "Chris Palor"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "SN74LVT244B",
+      "manufacturer": "Texas Instruments",
+      "function": "Octal Buffer/Driver with 3-State Outputs",
+      "technology": null,
+      "lot_date_code": "0248TI",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 5.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 7.0e-5,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": 5.0, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Weibull fit to average transient cross-section vs effective LET (Ar at 0 and 45 deg = 8.57 and 12.12; Kr 28.8; Xe 53.10), Vcc = 3.3 V and 3.6 V, room temperature. Transients observed with Ar, Kr and Xe.",
+          "source_quotes": [
+            {"quote": "A Weibull fit to the data gives an LET threshold for transient of\napproximately 5 MeV-cm2/mg and a saturation cross section is approximately 7.0 x 10-5 cm2.", "page": 4},
+            {"quote": "Figure 3. Transient cross section as a function of the effective LET for the SN74LVT244B Octal\nBuffer/Driver. The curve shows an approximate threshold of 5 MeV-cm2/mg and a saturation\ncross section of greater that 10-5 cm2.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 53.1,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 53.1,
+          "xs_basis": "cm2/device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Ar (8.57 and 12.12 effective), Kr (28.8) and Xe (53.10); Vcc 3.3 V then 3.6 V (worst case latchup); power-supply current limit 80 mA never exceeded; each part exposed to 1e7 ions/cm2 or until a latch event. No latchup event occurred. Limit derived as 1/1e7 at the highest LET tested.",
+          "source_quotes": [
+            {"quote": "Each part was place in the beam until a latch event occurred\nor 107 ions/cm2 – the beam fluence was then recorded. During our experiment, no latchup event\noccurred.", "page": 4},
+            {"quote": "Latch up for the device under test was monitored by setting the power supply\ncurrent limit to 80mA. If at any point the device starts to draw more than 80mA then the power\nsupply will shut down automatically. The set power supply current limit was never exceeded\nduring testing.", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Contradiction on the saturated cross-section: body text says 'approximately 7.0 x 10-5 cm2' while the Fig. 3 caption says 'greater that 10-5 cm2'. Body value recorded as primary.",
+        "Saturated cross-section is a Weibull-fit asymptote (per the v2.6 clarification); the measured points are not stated to plateau.",
+        "SEL limiting cross-section 1e-7 cm2/device derived as 1/fluence from the stated 1e7 ions/cm2 stopping criterion; the document does not print this number.",
+        "Transient pulse widths of about 300-400 ns were inferred from comparator output amplitude, not measured at the DUT output; DUT transient amplitudes were not monitored.",
+        "Socket-dependent sensitivity: DUT socket 1 trigger threshold was 200 mV below the output vs 300 mV for socket 2, making socket 1 systematically more sensitive; the reported cross-section merges both."
+      ],
+      "notes": "No device latchup, no output hang-ups and no destructive failures. Transients up to about 400 ns wide were seen with Ar, Kr and Xe. SET amplitudes at the DUT could not be determined."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Cross-section vs LET data exist only as Figure 3; individual per-LET cross-section values were not read off because the plot's axis scaling is not resolvable from the extracted text layer."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

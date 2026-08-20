@@ -1,0 +1,106 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-061.pdf",
+    "title": "Radiation Report on ISTP Non-Common Buy Part No. IDT7203L65DB",
+    "date": "1991-01-25",
+    "document_number": "PPM-91-061",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "IDT7203L65DB",
+      "manufacturer": "IDT",
+      "function": "2K x 9 FIFO memory",
+      "technology": "CMOS",
+      "lot_date_code": "8930",
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": 30.0,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All three irradiated parts (SN 52, 53, 54), irradiated under bias; passed ALL tests - two functional tests at 1.000 MHz (VCC 4.5 V and 5.5 V, each comprising write/read, checkerboard, half-full and full flag checks) and all DC parameters",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0278, 0.278],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All parts passed all tests on irradiation up to 20 krads.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "At 30 krad and above, ALL parts failed the functional tests. No significant degradation was observed in any parameter other than VOH.",
+          "dose_rate_rad_s": 0.139,
+          "dose_rate_range_rad_s": null,
+          "annealing": "24 h and 168 h at 25 C under bias: TWO of the three parts recovered and passed the functional tests, but all parts continued to fail the VOH test even after annealing",
+          "source_quotes": [
+            {"quote": "However, after 30 krads and above, all parts failed functional tests and showed significant degradation in VOH levels. No significant degradation was observed in any other parameter. On annealing the parts for 24 and 168 hours, two parts passed functional tests. However, parts continued to fail VOH tests even after annealing.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "VOH (logic-high output voltage, 2.4 V minimum per Table III) degraded significantly at 30 krad and above and did NOT recover: all parts still failed VOH after 24 h and 168 h of 25 C bias annealing",
+          "dose_rate_rad_s": 0.139,
+          "dose_rate_range_rad_s": null,
+          "annealing": "24 h and 168 h at 25 C under bias: no VOH recovery in any part",
+          "source_quotes": [
+            {"quote": "However, after 30 krads and above, all parts failed functional tests and showed significant degradation in VOH levels.", "page": 2},
+            {"quote": "However, parts continued to fail VOH tests even after annealing.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 70.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Highest cumulative dose reached (steps 2.5, 5, 7.5, 8.2, 15, 20, 30, 50, 70 krad). Parts remained functionally failed from 30 krad onward.",
+          "dose_rate_rad_s": 0.278,
+          "dose_rate_range_rad_s": null,
+          "annealing": "24 h and 168 h at 25 C under bias after the 70 krad step",
+          "source_quotes": [
+            {"quote": "The total dose radiation steps were 2.5, 5, 7.5, 8.2, 15, 20, 30, 50 and 70 krads. After 70 krads, parts were annealed at 25°C for 24 and 168 hours.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Dose rates were stepped: 125 rad/h for the 2.5-8.2 krad steps, 100 rad/h at 15 krad, 250 rad/h at 20 krad, 500 rad/h at 30 krad and 1 krad/h at 50 and 70 krad (Table II), i.e. 0.0278 to 0.278 rad/s. The narrative gives the range as 0.1-1.0 krad/h.",
+        "ANOMALOUS EVENT recorded in the source: 'Due to an alarm in the radiation facility, the dose was reduced from 10 to 8.2 krads. The remaining 1.8 krads were compensated for at 15 krads by increasing the dose rate.' The intended 10 krad step therefore became an 8.2 krad step.",
+        "Test-method caveat printed in Table III: 'ICC1 test was performed during a retransmit operation rather than during a read operation. This may have lead to the very small values of ICC1, as recorded in Table IV.' The ICC1 numbers in Table IV are therefore suspect by the authors' own statement.",
+        "Failure is bracketed only coarsely: the dose steps jump from 20 krad (all pass) to 30 krad (all fail functionally), so the functional failure level is somewhere in 20-30 krad. Recorded as at_least 20 / failed_at 30.",
+        "Partial functional recovery on annealing (2 of 3 parts) but NO VOH recovery, so the part is out of specification after annealing regardless.",
+        "Table IV (mean and standard deviation for each parameter after each irradiation and annealing step) is not transcribed; only the narrative levels are recorded.",
+        "These parts were not procured through the ISTP buy: 'Four parts were provided by a GSFC designer to characterize the radiation tolerance of these parts in order to determine their suitability for the ISTP/WAVES project.'"
+      ],
+      "notes": "Four parts total: three irradiated under bias (SN 52, 53, 54) and one control (SN 50); 28-pin DIP. Electrical measurements off-site at 25 C. Specification limits used (Table III): VOH min 2.4 V, VOL max 0.4 V, IIH/IIL +/-10 uA, IOZH/IOZL +/-10 uA, ICC1 max 120 mA, ICC2 max 12 mA, ICC3 max 2 mA."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Scanned document read visually. Index claims 1 part and 1 parts[] entry is emitted.",
+      "No SEE and no displacement-damage data in this document."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

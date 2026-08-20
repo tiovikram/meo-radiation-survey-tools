@@ -1,0 +1,104 @@
+{
+  "document": {
+    "reference": "T022608_SG1846.pdf",
+    "title": "Heavy Ion SEE Test of SG1846 from Microsemi Electronics",
+    "date": "2008-03-15",
+    "document_number": "T022608_SG1846",
+    "authors": ["Ray Ladbury", "John Pandolf", "Hak Kim", "R. Borchardt", "Miles Riley"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility (15 MeV/amu tune)",
+    "modality": "text",
+    "pages": 10
+  },
+  "parts": [
+    {
+      "part_number": "SG1846",
+      "manufacturer": "Microsemi Electronics",
+      "function": "Adjustable current mode pulse width modulator (PWM) controller",
+      "technology": "Bipolar",
+      "lot_date_code": "0122",
+      "sample_size": 4,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "saturated_xs_cm2": 1.5e-3,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Room temperature, +14 V supply, 1 kohm 1 W load across TP19/TP20, CS+ grounded, 20 Hz 5 Vp 1 ms pulse train into TP11 (Diode Trigger). Transients seen at the lowest LET tested (Ne, 2.8 MeV.cm2/mg), so the SET threshold is below 2.8. Saturated cross-section quoted at LET 53 MeV.cm2/mg.",
+          "source_quotes": [
+            {"quote": "Single-event transients were seen even at the lowest test of LET (2.8 MeVcm2/mg). The saturated cross section for transients (at 53 MeVcm2/mg) was roughly 1.5x10-3 cm2. (See figure 5.)", "page": 7},
+            {"quote": "Ne-300 2.8 267 / Ar-599 8.6 180 / Xe-1934 53.1 108", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 53.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "No destructive single-event effects (SEL, SEGR) up to the highest LET tested (53 MeV.cm2/mg, Xe-1934), room temperature, +14 V supply. All tests run to 1E6 particles/cm2 or until >100 transient events occurred.",
+          "source_quotes": [
+            {"quote": "No destructive single-event effects were seen up to the highest LET tested (53 MeVcm2/mg).", "page": 7},
+            {"quote": "These devices exhibit no destructive single-event effects. However, they are highly susceptible to single-event transients.", "page": 10}
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 53.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "SEGR was one of the declared SEE conditions monitored; no destructive events were seen up to the highest LET tested (53 MeV.cm2/mg).",
+          "source_quotes": [
+            {"quote": "SEE Conditions  SEL, SEGR, SET", "page": 3},
+            {"quote": "No destructive single-event effects were seen up to the highest LET tested (53 MeVcm2/mg).", "page": 7}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "The document reports a Petersen Figure-of-Merit rate estimate ('about once per day' including protons and heavy ions) but gives no numeric FOM value, so fom is left null.",
+        "Only the saturated cross-section is quoted numerically; the per-LET points exist only in Figure 5 and were not read off.",
+        "Only lot date code 0122 was tested although the flight parts list showed lot date codes 0122, 0129 and 1030 in inventory; a commercial reference unit with LDC 0629 was also on the test board."
+      ],
+      "notes": "Most transients were positive or negative voltage spikes of up to +14 V and -4.8 V lasting under a microsecond. Even at LET ~2.8 MeV.cm2/mg some transients had more persistent effects: short pulses, long pulses, dropouts and double pulses. Of the three devices tested in this campaign the SG1846 was the softest for SETs that significantly disturb the output. Devices were delidded before test. Flux 1E3 to 7E4 particles/cm2/s."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

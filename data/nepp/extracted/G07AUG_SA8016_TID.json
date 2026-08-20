@@ -1,0 +1,75 @@
+{
+  "document": {
+    "reference": "G07AUG_SA8016_TID.pdf",
+    "title": "Test Report: Total Ionizing Dose (TID) Testing of the Philips SA8016DH, 2.5GHz Low Voltage Fractional-N Synthesizer",
+    "date": "2007-09",
+    "document_number": "G07AUG_SA8016_TID",
+    "authors": [
+      "Susan Mackey",
+      "Marty Carts"
+    ],
+    "test_facility": "NASA GSFC low dose rate Cobalt-60 irradiator",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "SA8016DH",
+      "manufacturer": "Philips",
+      "function": "2.5 GHz Low Voltage Fractional-N Synthesizer (PLL with programmable dividers, charge pumps, phase comparator)",
+      "technology": "BiCMOS",
+      "lot_date_code": "C04132",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 26.67,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "VCC = 5.0 V, room temperature, FMain = 2.15 GHz, FRef = 40 MHz; DUTs powered, programmed and exercised open-loop during irradiation with periodic closed-loop lock verification",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.0085,
+            0.0095
+          ],
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "If not for the occurrence of the anomaly these devices would have been documented to have suffered no detectable change in performance in over 25 Krad accumulated at low dose rate.",
+              "page": 9
+            },
+            {
+              "quote": "9/19/07 10/4/07 0.51 10.68 Krad 26.67 Krad",
+              "page": 6
+            },
+            {
+              "quote": "At start of irradiation, while functioning, the individual DUT circuits drew approximately 11 mA each, and the combined supply current for all 5 DUTs was 55.6 mA.",
+              "page": 6
+            },
+            {
+              "quote": "At end of irradiation the individual and combined currents were essentially unchanged",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The report's closing recommendation ('the SA8016 of this LDC is recommended for use in TID environments to 15 Krad Si', p9) is a usage recommendation derated below the measured 26.67 krad exposure, not a measured failure level. It is deliberately NOT recorded as a tid[] entry.",
+        "Two anomalies occurred during irradiation (all four working DUTs simultaneously stopped functioning, Vvco dropping from 4.6 V to ~0.63 V, recovered by reconfiguration without power cycle; the second at about 16 krad). The report concludes these were most likely caused by irradiator shutter operation / power interruption and not by TID, but they were never explained.",
+        "One of the five DUT circuits was non-functional before irradiation for unknown reasons and was excluded; sample_size counts the 4 working DUTs.",
+        "Accumulated dose in the schedule table (26.67 krad) is described in the conclusion only as 'over 25 Krad'.",
+        "Dose rate target was 10 mrad(Si)/s but the schedule table gives per-segment rates of 0.57 and 0.51 rad/min (0.0095 and 0.0085 rad/s); the range is recorded rather than the target. The report warns the dose-rate x time product exceeds the actual accumulated dose because of irradiation breaks."
+      ],
+      "notes": "Five DUTs irradiated simultaneously on a single board. Same LDC (C04132) as the SEE testing and the project flight hardware. Irradiation ran 8/28/2007 to 10/4/2007 in four segments. Functionality judged in situ by driving Fmain just above and just below nominal and watching Vvco rail."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

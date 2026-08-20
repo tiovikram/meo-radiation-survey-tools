@@ -1,0 +1,584 @@
+{
+  "document": {
+    "reference": "T041911_USBFX2_USB2512.pdf",
+    "title": "SEE Test Report - Cypress EZ-USB FX2 USB Microcontroller and SMSC USB2512 USB Hub",
+    "date": "2011-04-19",
+    "document_number": "T041911_USBFX2_USB2512",
+    "authors": ["Bob Gigliuto", "Melanie Berg", "Hak Kim", "Chris Perez", "Anthony Phan", "Christina Seidlick", "Larry Lutz", "MooHyun Lee", "Mayank Gupta"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu",
+    "modality": "text",
+    "pages": 22
+  },
+  "parts": [
+    {
+      "part_number": "EZ-USB FX2",
+      "manufacturer": "Cypress",
+      "function": "Single-chip integrated USB 2.0 transceiver, SIE and enhanced 8051 microprocessor (USB microcontroller)",
+      "technology": "Commercial-grade IC, mixed-signal and CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-7,
+          "xs_at_let_mev_cm2_mg": 1.3,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "High-current 'latchup-like' condition, NON-DESTRUCTIVE, requiring a power-on-reset to restore functionality. Observed at every ion and every LET down to the lowest tested, 1.3 MeV.cm2/mg; no threshold was found, so the threshold is at or below 1.3. Room temperature, 3.3 V I/O and 1.5 V core, USB 2.0 full-speed and high-speed operation. Cross-section value is the lowest-LET point of Fig. 9",
+          "source_quotes": [
+            {
+              "quote": "Testing of the USB Controller was complicated by high current conditions brought about by the exposure to heavy ions. These conditions were found at all ions and all LET values (down to an LET of 1.3 MeV•cm2/mg). No threshold was found. Figure 9 shows the cross section of the DUT response during exposure.",
+              "page": 13
+            },
+            {
+              "quote": "In each case, a power-on-reset (POR) was required to reinitialize the DUT to functionality. While no damage was identified from the high current condition, it was current limited and the POR was required.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-2,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Highest high-current-condition cross-section in Fig. 9, at LET about 75 MeV.cm2/mg (Xe at 45 deg, tabulated as 75.09). Currents reached during these events were up to about 0.30 A (Fig. 10). Read from the log-scale figure; points at this LET scatter from about 1.5E-4 to 1.5E-2 cm2/device",
+          "source_quotes": [
+            {
+              "quote": "Figure 9. Microcontroller device cross section to high current response.",
+              "page": 13
+            },
+            {
+              "quote": "Figure 10 shows the corresponding currents which were measured during exposure. The data does show large deviations – but that is to be expected because of the low fluences required to force the device into this mode. However, the general trend is that as the LET increases, the current response also increases.",
+              "page": 13
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-7,
+          "xs_at_let_mev_cm2_mg": 1.3,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "All recorded errors combined (Fig. 11) - USB write/read phase data errors, sequence errors, host and endpoint packet timeouts and parallel control-signal timeouts, i.e. functional interrupts rather than pure data upsets. Lowest-LET point, 1.3 MeV.cm2/mg",
+          "source_quotes": [
+            {
+              "quote": "While the device was functioning, errors were monitored (see Section 5.1). Figure 11 shows the device cross section for all errors recorded. Again, this data is somewhat problematic since at no time did the DUT remain functional for the entire exposure of 1E7 ions.",
+              "page": 13
+            },
+            {
+              "quote": "Figure 11. Microcontroller Heavy Ion response to all errors recorded.",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.0e-2,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "All recorded errors combined, highest point of Fig. 11, at LET about 75 MeV.cm2/mg",
+          "source_quotes": [
+            {"quote": "Figure 11. Microcontroller Heavy Ion response to all errors recorded.", "page": 15}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-2,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Read Phase errors (host controller received corrupted data from the controller), Read Mode at Full Speed; maximum of that series in Fig. 12, at LET about 75 MeV.cm2/mg. Lowest-LET point of the same series is about 4E-6 cm2/device at LET 1.3",
+          "source_quotes": [
+            {"quote": "Figure 12. Microcontroller cross section for Read Phase errors.", "page": 15}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.1e-2,
+          "xs_at_let_mev_cm2_mg": 87.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Read Phase errors, Write Mode at Full Speed; maximum of that series in Fig. 12, at LET about 87 MeV.cm2/mg. Lowest-LET point of the same series is about 1E-7 cm2/device at LET 1.3",
+          "source_quotes": [
+            {"quote": "Figure 12. Microcontroller cross section for Read Phase errors.", "page": 15}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-2,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Read Enable (RE) timeout errors, Read Mode at Full Speed; maximum of that series in Fig. 13, at LET about 75 MeV.cm2/mg. Lowest-LET point about 3E-6 cm2/device at LET 1.3",
+          "source_quotes": [
+            {"quote": "Figure 13. Microcontroller cross section for Read Enable errors.", "page": 16}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.5e-2,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Read Enable (RE) timeout errors, Read Mode at High Speed; maximum of that series in Fig. 13, at LET about 75 MeV.cm2/mg. Lowest-LET point about 5E-7 cm2/device at LET 1.3. High-speed mode has no USB packet-sequence monitoring",
+          "source_quotes": [
+            {"quote": "Figure 13. Microcontroller cross section for Read Enable errors.", "page": 16}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.0e-3,
+          "xs_at_let_mev_cm2_mg": 53.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Write Enable (WE) timeout errors, Write Mode at Full Speed; maximum of that series in Fig. 14, at LET about 53 MeV.cm2/mg. Lowest-LET point about 1E-7 cm2/device at LET 1.3",
+          "source_quotes": [
+            {"quote": "Figure 14. Microcontroller cross section for Write Enable errors.", "page": 16}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.2e-2,
+          "xs_at_let_mev_cm2_mg": 53.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Write Enable (WE) timeout errors, Write Mode at High Speed; maximum of that series in Fig. 14, at LET about 53 MeV.cm2/mg. Lowest-LET point about 3E-7 cm2/device at LET 1.3",
+          "source_quotes": [
+            {"quote": "Figure 14. Microcontroller cross section for Write Enable errors.", "page": 16}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Every cross-section value is read off log-scale scatter plots (Figs. 9, 11-14); the report contains no cross-section table. Values to 2 significant figures. Multiple points overlap at each LET (repeat runs in different modes), so only the lowest-LET and highest-cross-section points of each series are recorded",
+        "The report references 'Appendix A' for a shot-by-shot table of findings, but no appendix is present in the 22-page document",
+        "NO run reached the intended fluence: 'at no time did the DUT remain functional for the entire exposure of 1E7 ions', and 'the DUT going into high current conditions forced the exposure to stop premature of the desired 1E7 ion fluence. As such, all errors may not have been identified for the device, or in sufficient quantity to provide the best statistics.' All error cross-sections are therefore statistically weak and biased at high LET",
+        "The high-current condition is described as latchup-like but explicitly non-destructive and current-limited; it is recorded as SEL because the report's own test objective calls it Single Event Latchup susceptibility, but no destructive latchup was demonstrated",
+        "LET coverage disagreement: Table 2 lists a maximum effective LET of 75.09 MeV.cm2/mg (Xe at 45 deg) and a minimum of 0.5 (He at 0 deg), but the figures plot points out to about 106 MeV.cm2/mg and the text states the lowest LET at which the high-current condition was seen was 1.3 MeV.cm2/mg. Neither 106 nor 1.3 appears in Table 2 (He at 45 deg is listed as 1.5). Additional angles must have been used and are not tabulated",
+        "No lot date code is available - both devices are commercial parts",
+        "Sample size is never stated for either device",
+        "Error cross-sections separate Full Speed from High Speed, but High Speed mode 'is not capable of taping into the D+D- USB lines to verify proper sequencing', so the two modes do not observe the same error population and their cross-sections are not directly comparable"
+      ],
+      "notes": "Errors were classified as Write Phase Data Error, Sequence Error, Read Phase Data Error, USB Host Packet Timeout (2 ms), End Point Packet Timeout (2 ms) and Parallel CTL Signal Timeout (40 ms, covering WE/RE/OE/CLK). Currents during the high-current condition reached about 0.30 A (Fig. 10), rising with LET. Recommendation in the report: active monitoring with power-on-reset capability, plus electrical tests to determine the long-term reliability impact of repeated high-current events."
+    },
+    {
+      "part_number": "USB2512",
+      "manufacturer": "SMSC",
+      "function": "2-port single transaction translator (STT) USB 2.0 hub controller with 2 downstream ports",
+      "technology": "Commercial-grade IC",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.0e-6,
+          "xs_at_let_mev_cm2_mg": 1.3,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "High-current 'latchup-like' condition, NON-DESTRUCTIVE, requiring a power-on-reset to restore functionality. Observed at every ion and every LET down to the lowest tested, 1.3 MeV.cm2/mg; no threshold was found. Room temperature, 3.3 V I/O and 1.5 V core. Cross-section value is the lowest-LET point of Fig. 15",
+          "source_quotes": [
+            {
+              "quote": "Testing of the USB Hub was complicated by high current conditions brought about by the exposure to heavy ions. These conditions were found at all ions and all LET values (down to an LET of 1.3 MeV•cm2/mg). No threshold was found. Figure 15 shows the cross section of the DUT response during exposure.",
+              "page": 17
+            },
+            {
+              "quote": "Figure 16 shows the corresponding currents which were measured during exposure. In each case, a power-on-reset (POR) was required to reinitialize the DUT to functionality. While no damage was identified from the high current condition, it was current limited and the POR was required.",
+              "page": 17
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.0e-2,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Highest high-current-condition cross-section in Fig. 15, at LET about 75 MeV.cm2/mg. The hub current saturated at about 0.41-0.43 A for every mode and every LET above about 8 MeV.cm2/mg (Fig. 16), i.e. a hard current-limited state rather than a graded response",
+          "source_quotes": [
+            {"quote": "Figure 15. Hub device cross section to high current response.", "page": 17},
+            {"quote": "Figure 16. Hub current response as a function of LET.", "page": 18}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.0e-6,
+          "xs_at_let_mev_cm2_mg": 1.3,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "All recorded errors combined (Fig. 17), lowest-LET point at 1.3 MeV.cm2/mg",
+          "source_quotes": [
+            {"quote": "Figure 17. Hub Heavy Ion response to all errors recorded.", "page": 19},
+            {
+              "quote": "While the device was functioning, errors were monitored (see Section 5.1). Figure 17 shows the device cross section for all errors recorded. Again, this data is somewhat problematic since at no time did the DUT remain functional for the entire exposure of 1E7 ions.",
+              "page": 18
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-1,
+          "xs_at_let_mev_cm2_mg": 87.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "All recorded errors combined, highest point of Fig. 17, at LET about 87 MeV.cm2/mg",
+          "source_quotes": [
+            {"quote": "Figure 17. Hub Heavy Ion response to all errors recorded.", "page": 19}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.0e-2,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "USB Host Packet Timeout errors (2 ms timeout), Read Mode at Full Speed; maximum of that series in Fig. 18, at LET about 75 MeV.cm2/mg. Lowest-LET point about 7E-6 cm2/device at LET 1.3",
+          "source_quotes": [
+            {"quote": "Figure 18. Hub device cross section with USB Host Packet Timeout Errors.", "page": 19}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-2,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "USB Host Packet Timeout errors, Write Mode at Full Speed; maximum of that series in Fig. 18, at LET about 75 MeV.cm2/mg. Only three points exist for this series, all others at LET below 3 with cross-sections about 3E-6 to 1E-5 cm2/device",
+          "source_quotes": [
+            {"quote": "Figure 18. Hub device cross section with USB Host Packet Timeout Errors.", "page": 19}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-2,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Write Enable (WE) timeout errors (40 ms timeout), Write Mode at Full Speed; maximum of that series in Fig. 19, at LET about 75 MeV.cm2/mg. Lowest-LET point about 3E-6 cm2/device at LET 1.3",
+          "source_quotes": [
+            {"quote": "Figure 19. Hub device cross section with Write Enable Errors.", "page": 20}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.0e-3,
+          "xs_at_let_mev_cm2_mg": 53.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Write Enable (WE) timeout errors, Write Mode at High Speed; maximum of that series in Fig. 19, at LET about 53 MeV.cm2/mg. Lowest-LET point about 1E-5 cm2/device at LET 1.3",
+          "source_quotes": [
+            {"quote": "Figure 19. Hub device cross section with Write Enable Errors.", "page": 20}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.5e-2,
+          "xs_at_let_mev_cm2_mg": 87.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Read Enable (RE) timeout errors, Read Mode at Full Speed; maximum of that series in Fig. 20, at LET about 87 MeV.cm2/mg. Lowest-LET point about 5E-5 cm2/device at LET 1.3",
+          "source_quotes": [
+            {"quote": "Figure 20. Hub device cross section with Read Enable Errors.", "page": 20}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-2,
+          "xs_at_let_mev_cm2_mg": 87.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Read Enable (RE) timeout errors, Read Mode at High Speed; maximum of that series in Fig. 20, at LET about 87 MeV.cm2/mg. Lowest-LET point about 7E-6 cm2/device at LET 1.3",
+          "source_quotes": [
+            {"quote": "Figure 20. Hub device cross section with Read Enable Errors.", "page": 20}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-2,
+          "xs_at_let_mev_cm2_mg": 87.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Output Enable (OE) timeout errors, Read Mode at Full Speed; maximum of that series in Fig. 21, at LET about 87 MeV.cm2/mg. Only three points exist in this figure: about 7E-4 at LET 9, about 8E-3 at LET 21 and 2E-2 at LET 87; no OE errors are plotted below LET 9",
+          "source_quotes": [
+            {"quote": "Figure 21. Hub device cross section with Output Enable Errors.", "page": 21}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.0e-2,
+          "xs_at_let_mev_cm2_mg": 87.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Clock (CLK) timeout errors, Read Mode at Full Speed; maximum of that series in Fig. 22, at LET about 87 MeV.cm2/mg. Lowest-LET point about 4E-5 cm2/device at LET 1.3",
+          "source_quotes": [
+            {"quote": "Figure 22. Hub device cross section with Clock Timeout Errors.", "page": 21}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-2,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Clock (CLK) timeout errors, Write Mode at Full Speed; maximum of that series in Fig. 22, at LET about 75 MeV.cm2/mg. Lowest-LET point about 3E-6 cm2/device at LET 1.3",
+          "source_quotes": [
+            {"quote": "Figure 22. Hub device cross section with Clock Timeout Errors.", "page": 21}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Every cross-section value is read off log-scale scatter plots (Figs. 15, 17-22); the report contains no cross-section table. Values to 2 significant figures. Only the lowest-LET and highest-cross-section points of each series are recorded",
+        "The report references 'Appendix B' for a shot-by-shot table of hub findings, but no appendix is present in the 22-page document",
+        "NO run reached the intended fluence of 1E7 ions/cm2 - the high-current condition truncated every exposure, so all error cross-sections are statistically weak and biased at high LET",
+        "The high-current condition is latchup-like but explicitly non-destructive and current-limited; recorded as SEL following the report's own SEL test objective, but no destructive latchup was demonstrated",
+        "LET coverage disagreement: Table 2 lists a maximum effective LET of 75.09 MeV.cm2/mg and a minimum of 0.5, but the hub figures plot points out to about 87 MeV.cm2/mg and the text cites a lowest LET of 1.3. Neither value appears in Table 2",
+        "No lot date code is available; sample size is never stated",
+        "Full Speed and High Speed error populations are not comparable - high-speed mode cannot monitor USB packet sequencing"
+      ],
+      "notes": "Hub current during the high-current condition saturates at roughly 0.41-0.43 A above about LET 8, in every operating mode (Fig. 16), in contrast to the microcontroller whose current rose progressively with LET to about 0.30 A. Error types monitored for the hub: USB Host Packet Timeout, Write Enable Timeout, Read Enable Timeout, Output Enable Timeout and Clock Timeout. The index names this part '2512 Hub'; the document calls it the SMSC USB2512."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "The index lists the parts as '2512 Hub' and 'EZ-USB FX2'; recorded here as USB2512 (SMSC) and EZ-USB FX2 (Cypress) following the document's own naming."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

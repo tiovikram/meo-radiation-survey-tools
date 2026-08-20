@@ -1,0 +1,149 @@
+{
+  "document": {
+    "reference": "b022196b.pdf",
+    "title": "Single Event Effect Test Report on the UTMC UT22VP10 RADPAL",
+    "date": "1996-03-26",
+    "document_number": null,
+    "authors": [
+      "Amy K. Moran",
+      "Kenneth A. LaBel"
+    ],
+    "test_facility": "Brookhaven National Laboratories Single Event Upset Test Facility (twin Tandem Van de Graaff)",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "UT22VP10",
+      "manufacturer": "UTMC",
+      "function": "RADPAL (programmable array logic)",
+      "technology": null,
+      "lot_date_code": "6038",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 37.2,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "25 C nominal, Vcc = 5 V and 4.5 V, active mode at 1 MHz clock, fluence 1e7 particles/cm2; SEUs observed at the lowest LET tested (Br-79, 37.2 MeV-cm2/mg), so the true threshold is at or below 37.2",
+          "source_quotes": [
+            {
+              "quote": "Mismatch SEUs were observed, starting at an LET of 37.2 MeV*cm2/mg. The cross section was negligibly higher when device Vcc was reduced to 4.5V from the typical of 5V. Figure 1 shows test data.",
+              "page": 2
+            },
+            {
+              "quote": "Due to the device\u2019s LET threshold for SEU of 37.2, and its hardness to SEL, it is recommended for use in all spaceflight applications.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-06,
+          "xs_at_let_mev_cm2_mg": 90.0,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "25 C nominal, Vcc = 5 V and 4.5 V, 1 MHz clock; highest effective LET tested (~90 MeV-cm2/mg, Au-197 at angle)",
+          "source_quotes": [
+            {
+              "quote": "Figure 1: UT22VP10 SEU data.",
+              "page": 2
+            },
+            {
+              "quote": "Intermediate LETs were achieved by varying the beam's angle of incidence to the package. Three device samples were tested. Temperature was a nominal 25 deg C. Flux varied from 6E4 - 2E5 particles/cm2/sec, with a fluence of 1E7 particles/cm2.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 90.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "25 C nominal, Vcc = 5 V and 4.5 V, fluence 1e7 particles/cm2; no latchup on any run up to maximum tested LET of 90",
+          "source_quotes": [
+            {
+              "quote": "SEL was not observed on any test run, up to a maximum tested LET of 90.",
+              "page": 2
+            },
+            {
+              "quote": "SEL LETth is defined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "device cross section read from Fig. 1 (p.2), plot only; no cross-section values are tabulated anywhere in the report",
+        "log y-axis; value given to 2 significant figures",
+        "Fig. 1 shows large vertical scatter at every LET (roughly 2e-7 to 1.3e-6 cm2 across three samples and two Vcc settings); 1.0e-6 is a representative high-LET value, not a fitted saturation",
+        "Fig. 1 also plots 'No SEUs Seen' points at ~1e-8 cm2 for LETs of roughly 38-58, i.e. some runs at LETs where SEUs were seen elsewhere produced no upsets",
+        "report states the SEU LET threshold as 37.2, but 37.2 was the LOWEST LET tested (Br-79 at normal incidence) and upsets occurred there, so recorded as upper_bound not measured",
+        "no saturated cross section is stated; the report defines saturation but never reports a value, so saturated_xs_cm2 left null"
+      ],
+      "notes": "LETth definitions used by the report: 'SEU LETth is defined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2. SEL LETth is defined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.' SEU defined as a mismatch between the DUT output and a reference device. Ions: Br-79 (286 MeV, LET 37.2), I-127 (320 MeV, LET 59.7), Au-197 (360 MeV, LET 82.7); higher effective LETs by angle."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

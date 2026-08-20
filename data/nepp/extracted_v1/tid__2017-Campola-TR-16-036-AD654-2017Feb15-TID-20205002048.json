@@ -1,0 +1,53 @@
+{
+  "document": {
+    "reference": "tid/2017-Campola-TR-16-036-AD654-2017Feb15-TID-20205002048.pdf",
+    "title": "Total Ionizing Dose Test of Analog Devices' AD654 Voltage to Frequency Converter",
+    "date": "2017-04-27",
+    "document_number": "REAG ID 16-036",
+    "authors": [
+      "B. Freeman",
+      "M. Campola"
+    ],
+    "test_facility": "Co-60 source compliant with MIL-STD-883 Method 1019 Condition D (NASA GSFC REAG)",
+    "modality": "text",
+    "pages": 10
+  },
+  "parts": [
+    {
+      "part_number": "AD654",
+      "manufacturer": "Analog Devices",
+      "function": "Voltage-to-Frequency Converter",
+      "technology": "Bipolar",
+      "lot_date_code": "0630",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 40.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "condition": "Unbiased, all pins grounded; low dose rate. Dose steps 0, 1, 2, 5, 10, 15, 20, 30, 40 krad(Si). All four irradiated devices plus the control remained functional; no parameter (output frequency, positive pulse width, rise time, quiescent current) went out of specification.",
+          "dose_rate_rad_s": 0.008,
+          "annealing": "An 'Anneal' data series is plotted in Figures 7-10b but no anneal time or temperature is stated anywhere in the report.",
+          "source_quote": "Overall, all five devices remained functional throughout the duration of the test. ... The radiation did not have a significant effect on the quiescent current of each device.",
+          "page": 10
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "notes": "Dose rate: p.3 says 'average dose rate of 8 mrad (Si)/s'; p.5 says 'The maximum dose rate was 10 mrad (Si)/s' and Table 2 lists the group as 'LDR 10 mrad(Si)/s'. dose_rate_rad_s uses the stated average (0.008 rad(Si)/s); the max is 0.010. This was an ELDRS-motivated RLAT: 'Low dose rate (LDR) irradiations were performed in this test so that the device susceptibility to enhanced low dose rate sensitivity (ELDRS) could be determined.' (p.3). Test conditions: VS = +12 V, VIO = 3.3 V, CT = 330 pF, RT = 4.7 kOhm, VIn swept 0-5 V. Additional case marking 940388.1. Dose-step quote: Group 1 | AD654 | 4 | Unbiased | LDR 10 mrad(Si)/s | Exposure Level Steps (krad(Si)): 0, 1, 2, 5, 10, 15, 20, 30, 40"
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "No part failed and no parameter left specification, so the only tolerance statement possible is a lower bound at the maximum tested dose (40 krad(Si)).",
+      "Dose rate is stated inconsistently: 8 mrad(Si)/s average (p.3) vs 10 mrad(Si)/s maximum (p.5, Table 2).",
+      "The report's own p.5 contains an unresolved Word cross-reference: 'After each exposure level, given in Error! Reference source not found.'",
+      "Authorship: the filename says 'Campola' but the cover page lists 'B. Freeman1, M. Campola1'. Cover-page authors used.",
+      "An 'Anneal' series appears in every results figure but the anneal conditions are never stated.",
+      "The report quantifies degradation only as trends read off figures (percent error in output frequency, rise-time drift). No numeric per-parameter degradation is tabulated, so none is extracted."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

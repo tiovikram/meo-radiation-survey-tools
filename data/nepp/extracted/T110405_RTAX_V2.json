@@ -1,0 +1,2819 @@
+{
+  "document": {
+    "reference": "T110405_RTAX_V2.pdf",
+    "title": "RTAX-S Single Event Effects (SEE) High-Speed Test Results",
+    "date": "2006-06-06",
+    "document_number": "T110405_RTAX",
+    "authors": [
+      "Melanie Berg",
+      "HAK Kim",
+      "Mark Friendlich",
+      "Anthony Phan",
+      "Ray Ladbury",
+      "Ken Label",
+      "Steve Buchner"
+    ],
+    "test_facility": "Heavy ion: Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune, flux 1.0e4 to 2.0e5 particles/cm2/s, all runs to 1e7 ions/cm2 or until a destructive or functional event. Protons: Crocker Nuclear Laboratory (CNL) at UC Davis, 63 MeV, flux 1.0e9 p/cm2/s, runs to 7.14e11 p/cm2; and Indiana University Cyclotron Facility (IUCF), 195 MeV incident, flux 3.0e9 p/cm2/s, runs to 1.0e12 p/cm2. Room temperature; 3.3 V I/O and 1.5 V core; 15 MHz to 150 MHz.",
+    "modality": "text",
+    "pages": 17
+  },
+  "parts": [
+    {
+      "part_number": "RTAX-S (RTAX1000S and RTAX2000S)",
+      "manufacturer": "Actel",
+      "function": "Radiation-tolerant antifuse FPGA; tested as shift-register strings of 700, 800 or 8000 hardened (localised TMR) D flip-flops with 0, 4 or 8 levels of inverter chain between stages and optional fanout to the DFF enable inputs",
+      "technology": "0.15 um CMOS antifuse process with 7 layers of metal; RCELL DFF primitive is localised triple-mode-redundant with a wired-OR voter",
+      "lot_date_code": "0506 and 0543",
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 200.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "dose_unit": "rad(Si)",
+          "condition": "Dose accumulated incidentally during the 63 MeV proton SEE runs at CNL/UC Davis (7.14e11 p/cm2 per device). The report states a RANGE of 100 to 200 krad(Si) per device; the upper end is recorded here and the range is flagged. No parameter limits, no pass/fail and no degradation data are given, so this is not a TID tolerance. Same exposure as the 63 MeV see[] records.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "7.1    Proton dose levels (63 MeV protons) of 100 to 200 krads(Si) per device.\n         No SEUs observed at 15 MHz for any string. Few SEUs observed at worst case 150 MHz. SEU Cross-section of 6.65E-16 cm2 per device for 4F4L. A SEU Cross-section of 3.5E-15 cm2 per device for 4F8L has been calculated. There is roughly an order of magnitude confidence level on results (low statistics). There were no SEUs observed on other DUT strings at 150 MHz",
+              "page": 16
+            },
+            {
+              "quote": "Facility:        Crocker Nuclear Laboratory (CNL) at the University of California at Davis (UCD)\nFlux:           1.0E09 particles/cm2/s\nFluence:        All tests were run to 7.14E11 p/cm2\nEnergy:         63 Mev-protons",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "dose_unit": "rad(Si)",
+          "condition": "Dose accumulated incidentally during the 195 MeV proton SEE runs at the Indiana University Cyclotron Facility (1.0e12 p/cm2 per device). No parameter limits, no pass/fail and no degradation data are given, so this is not a TID tolerance. Same exposure as the 195 MeV see[] records.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "7.2   Proton dose levels (195 MeV protons) of 300 krads(Si) per device\n       There were no SEUs observed at 18.75 MHz for any string. Just a few SEUs observed at worst case 150 MHz. A SEU Cross-section of 8.5E-16 cm2 was calculated per device for 8F0L and a SEU Cross-section of 2.8E-16 cm2 was calculated per device for 8F8L",
+              "page": 17
+            },
+            {
+              "quote": "Facility:       Indiana University Cyclotron Facility (IUCF)\nFlux:           3.0E9 particles/cm2/s\nFluence:        All tests were run to 1.0E12 p/cm2\nEnergy:         195 MeV - incident",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 74.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "per device; derived as 1/fluence for a zero-event run",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "NO SINGLE EVENT LATCHUP. Xe at 45 degrees, effective LET 74.5 MeV*cm2/mg, the highest LET reached in the test; each part exposed until an SEL occurred or 1e7 ions/cm2 was reached. Room temperature, 3.3 V I/O and 1.5 V core, 15 MHz to 150 MHz operation. Limiting SEL cross section derived as 1/1.0e7 = 1.0e-7 cm2 per device per the v2.7 addendum; the report itself quotes no SEL cross section. Note the test was at room temperature only - no elevated-temperature SEL screen was performed.",
+          "source_quotes": [
+            {
+              "quote": "The RTAXS devices were tested to measure the Single Event latchup cross section under the above conditions. Each part was placed in the beam until a Single Event latch (SEL) event occurred or 107 ions/cm2 - the beam fluence was then recorded. During our experiment, no Single Event latchup events occurred, yielding a threshold SEL LET for latchup of > 74.5 MeV•cm2/mg.",
+              "page": 10
+            },
+            {
+              "quote": "Facility:     Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune).\nFlux:         1.0E04 to 2.0E05 particles/cm2/s\nFluence:      All tests were run to 1 x 107 p/cm2 or until destructive or functional events occurred.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-09,
+          "xs_at_let_mev_cm2_mg": 8.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F8L architecture (700/800 DFF shift-register string with 8 extra levels of combinatorial logic and fanout to the enables), checkerboard (alternating) data pattern, clock frequency 150 MHz, effective LET 8.5 MeV*cm2/mg, room temperature, 3.3 V I/O / 1.5 V core, fluence 1e7 ions/cm2. Read from Figure 16. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. Figure 13 plots the same 4F8L / 150 MHz / alternating(=checkerboard) series and reads essentially identically; the two figures are the SAME measurement, not two independent ones.",
+          "source_quotes": [
+            {
+              "quote": "Figure 16:LET vs. Cross Section: multiple frequencies, data pattern = checkerboard, 4F8L architecture",
+              "page": 14
+            },
+            {
+              "quote": "Figure 13: Comparison of two Architectures: Cross Section and LET @ 150MHZ - Data Pattern = Alternating",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-09,
+          "xs_at_let_mev_cm2_mg": 12.0,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F8L architecture (700/800 DFF shift-register string with 8 extra levels of combinatorial logic and fanout to the enables), checkerboard (alternating) data pattern, clock frequency 150 MHz, effective LET 12 MeV*cm2/mg, room temperature, 3.3 V I/O / 1.5 V core, fluence 1e7 ions/cm2. Read from Figure 16. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. Figure 13 plots the same 4F8L / 150 MHz / alternating(=checkerboard) series and reads essentially identically; the two figures are the SAME measurement, not two independent ones.",
+          "source_quotes": [
+            {
+              "quote": "Figure 16:LET vs. Cross Section: multiple frequencies, data pattern = checkerboard, 4F8L architecture",
+              "page": 14
+            },
+            {
+              "quote": "Figure 13: Comparison of two Architectures: Cross Section and LET @ 150MHZ - Data Pattern = Alternating",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.7e-08,
+          "xs_at_let_mev_cm2_mg": 28.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F8L architecture (700/800 DFF shift-register string with 8 extra levels of combinatorial logic and fanout to the enables), checkerboard (alternating) data pattern, clock frequency 150 MHz, effective LET 28.5 MeV*cm2/mg, room temperature, 3.3 V I/O / 1.5 V core, fluence 1e7 ions/cm2. Read from Figure 16. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. Figure 13 plots the same 4F8L / 150 MHz / alternating(=checkerboard) series and reads essentially identically; the two figures are the SAME measurement, not two independent ones.",
+          "source_quotes": [
+            {
+              "quote": "Figure 16:LET vs. Cross Section: multiple frequencies, data pattern = checkerboard, 4F8L architecture",
+              "page": 14
+            },
+            {
+              "quote": "Figure 13: Comparison of two Architectures: Cross Section and LET @ 150MHZ - Data Pattern = Alternating",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.5e-08,
+          "xs_at_let_mev_cm2_mg": 40.26,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F8L architecture (700/800 DFF shift-register string with 8 extra levels of combinatorial logic and fanout to the enables), checkerboard (alternating) data pattern, clock frequency 150 MHz, effective LET 40.26 MeV*cm2/mg, room temperature, 3.3 V I/O / 1.5 V core, fluence 1e7 ions/cm2. Read from Figure 16. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. Figure 13 plots the same 4F8L / 150 MHz / alternating(=checkerboard) series and reads essentially identically; the two figures are the SAME measurement, not two independent ones.",
+          "source_quotes": [
+            {
+              "quote": "Figure 16:LET vs. Cross Section: multiple frequencies, data pattern = checkerboard, 4F8L architecture",
+              "page": 14
+            },
+            {
+              "quote": "Figure 13: Comparison of two Architectures: Cross Section and LET @ 150MHZ - Data Pattern = Alternating",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.2e-08,
+          "xs_at_let_mev_cm2_mg": 52.7,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F8L architecture (700/800 DFF shift-register string with 8 extra levels of combinatorial logic and fanout to the enables), checkerboard (alternating) data pattern, clock frequency 150 MHz, effective LET 52.7 MeV*cm2/mg, room temperature, 3.3 V I/O / 1.5 V core, fluence 1e7 ions/cm2. Read from Figure 16. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. Figure 13 plots the same 4F8L / 150 MHz / alternating(=checkerboard) series and reads essentially identically; the two figures are the SAME measurement, not two independent ones.",
+          "source_quotes": [
+            {
+              "quote": "Figure 16:LET vs. Cross Section: multiple frequencies, data pattern = checkerboard, 4F8L architecture",
+              "page": 14
+            },
+            {
+              "quote": "Figure 13: Comparison of two Architectures: Cross Section and LET @ 150MHZ - Data Pattern = Alternating",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.2e-08,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F8L architecture (700/800 DFF shift-register string with 8 extra levels of combinatorial logic and fanout to the enables), checkerboard (alternating) data pattern, clock frequency 150 MHz, effective LET 74.5 MeV*cm2/mg, room temperature, 3.3 V I/O / 1.5 V core, fluence 1e7 ions/cm2. Read from Figure 16. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. Figure 13 plots the same 4F8L / 150 MHz / alternating(=checkerboard) series and reads essentially identically; the two figures are the SAME measurement, not two independent ones.",
+          "source_quotes": [
+            {
+              "quote": "Figure 16:LET vs. Cross Section: multiple frequencies, data pattern = checkerboard, 4F8L architecture",
+              "page": 14
+            },
+            {
+              "quote": "Figure 13: Comparison of two Architectures: Cross Section and LET @ 150MHZ - Data Pattern = Alternating",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.1e-08,
+          "xs_at_let_mev_cm2_mg": 52.7,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F8L architecture (700/800 DFF shift-register string with 8 extra levels of combinatorial logic and fanout to the enables), checkerboard (alternating) data pattern, clock frequency 75 MHz, effective LET 52.7 MeV*cm2/mg, room temperature, 3.3 V I/O / 1.5 V core, fluence 1e7 ions/cm2. Read from Figure 16. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 16:LET vs. Cross Section: multiple frequencies, data pattern = checkerboard, 4F8L architecture",
+              "page": 14
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.5e-08,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F8L architecture (700/800 DFF shift-register string with 8 extra levels of combinatorial logic and fanout to the enables), checkerboard (alternating) data pattern, clock frequency 75 MHz, effective LET 74.5 MeV*cm2/mg, room temperature, 3.3 V I/O / 1.5 V core, fluence 1e7 ions/cm2. Read from Figure 16. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 16:LET vs. Cross Section: multiple frequencies, data pattern = checkerboard, 4F8L architecture",
+              "page": 14
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.1e-08,
+          "xs_at_let_mev_cm2_mg": 52.7,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F8L architecture (700/800 DFF shift-register string with 8 extra levels of combinatorial logic and fanout to the enables), checkerboard (alternating) data pattern, clock frequency 37.5 MHz, effective LET 52.7 MeV*cm2/mg, room temperature, 3.3 V I/O / 1.5 V core, fluence 1e7 ions/cm2. Read from Figure 16. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 16:LET vs. Cross Section: multiple frequencies, data pattern = checkerboard, 4F8L architecture",
+              "page": 14
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.8e-08,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F8L architecture (700/800 DFF shift-register string with 8 extra levels of combinatorial logic and fanout to the enables), checkerboard (alternating) data pattern, clock frequency 37.5 MHz, effective LET 74.5 MeV*cm2/mg, room temperature, 3.3 V I/O / 1.5 V core, fluence 1e7 ions/cm2. Read from Figure 16. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 16:LET vs. Cross Section: multiple frequencies, data pattern = checkerboard, 4F8L architecture",
+              "page": 14
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-09,
+          "xs_at_let_mev_cm2_mg": 28.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F8L architecture (700/800 DFF shift-register string with 8 extra levels of combinatorial logic and fanout to the enables), checkerboard (alternating) data pattern, clock frequency 15 MHz, effective LET 28.5 MeV*cm2/mg, room temperature, 3.3 V I/O / 1.5 V core, fluence 1e7 ions/cm2. Read from Figure 16. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 16:LET vs. Cross Section: multiple frequencies, data pattern = checkerboard, 4F8L architecture",
+              "page": 14
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-09,
+          "xs_at_let_mev_cm2_mg": 40.26,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F8L architecture (700/800 DFF shift-register string with 8 extra levels of combinatorial logic and fanout to the enables), checkerboard (alternating) data pattern, clock frequency 15 MHz, effective LET 40.26 MeV*cm2/mg, room temperature, 3.3 V I/O / 1.5 V core, fluence 1e7 ions/cm2. Read from Figure 16. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 16:LET vs. Cross Section: multiple frequencies, data pattern = checkerboard, 4F8L architecture",
+              "page": 14
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.5e-09,
+          "xs_at_let_mev_cm2_mg": 52.7,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F8L architecture (700/800 DFF shift-register string with 8 extra levels of combinatorial logic and fanout to the enables), checkerboard (alternating) data pattern, clock frequency 15 MHz, effective LET 52.7 MeV*cm2/mg, room temperature, 3.3 V I/O / 1.5 V core, fluence 1e7 ions/cm2. Read from Figure 16. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 16:LET vs. Cross Section: multiple frequencies, data pattern = checkerboard, 4F8L architecture",
+              "page": 14
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.7e-08,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F8L architecture (700/800 DFF shift-register string with 8 extra levels of combinatorial logic and fanout to the enables), checkerboard (alternating) data pattern, clock frequency 15 MHz, effective LET 74.5 MeV*cm2/mg, room temperature, 3.3 V I/O / 1.5 V core, fluence 1e7 ions/cm2. Read from Figure 16. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 16:LET vs. Cross Section: multiple frequencies, data pattern = checkerboard, 4F8L architecture",
+              "page": 14
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.2e-09,
+          "xs_at_let_mev_cm2_mg": 8.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "0F0L architecture (shift-register string with NO extra levels of combinatorial logic and no fanout), alternating (checkerboard) data pattern, clock frequency 150 MHz, effective LET 8.5 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from Figure 13. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13: Comparison of two Architectures: Cross Section and LET @ 150MHZ - Data Pattern = Alternating",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.3e-08,
+          "xs_at_let_mev_cm2_mg": 40.26,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "0F0L architecture (shift-register string with NO extra levels of combinatorial logic and no fanout), alternating (checkerboard) data pattern, clock frequency 150 MHz, effective LET 40.26 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from Figure 13. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13: Comparison of two Architectures: Cross Section and LET @ 150MHZ - Data Pattern = Alternating",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.1e-08,
+          "xs_at_let_mev_cm2_mg": 52.7,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "0F0L architecture (shift-register string with NO extra levels of combinatorial logic and no fanout), alternating (checkerboard) data pattern, clock frequency 150 MHz, effective LET 52.7 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from Figure 13. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13: Comparison of two Architectures: Cross Section and LET @ 150MHZ - Data Pattern = Alternating",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.3e-08,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "0F0L architecture (shift-register string with NO extra levels of combinatorial logic and no fanout), alternating (checkerboard) data pattern, clock frequency 150 MHz, effective LET 74.5 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from Figure 13. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 13: Comparison of two Architectures: Cross Section and LET @ 150MHZ - Data Pattern = Alternating",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-09,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "0F0L architecture (no extra combinatorial logic, no fanout), checkerboard data pattern, clock frequency 15 MHz, effective LET 74.5 MeV*cm2/mg (Xe at 45 degrees), room temperature, fluence 1e7 ions/cm2. Read from Figure 15. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15:LET = 74.5 MeV*cm2/mg, data pattern = checkerboard",
+              "page": 13
+            },
+            {
+              "quote": "At each LET, several tests were performed at various frequencies on all of the shift register string types.  As the frequency increased, the cross-section increased.  The relationship is linear through out all shift register strings.",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-09,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "0F0L architecture (no extra combinatorial logic, no fanout), checkerboard data pattern, clock frequency 37.5 MHz, effective LET 74.5 MeV*cm2/mg (Xe at 45 degrees), room temperature, fluence 1e7 ions/cm2. Read from Figure 15. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15:LET = 74.5 MeV*cm2/mg, data pattern = checkerboard",
+              "page": 13
+            },
+            {
+              "quote": "At each LET, several tests were performed at various frequencies on all of the shift register string types.  As the frequency increased, the cross-section increased.  The relationship is linear through out all shift register strings.",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.2e-08,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "0F0L architecture (no extra combinatorial logic, no fanout), checkerboard data pattern, clock frequency 150 MHz, effective LET 74.5 MeV*cm2/mg (Xe at 45 degrees), room temperature, fluence 1e7 ions/cm2. Read from Figure 15. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15:LET = 74.5 MeV*cm2/mg, data pattern = checkerboard",
+              "page": 13
+            },
+            {
+              "quote": "At each LET, several tests were performed at various frequencies on all of the shift register string types.  As the frequency increased, the cross-section increased.  The relationship is linear through out all shift register strings.",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.2e-08,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F4L architecture (fanout to the enables plus 4 extra levels of combinatorial logic), checkerboard data pattern, clock frequency 15 MHz, effective LET 74.5 MeV*cm2/mg (Xe at 45 degrees), room temperature, fluence 1e7 ions/cm2. Read from Figure 15. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. At 15, 37.5 and 75 MHz the 4F4L, 0F4L and 4F8L symbols overlap on the plot and cannot be separated; the cluster value is recorded for each.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15:LET = 74.5 MeV*cm2/mg, data pattern = checkerboard",
+              "page": 13
+            },
+            {
+              "quote": "At each LET, several tests were performed at various frequencies on all of the shift register string types.  As the frequency increased, the cross-section increased.  The relationship is linear through out all shift register strings.",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.9e-08,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F4L architecture (fanout to the enables plus 4 extra levels of combinatorial logic), checkerboard data pattern, clock frequency 37.5 MHz, effective LET 74.5 MeV*cm2/mg (Xe at 45 degrees), room temperature, fluence 1e7 ions/cm2. Read from Figure 15. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. At 15, 37.5 and 75 MHz the 4F4L, 0F4L and 4F8L symbols overlap on the plot and cannot be separated; the cluster value is recorded for each.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15:LET = 74.5 MeV*cm2/mg, data pattern = checkerboard",
+              "page": 13
+            },
+            {
+              "quote": "At each LET, several tests were performed at various frequencies on all of the shift register string types.  As the frequency increased, the cross-section increased.  The relationship is linear through out all shift register strings.",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.5e-08,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F4L architecture (fanout to the enables plus 4 extra levels of combinatorial logic), checkerboard data pattern, clock frequency 75 MHz, effective LET 74.5 MeV*cm2/mg (Xe at 45 degrees), room temperature, fluence 1e7 ions/cm2. Read from Figure 15. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. At 15, 37.5 and 75 MHz the 4F4L, 0F4L and 4F8L symbols overlap on the plot and cannot be separated; the cluster value is recorded for each.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15:LET = 74.5 MeV*cm2/mg, data pattern = checkerboard",
+              "page": 13
+            },
+            {
+              "quote": "At each LET, several tests were performed at various frequencies on all of the shift register string types.  As the frequency increased, the cross-section increased.  The relationship is linear through out all shift register strings.",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.4e-08,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F4L architecture (fanout to the enables plus 4 extra levels of combinatorial logic), checkerboard data pattern, clock frequency 150 MHz, effective LET 74.5 MeV*cm2/mg (Xe at 45 degrees), room temperature, fluence 1e7 ions/cm2. Read from Figure 15. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. At 15, 37.5 and 75 MHz the 4F4L, 0F4L and 4F8L symbols overlap on the plot and cannot be separated; the cluster value is recorded for each.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15:LET = 74.5 MeV*cm2/mg, data pattern = checkerboard",
+              "page": 13
+            },
+            {
+              "quote": "At each LET, several tests were performed at various frequencies on all of the shift register string types.  As the frequency increased, the cross-section increased.  The relationship is linear through out all shift register strings.",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.2e-08,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "0F4L architecture (no fanout, 4 extra levels of combinatorial logic), checkerboard data pattern, clock frequency 15 MHz, effective LET 74.5 MeV*cm2/mg (Xe at 45 degrees), room temperature, fluence 1e7 ions/cm2. Read from Figure 15. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. At 15, 37.5 and 75 MHz the 4F4L, 0F4L and 4F8L symbols overlap on the plot and cannot be separated; the cluster value is recorded for each.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15:LET = 74.5 MeV*cm2/mg, data pattern = checkerboard",
+              "page": 13
+            },
+            {
+              "quote": "At each LET, several tests were performed at various frequencies on all of the shift register string types.  As the frequency increased, the cross-section increased.  The relationship is linear through out all shift register strings.",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-08,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "0F4L architecture (no fanout, 4 extra levels of combinatorial logic), checkerboard data pattern, clock frequency 37.5 MHz, effective LET 74.5 MeV*cm2/mg (Xe at 45 degrees), room temperature, fluence 1e7 ions/cm2. Read from Figure 15. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. At 15, 37.5 and 75 MHz the 4F4L, 0F4L and 4F8L symbols overlap on the plot and cannot be separated; the cluster value is recorded for each.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15:LET = 74.5 MeV*cm2/mg, data pattern = checkerboard",
+              "page": 13
+            },
+            {
+              "quote": "At each LET, several tests were performed at various frequencies on all of the shift register string types.  As the frequency increased, the cross-section increased.  The relationship is linear through out all shift register strings.",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.5e-08,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "0F4L architecture (no fanout, 4 extra levels of combinatorial logic), checkerboard data pattern, clock frequency 75 MHz, effective LET 74.5 MeV*cm2/mg (Xe at 45 degrees), room temperature, fluence 1e7 ions/cm2. Read from Figure 15. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. At 15, 37.5 and 75 MHz the 4F4L, 0F4L and 4F8L symbols overlap on the plot and cannot be separated; the cluster value is recorded for each.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15:LET = 74.5 MeV*cm2/mg, data pattern = checkerboard",
+              "page": 13
+            },
+            {
+              "quote": "At each LET, several tests were performed at various frequencies on all of the shift register string types.  As the frequency increased, the cross-section increased.  The relationship is linear through out all shift register strings.",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.9e-08,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "0F4L architecture (no fanout, 4 extra levels of combinatorial logic), checkerboard data pattern, clock frequency 150 MHz, effective LET 74.5 MeV*cm2/mg (Xe at 45 degrees), room temperature, fluence 1e7 ions/cm2. Read from Figure 15. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. At 15, 37.5 and 75 MHz the 4F4L, 0F4L and 4F8L symbols overlap on the plot and cannot be separated; the cluster value is recorded for each.",
+          "source_quotes": [
+            {
+              "quote": "Figure 15:LET = 74.5 MeV*cm2/mg, data pattern = checkerboard",
+              "page": 13
+            },
+            {
+              "quote": "At each LET, several tests were performed at various frequencies on all of the shift register string types.  As the frequency increased, the cross-section increased.  The relationship is linear through out all shift register strings.",
+              "page": 12
+            },
+            {
+              "quote": "The RTAXS devices were also tested to measure the error cross section under the above conditions. Each part was placed in the beam until 107 ions/cm2 was reached. An average cross section per bit was determined for a given LET as the number of fault events observed divided by the total fluence of the associated run at that LET.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.07e-08,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "700 8F8L String, static zero data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the upper panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. UPPER panel of Figure 17. Figure 17 contains TWO stacked bar charts under a single caption; only the caption condition (18.8 MHz, LET 53.9) is stated and it is not clear which panel it labels - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.7e-08,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "700 8F8L String, static one data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the upper panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. UPPER panel of Figure 17. Figure 17 contains TWO stacked bar charts under a single caption; only the caption condition (18.8 MHz, LET 53.9) is stated and it is not clear which panel it labels - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.05e-08,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "700 8F8L String, alternating data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the upper panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. UPPER panel of Figure 17. Figure 17 contains TWO stacked bar charts under a single caption; only the caption condition (18.8 MHz, LET 53.9) is stated and it is not clear which panel it labels - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.5e-09,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "700 8F8L 1000E String, static zero data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the upper panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. UPPER panel of Figure 17. Figure 17 contains TWO stacked bar charts under a single caption; only the caption condition (18.8 MHz, LET 53.9) is stated and it is not clear which panel it labels - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.65e-08,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "700 8F8L 1000E String, static one data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the upper panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. UPPER panel of Figure 17. Figure 17 contains TWO stacked bar charts under a single caption; only the caption condition (18.8 MHz, LET 53.9) is stated and it is not clear which panel it labels - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.05e-08,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "700 8F8L 1000E String, alternating data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the upper panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. UPPER panel of Figure 17. Figure 17 contains TWO stacked bar charts under a single caption; only the caption condition (18.8 MHz, LET 53.9) is stated and it is not clear which panel it labels - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.3e-09,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "800 0F0L String, static zero data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the upper panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. UPPER panel of Figure 17. Figure 17 contains TWO stacked bar charts under a single caption; only the caption condition (18.8 MHz, LET 53.9) is stated and it is not clear which panel it labels - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7e-09,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "800 0F0L String, static one data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the upper panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. UPPER panel of Figure 17. Figure 17 contains TWO stacked bar charts under a single caption; only the caption condition (18.8 MHz, LET 53.9) is stated and it is not clear which panel it labels - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.95e-08,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "800 0F0L String, alternating data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the upper panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. UPPER panel of Figure 17. Figure 17 contains TWO stacked bar charts under a single caption; only the caption condition (18.8 MHz, LET 53.9) is stated and it is not clear which panel it labels - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.6e-09,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8000 0F0L String, static zero data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the upper panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. UPPER panel of Figure 17. Figure 17 contains TWO stacked bar charts under a single caption; only the caption condition (18.8 MHz, LET 53.9) is stated and it is not clear which panel it labels - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.2e-09,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8000 0F0L String, static one data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the upper panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. UPPER panel of Figure 17. Figure 17 contains TWO stacked bar charts under a single caption; only the caption condition (18.8 MHz, LET 53.9) is stated and it is not clear which panel it labels - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.3e-08,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8000 0F0L String, alternating data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the upper panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. UPPER panel of Figure 17. Figure 17 contains TWO stacked bar charts under a single caption; only the caption condition (18.8 MHz, LET 53.9) is stated and it is not clear which panel it labels - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-09,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "700 8F8L String, static zero data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the lower panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. LOWER panel of Figure 17, which carries no caption of its own. Figure 17 contains TWO stacked bar charts under a single caption; the lower-panel magnitudes are the ones consistent with Figure 18's 18.8 MHz data - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.4e-09,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "700 8F8L String, static one data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the lower panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. LOWER panel of Figure 17, which carries no caption of its own. Figure 17 contains TWO stacked bar charts under a single caption; the lower-panel magnitudes are the ones consistent with Figure 18's 18.8 MHz data - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.5e-09,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "700 8F8L String, alternating data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the lower panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. LOWER panel of Figure 17, which carries no caption of its own. Figure 17 contains TWO stacked bar charts under a single caption; the lower-panel magnitudes are the ones consistent with Figure 18's 18.8 MHz data - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-10,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8000 0F0L String, static zero data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the lower panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. LOWER panel of Figure 17, which carries no caption of its own. Figure 17 contains TWO stacked bar charts under a single caption; the lower-panel magnitudes are the ones consistent with Figure 18's 18.8 MHz data - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-09,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8000 0F0L String, static one data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the lower panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. LOWER panel of Figure 17, which carries no caption of its own. Figure 17 contains TWO stacked bar charts under a single caption; the lower-panel magnitudes are the ones consistent with Figure 18's 18.8 MHz data - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.5e-09,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8000 0F0L String, alternating data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the lower panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. LOWER panel of Figure 17, which carries no caption of its own. Figure 17 contains TWO stacked bar charts under a single caption; the lower-panel magnitudes are the ones consistent with Figure 18's 18.8 MHz data - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4e-10,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "800 0F0L String, static zero data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the lower panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. LOWER panel of Figure 17, which carries no caption of its own. Figure 17 contains TWO stacked bar charts under a single caption; the lower-panel magnitudes are the ones consistent with Figure 18's 18.8 MHz data - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6e-10,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "800 0F0L String, static one data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the lower panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. LOWER panel of Figure 17, which carries no caption of its own. Figure 17 contains TWO stacked bar charts under a single caption; the lower-panel magnitudes are the ones consistent with Figure 18's 18.8 MHz data - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.6e-09,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "800 0F0L String, alternating data pattern, clock frequency 18.8 MHz as stated in the Figure 17 caption, effective LET 53.9 MeV*cm2/mg, room temperature, fluence 1e7 ions/cm2. Read from the lower panel of Figure 17. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6. LOWER panel of Figure 17, which carries no caption of its own. Figure 17 contains TWO stacked bar charts under a single caption; the lower-panel magnitudes are the ones consistent with Figure 18's 18.8 MHz data - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV•cm2/mg",
+              "page": 15
+            },
+            {
+              "quote": "Static data input yielded lower error cross sections than the alternating data pattern for all shift register strings.  While comparing extreme cases (0F0L static 0-pattern to a 700 8F8L alt-pattern) there is over a magnitude of difference in the error cross section.",
+              "page": 14
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.5e-09,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "RTAX1000E special string: 700 DFF shift register with 175 fanout source DFFs driving the DFF enable inputs, 8F8L type architecture, implemented in the RTAX1000 device. Alternating Pattern Enabled Mode (enable DFFs held constantly active (enable reset tree pulls the enable always active), alternating data pattern), clock frequency 18.8 MHz. THE LET IS NOT STATED for Figure 18, so xs_at_let_mev_cm2_mg is null - see flags. Read from Figure 18. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 18: Cross Section Comparing Active Enabled DFFs vs. Inactive DFFs",
+              "page": 16
+            },
+            {
+              "quote": "Results show an unexpected difference in error cross section.  Because the enable is alternating, one would expect the cross section to be about half that of the constantly enabled test.  However, the constantly enabled alternating pattern is greater than 6 times the alternating enabled version.  Another interesting result is that the cross sections of the alternating enables for both static zero and alternating patterns have become statistically equal (clearly not true in the constantly enabled case).",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.4e-08,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "RTAX1000E special string: 700 DFF shift register with 175 fanout source DFFs driving the DFF enable inputs, 8F8L type architecture, implemented in the RTAX1000 device. Alternating Pattern Enabled Mode (enable DFFs held constantly active (enable reset tree pulls the enable always active), alternating data pattern), clock frequency 150 MHz. THE LET IS NOT STATED for Figure 18, so xs_at_let_mev_cm2_mg is null - see flags. Read from Figure 18. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 18: Cross Section Comparing Active Enabled DFFs vs. Inactive DFFs",
+              "page": 16
+            },
+            {
+              "quote": "Results show an unexpected difference in error cross section.  Because the enable is alternating, one would expect the cross section to be about half that of the constantly enabled test.  However, the constantly enabled alternating pattern is greater than 6 times the alternating enabled version.  Another interesting result is that the cross sections of the alternating enables for both static zero and alternating patterns have become statistically equal (clearly not true in the constantly enabled case).",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-10,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "RTAX1000E special string: 700 DFF shift register with 175 fanout source DFFs driving the DFF enable inputs, 8F8L type architecture, implemented in the RTAX1000 device. Zero Pattern ALT Enable Mode (enable DFFs alternating (enable active every other cycle), static zero data pattern), clock frequency 18.8 MHz. THE LET IS NOT STATED for Figure 18, so xs_at_let_mev_cm2_mg is null - see flags. Read from Figure 18. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 18: Cross Section Comparing Active Enabled DFFs vs. Inactive DFFs",
+              "page": 16
+            },
+            {
+              "quote": "Results show an unexpected difference in error cross section.  Because the enable is alternating, one would expect the cross section to be about half that of the constantly enabled test.  However, the constantly enabled alternating pattern is greater than 6 times the alternating enabled version.  Another interesting result is that the cross sections of the alternating enables for both static zero and alternating patterns have become statistically equal (clearly not true in the constantly enabled case).",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.3e-09,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "RTAX1000E special string: 700 DFF shift register with 175 fanout source DFFs driving the DFF enable inputs, 8F8L type architecture, implemented in the RTAX1000 device. Zero Pattern ALT Enable Mode (enable DFFs alternating (enable active every other cycle), static zero data pattern), clock frequency 150 MHz. THE LET IS NOT STATED for Figure 18, so xs_at_let_mev_cm2_mg is null - see flags. Read from Figure 18. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 18: Cross Section Comparing Active Enabled DFFs vs. Inactive DFFs",
+              "page": 16
+            },
+            {
+              "quote": "Results show an unexpected difference in error cross section.  Because the enable is alternating, one would expect the cross section to be about half that of the constantly enabled test.  However, the constantly enabled alternating pattern is greater than 6 times the alternating enabled version.  Another interesting result is that the cross sections of the alternating enables for both static zero and alternating patterns have become statistically equal (clearly not true in the constantly enabled case).",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5e-10,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "RTAX1000E special string: 700 DFF shift register with 175 fanout source DFFs driving the DFF enable inputs, 8F8L type architecture, implemented in the RTAX1000 device. Alternating Pattern ALT Enable Mode (enable DFFs alternating (enable active every other cycle), alternating data pattern), clock frequency 18.8 MHz. THE LET IS NOT STATED for Figure 18, so xs_at_let_mev_cm2_mg is null - see flags. Read from Figure 18. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 18: Cross Section Comparing Active Enabled DFFs vs. Inactive DFFs",
+              "page": 16
+            },
+            {
+              "quote": "Results show an unexpected difference in error cross section.  Because the enable is alternating, one would expect the cross section to be about half that of the constantly enabled test.  However, the constantly enabled alternating pattern is greater than 6 times the alternating enabled version.  Another interesting result is that the cross sections of the alternating enables for both static zero and alternating patterns have become statistically equal (clearly not true in the constantly enabled case).",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.5e-09,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit (per flip-flop in the shift-register string)",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "RTAX1000E special string: 700 DFF shift register with 175 fanout source DFFs driving the DFF enable inputs, 8F8L type architecture, implemented in the RTAX1000 device. Alternating Pattern ALT Enable Mode (enable DFFs alternating (enable active every other cycle), alternating data pattern), clock frequency 150 MHz. THE LET IS NOT STATED for Figure 18, so xs_at_let_mev_cm2_mg is null - see flags. Read from Figure 18. Read off a linear-axis plot at 2 significant figures; figure-derived, see flags. Cross section is per bit (per flip-flop of the shift-register string) as defined in Section 6.",
+          "source_quotes": [
+            {
+              "quote": "Figure 18: Cross Section Comparing Active Enabled DFFs vs. Inactive DFFs",
+              "page": 16
+            },
+            {
+              "quote": "Results show an unexpected difference in error cross section.  Because the enable is alternating, one would expect the cross section to be about half that of the constantly enabled test.  However, the constantly enabled alternating pattern is greater than 6 times the alternating enabled version.  Another interesting result is that the cross sections of the alternating enables for both static zero and alternating patterns have become statistically equal (clearly not true in the constantly enabled case).",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.8e-11,
+          "xs_at_let_mev_cm2_mg": 12.0,
+          "xs_basis": "per flip-flop",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "MANUFACTURER (Actel) data at 2 MHz, overlaid on Figure 11 for comparison and explicitly annotated 'Manufacturer data at 2 MHz'. NOT a NEPP measurement. Effective LET 12 MeV*cm2/mg. Read off the LOG-scale y-axis of Figure 11 at 2 significant figures - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 11: LET vs. Error Cross Section: Preliminary Data Demonstrating Frequency Response Variation across Architectures.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.7e-10,
+          "xs_at_let_mev_cm2_mg": 28.5,
+          "xs_basis": "per flip-flop",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "MANUFACTURER (Actel) data at 2 MHz, overlaid on Figure 11 for comparison and explicitly annotated 'Manufacturer data at 2 MHz'. NOT a NEPP measurement. Effective LET 28.5 MeV*cm2/mg. Read off the LOG-scale y-axis of Figure 11 at 2 significant figures - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 11: LET vs. Error Cross Section: Preliminary Data Demonstrating Frequency Response Variation across Architectures.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.8e-10,
+          "xs_at_let_mev_cm2_mg": 40.26,
+          "xs_basis": "per flip-flop",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "MANUFACTURER (Actel) data at 2 MHz, overlaid on Figure 11 for comparison and explicitly annotated 'Manufacturer data at 2 MHz'. NOT a NEPP measurement. Effective LET 40.26 MeV*cm2/mg. Read off the LOG-scale y-axis of Figure 11 at 2 significant figures - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 11: LET vs. Error Cross Section: Preliminary Data Demonstrating Frequency Response Variation across Architectures.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.8e-10,
+          "xs_at_let_mev_cm2_mg": 52.7,
+          "xs_basis": "per flip-flop",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "MANUFACTURER (Actel) data at 2 MHz, overlaid on Figure 11 for comparison and explicitly annotated 'Manufacturer data at 2 MHz'. NOT a NEPP measurement. Effective LET 52.7 MeV*cm2/mg. Read off the LOG-scale y-axis of Figure 11 at 2 significant figures - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 11: LET vs. Error Cross Section: Preliminary Data Demonstrating Frequency Response Variation across Architectures.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7e-10,
+          "xs_at_let_mev_cm2_mg": 74.5,
+          "xs_basis": "per flip-flop",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "MANUFACTURER (Actel) data at 2 MHz, overlaid on Figure 11 for comparison and explicitly annotated 'Manufacturer data at 2 MHz'. NOT a NEPP measurement. Effective LET 74.5 MeV*cm2/mg. Read off the LOG-scale y-axis of Figure 11 at 2 significant figures - see flags.",
+          "source_quotes": [
+            {
+              "quote": "Figure 11: LET vs. Error Cross Section: Preliminary Data Demonstrating Frequency Response Variation across Architectures.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 53.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "BURST / multiple-consecutive-cycle fault strings (every fault is time stamped and a burst counter is incremented when a fault occurs in the following clock cycle). No bursts were seen at or below LET 53 MeV*cm2/mg, so the burst onset LET is > 53. Bursts were long strings of '0' with SHFT_CLK still present regardless of data pattern, and were assumed to be on the reset line. No burst cross section or event count is reported.",
+          "source_quotes": [
+            {
+              "quote": "Bursts were seen only at LET values greater than 53 Mev*cm2/mg. When bursts were values of long strings of “0” with the existence of a SHFT_CLK no matter the data pattern – bursts were assumed to be on the reset line.",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Loss of the DUT output data clock SHFT_CLK with no recovery except by system reset. Observed during heavy-ion irradiation at TAMU; the report states the source has not been determined. NO LET threshold, no event count and no cross section are given for this effect anywhere in the document.",
+          "source_quotes": [
+            {
+              "quote": "There were some occurrences when there was a loss of the (SHFT_CLK) with no recovery (only upon system reset)– the source has not been determined.",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "NON-DESTRUCTIVE SUPPLY-CURRENT INCREASE ('non-traditional SEU effects'): Icc rose with accumulated particle count in every test run and disappeared on power cycling, i.e. not a hard fault; consistent with Actel data sets and attributed to Actel back-end programmer software, since fixed. Figure 12 shows run 96 (0F4L at 150 MHz, effective LET 52.7, fluence 2.51e6 cm-2) with IccCore rising from about 0.73 A to about 0.95 A during the run and Icc I/O flat at about 0.07 A. The schema has no current field, so those currents are recorded in flags[] as well. No cross section is reported.",
+          "source_quotes": [
+            {
+              "quote": "Non-traditional SEU effects were observed: Current increases noted with number of particles used for irradiation in every test run. Upon power cycling the device, residual current disappeared (i.e. it was not a hard fault). Occurrence was consistent with Actel data sets. The problem has been fixed with a newer version of Actel’s programmer.",
+              "page": 10
+            },
+            {
+              "quote": "Run 96: 0F4L @ 150Mhz, LETeff = 52.7   Fluence = 2.51E+6",
+              "page": 11
+            },
+            {
+              "quote": "Figure 12: Run 96",
+              "page": 11
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 1.4e-12,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "NO SEUs at 15 MHz for ANY shift-register string, 63 MeV protons at CNL/UC Davis, flux 1.0e9 p/cm2/s, run to a fluence of 7.14e11 p/cm2. Limiting per-device proton cross section derived as 1/7.14e11 = 1.4e-12 cm2 per the v2.7 addendum; the report quotes no limit itself.",
+          "source_quotes": [
+            {
+              "quote": "7.1    Proton dose levels (63 MeV protons) of 100 to 200 krads(Si) per device.\n         No SEUs observed at 15 MHz for any string. Few SEUs observed at worst case 150 MHz. SEU Cross-section of 6.65E-16 cm2 per device for 4F4L. A SEU Cross-section of 3.5E-15 cm2 per device for 4F8L has been calculated. There is roughly an order of magnitude confidence level on results (low statistics). There were no SEUs observed on other DUT strings at 150 MHz",
+              "page": 16
+            },
+            {
+              "quote": "Facility:        Crocker Nuclear Laboratory (CNL) at the University of California at Davis (UCD)\nFlux:           1.0E09 particles/cm2/s\nFluence:        All tests were run to 7.14E11 p/cm2\nEnergy:         63 Mev-protons",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 6.65e-16,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F4L architecture at 150 MHz (worst case), 63 MeV protons at CNL/UC Davis, fluence 7.14e11 p/cm2. 'Few SEUs' - low statistics, the report states roughly an order of magnitude confidence on the result.",
+          "source_quotes": [
+            {
+              "quote": "7.1    Proton dose levels (63 MeV protons) of 100 to 200 krads(Si) per device.\n         No SEUs observed at 15 MHz for any string. Few SEUs observed at worst case 150 MHz. SEU Cross-section of 6.65E-16 cm2 per device for 4F4L. A SEU Cross-section of 3.5E-15 cm2 per device for 4F8L has been calculated. There is roughly an order of magnitude confidence level on results (low statistics). There were no SEUs observed on other DUT strings at 150 MHz",
+              "page": 16
+            },
+            {
+              "quote": "Facility:        Crocker Nuclear Laboratory (CNL) at the University of California at Davis (UCD)\nFlux:           1.0E09 particles/cm2/s\nFluence:        All tests were run to 7.14E11 p/cm2\nEnergy:         63 Mev-protons",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 3.5e-15,
+          "proton_xs_at_energy_mev": 63.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "4F8L architecture at 150 MHz (worst case), 63 MeV protons at CNL/UC Davis, fluence 7.14e11 p/cm2. Low statistics; roughly an order of magnitude confidence on the result per the report.",
+          "source_quotes": [
+            {
+              "quote": "7.1    Proton dose levels (63 MeV protons) of 100 to 200 krads(Si) per device.\n         No SEUs observed at 15 MHz for any string. Few SEUs observed at worst case 150 MHz. SEU Cross-section of 6.65E-16 cm2 per device for 4F4L. A SEU Cross-section of 3.5E-15 cm2 per device for 4F8L has been calculated. There is roughly an order of magnitude confidence level on results (low statistics). There were no SEUs observed on other DUT strings at 150 MHz",
+              "page": 16
+            },
+            {
+              "quote": "Facility:        Crocker Nuclear Laboratory (CNL) at the University of California at Davis (UCD)\nFlux:           1.0E09 particles/cm2/s\nFluence:        All tests were run to 7.14E11 p/cm2\nEnergy:         63 Mev-protons",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 1.4e-12,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "NO SEUs at 150 MHz on the DUT strings OTHER THAN 4F4L and 4F8L (i.e. 0F0L, 0F4L, 8F0L, 8F8L and the 1000E string), 63 MeV protons at CNL/UC Davis, fluence 7.14e11 p/cm2. Limiting per-device cross section derived as 1/7.14e11 = 1.4e-12 cm2.",
+          "source_quotes": [
+            {
+              "quote": "7.1    Proton dose levels (63 MeV protons) of 100 to 200 krads(Si) per device.\n         No SEUs observed at 15 MHz for any string. Few SEUs observed at worst case 150 MHz. SEU Cross-section of 6.65E-16 cm2 per device for 4F4L. A SEU Cross-section of 3.5E-15 cm2 per device for 4F8L has been calculated. There is roughly an order of magnitude confidence level on results (low statistics). There were no SEUs observed on other DUT strings at 150 MHz",
+              "page": 16
+            },
+            {
+              "quote": "Facility:        Crocker Nuclear Laboratory (CNL) at the University of California at Davis (UCD)\nFlux:           1.0E09 particles/cm2/s\nFluence:        All tests were run to 7.14E11 p/cm2\nEnergy:         63 Mev-protons",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 1e-12,
+          "proton_energy_mev": 195.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "NO SEUs at 18.75 MHz for ANY shift-register string, 195 MeV incident protons at the Indiana University Cyclotron Facility, flux 3.0e9 p/cm2/s, run to a fluence of 1.0e12 p/cm2. Limiting per-device cross section derived as 1/1.0e12 = 1.0e-12 cm2.",
+          "source_quotes": [
+            {
+              "quote": "7.2   Proton dose levels (195 MeV protons) of 300 krads(Si) per device\n       There were no SEUs observed at 18.75 MHz for any string. Just a few SEUs observed at worst case 150 MHz. A SEU Cross-section of 8.5E-16 cm2 was calculated per device for 8F0L and a SEU Cross-section of 2.8E-16 cm2 was calculated per device for 8F8L",
+              "page": 17
+            },
+            {
+              "quote": "Facility:       Indiana University Cyclotron Facility (IUCF)\nFlux:           3.0E9 particles/cm2/s\nFluence:        All tests were run to 1.0E12 p/cm2\nEnergy:         195 MeV - incident",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 8.5e-16,
+          "proton_xs_at_energy_mev": 195.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8F0L architecture at 150 MHz (worst case), 195 MeV incident protons at IUCF, fluence 1.0e12 p/cm2. 'Just a few SEUs' - low statistics.",
+          "source_quotes": [
+            {
+              "quote": "7.2   Proton dose levels (195 MeV protons) of 300 krads(Si) per device\n       There were no SEUs observed at 18.75 MHz for any string. Just a few SEUs observed at worst case 150 MHz. A SEU Cross-section of 8.5E-16 cm2 was calculated per device for 8F0L and a SEU Cross-section of 2.8E-16 cm2 was calculated per device for 8F8L",
+              "page": 17
+            },
+            {
+              "quote": "Facility:       Indiana University Cyclotron Facility (IUCF)\nFlux:           3.0E9 particles/cm2/s\nFluence:        All tests were run to 1.0E12 p/cm2\nEnergy:         195 MeV - incident",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 2.8e-16,
+          "proton_xs_at_energy_mev": 195.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "8F8L architecture at 150 MHz (worst case), 195 MeV incident protons at IUCF, fluence 1.0e12 p/cm2. 'Just a few SEUs' - low statistics.",
+          "source_quotes": [
+            {
+              "quote": "7.2   Proton dose levels (195 MeV protons) of 300 krads(Si) per device\n       There were no SEUs observed at 18.75 MHz for any string. Just a few SEUs observed at worst case 150 MHz. A SEU Cross-section of 8.5E-16 cm2 was calculated per device for 8F0L and a SEU Cross-section of 2.8E-16 cm2 was calculated per device for 8F8L",
+              "page": 17
+            },
+            {
+              "quote": "Facility:       Indiana University Cyclotron Facility (IUCF)\nFlux:           3.0E9 particles/cm2/s\nFluence:        All tests were run to 1.0E12 p/cm2\nEnergy:         195 MeV - incident",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "ALL heavy-ion cross sections in this report are published ONLY as plots (Figures 11, 13, 15, 16, 17, 18). No cross-section table and no event counts appear anywhere in the document. Every heavy-ion see[] record here is therefore figure-derived, read at 2 significant figures with confidence low, with the figure caption quoted as provenance.",
+        "FIGURE 17 HAS TWO PANELS UNDER ONE CAPTION. The caption reads 'Figure 17: Data Pattern Comparison: RTAX 18.8MHz @ LET 53.9 MeV*cm2/mg' but the page carries two stacked bar charts with the same axes and DIFFERENT values (upper panel about 2.3e-9 to 4.05e-8 per bit, lower panel about 4e-10 to 5.5e-9 per bit). The lower panel also lists only three strings, omitting the 700 8F8L 1000E string. Cross-checking Figure 18 (700 8F8L 1000E, alternating pattern, enabled mode, 18.8 MHz = about 7.5e-9 per bit) suggests the LOWER panel is the 18.8 MHz data and the UPPER panel is a higher frequency, most plausibly 150 MHz - but the document never says so. BOTH panels are recorded, each tagged in its condition string; they must NOT be treated as two independent measurements of the same condition.",
+        "FIGURE 18 GIVES NO LET. The caption and axes state only frequency (18.8 and 150.0 MHz) and enable/pattern mode. xs_at_let_mev_cm2_mg is left null on the six Figure 18 records. Given the neighbouring figures the LET is plausibly 53.9 or 74.5 MeV*cm2/mg but that is not stated and has not been assumed.",
+        "DISAGREEMENT BETWEEN FIGURE 15 AND FIGURE 16 for 4F8L at LET 74.5, checkerboard, 15 MHz: Figure 16 reads about 1.7e-8 cm2/bit while the Figure 15 15 MHz cluster reads about 1.2e-8 cm2/bit. The Figure 16 value is recorded on the Figure 16 record and the Figure 15 cluster value on the Figure 15 records; both are kept, and confidence is low throughout. At 37.5, 75 and 150 MHz the two figures agree within reading error.",
+        "FIGURE 15 SYMBOL OVERLAP: at 15, 37.5 and 75 MHz the 4F4L, 0F4L and 4F8L markers coincide within the marker size, so the same cluster value is recorded for 4F4L and 0F4L at those frequencies. Only at 150 MHz are they separable (4F4L/4F8L about 6.4e-8, 0F4L about 5.9e-8, 0F0L about 3.2e-8 cm2/bit). Whether the 0F0L open circle is present at 75 MHz cannot be determined, so no 0F0L 75 MHz record is emitted.",
+        "FIGURE 11 (PRELIMINARY DATA) NEPP POINTS NOT SEPARATELY EXTRACTED. Figure 11 is a log-scale plot in cm2/flip-flop of 0F0L and 4F8L at 15, 37.5, 75 and 150 MHz over LET 8.5 to 74.5, described as data 'from the initial test trip'. It covers the same architecture/frequency/LET space as Figures 13, 15 and 16, whose linear axes are far more readable, and extracting both would double-count the same campaign. Only the clearly distinct 'Actel 2 MHz' manufacturer overlay is extracted from Figure 11, as quoted_heritage. Figure 11's NEPP points span roughly 4e-11 (0F0L, 15 MHz, LET 12) to 6e-8 cm2/flip-flop (4F8L, 150 MHz, LET 74.5).",
+        "CROSS-SECTION BASIS CHANGES BETWEEN FIGURES. Figure 11 is labelled cm2/flip-flop; Figures 13, 15, 16, 17 and 18 are labelled cm2/bit; the proton results in Section 7 are per device. Since the DUT is a shift-register string of DFFs, cm2/bit and cm2/flip-flop are the same quantity here, but the per-device proton numbers are NOT comparable with the per-bit heavy-ion numbers.",
+        "SAMPLE SIZE NOT DETERMINABLE. The report says 'There were 6 different architectures tested 2 parts each' but several architectures are instantiated inside the same RTAX1000 or RTAX2000 die (the RTAX2000 alone contains two architectures), so the number of physical devices is not stated and has not been computed. sample_size is null.",
+        "TWO DEVICE TYPES, ONE parts[] ENTRY. The document reports on the RTAX1000S and the RTAX2000S together as 'the RTAXS devices' and every result figure is labelled by shift-register architecture, not by device type. The mapping given is: 8F8L (700 DFFs) and 8F0L (700 DFFs) and the 1000E string are in the RTAX1000; 0F0L 8000 DFFs and 0F0L 800 DFFs are in the RTAX2000. Because the results are reported collectively they are merged into one parts[] entry keyed RTAX-S, matching parts_claimed_by_index = 1.",
+        "SUPPLY-CURRENT NUMBERS HAVE NO SCHEMA FIELD. Figure 12 (run 96, 0F4L at 150 MHz, LETeff 52.7, fluence 2.51e6 cm-2) shows IccCore stepping from about 0.73 A at start of run to about 0.95 A by end of run, dropping to about 0.27 A and then 0 at power-down, with Icc I/O flat at about 0.07 A. Recorded here because the schema has no current field.",
+        "CREME96 PREDICTED RATES HAVE NO SCHEMA FIELD. Section 6.3: 'Using the CREME96 at worst case GEO, the errors-bit/day were: 15MHZ and no extra level of combinatorial logic (0F0L): < 5E-9; 150MHZ and 8 levels of extra combinatorial logic (4F8L): <5E-8. The results show a very large difference compared to the ACTEL reported data sheet value of <4E-11.' (PDF page 12). These are predicted on-orbit error rates, not cross sections, and the 4E-11 figure is an Actel datasheet value, i.e. heritage.",
+        "PROTON STATISTICS ARE POOR. Section 7.1 states 'There is roughly an order of magnitude confidence level on results (low statistics)' for the 63 MeV numbers, and Section 7.2 describes 'just a few SEUs' at 195 MeV. The measured proton cross sections should be treated as order-of-magnitude only.",
+        "PROTON RUN FLUENCES ARE THE PLANNED TOTALS from Section 3.2 ('All tests were run to 7.14E11 p/cm2' at UCD, '1.0E12 p/cm2' at IUCF). Section 7 does not restate the per-run fluence, so the derived limiting cross sections of 1.4e-12 and 1.0e-12 cm2/device assume each zero-event string saw the full planned fluence.",
+        "NO SEL TEMPERATURE MARGIN. SEL was screened only at room temperature (Section 4), so the 'no SEL to LET 74.5' result carries no high-temperature margin.",
+        "NO DISPLACEMENT-DAMAGE DATA. The proton runs deposited 7.14e11 and 1.0e12 p/cm2 but the report gives no parameter degradation, so dd[] is empty rather than carrying a fluence with a null result.",
+        "REPORT-INTERNAL LET INCONSISTENCY: Table 1 and Section 6 give the ion LETs as 8.5/12 (Ar 0/45 deg), 20.7 (Cu), 28.5/40.26 (Kr 0/45 deg) and 52.7/74.5 (Xe 0/45 deg) MeV*cm2/mg, yet Figure 17 is captioned 'LET 53.9' and Section 6.6 speaks of 'LET values greater than 53'. The Cu point at LET 20.7 never appears in any results figure. The Figure 17 caption value of 53.9 is recorded as printed.",
+        "DOCUMENT TYPO/QUALITY: section 5.3 refers to 'table xxxx' twice, the Figure 15 caption text overlaps the plot area, and the Actel URL in Appendix 1 (http://www.actel.com/documents/RTAXS_DS.pdf) is long dead. Section numbering jumps from 8 to 9.1."
+      ],
+      "notes": "Objective was Bit Error Rate per day inside a synchronous design in a hardened FPGA, and its dependence on clock frequency, design architecture (amount of combinatorial vs sequential logic) and data pattern. The DUT design is a shift-register string of 700, 800 or 8000 DFFs with 0, 4 or 8 inverters between DFFs and optional fanout to the enable inputs; architecture labels read <fanout levels>F<logic levels>L, e.g. 4F8L = fanout plus 8 levels of combinatorial logic, 0F0L = neither. A by-4 clock divider shifts the last 4 bits into a SCAN_DATA window read by a Low Cost Digital Tester (LCDT). Headline findings: (1) no SEL to LET 74.5; (2) error cross section rises roughly linearly with clock frequency, which should not happen for hardened TMR DFFs and is attributed to combinatorial logic inside the Actel RCELL DFF primitive (a shared input glitch is not voted out); (3) strings containing extra combinatorial logic (4F4L, 0F4L, 4F8L) have a far larger per-bit cross section than 0F0L; (4) static data patterns upset less than alternating patterns, by over an order of magnitude between the extreme cases; (5) the 700 8F8L and 700 8F8L-1000E strings were statistically equal, as were the 800-count and 8000-count 0F0L strings, so cross section per bit is independent of string length; (6) constantly-enabled DFFs upset more than 6x more than alternating-enabled DFFs, which was not expected. Test dates: TAMU 11/4/2005, 2/23/2006 and 4/05/2006; UC Davis 12/09/05; Indiana University 3/30/06."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "parts_claimed_by_index = 1 and one parts[] entry is emitted, but the document actually tests TWO device types (RTAX1000S and RTAX2000S) reported collectively as 'the RTAXS devices'. They are merged into a single RTAX-S entry because no result figure separates them; the architecture-to-device mapping is recorded in flags[] and notes.",
+      "Confidence is 'low' for the part as a whole because every heavy-ion cross section in this report exists only as a plot. The proton cross sections in Section 7 and the SEL bound in Section 6 are stated in text and are individually reliable, subject to the report's own statement that the proton numbers carry roughly an order of magnitude uncertainty.",
+      "Page numbers are 1-based PDF page indices, which match the physical sheets of this unnumbered document. Key pages: 4 = Table 1 LET table and heavy-ion facility; 5 = proton facilities and test conditions; 10 = Section 6 heavy-ion results, SEL bound, Figure 11; 11 = Figure 12; 12 = Figure 13 and CREME96 rates; 13 = Figures 14 and 15; 14 = Figure 16; 15 = Figure 17, bursts; 16 = Figure 18 and Section 7.1; 17 = Section 7.2.",
+      "The three limiting cross sections (1.0e-7 cm2/device for SEL, 1.4e-12 and 1.0e-12 cm2/device for the zero-SEU proton runs) are derived as 1/fluence per the v2.7 addendum; the document itself quotes no such limits.",
+      "The two tid[] records are dose accumulated during proton SEE runs and are marked provenance 'incidental' with bound 'characterised_to'. They are NOT TID tolerances and must not be merged into a tolerance table. They correspond to the same exposures as the 63 MeV and 195 MeV see[] records."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

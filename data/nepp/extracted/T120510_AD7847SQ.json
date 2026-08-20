@@ -1,0 +1,65 @@
+{
+  "document": {
+    "reference": "T120510_AD7847SQ.pdf",
+    "title": "Analog Devices AD7847SQ/883B 12-bit MDAC Single-Event Latchup Characterization Report",
+    "date": "2010-12-15",
+    "document_number": null,
+    "authors": ["Jonathan Pellish", "Raymond Ladbury", "Alvin Boutte"],
+    "test_facility": "Texas A&M University Radiation Effects Facility, 15 MeV/amu tune",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "AD7847SQ/883B",
+      "manufacturer": "Analog Devices",
+      "function": "12-bit multiplying digital-to-analog converter (MDAC)",
+      "technology": "BiCMOS",
+      "lot_date_code": "0801A",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 85.4,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 85.4,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "197Au at 2247 MeV, normal incidence and 45 deg tilt/roll; worst-case conditions 80 C case temperature, supply +/- 15 Vdc, 150 kHz operating frequency, WR_BAR toggled at application frequency, digital outputs floating. No SEL or prolonged/self-sustained high-current state observed. Current limit set to 110% of absolute maximum rating.",
+          "source_quotes": [
+            {"quote": "No evidence of SEL or other prolonged/sustained current anomalies was seen for Au incident at either normally or a 45 to the normal (tilt or roll) and for worst case conditions of 80 C and supply voltages +/-15 V. This obviated the need to test with lower LET ions. We also note that the normally incident LET of 85.4 MeV*cm2/mg is sufficient to qualify the device, so that consideration of range at angle is unnecessary.", "page": 5},
+            {"quote": "Fluence:    All tests will be run to a fluence of 1x107 cm-2 or until a latchup event is observed", "page": 3},
+            {"quote": "197 Au     2247          118                    85.4", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Limiting cross section 1e-7 cm2 derived as 1/fluence from the PLANNED stopping fluence of 1e7 ions/cm2 (Section 4); no results table gives the achieved fluence per run, so the limit is inferred - treat with caution",
+        "Section 4 states 'Because we were unable to observe SEUs SETs or other single-event effects, failure to observe SEL at this highest LET ... obviated the need to test with lower LET ions', but Section 9 states 'this test did not measure susceptibility of the AD7847 to nondestructive SEE'. Contradiction; no SEU/SET record emitted",
+        "Only Au was used; Ag (LET 44) and Ar (LET 9) listed in Table II were not run",
+        "45 deg tilt would give an effective LET of ~121 MeV-cm2/mg but the document does not state an effective LET, so only the normal-incidence 85.4 is recorded",
+        "Only the Au normal-incidence and 45 deg conditions (Table III conditions 1-3) are reported as executed; conditions 4-7 were contingent on observing SEL"
+      ],
+      "notes": "Global Precipitation Measurement (GPM) mission flight lot qualification. DSCC drawing 5962-9451802MLA, CDIP4-T24 package, lids removed for testing. Three parts provided, a minimum of two exposed."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

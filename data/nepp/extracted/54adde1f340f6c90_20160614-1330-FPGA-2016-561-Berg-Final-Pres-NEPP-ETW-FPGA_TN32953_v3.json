@@ -1,0 +1,223 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/workshops/etw2016/talks/14TUE/20160614-1330-FPGA-2016-561-Berg-Final-Pres-NEPP-ETW-FPGA_TN32953_v3.pdf",
+    "title": "Single Event Effects in FPGA Devices 2015-2016",
+    "date": "2016-06-14",
+    "document_number": "TN32953 v3",
+    "authors": ["Melanie Berg", "Kenneth LaBel", "Jonathan Pellish"],
+    "test_facility": "Not stated (heavy-ion testing; NASA/GSFC REAG LCDT-based test setup, collaboration with Cobham)",
+    "modality": "text",
+    "pages": 30
+  },
+  "parts": [
+    {
+      "part_number": "XC7K325T-1FBG900",
+      "manufacturer": "Xilinx",
+      "function": "Kintex-7 SRAM-based FPGA",
+      "technology": "28 nm commercial CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 11.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "NASA/GSFC (NEPP) heavy-ion test with real-time configuration-memory scrubbing during irradiation and analog circuitry monitoring, custom DUT board on the NEPP LCDT. SEL defined as a DUT current increase that can only be cleared by dropping the DUT power below threshold. Onset LET observed by NASA/GSFC.",
+          "source_quotes": [
+            {"quote": "Last year’s data: SEL results concur with other groups:\n       – With real-time scrubbing.\n       – However, on-set SEL was observed at a lower LET by NASA/GSFC (11.6 MeV*cm2/mg versus 19 MeV*cm2/mg).", "page": 8},
+            {"quote": "Note: SEL is determined by an increase of DUT current that can only be lowered by reducing the DUT power below threshold.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 19.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "quoted_heritage",
+          "condition": "SEL onset LET reported by other groups, cited here for comparison: Lee, D.S.; Wirthlin, M.; Swift, G.; Le, A.C., 'Single-Event Characterization of the 28 nm Xilinx Kintex-7 Field-Programmable Gate Array under Heavy Ion Irradiation', IEEE Radiation Effects Data Workshop 2014, pp. 1-5. This is NOT this document's own measurement.",
+          "source_quotes": [
+            {"quote": "on-set SEL was observed at a lower LET by NASA/GSFC (11.6 MeV*cm2/mg versus 19 MeV*cm2/mg).", "page": 8},
+            {"quote": "Prior SEL testing has been performed by other groups. They have reported observing SEL in the Xilinx 7-series devices.\n       – Lee, D.S.; Wirthlin, M.; Swift, G.; Le, A.C., \"Single-Event Characterization of the 28 nm Xilinx Kintex-7 Field-Programmable Gate Array under Heavy Ion Irradiation,\" Radiation Effects Data Workshop (REDW), 2014 IEEE , vol., no., pp.1,5, 14-18 July 2014", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 8.6,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Additional NEPP testing at ELEVATED TEMPERATURE (temperature value not stated on the slide). Susceptibility found as low as LET 8.6 MeV*cm2/mg, so the onset lies at or below 8.6 at elevated temperature. Event classification unresolved at time of presentation.",
+          "source_quotes": [
+            {"quote": "NEPP Additional testing: at elevated temperature.\n       – Uncovered susceptibility as low as an LET = 8.6 MeV*cm2/mg with a SEU cross-section approximately equal to 1x10-7 cm2/device.\n       – NEPP is in discussion with Xilinx regarding whether the event should be classified as an SEL (micro-SEL) or “something else.” More information to come after July 2016.", "page": 8}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Contradiction in SEL onset LET: NASA/GSFC measured 11.6 MeV*cm2/mg while other groups (Lee et al., REDW 2014) reported 19. Both recorded, distinguished by provenance.",
+        "The elevated-temperature event at LET 8.6 is described on the slide as a 'SEU cross-section' but appears in the SEL discussion and is explicitly unclassified: NEPP was still in discussion with Xilinx over whether it is an SEL (micro-SEL) or 'something else'. Recorded as SEL with the ambiguity flagged; it may not be an independent finding from the 11.6 SEL onset.",
+        "Elevated-temperature value is not given anywhere in the presentation.",
+        "The full Kintex-7 SEU dataset is stated to be still under analysis and NOT included in this presentation; no SEU cross-section curves, Weibull fits or thresholds appear here.",
+        "The TMR mitigation study (BTMR/LTMR/DTMR/GTMR) is reported only qualitatively - DTMR effective, LTMR unacceptable in SRAM-based FPGAs, internal scrubbing gives a higher SEFI rate - with no cross-sections or rates."
+      ],
+      "notes": "Presentation slides, not a test report. Independent NEPP follow-up to third-party SEL testing; NEPP procedure differed by using real-time configuration scrubbing, analog circuitry monitoring, a custom LCDT DUT board and temperature variation."
+    },
+    {
+      "part_number": "5SGTMC7K3F40C2",
+      "manufacturer": "Altera",
+      "function": "Stratix-V GX SRAM-based FPGA",
+      "technology": "28 nm bulk CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 102.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Single anomalous run: surface LET 80 MeV*cm2/mg at 60 deg incidence (effective LET 102), DUT at ~105 C, flux 1E4 particles/s*cm2. A high-current condition appeared within ~4 seconds and the device did NOT recover on re-configuration after the beam was removed; the team had to cycle power. One event only; classification not determined.",
+          "source_quotes": [
+            {"quote": "There was one run at 80 MeV*cm2/mg, ~105°C, angle 60,(effective LET=102 MeV*cm2/mg) where the device did not recover with a re-configuration after the beam was removed. After the test, the team cycled power.", "page": 18},
+            {"quote": "The high-current condition occurred within ~4 seconds.", "page": 18}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 102.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-6,
+          "xs_at_let_mev_cm2_mg": 102.0,
+          "xs_basis": "cm2/device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Repeat of the anomalous condition at a lower flux (1E3 particles/cm2) to a fluence of 1E6 particles/cm2 over ~20 minutes, with no alarming anomalies and successful re-configuration whenever the beam was off. Limiting cross-section derived as 1/fluence = 1E-6 cm2 from the stated 1E6 particles/cm2.",
+          "source_quotes": [
+            {"quote": "The flux was lowered to 1x103particles/cm2 and re-ran the test to a fluence of 1x106particles/cm2 (~20 mins). The test was run without any alarming anomalies. Whenever the beam was turned off, we could re-configure the device successfully.", "page": 18},
+            {"quote": "the goal was to demonstrate SEL immunity by reaching a fluence of 1e7particles/cm2 .", "page": 18}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-6,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "cm2/device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Cobham-specific test: FPGA fabric shielded with only the GPIO sides of the die exposed, high-fanout design using 300 IOs, flux 5E3 /cm2/s, LET 80 MeV*cm2/mg, DUT at 105 C. Fluence 1E6 /cm2 reached with no anomalies. Limiting cross-section derived as 1/fluence.",
+          "source_quotes": [
+            {"quote": "A test was performed with the FPGA fabric shielded and only the GPIO sides of the die exposed.\n     – The design was a high-fanout design using 300 IOs. The DUT was irradiated at a 5x103 /cm2/s flux rate, at 80 Mev*cm2/mg and a DUT temp of 105°C.\n     – A fluence of 1x106 /cm2 was reached on this run, without any anomalies.", "page": 19}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "The presentation reports NO SEU cross-sections, thresholds or Weibull fits for the Stratix-V; the Phase I shift-register SEU evaluation is described but no numbers are given.",
+        "Core current rise under beam: 'Significant core current increase while under the beam is linear. Current rise is LET dependent and was observed to reach 5x normal operating conditions at Xe.' (page 17) - no LET value or absolute current is stated, so it has no numeric home; recorded here as a flag.",
+        "The internal scrubber failed during all tests; the presentation notes the flux was too high to draw conclusions and the level of mitigation is unknown.",
+        "The anomalous non-recovering high-current run at effective LET 102 is a single event whose nature is explicitly unresolved ('Additional studies need to occur to determine what happened'); it must not be counted as a confirmed SEL.",
+        "The unit '1x103particles/cm2' for the lowered flux on page 18 is printed without '/s' - almost certainly a typo for 1E3 particles/cm2/s."
+      ],
+      "notes": "Tested on Altera Signal Integrity evaluation boards containing one Stratix V GX FPGA, with a custom LCDT interface and separated voltage supplies. Phase I tests June and October 2015 in collaboration with Cobham. The original NEPP evaluation board was thinned to 110 um (donated by Altera and LANL); Cobham thinned a second board to 50 um. Altera configuration memory cannot be independently evaluated, which the presentation flags as a hardness-assurance gap."
+    },
+    {
+      "part_number": "RT4G150-CG1657M",
+      "manufacturer": "Microsemi",
+      "function": "RTG4 flash-based FPGA",
+      "technology": "65 nm radiation-hardened flash",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "No radiation results of any kind are reported for the RTG4 in this presentation - only a test plan (Phase I shift registers and counters, Winter 2015 - Summer 2016; Phase II/III PLLs, DSPs, high speed serial interfaces, 2016-2017)."
+      ],
+      "notes": "Listed as a device under study with custom daughter DUT cards built, but with no data presented."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index lists parts 'A3PE3000L' and 'XC7K325T Kintex7'. The A3PE3000L (Microsemi/Actel ProASIC3E) is NOT mentioned anywhere in this presentation; the devices actually covered are the Xilinx Kintex-7 XC7K325T-1FBG900, the Altera Stratix-V 5SGTMC7K3F40C2 and the Microsemi RTG4 RT4G150-CG1657M (the last with no data).",
+      "This is a workshop presentation, not a test report. Most results are qualitative; only a handful of LET values, one cross-section and two fluences are quantified. No facility, ion species, energies or full test matrix are given anywhere in the deck.",
+      "Future-work slides (Xilinx Kintex UltraScale, Zynq UltraScale+, Altera Stratix-10) describe planned tests only and yield no data."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

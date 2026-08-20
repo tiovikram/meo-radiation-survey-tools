@@ -1,0 +1,96 @@
+{
+  "document": {
+    "reference": "NRL082411_MSK5059RH.pdf",
+    "title": "Pulsed-laser Test Report of the MSK5059RH Switching Regulator",
+    "date": "2011-08-24",
+    "document_number": "NRL082411_MSK5059RH",
+    "authors": ["Dakai Chen", "Ted Wilcox"],
+    "test_facility": "Naval Research Laboratory pulsed-laser SEE facility (YLF laser, 590 nm, 1/e depth 2 um, spot ~1.7 um)",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "MSK5059RH",
+      "manufacturer": "M. S. Kennedy Corp. (die fabricated by Linear Technology, RH1959)",
+      "function": "500 kHz step-down switching voltage regulator controller, up to 4.5 A",
+      "technology": "BIPH400 4 um high-speed bipolar",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 165.0,
+          "let_threshold_upper_mev_cm2_mg": 330.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": 55.0,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "Pulsed-laser output-voltage dropout (functional interrupt) at normal incidence, room temperature; Vin = 5 V, Vout = 3.3 V or 1.8 V, Iout = 0.2 to 4 A. Laser energy threshold for dropout events approximately 55 to 110 pJ; equivalent heavy-ion LET extrapolated from empirical calibration is approximately 165 to 330 MeV-cm2/mg. One sensitive area found on the die (junction capacitor across the collector-base region of an NPN transistor). SET magnitudes independent of output load; at Iout = 4 A the output stayed off (foldback current limit).",
+          "source_quotes": [
+            {"quote": "We determined that the laser threshold energy for the dropout events was approximately between 55 to 110 pJ. The equivalent LET values, as extrapolated from empirical data, are approximately 165 to 330 MeV*cm2/mg. These energy/LET upset threshold values are relatively high for space applications.", "page": 4},
+            {"quote": "The laser energy threshold for the dropout events lies approximately between 55 and 110 pJ. These energy levels approximately correspond to heavy-ion LET values of 165 to 330 MeV*cm2/mg.", "page": 8},
+            {"quote": "We identified one area on the die that showed sensitivity to pulsed-laser. The most significant transients caused output voltage dropouts. The duration of the dropout depends on the laser pulse frequency.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 124.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "laser_pulse_energy_pj": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "provenance": "quoted_heritage",
+          "condition": "Output dropout event observed in a PRIOR heavy-ion test (NASA report T120510_MSK5059RH, ref [2]) with Au at 45 deg, 15 MeV/amu tune, effective LET 124 MeV-cm2/mg, Vin = 7 V, Iout = 1.5 A. Cited here for comparison, not measured in this document.",
+          "source_quotes": [
+            {"quote": "The output dropouts observed here may also be similar to the event observed during a previous heavy-ion test, as shown in Figure 10. The dropout event during the heavy-ion test occurred during a run with an effective LET of 124 MeV*cm2/mg [2].", "page": 4},
+            {"quote": "Figure 10. Input supply current vs. time for the MSK5059RH, operating with Vin = 7 V and Iout = 1.5 A, irradiated with Au at 45o, with an effective LET of 124 MeV*cm2/mg, for 15 MeV/amu tuned heavy-ions (after [2]).", "page": 7}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Laser test: no fluence and no cross section are measurable, so all cross-section fields are null",
+        "The 165-330 MeV-cm2/mg 'equivalent LET' is EXTRAPOLATED from laser pulse energy via an empirical calibration, not a heavy-ion measurement - do not treat as a measured LET threshold",
+        "Laser energy threshold is a range (55-110 pJ); only the lower edge fits laser_pulse_energy_pj, upper edge 110 pJ recorded here and in condition",
+        "The heavy-ion LET 124 record is heritage from ref [2] and describes the same failure mode as the laser record - do not count as independent evidence",
+        "Authors caution that laser penetration is shallower than heavy ions, so the laser thresholds may not bound the true heavy-ion susceptibility",
+        "Lot date code listed in Table I as 'To be determined'"
+      ],
+      "notes": "Failure mechanism attributed to photocurrent in a junction capacitor across the collector-base of an NPN transistor, amplified by the NPN gain and shutting down the reference voltage. SET falling-edge slew rate increases with output load; SET shape differs between electronic load and physical resistor."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

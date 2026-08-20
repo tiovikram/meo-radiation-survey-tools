@@ -1,0 +1,65 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-645.pdf",
+    "title": "Radiation Report on 54AC32DMQB, SMEX Common Buy Part No. 5962-8761401CA",
+    "date": "1991-10-19",
+    "document_number": "PPM-91-645",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC",
+    "modality": "scanned",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "54AC32",
+      "manufacturer": "National Semiconductor Corp.",
+      "function": "Quad 2-Input OR Gate (54AC32DMQB, SMEX Common Buy P/N 5962-8761401CA)",
+      "technology": "CMOS",
+      "lot_date_code": "9036A",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 300.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All functional tests (FUNC 1/2/3 at 10 MHz with VCC = 2.0 V, 3.0 V and 5.5 V) and all DC parametric tests (VOH1-VOH7, VOL1-VOL7, IIL, IIH) plus the AC propagation-delay tests (TPLH1, TPHL1, TPLH2, TPHL2). All eight irradiated parts passed every test up to 300 krad(Si), the maximum dose tested. Some slight degradation was seen in some VOL and VOH tests as the exposure reached 300 krad but all parts remained well within the specification limits. Irradiated under bias per Figure 1 (Vcc = 5 V +/-10%, R = 1.0 kohm +/-5%, TA = 25 C)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.139, 1.389],
+          "annealing": "24 h and 168 h at 25 C under bias after the 100 krad step, then (after the 200 and 300 krad steps) 168 h at 100 C under bias; all parts still passed everything",
+          "source_quotes": [
+            {
+              "quote": "All (8) parts passed all functional and parametric tests up to 300 krads. Some slight degradation was observed in some of the VOL and VOH tests as the total dose exposure reached 300 krads; however, all parts remained well within the specification limits for all parameters.",
+              "page": 2
+            },
+            {
+              "quote": "The total dose radiation steps were 10, 20, 30, 50, 75 and 100 krads. After 100 krads, parts were annealed at 25°C for 24 and 168 hours, and then irradiation was continued to 200 and 300 krads (cumulative). Parts were then annealed at high temperature (100°C) for 168 hours.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "ICCH and ICCL were effectively NOT measured. Table IV note 3 states 'The measurement range of the test equipment for ICCH/L was set to 16uA-16mA. ICCH/L of all parts were below this range', and every ICCH/ICCL cell reads '<16' uA against an 80 uA maximum. Supply-current leakage is the classic AC-series CMOS TID failure mode (it is what failed the companion 54AC14 in PPM-91-423 at 10-15 krad), so the '>300 krad' result must not be read as covering ICC",
+        "Serial number 802 is listed BOTH as a radiation sample and as a control sample in Table I; one of the two lists is wrong. Quantity tested is 10, so eight irradiated plus two controls is consistent only if the control list should read 800 and 801 (or similar)",
+        "Dose rate is given as 'between 0.5 - 5.0 krads/hour' (= 0.139 to 1.389 rad(Si)/s, converted), but Table II lists the 50 krad step at 295 rads/hour, below the stated lower bound. Per-step rates: 525, 525, 525, 295, 1250, 1250, 5000 and 5000 rads/hour",
+        "The irradiation was interrupted by 24 h and 168 h anneals at 25 C after 100 krad and then resumed to 200 and 300 krad, so the 200/300 krad results are on parts that had already annealed",
+        "Table IV note 2 says 'Table IV provides radiation characteristics of parts at selected total dose exposures and annealing treatments. The data at other radiation exposures and annealing treatments is available and can be obtained on request' - the 75 krad step is not shown in Table IV",
+        "Table III comment: VOL tests were performed with VIL = 0.0 V and VIH = VCC 'due to ATE noises', i.e. not at the nominal input levels",
+        "Scanned document - values read from page images",
+        "The report does not state whether the manufacturer guaranteed any radiation tolerance",
+        "Page 4 of the scanned file is an unrelated 1996 Unisys GSFC fax cover sheet, not part of the report"
+      ],
+      "notes": "Ten samples tested: eight (S/N 802-809) irradiated under bias, two controls; 107 parts procured. Dose steps 10, 20, 30, 50, 75, 100 krad, anneals, then 200 and 300 krad cumulative. All electrical measurements performed off-site at 25 C. Trend in Table IV: VOL4/VOL5/VOL6/VOL7 means rise from 133/185/157/338 mV initially to 161/241/214/473 mV at 300 krad against limits of 500/500/500/1650 mV, and recover partially after the 100 C anneal - the 'slight degradation' the narrative mentions. VOH means are essentially unchanged."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

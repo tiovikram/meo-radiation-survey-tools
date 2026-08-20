@@ -1,0 +1,54 @@
+{
+  "document": {
+    "reference": "G05DEC_DS26F31_TID.pdf",
+    "title": "Radiation Test Report: Quad High Speed Differential Line Driver (DS26F31) (National Semiconductor)",
+    "date": "2006-01-26",
+    "document_number": "G05DEC_DS26F31_TID",
+    "authors": ["Jim Forney", "Hak Kim", "Stephen Buchner"],
+    "test_facility": "Co60 gamma ray source, NASA/GSFC (MIL-STD-883 TM 1019.6)",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "DS26F31",
+      "manufacturer": "National Semiconductor",
+      "function": "Quad high-speed differential line driver (5962-7802302M2A)",
+      "technology": "CMOS",
+      "lot_date_code": "0230A",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "VCC = 5 V, all inputs grounded, all outputs floating; all parametric tests (VOL max 0.5 V, VOH min 2.5 V, ICC max 40 mA, IIL max -20 mA, IIH max 20 uA); 4 irradiated parts + 1 control; only one of four drivers per package tested",
+          "dose_rate_rad_s": 1.39,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All parts passed all parametric tests up to 100 krad(Si).", "page": 5},
+            {"quote": "Dose Levels (krad (Si))      10, 20, 30, 50, 75, 100\n\n              Target dose rate (rad (Si)/sec)     5 krad(Si)/hr", "page": 2},
+            {"quote": "During the radiation testing, 4 parts were irradiated under bias with the voltage supply at 5V, all inputs grounded and all outputs floating. One part was not exposed to radiation and was used as a control.", "page": 3}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Dose rate converted: table gives 5 krad(Si)/hr = 1.39 rad(Si)/s, under a heading labelled 'rad (Si)/sec'; the header/units mismatch is in the source",
+        "Table II lists no DUT#1 value at 30 krad and Table IV no DUT#1/#2 values at 30 krad (missing data points in the source tables)"
+      ],
+      "notes": "No parameter drifted appreciably over 0-100 krad(Si); the largest relative change was input current (high) rising from ~1e-11 A to ~1.2e-10 A, still far inside the 20 uA limit."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

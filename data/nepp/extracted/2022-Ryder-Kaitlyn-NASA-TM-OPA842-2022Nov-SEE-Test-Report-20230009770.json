@@ -1,0 +1,84 @@
+{
+  "document": {
+    "reference": "2022-Ryder-Kaitlyn-NASA-TM-OPA842-2022Nov-SEE-Test-Report-20230009770.pdf",
+    "title": "Single-Event Effects Test Report Texas Instruments, OPA842 Low-Noise Operational Amplifier",
+    "date": "2022-11-11",
+    "document_number": "NASA/TM-20230009770",
+    "authors": ["Kaitlyn L. Ryder", "Jonathan D. Barth", "Michael J. Campola", "Matthew B. Joplin", "Thomas A. Carstens", "Richard J. Hare"],
+    "test_facility": "Lawrence Berkeley National Laboratory 88-inch Cyclotron, 16 MeV/amu tune, heavy ions",
+    "modality": "text",
+    "pages": 12
+  },
+  "parts": [
+    {
+      "part_number": "OPA842",
+      "manufacturer": "Texas Instruments",
+      "function": "Wideband, low-distortion (low-noise) operational amplifier",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 69.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-07,
+          "xs_at_let_mev_cm2_mg": 69.9,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Ag ion at 45 degrees, effective LET 69.9 MeV*cm2/mg, effective fluence 1.0e7 cm-2, supply +/-5.0 V, input +1.25 V, in air, elevated temperatures 40-92 C (runs 28/29/30 at 40, 65, 67 C)",
+          "source_quotes": [
+            {"quote": "SEL was not observed during testing at any of the test conditions, including elevated temperature and an LET of 69.9 MeV∙cm2/mg up to an effective fluence of 1.0×107 cm-2.", "page": 5},
+            {"quote": "A total effective fluence of 1×107 cm-2 was achieved for each DUT to screen for destructive SEL.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.2e-05,
+          "xs_at_let_mev_cm2_mg": 69.9,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "All test conditions (Ag, 45 degrees, effective LET 69.9 MeV*cm2/mg; 40, 65 and 67 C; supply +/-5.0 V, input +1.25 V) gave the same SET cross-section; amplitudes less than rail-to-rail with extremes roughly Vout +/- 1.75 V; maximum SET duration at or below 0.1 us",
+          "set_amplitude_volts": 1.75,
+          "set_duration_us": 0.1,
+          "source_quotes": [
+            {"quote": "SETs were observed in the operational amplifier. All test conditions resulted in SET cross-sections of ~5.2e-5 cm2. Amplitudes were less than rail-to-rail, with extremes of roughly Vout±1.75 V. Maximum duration of all SET was at or less than 0.1 µs.", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "xs_at_let_cm2 = 1.0e-07 cm2 for SEL is derived as 1/(1.0e7 cm-2 effective fluence) for a zero-event run; xs_bound = limiting",
+        "Test Conditions list four temperatures (40, 65, 67, 92 C) but the run log (Table IV) records only three runs at 40, 65 and 67 C; the 92 C condition does not appear in the run log",
+        "Run 29 reached an effective fluence of only 1.6e6 cm-2 while runs 28 and 30 reached 1.0e7 cm-2; the SEL no-event statement quotes 1.0e7 cm-2",
+        "Only one LET (69.9 MeV*cm2/mg effective) was tested, so no SET threshold or Weibull fit can be derived"
+      ],
+      "notes": "Single-LET SEL screen plus SET characterisation. Three delidded parts."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

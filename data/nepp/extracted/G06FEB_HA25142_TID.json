@@ -1,0 +1,96 @@
+{
+  "document": {
+    "reference": "G06FEB_HA25142_TID.pdf",
+    "title": "Test Report: Total Ionizing Dose Response of OP-97AZ Low Power, High Precision Operational Amplifier",
+    "date": "2006-12-17",
+    "document_number": "G05DEC_OP97_TID",
+    "authors": ["Stephen Buchner", "Craig Staufer"],
+    "test_facility": "NASA/GSFC Co-60 gamma cell",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "OP-97AZ",
+      "manufacturer": "Analog Devices",
+      "function": "Low Power, High Precision Op-amp",
+      "technology": "Linear Bipolar",
+      "lot_date_code": "0521",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 40.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functional operation; voltage follower, Vdd = +15 V, Vss = -15 V, outputs floating, inputs grounded",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Exposing the OP97AZ to ionizing radiation at a low dose rate causes no functional failure up to 40 krad(Si), but some of the parameters go out of specification between 5 and 10 krad(Si).",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 5.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input Offset Current (Ios) exceeds maximum specified value; voltage follower, Vdd = +15 V, Vss = -15 V",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Fig. 3. Input Offset Current as a function of total ionizing dose. The dashed line shows the maximum specified value. The parts go out of specification between 5 and 10 krad(Si).",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "value_krad": 5.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input Bias Current (max Ib) exceeds data-sheet value; voltage follower, Vdd = +15 V, Vss = -15 V",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Fig. 4. Input Bias Current as a function of total ionizing dose. The dashed line is the value specified in the data sheet. The part goes out of specification between 5 and 10 krad(Si).",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "PART NUMBER DISAGREEMENT: file/reference is named G06FEB_HA25142_TID.pdf and the index claims part HA2-5142, but the document content is entirely the OP-97AZ report (header on every page reads G05DEC_OP97_TID). Reported here as OP-97AZ, which is what the document actually contains. No HA2-5142 data exists in this file.",
+        "Dose-rate unit inconsistency in Table I: the row is labelled 'Target dose rate (rad (Si)/min)' but the value printed is '0.02 krad(Si)/s'. The narrative states 'The dose rate was approximately 20 mrad(Si)/s', i.e. 0.02 rad(Si)/s, which is the value recorded here.",
+        "Report date 12/17/06 but the evaluation was performed 2 Dec 2005 - 7 Feb 2006; document number in the page header is G05DEC_OP97_TID.",
+        "Quantity tested 5: SN#1 control, SN#2-5 irradiated under bias. Section 3 says 'Four parts were irradiated under bias and 1 part was used as a control sample.'",
+        "Figures 2-4 plot dose out to ~120 krad on the x-axis although the stated dose levels stop at 40 krad(Si); the extra axis range appears to be plot-template artefact."
+      ],
+      "notes": "Offset voltage (Fig. 2) is bracketed by spec lines but no in/out-of-spec statement is made for it, so no tid[] entry is emitted for Vos."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index part number (HA2-5142) does not appear anywhere in this document; the document reports the OP-97AZ. Reported what the document contains."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

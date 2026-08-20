@@ -1,0 +1,134 @@
+{
+  "document": {
+    "reference": "T041711_T062811_VA32HDR_TA32.pdf",
+    "title": "SEE Test Report: IDE AS VA32_HDR2 / TA32C Dual ASICs",
+    "date": "2011-06-29",
+    "document_number": "T041711_T062811_VA32HDR_TA32",
+    "authors": ["Robert Gigliuto", "Hak Kim", "Larry Lutz", "MooHyun Lee", "Mayank Gupta"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune",
+    "modality": "text",
+    "pages": 19
+  },
+  "parts": [
+    {
+      "part_number": "VA32_HDR2 / TA32C",
+      "manufacturer": "Integrated Detector and Electronics AS (IDE AS)",
+      "function": "Dual ASIC package: 32-channel charge sensitive preamplifier-shaper (VA32_HDR2) plus 32-channel fast triggering ASIC (TA32C)",
+      "technology": "1.2 um N-well CMOS, double-poly, double metal",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-2,
+          "xs_at_let_mev_cm2_mg": 17.1,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "High current events (HCE) at every LET tested from 2.8 to 17.1 MeV-cm2/mg; no threshold identified. 20 April 2011 test, DUT S/N 9002 and 9003, room temperature, 3.3 V +10% supply, current clamped at 250 mA (initial spike up to 515 mA), power-on-reset required to recover; no channels damaged",
+          "source_quotes": [
+            {
+              "quote": "Multiple devices were tested for LETs ranging from 2.8 to 17.1 MeV•cm2/mg. Table 1 contains a shot log of each exposure, test mode and all observations. During the test, the operational mode was varied (scanning, specific channel and idle). High current events (HCEs) were observed at all LET values. No threshold was identified. The HCEs did not cause an immediate catastrophic destructive event; however the device did require a power-on-reset (POR) to recover.",
+              "page": 9
+            },
+            {
+              "quote": "After an HCE was observed, the ion beam was turned off, and in some events the current was allowed to stay high for several seconds. While the current was clamped at 250 mA, the initial spike in current was as high as 515 mA. After the current was noted, a power-on-reset was required to recover. Post recovery, the chip was assessed for functionality – no channels were damaged during the exposure or the subsequent HCE.",
+              "page": 9
+            },
+            {
+              "quote": "Figure 9. Cross section data for 20 April test.",
+              "page": 10
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "read from Fig. 9, plot only: highest-LET points (17.1 MeV-cm2/mg) lie between about 4E-03 and 1E-02 cm2/device; the value recorded is the upper of the cluster, to 2 significant figures.",
+        "The cross-section curve is still rising at the highest LET tested (17.1); no saturation was observed, so saturated_xs_cm2 is left null.",
+        "let_threshold_mev_cm2_mg = 2.8 is the LOWEST LET tested, at which HCEs already occurred; the report explicitly states no threshold was identified, so the true threshold is below 2.8.",
+        "The report calls the events 'high current events'; the recommendations section treats them as latchup ('some sort of latchup mitigation scheme would be employed'). Recorded as SEL.",
+        "Testing on 20 April was incomplete because of facility issues; the cross-section curve was developed on incomplete data."
+      ],
+      "notes": "Commercial-origin devices with no Lot Date Code or traceability. Table 1 shot log gives per-run fluences from 8.18E+01 to 7.10E+05 /cm2 at LETs 2.8, 3.9, 8.6, 12.1 and 17.1."
+    },
+    {
+      "part_number": "VA32HDR14.2 / TA32cg3",
+      "manufacturer": "Integrated Detector and Electronics AS (IDE AS)",
+      "function": "Dual ASIC package: 32-channel charge sensitive preamplifier-shaper (VA32HDR14.2) plus 32-channel fast triggering ASIC (TA32cg3)",
+      "technology": "VA32HDR14.2: 0.35 um CMOS epitaxial layer; TA32cg3: 0.8 um N-well CMOS double-poly double metal",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 1.9,
+          "let_threshold_upper_mev_cm2_mg": 8.5,
+          "saturated_xs_cm2": 3.0e-3,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "High current events (HCE); no HCE at LET 1.3 or 1.9 (fluence 1E+07 /cm2 per run), HCEs from LET 8.5 upward. 28-29 June 2011 test, DUT PS-06 and PS-07, room temperature, 3.3 V +10% supply, scanning mode, light shield installed; power-on-reset required to recover",
+          "source_quotes": [
+            {
+              "quote": "Unlike the previous test devices, these devices showed a HCE limit – no high current events were noted for LETs of 1.9 MeV•cm2/mg and below.",
+              "page": 10
+            },
+            {
+              "quote": "A definite saturation cross section was observed in the data.",
+              "page": 10
+            },
+            {
+              "quote": "114 PS-06 Ar 15 0 8.5 5.53E+04 3.71E+06 505 154 Scanning @2E6 starting to lose TA chnls 149 pos 154 neg",
+              "page": 18
+            },
+            {
+              "quote": "Figure 12. Cross section data for 28-29 June test.",
+              "page": 12
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "read from Fig. 12, plot only: the plateau above LET ~40 spans roughly 2.4E-04 to 6E-03 cm2/device across the three points at each LET; 3.0E-03 (2 significant figures) is the upper-envelope plateau value. The document explicitly states a saturation cross-section was observed.",
+        "Upper edge of the threshold bracket (8.5) is taken from the shot log: run 113 at LET 8.5 shows 'no LU' but run 114 at the same LET shows an elevated current (154 mA) and TA channel loss. The narrative gives only the lower edge (no HCE at or below 1.9).",
+        "Channel damage was also observed (bad TA channels generated during exposure) but the report states it 'was not a consistent effect which could be plotted'; no cross-section is recorded for it.",
+        "Runs 100-103 are contaminated by light sensitivity (non-radiation-induced degradation) before a light shield was installed."
+      ],
+      "notes": "Second set of devices, tested 28-29 June 2011, similar in function to the VA32_HDR2/TA32C but on a different process. Some devices were received with pre-existing bad TA channels. The report recommends this variant over the earlier one because both a threshold and a saturation cross-section were defined."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 1 part ('VA32 HDR2 - TA32C') but the document reports two distinct device variants tested in two campaigns with materially different results: VA32_HDR2/TA32C (20 April 2011) and VA32HDR14.2/TA32cg3 (28-29 June 2011). Two parts[] entries are emitted."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

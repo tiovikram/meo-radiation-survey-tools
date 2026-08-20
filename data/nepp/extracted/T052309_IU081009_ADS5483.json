@@ -1,0 +1,436 @@
+{
+  "document": {
+    "reference": "T052309_IU081009_ADS5483.pdf",
+    "title": "Heavy Ion SEE Tests for Texas Instruments ADS5483 ADC (DRAFT)",
+    "date": "2009-05-23",
+    "document_number": "T052309_IU081009_ADS5483_DRAFT",
+    "authors": [
+      "Melanie Berg",
+      "Hak Kim",
+      "Anthony Phan"
+    ],
+    "test_facility": "Texas A&M University Cyclotron, 15 MeV/u tune (the test-facility section states 25 MeV/u), room temperature, flux 1e3 to 1e4 ions/cm2/s; and Indiana University Cyclotron Facility, 73.7 and 198 MeV protons, flux 1e6 to 1e7 p/cm2/s",
+    "modality": "text",
+    "pages": 30
+  },
+  "parts": [
+    {
+      "part_number": "ADS5483",
+      "manufacturer": "Texas Instruments",
+      "function": "16-bit, 170 MSPS analog to digital converter; 78 dBFS noise floor, SFDR 95 dBc, on-chip high impedance analog buffer, DDR LVDS-compatible outputs, 3 Vpp differential input range, 5 V or 3.3 V supply",
+      "technology": "Complementary bipolar (Texas Instruments BiCom3x)",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4e-4,
+          "xs_at_let_mev_cm2_mg": 69.5,
+          "xs_basis": "per device; ADC output code errors counted against a pre-computed expected value, single point (SP) test mode, error bound EB = 10 codes",
+          "xs_bound": "greater_than",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "HEAVY ION, HIGHEST LET PLOTTED, MOST SENSITIVE ERROR BOUND. Single Point test mode (ADC clock and data sinusoid inputs at the same frequency, one sample per input period), error bound EB = 10 codes. Read off Figure 18 at the rightmost plotted LET, which corresponds to the 720 MeV Ag at 45 degrees point at 69.5 MeV*cm2/mg. Vdd = 5 V, I/O = 3.3 V, room temperature, TAMU 15 MeV/u tune. Cross section is still RISING linearly with LET at the highest point plotted - no saturation is reached anywhere in the data - so the value is recorded in xs_at_let_cm2 with xs_bound 'greater_than' and saturated_xs_cm2 is left null.",
+          "source_quotes": [
+            {
+              "quote": "Figure 18: TIADS5483 Single Point Heavy Ion Error Cross Sections with varying Error Bounds (EB)",
+              "page": 16
+            },
+            {
+              "quote": "Figure 18 illustrates the error cross sections versus LET for a variety of EBs. At the lower LETs, EB does not significantly affect the error cross section. This is because most of the code errors have large amplitude differences (from the expected value) and are not filtered by the EBs. At the higher LETs, the code errors are a mixture large and small amplitude offsets.",
+              "page": 16
+            },
+            {
+              "quote": "              Ag                 720                 45°                69.5",
+              "page": 15
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.3e-4,
+          "xs_at_let_mev_cm2_mg": 69.5,
+          "xs_basis": "per device; SP test mode, error bound EB = 256 codes (least sensitive bound plotted)",
+          "xs_bound": "greater_than",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "HEAVY ION, SAME LET, LEAST SENSITIVE ERROR BOUND. Same run conditions as the EB = 10 record above, but with the error bound raised to EB = 256 codes (approximately 11.7 mV at 16 bits over 3 Vpp). Read off Figure 18. The factor of approximately 3 reduction between EB = 10 and EB = 256 at this LET quantifies how much of the error population consists of small-amplitude code perturbations. At low LET the EB choice makes almost no difference, because most errors there are large-amplitude.",
+          "source_quotes": [
+            {
+              "quote": "Figure 18: TIADS5483 Single Point Heavy Ion Error Cross Sections with varying Error Bounds (EB)",
+              "page": 16
+            },
+            {
+              "quote": "At the higher LETs, the code errors are a mixture large and small amplitude offsets.",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-5,
+          "xs_at_let_mev_cm2_mg": 2.5,
+          "xs_basis": "per device; SP test mode, error bound EB = 10 codes",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "HEAVY ION, LOWEST LET TESTED. 250 MeV Ne at 0 degrees, effective LET 2.5 MeV*cm2/mg, SP test mode, EB = 10. Read off Figure 18 at the leftmost plotted point. ERRORS OCCUR AT THE LOWEST LET TESTED - the cross section is already approximately 2e-5 cm2 at LET 2.5, so no LET threshold was established and none is recorded. The LET threshold is at or below 2.5 MeV*cm2/mg, which is why the report never quotes one.",
+          "source_quotes": [
+            {
+              "quote": "              Ne                 250                  0°                 2.5",
+              "page": 15
+            },
+            {
+              "quote": "Effective LETs ranged from 2.5MeV*cm2 /mg to 83.4 MeV*cm2/mg by varying the ion and by varying the angle of incidence.",
+              "page": 15
+            },
+            {
+              "quote": "Figure 18: TIADS5483 Single Point Heavy Ion Error Cross Sections with varying Error Bounds (EB)",
+              "page": 16
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; four point (FP) test mode, burst cross sections only (single-cycle upsets excluded)",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "set_duration_us": null,
+          "provenance": "measured",
+          "condition": "HEAVY ION BURST LENGTHS. Four Point test mode (ADC clock at 4x the input data frequency, four samples per input period, dynamic window ordering to survive clock loss). Bursts - upsets lasting multiple ADC clock cycles - become significant at higher LETs. The maximum burst durations observed were 39 cycles at LET greater than 59, 180 cycles at LET 69.9 and 39 cycles at 83.4, with the summary stating the longest heavy ion burst lasted 39 cycles. Burst length is recorded in the condition rather than set_duration_us because the report gives it in ADC clock cycles, not time, and the clock frequency for each run is not stated.",
+          "source_quotes": [
+            {
+              "quote": "At LETs greater than 59 MeVcm2/mg, bursts have been observed with durations 39 cycles, 69.9 180 cycles, 83.4 39 cycles.",
+              "page": 18
+            },
+            {
+              "quote": "                     i. Heavy Ion bursts were not as frequent as proton bursts. The\n                        longest Heavy ion burst lasted 39 cycles",
+              "page": 29
+            },
+            {
+              "quote": "Figure 30: Heavy Ion Distorted vs. non-distorted Bursts. Data does not include upsets that are single-cycle duration (i.e. only burst cross sections are compared)",
+              "page": 23
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; SP test mode at 10 MHz, error bound EB (filter) = 64 codes",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 1.65e-10,
+          "proton_xs_at_energy_mev": 73.7,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 73.7,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "PROTON, LOWER ENERGY, MOST SENSITIVE FILTER. Indiana University Cyclotron, 73.7 MeV protons, Single Point test mode with ADC clock and data both at 10 MHz, error bound (filter) EB = 64 codes. Read off Figure 31. Vdd = 5 V, I/O = 3.3 V. Most upsets due to 73 MeV protons were single-cycle upsets; the number of bursts and their lengths were insignificant at this energy (Figure 36).",
+          "source_quotes": [
+            {
+              "quote": "Figure 31: Single Point Error Cross Sections for ADC Clock and Data at 10MHz. (Filter stands for EB in this figure)",
+              "page": 24
+            },
+            {
+              "quote": "Data was obtained for two energies at the Indiana University Cyclotron: 78Mev and 198MeV.",
+              "page": 23
+            },
+            {
+              "quote": "                   iii. Most upsets due to 73 MeV protons were single cycle upsets.",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; SP test mode at 10 MHz, error bound (filter) = 64 codes",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": 2.4e-10,
+          "proton_xs_at_energy_mev": 198.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 198.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "PROTON, HIGHER ENERGY, MOST SENSITIVE FILTER. Indiana University Cyclotron, 198 MeV protons, Single Point test mode at 10 MHz, EB (filter) = 64. Read off Figure 31. Approximately 1.45x the 73.7 MeV value. The report states the difference in cross sections between the 10 MHz and 100 MHz SP modes is statistically insignificant (Figure 32), so ADS5483 proton SEU cross sections are NOT frequency dependent. As the filter is raised the cross sections fall as expected: at EB = 2048 the values are approximately 6.3e-11 at 73.7 MeV and 9.9e-11 at 198 MeV.",
+          "source_quotes": [
+            {
+              "quote": "Figure 31: Single Point Error Cross Sections for ADC Clock and Data at 10MHz. (Filter stands for EB in this figure)",
+              "page": 24
+            },
+            {
+              "quote": "Figure 31 and Figure 32 show the error cross sections per proton energy at 10MHz and 100MHz SP test modes (ADC Clock frequency = ADC Data frequency). The difference in cross sections is statistically insignificant between the two frequencies. This suggests that ADS5483 SEU cross sections due to protons are not frequency dependent.",
+              "page": 24
+            },
+            {
+              "quote": "As the EB (filter) is increased, the cross sections decrease as expected for both energies tested (73.7MeV and 198MeV). However, the slope of the segment connecting 73.7MeV to 198MeV increases at the lower EBs. This shows that at higher energies there is a percentage increase in the number of smaller offset errors than that of the larger amplitude errors.",
+              "page": 24
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device; four point (FP) test mode, burst cross sections",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 198.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "PROTON BURSTS - THE MOST STRIKING RESULT OF THE CAMPAIGN. At 198 MeV and EB = 184, bursts lasted for THOUSANDS of ADC clock cycles, up to about 5000 cycles, compared with a maximum of 39 cycles for any heavy ion. Raising the error bound to EB = 512 (7.8 mV) reduces burst lengths to below about 2000 cycles and the long bursts largely disappear, which shows the long bursts consist entirely of JITTER points - very small perturbations within 7.8 mV of the expected value. The report attributes this to upsets in the analog clock circuitry, analog reference or regulator rather than the digital path. At 73.7 MeV the number and length of bursts were insignificant.",
+          "source_quotes": [
+            {
+              "quote": "It is very interesting that the proton tests produced upsets with much longer bursts than heavy ions. The longest burst observed under heavy ion tests was 39 ADC cycles. The longest bursts observed with protons (at 198MeV and EB=184) lasted for 1000's of ADC clock cycles. The long bursts only consist of jitter points and are very small perturbations from the expected value. The difference between the burst lengths observed with an EB=184 vs EB=512 are significant. Burst lengths are lower than 2000 (EB= 512) cycles versus 5000 (EB= 184).",
+              "page": 27
+            },
+            {
+              "quote": "Figure 35: long Bursts disappear with an EB=512 (7.8mV) – most long bursts at lower EBs were all within 7.8mV from expected values. The bursts were jittering around expected values suggesting analog clock circuitry, analog reference, or regulator upsets.",
+              "page": 28
+            },
+            {
+              "quote": "                    ii. Bursts due to 198 MeV Proton strikes could last thousands of\n                        cycles. However, at 7.8mV and above, the burst duration and\n                        frequency is significantly reduced. This is due to the fact that most\n                        of the burst upsets were small upsets from the expected values –\n                        i.e. the errors jittered around the expected values. This suggests\n                        that the analog circuitry has a significant sensitivity to protons with\n                        198MeV energy.",
+              "page": 29
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "NO CLOCK LOSSES OBSERVED, but the report explicitly flags this as unconfirmed: 'No clock losses were observed – however, this is still under investigation.' Clock loss was continuously monitored by watching the DRY (data ready) output against the expected frequency, with a watchdog in both SP and FP test modes, and the FP tester implemented Dynamic Window Ordering specifically to resynchronise after a clock loss. No fluence is stated for the clock-loss monitoring, so no limiting cross section is derived.",
+          "source_quotes": [
+            {
+              "quote": "    2. No clock losses were observed – however, this is still under investigation",
+              "page": 29
+            },
+            {
+              "quote": "The DRY is constantly monitored. If a DRY misses a clock cycle (or more), then it is registered and the Tester sends a message to the host signifying a clock loss with its corresponding time stamp.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEL TESTING WAS PLANNED BUT NO RESULT IS REPORTED. The test plan specifies SEL tests up to 85 C, run until an increase in supply current is observed or a fluence of 1e7 ions/cm2 is reached, with a documented recovery procedure and an SEL classification criterion (sharp current jump on the LabView monitor with the current staying at a high level). The Results and Summary sections contain NO mention of latchup, no supply-current data, and no statement that latchup did or did not occur. Recorded with all fields null so that the absence is visible rather than being indistinguishable from 'never tested'.",
+          "source_quotes": [
+            {
+              "quote": "Test Temperature:         Room Temperature for SEU/SET; up to 85°C for SEL",
+              "page": 11
+            },
+            {
+              "quote": "         SEL tests will be run until (1) an increase in supply current is observed, (2) or\n         a fluence of 107 ions/cm2 is reached.",
+              "page": 10
+            },
+            {
+              "quote": "Recovery from SEL:        If SEL is observed, must be able to determine if recovery is possible without power cycling. If recovery does not occur, power supply voltage should be incrementally lowered to determine the point at which recovery is observed.",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "tid": [
+        {
+          "value_krad": null,
+          "bound": null,
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "TID MONITORING WAS PERFORMED BUT NO NUMBER IS REPORTED. The test plan states 'Supply (leakage) current (Idd) was measured after each irradiation to monitor parametric degradation from TID. This was performed for each test.' No accumulated dose, no Idd values and no degradation observation appear anywhere in the Results or Summary sections. value_krad is null because no number exists to record; the entry is present so that the monitoring is visible to an auditor.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Monitoring TID:              Supply (leakage) current (Idd) was measured after each irradiation to monitor parametric degradation from TID. This was performed for each test.",
+              "page": 11
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "ALL FIVE RECORDED CROSS SECTIONS ARE FIGURE-DERIVED at 2 significant figures from linear-axis plots (Figures 18 and 31), per the v2.1 addendum. No cross-section table appears anywhere in the document. This drives the low confidence.",
+        "CROSS SECTION IS NOT A SINGLE NUMBER FOR THIS PART. It depends on the ERROR BOUND (EB), a post-processing parameter chosen by the analyst that defines how far an ADC output code may deviate from its expected value before being counted as an error. At the highest LET the EB = 10 and EB = 256 cross sections differ by a factor of about 3; for protons the EB = 64 and EB = 2048 values differ by a factor of about 2.5. Any consumer must record the EB alongside the cross section. The lowest EB used for FP testing was 184 codes = 2.8 mV; EB = 512 = 7.8 mV; EB = 16 = 1.95 mV for a 14-bit ADC.",
+        "NO SATURATION. Figure 18 shows the heavy ion cross section rising approximately linearly with LET all the way to the highest plotted point with no sign of a plateau, so saturated_xs_cm2 is null for every record and xs_bound 'greater_than' is used for the two high-LET points, per the v2.6 addendum.",
+        "NO LET THRESHOLD. Errors were observed at the lowest LET tested (2.5 MeV*cm2/mg), so no threshold was established and none is quoted by the report. let_threshold_mev_cm2_mg is null on every record.",
+        "PROTON ENERGY INCONSISTENCY in the source: the section heading says 'two energies at the Indiana University Cyclotron: 78Mev and 198MeV', the facility section says '75MeV and 200 MeV protons', the figure discussion says '73.7MeV and 198MeV', and one sentence says 'At the lower energy of 73.4'. 73.7 MeV is recorded because it is the value used in the figure axes and repeated most often; the others are flagged.",
+        "BEAM TUNE INCONSISTENCY: the Test Facilities section states 'Energy: 25MeV/u' for TAMU while the Results section states the tests used a '15MeV/u Tune'. The tabulated ion energies (Ne 250 MeV, Ar 496, Cu 560, Ag 720, Xe 940) are consistent with a 15 MeV/u tune.",
+        "FIGURE 18's x-axis extends only to 80 and its rightmost data point sits at approximately 70, so the SP heavy-ion data covers LET 2.5 to 69.5, NOT the full 2.5 to 83.4 range quoted in the text. The 83.4 point (Xe at 45 degrees) appears only in the FP burst figures.",
+        "The document is marked DRAFT in its running header on every page and contains obvious placeholders: 'There was a total of xxxxxx ADC tested', 'Lot # xx', and blank Initial Plan Submitted / Plan Updated / Test Set-up Demo Date / Test Date fields on the title page.",
+        "SAMPLE SIZE IS AMBIGUOUS: '2 were made available for heavy ion testing, including 1 control sample. 4 devices were made available for proton testing.' Two is recorded, being the heavy-ion figure, but the proton campaign used up to four and the total is given as 'xxxxxx'.",
+        "The device is described throughout as a 16-bit ADC, but the EB discussion computes minimum error bounds 'for a 14-bit ADC' (EB of 16 = 1.95 mV). The mismatch is not explained.",
+        "The FP method consistently detected MORE upsets than the SP method below EB = 512 (Figure 33), and the report states 'The reason is currently under investigation.' The two methods therefore do not give consistent cross sections at low EB.",
+        "No SEL, no TID and no destructive-event results are reported despite all three being in the test plan."
+      ],
+      "notes": "Evaluation board ADS548xEVM with one embedded ADC; no specialised DUT board was built due to time constraints. Test conditions: Vdd = 5 V, I/O = 3.3 V, stress tests at 5.25 V and 4.75 V; ADC clock 10 MHz to 100 MHz; sine wave data input from a function generator; angles 0, 45 and 60 degrees (limited by the size of the TI evaluation board). Ion set at TAMU: Ne 250 MeV (LET 2.5, 3.5, 5.0 at 0/45/60 deg), Ar 496 MeV (9.6, 13.6, 19.2), Cu 560 MeV (22.7, 32.1, 45.4), Ag 720 MeV (49.2, 69.5 at 0/45), Xe 940 MeV (53.9, 83.4 at 0/45). Two test methodologies developed by REAG: Single Point (SP), where clock and data are driven from the same source so the ADC theoretically always samples the same point and the output should stay near constant, and Four Point (FP), where the clock runs at 4x the data frequency so four points are sampled per data period, enabling phase, amplitude, distortion and burst-length analysis with per-clock-cycle granularity. FP uses Dynamic Window Ordering, keyed on the sign pattern of point-to-point derivatives, to stay synchronised through a clock loss. Errors are classified as single-cycle upsets versus bursts, and bursts as distorted (signal flattening, clock loss, temporary stuck bits) versus non-distorted (phase shift or jitter that preserves signal composition). At low LET most bursts keep their composition; as LET rises the distorted fraction approaches the non-distorted fraction. For protons at high energy most bursts are non-distorted. Practical recommendation: 'If the user is planning on using this device in a proton rich environment, attention must be given to the granularity of error range. An error range of 10mV will reduce the impact of prolonged burst upsets and enable better accuracy during averaging and frequency domain analysis of the ADC input signal.'"
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers are 1-based PDF page indices. The document has no printed page numbers.",
+      "Nine see[] records are emitted for the single part: three heavy-ion cross-section points (two error bounds at the highest LET plus the lowest LET tested), one heavy-ion burst-length characterisation, two proton cross-section points (one per energy), one proton burst characterisation, one clock-loss/SEFI record and one record documenting that SEL was planned but never reported. Several of these describe the SAME error population analysed at different error bounds or in different test modes and are NOT independent findings.",
+      "All cross sections were read off linear-axis plots (Figures 18 and 31) at 2 significant figures with confidence 'low', per the v2.1 addendum. No cross-section tables exist in the document.",
+      "A tid[] entry with a null value_krad is emitted to record that TID monitoring via Idd was performed after every irradiation but that no dose figure or degradation result is reported anywhere in the document."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

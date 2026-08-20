@@ -1,0 +1,150 @@
+{
+  "document": {
+    "reference": "2024-Carstens-NASA-TM-IXTA96P085T-24-003-SEE-test-report-20240005646.pdf",
+    "title": "Single Event Effect Test Report for the IXYS IXTA96P085T P-Channel -85V MOSFET",
+    "date": "2024-04-10",
+    "document_number": "NASA/TM-20240005646 (REAG 24-003)",
+    "authors": ["Tom Carstens", "Anthony Phan"],
+    "test_facility": "Lawrence Berkeley National Laboratory (LBNL) Berkeley Accelerator Space Effects (BASE) Facility, 88\" Cyclotron, 16 MeV/amu tune",
+    "modality": "text",
+    "pages": 18
+  },
+  "parts": [
+    {
+      "part_number": "IXTA96P085T",
+      "manufacturer": "IXYS",
+      "function": "P-Channel -85 V, 96 A power MOSFET (TrenchP)",
+      "technology": "TrenchP MOSFET",
+      "lot_date_code": null,
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 2.85,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Cumulative dose deposited by the Ag beam over the full run sequence on DUT 14, 15 and 17 (2.849E3 rad(Si) cumulative in the run log). Not a TID characterisation; no TID test was performed.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "11:18 48 17 5 5 -50 Ag 16.0 1007 0 48.7 5689.68744 3.04E+05 3.66E+06 2.37E+02 2.849E+03 5.343E+01 NA NA", "page": 10},
+            {"quote": "Dose [rad(Si)] ... Cum. Dose (rad(Si))", "page": 10}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEGR",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 48.7,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.3e-06,
+          "xs_at_let_mev_cm2_mg": 48.7,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Room temperature, in-air, 147Ag at 16 MeV/amu (1007 MeV, range 87.3 um), normal incidence (0 deg, worst case), LET 48.7 MeVcm2/mg. VGS = 0 V, VDS stepped -25 to -50 V in -5 V steps; 3E5 ions/cm2 per step. No failure at any step on DUTs 1, 14, 15 and 17. Failure criterion: gate current exceeding the 100 nA IGSS specification during the run or during the post-irradiation gate stress test.",
+          "source_quotes": [
+            {"quote": "Samples passed at -50V drain-source voltage (VDS) under irradiation with 16 MeV/u silver (linear energy transfer (LET) = 48.7 MeV∙cm2/mg) with gate biases of 0V and 5V. Tests were conducted at normal beam incidence (worst-case angle) in air.", "page": 5},
+            {"quote": "Failure was defined as the gate current exceeding the manufacturer gate-source leakage current (IGSS) specification of 100 nA during the beam run or during the post-irradiation gate stress (PIGS) test, and/or a sudden, sustained increase in the drain current during the beam run indicative of single event burnout (SEB).", "page": 10},
+            {"quote": "Ion Species: Ag ... Surface-Incident LET(Si) 48.7 ... DUT 1 VGS 0 Maximum Last Passing VDS -50 Minimum VDS at Failure n/a", "page": 11},
+            {"quote": "Fluence: All tests were run to 3x105 ions/cm-2.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 48.7,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.3e-06,
+          "xs_at_let_mev_cm2_mg": 48.7,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Room temperature, in-air, 147Ag, LET 48.7 MeVcm2/mg, normal incidence. VGS = +5 V, VDS stepped -25 to -50 V; 3E5 ions/cm2 per step. No failure at any step on DUTs 1, 14, 15 and 17.",
+          "source_quotes": [
+            {"quote": "The four devices tested under the 16-MeV/u Ag ion beam passed at -50 VDS with the gate at 0 V, then passed again under the 16-MeV/u Au ion beam at -50 VDS with the gate biased at 5V. Time limitations prevented additional testing with Ag.", "page": 11},
+            {"quote": "DUT 1 VGS 5 Maximum Last Passing VDS -50 Minimum VDS at Failure n/a ... 14 5 -50 n/a ... 15 5 -50 n/a ... 17 5 -50 n/a", "page": 11}
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 48.7,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.3e-06,
+          "xs_at_let_mev_cm2_mg": 48.7,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Room temperature, in-air, 147Ag, LET 48.7 MeVcm2/mg, normal incidence. VGS = 0 V, VDS to -50 V, 3E5 ions/cm2 per step. No sudden sustained drain-current increase on any of the 4 DUTs. Drain current limited to 10 mA.",
+          "source_quotes": [
+            {"quote": "and/or a sudden, sustained increase in the drain current during the beam run indicative of single event burnout (SEB).", "page": 10},
+            {"quote": "SEE Observed on Run: NA (all runs)", "page": 10}
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 48.7,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.3e-06,
+          "xs_at_let_mev_cm2_mg": 48.7,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Room temperature, in-air, 147Ag, LET 48.7 MeVcm2/mg, normal incidence. VGS = +5 V, VDS to -50 V, 3E5 ions/cm2 per step. No sudden sustained drain-current increase on any of the 4 DUTs.",
+          "source_quotes": [
+            {"quote": "Samples passed at -50V drain-source voltage (VDS) under irradiation with 16 MeV/u silver (linear energy transfer (LET) = 48.7 MeV∙cm2/mg) with gate biases of 0V and 5V.", "page": 5},
+            {"quote": "Finally, it should be noted that it is assumed for an individual sample that operation at bias conditions below those yielding no failure during testing will also result in no failure.", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Limiting cross section 3.3e-6 cm2 is computed as 1/(3.04e5 ions/cm2), the per-run fluence; the report quotes no cross section.",
+        "Section 8 says the devices 'passed again under the 16-MeV/u Au ion beam at -50 VDS with the gate biased at 5V', but Table IV, Table II and every run-log row list Ag only. Ag recorded; the Au reference is treated as an error.",
+        "Figure 3 caption reads 'Equivalent Test Circuit for the Si7113DN' - a different part number, apparently copied from another report.",
+        "Table I gives Part Function 'TrenchP' and Part Technology 'MOSFET' - the two fields appear transposed.",
+        "Run log contains runs beyond Table IV that are not reflected in the results: DUT 1 runs 9-10 at VGS 10 V and 15 V with VDS -85 V, and DUT 14 run 23 at VGS 0 V, VDS -85 V. Their outcome column is blank with notes 'may have broken ... Probably not from radiation. Something w/ inrush current from board'. These -85 V results are not recorded as passes.",
+        "DUT 16 (run 36) is excluded: 'Results for socket 4 look odd. Had prerad issues with socket 4 in the past before test trip'.",
+        "Flux column shows #DIV/0! for runs 10-30, so per-run flux is not recoverable for most of the test; fluence values are intact.",
+        "Test was stopped at -50 V, well below the -85 V rating, so the safe-operating-area result is bounded by the test, not by the device."
+      ],
+      "notes": "10 devices prepared, 4 tested plus 2 controls; DUTs 1, 14, 15, 17 reported in Table IV. Devices mechanically de-lidded at GSFC. Testing per MIL-STD-750-1 TM1080.1 Condition B gate stress. Gate current limit 1 mA, drain current limit 10 mA. Appendix C PIGS data show gate leakage in the nA range and no degradation trend across runs. Application-specific characterisation; no failures at any tested bias, so no SEGR/SEB threshold voltage was determined."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "document": {
+    "reference": "121991.pdf",
+    "title": "Test Report for Reed Solomon Encoder Test Structure Heavy Ion Experiment at Brookhaven National Laboratories 12/18-19/91 (DRAFT)",
+    "date": "1991-12-23",
+    "document_number": "SEP-13",
+    "authors": [
+      "K.A. LaBel",
+      "C. Crabtree"
+    ],
+    "test_facility": "Brookhaven National Laboratories Single Event Upset Test Facility (SEUTF), Tandem Van de Graaff",
+    "modality": "scanned",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "RS Encoder (High Speed Reed Solomon Encoder IC)",
+      "manufacturer": "Hewlett Packard (fabrication); designed by University of Idaho NASA SERC",
+      "function": "Reed-Solomon encoder, tested via two built-in 16-bit shift register test structures",
+      "technology": "bulk CMOS",
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "let_threshold_mev_cm2_mg": 26.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "LETmax tested = 26.5 MeV*cm2/mg (Ni-58 270 MeV; Si-28 190 MeV; LET range 7.8-26.5 via angle). NO SEUs observed at any LET -- 26.5 is a lower bound on LETth, not a measured threshold. Vcc = +5 V, 1 MHz clock, patterns 00H/FFH/0FH/33H/AAH.",
+          "source_quote": "The devices were tested with LET values ranging from 7.8 to 26.5. No SEUs were seen during any phase of the testing, however, latchup appeared to be occurring at LET values of greater than 20.",
+          "page": 4
+        },
+        {
+          "effect": "SEL",
+          "let_threshold_mev_cm2_mg": 20.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Apparent latchup above LET ~20 MeV*cm2/mg, but the document attributes it to a test-configuration error (floating pins), not to the device. Treat as invalid. Follow-on sentence: This was due to an error in the test configuration (many pins used in other portions of the device were left floating rather than being tied down).",
+          "source_quote": "The devices were tested with LET values ranging from 7.8 to 26.5. No SEUs were seen during any phase of the testing, however, latchup appeared to be occurring at LET values of greater than 20.",
+          "page": 4
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "notes": "Part is identified only generically as the 'RS Encoder' / 'Dual RS Encoder'; no vendor part number is given. The SEU result is a null result (no upsets), so no LET threshold or cross-section could be measured despite the study's stated objective. The apparent SEL is explicitly disclaimed by the authors as a test-setup artifact and should not be propagated as a device characteristic."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Document is marked DRAFT.",
+      "No SEUs were observed, so the study's target quantities (LET threshold and saturation cross section for SEU) could not be determined. Only a lower bound (LETmax = 26.5) exists.",
+      "Latchup observed above LET ~20 is explicitly attributed to a test-configuration error (pins left floating). It is recorded in see[] with a disclaimer in condition/notes; a consumer of this data must not treat it as a device SEL threshold.",
+      "Three samples were on the board but only two were exposed; sample_size=3 records the board population.",
+      "The scan has no text layer; all values were read visually."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

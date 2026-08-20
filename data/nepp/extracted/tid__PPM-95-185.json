@@ -1,0 +1,88 @@
+{
+  "document": {
+    "reference": "tid/PPM-95-185.pdf",
+    "title": "Radiation Report on: DAC08 (CASSINI/CIRS, Control # 14225, Project part # M38510/113025EA)",
+    "date": "1995-11-09",
+    "document_number": "PPM-95-185",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co-60 gamma ray source",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "DAC08",
+      "manufacturer": "PMI/Analog Devices",
+      "function": "8-bit DAC (CASSINI/CIRS part number M38510/113025EA)",
+      "technology": "Bipolar",
+      "lot_date_code": "9435",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 4.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 5.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated and annealed under bias per Figure 1 (VCC = +18 V, VSS = -18 V bias network); Iref is the radiation-sensitive parameter, minimum specification limit -3.00 uA",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0167, 0.0806],
+          "annealing": "168 hours at 25 C (no recovery observed), then 168 hours at 100 C (no rebound effects)",
+          "source_quotes": [
+            {"quote": "All irradiated parts passed all electrical tests throughout all irradiation steps up to and including the 4 krad irradiation level.", "page": 1},
+            {"quote": "After the 5 krad irradiation, S/N 2, 3 and 6 fell below the minimum specification limit of -3.00 uA for Iref, with readings of -3.17, -3.14 and -3.11 uA, respectively. All irradiated parts passed all other electrical tests at this irradiation level.", "page": 1},
+            {"quote": "The dose rate was between 0.06 and 0.29 krads/hour (see Table II for radiation schedule).", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Iref drift under the Figure 1 bias; readings at 10 krad ranged from -3.80 to -4.48 uA against a -3.00 uA minimum specification limit; all other parameters within spec",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0167, 0.0806],
+          "annealing": "168 hours at 25 C: no recovery observed; 168 hours at 100 C: no rebound effects",
+          "source_quotes": [
+            {"quote": "The same degradation in Iref continued to be observed, with gradually increasing readings, up to the 10 krad level. At 10 krads, readings ranged from -3.80 to -4.48 uA. All irradiated parts passed all other electrical tests up to and including this irradiation level.", "page": 1},
+            {"quote": "After annealing for 168 hours at 25°C, no recovery was observed", "page": 1},
+            {"quote": "After annealing for 168 hours at 100°C, no rebound effects were observed.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 5.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 5.0,
+          "failure_mode": "parametric",
+          "provenance": "quoted_heritage",
+          "condition": "Prior test of the same part type, Lot Date Code 9335, PMI/Analog Devices, December 1994, reported in PPM-95-103 for CASSINI/CIRS; levels 2.5, 5, 10, 15, 20, 30 and 50 krads; Iref most sensitive parameter, all irradiated parts exceeding specification limits after 5 krads",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0111, 0.0861],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "A radiation test of the same part type, with Lot Date Code 9335, manufactured by PMI/Analog Devices Inc., was performed in December, 1994, for CASSINI/CIRS (Report no. PPM-95-103). The radiation test levels in this test were 2.5, 5, 10, 15, 20, 30 and 50 krads, and the dose rate ranged between 0.04 and 0.31 krads/hour.", "page": 1},
+            {"quote": "Iref also proved to be the most sensitive parameter, with all irradiated parts exceeding specification limits after 5 krads. In the same test, the parts also showed marginal degradation in +NL after 10 krads and in Iil after 20 krads.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Table I lists quantity tested 6 (S/N 1 control, S/N 2-6 radiation samples) while the narrative says five parts were irradiated and one used as control; the narrative and table agree on five irradiated parts",
+        "the memo names S/N 2, 3 and 6 as failing at 5 krad, i.e. three of the five irradiated samples; the other two failed by 6 krad",
+        "third tid[] entry is a prior-lot (LDC 9335) result cited from report PPM-95-103, recorded as quoted_heritage, not a measurement in this document"
+      ],
+      "notes": "Table IV summary shows Iref moving from -2.00 uA pre-rad to -3.00 uA at 5 krad and -4.00 uA at 10 krad. No post-irradiation specification limits were provided by the manufacturer, so the failure criterion is the pre-irradiation data sheet limit. Prior-lot dose rate 0.04-0.31 krad/hour converted to 0.0111-0.0861 rad(Si)/s."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

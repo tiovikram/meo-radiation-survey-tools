@@ -1,0 +1,139 @@
+{
+  "document": {
+    "reference": "tid/VdG09JAN_CD54HCT4046AF3A.pdf",
+    "title": "Test Report - Total Ionizing Dose - Phase Lock Loop (CD54HCT4046AF3A) from Texas Instruments",
+    "date": "2009-01-09",
+    "document_number": null,
+    "authors": ["Stephen Buchner", "Jim Forney", "Martin A. Carts"],
+    "test_facility": "NASA GSFC Co-60 chamber, 30 rad(Si)/s",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "CD54HCT4046AF3A",
+      "manufacturer": "Texas Instruments",
+      "function": "Phase Lock Loop (5962-8875701EA)",
+      "technology": "CMOS",
+      "lot_date_code": "0747A",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Supply current I_vcc, maximum specified value +/-50 mA. Mean across 5 DUTs rose from 2.13 mA pre-rad to 4.14 mA at 100 krad(Si) - roughly double, but nowhere near the 50 mA limit. Control sample flat at 2.13 mA throughout. Irradiated under bias Vcc = 5 V with a 78 kHz, 5 V square wave on SIGin, room temperature. Highest level irradiated 100 krad(Si).",
+          "dose_rate_rad_s": 30.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "one week after the final exposure; mean I_vcc recovered from 4.14 mA to 2.92 mA",
+          "source_quotes": [
+            {"quote": "Table III\n                      Supply Current I_vcc (mA) as a function of TID [krad(Si)].\n                             The maximum specified value is +/- 50 mA", "page": 7},
+            {"quote": "    0            2.13       2.13     2.13        2.13       2.12       2.13      2.13      0.01\n    100            4.09       4.62     4.10        4.00       3.88       2.13      4.14      0.86\nPost Anneal         3         3.11     2.92        2.88       2.82       2.14      2.92      0.34", "page": 7}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Center frequency (EXCLUSIVE-OR phase comparator configuration, PC1 through the low-pass filter to VCOin, no signal on SIGin). No specification limit is given for this parameter. Mean rose monotonically from 73.36 kHz pre-rad to 135.22 kHz at 100 krad(Si), an 84% increase; the control sample stayed at 73.5 kHz.",
+          "dose_rate_rad_s": 30.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "one week; mean recovered from 135.22 kHz to 121.10 kHz (still 65% above pre-rad)",
+          "source_quotes": [
+            {"quote": "Table IV\n                                     Center Frequency (kHz) as a function of TID [krad(Si)]", "page": 8},
+            {"quote": "         0                      73.53     73.52     73.10     73.65    72.98     73.48      73.36     0.27\n       100                      133.10   149.60    131.30    131.70   130.40     73.52     135.22    26.21\n Post Anneal                     120     130.80    118.20    118.80   118.00     73.53     121.10    20.03", "page": 8}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Locking frequency at Vccin = 3.2 V (D-type flip-flop phase comparator, DC bias applied to VCOin through the low-pass filter, no signal on SIGin). No specification limit given. Mean rose from 75.73 kHz pre-rad to 139.98 kHz at 100 krad(Si), an 85% increase.",
+          "dose_rate_rad_s": 30.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "one week; mean recovered to 125.16 kHz",
+          "source_quotes": [
+            {"quote": "Table V.\n                      Locking Frequency (kHz) for Vccin = 3.2 V as a function of TID [krad(Si)]", "page": 9},
+            {"quote": "       0                          75.80         75.76      75.37    75.95    75.77    75.77      75.73     0.19\n     100                          137.10       155.90     135.60   136.40   134.90    75.85     139.98    27.37\nPost Anneal                        123         135.20     122.20   122.80   122.20    75.98     125.16    20.70", "page": 9}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Locking frequency at Vccin = 1.1 V (D-type flip-flop phase comparator). No specification limit given. Mean rose from 71.08 kHz pre-rad to 130.90 kHz at 100 krad(Si), an 84% increase.",
+          "dose_rate_rad_s": 30.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "one week; mean recovered to 117.38 kHz",
+          "source_quotes": [
+            {"quote": "Table VI\n                      Locking Frequency (kHz) for Vccin = 1.1 V as a function of TID [krad(Si)]", "page": 9},
+            {"quote": "       0                          71.40         71.40      70.50    71.40    70.70    71.10      71.08     0.40\n     100                          129.40       144.20     127.10   127.20   126.60    71.42     130.90    25.20\nPost Anneal                        116         126.60     114.50   115.40   114.80    71.43     117.38    19.32", "page": 9}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Highest locking frequency - square wave applied to SIGin and frequency raised until phase locking stopped. No specification limit given. Mean rose from 76.06 kHz pre-rad to 139.22 kHz at 100 krad(Si), an 83% increase.",
+          "dose_rate_rad_s": 30.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "one week; mean recovered to 117.44 kHz",
+          "source_quotes": [
+            {"quote": "Table VII\n                                      Highest Locking Frequency (kHz) as a function of TID [krad(Si)]", "page": 10},
+            {"quote": "          0                           76.10     76.10     75.90     76.20    76.00    76.00      76.06     0.10\n        100                           139.60   144.40    137.20    138.10   136.80    76.20     139.22    25.88\n Post Anneal                           116     123.50    119.20    114.80   114.20    76.40     117.44    17.12", "page": 10}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Lowest locking frequency - square wave applied to SIGin and frequency lowered until phase locking stopped. No specification limit given. Mean rose from 71.00 kHz pre-rad to 127.62 kHz at 100 krad(Si), an 80% increase.",
+          "dose_rate_rad_s": 30.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "one week; mean recovered to 114.00 kHz",
+          "source_quotes": [
+            {"quote": "Table VIII\n                                        Lowest Lock Frequency (kHz) as a function of TID [krad(Si)]", "page": 10},
+            {"quote": "          0                            71.10      71.10       70.80       71.20      70.80      71.00        71.00     0.17\n        100                            126.30    140.30      123.10      124.90     123.50      71.00       127.62    24.00\nPost Anneal                             114      122.60      111.00      111.80     111.10      71.10       114.00    18.06", "page": 10}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "DOSE UNIT CONTRADICTION: the Introduction says the part was exposed 'up to a TID of 100 krad(SiO2)' while the dose rate line and every table heading say krad(Si) / rad(Si)/s. Recorded as rad(Si) following the tables.",
+        "the report declares NO pass/fail criterion and states no specification limits for any of the five frequency parameters, so the frequency entries use bound characterised_to rather than at_least or failed_at. The only stated limit in the document is the +/-50 mA supply-current maximum, which was never approached.",
+        "no conclusion or recommendation section is present; the document ends with Table VIII / Fig. 9",
+        "the control sample readings in Table VIII drift (71.00, 71.10, 69.20, 70.90, 69.20, 70.80, 69.40, 71.00) by up to ~2.5%, indicating measurement repeatability of that order on the lowest-lock-frequency measurement",
+        "post-anneal condition is described only as 'one week later'; anneal temperature and bias state are not stated",
+        "Dut_4 center frequency at 30 krad reads 80.80 kHz, breaking the otherwise monotonic trend of its neighbours (~89-91 kHz); possible transcription error in Table IV"
+      ],
+      "notes": "All five frequency parameters drift upward by 80-85% at 100 krad(Si) with no functional loss and no exceeded specification, and recover only partially after a one-week anneal. ELDRS explicitly ruled out as an issue because the part is CMOS. Six parts total: SN 1-5 irradiated, SN 6 control. All five DUTs were populated in the irradiation board simultaneously and tested one at a time in the first socket afterwards. The six tid[] entries are per-parameter views of a single exposure sequence, not independent tolerances."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index part number is CD54HCT4046A; the document tests CD54HCT4046AF3A (5962-8875701EA)."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

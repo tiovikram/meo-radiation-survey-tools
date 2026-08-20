@@ -1,0 +1,93 @@
+{
+  "document": {
+    "reference": "121991.pdf",
+    "title": "DRAFT Test Report for Reed Solomon Encoder Test Structure Heavy Ion Experiment at Brookhaven National Laboratories 12/18-19/91, Version 1.0",
+    "date": "1991-12-23",
+    "document_number": "SEP-13 / 121991",
+    "authors": ["K. A. LaBel", "C. Crabtree"],
+    "test_facility": "Brookhaven National Laboratories (BNL) Single Event Upset Test Facility (SEUTF), tandem Van de Graaff, DUT in vacuum chamber",
+    "modality": "scanned",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "RS Encoder",
+      "manufacturer": "Hewlett Packard (fabrication); design by the University of Idaho / NASA Space Engineering Research Center for VLSI System Design",
+      "function": "High-speed CCSDS Reed Solomon Encoder IC with SEU-tolerant memory cell design; two 16-bit shift-register built-in test structures per device were the structures actually exercised",
+      "technology": "Bulk CMOS",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 26.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Two 16-bit shift-register test structures clocked at a nominal 1 MHz, +5 V supply, in vacuum, at LETs from 7.8 to 26.5 MeV.cm2/mg (Si-28 at 190 MeV, LET 7.8; Ni-58 at 270 MeV, LET 26.5; intermediate LETs by tilting the beam). Test patterns 00H, FFH, 0FH, 33H and AAH, outputs compared live against an unirradiated virgin device. NO SEUs at any LET tested.",
+          "source_quotes": [
+            {"quote": "The devices were tested with LET values ranging from 7.8 to 26.5. No SEUs were seen during any phase of the testing", "page": 4},
+            {"quote": "Since no SEUs were seen, the results are still very promising. It is desired to test these devices again with a corrected setup.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 20.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "APPARENT latchup at LET above 20 MeV.cm2/mg, which the authors attribute to a TEST-CONFIGURATION ERROR - many pins belonging to other portions of the device were left floating instead of being tied down. This is NOT a valid SEL result and the authors ask for a repeat with a corrected setup.",
+          "source_quotes": [
+            {"quote": "No SEUs were seen during any phase of the testing, however, latchup appeared to be occurring at LET values of greater than 20. This was due to an error in the test configuration (many pins used in other portions of the device were left floating rather than being tied down).", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "DRAFT report. The authors themselves invalidate the latchup observation ('This was due to an error in the test configuration') and request a repeat test. The SEL record is retained so the observation is visible, but it must NOT be treated as a latchup threshold for this device.",
+        "The apparent latchup may also compromise the SEU null result: if the device was latching above LET 20, the shift-register comparison above that LET was not being made under valid operating conditions. The SEU lower bound of 26.5 is therefore weaker than it looks.",
+        "NO FLUENCES ARE GIVEN anywhere in the document, so no limiting cross section can be derived from the zero-event result (schema v2.7 requires a stated fluence).",
+        "Only the built-in 16-bit shift-register TEST STRUCTURES were exercised, not the encoder's functional logic: 'heavy ion testing was performed on a built-in test structure in order to perform a quick-look estimation of SEU characteristics'. The result does not characterise the encoder as a whole.",
+        "Three RS Encoder samples were on the test board; two were irradiated (one at a time) and one served as the unirradiated comparison device.",
+        "The device is described as containing an SEU-tolerant (hardened) memory cell design, referencing Whitaker et al., 'SEU Hardened Memory Cells for a CCSDS Reed Solomon Encoder', IEEE TNS Dec. 1991.",
+        "No part number is given anywhere in the document; 'RS Encoder' is the index's generic name and is used as part_number.",
+        "No TID and no displacement-damage data in this document."
+      ],
+      "notes": "Baselined for the TRMM and XTE programs at GSFC. Test hardware: custom DUT board with an Orion Instruments Omnilab tester; an inverted 1 MHz oscillator clocked the DUTs while a non-inverted signal clocked the Omnilab, so data setup times stayed valid. The Omnilab compared DUT outputs against the virgin chip to detect upsets."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Scanned document read visually. Index claims 1 part and 1 parts[] entry is emitted.",
+      "This is a draft, quick-look experiment whose only positive finding (latchup) is disowned by its own authors as a setup artefact; the useful content is the SEU null result up to LET 26.5, itself weakened by the same setup problem."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

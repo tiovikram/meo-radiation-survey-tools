@@ -1,0 +1,180 @@
+{
+  "document": {
+    "reference": "T061703_UCC1806.pdf",
+    "title": "Single Event Effects and Total Ionizing Dose Testing of the Unitrode UCC1806 Pulse Width Modulator Controller",
+    "date": "2004-03-22",
+    "document_number": "T061703_UCC1806",
+    "authors": ["Jim Howard", "Marty Carts", "Tim Irwin"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune (SEE); Co-60 gamma (TID)",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "UCC1806",
+      "manufacturer": "Unitrode",
+      "function": "Pulse Width Modulator Controller (current-mode PWM with dual high-current FET drivers)",
+      "technology": "BiCMOS",
+      "lot_date_code": "0126",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 21.6,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Device #1, biased and operating during Co-60 exposure; functionality was not checked at intermediate values between 5 and 21.6 krad",
+          "dose_rate_rad_s": 0.278,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "For Device #1, it passed functionality at approximately 5 krads but failed at about 21.6 krads (functionality was not checked at intermediate values).", "page": 9},
+            {"quote": "Three devices were exposed sequentially (due to the limitation of only being able to power and test one device at a time) to Co-60 at an exposure rate of approximately 1 krad/hour.", "page": 9}
+          ]
+        },
+        {
+          "value_krad": 7.5,
+          "bound": "between",
+          "failed_at_krad": 27.6,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Device #2, biased and operating during Co-60 exposure; functionality was not checked at intermediate values between 7.5 and 27.6 krad",
+          "dose_rate_rad_s": 0.278,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Device #2, it passed functionality at approximately 7.5 krads but failed at about 27.6 krads (functionality was not checked at intermediate values).", "page": 9}
+          ]
+        },
+        {
+          "value_krad": 26.2,
+          "bound": "between",
+          "failed_at_krad": 50.8,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Device #3, biased and operating during Co-60 exposure",
+          "dose_rate_rad_s": 0.278,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Finally, Device #3 was functional through approximately 26.2 krads but failed after 50.8 krads.", "page": 9}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 76.2,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Three parts biased at nominal 12 V; LETs 8.7 to 76.2 MeV-cm2/mg (effective, via angle), at least 1E7 ions/cm2 at each LET value. No high current conditions indicating latchup or any other destructive mode.",
+          "source_quotes": [
+            {"quote": "Three parts, biased at nominal voltage (12 volts), were tested with heavy ions with LETs ranging from 8.7 to 76.2 MeV-cm2/mg, with at least 107 ions/cm2 at each LET value. In no test condition were any high current conditions observed that would indicate any latchup or other destructive mode. Therefore, the UCC1806 is considered to have an LET threshold for destructive events of greater than 76.2 MeV-cm2/mg.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 1.0,
+          "saturated_xs_cm2": 1.0e-3,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": 1.0e-3, "w": 35.7, "s": 3.3},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "All events (simple plus dropout), 12 Vdc internal supply and current-limited 12 Vdc outputs, application free-running near 200 kHz, no sync pulse train. Weibull fit parameters from Figure 5. High-LET points in the 'All Events' plot were excluded from the fit (trigger setting reduced simple-event capture).",
+          "source_quotes": [
+            {"quote": "The combined simple and dropout events have a threshold LET of approximately 1 MeV-cm2/mg and a saturation cross section of approximately 1.0 x 10-3 cm2.", "page": 4},
+            {"quote": "All Events\\n                                                                            Weibull Fit\\n                                                                            ? sat = 1.0 x 10-3 cm 2\\n                                                                            LETth = 1 MeV-cm2/mg\\n                                                                            W = 35.7 MeV-cm2/mg\\n                                                                            S = 3.3", "page": 7}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 9.0,
+          "saturated_xs_cm2": 1.7e-4,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": 1.7e-4, "w": 1670.0, "s": 0.68},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Dropout events only (both output channels disappear completely for an extended period, typically a few milliseconds, with an overshoot to nearly a volt during recovery). Weibull fit parameters from Figure 6.",
+          "source_quotes": [
+            {"quote": "The dropout events have a threshold LET of approximately 9 MeV-cm2/mg and a saturation cross section of approximately 1.7 x 10-4 cm2.", "page": 4},
+            {"quote": "Drop Out Captures\\n                                                                           Weibull Fit\\n                                                                           ? sat = 1.7 x 10-4 cm 2\\n                                                                            LETth = 9 MeV-cm2/mg\\n                                                                            W = 1670 MeV-cm2/mg\\n                                                                            S = 0.68", "page": 8}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 1.0,
+          "saturated_xs_cm2": 8.3e-4,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Simple events only (one to a few output pulses shortened, missing or temporally offset). Values are inferred by the authors by subtracting the dropout fit from the all-events fit, not separately fitted.",
+          "source_quotes": [
+            {"quote": "It should be determined from this that the simple events have the LET threshold of approximately 1 and saturation cross section of approximately 8.3 x 10-4 cm2.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Simple-event threshold and saturation cross-section are derived by subtraction from the two fitted curves, not measured or fitted independently.",
+        "Weibull saturation cross-sections and LET thresholds are stated as 'approximately' and are read off the Figure 5/6 fit annotations.",
+        "TID dose rate 1 krad/hour is stated as 'approximately'; converted to 0.278 rad(Si)/s.",
+        "Three separate parts give three different functional-failure brackets; the authors summarise the trend as functional failure between 20 and 30 krad, which does not cover Device #3 (functional through 26.2, failed after 50.8 krad)."
+      ],
+      "notes": "SEE test date 2003-06-17; TID test dates 2003-08-27 to 2003-09-04. Sample size three devices for SEE and three for TID (six total). Package PLCC20. Flux 1.0E3 to 1.3E5 particles/cm2/s. Ions: Ar (8.7), Cu (20.7), Kr (29.3), Xe (53.9) at normal incidence, with angle used to reach 76.2. All device parameters changed very little throughout the TID exposure - there were no significant parametric shifts prior to functional failure. Categorised as a Category 3 device."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

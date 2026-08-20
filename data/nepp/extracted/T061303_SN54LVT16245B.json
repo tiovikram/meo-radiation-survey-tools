@@ -1,0 +1,413 @@
+{
+  "document": {
+    "reference": "T061303_SN54LVT16245B.pdf",
+    "title": "Single Event Transient and Destructive Testing of the Texas Instrument SN54LVT16245B Octal Buffer/Driver With 3-State Outputs (Synopsis V1.0)",
+    "date": "2003-10-10",
+    "document_number": "T061303_SN54LVT16245B",
+    "authors": ["Jim Howard", "Chris Palor"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune; test date 18 June 2003",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "SN54LVT16245B",
+      "manufacturer": "Texas Instruments",
+      "function": "Octal Buffer/Driver with 3-State Outputs (Bus Transceiver)",
+      "technology": null,
+      "lot_date_code": "0302",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 76.2,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 76.2,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Vcc = 3.3 V, inputs 3.3 V, room temperature; power supply current limit set to 80 mA as the latchup detector (never exceeded). Each part exposed until a latch event occurred or 1e7 ions/cm2 was reached; no latchup at any LET up to effective LET 76.2 MeV-cm2/mg (Xe at 45 degrees)",
+          "source_quotes": [
+            {
+              "quote": "The two SN54LVT16245B Bus Transceivers were tested to measure the latchup cross section under the above conditions. Each part was place in the beam until a latch event occurred or 107 ions/cm2 – the beam fluence was then recorded. During our experiment, no latchup event occurred, yielding a threshold LET for latchup > 76.2 MeV-cm2/mg.",
+              "page": 4
+            },
+            {
+              "quote": "During the experiment, the SN54LVT16245B was tested with the voltage supply to the device set at 3.3 volts. Latch up for the device under test was monitored by setting the power supply current limit to 80mA. If at any point the device starts to draw more than 80mA then the power supply will shut down automatically. The set power supply current limit was never exceeded during testing.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 29.3,
+          "let_threshold_upper_mev_cm2_mg": 53.9,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Measured bracket, not a fit: no transients were seen with the Ar (8.7, 12.3) or Cu (20.7, 29.3) beams and transients were seen only with the Xe beam (53.9, 76.2). Vcc = 3.3 V, input voltages 3.3 V; outputs monitored through 74LS85 comparators with the trigger set 0.25-0.3 V below the monitored high output",
+          "source_quotes": [
+            {
+              "quote": "During testing the two SN54LVT16245B were irradiated with the Ar beam at both normal incidence and at 45 degrees (yielding an effective LET of approximately 8.7 MeV-cm2/mg and 12.3 MeV-cm2/mg). Then the parts were also irradiated with the Cu and then Xe beams at normal and 45 degrees incidence (yielding an effective LETs of approximately 20.7, 29.3, 53.9, and 76.2 MeV-cm2/mg). Testing was done for both parts with input voltages set to 3.3 volts. Transients from the SN54LVT16245B were only encountered with the Xe beam.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 30.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.4e-4,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": 30.0, "w": 600.0, "s": 0.2},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Weibull fit to the SET cross-section vs effective LET data, parameters printed in the Fig. 3 legend: sigma_sat = 1.4e-4 cm2, L0 = 30 MeV-cm2/mg, W = 600 MeV-cm2/mg, S = 0.2. Average cross section at each LET taken as the number of transient events divided by the total fluence of all runs at that LET. Vcc = 3.3 V",
+          "source_quotes": [
+            {
+              "quote": "? sat = 1.4 x 10-4 cm2 / L 0 = 30 MeV-cm2/mg / W = 600 MeV-cm/mg2 / S = 0.2   [Weibull Fit legend inside Figure 3]",
+              "page": 4
+            },
+            {
+              "quote": "Figure 3. Transient cross section as a function of the effective LET for the SN54LVT16245B Bus Transceiver. The curve shows an approximate threshold of 30 MeV-cm2/mg and a saturation cross section of greater that 10-4 cm2.",
+              "page": 4
+            },
+            {
+              "quote": "A Weibull fit to the data gives an LET threshold for transient of approximately 5 MeV-cm2/mg and a saturation cross section is approximately 7.0 x 10-5 cm2.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.0e-5,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT #1, Xe at normal incidence, effective LET 53.9 MeV-cm2/mg, Vcc = 3.3 V. Read off the log-scale Fig. 3",
+          "source_quotes": [
+            {
+              "quote": "Figure 3. Transient cross section as a function of the effective LET for the SN54LVT16245B Bus Transceiver. The curve shows an approximate threshold of 30 MeV-cm2/mg and a saturation cross section of greater that 10-4 cm2.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.5e-5,
+          "xs_at_let_mev_cm2_mg": 53.9,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT #2, Xe at normal incidence, effective LET 53.9 MeV-cm2/mg, Vcc = 3.3 V. Read off the log-scale Fig. 3",
+          "source_quotes": [
+            {
+              "quote": "Figure 3. Transient cross section as a function of the effective LET for the SN54LVT16245B Bus Transceiver. The curve shows an approximate threshold of 30 MeV-cm2/mg and a saturation cross section of greater that 10-4 cm2.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.5e-5,
+          "xs_at_let_mev_cm2_mg": 76.2,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "DUT #1, Xe at 45 degrees, effective LET 76.2 MeV-cm2/mg, Vcc = 3.3 V. Read off the log-scale Fig. 3 (only one point is plotted at this LET)",
+          "source_quotes": [
+            {
+              "quote": "Figure 3. Transient cross section as a function of the effective LET for the SN54LVT16245B Bus Transceiver. The curve shows an approximate threshold of 30 MeV-cm2/mg and a saturation cross section of greater that 10-4 cm2.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 29.3,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Cu at 45 degrees, effective LET 29.3 MeV-cm2/mg, Vcc = 3.3 V; no transients observed, plotted in Fig. 3 as a downward-arrow upper limit at about 1e-7 cm2 (consistent with the stated 1e7 ions/cm2 run fluence)",
+          "source_quotes": [
+            {
+              "quote": "Transients from the SN54LVT16245B were only encountered with the Xe beam.",
+              "page": 3
+            },
+            {
+              "quote": "Each part was place in the beam until transient events occurred or 107 ions/cm2 was reached.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 20.7,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Cu at normal incidence, effective LET 20.7 MeV-cm2/mg, Vcc = 3.3 V; no transients observed, plotted in Fig. 3 as a downward-arrow upper limit at about 1e-7 cm2",
+          "source_quotes": [
+            {
+              "quote": "Transients from the SN54LVT16245B were only encountered with the Xe beam.",
+              "page": 3
+            },
+            {
+              "quote": "Each part was place in the beam until transient events occurred or 107 ions/cm2 was reached.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 12.3,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Ar at 45 degrees, effective LET 12.3 MeV-cm2/mg, Vcc = 3.3 V; no transients observed, plotted in Fig. 3 as a downward-arrow upper limit at about 1e-7 cm2",
+          "source_quotes": [
+            {
+              "quote": "Transients from the SN54LVT16245B were only encountered with the Xe beam.",
+              "page": 3
+            },
+            {
+              "quote": "Each part was place in the beam until transient events occurred or 107 ions/cm2 was reached.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 8.7,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Ar at normal incidence, effective LET 8.7 MeV-cm2/mg, Vcc = 3.3 V; no transients observed, plotted in Fig. 3 as a downward-arrow upper limit at about 1e-7 cm2",
+          "source_quotes": [
+            {
+              "quote": "Transients from the SN54LVT16245B were only encountered with the Xe beam.",
+              "page": 3
+            },
+            {
+              "quote": "Each part was place in the beam until transient events occurred or 107 ions/cm2 was reached.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "set_duration_us": 0.215,
+          "condition": "Sample transient of Figure 4, inferred from the comparator output (not the DUT output) by the calibration that comparator transient height maps to DUT pulse width; the comparator output went below 0.8 V. LET not stated for this example",
+          "source_quotes": [
+            {
+              "quote": "Using Figure 4 as an example we can conclude that the transient from the DUT was about 215 ns since the output of the comparator went below 0.8 volts.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "set_duration_us": 0.1,
+          "condition": "Second sample transient (Figure 5), pulse width inferred from the comparator output. LET not stated for this example",
+          "source_quotes": [
+            {
+              "quote": "Figure 5 is also another example of a transient. The pulse width of this transient is about 100 ns.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 76.2,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Output 'hang-up' (stuck output requiring a soft reset via the XOR select line, or a power cycle) - none observed at any LET up to effective LET 76.2 MeV-cm2/mg; the soft reset circuit was never used. Vcc = 3.3 V",
+          "source_quotes": [
+            {
+              "quote": "The outputs of the SN54LVT16245B never “hanged up” during testing so the soft reset circuit was never used.",
+              "page": 1
+            },
+            {
+              "quote": "the results were still good because no device latchup occurred, the outputs did not hanged up and there were no destructive failure that resulted from the irradiation of the parts.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 76.2,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Destructive single-event failure: none observed on either part at any LET up to effective LET 76.2 MeV-cm2/mg, Vcc = 3.3 V",
+          "source_quotes": [
+            {
+              "quote": "Even though there were transients present in the SN54LVT16245B experiment and that some of the transients were about 215 ns in width, the results were still good because no device latchup occurred, the outputs did not hanged up and there were no destructive failure that resulted from the irradiation of the parts.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Three-way contradiction on the SET Weibull parameters. Narrative (p4): 'an LET threshold for transient of approximately 5 MeV-cm2/mg and a saturation cross section is approximately 7.0 x 10-5 cm2'. Figure 3 caption (p4): 'an approximate threshold of 30 MeV-cm2/mg and a saturation cross section of greater that 10-4 cm2'. Figure 3 in-plot legend: sigma_sat = 1.4e-4 cm2, L0 = 30, W = 600, S = 0.2. The legend values are recorded as primary (caption agrees on L0 = 30); the narrative's 5 / 7.0e-5 are the discarded alternative",
+        "sigma_sat = 1.4e-4 cm2 is a FITTED Weibull asymptote; the measured points (4.5e-5 to 6.5e-5 cm2 at LET 53.9-76.2) sit well below it and do not plateau, so the saturation value is not observed",
+        "Weibull onset L0 = 30 is not independently supported: the highest zero-event LET is 29.3 and the lowest LET with events is 53.9, so the measured bracket is 29.3 < LETth < 53.9. A separate 'between' record carries that measured bracket; the fit record and the bracket record describe the same data and must not be counted as two independent findings",
+        "All cross-section point values are read from the log-scale Fig. 3 (2 significant figures); no data table is printed",
+        "Zero-event upper limits at LET 8.7, 12.3, 20.7 and 29.3 are plotted in Fig. 3 as downward arrows at about 1e-7 cm2; recorded as limiting cross sections consistent with the stated 1e7 ions/cm2 per-run fluence, but the per-run fluences are not tabulated",
+        "Effective LETs disagree between sections: Section III table gives Ar 8.57, Cu 20.7, Xe 53.1 MeV-cm2/mg while Section V quotes 8.7, 20.7 and 53.9 for the same beams at normal incidence. The Section V values are used because Figure 3 is plotted against them",
+        "SET pulse widths (215 ns, 100 ns) are inferred from the comparator output amplitude, not measured at the DUT output: 'Since the heights of the transients stemming from the DUTs were not monitored during the experiment, we cannot determine the height of the transients by looking at the output of the comparators.' No LET is attached to either example",
+        "Figure 1 caption misnames the part: 'Block diagram for the test configuration for the SN64BCT126A'"
+      ],
+      "notes": "SEE only; no TID or displacement damage testing. Flux 5.3e4 to 1.5e5 particles/cm2/s. Two devices tested, LDC 0302. GSFC categorisation: 'The SN54LVT16245B Bus Transceivers are Category 2 devices' (recommended for NASA/GSFC spaceflight use, but may require mitigation techniques). Transients were detected indirectly via two 74LS85 four-bit comparators driven by the DUT outputs, one DUT configured A-to-B and the other B-to-A; comparator trigger thresholds 4.5 V (DUT 1, high output 4.7 V) and 4.2 V (DUT 2, high output 4.5 V)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "document": {
+    "reference": "b110990.pdf",
+    "title": "Test Report for Heavy Ion Tests at BNL of SEEQ Technologies DQ28C256, Signetics 82HS641A, Honeywell HFE4811-013, and Honeywell HFD3801-002 (Version 2.0)",
+    "date": "1990-11-10",
+    "document_number": "b110990",
+    "authors": [
+      "Kenneth A. LaBel"
+    ],
+    "test_facility": "Brookhaven National Laboratory Single Event Upset Test Facility (SEUTF), Tandem Van de Graaff; ions F-19 140 MeV LET 3.38, Cl-35 208 MeV LET 11.5, Ni-58 268 MeV LET 26.5, I-127 320 MeV LET 59.7 MeV*cm2/mg at 0 deg, higher effective LET by tilting",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "DQ28C256",
+      "manufacturer": "SEEQ Technologies",
+      "function": "32k x 8 EEPROM (DQ28C256-250)",
+      "technology": "CMOS/EPI",
+      "lot_date_code": "9044",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 72.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "READ-CYCLE operation. Device written with a checkerboard pattern with the beam off, then read sequentially low-to-high address under beam. No upsets at effective LET values up to 72.9 MeV*cm2/mg, the highest tested. Devices delidded. A second beam-off read was used to distinguish cell upsets from latch upsets.",
+          "source_quotes": [
+            {"quote": "1. During read operations, we were unable to cause the occurrence of an SEU. I.e., no upsets occurred at LET values up to 72.9 (the highest tested).", "page": 4},
+            {"quote": "a. Read Cycle: The device was written with a known checkerboard pattern while the ion beam was off. The\nion beam was then opened and the device read sequentially from low address to high address, and the results\nwritten to a data file.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 3.38,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.0e-02,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device, based on the number of bytes that had errors",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "WRITE-CYCLE operation. Device erased then written with a checkerboard pattern WHILE under beam, then read with the beam off. SEUs occurred at every LET tested, starting at the lowest, LET 3.38 MeV*cm2/mg (F-19 at 0 deg), so the write-mode SEU threshold is at or below 3.38. Nearly every affected byte read back as FF hex rather than the programmed AA or 55 hex, suggesting upsets in address/control circuitry or the 64-byte write buffer causing locations to be skipped; a few errors were single bit flips.",
+          "source_quotes": [
+            {"quote": "2. During write operations, SEUs occurred at every LET value tested starting at an LET of 3.38. Nearly every time an SEU occurred, the byte affected became an FF hex as opposed to the programmed AA or 55 hex.", "page": 4},
+            {"quote": "The asymptotic cross-section based on the number of bytes that had errors was determined to be greater than 10E-2 cm2 per device. Figure 3 illustrates the device cross section as a function of LET values.", "page": 4},
+            {"quote": "b. Write Cycle: The test device was written with a known checkerboard pattern while being irradiated. The\npart was then read without the ion beam on and stored to a data file.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 53.2,
+          "let_threshold_upper_mev_cm2_mg": 59.7,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "PERMANENT (hard, non-recoverable) device errors during write-cycle testing: the correct bit pattern could no longer be rewritten to the address where the error occurred. Threshold bracketed between LET 53.2 (no permanent errors) and LET 59.7 MeV*cm2/mg (permanent errors observed). Two damaged devices were replaced and no higher-LET testing was done on them. The report does not identify the physical mechanism, so the generic SEE code is used rather than SEDR or SEGR.",
+          "source_quotes": [
+            {"quote": "Additionally, permanent device errors occurred starting at an LET of 59.7. What occurred was the inability to rewrite the correct bit pattern to the address where the error occurred. Once this error occurred, we replaced the two devices we observed the damage in and perform no further testing at higher LET values since they rendered the device less than fully functional. The threshold for this occurrence is between 53.2 (where no permanent errors occurred) and 59.7 (where permanent errors did occur). Figure 4 illustrate the permanent device error cross section as a function of LET.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 72.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No latchup observed in any read- or write-cycle test, up to the highest effective LET used in the campaign, 72.9 MeV*cm2/mg. Delidded devices.",
+          "source_quotes": [
+            {"quote": "3. No latchup was observed on any of the above tests.", "page": 4},
+            {"quote": "1. During read operations, we were unable to cause the occurrence of an SEU. I.e., no upsets occurred at LET values up to 72.9 (the highest tested).", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The asymptotic write-mode cross section is printed as 'greater than 10E-2 cm2 per device'. Read literally that is 0.1 cm2; by the usual convention of these reports it means 1.0E-2 cm2. Recorded as 1.0e-2 with xs_bound 'greater_than'; the ambiguity is unresolved and the value should be treated as order-of-magnitude only. It is also larger than any plausible die area, which itself suggests the number is a per-byte-count artefact rather than a physical device cross section.",
+        "saturated_xs_cm2 is used for the write-mode value because the report calls it 'asymptotic', but it is stated as a lower bound ('greater than'), so saturation was NOT demonstrated. Do not feed it to a Petersen FOM.",
+        "Figures 2, 3 and 4 (LET-vs-angle data, device SEU cross section vs LET, permanent-error cross section vs LET) are referenced in the text but the image files are MISSING from the PDF ('Figure 3: (b110990c.gif) not available.'). No per-LET cross-section points could be read; only the narrative bounds survive.",
+        "LET 72.9 MeV*cm2/mg is never listed in the ion table (max 59.7 at 0 deg for I-127); it is an effective LET obtained by tilting, quoted only in the results narrative.",
+        "No fluences are stated anywhere in the report, so no limiting cross section could be derived from the read-mode or latchup null results.",
+        "The permanent write failures and the write-mode SEUs come from the same exposures; they are not independent campaigns.",
+        "No TID data of any kind in this document."
+      ],
+      "notes": "Three EEPROM samples in ZIF sockets on the DUT board, delidded to meet facility penetration limits. Tested with a Computer Service Technology Triple Crown TC-700; full-device read under 10 s, full write/program 5-7 minutes, SEU detection done off-line after the run. The report recommends the part for read-only use and advises against in-flight programming pending further investigation."
+    },
+    {
+      "part_number": "82HS641A",
+      "manufacturer": "Signetics",
+      "function": "8k x 8 bipolar PROM",
+      "technology": "Bipolar",
+      "lot_date_code": "9025A",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 72.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Read-cycle testing only (a PROM cannot be written), essentially the same procedure as for the EEPROM. No SEUs at effective LET values up to 72.9 MeV*cm2/mg. Devices delidded.",
+          "source_quotes": [
+            {"quote": "B. Signetics 82HS641A PROM\n\n1. No SEUs were observed at LET values up to a value of 72.9.", "page": 4},
+            {"quote": "2. Signetics 82HS641A PROM\n\nThe read cycle testing was essentially the same as for the EEPROM.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 72.9,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No latchup at effective LET values up to 72.9 MeV*cm2/mg. Delidded bipolar PROM.",
+          "source_quotes": [
+            {"quote": "2. No latchup was observed at LET values up to a value of 72.9.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Entirely null results; no cross section of any kind is quoted and no fluence is stated, so no limiting cross section could be derived.",
+        "The summary recommends the part 'given previous total dose studies', but this document reports no TID data of its own and does not cite the studies."
+      ],
+      "notes": "Three samples in ZIF sockets, delidded for facility penetration limits, read with the Triple Crown TC-700."
+    },
+    {
+      "part_number": "HFE4811-013",
+      "manufacturer": "Honeywell",
+      "function": "TTL integrated fiber-optic transmitter",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "INVALID TEST, no usable result. Multiple exposures at varying LETs produced neither upset nor latchup, but the devices were NOT delidded and the report states the ions probably never reached the die, so the null result is explicitly disowned. No LET values, fluences or cross sections are given for these runs. Test method: 100 kHz square wave into the transmitter, optical link to the HFD3801 receiver, receiver output compared against the delayed original with an error counter.",
+          "source_quotes": [
+            {"quote": "We ran multiple tests with these devices at varying LETs and were unable to make the device upset or latchup. However, the devices were packaged and not delidded, so it is unlikely that the ions were actually penetrating the device package. Therefore, the results are suspect.", "page": 4},
+            {"quote": "We were unable to properly test the Honeywell Integrated Optical devices and plan to perform a retest with a modified/delidded package to ensure accurate results.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "NO VALID RADIATION RESULT for this part. The null result is invalidated by the report itself: the part was not delidded and the ions are believed not to have reached the die. The see[] record is retained only so the part is distinguishable from 'never tested', with bound left null because no LET is quoted and no threshold is established.",
+        "The device table lists Date Code 'TBS' and Technology 'TBS' (to be supplied) for both Honeywell parts, so no lot date code or technology is available.",
+        "The transmitter and receiver were exercised as a linked PAIR (transmitter -> fibre -> receiver -> comparator), so an upset could not have been attributed to one part or the other even had the test been valid. Cross-reference the HFD3801-002 entry: these are the same exposures, not two independent findings.",
+        "A retest with a delidded package was planned but is not part of this document."
+      ],
+      "notes": "Two transmitters and two receivers were mounted in transistor-type sockets on the DUT board. Test circuit designed by Jim Cooley of Code 735."
+    },
+    {
+      "part_number": "HFD3801-002",
+      "manufacturer": "Honeywell",
+      "function": "TTL integrated fiber-optic receiver",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEE",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "INVALID TEST, no usable result. Same linked transmitter/receiver exposures as the HFE4811-013 entry: no upset or latchup at varying LETs, but the packages were not delidded and the ions are believed not to have penetrated to the die. No LET values, fluences or cross sections are reported.",
+          "source_quotes": [
+            {"quote": "We ran multiple tests with these devices at varying LETs and were unable to make the device upset or latchup. However, the devices were packaged and not delidded, so it is unlikely that the ions were actually penetrating the device package. Therefore, the results are suspect.", "page": 4},
+            {"quote": "These devices were irradiated in turn and the described test circuitry was utilized to determine if any errors occurred.", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "NO VALID RADIATION RESULT for this part - the report explicitly declares the null result suspect because the package was not delidded.",
+        "Same exposures as the HFE4811-013 entry (linked optical pair); must not be counted as an independent finding.",
+        "Date code and technology given as 'TBS' in the device table."
+      ],
+      "notes": "Receiver converts the optical signal back to a TTL square wave, which was compared (with a delay circuit for cable skew) against the 100 kHz input driving the transmitter; an upset was defined as a comparison failure."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Page numbers are 1-based PDF page indices and coincide with the printed footer numbers 1-5.",
+      "Index part list gives short forms 'HFD3801' and 'HFE4811'; the document's full part numbers HFD3801-002 and HFE4811-013 are used in parts[].",
+      "All four figures in this document are missing image files ('not available.') in the PDF, so the two cross-section-vs-LET plots (Figures 3 and 4) could not be read. This is the main data loss in the extraction.",
+      "Two of the four parts (the Honeywell optical transmitter and receiver) have no valid result: the report disowns its own null findings for them."
+    ],
+    "parts_claimed_by_index": 4
+  }
+}

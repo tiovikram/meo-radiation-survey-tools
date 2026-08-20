@@ -1,0 +1,118 @@
+{
+  "document": {
+    "reference": "G05OCT_MT29F2G08B_TID.pdf",
+    "title": "Total Dose test report for the Micron NAND Flash Memory DC 0524",
+    "date": "2005-10-23",
+    "document_number": "G05OCT_MT29F2G08B_TID_V2",
+    "authors": ["T. Oldham", "B. DiBari", "M. Friendlich", "Hak Kim", "Tim Irwin"],
+    "test_facility": "Co-60 gamma (implied); average dose rate 7.01 rad(Si)/s",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "MT29F2G08B",
+      "manufacturer": "Micron",
+      "function": "NAND Flash Memory (floating gate NAND cell)",
+      "technology": "90 nm CMOS",
+      "lot_date_code": "0524",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "First test group (DUTs A, B, C, D), static manual testing at 10 MHz (100 ns cycle time), biased per Table II. All devices passed all tests up to 30 krad(Si); at 50 krad DUT A had 2 read errors and the rest had zero errors.",
+          "dose_rate_rad_s": 7.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "In the first set of tests, all devices passed all tests up to 30krads(Si). At 50krads (Si) DUT A had 2 read errors; the remaining devices had zero errors.", "page": 2},
+            {"quote": "The devices were exposed to cumulative doses of 1, 5, 10, 20, 30, 50, 75, and 100 krads(Si), under bias (See Table II) at an average dose rate of 7.01 rads (Si)/sec.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "between",
+          "failed_at_krad": 75.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "First test group, 10 MHz. At 75 krad(Si) DUT C experienced a functional failure and could not be erased; DUT B also would not erase (6,200 errors, 27,993 after erase); DUT A had 10,000 errors on first read but still erased and wrote; DUT D remained fully functional.",
+          "dose_rate_rad_s": 7.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Unbiased at room temperature for approximately 90-96 h. All devices appeared fully functional when exercised manually, but were completely non-functional when tested dynamically (Read/Erase/Write under computer control); unirradiated controls passed the dynamic test, so residual radiation damage remains.",
+          "source_quotes": [
+            {"quote": "At 75 krads (Si), DUT C experienced a functional failure, and could not be erased.", "page": 2},
+            {"quote": "DUTB had 6,200 errors, 27,993 errors after erase. The device had a functional failure, it would not erase, but you could write zero, this device was set aside to anneal", "page": 3},
+            {"quote": "All devices after sitting unbiased at room temperature for approximately 90+ hours appeared to regain full functionality, when tested manually. However, these devices were completely non-functional when tested dynamically, Read/Erase/Write under computer control. Since unirradiated controls passed this dynamic test, the failure is due to radiation damage, despite the apparent annealing.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "between",
+          "failed_at_krad": 75.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Second test group (DUTs I and J), 33 MHz (30 ns cycle time), biased per Table II. Complete functional failure between 50 and 75 krad: at 75 krad both had no read errors initially but the erase function had failed completely - the AA pattern was still AA after erase; write still worked until all bits were written to zero.",
+          "dose_rate_rad_s": 7.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "In the second set of tests, results were generally similar to the first tests, with complete functional failure between 50 and 75 krad.", "page": 2},
+            {"quote": "DUTs I and J had no read errors initially, but the erase function had failed completely. The AA pattern was still AA after erase. The write function still worked, but once all the bits were written to zero, nothing more could be done with the parts.", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "bound": "failed_at",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Second test group, DYNAMIC test only (continuous block-by-block Read/Erase/Write under computer control, 33 MHz). No errors before irradiation; a few hundred errors at the lowest dose applied in this group (10 krad): device I 418 errors on the first pass, device J 18 errors. Error count then increased rapidly with dose (~300,000 and ~35,000 at 20 krad; ~800,000 and >8 million at 30 krad).",
+          "dose_rate_rad_s": 7.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "In the dynamic tests, there were no errors prior to irradiation, a few hundred errors at the lowest dose (10 krad), and the number increased rapidly with dose.", "page": 2},
+            {"quote": "In the dynamic test, device I had 418 errors on first pass, zero on second pass; device J had 18 errors first pass, zero on second pass.", "page": 3},
+            {"quote": "At 30 krad, both devices were error-free, except in the dynamic test. In the dynamic test, device I had about 800,000 errors, device J more than 8 million.", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "bound": "failed_at",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Second test group, STATIC read test, 33 MHz. Isolated single-bit read errors appeared at 10 krad and 20 krad; reproducible until reset but did not recur at the next dose. The errors were ones turning into zeroes - the opposite of normal radiation damage.",
+          "dose_rate_rad_s": 7.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "In static tests, there were isolated single bit read errors at 10 krad, and 20 krad, which were reproducible until reset, but they did not recur at the next dose. These were ones turning into zeroes, which is the opposite of normal radiation damage.", "page": 2},
+            {"quote": "At 10 krad, device I had no errors. Device J had one bad bit, reproducible, at the same address in cache, and non-cache mode, until reset. The address was not in a block previously identified as bad.", "page": 3}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The tolerance is strongly test-mode dependent: static/manual testing survives to 50-75 krad(Si) while the dynamic block-by-block Read/Erase/Write test shows hundreds of errors already at 10 krad. Separate tid[] entries are given for each mode; they must not be collapsed.",
+        "Dose level lists disagree: the Test Method section says 'cumulative doses of 1, 5, 10, 20, 30, 50, 75, and 100 krads(Si)' while Table I says '1, 5, 10, , 20, 30, 40, 50, 60, 75, and 100krads(Si)'.",
+        "Sample size disagrees: Table I says 'Quantity Tested: 4' and lists radiation samples 'A, B, C, D', but the narrative describes a second group of two more devices (I and J), giving 6 irradiated parts in total. sample_size recorded as 6.",
+        "Report is marked DRAFT (header 'G05OCT_MT29F2G08B_TID_V2 - DRAFT'), dated 10-23-2005 and revised 1-26-2006.",
+        "Test facility is not named in the document; only the average dose rate of 7.01 rad(Si)/s is given.",
+        "Post-anneal (90-96 h unbiased at room temperature) the parts appear functional under manual test but fail the computer-controlled dynamic test; the report attributes this to residual timing degradation and confirms it with unirradiated controls."
+      ],
+      "notes": "Primary failure mode is the inability to erase and the inability to write anything but zeros. Occasional intermittent bad bits read ones (incorrectly) as zeroes, which the authors say suggests incomplete erasure rather than classical radiation damage. Dynamic errors are timing-related but not affected by changing the clock cycle time; the authors conclude that after the state machine sends 'Ready' there is a settling time that TID lengthens. Package 48-pin TSOP, supply +3.3 V. Two devices (A, B) were read-only tested in cache and non-cache mode; two (C, D) exercised read/write/erase with FF, AA, 55 and 00 patterns."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

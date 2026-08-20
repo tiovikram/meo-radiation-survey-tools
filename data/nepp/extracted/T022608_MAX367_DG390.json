@@ -1,0 +1,202 @@
+{
+  "document": {
+    "reference": "T022608_MAX367_DG390.pdf",
+    "title": "SEE Test Plan/Report V1.0 - Heavy Ion SEL Test of MAX367 and DG390 from Maxim",
+    "date": "2008-03-15",
+    "document_number": "T022608_MAX367_DG390",
+    "authors": ["Ray Ladbury", "John Pandolf", "Hak Kim", "R. Borchardt", "Miles Riley"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility (TAMU)",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "MAX367",
+      "manufacturer": "Maxim Integrated Products",
+      "function": "CMOS signal-line circuit protector designed to prevent exposure of sensitive components to overvoltage conditions",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 87.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 87.6,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Ag ions at 15 MeV/amu, LET 43.8 MeV.cm2/mg incident at 60 degrees to normal giving effective LET 87.6 MeV.cm2/mg; effective fluence 1E7 ions/cm2; room temperature and 80 C; VDD = 15 V (+DUT power) / -15 V (-DUT power), 4 V signal input",
+          "source_quotes": [
+            {"quote": "No destructive events or other anomalies were observed up to the highest effective LET tested of 87.6 MeVcm2/mg (Ag ions @ 15 MeV/amu with LET 43.8 MeVcm2/mg incident at 60 degrees to the Normal). Testing was also conducted with the same beam at normal incidence to ensure that the parts were not vulnerable to failure modes such as SEBR/SEB and that ion penetration was adequate. All tests were conducted to an effective fluence of 1E7 ions per cm2. This suggests that the failure rate is less than 10-8 per device day.", "page": 6},
+            {"quote": "Tests were conducted at both room temperature and 80 degrees C.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 43.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 43.8,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Ag ions at 15 MeV/amu at normal incidence, LET 43.8 MeV.cm2/mg, effective fluence 1E7 ions/cm2; run specifically to check SEBR/SEB and ion penetration adequacy",
+          "source_quotes": [
+            {"quote": "Testing was also conducted with the same beam at normal incidence to ensure that the parts were not vulnerable to failure modes such as SEBR/SEB and that ion penetration was adequate. All tests were conducted to an effective fluence of 1E7 ions per cm2.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 87.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Large SETs only, observed on a digital oscilloscope at crude resolution; Ag ions to effective LET 87.6 MeV.cm2/mg",
+          "source_quotes": [
+            {"quote": "In addition, no obvious SET were seen for either device at the crude resolution available for the experiment.", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Limiting cross-section 1e-7 cm2/device derived as 1/fluence from the stated effective fluence of 1E7 ions/cm2; not measured directly.",
+        "LET disagreement: Table 1 lists the planned Ag-1634 beam at LET 53.1 MeV.cm2/mg (range 156 um), but the Results section states the Ag beam LET was 43.8 MeV.cm2/mg at normal incidence. Recorded the Results value; the plan table value is the alternative.",
+        "Contradiction in Results section: 'no obvious SET were seen for either device' vs the closing sentence 'However, they are susceptible to single-event transients.' The measurement (no SET observed) is recorded.",
+        "Test Method says 'irradiated to a flux of 107 ions per cm2' - apparently a typo for a fluence of 1E7 ions/cm2, which is what the Results section states.",
+        "Report states 'This suggests that the failure rate is less than 10-8 per device day.'",
+        "Devices were delidded for test. Lot number not given (blank '(Lot # )' in the document)."
+      ],
+      "notes": "Devices assessed only for destructive SEE (SEL) and large SET; the report notes they may still be susceptible to SEU and smaller SET. Used in the Hubble Space Telescope Advanced Camera system."
+    },
+    {
+      "part_number": "DG390",
+      "manufacturer": "Maxim Integrated Products",
+      "function": "Single-Pole, Single-Throw CMOS analog switch",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 87.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 87.6,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Ag ions at 15 MeV/amu, LET 43.8 MeV.cm2/mg incident at 60 degrees to normal giving effective LET 87.6 MeV.cm2/mg; effective fluence 1E7 ions/cm2; room temperature and 80 C; +15 V / -15 V DUT power, 1 MHz switching, latchup current trip set at 20 mA (nominal 10 mA)",
+          "source_quotes": [
+            {"quote": "No destructive events or other anomalies were observed up to the highest effective LET tested of 87.6 MeVcm2/mg (Ag ions @ 15 MeV/amu with LET 43.8 MeVcm2/mg incident at 60 degrees to the Normal). Testing was also conducted with the same beam at normal incidence to ensure that the parts were not vulnerable to failure modes such as SEBR/SEB and that ion penetration was adequate. All tests were conducted to an effective fluence of 1E7 ions per cm2. This suggests that the failure rate is less than 10-8 per device day.", "page": 6},
+            {"quote": "* Latchup current settings :\n                       ch3 20ma\n                       ch4 20ma", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 43.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 43.8,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Ag ions at 15 MeV/amu at normal incidence, LET 43.8 MeV.cm2/mg, effective fluence 1E7 ions/cm2",
+          "source_quotes": [
+            {"quote": "Testing was also conducted with the same beam at normal incidence to ensure that the parts were not vulnerable to failure modes such as SEBR/SEB and that ion penetration was adequate. All tests were conducted to an effective fluence of 1E7 ions per cm2.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 87.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Large SETs only, observed on a digital oscilloscope at crude resolution; Ag ions to effective LET 87.6 MeV.cm2/mg",
+          "source_quotes": [
+            {"quote": "In addition, no obvious SET were seen for either device at the crude resolution available for the experiment.", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Limiting cross-section 1e-7 cm2/device derived as 1/fluence from the stated effective fluence of 1E7 ions/cm2; not measured directly.",
+        "LET disagreement: Table 1 lists the planned Ag-1634 beam at LET 53.1 MeV.cm2/mg (range 156 um), but the Results section states the Ag beam LET was 43.8 MeV.cm2/mg at normal incidence. Recorded the Results value.",
+        "Contradiction in Results section: 'no obvious SET were seen for either device' vs the closing sentence 'However, they are susceptible to single-event transients.'",
+        "Schematics label the device 'DG390A'; the index and title use DG390.",
+        "Devices were delidded for test. Lot number not given."
+      ],
+      "notes": "Devices assessed only for destructive SEE (SEL) and large SET; the report notes they may still be susceptible to SEU and smaller SET. Used in the Hubble Space Telescope Advanced Camera system."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 2
+  }
+}

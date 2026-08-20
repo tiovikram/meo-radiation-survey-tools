@@ -1,0 +1,59 @@
+{
+  "document": {
+    "reference": "tid/PPM-98-028.pdf",
+    "title": "Radiation Report on HI506 (Harris Semiconductor) (LDC 9745)",
+    "date": "1998-10-05",
+    "document_number": "PPM-98-028",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co-60 gamma ray source (GSFC / Unisys Federal Systems)",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "HI506",
+      "manufacturer": "Harris Semiconductor",
+      "function": "Single 16 Channel CMOS Analog Multiplexer (M38510/19001BXA, 28-pin DIP)",
+      "technology": "CMOS",
+      "lot_date_code": "9754",
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Eight parts (SN 41-48) irradiated under bias per Figure 1: V+ = 15 V +/-0.5 V, V- = -15 V +/-0.5 V, VA = 5 V +/-0.5 V, ROUT = 10 kOhm, all other R = 2 kOhm. Two control samples (SN 49, 50). Levels 2.5, 5, 10, 15, 20, 30, 50 krad(Si). Pass/fail judged against the manufacturer's PRE-irradiation data specification limits (Table III) - no post-irradiation limits existed.",
+          "dose_rate_rad_s": 0.04,
+          "dose_rate_range_rad_s": [0.0817, 0.3267],
+          "annealing": "168 hours at 25 C under bias after the 50 krad exposure; no significant change in any parameter",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 50kRads with no significant degradation observed in any parameter.", "page": 1},
+            {"quote": "The total dose radiation levels were 2.5, 5.0, 10.0, 15.0, 20.0, 30.0, and 50.0kRads.1 The dose rate was 0.130kRads/hour (0.04 Rads/s).", "page": 1},
+            {"quote": "After annealing the parts for 168 hours at 25°C, the parts showed no significant change in any parameter.", "page": 1},
+            {"quote": "Effective Dose Rate = 50,000 RADS/16 DAYS=130.2 RADS/HOUR=0.04 RADS/SEC\nThe effective dose rate is lower than that of the individual radiation steps as it takes into account the time needed to test the parts.", "page": 5}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Lot date code conflict: the memo SUBJECT line reads 'LDC 9745' while Table I gives 'Lot Date Code (LDC): 9754'. Table I value recorded as primary.",
+        "dose_rate_range_rad_s is a unit conversion of the per-step rates in Table II (0.294 krad/hour for most steps, 0.588 krad/hour for the 20 krad step, 1.176 krad/hour for the 50 krad step) into rad(Si)/s: 0.0817 to 0.3267 rad/s. dose_rate_rad_s 0.04 is the document's stated effective rate over the whole 16-day campaign.",
+        "The report states '0.130kRads/hour (0.04 Rads/s)' on page 1, which is the effective rate, not the rate at which any single exposure was actually delivered - the individual steps ran 2x to 9x faster.",
+        "Pass/fail is against manufacturer PRE-irradiation specification limits; the report notes 'The manufacturer provided no post-irradiation limits at the time these tests were performed.'",
+        "'The manufacturer for this part guaranteed no radiation tolerance/hardness' - there is no heritage TID level to record.",
+        "50 krad(Si) was the highest level tested; the true tolerance is unbounded above by this document."
+      ],
+      "notes": "Clean result: all 8 biased parts passed every test at every level to 50 krad(Si), and post-anneal. Table IV (means and standard deviations per parameter per level) is present in the document but the report reports no parameter as significantly degraded, so no per-parameter entries are broken out. No SEE or displacement damage testing."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

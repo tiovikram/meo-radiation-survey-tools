@@ -1,0 +1,103 @@
+{
+  "document": {
+    "reference": "tid/PPM-92-251.pdf",
+    "title": "Radiation Report on TOMS/C4 Project, Part No. MD82C59AB7011 (control no. 5822)",
+    "date": "1992-10-20",
+    "document_number": "PPM-92-251",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma-ray source (GSFC)",
+    "modality": "scanned",
+    "pages": 10
+  },
+  "parts": [
+    {
+      "part_number": "82C59",
+      "manufacturer": "Harris Corporation",
+      "function": "Programmable Priority Interrupt Controller (MD82C59AB7011)",
+      "technology": "CMOS",
+      "lot_date_code": "8902",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "ICCSBH (VCC = 5.5 V, VIN = 5.5 V) and ICCSBL (VCC = 5.5 V, VIN = 0.0 V) standby supply currents, spec maximum 10 uA. All four irradiated parts passed every electrical test up to and including the 5 krad step (the 2.5 krad step produced no significant change); after the 10 krad irradiation ALL parts exceeded the 10 uA maximum with readings between 46 uA and 72 uA. Readings then decreased to 31-39 uA after 15 krad and were 37-46 uA after 20 krad. Irradiated under bias per Figure 1 (VCC = 5 V +/-10%)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.019, 0.139],
+          "annealing": "168 h at +25 C under bias after the 20 krad step: one part recovered to within the maximum specification limits for ICCSBH and ICCSBL, the others read 20 uA. Continued to 288 h cumulative at +25 C: two parts recovered, the others read 19 uA. After further irradiation to 30 krad all four parts were again out of spec at 45 uA. After a final 168 h at +100 C all parts passed all electrical tests and no rebound effects were observed",
+          "source_quotes": [
+            {
+              "quote": "All five parts passed the initial electrical tests. All four irradiated parts passed all electrical tests up to the 10 krad exposure. After the 10-krad irradiation, all parts exceeded the maximum specification limit of 10uA for ICCSBH and ICCSBL, with readings between 46uA and 72uA. These values decreased after the 15 krad exposure to between 31uA and 39uA. After the 20-krad irradiation, the values for ICCSBH and ICCSBL ranged between 37uA and 46uA.",
+              "page": 2
+            },
+            {
+              "quote": "After 168 hours of annealing at 25°C, one part recovered to within the maximum specification limits for ICCSBH and ICCSBL and the other two parts had readings of 20uA. On continued annealing to 288 hours (cumulative), two parts recovered to within the maximum specification limits for ICCSBH and ICCSBL and the other parts had readings of 19uA. On further irradiation to 30 krads, all four parts exceeded the maximum specification limits, with readings of 45uA. After annealing for 168 hours at +100°C, all parts passed all electrical tests. No rebound effects were observed after annealing at 100°C.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All five functional tests - FUNCT 1 and 2 at 1.36 MHz (VCC = 4.5 V) and FUNCT 3, 4 and 5 at 1.00 MHz (VCC = 4.5 V and 5.5 V), on all I/O - passed at every irradiation and annealing step through the maximum dose of 30 krad(Si)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.019, 0.139],
+          "annealing": "168 h and 288 h at +25 C under bias, then 168 h at +100 C under bias; functional throughout",
+          "source_quotes": [
+            {
+              "quote": "All parts passed all functional tests throughout all irradiation and annealing steps.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All DC parametric tests other than ICCSBH/ICCSBL - VOH1, VOH2, VOL, IIH, IIH_IR, IIL, IIL_IR, IOZH, IOZL - and all AC propagation-delay parameters (TRLDVH, TRLDVL, TRHDLZ, TRHDHZ, TDOHIH, TIALCV, TRLELI, TRHEHI, TRLELR, TRHEHR, TAHDVH, TAHDVL, TCVDVH, TCVDVL at both VCC = 4.5 V and 5.5 V) remained within specification through the maximum dose of 30 krad(Si)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.019, 0.139],
+          "annealing": "168 h and 288 h at +25 C, then 168 h at +100 C, all under bias",
+          "source_quotes": [
+            {
+              "quote": "All four irradiated parts passed all electrical tests up to the 10 krad exposure. After the 10-krad irradiation, all parts exceeded the maximum specification limit of 10uA for ICCSBH and ICCSBL, with readings between 46uA and 72uA.",
+              "page": 2
+            },
+            {
+              "quote": "After annealing for 168 hours at +100°C, all parts passed all electrical tests. No rebound effects were observed after annealing at 100°C.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Arithmetic inconsistency in the annealing narrative: four parts were irradiated, but the 168 h anneal sentence accounts for only three ('one part recovered... and the other two parts had readings of 20uA')",
+        "Non-monotonic response: ICCSBH/ICCSBL peaked at 46-72 uA after 10 krad and then DECREASED to 31-39 uA at 15 krad and 37-46 uA at 20 krad, so the failure is not a simple monotonic function of dose. The Table IV means follow the same pattern (57.0 uA at 10 krad, 37.0 at 15 krad, 46.0 at 20 krad, 45.0 at 30 krad)",
+        "Dose rate is given as 'between 0.07 and 0.5 krads/hour' (= 0.019 to 0.139 rad(Si)/s, converted); no effective or average rate is stated. Per-step rates in Table II: 0.11, 0.13, 0.25, 0.07, 0.26 and 0.5 krads/hour",
+        "Table IV omits the 2.5 krad step: 'The 2.5-krad exposure produced no significant change in parameters and is omitted for clarity'",
+        "Table IV note: 'No reliable reading was obtainable at this point' for IIH_IR at the 15 krad step",
+        "The irradiation was interrupted by 168 h and 288 h anneals at 25 C after 20 krad and then resumed to 30 krad, so the 30 krad result is on parts that had already partially annealed",
+        "Table III comment 3: 'DUE TO S-50 (ATE) LIMITATIONS, ALL PROPAGATION DELAYS AND TRI-STATE MEASUREMENTS WERE MADE WITH A CAPACITIVE LOAD (CL) OF APPROXIMATELY 50pF to 60pF (STRAY CAPACITANCE OF THE TABLE)'",
+        "Scanned document - values read from page images",
+        "The report does not state whether the manufacturer guaranteed any radiation tolerance"
+      ],
+      "notes": "Five samples tested: four (S/N 223, 224, 225, 227) irradiated under bias, one (S/N 222) control. Dose steps 2.5, 5, 10, 15, 20 and 30 krad(Si). Parts kept under bias during irradiation AND annealing. Electrical tests performed at +25 C. Table III also defines absolute and percentage delta limits (+/-20%) on the DC parameters. The sole radiation response is standby supply-current leakage (ICCSBH/ICCSBL), which fully recovers after a 168 h 100 C anneal - classic CMOS trapped-charge behaviour with no rebound."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

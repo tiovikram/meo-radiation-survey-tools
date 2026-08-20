@@ -1,0 +1,84 @@
+{
+  "document": {
+    "reference": "tid/PPM-92-177.pdf",
+    "title": "Radiation Report GGS/WIND/3D PLASMA Project, Part No. SNJ54HC4075J (Control No. 6302)",
+    "date": "1992-06-08",
+    "document_number": "PPM-92-177",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC",
+    "modality": "scanned",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "SNJ54HC4075J",
+      "manufacturer": "Texas Instruments",
+      "function": "Triple 3-Input OR Gates",
+      "technology": "CMOS",
+      "lot_date_code": "8947Y",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Functional testing (three functional tests at Vcc = 2 V, 4.5 V and 6 V, test frequency 1 MHz); all 4 irradiated samples; irradiated under bias (Vcc = 5 V +/- 5%, Vcc/2 = 2.5 V, R = 1 kohm)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0152, 0.0316],
+          "annealing": "168 h at 25C under bias; all samples still passed functional testing",
+          "source_quotes": [
+            {"quote": "All four samples passed functional testing throughout irradiation to 20 krads and after annealing at 25°C for 168 hours.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "A.C. parameter TPLH at Vcc = 2 V; 1 of 4 parts, one output only, marginal (reading 76 ns)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0152, 0.0316],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All parts passed all parametric tests upon irradiation to 10 krads. However, upon further irradiation to 15 krads, one part marginally exceeded the specification limits of 75 nS for TPLH at Vcc=2 V. A reading of 76 nS was recorded for one output of this Triple 3-Input OR Gate.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 15.0,
+          "bound": "between",
+          "failed_at_krad": 20.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "At least one of the A.C. parameters TPLH, TPHL, TTLH and TTHL at Vcc = 2 V; all 4 irradiated samples",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0152, 0.0316],
+          "annealing": "168 h at 25C under bias; no significant recovery observed",
+          "source_quotes": [
+            {"quote": "After additional exposure to 20 krads and after annealing at 25°C for 168 hours, all four irradiated samples exceeded the specification limits for at least one of the following A.C. parameters at Vcc=2 V: TPLH, TPHL, TTLH and TTHL. No significant recovery was observed after annealing at 25°C for 168 hours.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Narrative quotes the TPLH specification limit at Vcc = 2 V as 75 ns, but Table III and Table IV list TPLH2 max = 100.0 ns (75.0 ns is the limit for TTLH2 and TTHL2). The stated 76 ns reading is below the tabulated TPLH2 limit, so the parameter identification in the narrative may be wrong.",
+        "Dose rate stated as 'between 54 and 114 rads/hour'; Table II lists 54.6 rads/hour for the first step and 113.6 rads/hour for the remaining three. Range recorded as 0.0152-0.0316 rad(Si)/s.",
+        "Specification limits are the manufacturer's non-irradiated limits; no post-irradiation limits were provided",
+        "TPLH/TTLH excesses occurred mainly on gates held in the logic low state during irradiation and TPHL excesses on gates held logic high; the per-gate bias state therefore modifies the tolerance but is not separable into distinct dose levels"
+      ],
+      "notes": "5 parts characterised: SNs 94-97 irradiated under bias; SN 98 control. Total dose steps 5, 10, 15, 20 krad(Si)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

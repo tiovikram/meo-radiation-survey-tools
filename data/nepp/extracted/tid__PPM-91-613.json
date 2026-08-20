@@ -1,0 +1,59 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-613.pdf",
+    "title": "Radiation Report on SMEX Common Buy Part No. SMEX-5955-03/8",
+    "date": "1991-10-16",
+    "document_number": "PPM-91-613",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray facility at NASA GSFC; electrical measurements performed off-site at 25 C",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "SMEX 5955-03/8",
+      "manufacturer": "Q-Tech Corp.",
+      "function": "Crystal Oscillator (generic part number MCM1471-8), dual output 20 kHz and 10 kHz",
+      "technology": "Hybrid",
+      "lot_date_code": "9106",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 300.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parameters against the Table III limits: ICC (max 50 mA), VOH1/VOH2 (min 4.5 V), VOL1/VOL2 (max 0.5 V), F1 (20 kHz +/-0.0025%, i.e. 19999.5-20000.5 Hz), F2 (10 kHz +/-0.0025%, i.e. 9999.75-10000.25 Hz), DC1/DC2 duty cycle (40-60%), TR1/TR2 and TF1/TF2 rise/fall times (0-15 ns). Parts irradiated and annealed UNDER BIAS at Vcc = 5 V +/-0.5 V with 30 pF loads (Figure 1). Dose steps 10, 20, 30, 50, 75, 100 krad, then 24 h and 192 h anneals at 25 C, then irradiation continued to 200 and 300 krad",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.082, 1.46],
+          "annealing": "25 C under bias for 24 hours and 192 hours (cumulative) after the 100 krad step, before irradiation was resumed to 200 and 300 krad",
+          "source_quotes": [
+            {"quote": "All (8) parts passed all tests on irradiation UP to 300 krads.", "page": 2},
+            {"quote": "The total dose radiation steps were 10, 20, 30, 50, 75 and 100 krads. After 100 krads, parts were annealed at 25°C for 24 and 192 hours (cumulative). After annealing, irradiation was continued to 200 and 300 krads. The dose rate was between 0.3 - 5.6 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 2},
+            {"quote": "- All parts were radiated under bias at the cobalt-60 gamma ray facility at GSFC. - All electrical measurements were performed off-site at 25 C. - Annealing performed at 25 C under bias.", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "dose_rate_range_rad_s converted from the per-step rates in Table II: 295 rad/h (0.082 rad/s) minimum at the 50 krad step and 5260 rad/h (1.46 rad/s) maximum at the 200 krad step. The narrative's stated range of '0.3 - 5.6 krads/hour' rounds these to 0.083-1.56 rad/s; the Table II per-step values are used.",
+        "The anneal at 100 krad interrupts the irradiation, so the 200 and 300 krad points are post-anneal and not directly comparable to an uninterrupted 300 krad exposure. The 300 krad pass is nonetheless the document's headline result.",
+        "No manufacturer post-irradiation limits are mentioned; Table III limits appear to be the procurement specification.",
+        "Table IV shows only selected dose points (initial, 20, 50, 75, 100, 192 h anneal, 200, 300 krad); data at the 10 and 30 krad steps and the 24 h anneal exist but are not printed ('available and can be obtained upon request').",
+        "Parametric drift within spec across the campaign (Table IV): ICC rises from 33 mA initial to 36 mA at 300 krad (limit 50 mA); DC1 duty cycle falls from 50% to 49.3% and DC2 from 50% to 49%; rise/fall times DROP substantially after the first exposure (TR1 4.8 ns initial to 2.5 ns at 20 krad, TF2 5.2 ns to 2.2 ns) and then stay low - a step change at the first irradiation rather than a dose trend, which may be a measurement-setup change rather than a radiation effect.",
+        "Output frequencies F1 (20 kHz) and F2 (10 kHz) show zero drift to the resolution printed in Table IV across the whole 300 krad campaign.",
+        "Scanned document; Table III and Table IV values were read from the scan and carry OCR risk (the Table III ICC max reads '50' and F1 min reads '19999.5' but the scan is degraded)."
+      ],
+      "notes": "SMEX common-buy part evaluation. 22 procured, 10 tested: 8 irradiated (SN 5824-5830, 5832), 2 controls (SN 5820, 5823). Test engineer Ted Scharer. 20-pin flat pack."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/22025/Berg_tns2011.pdf",
+    "title": "Incorporating Probability Models of Complex Test Structures to Perform Technology Independent FPGA Single Event Upset Analysis",
+    "date": "2011",
+    "document_number": "Berg_tns2011",
+    "authors": ["M. Berg", "H. Kim", "M. Friendlich", "C. Perez", "C. Seidleck", "K. LaBel"],
+    "test_facility": "Heavy-ion beam (facility not named in this manuscript); NASA GSFC REAG FPGA SEU test methodology",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "A3PE3000L",
+      "manufacturer": "Microsemi (Actel)",
+      "function": "Flash-based Field Programmable Gate Array (ProASIC3), tested with Windowed Shift Register chains",
+      "technology": "Flash configuration FPGA, commercial grade",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "bit",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "No-TMR (unmitigated) WSR0 and WSR8 chains, 100 MHz checkerboard pattern; upsets were recorded at the lowest LET tested (2.80 MeV-cm2/mg), so the No-TMR threshold lies at or below 2.80. LET values tested: 2.80, 3.96, 8.60, 12.16, 20.30, 28.71 MeV-cm2/mg.",
+          "source_quotes": [
+            {
+              "quote": "Fig. 6: ProASIC3 WSR0 and WSR8 with No-TMR and user-Inserted LTMR. For No-TMR WSR0 has higher SEU Cross section than WSR8. With LTMR the trend is switched, WSR8 has a higher SEU cross section than WSR0",
+              "page": 6
+            },
+            {
+              "quote": "Fig. 7: Ratio of ProASIC3-No-TMR WSR0 to No-TMR WSR8 σSEU across LET values ranging from 2.8 MeVcm2/mg to 28.71 MeVcm2/mg",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 8.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "bit",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "User-inserted Localized Triple Modular Redundancy (LTMR), WSR chains, 100 MHz checkerboard; LTMR raises the LET threshold relative to the No-TMR design and is stated to be statistically similar to the RTAXS LETth",
+          "source_quotes": [
+            {
+              "quote": "Regarding heavy-ion data, ProASIC3-LTMR has proven to improve SEU performance with respect to ProASIC3-No-TMR designs by increasing the LETth to near 8.6 MeV*cm2/mg and reducing the overall σSEU.",
+              "page": 8
+            },
+            {
+              "quote": "In addition, the data shows that the LET threshold (LETth) for the LTMR-ProASIC3 is statistically similar to the RTAXS.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.6e-9,
+          "xs_at_let_mev_cm2_mg": 8.6,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "LTMR WSR8 chain, 100 MHz operating frequency; read from Fig. 8",
+          "source_quotes": [
+            {
+              "quote": "Fig. 8: ProASIC3-LTMR-WSR0 and ProASIC3-LTMR-WSR8. As the frequency increases or the number of combinatorial blocks increases, the σSEU increases.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.7e-8,
+          "xs_at_let_mev_cm2_mg": 20.3,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "LTMR WSR8 chain, 100 MHz operating frequency; read from Fig. 8. Companion points at the same LET: 3.2e-9 cm2/bit at 1 MHz and 6.5e-9 cm2/bit at 50 MHz.",
+          "source_quotes": [
+            {
+              "quote": "Fig. 8: ProASIC3-LTMR-WSR0 and ProASIC3-LTMR-WSR8. As the frequency increases or the number of combinatorial blocks increases, the σSEU increases.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.0e-8,
+          "xs_at_let_mev_cm2_mg": 28.7,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "LTMR WSR8 chain, 100 MHz operating frequency, highest LET tested; read from Fig. 8. Companion points at the same LET: 9.5e-9 cm2/bit at 1 MHz and 2.3e-8 cm2/bit at 50 MHz.",
+          "source_quotes": [
+            {
+              "quote": "Fig. 8: ProASIC3-LTMR-WSR0 and ProASIC3-LTMR-WSR8. As the frequency increases or the number of combinatorial blocks increases, the σSEU increases.",
+              "page": 6
+            },
+            {
+              "quote": "As frequency increases, σWSRN_SEU also increases, as illustrated in Fig. 8",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.9e-9,
+          "xs_at_let_mev_cm2_mg": 8.6,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "LTMR WSR0 chain (no combinatorial logic between DFF stages), 100 MHz checkerboard; read from Fig. 9",
+          "source_quotes": [
+            {
+              "quote": "Fig. 9: RTAXS with embedded LTMR versus ProASIC3 with user inserted LTMR. WSR Test Structures",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.0e-9,
+          "xs_at_let_mev_cm2_mg": 28.71,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "LTMR WSR0 chain, 100 MHz checkerboard, highest LET tested; read from Fig. 9",
+          "source_quotes": [
+            {
+              "quote": "Fig. 9: RTAXS with embedded LTMR versus ProASIC3 with user inserted LTMR. WSR Test Structures",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "PART IDENTITY UNCERTAIN. The manuscript never prints a part number - it says only 'ProASIC3' / 'Microsemi ProASIC3'. The part number recorded here (A3PE3000L) is the index's; the companion test report the paper cites for its ProASIC3 data is 'T052110_A3PE3000.pdf', which names A3PE3000 (no 'L' suffix). Treat the part identity as index-supplied, not document-supplied.",
+        "Every cross section in this document is figure-derived: no numeric results table appears anywhere. All values are read off bar charts with decade-only log gridlines, at 2 significant figures, and should be treated as accurate to roughly a factor of 1.5.",
+        "Figure 6 (ProASIC3 No-TMR and LTMR, four interleaved series over six LET groups on a four-decade log axis) was judged unresolvable and no values were read from it. Its qualitative content is captured instead: for No-TMR sigma_WSR0 > sigma_WSR8 at every LET; with LTMR the ordering reverses.",
+        "Figure 7 gives the No-TMR sigma_WSR0/sigma_WSR8 ratio, which declines from about 2.3 at LET 2.8 to about 1.8 at LET 28.71. There is no schema field for a cross-section ratio, so it is recorded here.",
+        "The 8.6 MeV-cm2/mg LTMR threshold is the lowest LET at which LTMR data appear in Fig. 6 (the LTMR bars at 2.80 and 3.96 are marked with below-scale arrows), not an independently fitted threshold. No Weibull fit is published.",
+        "Only WSR (Windowed Shift Register) chain data are presented; the paper states Counter Array structures were also built but their data are not included. SEFI cross sections are explicitly deferred: 'σSEFI is still being evaluated and will be presented in the future'.",
+        "This is a modelling/methodology manuscript submitted to IEEE TNS; the manuscript-received date is printed as 'October 9, 2001', evidently a typo for 2011.",
+        "No TID or displacement-damage data in this document.",
+        "SLUG NOTE: the same PDF also appears in the corpus as the local file 'Berg_tns2011.pdf' with a different index part list (A3PE3000 / RTAX2000S). This extraction is keyed to the external http reference and uses the local filename stem as its slug to avoid overwriting that record."
+      ],
+      "notes": "Cross sections are per bit (cm2/bit), normalised by the number of DFFs in the WSR chain per equation (13). WSR0 has no combinatorial logic between DFF stages; WSR8 has eight combinatorial cells. Configuration cross section is taken as approximately zero for flash-based ProASIC3. Test pattern was a 100 MHz checkerboard except in Fig. 8, where frequency was varied over 1, 50 and 100 MHz."
+    },
+    {
+      "part_number": "RTAX4000D",
+      "manufacturer": "Microsemi (Actel)",
+      "function": "Antifuse-based radiation-tolerant Field Programmable Gate Array (RTAX-S) with embedded LTMR, tested with Windowed Shift Register chains",
+      "technology": "Antifuse configuration FPGA, radiation tolerant, embedded LTMR with wired-or voter",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.0e-10,
+          "xs_at_let_mev_cm2_mg": 8.6,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "quoted_heritage",
+          "condition": "RTAXS WSR0 chain with embedded LTMR, 100 MHz checkerboard; read from Fig. 9. Data are cited from prior REAG publications [2][6], not measured in this manuscript.",
+          "source_quotes": [
+            {
+              "quote": "Fig. 9: RTAXS with embedded LTMR versus ProASIC3 with user inserted LTMR. WSR Test Structures",
+              "page": 7
+            },
+            {
+              "quote": "Microsemi RTAXS data [2][6] are used as a comparison.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.0e-9,
+          "xs_at_let_mev_cm2_mg": 28.71,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "quoted_heritage",
+          "condition": "RTAXS WSR0 chain with embedded LTMR, 100 MHz checkerboard, highest LET shown; read from Fig. 9. Cited from [2][6].",
+          "source_quotes": [
+            {
+              "quote": "Fig. 9: RTAXS with embedded LTMR versus ProASIC3 with user inserted LTMR. WSR Test Structures",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.3e-8,
+          "xs_at_let_mev_cm2_mg": 28.71,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "quoted_heritage",
+          "condition": "RTAXS WSR8 chain with embedded LTMR, 100 MHz checkerboard, highest LET shown; read from Fig. 9. Cited from [2][6].",
+          "source_quotes": [
+            {
+              "quote": "Fig. 9: RTAXS with embedded LTMR versus ProASIC3 with user inserted LTMR. WSR Test Structures",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "PART IDENTITY UNCERTAIN. The manuscript writes only 'RTAXS' / 'RTAX-S'. The part number recorded here (RTAX4000D) is the index's; the companion test report the paper cites for its RTAXS data is 'T120809_RTAX2000S.pdf', which names RTAX2000S. Treat the part identity as index-supplied, not document-supplied.",
+        "All RTAXS results in this manuscript are quoted from prior work (references [2] and [6]) for comparison purposes. They are NOT independent measurements made in this document and must not be counted as such.",
+        "All values are read off Fig. 9, a bar chart on a three-decade log axis with decade-only gridlines; 2 significant figures, accurate to roughly a factor of 1.5.",
+        "The RTAXS WSR8 bar at LET 8.60 in Fig. 9 falls at or below the 1e-10 cm2/bit axis floor and is marked with a below-scale arrow; no value is recorded for it.",
+        "Qualitative result not otherwise capturable: for RTAXS, increasing combinatorial logic REDUCES sigma_SEU at LET < 10 MeV-cm2/mg (SET attenuation), while for LET > 10 MeV-cm2/mg the LTMR properties dominate and the trend reverses.",
+        "No TID or displacement-damage data in this document."
+      ],
+      "notes": "RTAXS uses an antifuse configuration and an embedded LTMR scheme whose voter is a wired-or (no transistors), which the paper credits for its lower overall sigma_SEU relative to the ProASIC3's transistor-based user-inserted LTMR voters. Configuration cross section taken as approximately zero."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 2 parts; 2 parts extracted - counts agree, but neither part number appears anywhere in the document text (see per-part flags). The document names only 'ProASIC3' and 'RTAXS'.",
+      "This is a modelling and methodology manuscript. It contains no numeric results table; every cross section reported here is read off a bar chart at low confidence, and Figure 6 was judged unresolvable and left unextracted.",
+      "The RTAXS records are quoted heritage from references [2] and [6], not measurements made in this document."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

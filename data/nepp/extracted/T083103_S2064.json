@@ -1,0 +1,130 @@
+{
+  "document": {
+    "reference": "T083103_S2064.pdf",
+    "title": "Single Event Effects (SEE) Testing of the AMCC S2064 1.3 GHz Quad Serial Transceiver",
+    "date": "2004-01-12",
+    "document_number": "T083103_S2064",
+    "authors": ["Jim Howard", "Marty Carts", "Tim Irwin"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility (25 MeV/amu tune)",
+    "modality": "text",
+    "pages": 14
+  },
+  "parts": [
+    {
+      "part_number": "S2064",
+      "manufacturer": "Applied Micro Circuits Corporation (AMCC)",
+      "function": "1.3 GHz quad serial transceiver (208-contact TBGA, 3.3 V, ~2.3 W)",
+      "technology": null,
+      "lot_date_code": "0303",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 28.5,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "DUT 2 (7 mil residual overlayer) exposed to Krypton in excess of 1E7 ions/cm2 under all test conditions with no latchup events; room temperature. Xenon could not be used because it lacked range to reach the sensitive volume through the inner encapsulant.",
+          "source_quotes": [
+            {"quote": "DUT 2 was exposed to the Krypton beam to an excess of 1 x 107 ions/cm2. For this DUT under all test conditions no latchup events were observed. Therefore, it can be stated that the latchup threshold for the S2064 devices is greater than 28.5 MeV-cm2/mg.", "page": 6},
+            {"quote": "While no destructive events were observed to the highest LET able to penetrate the overlayer (approximately 28 MeV-cm2/mg), the upset rate and modes may require substantial mitigation to achieve successful operation.", "page": 11}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.0,
+          "saturated_xs_cm2": 4.0e-5,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Single bit errors. Errors were produced even by the Neon beam at LET approximately 2, so the threshold LET is below 2 MeV-cm2/mg. Room temperature; no significant difference between one-pass and four-pass data-stream routings.",
+          "source_quotes": [
+            {"quote": "In summary, all three types of errors observed were seen at the lowest LET test (2 MeV-cm2/mg), yielding threshold LETs of less than two. Saturation cross-sections for the three error modes were 4 x 10-5 cm2 (bit errors), 5 x 10-3 cm2 (small burst errors), 4 x 10-4 cm2 (large burst errors).", "page": 9},
+            {"quote": "The final observation is that the errors were produced by all ion beams used, even the Neon beam with an LET of approximately 2. This means the threshold LET to produce single bit errors is less than two, implying that protons are likely to produce these events (via spallation reactions and possibly via direct ionization).", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.0,
+          "saturated_xs_cm2": 5.0e-3,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Small burst errors (burst under ~700 bits, recovered without intervention). Burst-type events were also seen at the lowest LET tested (~2 MeV-cm2/mg). The four-pass routing gave a significantly larger cross-section than the single-pass routing.",
+          "source_quotes": [
+            {"quote": "In summary, all three types of errors observed were seen at the lowest LET test (2 MeV-cm2/mg), yielding threshold LETs of less than two. Saturation cross-sections for the three error modes were 4 x 10-5 cm2 (bit errors), 5 x 10-3 cm2 (small burst errors), 4 x 10-4 cm2 (large burst errors).", "page": 9},
+            {"quote": "Also as in the bit error case, the threshold LET for the burst-type events is also less than 2 MeV-cm2/mg.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 2.0,
+          "saturated_xs_cm2": 4.0e-4,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Large burst errors (bursts longer than 6000 bits that triggered a BERT RESYNC and needed intervention to resume normal operation). Threshold LET below 2 MeV-cm2/mg.",
+          "source_quotes": [
+            {"quote": "In summary, all three types of errors observed were seen at the lowest LET test (2 MeV-cm2/mg), yielding threshold LETs of less than two. Saturation cross-sections for the three error modes were 4 x 10-5 cm2 (bit errors), 5 x 10-3 cm2 (small burst errors), 4 x 10-4 cm2 (large burst errors).", "page": 9},
+            {"quote": "Therefore, the burst errors in this analysis were split into two categories - ones that recovered with no intervention and ones that required intervention to resume normal operations. These are referred to as small and large burst events, respectively.", "page": 7}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The stated SEL lower bound of 28.5 MeV-cm2/mg does not match the ion table, which lists DUT 2's Krypton LET as 26.6 MeV-cm2/mg; the Recommendations section says 'approximately 28 MeV-cm2/mg'. Three slightly different numbers appear in the same document.",
+        "The two DUTs had different residual encapsulant thicknesses (12 mil for DUT 1, 7 mil for DUT 2), giving different at-die LETs for the same beam (e.g. Ne 2.01 vs 1.99, Kr 40.0 range-limited vs 26.6).",
+        "Xenon irradiation of DUT 1 was invalid: the ions lacked range to reach the sensitive regions after the inner encapsulant, so no latchup conclusion could be drawn from it.",
+        "No proton testing was performed despite the sub-2 threshold LET strongly implying proton sensitivity; the authors flag this as a gap.",
+        "Cross-section-versus-LET curves (Figures 5-7) are plots only; only the stated saturation values were extracted."
+      ],
+      "notes": "Device categorised as Category 3 (recommended for some NASA/GSFC applications but requires extensive mitigation or a hard-failure recovery mode). Small burst errors were the most likely event type, followed by large burst errors, then single bit errors. Flux 8.9E3 to 5.9E4 particles/cm2/s, room temperature."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "The three saturation cross-sections are device-level event cross-sections quoted in the summary paragraph; per-LET values exist only in Figures 5-7 and were not read off."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

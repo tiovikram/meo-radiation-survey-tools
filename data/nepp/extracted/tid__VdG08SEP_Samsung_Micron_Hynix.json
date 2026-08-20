@@ -1,0 +1,233 @@
+{
+  "document": {
+    "reference": "tid/VdG08SEP_Samsung_Micron_Hynix.pdf",
+    "title": "Low Dose Rate Total Dose Test Report for Samsung, Micron, and Hynix 4G NAND Flash Nonvolatile Memory",
+    "date": "2009-02-01",
+    "document_number": null,
+    "authors": ["Timothy R. Oldham", "Mark Friendlich"],
+    "test_facility": "Room air Co-60 source (pencils raised out of floor), active air-ionization dosimetry, standard Pb/Al filter box",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "HY27UF084G2M",
+      "manufacturer": "Hynix",
+      "function": "4G NAND Flash Memory (non-volatile, floating-gate NAND cell, serial organisation)",
+      "technology": "CMOS",
+      "lot_date_code": "636A",
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "bound": "between",
+          "failed_at_krad": 75.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "dose_unit": "rad(SiO2)",
+          "condition": "Low dose rate, biased at 3.6 V, not actively exercised during exposure; DUTs 124 and 126 fully exercised between exposures (read/erase/write four patterns plus dynamic mode). At 75 krad the erase circuit still worked but the write circuit had failed completely, and both parts were removed from the test.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "At the 75 krad (SiO2) data point, DUTs 124 and 126 (Hynix, exercised) had 135000 and zero errors, respectively, in the initial read. When they were exercised, the erase circuit still worked, but the write circuit had failed completely. For this reason, these parts were removed from the test.", "page": 6},
+            {"quote": "Dose rate was 0.02 rads (SiO2), which is still well above the actual dose rate in space for most orbits of interest.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 75.0,
+          "bound": "failed_at",
+          "failed_at_krad": 100.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "dose_unit": "rad(SiO2)",
+          "condition": "Low dose rate, biased at 3.6 V; DUT 125 tested in read-only mode. At 100 krad it had more than 50M errors in the initial read and could not be reset because both the erase and write functions had failed.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The only Hynix part remaining in the test (DUT 125, read-only) had more than 50M errors in the initial read, and could not be reset, because both the erase and write functions had failed. Therefore, it was also removed from the test. The Hynix parts had failed at approximately the same level in the earlier high dose rate test.", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "dose_unit": "rad(SiO2)",
+          "condition": "First bit errors: at 30 krad(SiO2) DUT 125 (read-only) had one error, both with and without cache, which was not reset. At 50 krad(SiO2) DUT 125 had 403 errors in the initial read, all of which reset correctly, while the fully exercised Hynix parts had no errors.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "At the 30 krad (SiO2) level, DUT 125 (Hynix, read only) had one error, both with and without cache, and DUT 130 (Samsung, fully exercised) had one error in the initial read, which reset, and which functioned properly in all the test patterns. DUT 125 was not reset, with only one error.", "page": 5},
+            {"quote": "At the 50 krad (SiO2) level, DUT 125 (Hynix, read only) had 403 errors in the initial read, all of which reset correctly. The fully exercised Hynix parts had no errors.", "page": 5}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Doses are quoted in rad(SiO2) throughout the results narrative, not rad(Si); recorded as printed with dose_unit set accordingly. No conversion applied.",
+        "Contradiction on dose rate: the per-part information tables give a 'Target dose rate' of 1200-1800 rad(Si)/min (that is the earlier high-dose-rate campaign), while the test facility section states the actual dose rate used was 0.02 rad(SiO2) [per second]. The 0.02 rad/s low-dose-rate value is recorded.",
+        "The 0.02 rads (SiO2) dose-rate figure has no explicit time unit in the source; rad/s is inferred from the stated ~1 year test duration for a ~600 krad total.",
+        "10 and 20 krad(SiO2) data points were skipped."
+      ],
+      "notes": "Planned dose levels: 10, 15, 20, 30, 40, 50, 60, 75 and 100 krad(Si) continuing in 50 krad steps until functional failure. Read-only DUT 125; fully exercised DUTs 124 and 126. All DUTs had some bad blocks pre-irradiation, which were masked off. Current change at failure was small (write current rose from 15-16 mA to 20-21 mA, read from 6-7 mA to 9 mA on DUT 126). 48-pin TSOP."
+    },
+    {
+      "part_number": "MT29F4G08AAAWP",
+      "manufacturer": "Micron",
+      "function": "4G NAND Flash Memory (non-volatile, floating-gate NAND cell, serial organisation)",
+      "technology": "CMOS",
+      "lot_date_code": "0628",
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "failed_at",
+          "failed_at_krad": 50.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "dose_unit": "rad(SiO2)",
+          "condition": "Low dose rate, biased at 3.6 V; DUT 128 tested in read-only mode. At 50 krad it had more than 100,000 errors in the initial read which did not reset, and it was removed from the test.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "DUT 128 (Micron, read only) had more than 100,000 errors in the initial read, which did not reset. Therefore, it was removed from the test.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 75.0,
+          "bound": "failed_at",
+          "failed_at_krad": 100.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "dose_unit": "rad(SiO2)",
+          "condition": "Low dose rate, biased at 3.6 V; DUTs 127 and 129 fully exercised. At 100 krad both failed to respond to any commands and were removed. The report notes this is earlier than failure in the earlier high dose rate test.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "At the 100 krad (SiO2), the two Micron exercised parts (127 and 129), failed to respond to any commands, so they were removed from the test. That is, all the Micron parts were deemed to have failed, which is actually earlier than failure in the earlier high dose rate test.", "page": 6},
+            {"quote": "At the 75 krad (SiO2) data point ... For the exercised Micron parts, DUTs 127 and 129, had 135000 and 387000 errors, respectively, in the initial read. ... However, both DUTs had tens of millions of errors in the dynamic SEU mode, also. Even though these parts could have been defined as failed at this point, they remained in the test for one more dose increment.", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "dose_unit": "rad(SiO2)",
+          "condition": "Fully exercised DUTs 127 and 129: no errors in any static test at 50 krad, but tens or hundreds of thousands of errors in the dynamic SEU mode (varying between DUTs and with/without cache), all of which reset correctly at the end.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "DUTs 127 and 129 (Micron, fully exercised) had no errors in any static test, but in the dynamic SEU mode, they had tens or hundreds of thousands of errors, with some variation between DUTs and also with cache or non-cache mode. These errors all reset correctly at the end.", "page": 5}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Doses quoted in rad(SiO2), recorded as printed with dose_unit set accordingly.",
+        "Contradiction on dose rate: part table gives target 1200-1800 rad(Si)/min (high dose rate campaign); facility section gives the actual low dose rate of 0.02 rad(SiO2)/s. The 0.02 rad/s value is recorded."
+      ],
+      "notes": "Read-only DUT 128; fully exercised DUTs 127 and 129. Current change at failure was small: all parts drew 8 mA writing AA pre-radiation and 4 mA reading; at failure write current was 9 mA and read current still 4 mA. 48-pin TSOP."
+    },
+    {
+      "part_number": "K9K8G08U0A",
+      "manufacturer": "Samsung",
+      "function": "8G NAND Flash Memory (two 4G die stacked in one package)",
+      "technology": "CMOS",
+      "lot_date_code": "622",
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 250.0,
+          "bound": "between",
+          "failed_at_krad": 300.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "dose_unit": "rad(SiO2)",
+          "condition": "Low dose rate, biased at 3.6 V; DUT 130 (exercised). At 300 krad DUT 130 had errors in each pattern written for the first time (8 errors for 55, 2 for all zeroes, 921 when the AA pattern was restored) and could arguably be considered failed; it was nonetheless returned to the test.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "DUT 130 had 12 errors in the initial read, but for the first time, there were errors in each of the different patterns that were written: eight errors for the 55 pattern; two errors for all zeroes; and 921 errors when the original AA pattern was restored in a static write. ... DUT 130 could perhaps have been considered to have failed at this point, but it was returned to the test cell for the next exposure", "page": 7}
+            ,{"quote": "At 250 krads (SiO2), the exercised parts had zero errors (119) and 12 errors (130) respectively, which reset, and there were no other errors for these parts.", "page": 7}
+          ]
+        },
+        {
+          "value_krad": 400.0,
+          "bound": "failed_at",
+          "failed_at_krad": 450.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "dose_unit": "rad(SiO2)",
+          "condition": "Low dose rate, biased at 3.6 V; DUT 130 (exercised). At 450 krad it had nearly 10M errors in the initial read and as many as 200M errors in some other patterns, so it was removed from the test.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "At the 450 krad (SiO2) level, DUT 130 had nearly 10M errors in the initial read, and as many as 200M errors in some other patterns, so it was removed from the test.", "page": 8}
+          ]
+        },
+        {
+          "value_krad": 500.0,
+          "bound": "failed_at",
+          "failed_at_krad": 550.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "dose_unit": "rad(SiO2)",
+          "condition": "Low dose rate, biased at 3.6 V; DUT 123 (read-only). At 550 krad it had 352M errors in the initial read; it erased successfully but could not be rewritten, so it was removed.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "At the 550 krad (SiO2) level, the read only part (123) had 352M errors in the initial read. It erased successfully, but could not be rewritten, so it was removed from the test.", "page": 8}
+          ]
+        },
+        {
+          "value_krad": 600.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "dose_unit": "rad(SiO2)",
+          "condition": "Low dose rate, biased at 3.6 V; DUT 119 (exercised) was the last part remaining. At 550 krad it had tens of thousands to millions of errors depending on pattern and was returned with 130000 errors remaining; after the 600 krad point the test was stopped because errors in the only remaining DUT continued to increase. No explicit failure declaration is made for DUT 119.",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "DUT 119, the remaining exercised part, had tens of thousands to millions of errors, depending on the pattern. It was returned to the cell for one more exposure with 130000 errors remaining, although the test could have been stopped here. After the 600 krad (SiO2) level, the test was stopped, because the number of errors in the only remaining DUT continued to increase.", "page": 8}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Doses quoted in rad(SiO2), recorded as printed with dose_unit set accordingly.",
+        "The Samsung part is not in the work-list index for this document but is tested and reported here alongside the Hynix and Micron parts.",
+        "The Samsung parts survived to about 3x the dose observed in earlier high dose rate testing - an ELDRS-opposite (dose-rate-beneficial) result the authors explicitly decline to generalise."
+      ],
+      "notes": "Read-only DUT 123; fully exercised DUTs 119 and 130. Planned dose levels 10, 20, 30, 50, 75 and 100 krad(Si), continuing in 50 krad steps until functional failure. Two 4G die per 48-pin TSOP package; no cache mode. Isolated single-bit errors (1-2 per read) appeared from 30 krad onward and mostly reset correctly."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index lists 2 parts for this document (HY27UF084G2M, MT29F4G08AAAWP); 3 parts are emitted because the Samsung K9K8G08U0A 8G NAND is a full third device under test with its own part-information table and its own results.",
+      "The report identifies successive per-DUT failure levels rather than a single population tolerance; one tid[] entry per distinct failure event / test mode is emitted."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

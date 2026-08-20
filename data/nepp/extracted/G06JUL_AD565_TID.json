@@ -1,0 +1,83 @@
+{
+  "document": {
+    "reference": "G06JUL_AD565_TID.pdf",
+    "title": "Total Ionizing Dose Test Results - AD565 High Speed 12-Bit Digital-to-Analog Converter",
+    "date": "2006-11-20",
+    "document_number": "G06JUL_AD565_TID",
+    "authors": ["Jim Forney", "Stephen Buchner"],
+    "test_facility": "NASA/GSFC Co60 gamma cell",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "AD565",
+      "manufacturer": "Analog Devices",
+      "function": "12-bit Digital-to-Analog Converter (DAC)",
+      "technology": "BiCMOS",
+      "lot_date_code": "0013F",
+      "sample_size": 7,
+      "tid": [
+        {
+          "value_krad": 40.0,
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Power supply +/-5 V, all inputs grounded, all outputs floating; differential nonlinearity (spec < 0.007, +/- 3/4 LSB); 1 of 7 parts failed at 50 krad(Si)",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All parts passed testing for functionality. Parametric values were all within specifications up to 40 krad(Si). One part failed differential nonlinearity at 50 krad(Si) and 6 parts failed at 75 krad(Si).", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 75.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Power supply +/-5 V, all inputs grounded, all outputs floating; differential nonlinearity; 6 of 7 parts failed",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "One part failed differential nonlinearity at 50 krad(Si) and 6 parts failed at 75 krad(Si).", "page": 6}
+          ]
+        },
+        {
+          "value_krad": 75.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functionality only; power supply +/-5 V, all inputs grounded, all outputs floating",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All parts passed testing for functionality.", "page": 6}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Table I lists dose levels 5, 10, 15, 20, 30, 40, 50, 75, 100 krad(Si) but the data tables report levels 0, 4, 11, 15, 20, 30, 40, 50, 75 - the planned and delivered dose ladders disagree and no data at 100 krad(Si) appears.",
+        "Dose rate 0.02 rad(Si)/s is the TARGET rate; no measured effective rate is stated.",
+        "The functional 'at_least 75 krad' record and the parametric failure records describe the same irradiation - they are not independent findings."
+      ],
+      "notes": "The DNL spec is printed two ways in Table VII: header '(+/-3/4 LSB)' and column 'Spec < 0.007'. Tables IV-XI show only the reference voltage, gain error and bipolar zero error drifting appreciably; ICC+, ICC-, Iout, settling time and logic input currents stay well inside spec through 75 krad(Si)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "document": {
+    "reference": "102891_ASICS.pdf",
+    "title": "Single Event Latchup Test Report for Two Matra ASICs (DRAFT, Version 1.0)",
+    "date": "1991-11-01",
+    "document_number": "SEP-10",
+    "authors": ["K. LaBel"],
+    "test_facility": "Brookhaven National Laboratory Single Event Upset Test Facility (SEUTF), Tandem Van de Graaff accelerator, heavy ions in vacuum",
+    "modality": "scanned",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "Bus Control ASIC",
+      "manufacturer": "Matra MHS (designed by Fairchild Space Company)",
+      "function": "Bus Control ASIC for the Small Explorer Data System (SEDS)",
+      "technology": "Bulk CMOS on epitaxial layer",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 87.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-06,
+          "xs_at_let_mev_cm2_mg": 87.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Iodine ions at 309 MeV, LET 59.6 MeV*cm2/mg at 0 degrees, angled to give effective LETs of 59.6, 80 and 87 MeV*cm2/mg; VCC = 5.5 V (worst case), room temperature, 1 MHz external clock, parts delidded; flux ~1e5 ions/cm2/s, fluence 1e6-1e7 ions/cm2 per run. 16 test runs across the four device samples (2 of each ASIC); no latchup on any run",
+          "source_quotes": [
+            {"quote": "The testing was performed on Oct. 28-29, 1991. A total of 16 test runs were performed on the 4 device samples (2 each: Bus Control and Serial Control ASICs). No latchup was observed on any test run.", "page": 6},
+            {"quote": "By varying the angle of incidence, the following LET values where used during the tests: 59.6, 80, 87", "page": 6},
+            {"quote": "These devices exhibited no signs of latchup on any test run. Therefore, the SEDS system need not worry about the occurrence of that phenomena during its mission lifetime.", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "xs_at_let_cm2 = 1.0e-06 cm2 is derived as 1/(1e6 cm-2), the LOWER edge of the stated per-run fluence range 1e6-1e7 ions/cm2, for a zero-event run; the true limit could be up to 10x smaller if all runs reached 1e7. xs_bound = limiting",
+        "The Test Facility section prints the fluence as '1e-1e7 ions/cm2.sec' with garbled units; the Test Procedure table gives 'Fluence 1e6-1e7' and flux '~1e5', which is the reading used",
+        "Document is marked DRAFT; maximum operating currents for both devices are listed as TBS (to be supplied) and Figure 1 is referenced as TBS in the text although a biasing schematic is present on page 4",
+        "This is a latchup screen only: no SEU, SET or cross-section measurements were performed, and no per-run data are tabulated",
+        "The 16 runs are not broken out by device, so the same no-latchup evidence is recorded for both parts"
+      ],
+      "notes": "One of two ASICs in the same test series; both share the test conditions and the no-latchup result."
+    },
+    {
+      "part_number": "Serial Control ASIC",
+      "manufacturer": "Matra MHS (designed by Fairchild Space Company)",
+      "function": "Serial Control ASIC for the Small Explorer Data System (SEDS)",
+      "technology": "Bulk CMOS on epitaxial layer",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 87.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-06,
+          "xs_at_let_mev_cm2_mg": 87.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Iodine ions at 309 MeV, LET 59.6 MeV*cm2/mg at 0 degrees, angled to give effective LETs of 59.6, 80 and 87 MeV*cm2/mg; VCC = 5.5 V (worst case), room temperature, 1 MHz external clock, parts delidded; flux ~1e5 ions/cm2/s, fluence 1e6-1e7 ions/cm2 per run. 16 test runs across the four device samples (2 of each ASIC); no latchup on any run",
+          "source_quotes": [
+            {"quote": "The testing was performed on Oct. 28-29, 1991. A total of 16 test runs were performed on the 4 device samples (2 each: Bus Control and Serial Control ASICs). No latchup was observed on any test run.", "page": 6},
+            {"quote": "By varying the angle of incidence, the following LET values where used during the tests: 59.6, 80, 87", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "xs_at_let_cm2 = 1.0e-06 cm2 is derived as 1/(1e6 cm-2), the LOWER edge of the stated per-run fluence range 1e6-1e7 ions/cm2, for a zero-event run; xs_bound = limiting",
+        "Document is marked DRAFT; maximum operating current is listed as TBS",
+        "The 16 runs are not broken out by device, so the same no-latchup evidence is recorded for both parts"
+      ],
+      "notes": "One of two ASICs in the same test series; both share the test conditions and the no-latchup result."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 2
+  }
+}

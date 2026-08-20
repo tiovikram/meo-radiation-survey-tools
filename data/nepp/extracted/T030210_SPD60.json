@@ -1,0 +1,162 @@
+{
+  "document": {
+    "reference": "T030210_SPD60.pdf",
+    "title": "Achronix SPD60 Heavy Ion Single Event Effects Test Report",
+    "date": "2010-08",
+    "document_number": "T030210_SPD60",
+    "authors": ["M. Berg", "H. Kim", "C. Perez", "M. Friendlich", "P. Marshall", "D. McMorrow", "K. LaBel"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "SPD60 (Speedster)",
+      "manufacturer": "Achronix",
+      "function": "Asynchronous SRAM-based FPGA",
+      "technology": "TSMC 65 nm CMOS",
+      "lot_date_code": "0921",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 0.94,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static configuration-memory readback upsets; DUT configured via JTAG, irradiated, configuration read back and compared bit-by-bit. Configuration size 67,108,804 bits. Non-zero SBU cross section is plotted at the lowest effective LET tested (0.94 MeV-cm2/mg), so the SEU onset LET is below that.",
+          "source_quotes": [
+            {"quote": "The following are the effective LETs during irradiation: 0.94, 1.3, 1.9, 2.0, 3.0, 6.4, 9.6,15, 24.6, and 49.3. The DUT was positioned at normal incidence and at 45 degrees.", "page": 5},
+            {"quote": "Figure 3: Configuration Memory SEU Cross Section. SBU - Single Bit Upsets; REV SBU - distinct upsets (Potential MBUs are combined into one upset); Word-line - potential control logic SEUs that affected many bits.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.4,
+          "xs_at_let_mev_cm2_mg": 49.3,
+          "xs_basis": "cm2/bit as labelled on Fig. 3 axis",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SBU (single bit upset) configuration-memory cross section at the highest effective LET tested, 49.3 MeV-cm2/mg. Read from Fig. 3.",
+          "source_quotes": [
+            {"quote": "Figure 3: Configuration Memory SEU Cross Section. SBU - Single Bit Upsets; REV SBU - distinct upsets (Potential MBUs are combined into one upset); Word-line - potential control logic SEUs that affected many bits.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0,
+          "xs_at_let_mev_cm2_mg": 49.3,
+          "xs_basis": "cm2/bit as labelled on Fig. 3 axis",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "REV SBU (distinct upsets, potential MBUs combined into one upset) configuration-memory cross section at effective LET 49.3 MeV-cm2/mg. Read from Fig. 3.",
+          "source_quotes": [
+            {"quote": "Further analysis suggests a significant number of bit upsets are MBUs at higher LETs. This could be potential control logic Single Event Transients (SETs). Some tests at high LETs contain more bit upsets than particle fluence.", "page": 5},
+            {"quote": "Figure 3: Configuration Memory SEU Cross Section. SBU - Single Bit Upsets; REV SBU - distinct upsets (Potential MBUs are combined into one upset); Word-line - potential control logic SEUs that affected many bits.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.11,
+          "xs_at_let_mev_cm2_mg": 49.3,
+          "xs_basis": "cm2/bit as labelled on Fig. 3 axis",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Word-line event cross section - potential configuration control-logic SEUs/SETs affecting many bits at once - at effective LET 49.3 MeV-cm2/mg. Read from Fig. 3.",
+          "source_quotes": [
+            {"quote": "Figure 3: Configuration Memory SEU Cross Section. SBU - Single Bit Upsets; REV SBU - distinct upsets (Potential MBUs are combined into one upset); Word-line - potential control logic SEUs that affected many bits.", "page": 6},
+            {"quote": "The analysis of configuration upsets included identifying single bit upsets and upsets due to control line transients. See Figure 3.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Sharp current jumps observed in the runs with large numbers of configuration bit upsets. The document concludes these are more likely fabric contention from corrupted configuration bits than SEL, but cannot rule SEL out because a power-down preceded every reconfiguration. Neither an SEL threshold LET nor a cross section is stated, and no SEL is claimed.",
+          "source_quotes": [
+            {"quote": "Tests that contained a large amount of bit upsets also experienced sharp current jumps. This is more than likely not SEL but many configuration bits in the wrong state causing contention within the fabric. ... However, it should be noted that SEL is a possibility. It is difficult to prove from the completed testing because prior to DUT re-configuraiton, a powerdown was performed.", "page": 6},
+            {"quote": "Configuration MBUs (or configuration control line upsets) and large current jumps were witnessed during testing. Further testing is required to further investigate the cause of the upsets.", "page": 7}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "All cross sections read from Fig. 3, plot only; log axis, 2 significant figures at the highest LET point (49.3) only. Values at 24.6 MeV-cm2/mg read approximately 8.5e-1 (SBU), 4.5e-1 (REV SBU), 9.5e-2 (word-line)",
+        "Fig. 3 y-axis is labelled 'Cross Section cm2/bit' but the plotted values reach ~1 cm2/bit, which is physically impossible for a per-bit cross section (the whole 67 Mbit array is far smaller than 1 cm2). The stated formula divides by ConfigurationSize; the axis label and/or the normalisation appears to be wrong. Treat all Fig. 3 magnitudes as suspect - possibly per-device, or errors/fluence without the array normalisation",
+        "Report itself notes 'Some tests at high LETs contain more bit upsets than particle fluence', confirming an inconsistency in the upset counting/normalisation",
+        "Curves in Fig. 3 are still rising at the highest LET (49.3), so no saturated cross section is recorded",
+        "Dynamic (windowed shift register) SET/SEU tests were performed but are declared UNRELIABLE by the authors due to I/O noise; no dynamic result extracted",
+        "Part number differs from index: doc=SPD60 / Speedster, index=ACSPD60",
+        "SEL record and the SEU/MBU records are alternative explanations of the same current-jump observations - do not count the SEL entry as independent evidence of latchup",
+        "Per-test fluence and upset counts are in an 'attached excel sheet' not included in this PDF; tests ran to 1e4-1e6 particles/cm2"
+      ],
+      "notes": "Only one device was placed in the beam due to noise issues. Core-voltage wiring defect discovered during debug; I/O count reduced to obtain usable signal integrity. Configuration readback data are declared reliable; dynamic shift-register data are not."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

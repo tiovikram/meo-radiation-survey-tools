@@ -1,0 +1,68 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-709.pdf",
+    "title": "Radiation Report on SMEX/CB Part No. 2298855-2, Control No. 2939",
+    "date": "1991-11-29",
+    "document_number": "PPM-91-709",
+    "authors": [
+      "K. Sahu"
+    ],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC; parts irradiated and annealed under bias",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "2298855-2",
+      "manufacturer": "Teledyne",
+      "function": "DC/DC Converter (28 V input; +5 V and +/-15 V outputs, 15 W)",
+      "technology": "Hybrid",
+      "lot_date_code": "9126",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 300.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All five irradiated parts, biased at Vin = 28 VDC with resistive loads (1 ohm/2 W and 5.6 ohm/5 W on +5 V, 675 ohm/1 W on each of -15 V and +15 V). Full parameter set of Table III measured at 25 C off-site after each step: input current, output voltage / current / power on +5 V and +/-15 V rails, efficiency, line regulation, load regulation and output ripple voltage. No significant change in any electrical parameter through 300 krad(Si) cumulative.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.0556,
+            1.389
+          ],
+          "annealing": "24 h and 168 h at 25 C under bias after the 100 krad step; irradiation then continued to 200 and 300 krad cumulative",
+          "source_quotes": [
+            {
+              "quote": "All five parts passed all tests on irradiation to 300 krads, without any significant changes in any of the electrical parameters. Table IV provides the mean and standard deviation values for each parameter after different irradiation exposures and annealing steps.",
+              "page": 2
+            },
+            {
+              "quote": "The total dose testing was performed using a cobalt-60 gamma ray source. During the radiation testing, five parts were irradiated and one part was used as a control sample. The first six total dose radiation steps were 10, 20, 30, 50, 75 and 100 krads. After 100 krads, parts were annealed at +25°C for 24 and 168 hours under bias. After 168 hours annealing, parts were irradiated to 200 krads and 300 krads total accumulated dose.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Dose rate converted from the stated 0.2-5.0 krad(Si)/hour to 0.0556-1.389 rad(Si)/s. Per-step rates from Table II: 10/20/30 krad at 0.5, 50 krad at 0.2, 75/100 krad at 1.25, 200 krad at 5.0, 300 krad at 1.5 krad/hour. This is a wide spread and the highest-dose steps used the highest rates.",
+        "This is a hybrid DC/DC converter, so 300 krad(Si) is a module-level tolerance, not a die-level one; the internal components are not identified in the report.",
+        "Line regulation, load regulation, output ripple voltage and I/O isolation limits in Table III were taken from a Teledyne test data table rather than a formal specification, and the power rating was supplied by Teledyne (Peter Rebello) by telephone. The pass/fail criteria are therefore vendor-supplied rather than from a published data sheet.",
+        "Table IV shows only selected dose points (0, 20, 50, 100, 168 h anneal, 200, 300 krad); data at the other exposures exists but is not printed in the report."
+      ],
+      "notes": "Six parts handled: five irradiated (S/N 6, 12, 13, 15, 21) and one control (S/N 4). Non-standard 10-pin DIP can package. Charge number C90433. All electrical measurements performed off-site at 25 C; annealing at 25 C under bias. No degradation trend is visible in Table IV: e.g. VOUT +5V holds at approximately 4.96 V (spec 4.75-5.15 V) and efficiency at approximately 70-71% (spec min 65%) from pre-rad through 300 krad. Test engineer C. Nguyen."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Scanned document read visually with the Read tool. Page numbers are 1-based PDF page indices; the PDF has an unnumbered advisory sheet as page 1, so PDF page 2 is the printed page 1.",
+      "This is a clean pass-to-300-krad result with no failures at any level, so a single at_least tid[] entry is emitted. No per-parameter failure entries exist because no parameter failed."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

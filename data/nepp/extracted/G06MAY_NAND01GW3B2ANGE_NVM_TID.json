@@ -1,0 +1,113 @@
+{
+  "document": {
+    "reference": "G06MAY_NAND01GW3B2ANGE_NVM_TID.pdf",
+    "title": "Total Dose Test Report for STMicroelectronics 1G NAND Flash Nonvolatile Memory",
+    "date": "2006-08-22",
+    "document_number": "G06MAY_NAND01GW3B2ANGE_NVM_TID",
+    "authors": ["Timothy R. Oldham", "Mark Friendlich"],
+    "test_facility": "Co-60 room-air source at GSFC, Pb/Al filter box, MIL-STD-883 TM1019.6 step/stress",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "NAND01GW3B2ANGE",
+      "manufacturer": "STMicroelectronics",
+      "function": "1 Gbit NAND Flash nonvolatile memory (floating-gate NAND cell)",
+      "technology": "CMOS",
+      "lot_date_code": "604",
+      "sample_size": 9,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "dose_unit": "rad(SiO2)",
+          "condition": "DUTs 7 and 8: fully exercised (read, erase, program with AA/55/all-ones/all-zeroes patterns and dynamic mode) and had manufacturer-marked bad blocks before irradiation; erase function stopped working. Bias 3.6 V DC, checkerboard pattern stored, not actively exercised during exposure.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "At the 10, 20, and 30 krad (SiO2) exposure levels, there were no errors in any device, in any test mode, except those identified in the bad blocks prior to irradiation. At the 50 krad (SiO2) exposure level, DUTs 7 and 8 would no longer erase (these are the two devices fully exercised, that had bad blocks to begin with).", "page": 4},
+            {"quote": "Target dose rate (rad (Si)/min):          1200-1800", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 75.0,
+          "bound": "between",
+          "failed_at_krad": 100.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "dose_unit": "rad(SiO2)",
+          "condition": "DUTs 5 and 6: fully exercised in all test patterns and dynamic mode, no pre-irradiation bad blocks. No errors of any kind through 75 krad; at 100 krad the initial read was clean but the erase function had failed.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "At the 75 krad (SiO2) exposure level, DUTs 5 and 6 were exercised in all test modes, again, with no errors of any kind.", "page": 4},
+            {"quote": "At the 100 krad (SiO2) exposure level, DUTs 5 and 6 had no errors in the initial read operation, but they could not be exercised because the erase function had failed.", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "between",
+          "failed_at_krad": 75.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "dose_unit": "rad(SiO2)",
+          "condition": "DUTs 2 and 3: read-only mode, no pre-irradiation errors. First radiation-induced read bit errors appeared at 75 krad (DUT 2: 109-161 errors non-cache, 45-61 with cache; DUT 3: 2-4 non-cache, 1-2 with cache).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "DUTs 1-4, read-only mode, had only the errors identified pre-irradiation, in DUTs 1 and 4.", "page": 4},
+            {"quote": "DUTs 2 and 3, which had no pre-irradiation errors, did start to have errors. The number of errors varied some on successive reads, but DUT 2 had 109-161 errors in non-cache mode, and 45-61 errors with cache. DUT 3 had 2-4 errors in non-cache mode, and 1-2 with cache.", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "between",
+          "failed_at_krad": 150.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "dose_unit": "rad(SiO2)",
+          "condition": "DUT 1: read-only mode, had pre-irradiation bad blocks. No increase in error count through 100 krad; at 150 krad about 20,000 new errors appeared and the erase function had failed.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "DUT 1 still had no increase in the pre-irradiation error count, so it was exposed again, to 150 krad (SiO2). At that point, about 20,000 new errors were observed, which could not b reset, because the erase function had failed.", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "dose_unit": "rad(SiO2)",
+          "condition": "DUTs 2, 3 and 4: erase function found to have failed when an erase was attempted at 100 krad. DUTs 2 and 3 also showed a few hundred to a few thousand read errors, roughly twice as many in non-cache as in cache mode; DUT 4 (about 670,000 pre-irradiation errors) showed a small but definite increase.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "DUTs 2 and 3 had a few hundred to a few thousand errors, with generally about twice as many in non-cache mode as with cache. DUT 4, which had about 670,000 errors pre-irradiation, had a small, but definite, increase in the number of errors. On DUTs 2-4, we decided to try to erase the errors, to see if they could be reset. In all three of these devices, the erase function had failed.", "page": 4}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Dose unit contradiction: Table I labels the dose levels 'Dose Levels (krad (Si))' while every result statement in Section V is written 'krad (SiO2)'. Values recorded as printed with the results, dose_unit = rad(SiO2).",
+        "Dose rate converted from the stated target 1200-1800 rad(Si)/min to 20-30 rad(Si)/s; the facility text separately states 'Dose rate typically varies slightly from one exposure to the next, up to 30 rads/s'.",
+        "Standby leakage current showed essentially no radiation response: 3 mA/device initially, 3-4 mA/device at end of test. No parametric TID entry emitted for it because no spec limit or failure level is stated.",
+        "The document reports no SEE data: 'The STMicroelectronics NAND01GW3B2ANGE NAND flash has not yet been characterized for Single Event Effects (SEE).'"
+      ],
+      "notes": "Tolerance is strongly condition-dependent: read-only survives further than actively-exercised parts, and the erase function is the first thing to fail. Entries are per DUT group; they must not be averaged into a single tolerance."
+    }
+  ],
+  "extraction": {"status": "ok", "warnings": [], "parts_claimed_by_index": 1}
+}

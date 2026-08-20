@@ -1,0 +1,57 @@
+{
+  "document": {
+    "reference": "tid/PPM-97-050.pdf",
+    "title": "Radiation Report on: AD667",
+    "date": "1997-11-19",
+    "document_number": "PPM-97-050",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co60 gamma ray source (GSFC)",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "AD667",
+      "manufacturer": "Analog Devices",
+      "function": "12 bit DAC",
+      "technology": "Bipolar",
+      "lot_date_code": "9641",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "bound": "between",
+          "failed_at_krad": 100.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated under bias (Figure 1 configuration); DNL, spec limit +/-0.750 lsb at VCC = 15.0 V, VEE = -15.0 V. 3 of 5 parts read 0.78, 0.77, 0.78 lsb at 100 krad; other two 0.74 lsb.",
+          "dose_rate_rad_s": 0.032,
+          "dose_rate_range_rad_s": [0.017, 0.174],
+          "dose_unit": "rad(Si)",
+          "annealing": "168 h at 25C under bias; no significant recovery - the three failing parts read 0.76, 0.79 and 0.84 lsb after anneal",
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 50.0 kRads with no significant degradation in any parameter.", "page": 1},
+            {"quote": "After the 100.0 kRad irradiation, all parts showed degradation in DNL with three parts marginally exceeding the specification limit of 0.75lsb for DNL with readings of 0.78, 0.77, and 0.78lsb. The other two parts had readings of 0.74lsb. All parts passed all other tests.", "page": 1},
+            {"quote": "The dose rate was between 0.062 and 0.625 kRads/hour (0.017 to 0.174 Rads/s). ... The Effective dose rate overall testing was 0.032 Rads/sec.", "page": 1},
+            {"quote": "After annealing the parts for 168 hours at 25°C, parts showed no significant recovery in any parameter. The three parts that exceeded the specification limit for DNL had readings of 0.76, 0.79 and 0.84lsb.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Narrative on page 1 lists the dose levels as '2.5, 5.0, 7.5, 10.0, 15.0, 20.0, 30.0, and 50.0 kRads' but omits the 100.0 kRad step that both the results text and the Table II schedule (page 5) record; 100 krad is treated as real.",
+        "Subject line and page 1 describe the AD667 as a '12 bit ADC' while Table I (page 4) gives Part Function '12 bit DAC'. Table I used.",
+        "Both dose_rate_rad_s (stated effective rate, 0.032) and dose_rate_range_rad_s (per-step range 0.017-0.174) are populated because the document states both explicitly.",
+        "Manufacturer guaranteed no radiation tolerance/hardness; spec limits are pre-irradiation data-sheet limits only."
+      ],
+      "notes": "6 samples: SNs 741-745 irradiated under bias, SN 740 control. Package LCC. Failure is a marginal DNL excursion (0.77-0.78 lsb vs 0.750 lsb limit) at 100 krad; anneal made DNL worse, not better."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

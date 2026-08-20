@@ -1,0 +1,93 @@
+{
+  "document": {
+    "reference": "tid/PPM-97-019.pdf",
+    "title": "Radiation Report on OP27 (Project: SMEX-LITE, Job # EV78111, Project part # OP27 (M38510/13503BGA))",
+    "date": "1997-05-05",
+    "document_number": "PPM-97-019",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co-60 gamma ray source (GSFC)",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "M38510/13503BGA",
+      "manufacturer": "Analog Devices",
+      "function": "OP AMP (OP27)",
+      "technology": "Bipolar",
+      "lot_date_code": "9648A",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "P_IIB positive input bias current, spec limit 40.0 nA. All parts except SN 185 exceeded the limit at 30 krad; the reported reading range across all six parts was 38.3 to 55.6 nA. At 50 krad ALL parts failed with readings 112 to 147 nA. Irradiated under bias per Figure 1: +Vcc = +18 V, -Vcc = -18 V, +input at 3 V, output loaded with 402 ohm +/-5% 1/4 W to ground, unity-gain follower.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0167, 0.139],
+          "annealing": "168 h at 25 C after the 50 krad step: some recovery but still failing, readings 57 to 72 nA",
+          "source_quotes": [
+            {"quote": "All parts passed all tests upon irradiation to 20.0 kRads.", "page": 1},
+            {"quote": "After 30.0 kRads, all parts except SN185 exceeded the specification limits for both P_IIB and N_IIB.  Readings were in the range of 38.3 to 55.6nA for P_IIB and 36.7 to 54.4nA for N_IIB, against a specification limit of 40.0nA.  All parts passed all other tests at this level.", "page": 1},
+            {"quote": "After 50.0 kRads, all parts failed both P_IIB and N_IIB with readings in the range of 112 to 147nA and 110 to 144nA respectively.  All parts passed all other tests.", "page": 1},
+            {"quote": "After annealing the parts for 168 hours at 25°C, the parts showed some recovery in P_IIB and N_IIB, but still failed to meet the specifications for both parameters.  Readings were in the range of 57 to 72nA for P_IIB and 55 to 69nA for N_IIB.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "N_IIB negative input bias current, spec limit 40.0 nA. All parts except SN 185 exceeded the limit at 30 krad; the reported reading range across all six parts was 36.7 to 54.4 nA. At 50 krad ALL parts failed with readings 110 to 144 nA.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0167, 0.139],
+          "annealing": "168 h at 25 C: some recovery but still failing, readings 55 to 69 nA",
+          "source_quotes": [
+            {"quote": "After 30.0 kRads, all parts except SN185 exceeded the specification limits for both P_IIB and N_IIB.  Readings were in the range of 38.3 to 55.6nA for P_IIB and 36.7 to 54.4nA for N_IIB, against a specification limit of 40.0nA.", "page": 1},
+            {"quote": "After 50.0 kRads, all parts failed both P_IIB and N_IIB with readings in the range of 112 to 147nA and 110 to 144nA respectively.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All Table III electrical parameters OTHER THAN P_IIB and N_IIB. All irradiated parts passed these at every level through 50 krad(Si) - the highest level irradiated - and after the 168 h / 25 C anneal.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0167, 0.139],
+          "annealing": "168 h at 25 C under bias",
+          "source_quotes": [
+            {"quote": "After 50.0 kRads, all parts failed both P_IIB and N_IIB with readings in the range of 112 to 147nA and 110 to 144nA respectively.  All parts passed all other tests.", "page": 1},
+            {"quote": "All parts passed all other tests at this level.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SAMPLE-COUNT CONTRADICTION: the opening paragraph says 'eight parts were irradiated under bias and two parts were used as control samples', but the next paragraph and Table I both say 8 samples total with SIX radiation samples (SN 182-187) and two controls (SN 180, 181). Table I is used (sample_size 6).",
+        "READING-RANGE INCONSISTENCY at 30 krad: the quoted ranges (38.3-55.6 nA for P_IIB, 36.7-54.4 nA for N_IIB) start BELOW the stated 40.0 nA limit, so they evidently span all six parts including the passing SN 185 rather than only the failing parts. The failure level 30 krad is unambiguous; the exact failing-part readings are not recoverable.",
+        "spec limits are the manufacturer's pre-irradiation data-sheet limits; no post-irradiation limits or radiation-hardness guarantee existed",
+        "dose rate varied roughly 8x across the campaign (0.06 to 0.50 krad/hour); no effective average is quoted so only the range is recorded. This is a bipolar op amp, so ELDRS could make the low-rate and high-rate steps non-comparable.",
+        "input bias current is the ONLY failing parameter; annealing gave partial recovery (147 -> 72 nA worst case) but never returned the parts to spec",
+        "document is a scanned image with no text layer; quotes are transcribed from the page images and may contain minor OCR-style character errors"
+      ],
+      "notes": "Project SMEX-LITE. Eight parts: SN 182-187 irradiated under bias, SN 180 and 181 controls. Cumulative dose levels 2.5, 5.0, 10.0, 15.0, 20.0, 30.0 and 50.0 krad(Si), then a 168 h anneal at 25 C. The two tid[] failure entries are the positive and negative input bias currents of the same part under one exposure sequence, not independent tolerances."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index part number is OP27 (the generic); the tested part is M38510/13503BGA from Analog Devices."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "document": {
+    "reference": "tns09_chen.pdf",
+    "title": "The Effects of Elevated Temperature on Pulsed-laser-induced Single Event Transients in Analog Devices",
+    "date": null,
+    "document_number": "tns09_chen",
+    "authors": [
+      "Dakai Chen",
+      "Stephen P. Buchner",
+      "Anthony M. Phan",
+      "Hak S. Kim",
+      "Andrew L. Sternberg",
+      "Dale McMorrow",
+      "Kenneth A. LaBel"
+    ],
+    "test_facility": "Naval Research Laboratory pulsed-laser SET facility (590 nm, 1.7 um focused beam, 2 um penetration depth)",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "LM124",
+      "manufacturer": "National Semiconductor",
+      "function": "Operational Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "036AD",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Pulsed laser (590 nm), VCC+ = 5 V, VCC- = -5 V, VIN = -0.13 V, voltage follower and inverter-with-gain-of-10 configurations; temperature 300 K (27 C) to 393 K (120 C); transistors Q9, Q11, Q14, Q19 and resistor R1 struck",
+          "source_quotes": [
+            {
+              "quote": "The LM124 was biased with VCC+ = 5 V, VCC- = -5 V, and VIN = -0.13 V. The temperature varied from 300K (27 oC) to 393K (120oC).",
+              "page": 2
+            },
+            {
+              "quote": "The increase in the FWHM pulse widths were approximately 1 µs for Q9 and Q19 in both the voltage follower and inverter configurations.",
+              "page": 3
+            },
+            {
+              "quote": "The pulse broadening was most significant for Q14 in the inverter configuration with an increase of ~ 2.5 µs (45%).",
+              "page": 3
+            },
+            {
+              "quote": "With increasing temperature, we observed broadening of SET pulse widths for transistors Q9, Q19 and Q14.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Laser-induced SETs only. No heavy-ion or proton irradiation was performed, so there is no LET threshold, no cross section and no equivalent-LET calibration in this document; all SEE numeric fields are null.",
+        "The reported quantities are SET pulse-width and amplitude changes with temperature, not radiation susceptibility metrics. bound is null because the reported values are not thresholds."
+      ],
+      "notes": "Results: SET FWHM pulse width increases ~1 us for Q9 and Q19, and ~2.5 us (45%) for Q14 (inverter with gain), from 300 K to 393 K. R1 in the inverter configuration shows decreasing amplitude with temperature; R1 in the voltage follower configuration is relatively unaffected. Simulations attribute the effect to bipolar current gain enhancement at elevated temperature."
+    },
+    {
+      "part_number": "LM139",
+      "manufacturer": "Texas Instruments",
+      "function": "Voltage Comparator",
+      "technology": "Bipolar",
+      "lot_date_code": "0535F",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Pulsed laser (590 nm), VCC+ = 5 V, VCC- = 0 V, VIN+ = 0.1 V / VIN- = 0 V (high output state) or VIN+ = 0 V / VIN- = 0.1 V (low output state); temperature 300 K (27 C) to 393 K (120 C); transistors Q1, Q5, Q6 struck",
+          "source_quotes": [
+            {
+              "quote": "The LM139 was configured with VCC+ = 5 V, VCC- = 0 V, VIN+ = 0.1 V and VIN- = 0 V or VIN+ = 0 V and VIN- = 0.1 V for high and low output states, respectively.",
+              "page": 3
+            },
+            {
+              "quote": "We observed increasing SET amplitude with increasing temperature for most of the transistors, except for Q1.",
+              "page": 3
+            },
+            {
+              "quote": "In contrast the SET amplitudes for Q1 rapidly decreased when the temperature is increased to approximately 358 K (85oC)...",
+              "page": 3
+            },
+            {
+              "quote": "In fact the transients disappear (not observable on the oscilloscope with same trigger settings) as the temperature is increased further. SETs reappear if the laser intensity is increased.",
+              "page": 3
+            },
+            {
+              "quote": "The behavior is consistent with a higher SET threshold at higher temperatures.",
+              "page": 3
+            },
+            {
+              "quote": "The decrease in slew rate varied from 30% to 50% as the temperature increased from 300 K (27oC) to 393 K (120oC).",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Laser-induced SETs only; no LET or cross-section data exist in this document.",
+        "The SET threshold increase for the input transistor Q1 is qualitative (transients vanish above ~358 K at fixed laser intensity); no threshold value is given."
+      ],
+      "notes": "SET amplitude increases with temperature for most transistors (e.g. Q5, saturating against supply rails at high temperature) but decreases sharply for the input transistor Q1 above ~358 K. SET fall times increase and slew rate degrades 30-50% from 300 K to 393 K."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 1 part (LM124); 2 parts[] entries emitted because the LM139 is the paper's second device under test with its own results.",
+      "This is a pulsed-laser mechanism study, not a particle radiation qualification. No LET thresholds, cross sections or TID levels appear anywhere in the document."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

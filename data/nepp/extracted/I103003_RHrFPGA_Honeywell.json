@@ -1,0 +1,126 @@
+{
+  "document": {
+    "reference": "I103003_RHrFPGA_Honeywell.pdf",
+    "title": "Proton Single Event Effects Radiation Test Report for the RHrFPGA Radiation-Hardened Field-Programmable Gate Array",
+    "date": "2004-01-09",
+    "document_number": "RTR-JL-03-026, Revision 1",
+    "authors": ["John Lintz"],
+    "test_facility": "Indiana University Cyclotron Facility (IUCF), Radiation Effects Research Program 1 (RERP-1), 203 MeV protons",
+    "modality": "text",
+    "pages": 12
+  },
+  "parts": [
+    {
+      "part_number": "RHrFPGA (22024887-005)",
+      "manufacturer": "Honeywell",
+      "function": "SRAM-based radiation-hardened Field-Programmable Gate Array; 6400 user-configurable logic cells, 131152 configuration SRAM cells",
+      "technology": "0.35 micron radiation-hardened silicon-on-insulator (SOI)",
+      "lot_date_code": "0314",
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 2000.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "dose_unit": "rad(Si)",
+          "condition": "Dose accumulated during the 203 MeV proton SEE runs (3.4E13 p/cm2 per device), 3.0 V supply, 25 C, 70 degree incidence, die cavity lids not removed (~10 mil kovar). Not a TID characterisation: no dose-rate control, no step/stress, no parametric limits.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Each RHrFPGA test device was irradiated to a proton fluence of 3.4 x1013 p/cm2 at 203 MeV beam energy, corresponding to 2.0 Mrad(Si) total dose per device.", "page": 4},
+            {"quote": "The three RHrFPGA devices did not experience SEU or other SEE at a proton fluence of 3.4x1013 p/cm2 per test device. This result was consistent with analytical predictions indicating the device is not sensitive to proton induced SEE. All parts survived 2.0 Mrad(Si) total dose with no observed degradation.", "page": 9}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit (131152 configuration SRAM bits per device)",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": 1.12e-19,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 203.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Configuration RAM cells. Test runs 1-13; two devices each received 3.4E13 p/cm2 with zero upsets, at the worst-case 70 degree die orientation for configuration RAM upset, 3.0 V supply (minimum specified), 25 C, 10 MHz clock. Limiting cross-section computed as 1 / (3.4E13 p/cm2 x 2 devices x 131152 bits/dev).",
+          "source_quotes": [
+            {"quote": "Test runs 1-13 evaluated the RHrFPGA in the optimized orientation for configuration RAM upset. Two devices each received 3.4 x1013 p/cm2 fluence with zero upsets. Neglecting the fluence accumulated during the remaining test runs, the limiting SEU cross-section is calculated as follows.\\n1 ? (3.4 x1013 p/cm2/device x 2 devices x 131152 bits/dev) = 1.12x10-19 cm2/bit     (1)", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit (5790 application flip-flops tested)",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": 5.07e-18,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 203.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "Application flip-flops. Test runs 14-17; one device received 3.4E13 p/cm2 with zero upsets, at the worst-case 70 degree die orientation for flip-flop upset ('5760' test vector, 5790 flip-flops), 3.0 V supply, 25 C. Limiting cross-section computed as 1 / (3.4E13 p/cm2/device x 5790 bits/device).",
+          "source_quotes": [
+            {"quote": "Test runs 14-17 evaluated one RHrFPGA in the optimized orientation for Flip-Flop upset. Neglecting fluence accumulated in the other test orientation, the limiting SEU cross-section from the test is calculated as follows.\\n1 ? (3.4 x1013 p/cm2/device x 5790 bits/device) = 5.07x10-18 cm2/bit                  (2)", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 203.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "condition": "No SEU, SET or any other SEE observed on any of three devices at 3.4E13 p/cm2 per device, 203 MeV protons, 70 degree incidence, 3.0 V, 25 C, over six test vectors (Application, SR-Vert, SR-Lbus, SR-Logic, SR-Xbus, 5760) and 17 exposure runs.",
+          "source_quotes": [
+            {"quote": "The test parts did not exhibit SEU or any other SEE, demonstrating that the RHrFPGA is essentially immune to proton-induced SEU.", "page": 4},
+            {"quote": "Seventeen exposure runs were done to test the RHrFPGA for SEU and SET at the minimum specified supply voltage of 3.0V and room temperature.", "page": 8}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Limiting (no-event) cross-sections only - no upsets were observed, so these are upper limits and not measured cross-sections.",
+        "The 2.0 Mrad(Si) figure is dose accumulated incidentally during the proton SEE runs, not a TID characterisation; provenance is 'incidental'.",
+        "The Extreme Worst-Case soft-error-rate predictions in Table 1-I assume a fabricated Weibull (E0 = 45 MeV from HX6408 heritage data, W = 0.1 MeV, s = 1) applied to the limiting cross-section; those SER values are analysis products, not measurements, and are not recorded as SEE records.",
+        "Section 3 heading says 'The RHrFPGA heavy ion SEE test was performed at the Indiana University Cyclotron Facility' but the beam was 203 MeV protons throughout; the cover-page revision log notes 'Proton' was added to the title in Revision 1."
+      ],
+      "notes": "Beam profile: thin beam spreader, 70% uniformity over a 1-inch diameter spot, 1-inch square collimator. All exposures at 70 degrees incidence (limited by alignment difficulties), with different rotation axes for the configuration-RAM and flip-flop orientations. Configuration RAM: 131152 bits; application flip-flops: 6400 in the device, 5790 exercised. Per-run fluences 1.7E12 to 6.82E12 p/cm2. Serial numbers 1016-01, 1009-01, 1014-01."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

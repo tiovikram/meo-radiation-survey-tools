@@ -1,0 +1,402 @@
+{
+  "document": {
+    "reference": "13-031_T20130506_ADUM3223AR7.pdf",
+    "title": "Single-Event Effect Testing of the Analog Devices ADuM3223ARZ Commercial Half-Bridge Driver",
+    "date": "2013-09-27",
+    "document_number": "13-031 / T20130506",
+    "authors": [
+      "M.C. Casey",
+      "J.-M. Lauenstein",
+      "E.P. Wilcox"
+    ],
+    "test_facility": "Texas A&M University Cyclotron SEE Test Facility, 15 MeV/amu tune (Ar 531 MeV LET 8.3, Cu 785 MeV LET 19.6, Xe 1017 MeV LET 51.5 MeV-cm2/mg at the die surface); 0, 30 and 45 degree incidence, in air",
+    "modality": "text",
+    "pages": 25
+  },
+  "parts": [
+    {
+      "part_number": "ADuM3223ARZ",
+      "manufacturer": "Analog Devices",
+      "function": "4 A isolated precision half-bridge gate driver with independent isolated high-side and low-side outputs",
+      "technology": "iCoupler transformer-based isolation; three-die construction (two CMOS output driver die plus an input CMOS + micro-transformer die; coils separated by 20 um polyimide)",
+      "lot_date_code": "1251 (procured April 2013, 16-lead SOIC)",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 8.3,
+          "let_threshold_upper_mev_cm2_mg": 19.6,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "Texas A&M cyclotron, 15 MeV/amu tune, in air, room temperature. VDDI = 5 V, VDDA/B = 15 V unless noted; input driven by a 5 V square wave at 60 kHz (mission-specific) or 1 MHz (device maximum). IDDI and IDDA/B current-limited to 50 mA. Fluence per run: lesser of 1e6 ions/cm2 or until a destructive event. Flux 5e3 ions/cm2/s. No latchup in any of the twelve Ar runs at LETeff 8.3 (including the worst-case runs at VDDI = 5.5 V, VDDA/B = 18 V, 1 MHz); latchup flagged 'Yes' in every Cu run from LETeff 19.6 upward and in both Xe runs at LETeff 51.5. Latchup manifested as supply current rising well above the datasheet limit (IDDI typ 1.6 mA / max 2.5 mA; IDDA/B typ 5.6 / max 8.0 mA) up to the 50 mA compliance limit, followed by loss of output oscillation.",
+          "source_quotes": [
+            {
+              "quote": "The ADuM3223ARZ samples failed due to single-event latchup during exposure to all three of the ion beams. This failure was characterized by increased power supply current to values well above the datasheet limits, and eventually, a termination in the output oscillation. It appears that the input stage is the most sensitive; only one part (DUT 3) survived decapsulation with that die exposed, but it failed catastrophically when irradiated with Cu. The destructive failure appeared as the output stuck high and the input power supply current (IDDI) at compliance. After a power cycle, the stuck output and high currents persisted.",
+              "page": 5
+            },
+            {
+              "quote": "Failures during these tests were due to single-event latch-up (SEL). The part experienced high current states throughout the beam runs, during which the current became limited by the power supply compliance ratings. Generally, while the parts were in this high current state, they continued to function normally for a period of time. Generally, though, some time after entering the high-current state, the part ceased to function. ... Single-event transients (SETs) were also characterized. Tests were conducted in air at normal beam incidence and at angles of 30 and 45 degrees.",
+              "page": 2
+            },
+            {
+              "quote": "Table B1. Raw test data from 6 May 2013. Beam diameter = 1\"; Air gap = 30 mm. NOTE: Ion characteristics are from TAMU's SEUSS software based upon SRIM 1998.",
+              "page": 8
+            },
+            {
+              "quote": "An Agilent N6702B four-channel power supply was used to provide the 5 V VDD input (labeled VDDI in the run log), as well as to provide the 15 V required for the output drivers ... An Agilent 33250A 80 MHz function generator was used to provide a mission-specific 60 kHz, 5 V square wave to the input ... The frequency was also increased to 1 MHz to characterize the device at the maximum operating frequency of the device. ... When conducting tests to look at destructive events under worst case conditions, VDDI was increased to 5.5 V, VDDA/B was increased to 18 V, and the frequency was increased to 1 MHz. During irradiation, the IDDI and IDDA/B currents were limited to 50 mA.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 22.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "set_amplitude_volts": null,
+          "set_duration_us": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "Texas A&M cyclotron, 15 MeV/amu tune, in air, room temperature. VDDI = 5 V, VDDA/B = 15 V unless noted; input driven by a 5 V square wave at 60 kHz (mission-specific) or 1 MHz (device maximum). IDDI and IDDA/B current-limited to 50 mA. Fluence per run: lesser of 1e6 ions/cm2 or until a destructive event. Flux 5e3 ions/cm2/s. DESTRUCTIVE latchup: DUT 3 (the only surviving sample with the INPUT CMOS/transformer die exposed) failed catastrophically on run 18, Cu at 30 deg incidence, LETeff 22.6, 60 kHz. Output stuck high with IDDI at compliance; the stuck output and high currents persisted after power cycling. The two DUTs without the input die exposed (DUT 2 side B, DUT 4 side A) suffered only non-destructive high-current states and recovered after power cycling, though at permanently elevated currents.",
+          "source_quotes": [
+            {
+              "quote": "The ADuM3223ARZ samples failed due to single-event latchup during exposure to all three of the ion beams. This failure was characterized by increased power supply current to values well above the datasheet limits, and eventually, a termination in the output oscillation. It appears that the input stage is the most sensitive; only one part (DUT 3) survived decapsulation with that die exposed, but it failed catastrophically when irradiated with Cu. The destructive failure appeared as the output stuck high and the input power supply current (IDDI) at compliance. After a power cycle, the stuck output and high currents persisted.",
+              "page": 5
+            },
+            {
+              "quote": "The other two die that did not have the input stage die decapsulated did experience high current states and the output stopped oscillating with the input, but they both \"recovered\" after a power cycle. In both cases, the parts reached a point where, even after a power cycle, the parts exhibited higher currents than before being irradiated (and higher than the datasheet specification), but the output still operated properly.",
+              "page": 6
+            },
+            {
+              "quote": "Figure C18. Strip tape data from DUT 3, side A, run 18: 785 MeV Cu, 30 degree angle of incidence, effective LET of 22.6 MeV-cm2/mg. Run bias conditions: VDDI = 5 V, VDDA = 15 V, f = 60 kHz. Part ceased to function after IDDI reached supply compliance, and did not recover after power cycle. Part experienced catastrophic failure during this run.",
+              "page": 17
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.3,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "set_amplitude_volts": 3.0,
+          "set_duration_us": null,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "Texas A&M cyclotron, 15 MeV/amu tune, in air, room temperature. VDDI = 5 V, VDDA/B = 15 V unless noted; input driven by a 5 V square wave at 60 kHz (mission-specific) or 1 MHz (device maximum). IDDI and IDDA/B current-limited to 50 mA. Fluence per run: lesser of 1e6 ions/cm2 or until a destructive event. Flux 5e3 ions/cm2/s. SETs observed at the lowest effective LET tested (8.3, Ar at normal incidence), so the SET threshold lies at or below 8.3 MeV-cm2/mg. All transients were negative rail-to-rail, 3 V to ground; amplitude was independent of ion species and angle, only the pulsewidth varied.",
+          "source_quotes": [
+            {
+              "quote": "During each of the runs, transients were also captured. Figure 6 shows the single-event transient cross-section as a function of the effective ion LET. All transients captured were negative rail-to-rail transients, going from 3 V to ground. The ion species and angle of incidence, or effective LET, only varied the transient pulsewidth and not the amplitude.",
+              "page": 6
+            },
+            {
+              "quote": "Table B1. Raw test data from 6 May 2013. Beam diameter = 1\"; Air gap = 30 mm. NOTE: Ion characteristics are from TAMU's SEUSS software based upon SRIM 1998.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-05,
+          "xs_at_let_mev_cm2_mg": 8.3,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "set_amplitude_volts": 3.0,
+          "set_duration_us": 0.284,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "Texas A&M cyclotron, 15 MeV/amu tune, in air, room temperature. VDDI = 5 V, VDDA/B = 15 V unless noted; input driven by a 5 V square wave at 60 kHz (mission-specific) or 1 MHz (device maximum). IDDI and IDDA/B current-limited to 50 mA. Fluence per run: lesser of 1e6 ions/cm2 or until a destructive event. Flux 5e3 ions/cm2/s. Ar 531 MeV, normal incidence, LETeff 8.3. Per-run cross-sections from the Table B1 run log span 2.0e-6 to 1.4e-5 cm2 over twelve runs on DUT 3 and DUT 4 at both 60 kHz and 1 MHz (e.g. 1.30e-5, 1.00e-5, 6.01e-6, 5.99e-6, 1.30e-5, 1.00e-5, 1.40e-5, 9.99e-6, 2.00e-6, 9.01e-6, 1.40e-5, 6.67e-6); ~1.0e-5 cm2 is representative. Pulsewidth (Ar): average 284 ns, min 120 ns, max 344 ns, sigma 73.1 ns.",
+          "source_quotes": [
+            {
+              "quote": "Table B1. Raw test data from 6 May 2013. Beam diameter = 1\"; Air gap = 30 mm. NOTE: Ion characteristics are from TAMU's SEUSS software based upon SRIM 1998.",
+              "page": 8
+            },
+            {
+              "quote": "Table 4. Transient Pulsewidths -- Argon / Copper / Xenon: Average 284 ns / 309 ns / 1.28 us; Minimum Measured 120 ns / 148 ns / 172 ns; Maximum Measured 344 ns / 432 ns / 2.84 us; Standard Deviation 73.1 ns / 95.5 ns / 806 ns",
+              "page": 6
+            },
+            {
+              "quote": "During each of the runs, transients were also captured. Figure 6 shows the single-event transient cross-section as a function of the effective ion LET. All transients captured were negative rail-to-rail transients, going from 3 V to ground. The ion species and angle of incidence, or effective LET, only varied the transient pulsewidth and not the amplitude.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8e-05,
+          "xs_at_let_mev_cm2_mg": 19.6,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "set_amplitude_volts": 3.0,
+          "set_duration_us": 0.309,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "Texas A&M cyclotron, 15 MeV/amu tune, in air, room temperature. VDDI = 5 V, VDDA/B = 15 V unless noted; input driven by a 5 V square wave at 60 kHz (mission-specific) or 1 MHz (device maximum). IDDI and IDDA/B current-limited to 50 mA. Fluence per run: lesser of 1e6 ions/cm2 or until a destructive event. Flux 5e3 ions/cm2/s. Cu 785 MeV, normal incidence, LETeff 19.6. Per-run cross-sections 6.04e-5, 6.97e-5, 8.21e-5 and 1.19e-4 cm2 (DUT 3 and DUT 4, 60 kHz and 1 MHz); ~8e-5 cm2 representative. Pulsewidth (Cu): average 309 ns, min 148 ns, max 432 ns, sigma 95.5 ns. All these runs also latched up.",
+          "source_quotes": [
+            {
+              "quote": "Table B1. Raw test data from 6 May 2013. Beam diameter = 1\"; Air gap = 30 mm. NOTE: Ion characteristics are from TAMU's SEUSS software based upon SRIM 1998.",
+              "page": 8
+            },
+            {
+              "quote": "Table 4. Transient Pulsewidths -- Argon / Copper / Xenon: Average 284 ns / 309 ns / 1.28 us; Minimum Measured 120 ns / 148 ns / 172 ns; Maximum Measured 344 ns / 432 ns / 2.84 us; Standard Deviation 73.1 ns / 95.5 ns / 806 ns",
+              "page": 6
+            },
+            {
+              "quote": "During each of the runs, transients were also captured. Figure 6 shows the single-event transient cross-section as a function of the effective ion LET. All transients captured were negative rail-to-rail transients, going from 3 V to ground. The ion species and angle of incidence, or effective LET, only varied the transient pulsewidth and not the amplitude.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7.5e-05,
+          "xs_at_let_mev_cm2_mg": 22.6,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "set_amplitude_volts": 3.0,
+          "set_duration_us": 0.309,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "Texas A&M cyclotron, 15 MeV/amu tune, in air, room temperature. VDDI = 5 V, VDDA/B = 15 V unless noted; input driven by a 5 V square wave at 60 kHz (mission-specific) or 1 MHz (device maximum). IDDI and IDDA/B current-limited to 50 mA. Fluence per run: lesser of 1e6 ions/cm2 or until a destructive event. Flux 5e3 ions/cm2/s. Cu 785 MeV at 30 deg incidence, LETeff 22.6. Per-run cross-sections 2.16e-5, 7.38e-5, 8.18e-5 and 1.04e-4 cm2; ~7.5e-5 cm2 representative.",
+          "source_quotes": [
+            {
+              "quote": "Table B1. Raw test data from 6 May 2013. Beam diameter = 1\"; Air gap = 30 mm. NOTE: Ion characteristics are from TAMU's SEUSS software based upon SRIM 1998.",
+              "page": 8
+            },
+            {
+              "quote": "Table 4. Transient Pulsewidths -- Argon / Copper / Xenon: Average 284 ns / 309 ns / 1.28 us; Minimum Measured 120 ns / 148 ns / 172 ns; Maximum Measured 344 ns / 432 ns / 2.84 us; Standard Deviation 73.1 ns / 95.5 ns / 806 ns",
+              "page": 6
+            },
+            {
+              "quote": "During each of the runs, transients were also captured. Figure 6 shows the single-event transient cross-section as a function of the effective ion LET. All transients captured were negative rail-to-rail transients, going from 3 V to ground. The ion species and angle of incidence, or effective LET, only varied the transient pulsewidth and not the amplitude.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.00014,
+          "xs_at_let_mev_cm2_mg": 27.7,
+          "xs_basis": "cm2/device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "set_amplitude_volts": 3.0,
+          "set_duration_us": 0.309,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "Texas A&M cyclotron, 15 MeV/amu tune, in air, room temperature. VDDI = 5 V, VDDA/B = 15 V unless noted; input driven by a 5 V square wave at 60 kHz (mission-specific) or 1 MHz (device maximum). IDDI and IDDA/B current-limited to 50 mA. Fluence per run: lesser of 1e6 ions/cm2 or until a destructive event. Flux 5e3 ions/cm2/s. Cu 785 MeV at 45 deg incidence, LETeff 27.7 (DUT 4, side A). Per-run cross-sections 1.01e-4, 1.10e-4, 1.42e-4 and 3.49e-4 cm2; ~1.4e-4 cm2 representative.",
+          "source_quotes": [
+            {
+              "quote": "Table B1. Raw test data from 6 May 2013. Beam diameter = 1\"; Air gap = 30 mm. NOTE: Ion characteristics are from TAMU's SEUSS software based upon SRIM 1998.",
+              "page": 8
+            },
+            {
+              "quote": "Table 4. Transient Pulsewidths -- Argon / Copper / Xenon: Average 284 ns / 309 ns / 1.28 us; Minimum Measured 120 ns / 148 ns / 172 ns; Maximum Measured 344 ns / 432 ns / 2.84 us; Standard Deviation 73.1 ns / 95.5 ns / 806 ns",
+              "page": 6
+            },
+            {
+              "quote": "During each of the runs, transients were also captured. Figure 6 shows the single-event transient cross-section as a function of the effective ion LET. All transients captured were negative rail-to-rail transients, going from 3 V to ground. The ion species and angle of incidence, or effective LET, only varied the transient pulsewidth and not the amplitude.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0013,
+          "xs_at_let_mev_cm2_mg": 51.5,
+          "xs_basis": "cm2/device",
+          "xs_bound": "greater_than",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "set_amplitude_volts": 3.0,
+          "set_duration_us": 1.28,
+          "laser_pulse_energy_pj": null,
+          "provenance": "measured",
+          "condition": "Texas A&M cyclotron, 15 MeV/amu tune, in air, room temperature. VDDI = 5 V, VDDA/B = 15 V unless noted; input driven by a 5 V square wave at 60 kHz (mission-specific) or 1 MHz (device maximum). IDDI and IDDA/B current-limited to 50 mA. Fluence per run: lesser of 1e6 ions/cm2 or until a destructive event. Flux 5e3 ions/cm2/s. Xe 1017 MeV, normal incidence, LETeff 51.5 (DUT 2, side B) - the highest LET tested. Read from Figure 6, where the two DUT 2 points at this LET sit at approximately 1.3e-3 and 3.3e-5 cm2 (the higher value recorded here). The curve is still rising at the highest LET, so this is not a saturated cross-section. Pulsewidth (Xe): average 1.28 us, min 172 ns, max 2.84 us, sigma 806 ns - markedly longer than for Ar or Cu.",
+          "source_quotes": [
+            {
+              "quote": "Figure 6. Single-event transient cross-section as function of effective LET. The error bars show 90% confidence levels.",
+              "page": 6
+            },
+            {
+              "quote": "Table 4. Transient Pulsewidths -- Argon / Copper / Xenon: Average 284 ns / 309 ns / 1.28 us; Minimum Measured 120 ns / 148 ns / 172 ns; Maximum Measured 344 ns / 432 ns / 2.84 us; Standard Deviation 73.1 ns / 95.5 ns / 806 ns",
+              "page": 6
+            },
+            {
+              "quote": "During each of the runs, transients were also captured. Figure 6 shows the single-event transient cross-section as a function of the effective ion LET. All transients captured were negative rail-to-rail transients, going from 3 V to ground. The ion species and angle of incidence, or effective LET, only varied the transient pulsewidth and not the amplitude.",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Part-number mismatch with the index: the index lists 'ADUM3223AR7' while the document (title, body and package) gives 'ADuM3223ARZ'. ADuM3223ARZ is correct ('Z' = RoHS suffix, not the digit 7).",
+        "Sample-preparation caveat, load-bearing: 30 samples were procured and 15 decapsulated, but ONLY THREE survived - the decap acid also removed the material electrically isolating the transformer coils. Two survivors had a single output driver die exposed (DUT 2 side B, DUT 4 side A) and only one (DUT 3) had the input CMOS/transformer die exposed. The most sensitive structure (the input stage) is therefore represented by a single sample.",
+        "The Xe transient cross-sections at LETeff 51.5 are read from Figure 6 (plot only); the two DUT 2 points there differ by roughly 40x (~1.3e-3 vs ~3.3e-5 cm2), and the corresponding rows in the scanned Table B1 run log do not legibly show a matching transient count. The higher value is recorded with xs_bound 'greater_than'; confidence for that record is low.",
+        "Table B1 (Appendix B) is a scanned image without a text layer; its per-run cross-sections were read visually.",
+        "The SET cross-section curve had not saturated at the highest LET tested (51.5), so saturated_xs_cm2 is null throughout.",
+        "Section IV refers to 'Table 3' for test equipment and 'Figure 6' for setup photographs, but the actual table is Table 2 and the photographs are Figure 5 - internal cross-reference errors.",
+        "Appendix E contains two figures both labelled 'Figure E2'.",
+        "Appendix D captions attribute the sample Xe transient waveforms to 'DUT 4, run 3', but run 3 in Table B1 is a DUT 4 ARGON run; the Xe runs (1 and 2) were on DUT 2.",
+        "SEE testing only - no TID or displacement-damage data in this report."
+      ],
+      "notes": "SEL was seen with all three ion species at LETeff >= 19.6 and with none of the twelve Ar runs at LETeff 8.3, bracketing the SEL threshold between 8.3 and 19.6 MeV-cm2/mg. Latchup is destructive when the input-stage die is struck (DUT 3, run 18) and non-destructive but permanently current-degrading when only an output driver die is struck. Transient amplitude is fixed (negative rail-to-rail, 3 V to ground) and independent of ion and angle; only pulsewidth varies, growing from ~284 ns (Ar) to ~1.28 us (Xe) on average, with a 2.84 us maximum. Output stage area ~0.03 cm2 each, input stage die ~0.02 cm2. Evaluated as a candidate for the Solar-Electric Propulsion flight project."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index part number 'ADUM3223AR7' does not match the document's 'ADuM3223ARZ'."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

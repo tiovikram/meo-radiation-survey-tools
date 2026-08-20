@@ -1,0 +1,58 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-163.pdf",
+    "title": "Radiation Report on ISTP Non-Common Buy Part No. HA1-5320-8",
+    "date": "1991-03-15",
+    "document_number": "PPM-91-163",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "HA1-5320-8",
+      "manufacturer": "Harris",
+      "function": "Sample and Hold Amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "9016",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 300.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "All 17 electrical tests of Table III (+ICC, -ICC, VOS, +IBIAS, -IBIAS, IOS, +PSRR, -PSRR, CMRR, DC voltage gain, +VO, -VO, +IO, -IO, VOUT sample mode, VOUT hold mode) against their specification limits. Eight parts irradiated under bias per Figure 1 (V+ = +15 Vdc, V- = -15 Vdc, VIN = -5 Vdc, Rin = RL = 2 kohm, offset pins 3 and 4 disconnected). All parts passed all tests on irradiation up to 300 krads without any significant degradation in any electrical parameter.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.069, 1.39],
+          "annealing": "24 h and 168 h at 25 C under bias after the 100 krad step; irradiation then continued to 200 and 300 krads cumulative",
+          "source_quotes": [
+            {"quote": "All parts passed all tests on irradiation up to 300 krads, without any significant degradation in any of the electrical parameters.", "page": 2},
+            {"quote": "The total dose radiation steps were 5, 10, 20, 30, 50, 75 and 100 krads. After 100 krads, parts were annealed at 25°C for 24 and 168 hours, and then the irradiation was continued to 200 and 300 krads (cumulative). The dose rate was between 0.25 - 5.0 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 2},
+            {"quote": "During the radiation testing, eight parts were irradiated under bias (see Figure 1 for bias configuration), and two parts were used as control samples.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Dose rate is a per-step range. Table II gives 250, 250, 500, 500, 294, 1250, 1250, 5000 and 5000 rads/hr for the successive steps; the narrative says 'between 0.25 - 5.0 krads/hour'. Converted to rad(Si)/s as [0.069, 1.39].",
+        "This is a clean pass to the highest level tested (300 krad(Si)); the true tolerance is above 300 krad and is NOT bracketed by this test.",
+        "Table IV note 2 states it shows only selected exposures (initials, 20, 50, 75, 100 krads, 168 h anneal, 200 and 300 krads); data at the 5, 10 and 30 krad steps and the 24 h anneal exist but are not published in this report.",
+        "Table IV parameter drifts are small and stay well inside spec across 0-300 krad(Si); e.g. -IBIAS mean moves from -46 nA pre-rad to about -40 nA at 300 krad against a +/-200 nA limit, and CMRR moves from 95 dB to about 79 dB against an 80 dB minimum - the 300 krad CMRR mean is the closest approach to a limit but the report declares all tests passed.",
+        "Scanned typewritten memo; Table IV values are from a degraded scan and were not used to override the narrative.",
+        "Quantity procured 22, quantity tested 10 (8 irradiated SNs 52-59 plus 2 controls SNs 50, 51)."
+      ],
+      "notes": "The report contains no failure of any kind. A correct outcome is a single at_least record at the maximum level reached."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

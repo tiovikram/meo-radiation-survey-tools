@@ -1,0 +1,90 @@
+{
+  "document": {
+    "reference": "G05DEC_AD580_TID.pdf",
+    "title": "Total Ionizing Dose Test of AD580 2.5 V Voltage Reference (Analog Devices)",
+    "date": "2006-02-21",
+    "document_number": "G05DEC_AD580_TID",
+    "authors": [
+      "Jim Forney",
+      "Hak Kim",
+      "Stephen Buchner"
+    ],
+    "test_facility": "Co-60 gamma ray source, NASA Goddard Space Flight Center",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "AD580LH",
+      "manufacturer": "Analog Devices",
+      "function": "2.5 V Voltage Reference",
+      "technology": "Bipolar",
+      "lot_date_code": "0419C",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "High dose rate, biased; Vin scanned 4.5-29.5 V, with and without 720 ohm load; 5 irradiated samples + 1 control; spec limit +/-10 mV from 2.500 V nominal",
+          "dose_rate_rad_s": 1.67,
+          "dose_rate_range_rad_s": null,
+          "annealing": "100 hours at room temperature after final exposure",
+          "source_quotes": [
+            {
+              "quote": "All parts passed all parametric measurements up to a total dose of 100 krad(Si).",
+              "page": 3
+            },
+            {
+              "quote": "All parts passed all high dose rate tests up to 100 krad(Si).",
+              "page": 6
+            },
+            {
+              "quote": "The target dose rate was approximately 100 rad(Si)/min.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "value_krad": 48.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 48.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Low dose rate (ELDRS screen), one additional part; output voltage out of specification for input voltages below 10 V",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "One part, tested at low dose rate, had the output voltage out of specifications at 48 krad(Si) for input voltages below 10 V.",
+              "page": 6
+            },
+            {
+              "quote": "One additional part was tested at a dose rate of 0.02 rads(Si)/s in order to ascertain the presence of low dose rate sensitivity.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Contradiction on the low-dose-rate part: Section 3 says 'That part passed all parametric measurements up to a dose of 48 krad(Si) at which point the test was halted', while the Conclusion (Section 6) says the same part 'had the output voltage out of specifications at 48 krad(Si) for input voltages below 10 V'. The Conclusion is recorded as primary.",
+        "Target dose rate for the high-dose-rate run is given as 100 rad(Si)/min; converted to 1.67 rad(Si)/s.",
+        "Table IV row 'Anneal' shows non-monotonic values (e.g. 2.4982, 2.4917, 2.4949, 2.4903, 2.4983 V) inconsistent with the smooth trend of the irradiation rows; also the 0 krad / Vin=25.5 V standard deviation is printed as 1.84E-02 where all neighbours are ~1.8E-03."
+      ],
+      "notes": "High dose rate exposure levels: 1, 5, 10, 20, 40, 75, 100 krad(Si). Vout drifted from 2.5014 V (0 krad) to 2.4939 V (100 krad) at Vin = 5.5 V with no load, i.e. about -7.5 mV, within the +/-10 mV specification. Full part number 5962-8686103XA, TO-52 package."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

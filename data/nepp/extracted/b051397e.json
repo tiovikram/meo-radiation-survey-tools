@@ -1,0 +1,626 @@
+{
+  "document": {
+    "reference": "b051397e.pdf",
+    "title": "Evaluation of the Chip Express QYH580 (LPGA)",
+    "date": null,
+    "document_number": null,
+    "authors": [
+      "R. Katz"
+    ],
+    "test_facility": "Brookhaven National Laboratory (heavy ion); NASA/GSFC Co-60 (total dose); NASA/GSFC (destructive physical analysis). Test dates February, March and May 1997.",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "QYH580",
+      "manufacturer": "Chip Express (foundry: Yamaha)",
+      "function": "Laser Programmable Gate Array (LPGA) / channeled gate array, up to 60,000 usable gate array gates; configured pin compatible with an Actel A1280A in a CPGA176 package",
+      "technology": "0.8 \u00b5m bulk CMOS, two level metal (QYH500 family)",
+      "lot_date_code": null,
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Co-60 at NASA/GSFC; statically biased VCC = 5.0 VDC with all inputs terminated to ground; functional tests run at each 5 krad(Si) step; no functional failures detected",
+          "dose_rate_rad_s": 0.058,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Biased at VCC = 5.0 VDC, room temperature; anneal points at 60, 96 and 100 hours",
+          "source_quotes": [
+            {
+              "quote": "TID testing was performed at NASA/GSFC using a Co-60 source. The device was statically biased at VCC = 5.0 VDC with all inputs terminated to ground. The dose rate was 5 krads (Si) / day or 0.058 rads (Si) per second. Functional tests were run at each radiation step of 5 krads (Si) and three device current parameters were measured: standby (the entire chip static), clock on (measuring the clock distribution network), and dynamic, with all elements toggling at approximately 500 kHz.",
+              "page": 2
+            },
+            {
+              "quote": "No functional failures were detected and a plot of ICC vs. radiation and annealing is given below. Testing proceeded to 20 krads (Si). All annealing was biased at VCC = 5.0VDC and was at room temperature.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "ICC parametric monitoring (standby / clock-network / entire-chip dynamic at ~500 kHz), Co-60, VCC = 5.0 VDC static bias; no specification limits are stated so no pass/fail is declared",
+          "dose_rate_rad_s": 0.058,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Biased at VCC = 5.0 VDC, room temperature; ICC partially recovers over the 60/96/100 h anneal points",
+          "source_quotes": [
+            {
+              "quote": "Figure 1: QYH500 LPGA TID test results.",
+              "page": 2
+            },
+            {
+              "quote": "Functional tests were run at each radiation step of 5 krads (Si) and three device current parameters were measured: standby (the entire chip static), clock on (measuring the clock distribution network), and dynamic, with all elements toggling at approximately 500 kHz.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 40.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "Heavy ions at BNL; VCC in the 5.0 VDC +/-10% range and in the 3.3 VDC +/-10% range; nominal fluence 0.5e7 or 1e7 ions/cm2 per run; narrative onset statement, bias level not distinguished",
+          "source_quotes": [
+            {
+              "quote": "SEU performance was very good with upsets first detected near LET = 40 MeV-mg/cm2 with a very small cross-section; the SEU performance is also summarized in a chart below. SEU performance has been measured for both 5.0 and 3.3 volt bias levels.",
+              "page": 2
+            },
+            {
+              "quote": "Heavy ion Single Events Effects (SEE) testing was performed at Brookhaven National Laboratory. The device was monitored for single event upset (SEU), single event latchup (SEL) and device functionality. Strip charts were made of ICC vs. time. Nominal fluence for each run was either 0.5 x 107 or 1x107 ions/cm2. Runs were performed with VCC either in the standard 5.0 VDC \u00b1 10% range or in the 3.3 VDC \u00b1 10% range.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.2e-08,
+          "xs_at_let_mev_cm2_mg": 45.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "VCC = 3.3 VDC; lowest-LET point at which upsets were detected in Figure 2",
+          "source_quotes": [
+            {
+              "quote": "Figure 2: QYH500 LPGA SEU test results.",
+              "page": 3
+            },
+            {
+              "quote": "SEU performance was very good with upsets first detected near LET = 40 MeV-mg/cm2 with a very small cross-section; the SEU performance is also summarized in a chart below. SEU performance has been measured for both 5.0 and 3.3 volt bias levels.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-07,
+          "xs_at_let_mev_cm2_mg": 52.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "VCC = 3.3 VDC; Figure 2",
+          "source_quotes": [
+            {
+              "quote": "Figure 2: QYH500 LPGA SEU test results.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 7e-07,
+          "xs_at_let_mev_cm2_mg": 57.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "VCC = 3.3 VDC; Figure 2",
+          "source_quotes": [
+            {
+              "quote": "Figure 2: QYH500 LPGA SEU test results.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-06,
+          "xs_at_let_mev_cm2_mg": 74.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "VCC = 3.3 VDC; highest-LET point in Figure 2; curve still rising, no plateau observed",
+          "source_quotes": [
+            {
+              "quote": "Figure 2: QYH500 LPGA SEU test results.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-09,
+          "xs_at_let_mev_cm2_mg": 50.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "VCC = 5.0 VDC; lowest-LET point with detected upsets in Figure 2 (points below this LET sit on the 1e-10 no-event line)",
+          "source_quotes": [
+            {
+              "quote": "Figure 2: QYH500 LPGA SEU test results.",
+              "page": 3
+            },
+            {
+              "quote": "Points at the graphs on the 1x10-10 line indicate that no SEE was detected for that run.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3e-09,
+          "xs_at_let_mev_cm2_mg": 58.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "VCC = 5.0 VDC; highest-LET point with detected upsets in Figure 2",
+          "source_quotes": [
+            {
+              "quote": "Figure 2: QYH500 LPGA SEU test results.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 43.0,
+          "let_threshold_upper_mev_cm2_mg": 50.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-10,
+          "xs_at_let_mev_cm2_mg": 43.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "VCC = 5.0 VDC; SEU threshold bracketed by Figure 2: no-event points on the 1e-10 cm2 line up to LET ~43 MeV cm2/mg, first detected upsets at LET ~50 MeV cm2/mg (runs at nominal fluence 0.5e7 or 1e7 ions/cm2)",
+          "source_quotes": [
+            {
+              "quote": "Figure 2: QYH500 LPGA SEU test results.",
+              "page": 3
+            },
+            {
+              "quote": "Points at the graphs on the 1x10-10 line indicate that no SEE was detected for that run.",
+              "page": 3
+            },
+            {
+              "quote": "Heavy ion Single Events Effects (SEE) testing was performed at Brookhaven National Laboratory. The device was monitored for single event upset (SEU), single event latchup (SEL) and device functionality. Strip charts were made of ICC vs. time. Nominal fluence for each run was either 0.5 x 107 or 1x107 ions/cm2. Runs were performed with VCC either in the standard 5.0 VDC \u00b1 10% range or in the 3.3 VDC \u00b1 10% range.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 74.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-10,
+          "xs_at_let_mev_cm2_mg": 74.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "VCC in the 3.3 VDC +/-10% range (Figure 3 shows VCC = 3.3 V and VCC = 3.6 V points on the 1e-10 no-event line); no latchup observed up to LET 74 MeV cm2/mg",
+          "source_quotes": [
+            {
+              "quote": "No functional failures were observed during testing. Latchup was detected at relatively high LETs with VCC in the 5.0 VDC \u00b1 10% range; no latchup was observed in the lower voltage range up to an LET of 74 MeV-cm2/mg. Latchup data is summarized in the chart below.",
+              "page": 2
+            },
+            {
+              "quote": "Points at the graphs on the 1x10-10 line indicate that no SEE was detected for that run.",
+              "page": 3
+            },
+            {
+              "quote": "Figure 3: QYH500 LPGA SEL test results.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 68.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-07,
+          "xs_at_let_mev_cm2_mg": 68.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "VCC = 5.0 Volts; lowest-LET latchup point in Figure 3; points at lower LET for this bias sit on the 1e-10 no-event line",
+          "source_quotes": [
+            {
+              "quote": "Figure 3: QYH500 LPGA SEL test results.",
+              "page": 3
+            },
+            {
+              "quote": "No functional failures were observed during testing. Latchup was detected at relatively high LETs with VCC in the 5.0 VDC \u00b1 10% range; no latchup was observed in the lower voltage range up to an LET of 74 MeV-cm2/mg. Latchup data is summarized in the chart below.",
+              "page": 2
+            },
+            {
+              "quote": "Points at the graphs on the 1x10-10 line indicate that no SEE was detected for that run.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4e-07,
+          "xs_at_let_mev_cm2_mg": 73.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "VCC = 5.0 Volts; Figure 3",
+          "source_quotes": [
+            {
+              "quote": "Figure 3: QYH500 LPGA SEL test results.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2e-06,
+          "xs_at_let_mev_cm2_mg": 75.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "VCC = 5.0 Volts; Figure 3",
+          "source_quotes": [
+            {
+              "quote": "Figure 3: QYH500 LPGA SEL test results.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4e-05,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "VCC = 5.0 Volts; highest-LET latchup point in Figure 3; curve still rising, no plateau observed",
+          "source_quotes": [
+            {
+              "quote": "Figure 3: QYH500 LPGA SEL test results.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 60.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-05,
+          "xs_at_let_mev_cm2_mg": 60.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "VCC = 5.5 Volts (upper edge of the 5.0 VDC +/-10% range); single latchup point in Figure 3, at a LET where the VCC = 5.0 V runs showed no latchup",
+          "source_quotes": [
+            {
+              "quote": "Figure 3: QYH500 LPGA SEL test results.",
+              "page": 3
+            },
+            {
+              "quote": "No functional failures were observed during testing. Latchup was detected at relatively high LETs with VCC in the 5.0 VDC \u00b1 10% range; no latchup was observed in the lower voltage range up to an LET of 74 MeV-cm2/mg. Latchup data is summarized in the chart below.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "read from Fig. 2 (SEU) and Fig. 3 (SEL), plot only; values to 2 significant figures; effective LET positions read to about +/-3 MeV cm2/mg. No cross-section table is printed anywhere in the document.",
+        "Figure axes are labelled 'X-Section (sq. cm)' with no basis stated; xs_basis 'per device' is assumed, not stated. The device holds an unspecified number of flip-flops, so a per-bit basis cannot be derived.",
+        "Points plotted on the 1e-10 cm2 line are explicitly no-event runs, not measurements; those are recorded with xs_bound 'limiting'. 1e-10 cm2 is the author's plotting floor and is not 1/fluence (1/1e7 = 1e-7 cm2), so it is recorded as printed rather than derived.",
+        "Narrative says upsets were 'first detected near LET = 40 MeV-mg/cm2' but Figure 2 shows the lowest detected-upset points near LET 45 (3.3 V) and LET 50 (5.0 V), with 5.0 V no-event points out to LET ~43. Both readings recorded.",
+        "Narrative says 'no latchup was observed in the lower voltage range up to an LET of 74 MeV-cm2/mg' while Figure 3 shows a VCC = 3.6 V no-event point out near LET ~78; the narrative value (74) is recorded as primary.",
+        "Figure 3 shows a single VCC = 5.5 V latchup at LET ~60 while VCC = 5.0 V runs at the same LET show no latchup - a strong bias dependence within the 5.0 VDC +/-10% range.",
+        "Figure 1 (TID) ICC rises sharply at the 20 krad(Si) step: entire-chip current goes from roughly 23 mA to about 59 mA, clock-network current from about 9 mA to 26 mA, standby from about 1 mA to 14 mA, partially recovering over the anneal points. Read off the plot; no numeric table is printed and no spec limits are given.",
+        "Sample size 4 = 3 devices for heavy ion plus 1 for TID; several additional unprogrammed devices were used for destructive physical analysis only.",
+        "Destructive physical analysis (DPA) at NASA/GSFC found no obvious defects; it produced no radiation data.",
+        "Document title and figures refer to the QYH500 family; the device under test is the QYH580 member of that family."
+      ],
+      "notes": "Preliminary evaluation. No proton, neutron or electron displacement-damage testing was performed, so dd[] is empty. Neither the SEU nor the SEL curve reaches a plateau at the highest LET tested and no Weibull or Edmonds fit is published, so saturated_xs_cm2 is deliberately left null throughout."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Merged count 1 matches parts_claimed_by_index (1): QYH580.",
+      "No report date is printed; document.date is null. Test dates (February, March, May 1997) are recorded in document.test_facility.",
+      "All SEU and SEL cross sections in this document exist only as scatter plots (Figures 2 and 3) and are recorded as figure-derived with part confidence low."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

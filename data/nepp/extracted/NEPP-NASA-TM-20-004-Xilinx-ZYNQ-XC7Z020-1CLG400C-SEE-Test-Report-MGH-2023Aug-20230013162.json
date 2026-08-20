@@ -1,0 +1,672 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/docs/tasks/065-GPU-Devices/NEPP-NASA-TM-20-004-Xilinx-ZYNQ-XC7Z020-1CLG400C-SEE-Test-Report-MGH-2023Aug-20230013162.pdf",
+    "title": "Single-Event Effects Test Report: Linux Operating System Configurations on TUL PYNQ-Z2 (NASA/TM-20230013162)",
+    "date": "2023-09-08",
+    "document_number": "NASA/TM-20230013162 (REAG ID 20-004)",
+    "authors": [
+      "Seth S. Roffe"
+    ],
+    "test_facility": "Massachusetts General Hospital, Proton Therapy Clinic, 200 MeV proton tune, in air",
+    "modality": "text",
+    "pages": 14
+  },
+  "parts": [
+    {
+      "part_number": "ZYNQ XC7Z020-1CLG400C",
+      "manufacturer": "Xilinx (board by TUL, PYNQ-Z2)",
+      "function": "SoC: dual-core ARM Cortex-A9 650 MHz processing system + Artix-7 FPGA fabric; only the ARM A9 PS was exercised",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.2e-09,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Linux OS configuration ON-MM-LARGE-LOADED: L2 cache ON, 500x500 matrix multiplication, LARGE driver set, drivers LOADED; 12 V supply, in air, 200 MeV protons at ~1e8 p/cm2/s, 15 runs each to the first SEFI (kernel panic or 1-minute hang). Cross section = 1 / MFTF, MFTF = 8.4e+08 protons/cm2 read from the figure",
+          "source_quotes": [
+            {
+              "quote": "Figure 4: MFTF for L2-Cache ON Configuration",
+              "page": 11
+            },
+            {
+              "quote": "Each configuration was run 15 times during the allotted beam time. The histograms of cross sections for each configuration is shown in Figure 3. Each distribution is approximately a Poisson distribution, as was expected with collecting data across more than 10 runs per configuration. Each cross section was defined with an event-quantity of 1 since a SEFI would shut down the system and end the run.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.1e-09,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Linux OS configuration ON-MM-LARGE-UNLOADED: L2 cache ON, 500x500 matrix multiplication, LARGE driver set, drivers UNLOADED; 12 V supply, in air, 200 MeV protons at ~1e8 p/cm2/s, 15 runs each to the first SEFI (kernel panic or 1-minute hang). Cross section = 1 / MFTF, MFTF = 8.8e+08 protons/cm2 read from the figure",
+          "source_quotes": [
+            {
+              "quote": "Figure 4: MFTF for L2-Cache ON Configuration",
+              "page": 11
+            },
+            {
+              "quote": "Each configuration was run 15 times during the allotted beam time. The histograms of cross sections for each configuration is shown in Figure 3. Each distribution is approximately a Poisson distribution, as was expected with collecting data across more than 10 runs per configuration. Each cross section was defined with an event-quantity of 1 since a SEFI would shut down the system and end the run.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.7e-09,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Linux OS configuration ON-MM-SMALL-LOADED: L2 cache ON, 500x500 matrix multiplication, SMALL driver set, drivers LOADED; 12 V supply, in air, 200 MeV protons at ~1e8 p/cm2/s, 15 runs each to the first SEFI (kernel panic or 1-minute hang). Cross section = 1 / MFTF, MFTF = 6e+08 protons/cm2 read from the figure",
+          "source_quotes": [
+            {
+              "quote": "Figure 4: MFTF for L2-Cache ON Configuration",
+              "page": 11
+            },
+            {
+              "quote": "Each configuration was run 15 times during the allotted beam time. The histograms of cross sections for each configuration is shown in Figure 3. Each distribution is approximately a Poisson distribution, as was expected with collecting data across more than 10 runs per configuration. Each cross section was defined with an event-quantity of 1 since a SEFI would shut down the system and end the run.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 1.5e-09,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Linux OS configuration ON-MM-SMALL-UNLOADED: L2 cache ON, 500x500 matrix multiplication, SMALL driver set, drivers UNLOADED; 12 V supply, in air, 200 MeV protons at ~1e8 p/cm2/s, 15 runs each to the first SEFI (kernel panic or 1-minute hang). Cross section = 1 / MFTF, MFTF = 6.5e+08 protons/cm2 read from the figure",
+          "source_quotes": [
+            {
+              "quote": "Figure 4: MFTF for L2-Cache ON Configuration",
+              "page": 11
+            },
+            {
+              "quote": "Each configuration was run 15 times during the allotted beam time. The histograms of cross sections for each configuration is shown in Figure 3. Each distribution is approximately a Poisson distribution, as was expected with collecting data across more than 10 runs per configuration. Each cross section was defined with an event-quantity of 1 since a SEFI would shut down the system and end the run.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 3.8e-09,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Linux OS configuration ON-IDLE-LARGE-LOADED: L2 cache ON, idle (sleep 10 s loop), LARGE driver set, drivers LOADED; 12 V supply, in air, 200 MeV protons at ~1e8 p/cm2/s, 15 runs each to the first SEFI (kernel panic or 1-minute hang). Cross section = 1 / MFTF, MFTF = 2.65e+08 protons/cm2 read from the figure",
+          "source_quotes": [
+            {
+              "quote": "Figure 4: MFTF for L2-Cache ON Configuration",
+              "page": 11
+            },
+            {
+              "quote": "Each configuration was run 15 times during the allotted beam time. The histograms of cross sections for each configuration is shown in Figure 3. Each distribution is approximately a Poisson distribution, as was expected with collecting data across more than 10 runs per configuration. Each cross section was defined with an event-quantity of 1 since a SEFI would shut down the system and end the run.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 2.3e-09,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Linux OS configuration ON-IDLE-LARGE-UNLOADED: L2 cache ON, idle (sleep 10 s loop), LARGE driver set, drivers UNLOADED; 12 V supply, in air, 200 MeV protons at ~1e8 p/cm2/s, 15 runs each to the first SEFI (kernel panic or 1-minute hang). Cross section = 1 / MFTF, MFTF = 4.3e+08 protons/cm2 read from the figure",
+          "source_quotes": [
+            {
+              "quote": "Figure 4: MFTF for L2-Cache ON Configuration",
+              "page": 11
+            },
+            {
+              "quote": "Each configuration was run 15 times during the allotted beam time. The histograms of cross sections for each configuration is shown in Figure 3. Each distribution is approximately a Poisson distribution, as was expected with collecting data across more than 10 runs per configuration. Each cross section was defined with an event-quantity of 1 since a SEFI would shut down the system and end the run.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 4e-09,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Linux OS configuration ON-IDLE-SMALL-LOADED: L2 cache ON, idle (sleep 10 s loop), SMALL driver set, drivers LOADED; 12 V supply, in air, 200 MeV protons at ~1e8 p/cm2/s, 15 runs each to the first SEFI (kernel panic or 1-minute hang). Cross section = 1 / MFTF, MFTF = 2.5e+08 protons/cm2 read from the figure",
+          "source_quotes": [
+            {
+              "quote": "Figure 4: MFTF for L2-Cache ON Configuration",
+              "page": 11
+            },
+            {
+              "quote": "Each configuration was run 15 times during the allotted beam time. The histograms of cross sections for each configuration is shown in Figure 3. Each distribution is approximately a Poisson distribution, as was expected with collecting data across more than 10 runs per configuration. Each cross section was defined with an event-quantity of 1 since a SEFI would shut down the system and end the run.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 2.2e-09,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Linux OS configuration ON-IDLE-SMALL-UNLOADED: L2 cache ON, idle (sleep 10 s loop), SMALL driver set, drivers UNLOADED; 12 V supply, in air, 200 MeV protons at ~1e8 p/cm2/s, 15 runs each to the first SEFI (kernel panic or 1-minute hang). Cross section = 1 / MFTF, MFTF = 4.5e+08 protons/cm2 read from the figure",
+          "source_quotes": [
+            {
+              "quote": "Figure 4: MFTF for L2-Cache ON Configuration",
+              "page": 11
+            },
+            {
+              "quote": "Each configuration was run 15 times during the allotted beam time. The histograms of cross sections for each configuration is shown in Figure 3. Each distribution is approximately a Poisson distribution, as was expected with collecting data across more than 10 runs per configuration. Each cross section was defined with an event-quantity of 1 since a SEFI would shut down the system and end the run.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 5.5e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Linux OS configuration OFF-MM-LARGE-LOADED: L2 cache OFF, 500x500 matrix multiplication, LARGE driver set, drivers LOADED; 12 V supply, in air, 200 MeV protons at ~1e8 p/cm2/s, 15 runs each to the first SEFI (kernel panic or 1-minute hang). Cross section = 1 / MFTF, MFTF = 1.83e+09 protons/cm2 read from the figure",
+          "source_quotes": [
+            {
+              "quote": "Figure 5: MFTF for Each L2-Cache OFF Configuration",
+              "page": 12
+            },
+            {
+              "quote": "Each configuration was run 15 times during the allotted beam time. The histograms of cross sections for each configuration is shown in Figure 3. Each distribution is approximately a Poisson distribution, as was expected with collecting data across more than 10 runs per configuration. Each cross section was defined with an event-quantity of 1 since a SEFI would shut down the system and end the run.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 4e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Linux OS configuration OFF-MM-LARGE-UNLOADED: L2 cache OFF, 500x500 matrix multiplication, LARGE driver set, drivers UNLOADED; 12 V supply, in air, 200 MeV protons at ~1e8 p/cm2/s, 15 runs each to the first SEFI (kernel panic or 1-minute hang). Cross section = 1 / MFTF, MFTF = 2.48e+09 protons/cm2 read from the figure",
+          "source_quotes": [
+            {
+              "quote": "Figure 5: MFTF for Each L2-Cache OFF Configuration",
+              "page": 12
+            },
+            {
+              "quote": "Each configuration was run 15 times during the allotted beam time. The histograms of cross sections for each configuration is shown in Figure 3. Each distribution is approximately a Poisson distribution, as was expected with collecting data across more than 10 runs per configuration. Each cross section was defined with an event-quantity of 1 since a SEFI would shut down the system and end the run.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 2.8e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Linux OS configuration OFF-MM-SMALL-LOADED: L2 cache OFF, 500x500 matrix multiplication, SMALL driver set, drivers LOADED; 12 V supply, in air, 200 MeV protons at ~1e8 p/cm2/s, 15 runs each to the first SEFI (kernel panic or 1-minute hang). Cross section = 1 / MFTF, MFTF = 3.62e+09 protons/cm2 read from the figure",
+          "source_quotes": [
+            {
+              "quote": "Figure 5: MFTF for Each L2-Cache OFF Configuration",
+              "page": 12
+            },
+            {
+              "quote": "Each configuration was run 15 times during the allotted beam time. The histograms of cross sections for each configuration is shown in Figure 3. Each distribution is approximately a Poisson distribution, as was expected with collecting data across more than 10 runs per configuration. Each cross section was defined with an event-quantity of 1 since a SEFI would shut down the system and end the run.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 3.7e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Linux OS configuration OFF-MM-SMALL-UNLOADED: L2 cache OFF, 500x500 matrix multiplication, SMALL driver set, drivers UNLOADED; 12 V supply, in air, 200 MeV protons at ~1e8 p/cm2/s, 15 runs each to the first SEFI (kernel panic or 1-minute hang). Cross section = 1 / MFTF, MFTF = 2.73e+09 protons/cm2 read from the figure",
+          "source_quotes": [
+            {
+              "quote": "Figure 5: MFTF for Each L2-Cache OFF Configuration",
+              "page": 12
+            },
+            {
+              "quote": "Each configuration was run 15 times during the allotted beam time. The histograms of cross sections for each configuration is shown in Figure 3. Each distribution is approximately a Poisson distribution, as was expected with collecting data across more than 10 runs per configuration. Each cross section was defined with an event-quantity of 1 since a SEFI would shut down the system and end the run.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 3.3e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Linux OS configuration OFF-IDLE-LARGE-LOADED: L2 cache OFF, idle (sleep 10 s loop), LARGE driver set, drivers LOADED; 12 V supply, in air, 200 MeV protons at ~1e8 p/cm2/s, 15 runs each to the first SEFI (kernel panic or 1-minute hang). Cross section = 1 / MFTF, MFTF = 3.02e+09 protons/cm2 read from the figure",
+          "source_quotes": [
+            {
+              "quote": "Figure 5: MFTF for Each L2-Cache OFF Configuration",
+              "page": 12
+            },
+            {
+              "quote": "Each configuration was run 15 times during the allotted beam time. The histograms of cross sections for each configuration is shown in Figure 3. Each distribution is approximately a Poisson distribution, as was expected with collecting data across more than 10 runs per configuration. Each cross section was defined with an event-quantity of 1 since a SEFI would shut down the system and end the run.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 5.3e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Linux OS configuration OFF-IDLE-LARGE-UNLOADED: L2 cache OFF, idle (sleep 10 s loop), LARGE driver set, drivers UNLOADED; 12 V supply, in air, 200 MeV protons at ~1e8 p/cm2/s, 15 runs each to the first SEFI (kernel panic or 1-minute hang). Cross section = 1 / MFTF, MFTF = 1.88e+09 protons/cm2 read from the figure",
+          "source_quotes": [
+            {
+              "quote": "Figure 5: MFTF for Each L2-Cache OFF Configuration",
+              "page": 12
+            },
+            {
+              "quote": "Each configuration was run 15 times during the allotted beam time. The histograms of cross sections for each configuration is shown in Figure 3. Each distribution is approximately a Poisson distribution, as was expected with collecting data across more than 10 runs per configuration. Each cross section was defined with an event-quantity of 1 since a SEFI would shut down the system and end the run.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 3.5e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Linux OS configuration OFF-IDLE-SMALL-LOADED: L2 cache OFF, idle (sleep 10 s loop), SMALL driver set, drivers LOADED; 12 V supply, in air, 200 MeV protons at ~1e8 p/cm2/s, 15 runs each to the first SEFI (kernel panic or 1-minute hang). Cross section = 1 / MFTF, MFTF = 2.88e+09 protons/cm2 read from the figure",
+          "source_quotes": [
+            {
+              "quote": "Figure 5: MFTF for Each L2-Cache OFF Configuration",
+              "page": 12
+            },
+            {
+              "quote": "Each configuration was run 15 times during the allotted beam time. The histograms of cross sections for each configuration is shown in Figure 3. Each distribution is approximately a Poisson distribution, as was expected with collecting data across more than 10 runs per configuration. Each cross section was defined with an event-quantity of 1 since a SEFI would shut down the system and end the run.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": 3.5e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Linux OS configuration OFF-IDLE-SMALL-UNLOADED: L2 cache OFF, idle (sleep 10 s loop), SMALL driver set, drivers UNLOADED; 12 V supply, in air, 200 MeV protons at ~1e8 p/cm2/s, 15 runs each to the first SEFI (kernel panic or 1-minute hang). Cross section = 1 / MFTF, MFTF = 2.85e+09 protons/cm2 read from the figure",
+          "source_quotes": [
+            {
+              "quote": "Figure 5: MFTF for Each L2-Cache OFF Configuration",
+              "page": 12
+            },
+            {
+              "quote": "Each configuration was run 15 times during the allotted beam time. The histograms of cross sections for each configuration is shown in Figure 3. Each distribution is approximately a Poisson distribution, as was expected with collecting data across more than 10 runs per configuration. Each cross section was defined with an event-quantity of 1 since a SEFI would shut down the system and end the run.",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "200 MeV protons at Massachusetts General Hospital Proton Therapy Clinic, 12 V supply, in air; current and voltage monitored with Phidget sensors. No destructive single-event effects observed. No total fluence is stated (runs were stopped at the first SEFI), so no limiting cross section can be derived",
+          "source_quotes": [
+            {
+              "quote": "On such as complex system such as the Zynq-7020 SoC, SEFIs and system crashes were prevalent, though no destructive single-event effects were observed during 200 MeV proton testing.",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "All 16 cross sections are derived from mean-fluence-to-failure bar heights read off Figs. 4 and 5 (plots only, no tabulated values), 2 significant figures",
+        "The report's own metric is MFTF (protons/cm2 to the first SEFI); cross section = 1/MFTF because the event quantity per run was defined as 1. MFTF has no schema field, so the value is stated in `condition`",
+        "Cross sections are per DEVICE and are system-level (Linux kernel panic or hang), not per-bit or per-cell; they are not comparable to conventional SEU cross sections",
+        "Table 2 lists Manufacturer as 'TUL', which is the board vendor; the SoC itself is a Xilinx Zynq-7020",
+        "The DDR3 SDRAM was NOT in the beam, so these numbers characterise the SoC caches and logic only",
+        "No total accumulated fluence or dose is reported, so no TID or limiting SEL cross section could be recorded",
+        "Figure 3 (per-configuration cross-section histograms) was not read; its bins are not resolvable and Figs. 4-5 present the same data as means"
+      ],
+      "notes": "16 configurations spanning L2 cache ON/OFF x matrix-multiply/idle x large/small driver set x drivers loaded/unloaded, 15 runs each. Vulnerability was higher with L2 cache ON, higher when IDLE than when doing matrix multiplication, and higher with drivers LOADED; LARGE vs SMALL driver count made no significant difference. With L2 cache OFF no clear pattern emerged."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "This is a system/software-configuration reliability study rather than a conventional device SEE characterisation; the cross sections are SEFI-per-device for a running Linux image and should not be merged with cell-level SEU data.",
+      "The document reports no numeric results in text or tables; every value is figure-derived."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

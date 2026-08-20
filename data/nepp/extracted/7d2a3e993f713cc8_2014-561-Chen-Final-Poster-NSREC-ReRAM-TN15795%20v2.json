@@ -1,0 +1,272 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/27441/2014-561-Chen-Final-Poster-NSREC-ReRAM-TN15795%20v2.pdf",
+    "title": "Single-Event Effect Performance of a Commercial ReRAM (NSREC 2014 poster)",
+    "date": "2014-07-14",
+    "document_number": "2014-561 / TN15795 v2",
+    "authors": ["Dakai Chen", "Hak Kim", "Anthony Phan", "Edward Wilcox", "Kenneth LaBel", "Stephen Buchner", "Ani Khachatrian", "Nicolas Roche"],
+    "test_facility": "15 MeV/amu heavy ions at Texas A&M University (in air); 16 MeV/amu heavy ions at Lawrence Berkeley National Laboratory (in vacuum); 590 nm pulsed laser at the Naval Research Laboratory",
+    "modality": "text",
+    "pages": 1
+  },
+  "parts": [
+    {
+      "part_number": "MN101L",
+      "manufacturer": "Panasonic",
+      "function": "16-bit microcontroller with embedded ReRAM (industry's first mass-production ReRAM), 64 KB memory, 1T1R array with a CMOS access transistor per ReRAM stack, Ir/Ta2O5-d/TaOx/TaN resistive stack",
+      "technology": "ReRAM, back-end-of-line in a 180 nm CMOS process",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "incidental",
+          "condition": "One part failed functionally after accumulating 5 krad(Si) during the heavy-ion SEE runs; this is dose accumulated incidentally during SEE testing, not a TID characterisation",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "1 locked mode event possibly due to SEU triggering device security function, 1 part failed functionally (5 krad(Si)).", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 1000.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "Prior published studies of the ReRAM STRUCTURE (not this device): hardened to several Mrad(Si) TID and to 1e14 ions/cm2 of proton fluence [refs 2-4]. Recorded at 1000 krad as the minimum reading of 'several Megarad'.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Previous studies have shown that the ReRAM structure can be hardened up to several Megarad(Si) of total ionizing dose (TID) and up to 1014 ions/cm2 of proton fluence [2]−[4].", "page": 1}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": 2.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 6.6e-4,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "cm2/device",
+          "xs_bound": null,
+          "weibull": {"l0": 2.0, "w": 370.0, "s": 2.0},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Maximum-likelihood Weibull fit to the NORMAL-INCIDENCE SEFI cross-section data (Fig. 4). Vcc = 3.3 V, 8 MHz or DC, continuous read or write, kovar collimator exposing only the ReRAM. Corresponding on-orbit rate for an ISS-like orbit at solar minimum: 1.6e-5 upsets/day.",
+          "source_quotes": [
+            {"quote": "We used a maximum likelihood method to determine the Weibull fit for the cross section of normal incident irradiation as shown in Figure 2 [9]. The Weibull fit parameters for the best fit are: LETth = 2 MeV·cm2/mg, saturating cross section = 6.6 × 10-4 cm2, W = 370, and S = 2. The corresponding heavy ion event rate for an orbit similar to the international space station is approximately 1.6 × 10-5 upsets per day during solar minimum.", "page": 1},
+            {"quote": "Fig. 4. SEFI cross section vs. effective LET for the MN101L microcontroller. Irradiation was performed on the ReRAM circuit.", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEFI is the dominant error mode. Four SEFI signatures observed: stops reading/writing; continuously reading out errors from the ROM; stuck reading at the end of Bank0 (FFFF); continuously reading errors from address locations other than the ROM. Most events stopped the microcontroller reading/writing immediately. Each SEFI requires a reset or power cycle to recover. Cross sections are SIMILAR for read and write modes, unlike flash. SEFI was also seen after some static runs, but not if the DUT was reinitialised (clearing address buffers).",
+          "source_quotes": [
+            {"quote": "Single-event functional interrupt (SEFI) was the dominant error mode. Most susceptible during continuous read or write", "page": 1},
+            {"quote": "• Stops reading/writing, • Continuously reading out errors from the ROM, • Stuck reading at end of Bank0 (FFFF), and • Continuously reading errors from other address locations beside the ROM.", "page": 1},
+            {"quote": "SEFI also observed following some static runs. Static mode SEFI not observed if DUT is reinitialized, which clears address buffers", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Beam-shadowing artefact of the ~254 um kovar collimator: a DEGRADED beam produced a cross section more than 5x larger than an ANGLED beam at the same effective LET. The angled-beam cross sections are therefore under-estimates.",
+          "source_quotes": [
+            {"quote": "Angular effects due to beam shadowing from the kovar collimator. Degraded beam produced cross section >5× relative to angular beam at same effective LET.", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 70.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "THE ReRAM ARRAY ITSELF is immune to ion-induced upsets up to LET 70 MeV.cm2/mg. No bit upsets were observed in the array in either static or dynamic test mode; pulsed-laser testing confirmed that the 15 observed SEUs did not originate in the array. No column, page or block errors of the kind seen in flash.",
+          "source_quotes": [
+            {"quote": "A pulsed-laser test confirmed that the SEUs did not originate from the ReRAM array. Therefore, the ReRAM array is immune to ion-induced upsets up to LETs as high as 70 MeV·cm2/mg.", "page": 1},
+            {"quote": "We did not observe any ion-induced bit upsets during either the static or dynamic test modes.", "page": 1},
+            {"quote": "No column, page, or block errors as commonly observed in flash memories", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "15 SEUs total over the heavy-ion campaign, including single-bit and multiple-bit upsets, with error addresses distributed throughout the microcontroller memory bank; 8 of the 15 were in the ROM. No static-test SEU. Counts only - no fluence per run is given, so no cross section is derivable.",
+          "source_quotes": [
+            {"quote": "We observed a total of 15 SEUs from the heavy ion test, which included single-bit and multiple-bit upsets.", "page": 1},
+            {"quote": "Include single-bit and multiple-bit upsets, Error address locations distributed throughout the microcontroller memory bank, and 8 SEUs in the ROM.", "page": 1},
+            {"quote": "No single-event upset (SEU) from static test.", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "laser_pulse_energy_pj": 5.5,
+          "condition": "PULSED LASER (590 nm, NRL), READ mode upset energy threshold at the most sensitive spot (Location 1 of the sense amplifier circuit, 100x lens, 0.9 um beam): 5.5 pJ, which the authors equate to 17 MeV.cm2/mg. This threshold was comparable to the heavy-ion result.",
+          "source_quotes": [
+            {"quote": "Read mode: 5.5 pJ (17 MeV·cm2/mg); Write mode: 8.6 pJ (26.5 MeV·cm2/mg)", "page": 1},
+            {"quote": "Energy threshold at Location 1 (Fig. 7) was comparable to heavy ion results.", "page": 1},
+            {"quote": "No errors were found from the ReRAM array.", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "laser_pulse_energy_pj": 8.6,
+          "condition": "PULSED LASER (590 nm, NRL), WRITE mode upset energy threshold at the sense amplifier: 8.6 pJ, which the authors equate to 26.5 MeV.cm2/mg. SEFI memory addresses and error characteristics from the laser test match those from the heavy-ion test.",
+          "source_quotes": [
+            {"quote": "Read mode: 5.5 pJ (17 MeV·cm2/mg); Write mode: 8.6 pJ (26.5 MeV·cm2/mg)", "page": 1},
+            {"quote": "SEFI memory addresses and error characteristics from laser test are similar to those from heavy ion test.", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "One 'locked mode' event, possibly an SEU triggering the device security function. Counted separately from the SEFI signatures above.",
+          "source_quotes": [
+            {"quote": "1 locked mode event possibly due to SEU triggering device security function, 1 part failed functionally (5 krad(Si)).", "page": 1}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Ions used (Table II): Ar TAMU 642 MeV LET 7.27, Kr TAMU 1225 MeV LET 24.98, Xe TAMU 1955 MeV LET 49.29, Kr LBNL 886 MeV LET 30.9, Cu LBNL 659 MeV LET 21.2. Individual per-ion cross sections appear only in Fig. 4 and are not tabulated; the published Weibull fit is recorded instead of guessing figure points.",
+        "The Weibull saturating cross section 6.6e-4 cm2 is a FITTED asymptote from a maximum-likelihood fit (per schema v2.6 clarification it belongs in saturated_xs_cm2); the poster does not state whether the measured points plateau.",
+        "The poster text says the Weibull fit is 'as shown in Figure 2' but Figure 2 is the die microphotograph; the SEFI cross-section plot is Figure 4. Internal figure-reference error in the source.",
+        "The kovar collimator (~254 um) exposed only the ReRAM and shielded the SRAM, logic and analog circuits, but it also shadows the beam at angle: degraded-beam cross sections are >5x the angled-beam values at the same effective LET.",
+        "The 15 SEUs and the 8 ROM SEUs are counts with no accompanying fluence, so no SEU cross section is derivable.",
+        "Laser 'equivalent LET' values (17 and 26.5 MeV.cm2/mg for 5.5 and 8.6 pJ) are the authors' equivalences; LET fields are left null for the laser records per schema v2.7 and the equivalences are kept in the condition text.",
+        "The 5 krad(Si) functional failure is dose accumulated during SEE runs (provenance incidental), NOT a TID tolerance - and it sits three orders of magnitude below the multi-Mrad heritage figure quoted for the ReRAM structure itself, which refers to the storage element and not to the CMOS microcontroller around it."
+      ],
+      "notes": "Acid-etched TQFP080 plastic package, whole die exposed, with a kovar-lid collimator exposing only the ReRAM. Vcc = 3.3 V, 8 MHz or DC. Test modes: static, continuous read, continuous read/compare/write, continuous write; data patterns 00, FF, 55, AA. Main conclusion: the ReRAM array is intrinsically hard (bipolar set/reset needs opposite potentials at both terminals, so an access-transistor SEU alone cannot corrupt a cell), and the device's SEE performance is set entirely by the CMOS peripheral circuits - principally the sense amplifier. The absence of charge pumps (low write voltages) also improves TID and destructive-SEE tolerance relative to flash."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Single-page NSREC poster. The one numerically complete result is the published Weibull fit for SEFI; everything else is counts, thresholds or qualitative.",
+      "Index claims 1 part (MN101L) and 1 parts[] entry is emitted."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "document": {
+    "reference": "G07OCT_MR2A16A_TID_I032707.pdf",
+    "title": "Total Dose Test Report for Freescale 4M MRAM (Magnetoresistive RAM) Nonvolatile Memory",
+    "date": "2008-03-17",
+    "document_number": "G07OCT_MR2A16A_TID_I032707",
+    "authors": ["Timothy R. Oldham", "Anthony Pham", "Mark Friendlich"],
+    "test_facility": "Co-60 room-air source at NASA GSFC (step/stress, Pb/Al filter box, MIL-STD-883 TM1019.7); proton tests at Indiana University Cyclotron Facility (IUCF)",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "MR2A16A",
+      "manufacturer": "Freescale",
+      "function": "4M Magnetoresistive (MRAM) nonvolatile memory, toggled magnetic tunnel junction cell; 44-pin TSOP",
+      "technology": "CMOS (peripheral circuits) with MTJ storage element",
+      "lot_date_code": "0629",
+      "sample_size": 5,
+
+      "tid": [
+        {
+          "value_krad": 90.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "between",
+          "failed_at_krad": 100.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "First bit errors on read. All 5 DUTs biased at 3.6 V (3.3 V nominal +10%) with checkerboard (AA) stored, not actively exercised during exposure. DUTs 1-2 read-only between steps; DUTs 3-5 exercised (read/erase/write with AA, 55, all-ones, all-zeroes). At 100 krad: DUT1 = 1 error, DUT2 = 0, DUT3 = 29, DUT4 = 2, DUT5 = 1 in the initial read.",
+          "dose_rate_rad_s": 30.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Up to the 90 krad (SiO2) exposure level, there were no errors in any device, in any test mode.", "page": 4},
+            {"quote": "At the 100 krad (SiO2) exposure level, DUTs 1 and 2 (read only) had one bit error, and none, respectively. DUTs 3-5 (exercised) had 29,2, and 1 bit errors in the initial read, respectively.", "page": 4},
+            {"quote": "The first errors occurred between 90-100 krads (SiO2), which can be taken as the failure level, in general.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 110.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "failed_at",
+          "failed_at_krad": 110.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "All five DUTs had errors in the initial read and could be considered failed. DUT1 = 113, DUT2 = 7, DUT3 = 681, DUT4 = 979, DUT5 = 8 errors. Bias 3.6 V, checkerboard AA stored, not actively exercised during exposure.",
+          "dose_rate_rad_s": 30.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "At the 110 krad (SiO2) exposure level, all five DUTs had errors in the initial read. DUTs 1 and 2 had 113 and 7 errors, respectively. DUTs 3-5 had 681, 979, and 8 errors, respectively, in the initial read.", "page": 5},
+            {"quote": "At this point, all five DUTs could be considered to have failed, and the test could have been terminated.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 120.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Power supply current (ICC) drift; no specification limit stated for ICC. Pre-irradiation 8.5-9.0 mA for all samples; +1-1.5 mA per device at 90 krad; 11.8-13.0 mA at 100 krad; 14.6-16.8 mA at 110 krad; 12.7-16.0 mA at 120 krad (it went down in some cases). Bias 3.6 V.",
+          "dose_rate_rad_s": 30.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The power supply current was between 8.5 and 9.0 mA for all samples prior to the first radiation exposure. The power supply current had increased by 1-1.5 mA per device at the 90 krad level, but there was no other indication of any radiation damage.", "page": 4},
+            {"quote": "Power supply current ranged from 14.6-16.8 mA.", "page": 5},
+            {"quote": "Power supply current actually went down in some cases, ranging from 12.7 to 16.0 mA.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 120.0,
+          "dose_unit": "rad(SiO2)",
+          "bound": "failed_at",
+          "failed_at_krad": 120.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Highest dose reached. Error counts at 120 krad: DUT1 = 805, DUT2 = 61, DUT3 = 62,188 (minimum 1054 for any pattern), DUT4 = 3088, DUT5 = 37. The three exercised DUTs also had 298 to 13,838 errors in the dynamic SEU mode (TID-induced, not a heavy-ion or proton SEU measurement).",
+          "dose_rate_rad_s": 30.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "At 120 krads (SiO2), DUT 1 805 errors, compared to 113 previously. DUT 2 had 61, compared to 7. DUT 3 had 62,188, which is about the same as previously, but the minimum for any pattern was 1054, compared to 274. DUT 4 had 3088, compared to 979. DUT 5 had 37 errors, compared to eight previously. The three exercised DUTs also had 298 to 13,838 errors in the dynamic SEU mode.", "page": 5}
+          ]
+        }
+      ],
+
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": 1.0e-11,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "IUCF 89 and 189 MeV protons, 18 exposures with fluences 2e10 to 1e11 p/cm2. Parts biased at 3.3 V with checkerboard (AA) stored; static, dynamic and read/modify/write modes. No errors in any test mode except three anomalies (one attributed to scattered secondaries hitting the FPGA, two functional failures attributed to accumulated TID).",
+          "source_quotes": [
+            {"quote": "In the proton tests, there were no errors in any test mode, with three exceptions. In the first of these cases, there were many errors which could not be reset without cycling power to the whole test board. The results were attributed to interactions of scattered secondary particles with the FPGA. In the other two cases, the DUTs experienced functional failure, and had to be replaced. TID damage was suspected.", "page": 5},
+            {"quote": "The other test was performed at IUCF (Indiana University Cyclotron Facility), using 89 and 189 MeV protons. There were a total of 18 exposures, with fluences ranging from 2E10 to 1E11 particles/cm2.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": 1.0e-11,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "IUCF 89 and 189 MeV protons, fluences 2e10 to 1e11 p/cm2 per exposure, parts at 3.3 V. No SEL observed, but the report notes the parts were NOT at high temperature or high voltage during the test, so this is not a worst-case SEL screen.",
+          "source_quotes": [
+            {"quote": "The parts were monitored for latchup (SEL) during the tests. No SEL was observed, but the parts were not at high temperature or high voltage during the test.", "page": 5}
+          ]
+        }
+      ],
+
+      "dd": [
+        {
+          "proton_fluence_p_cm2": 1.0e11,
+          "proton_energy_mev": 189.0,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": null,
+          "degradation": "No displacement-damage parameter was measured or reported. 18 proton exposures at 89 and 189 MeV with per-exposure fluences of 2e10 to 1e11 p/cm2; two DUTs suffered functional failure during the campaign, which the authors attribute to accumulated total ionizing dose rather than displacement damage.",
+          "source_quotes": [
+            {"quote": "The other test was performed at IUCF (Indiana University Cyclotron Facility), using 89 and 189 MeV protons. There were a total of 18 exposures, with fluences ranging from 2E10 to 1E11 particles/cm2.", "page": 3},
+            {"quote": "In the other two cases, the DUTs experienced functional failure, and had to be replaced. TID damage was suspected.", "page": 5}
+          ]
+        }
+      ],
+
+      "confidence": "medium",
+      "flags": [
+        "Doses are stated in krad(SiO2), not krad(Si); recorded as printed with dose_unit = rad(SiO2). No conversion applied.",
+        "Table I dose-rate row is self-contradictory: the label reads 'Target dose rate (rad (Si)/min)' but the value reads '30 rads/sec'. Section III confirms 'Dose rate typically varies slightly from one exposure to the next, up to 30 rads/s'. Recorded 30 rad/s.",
+        "Table I 'Generic Part Number' is blank; 'Dose Levels (krad (Si))' is given as 'To failure' rather than a list, and uses krad(Si) while the results use krad(SiO2).",
+        "The Recommendations section reframes the 90-100 krad(SiO2) first-error window as 'the failure level' and speculates the part would 'probably meet the 100 krad level' at space-typical low dose rates. That is a projection, not a measurement; only the measured 90/100/110/120 krad points are recorded here.",
+        "limiting_proton_xs_cm2 = 1e-11 cm2 is DERIVED as 1/fluence using the largest single stated exposure (1e11 p/cm2). The document does not state a total accumulated proton fluence, so the true limit over all 18 exposures is lower (more sensitive) than this. Confidence low on this number specifically.",
+        "The proton campaign is a combined DD+TID exposure: the same runs appear in see[] (as no-event proton limits) and dd[]. Do not count as independent findings. Two DUTs failed functionally during the proton runs with TID suspected, but no dose was assigned to those failures.",
+        "The '298 to 13,838 errors in the dynamic SEU mode' at 120 krad are TID-induced read errors during Co-60 testing, NOT single-event upsets. They are recorded in tid[], not see[].",
+        "Fig. 1 is captioned 'Block diagram of the flash memory test apparatus' although the DUT is an MRAM (boilerplate carried over from a flash report).",
+        "DUT numbering is inconsistent: Table I lists radiation samples as SNs 2-6 with SN 1 as control, but the Results text refers to 'DUTs 1-5'."
+      ],
+      "notes": "Co-60 TID to failure plus a proton campaign at IUCF. Parts were biased but not actively exercised during Co-60 exposures. The exercised DUTs (3-5) failed harder than the read-only DUTs (1-2), and the authors attribute the errors to damage in the CMOS control circuits rather than the magnetic bits, because the error count rose when the control circuits were activated. Heavy-ion SEE response was not determined at the time of writing."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

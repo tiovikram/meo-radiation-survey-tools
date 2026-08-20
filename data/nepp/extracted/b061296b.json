@@ -1,0 +1,197 @@
+{
+  "document": {
+    "reference": "b061296b.pdf",
+    "title": "Single Event Effect Test Report on the Xilinx 3090A FPGA",
+    "date": "1997-01-03",
+    "document_number": "b061296b",
+    "authors": ["Amy K. Moran", "Kenneth A. LaBel"],
+    "test_facility": "Brookhaven National Laboratories Single Event Upset Test Facility (SEUTF), twin Tandem Van de Graaff",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "3090A",
+      "manufacturer": "Xilinx",
+      "function": "Field Programmable Gate Array (XC3090A); DUT programmed with 16 x 8-bit counters, 4 x 8-bit shift registers and 8 x 8-bit flip-flops, 166 of 320 CLBs used (51% utilization), 1 MHz clock",
+      "technology": "0.8 um CMOS",
+      "lot_date_code": "9512",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 4.1,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "RECONFIGURATION errors (configuration memory upsets requiring reload). Threshold bracketed between LET 4.1 and 7.9 MeV*cm2/mg; intermediate LETs could not be reached because of board limitations. Vcc = 5 V, nominal 25 degC, flux 1E2-1E4 particles/cm2/s, fluence 1E6 particles/cm2 per run.",
+          "source_quotes": [
+            {"quote": "Threshold for reconfiguration errors is between LET 4.1-7.9 MeV*cm2/mg, and for data errors is between 9.6-11.4; intermediate LETs could not be reached due to board limitations.", "page": 2},
+            {"quote": "Temperature was a nominal 25 deg C. Flux varied from 1E2 - 1E4 particles/cm2/sec, with a fluence of 1E6 particles/cm2.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 9.6,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "DATA errors (user flip-flop / register upsets). Threshold bracketed between LET 9.6 and 11.4 MeV*cm2/mg; intermediate LETs could not be reached because of board limitations.",
+          "source_quotes": [
+            {"quote": "Threshold for reconfiguration errors is between LET 4.1-7.9 MeV*cm2/mg, and for data errors is between 9.6-11.4; intermediate LETs could not be reached due to board limitations.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 12.0,
+          "xs_basis": "per gate (based on 61% utilization)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Data error cross-section per gate at the lowest LET at which data errors appear (~11-12 MeV*cm2/mg). Read off Figure 1, whose y-axis is labelled 'Cross-Section per Gate in cm2 (based on 61% utilization)'.",
+          "source_quotes": [
+            {"quote": "Figure 1: Xilinx 3090A SEU cross-section data.", "page": 2},
+            {"quote": "Xilinx XC3090A Data Error Cross-Section per Gate", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-5,
+          "xs_at_let_mev_cm2_mg": 32.0,
+          "xs_basis": "per gate (based on 61% utilization)",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Data error cross-section per gate at the highest LETs plotted (~26-33 MeV*cm2/mg), where points scatter between about 1E-6 and 1.5E-5 cm2/gate. Read off Figure 1. Saturation is not evident in the data, so this is recorded as a greater-than value rather than a saturated cross-section.",
+          "source_quotes": [
+            {"quote": "Figure 1: Xilinx 3090A SEU cross-section data.", "page": 2},
+            {"quote": "The saturation cross section of the device is the point at which the cross section curve becomes asymptotic.", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 7.9,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Power supply current monitored for latchup. The report states the SEL threshold is approximately 7.9 MeV*cm2/mg. Per the document's own definition, 'SEL LETth is defined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2', though the actual per-run fluence used was 1E6 particles/cm2. Vcc = 5 V, 25 degC.",
+          "source_quotes": [
+            {"quote": "SEL threshold is ~7.9 MeV*cm2/mg. Figure 2 shows SEL cross section data.", "page": 3},
+            {"quote": "SEL LETth is defined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-5,
+          "xs_at_let_mev_cm2_mg": 8.5,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "SEL device cross-section at the lowest LETs at which latchup was seen (~8-9 MeV*cm2/mg). Read off Figure 2, y-axis labelled 'Device Cross Section in cm2'.",
+          "source_quotes": [
+            {"quote": "Figure 2: Xilinx 3090A SEL data.", "page": 3},
+            {"quote": "Xilinx XC3090A SEL ... Device Cross Section in cm2 ... LET in MeV*cm2/mg", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-2,
+          "xs_at_let_mev_cm2_mg": 32.0,
+          "xs_basis": "per device",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "SEL device cross-section at the highest LETs plotted (~26-33 MeV*cm2/mg), where points range from about 1E-4 to 1.1E-2 cm2. Read off Figure 2. No asymptote is reached, so this is recorded as a greater-than value rather than a saturated cross-section.",
+          "source_quotes": [
+            {"quote": "Figure 2: Xilinx 3090A SEL data.", "page": 3},
+            {"quote": "The 3090A is recommended with caution. Because of its relatively low SEU and SEL thresholds, extensive EDAC and an SEL recovery mode may be necessary.", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "All cross-section values are read off log-axis scatter plots (Figures 1 and 2) to 2 significant figures; the document publishes no numeric cross-section table.",
+        "Figure 1 cross-sections are PER GATE and based on 61% utilization, while the text says 166 of 320 CLBs were used, i.e. 51% utilization. The two utilization figures disagree.",
+        "Figure 2 cross-sections are PER DEVICE, not per gate, so Figures 1 and 2 are not directly comparable.",
+        "The definitions section gives two contradictory statements: 'LETth is defined as the maximum LET at which no errors are seen at a fluence of 1E7 particles/cm2' followed immediately by 'SEU LETth is defined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2'.",
+        "The definitions reference a fluence of 1E7 particles/cm2 but the test procedure states a fluence of 1E6 particles/cm2 was actually used.",
+        "Intermediate LETs between 4.1 and 7.9 and between 9.6 and 11.4 could not be reached because of board limitations, so both thresholds are brackets rather than measurements.",
+        "Neither cross-section curve reaches saturation within the LET range tested (max 26.5 MeV*cm2/mg at normal incidence, higher at angle), so no saturated cross-section is reported."
+      ],
+      "notes": "Ions: F-19 at 140 MeV (LET 3.38), Si-28 at 185 MeV (7.9), Cl-35 at 210 MeV (11.4), Ni-58 at 270 MeV (26.5). Intermediate LETs obtained by tilting the package. Two samples tested. Device recommended with caution: extensive EDAC and an SEL recovery mode may be necessary."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Four of the seven see[] records are figure-derived and carry the part-level confidence of 'low'."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

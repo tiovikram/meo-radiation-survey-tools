@@ -1,0 +1,74 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/27690/NEPP-TR-2016-561-Chen-Final-NEPPweb-TR-TID-15-071-AD9364-2016May-TN39591_v2.pdf",
+    "title": "Total Ionizing Dose Test Report for the AD9364 RF Transceiver",
+    "date": "2017-02-22",
+    "document_number": "NEPP-TR-2016-561 / REAG 15-071",
+    "authors": ["Dakai Chen", "Tim Mondy"],
+    "test_facility": "Room-air gamma ray source, NASA GSFC; MIL-STD-883-H TM 1019.8; active air-ionization dosimetry; Pb/Al filter box",
+    "modality": "text",
+    "pages": 12
+  },
+  "parts": [
+    {
+      "part_number": "AD9364BBCZ",
+      "manufacturer": "Analog Devices",
+      "function": "RF Agile Transceiver (70 MHz - 6.0 GHz)",
+      "technology": "65 nm commercial CMOS, 144-ball CSP_BGA",
+      "lot_date_code": "1401",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Transmission power gain, 2.45 GHz LTE 20 MHz, Tx attenuation = 6; irradiated at 3.3 V while transmitting and receiving a random data pattern, ambient temperature (28-32 C). No specification limits were applied and no pass/fail was declared.",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 100.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "DUT1 and DUT2 annealed unpowered ~1 week; DUT3 and DUT4 annealed under operating conditions 1 week; both groups showed a reduction in image-transmission errors",
+          "source_quotes": [
+            {"quote": "The parts exhibited limited degradation in general. Most of the electrical parameters showed negligible change up to 50 krad(Si). The supply currents remained at their nominal levels throughout the test as shown by Tables II – V. The temperature remained stable at around 28oC to 32oC. The digital to analog converter outputs remained unchanged. However, the transmission power gain showed some degradation with increasing total dose.", "page": 5},
+            {"quote": "Figure 4. Power vs. total dose for the AD9364 irradiated at an average dose rate of approximately 100 rad(Si)/sec.", "page": 5},
+            {"quote": "Cumulative Dose Levels: 2, 5, 10, 15, 20, 30, and 50 krad(Si); Target Dose Rate: 100 rad(Si)/sec", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Supply currents (ICC_1.8V, ICC_3.3V, ICC_GPO) on all four DUTs — nominal and unchanged through 50 krad(Si) and after anneal (Tables II-V); DAC outputs unchanged",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 100.0,
+          "dose_rate_range_rad_s": null,
+          "annealing": "1 week (unpowered for DUT1/2, operating for DUT3/4)",
+          "source_quotes": [
+            {"quote": "The supply currents remained at their nominal levels throughout the test as shown by Tables II – V.", "page": 5},
+            {"quote": "TID krad(Si) 0 0.019545 0.000126 0.624 ... 50 0.019609 0.000126 0.6198 Annealed 0.019462 0.000126 0.62134  [Table II, supply currents vs. total dose for DUT1]", "page": 11}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Figure 4 (plot only) gives Tx power vs dose: approximately -38.1 dB at 0 krad, -41.7 at 5, -40.9 at 10, -43.0 at 20, -41.5 at 25, -40.1 at 35 and -42.1 at 50 krad(Si) — roughly a 4 dB loss over 50 krad with substantial scatter and error bars of 1-2 dB. Read from the figure at 3 significant figures of axis position; dB gain values have no numeric slot in the schema.",
+        "Figure 4's in-plot title reads 'AD9364 Receiver Rront-End Irradiated while operating' while the surrounding text and caption describe transmission power gain — the figure label appears to be an error/typo",
+        "dose levels disagree: Table I lists cumulative levels 2, 5, 10, 15, 20, 30 and 50 krad(Si); Tables II and III list 0, 5, 10, 15, 25, 35, 50; Tables IV and V list 0, 5, 10, 20, 35, 50. Maximum is 50 krad(Si) throughout.",
+        "no post-irradiation specification limits were applied, so bound is characterised_to for the degraded parameter rather than at_least or failed_at",
+        "image transmission was pixelated at 62 dB gain after 50 krad(Si), less pixelated at 50 dB, and pristine at 40 dB — a qualitative functional result with no numeric slot",
+        "other active components on the evaluation card near the shield edge accumulated approximately 5-10 krad(Si) incidentally; this is a test-fixture artefact, not a DUT tolerance"
+      ],
+      "notes": "Four parts irradiated (SNs 1-4) plus one control. DUTs mounted on an AD-FMCOMMS4-EBZ evaluation board driven by a ZedBoard (Zynq-7020); ZedBoard shielded behind lead bricks during exposure. Parameters monitored: main/GPO/interface supply voltage and current, output voltage, frequency, Tx and Rx output power, Tx and Rx gain."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

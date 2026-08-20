@@ -1,0 +1,405 @@
+{
+  "document": {
+    "reference": "13-082a_LBNL20140430_RM24C128.pdf",
+    "title": "Heavy Ion Test Report for the RM24C128 EEPROM",
+    "date": "2014-04-30",
+    "document_number": "13-082 (REAG Identification Tracking Number)",
+    "authors": ["Dakai Chen", "Melanie Berg", "Hak Kim", "Edward Wilcox", "Anthony Phan", "Marco Figueiredo", "Ken LaBel"],
+    "test_facility": "Lawrence Berkeley National Laboratory (LBNL) Berkeley Accelerator Space Effects (BASE) Facility, 88-inch cyclotron, 16 MeV/nuc cocktail, in vacuum",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "RM24C128",
+      "manufacturer": "Adesto Technologies",
+      "function": "128 kbit I2C EEPROM boot memory using Conductive-Bridge RAM (CBRAM); 8-pin SOIC",
+      "technology": "CBRAM, 130 nm CMOS (resistive memory stack of metal oxide plus alloy anode, back-end-of-line, device width approximately 0.5 um)",
+      "lot_date_code": null,
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 24.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Dose accumulated during heavy-ion SEE runs, not a TID characterisation. Three devices lost functionality after receiving 3.5, 10 and 24 krad(Si) respectively (without accounting for recombination effects). The authors state it is unlikely the failures were due to cumulative dose.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "It is also unlikely that the failures were due to cumulative dose. The parts received 3.5, 10, and 24 krad(Si) prior to failure, without accounting for recombination effects.", "page": 9}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 7.3,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": 7.3,
+          "xs_basis": "bit",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Ar at normal incidence, LET 7.3 MeV*cm2/mg, write/random read test mode with a Counter data pattern; 6 single-bit upsets observed in one irradiation run, all logic 1 to logic 0. Vcc 2.5-3.3 V, internally driven at 100 kHz, ambient temperature in vacuum. No cross section is reported for these upsets.",
+          "source_quotes": [
+            {"quote": "We observed 6 single-bit upsets in the array. These errors occurred during one irradiation run, with Ar ions at normal incidence (LET = 7.3 MeV·cm2/mg). The part was operating in the write/random read test mode, with a \"Counter\" data pattern. All of the errors were logic 1 to logic 0 type errors.", "page": 7},
+            {"quote": "SEUs in the access transistors can lead to bit upsets in a 1T1R resistive memory structure [3]. These errors may also be caused by SEU in the peripheral circuits.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 49.29,
+          "saturated_xs_cm2": null,
+          "xs_basis": "bit",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Static test mode (write pattern, irradiate unbiased-monitored, read back). No SEU observed in the memory array following the static tests, up to Xe at LET 49.29 MeV*cm2/mg. Multiple-bit errors at single addresses were attributed to acknowledgement failures caused by SETs in the control circuits, not to memory cell upsets. No limiting cross section is stated.",
+          "source_quotes": [
+            {"quote": "We did not observe single-event upset (SEU) in the memory array following the static tests. There were several single address errors consisting of multiple-bit upsets. Here, we emphasize that these are not multiple-cell upsets. These errors are due to acknowledgement failures caused by single-event transients (SET) in the control circuits rather than upsets in the memory cells.", "page": 5},
+            {"quote": "Ar 7.27 256 642 | Xe 49.29 148 1955", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.8e-07,
+          "xs_at_let_mev_cm2_mg": 7.3,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Static ON bias, 100 kHz, Vcc = 2.5 V, effective LET 7.3 MeV*cm2/mg. Upper-bound cross section (fluence-limited: the part is irradiated to a predetermined fluence and characterised afterwards, so the exact fluence at the SEFI is unknown). Read from Figure 6.",
+          "source_quotes": [
+            {"quote": "On the other hand, we observed some single-event functional interrupts (SEFI) in the static test mode. The precise cross sections for these events are unknown due to the nature of the static test, where we irradiate the part to a pre-determined fluence and perform characterization afterwards. However, we can determine an upper bound cross section for these events, as shown in Figure 6.", "page": 6},
+            {"quote": "Figure 6. SEFI cross section as a function of effective LET for devices irradiated with static bias. The cross sections represent upper bound fluence levels.", "page": 6},
+            {"quote": "Irradiated with 16 MeV/nuc heavy ions, Frequency = 100 kHz, Vcc = 2.5 V, Static ON (Upper bound)", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.5e-07,
+          "xs_at_let_mev_cm2_mg": 14.6,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Static ON bias, 100 kHz, Vcc = 2.5 V, effective LET 14.6 MeV*cm2/mg (Ar at 60 degrees). Upper-bound cross section read from Figure 6.",
+          "source_quotes": [
+            {"quote": "Figure 6. SEFI cross section as a function of effective LET for devices irradiated with static bias. The cross sections represent upper bound fluence levels.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.0e-07,
+          "xs_at_let_mev_cm2_mg": 49.3,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Static ON bias, 100 kHz, Vcc = 2.5 V, effective LET 49.3 MeV*cm2/mg (Xe at normal incidence). Upper-bound cross section read from Figure 6.",
+          "source_quotes": [
+            {"quote": "Figure 6. SEFI cross section as a function of effective LET for devices irradiated with static bias. The cross sections represent upper bound fluence levels.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-07,
+          "xs_at_let_mev_cm2_mg": 14.6,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Dynamic random read (read-only) test mode, effective LET 14.6 MeV*cm2/mg. Read from Figure 10.",
+          "source_quotes": [
+            {"quote": "Figure 10. SEFI cross section as a function of effective LET for devices operating with dynamic read, write/random read, and write/sequential read test modes.", "page": 9},
+            {"quote": "Figure 10 shows the SEFI cross sections for each test mode as a function of effective LET. The write/read test modes are more sensitive than the read-only test mode, primarily owing to the increased vulnerability to stuck address SEFIs during write.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.8e-07,
+          "xs_at_let_mev_cm2_mg": 49.3,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Dynamic random read (read-only) test mode, effective LET 49.3 MeV*cm2/mg. Read from Figure 10.",
+          "source_quotes": [
+            {"quote": "Figure 10. SEFI cross section as a function of effective LET for devices operating with dynamic read, write/random read, and write/sequential read test modes.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-06,
+          "xs_at_let_mev_cm2_mg": 76.7,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Dynamic random read (read-only) test mode, effective LET 76.7 MeV*cm2/mg (Xe at 50 degrees). Highest-LET point on the read-only curve. Read from Figure 10.",
+          "source_quotes": [
+            {"quote": "Figure 10. SEFI cross section as a function of effective LET for devices operating with dynamic read, write/random read, and write/sequential read test modes.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.3e-07,
+          "xs_at_let_mev_cm2_mg": 7.3,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Write/random read test mode, effective LET 7.3 MeV*cm2/mg. Read from Figure 10.",
+          "source_quotes": [
+            {"quote": "Figure 10. SEFI cross section as a function of effective LET for devices operating with dynamic read, write/random read, and write/sequential read test modes.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 6.5e-07,
+          "xs_at_let_mev_cm2_mg": 14.6,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Write/random read test mode, effective LET 14.6 MeV*cm2/mg. Read from Figure 10.",
+          "source_quotes": [
+            {"quote": "Figure 10. SEFI cross section as a function of effective LET for devices operating with dynamic read, write/random read, and write/sequential read test modes.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.2e-06,
+          "xs_at_let_mev_cm2_mg": 49.3,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Write/random read test mode, effective LET 49.3 MeV*cm2/mg. Read from Figure 10.",
+          "source_quotes": [
+            {"quote": "Figure 10. SEFI cross section as a function of effective LET for devices operating with dynamic read, write/random read, and write/sequential read test modes.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.4e-06,
+          "xs_at_let_mev_cm2_mg": 7.3,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Write/sequential read test mode, effective LET 7.3 MeV*cm2/mg. Most sensitive test mode - the internal address pointer is used during sequential read, so SETs in the internal counter contribute. Read from Figure 10.",
+          "source_quotes": [
+            {"quote": "Figure 10. SEFI cross section as a function of effective LET for devices operating with dynamic read, write/random read, and write/sequential read test modes.", "page": 9},
+            {"quote": "Furthermore, the write/sequential read test mode was more sensitive to the write/random read test mode. The device utilizes the internal address pointer during sequential read. On the other hand, the address is provided externally by the tester during random read. Therefore, the increased susceptibility to SETs in the internal counter contributes to the higher cross section for the sequential read test mode relative to the random read test mode.", "page": 8}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.5e-06,
+          "xs_at_let_mev_cm2_mg": 14.6,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Write/sequential read test mode, effective LET 14.6 MeV*cm2/mg. Read from Figure 10.",
+          "source_quotes": [
+            {"quote": "Figure 10. SEFI cross section as a function of effective LET for devices operating with dynamic read, write/random read, and write/sequential read test modes.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.0e-06,
+          "xs_at_let_mev_cm2_mg": 49.3,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Write/sequential read test mode, effective LET 49.3 MeV*cm2/mg. Highest SEFI cross section measured in the test. Read from Figure 10.",
+          "source_quotes": [
+            {"quote": "Figure 10. SEFI cross section as a function of effective LET for devices operating with dynamic read, write/random read, and write/sequential read test modes.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.3e-08,
+          "xs_at_let_mev_cm2_mg": 14.6,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Permanent loss of functionality (nature of the failure unclear; no latched high-current state observed, so not classified as SEL). One of three parts lost functionality at effective LET 14.6 MeV*cm2/mg after receiving 3.5 krad(Si).",
+          "source_quotes": [
+            {"quote": "Three devices lost functionality throughout the test. The natures of the failures are unclear. We did not observe a latched high current state for any of the parts. The failures for the three parts occurred at LETs of 14.6, 49.3 and 76.7 MeV·cm2/mg, with cross sections of 4.3 × 10-8, 1.7 × 10-7, and 3.6 × 10-7 cm2, respectively.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.7e-07,
+          "xs_at_let_mev_cm2_mg": 49.3,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Permanent loss of functionality at effective LET 49.3 MeV*cm2/mg (no latched high-current state observed). Part had received 10 krad(Si).",
+          "source_quotes": [
+            {"quote": "The failures for the three parts occurred at LETs of 14.6, 49.3 and 76.7 MeV·cm2/mg, with cross sections of 4.3 × 10-8, 1.7 × 10-7, and 3.6 × 10-7 cm2, respectively.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.6e-07,
+          "xs_at_let_mev_cm2_mg": 76.7,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Permanent loss of functionality at effective LET 76.7 MeV*cm2/mg (no latched high-current state observed). Part had received 24 krad(Si) and had previously survived a fluence of 2.6e7 cm-2 at effective LET 49.3 MeV*cm2/mg, so the report cautions that the fluence-to-failure variability is significant.",
+          "source_quotes": [
+            {"quote": "However, the variability in the fluence to failure would be significant, assuming that the failure mechanism depends on LET, since the part that failed at a LET of 76.7 MeV·cm2/mg was also irradiated to a fluence of 2.6 × 107 cm-2 at an effective LET of 49.3 MeV·cm2/mg and showed no failure.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 76.7,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Supply current monitored throughout; no latched high-current state observed for any part up to the maximum effective LET tested (Xe at 50 degrees, 76.7 MeV*cm2/mg). Vcc 2.5-3.3 V, ambient temperature, in vacuum.",
+          "source_quotes": [
+            {"quote": "We did not observe a latched high current state for any of the parts.", "page": 9},
+            {"quote": "Angles of Incidence: 0o (normal) to 60o", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "all SEFI cross sections come from Figures 6 and 10 (plot only); no cross-section table appears in the report. Values read to 2 significant figures, confidence low.",
+        "the static-mode SEFI cross sections in Figure 6 are explicitly upper-bound (fluence-limited) values, recorded with xs_bound 'limiting'",
+        "the Conclusion section refers to the device as the 'RM24C32' while the title, Table III and the rest of the report identify it as the RM24C128 - part number inconsistency inside the document",
+        "the effective LET values 14.6 and 76.7 MeV*cm2/mg are quoted in the text but do not appear in the ion table (Table IV), which lists only Ar at 7.27 and Xe at 49.29 initial LET; the higher values correspond to angled exposures",
+        "Table III lists Lot Date Code and Case Markings as 'TBD'",
+        "Figures 11-13 (pattern-dependent SEFI cross sections for counter, checkerboard AA and FF patterns) were not extracted point-by-point; the report states the two write/read modes differ for counter and AA patterns but are similar for FF"
+      ],
+      "notes": "The CBRAM array itself is extremely robust to bit upsets - only 6 single-bit upsets were seen across the whole campaign, all in a single Ar run. The SEE response is dominated by SEFIs arising from SETs in the peripheral control circuits: entire memory or large portions reading FF, memory reading 00, stuck address (predominantly during write, from accumulated acknowledgement failures), consecutive-address read errors, and random acknowledgement errors. SEFIs usually required a power cycle to recover. Test modes: static on, dynamic read (random), dynamic write/random read, dynamic write/sequential read; data patterns 00, FF, counter, checkerboard AA and 55."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index part name is 'RM24' ; the document part number is RM24C128.",
+      "Test-facility section is written in the future tense (test plan language) although results are reported, so some conditions such as the exact power supply model are given as TBD."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

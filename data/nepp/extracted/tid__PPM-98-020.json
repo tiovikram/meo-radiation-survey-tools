@@ -1,0 +1,103 @@
+{
+  "document": {
+    "reference": "tid/PPM-98-020.pdf",
+    "title": "Radiation Report on LM117HVH (National Semi.) (LDC 9727)",
+    "date": "1998-07-15",
+    "document_number": "PPM-98-020",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "LM117HVH",
+      "manufacturer": "National Semi.",
+      "function": "3-Terminal Adjustable Regulator",
+      "technology": "Bipolar",
+      "lot_date_code": "9727",
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "VLine_3V_to_40V (3V <= VIN-VOUT <= 40V, IL = 10 mA), spec limit -8.64 to 8.644 mV; first part out of spec - SN 72 marginally exceeded with 9.55 mV at the first (20 krad) dose step. Irradiated under bias, VCC = 50.0V, R1 = 150 ohm, R2 = 2.7 kohm, VOUT ~ 24.0V.",
+          "dose_rate_rad_s": 0.33,
+          "dose_rate_range_rad_s": [0.125, 0.333],
+          "annealing": null,
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "After the 20.0 kRad irradiation, SN 72 marginally exceeded the specification limit of 8.44mV for VLine_3V_to_40V with a reading of 9.55mV.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "VLine_3V_to_40V (3V <= VIN-VOUT <= 40V, IL = 10 mA), spec limit -8.64 to 8.644 mV; ALL 8 irradiated parts out of spec from 40 krad onward, readings 10.19 to 12.48 mV at 40/60/80 krad, 9.26 to 10.96 mV at 100 krad, 8.65 to 9.74 mV at 150 krad",
+          "dose_rate_rad_s": 0.33,
+          "dose_rate_range_rad_s": [0.125, 0.333],
+          "annealing": "24 h at 25C under bias: significant recovery, all parts passing. 168 h at 25C: no significant change from the 24 h values.",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "All parts exceeded the specification limit for VLine_3V_to_40V after 40-200kRads. No significant degradation was noted in any other parameter. No significant recovery was noted in any parameter following annealing at 25°C for 168 hours.",
+              "page": 1
+            },
+            {
+              "quote": "After the 40.0, 60.0 and 80.0 kRad irradiations, all parts exceeded the specification limit for VLine_3V_to_40V with readings in the range of 10.19 to 12.48mV. All parts passed all other tests.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 150.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parameters other than VLine_3V_to_40V: IQ_3V/40V/60V, IADJ_3V/40V, Delta_IADJ_1, Vout_at_Vdiff_3V/40V, Vout_at_Vin_60V, VLine_40V_to_58.8V, VLd_3V_10_to_200mA, VLd_40V_10_to_100mA, VLd_40V_10_to_150mA. Narrative states all parts passed these through the 150 krad step.",
+          "dose_rate_rad_s": 0.33,
+          "dose_rate_range_rad_s": [0.125, 0.333],
+          "annealing": "24 h at 25C under bias: slight increase in the degradation of all three Vload parameters. 168 h at 25C: no significant further change.",
+          "dose_unit": "rad(Si)",
+          "source_quotes": [
+            {
+              "quote": "After the 150.0 kRad irradiation, most parts exceeded the specification limit for VLine_3V_to_40V with readings in the range of 8.65 to 9.74mV. Most parts showed some degradation in all three Vload parameters with significant variation in the readings. All parts passed all other tests.",
+              "page": 1
+            },
+            {
+              "quote": "Radiation sensitive parameter: Vline_3V_to_40V.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Narrative and Table IV disagree at 150 krad: the narrative says 'All parts passed all other tests', but Table IV gives VLd_3V_10_to_200mA mean -27 mV (sd 62) and VLd_40V_10_to_100mA mean 18 mV (sd 33) against a +/-15 mV spec, implying some parts were out of spec. Narrative recorded as primary; table values flagged.",
+        "Narrative and Table III disagree on the VLine_3V_to_40V limit: the narrative on p.1 quotes 8.44 mV while Table III and Table IV give 8.644 / -8.64 mV. The table value is used.",
+        "No reliable data exists at the 200 krad step: 'Due to test equipment malfunction, no reliable data was able to be taken just after the 200kRad exposure.' The executive summary nevertheless claims failure 'after 40-200kRads'.",
+        "Executive summary says 'No significant recovery was noted in any parameter following annealing at 25C for 168 hours', but the detailed text says the 24 h anneal produced 'significant recovery in VLine_3V_to_40V with all parts passing' and the 168 h data were unchanged from 24 h. Direct contradiction.",
+        "Dose rate: per-step rate 1.200 kRad/hour (0.33 rad(Si)/s) for all steps except the 200 krad step at 0.450 kRad/hour (0.125 rad(Si)/s); campaign effective rate stated as 595.2 rad/hour = 0.16 rad(Si)/s.",
+        "Specification limits are the manufacturer's pre-irradiation data sheet limits; no post-irradiation limits were provided, and the manufacturer guaranteed no radiation tolerance/hardness."
+      ],
+      "notes": "Dose levels 20.0, 40.0, 60.0, 80.0, 100.0, 150.0, 200.0 kRads cumulative. Eight radiation samples (SN 59, 60, 62, 63, 66, 68, 71, 72), two controls (SN 57, 58). Project GOES (ITT). Vload parameters show large standard deviations from 150 krad onward (VLd_3V_10_to_200mA mean -182 mV sd 418 after 24 h anneal, -309 mV sd 511 after 168 h), indicating a few grossly degraded parts."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

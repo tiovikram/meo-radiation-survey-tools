@@ -1,0 +1,567 @@
+{
+  "document": {
+    "reference": "b050494.pdf",
+    "title": "Test Report for Heavy Ion Tests at BNL 5/4-6/94",
+    "date": "1994-05-06",
+    "document_number": "b050494",
+    "authors": ["C. M. Crabtree", "K. A. LaBel"],
+    "test_facility": "Brookhaven National Laboratory (BNL) Single Event Upset Test Facility (SEUTF), dual Tandem Van de Graaff; ions C 102 MeV (LET 1.44), F 141 MeV (3.44), Cl 211 MeV (11.4), Ni 263.2 MeV (26.4), I 320 MeV (59.6); angled incidence for higher effective LET",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "74FCT163374",
+      "manufacturer": "IDT",
+      "function": "3.3V/5V 16-Bit Register (two 8-bit registers)",
+      "technology": "0.5 um CEMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 20.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Checkerboard load/verify at 1 MHz; VCC nominal 5 V, 1 mA operating current; 25 C; SEU = noncompare during pattern verification. LETth defined as minimum LET causing an effect at a fluence of 1e7 particles/cm2. Value is approximate ('~ 20') from Figure 4.",
+          "source_quotes": [
+            {"quote": "As seen in Figure 4, the SEU LETth was experimentally found to be ~ 20. Figure 5 shows a disappointing SEL LETth of ~ 25 with a maximum saturation cross section > 5.0E-04 cm2 per device.", "page": 5},
+            {"quote": "SEU LETth is defined as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2.", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 25.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.0e-4,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Same dynamic test; latchup monitored. SEL LETth ~ 25 (Figure 5). Report states 'maximum saturation cross section > 5.0E-04 cm2 per device' - a lower bound, saturation not demonstrated. SEL LETth defined as maximum LET at which no latchup occurs at a fluence of 1e7 particles/cm2.",
+          "source_quotes": [
+            {"quote": "Figure 5 shows a disappointing SEL LETth of ~ 25 with a maximum saturation cross section > 5.0E-04 cm2 per device.", "page": 5},
+            {"quote": "SEL LETth is defined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.", "page": 1}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Cross section 5.0e-4 cm2 is stated as a lower bound ('> 5.0E-04'); saturation was not demonstrated, so it is recorded in xs_at_let_cm2 with xs_bound 'greater_than' rather than saturated_xs_cm2. No LET is stated for the cross-section value.",
+        "Both LET thresholds are given as approximations ('~ 20', '~ 25') read from figures.",
+        "Document part number is 74FCT163374PV; index gives 74FCT163374.",
+        "Report recommends against space flight use because of the low SEL threshold."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "74FCT163245",
+      "manufacturer": "IDT",
+      "function": "3.3V/5V Transceiver (transmitter and receiver pair)",
+      "technology": "0.5 um CEMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 25.2,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Checkerboard loaded on side A, verified on side B at 1 MHz; 5 V, 1 mA operating current; 25 C. No SEUs were seen for LET < 25.2 - SEU testing effectively stopped there because latchup occurred at that LET.",
+          "source_quotes": [
+            {"quote": "No SEUs were seen for LETs < 25.2. Figure 6 shows the experimentally found SELL LETth to be ~ 25.2 with a maximum saturation cross section > 5.0E-04 cm2 per device.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 25.2,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.0e-4,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Latchup monitored during the dynamic transceiver test; SEL LETth ~ 25.2 from Figure 6. Cross section stated as a lower bound '> 5.0E-04 cm2 per device'.",
+          "source_quotes": [
+            {"quote": "Figure 6 shows the experimentally found SELL LETth to be ~ 25.2 with a maximum saturation cross section > 5.0E-04 cm2 per device.", "page": 6},
+            {"quote": "Figure 6. IDT 3.3V/5V Transceivers SEL cross section.", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Cross section is a lower bound ('> 5.0E-04'), so recorded with xs_bound 'greater_than' in xs_at_let_cm2, not saturated_xs_cm2.",
+        "Source text has a typo, 'SELL LETth'.",
+        "Document part number is 74FCT163245PV; index gives 74FCT163245.",
+        "Report recommends against space flight use because of the low SEL threshold."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "8116400-60PJ",
+      "manufacturer": "Fujitsu",
+      "function": "4M x 4 (16 MBit) DRAM",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "incidental",
+          "dose_unit": "rad(Si)",
+          "condition": "Dose accumulated during the heavy-ion SEE runs; report states total dose failure was seen at greater than 30 krad(Si). Not a TID characterisation; the exact failure dose is not given.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Total dose failure was seen at > 30 kRad(Si).", "page": 7}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 1.41,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 3.5,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Checkerboard, Read/Modified Write mode, 4 K refresh cycle (65.6 ms), 5 V, 17 mA nominal, 900 ns cycle, 25 C; SEU = noncompare on a Read from one of the 4 monitored data lines (1 per 4 MBit). Figure 7 cross-section curve plateaus near 1-3 cm2/device at the highest LETs.",
+          "source_quotes": [
+            {"quote": "Figure 7 shows the SEU LETth to be < 1.41 with a saturation cross section per device of ~ 3.5 cm2.", "page": 7},
+            {"quote": "Figure 7. Fujitsu 16Mbit DRAM SEU cross section.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 50.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Single Event Functionality Interrupt characterised by an anomalous increase in the SEUs counted/displayed in real time; seen at LET 50, after which the device was still fully operable. Figure 7 legend distinguishes 'DUT 1 SEFI' and 'DUT 2 SEFI' point series.",
+          "source_quotes": [
+            {"quote": "It should be noted that Single Event Functionality Interrupt (SEFI), characterized by an anomalous increase in the SEUs counted/displayed in real-time during the test run, was seen at LETs of 50 after which the device was still fully operable.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Latchup monitored with a 100 mA maximum current trip. No latchup up to LET 80; the corresponding no-event limit is < 1.0E-07 cm2 per device (consistent with the 1e7 particles/cm2 fluence used to define LETth).",
+          "source_quotes": [
+            {"quote": "The SEL LETth was > 80 with a cross section < 1.0E-07 cm2 per device.", "page": 7}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "A device saturation cross section of 3.5 cm2 is physically large but is consistent with Figure 7 (axis runs to 1.0E+01 cm2) for a whole-device sum over 16 Mbit; recorded as printed.",
+        "TID entry is incidental dose accumulated during SEE runs, not a TID characterisation, and gives only a lower bound ('> 30 kRad(Si)').",
+        "Report notes 'Further analysis of single event multiple upsets will be performed' - MBU data is not in this document."
+      ],
+      "notes": "Report concludes the part 'may have use but has a potentially high error rate as the SEU LETth is less than 1.44' and would suit a solid state recorder with EDAC. Proton testing was scheduled but is not in this document."
+    },
+    {
+      "part_number": "MT4CM4B1DW",
+      "manufacturer": "Micron",
+      "function": "4M x 4 (16 MBit) DRAM",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 1.41,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Checkerboard, Read/Modified Write mode, 2 K refresh cycle (32 ms), 5 V, 17 mA nominal, 900 ns cycle, 25 C; SEU = noncompare on a Read from one of the 4 monitored data lines.",
+          "source_quotes": [
+            {"quote": "Figure 8 shows the SEU LETth to be < 1.41. The SEL LETth lies between 12-26.6 with a maximum saturation cross section > 2.0E-04 cm2 per device.", "page": 8},
+            {"quote": "The Micron 16 MBit DRAM showed low tolerance to both SEUs ( < 1.4) and SEL (between 12 - 26.6) making it an unlikely candidate for space applications.", "page": 11}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 12.0,
+          "let_threshold_upper_mev_cm2_mg": 26.6,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-4,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Latchup monitored with an 80 mA maximum current trip. SEL threshold bracketed between LET 12 and 26.6 (Figure 8). Cross section stated as a lower bound '> 2.0E-04 cm2 per device'.",
+          "source_quotes": [
+            {"quote": "The SEL LETth lies between 12-26.6 with a maximum saturation cross section > 2.0E-04 cm2 per device.", "page": 8},
+            {"quote": "Figure 8. Micron 16Mbit DRAM SEU and SEL data.", "page": 8}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Summary section quotes the SEU threshold as '< 1.4' while the results section says '< 1.41'; the results-section value is recorded.",
+        "Cross section '> 2.0E-04' is a lower bound; recorded in xs_at_let_cm2 with xs_bound 'greater_than' since saturation was not demonstrated."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "16 MBit DRAM (Toshiba, part number not stated)",
+      "manufacturer": "Toshiba",
+      "function": "16 MBit DRAM",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "No usable result: the document reports test anomalies under analysis and results inconsistent with other organisations' testing of the same devices. No numbers are given.",
+        "The document does not give a Toshiba part number - Table II leaves the Device Type cell blank for the Toshiba row.",
+        "This device is not in the index part list for this document."
+      ],
+      "notes": "Tested with a checkerboard pattern in Read/Modified Write mode at 5 V, 17 mA, 900 ns, latchup current trip 90 mA. 'Test anomalies were seen and being analyzed.' (page 8) and 'Results on the tests for the Toshiba 16 MBit DRAM were inconsistent with previous testing performed on the same devices by other organizations. Investigation of these discrepancies is under way.' (page 11)"
+    },
+    {
+      "part_number": "7201T",
+      "manufacturer": "IDT",
+      "function": "512 x 9 Split-Epi FIFO (special vendor samples at four epitaxial thicknesses)",
+      "technology": "Split-EPI, 6/8/10/12 um",
+      "lot_date_code": "JEG 8334 (6u), JEG 8339 (8u), JEG 4333 (10u), JEG 8335 (12u)",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 26.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "12 um epi variant (LDC JEG 8335). All 1s pattern, Read/Write mode, 50% duty cycle, 1 MHz, 25 C; normal operating current 13 mA, latchup current trip 28 mA. Device latched at the initial LET offering.",
+          "source_quotes": [
+            {"quote": "12u FIFO\n\nThis device showed SEL at initial LET offering. Figure 9 shows that the device has an SEL LETth of 26.6.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 26.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "10 um epi variant (LDC JEG 4333). Same test conditions. Report says 'a possible SEL LETth of < 26.6' - hedged.",
+          "source_quotes": [
+            {"quote": "10u FIFO\n\nFigure 10 shows a possible SEL LETth of < 26.6.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 50.0,
+          "let_threshold_upper_mev_cm2_mg": 60.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "8 um epi variant (LDC JEG 8339). Same test conditions. SEL threshold bracketed between LET 50 and 60 (Figure 11).",
+          "source_quotes": [
+            {"quote": "8u FIFO\n\nFigure 11 shows that the device had an SEL LETth between 50-60.", "page": 10},
+            {"quote": "Figure 11. Micron EPI SEU and SEL data.", "page": 10}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 3.36,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 5.0e-3,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "6 um epi variant (LDC JEG 8334). All 1s pattern, Read/Write, 50% duty cycle, 1 MHz, 25 C. SEU LETth < 3.36 with an approximate device saturation cross section of 5.0E-03 cm2 (Figure 12).",
+          "source_quotes": [
+            {"quote": "6u FIFO\n\nFigure 12 shows the SEU LETth < 3.36 with a saturation device cross section ~ 5.0E-03 cm2 per device. The SEL LETth was > 80 with a cross section < 1.0E-06 cm2 per device.", "page": 10}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-6,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "6 um epi variant (LDC JEG 8334). No latchup up to LET 80; no-event limit < 1.0E-06 cm2 per device. Latchup current trip 28 mA.",
+          "source_quotes": [
+            {"quote": "The SEL LETth was > 80 with a cross section < 1.0E-06 cm2 per device.", "page": 10},
+            {"quote": "The 6u Split-Epi FIFO, the most promising thickness, was resistant to latchup. It may have use in an error-tolerant application.", "page": 11}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "One part number (7201T) covers four different epitaxial thicknesses with different date codes; they are merged into one parts[] entry with the epi thickness recorded in each see[] condition, per the compendium merge rule. A consumer wanting per-lot results must split on condition.",
+        "SEU data is reported only for the 6 um variant; no SEU threshold is reported for the 8/10/12 um variants (the 8 um figure is captioned 'SEU and SEL data' but only the SEL threshold is stated in text).",
+        "Figure captions 9-12 all read 'Micron EPI ...' although the devices are IDT split-epi FIFOs - caption error in the source.",
+        "The 10 um SEL threshold is explicitly hedged ('a possible SEL LETth of < 26.6')."
+      ],
+      "notes": "Report concludes the 12u, 8u and 10u thicknesses all latched up at fairly low LETs and are not recommended for space; the 6u thickness was latchup resistant."
+    },
+    {
+      "part_number": "70324",
+      "manufacturer": "IDT",
+      "function": "3.3V Dual Port RAM",
+      "technology": "CEMOS (low power)",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "quoted_heritage",
+          "dose_unit": "rad(Si)",
+          "condition": "Summary statement only: 'total dose failure was > 100KRad'. No TID test is described anywhere in this document and no dose rate, source or schedule is given - it is not a result of this heavy-ion campaign.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Testing on the IDT Dual Port RAM was promising. The device was latchup immune and total dose failure was > 100KRad. Further testing is planned.", "page": 11}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 90.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 2.0e-8,
+          "xs_at_let_mev_cm2_mg": 90.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Tested by NRL with a custom PC-based test setup; a single sample, so the report calls the results preliminary. No SEL at the highest tested LET (90) with a fluence of 5e7 particles/cm2. The cross-section limit 1/5e7 = 2.0e-8 cm2 is derived from the stated fluence, not printed in the report.",
+          "source_quotes": [
+            {"quote": "This device was tested by NRL using a custom PC-based test set-up. A single sample of the device was tested, thus the results are preliminary only. No SEL was seen a highest tested LET (90) with a fluence of 5E7 particles/cm2. The device, however, appears fairly sensitive to SEUs.", "page": 11}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Qualitative only: 'The device, however, appears fairly sensitive to SEUs.' No threshold and no cross section are given. Recorded so that SEU sensitivity is not mistaken for untested.",
+          "source_quotes": [
+            {"quote": "The device, however, appears fairly sensitive to SEUs.", "page": 11}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "SEL limiting cross section 2.0e-8 cm2 is DERIVED as 1/fluence from the stated 5e7 particles/cm2; it is not printed in the report.",
+        "The '> 100 kRad' total dose statement appears only in the summary; no TID test is described in this document, so provenance is quoted_heritage and it must not be treated as a measurement of this campaign.",
+        "Single sample, results explicitly stated to be preliminary.",
+        "Document part number is 70324L; index gives 70324.",
+        "SEU sensitivity is asserted with no numeric threshold or cross section."
+      ],
+      "notes": "Tested by NRL in conjunction with GSFC; the report notes it may also be applicable to FUSE."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 6 parts (70324, 7201T, 74FCT163245, 74FCT163374, 8116400-60PJ, MT4CM4B1DW); 7 parts[] entries are emitted because the document also covers a Toshiba 16 MBit DRAM (part number not stated in the document, results inconclusive).",
+      "The four 7201T split-epi variants (6/8/10/12 um) are merged into a single parts[] entry per the compendium rule; treating them as separate devices would give 10 entries.",
+      "Sample sizes are generally not stated; the report says only that 'Two to three samples are typically used for testing'."
+    ],
+    "parts_claimed_by_index": 6
+  }
+}

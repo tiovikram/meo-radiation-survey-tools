@@ -1,0 +1,91 @@
+{
+  "document": {
+    "reference": "tid/PPM-97-014.pdf",
+    "title": "Radiation Report on TL7705, SMEX-LITE",
+    "date": "1997-04-28",
+    "document_number": "PPM-97-014",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "TL7705",
+      "manufacturer": "Texas Instruments",
+      "function": "Supply Voltage Supervisor",
+      "technology": "Bipolar",
+      "lot_date_code": "9543-B",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Vref@3.6V and Vref@18V; maximum specification limit 2.58 V; at 15 krad all parts except SN 99 exceeded the limit, readings 2.58 to 2.60 V; irradiated under bias per Figure 1 (VCC = +15 V, 10 kohm reset pull-ups, 0.1 uF on REF and CT); 15 krad step at 0.125 krads/hour",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.0347,
+          "dose_rate_range_rad_s": [0.0172, 0.139],
+          "annealing": "840 h at 25 C under bias after 30 krad, then 168 h at 25 C after 50 krad; Vref readings 2.59 to 2.60 V after the final anneal",
+          "source_quotes": [
+            {"quote": "After the 2.5, 5.0, and 10.0 kRad irradiations, all parts passed all tests.", "page": 1},
+            {"quote": "After 15.0 kRads, all parts except SN 99 exceeded the specification limit for Vref@3.6V and Vref@18V. The readings for this part were within the range of 2.58 to 2.60V, against the maximum specification limit of 2.58V. All parts passed all other tests.", "page": 1},
+            {"quote": "5) 15.0 KRAD IRRADIATION (0.125 KRADS/HOUR)", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 15.0,
+          "bound": "between",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "IRST@Vcco 1V; minimum specification limit 2.0 mA; at 20 krad all parts failed with readings 1.4 to 1.9 mA; 20 krad step at 0.125 krads/hour",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.0347,
+          "dose_rate_range_rad_s": [0.0172, 0.139],
+          "annealing": "840 h at 25 C under bias gave partial recovery to 1.13-1.68 mA (still below the 2.0 mA limit); after 50 krad and a further 168 h anneal readings were 0.5 to 2.15 mA",
+          "source_quotes": [
+            {"quote": "After 20.0 kRads, all parts failed to meet the specification limit for IRST@Vcco 1V. The readings were within the range of 1.4 to 1.9mA, against the minimum specification limit of 2.0mA. All parts continued to show the same degradation in Vref as at 15.0 kRads. All parts continued to pass all other tests.", "page": 1},
+            {"quote": "6) 20.0 KRAD IRRADIATION (0.125 KRADS/HOUR)", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "maximum cumulative level applied; IRST degraded to 0.15-0.35 mA and Vref to 2.60-2.62 V at 50 krad; all parts continued to pass all other tests. The 50 krad step followed an 840-hour anneal and was applied at 0.500 krads/hour.",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.139,
+          "dose_rate_range_rad_s": [0.0172, 0.139],
+          "annealing": "168 h at 25 C under bias after the 50 krad step; significant recovery in IRST to 0.5-2.15 mA, Vref 2.59-2.60 V",
+          "source_quotes": [
+            {"quote": "After 50.0 kRads, the parts showed increased degradation in IRST, with readings in the range of 0.15 to 0.35mA. The parts showed no significant increase in the degradation of Vref with readings in the range of 2.60 to 2.62V. All parts continued to pass all other tests.", "page": 1},
+            {"quote": "After annealing the parts for 168 hours at 25°C, the parts showed significant recovery in IRST, with readings in the range of 0.5 to 2.15mA. Vref readings were in the range of 2.59 to 2.6V for all parts. All parts continued to pass all other tests.", "page": 2},
+            {"quote": "Effective Dose Rate = 50,000 RADS/70 DAYS = 29.8 RADS/HOUR=0.008 RADS/SEC", "page": 5}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "wording ambiguity at 15 krad: 'all parts except SN 99 exceeded the specification limit ... The readings for this part were within the range of 2.58 to 2.60V'. The singular 'this part' is inconsistent with the plural failure statement; the 2.58-2.60 V range is taken to be the failing parts' readings.",
+        "an 840-hour 25 C anneal was inserted between the 30 krad and 50 krad exposures, so the 50 krad result is not a continuous-irradiation point",
+        "dose rates converted from Table II krads/hour (0.062 = 0.0172 rad/s, 0.125 = 0.0347, 0.250 = 0.0694, 0.500 = 0.139 rad/s). The cover text quotes the range as 0.06 to 0.50 kRads/hour and the stated effective rate is 0.008 rad(Si)/s.",
+        "specification limits are manufacturer pre-irradiation data limits; no post-irradiation limits existed"
+      ],
+      "notes": "10 samples: SNs 92-99 irradiated under bias (8), SNs 90-91 controls. SMEX/LITE part number 5962-88685032A, charge number EE71380, 20-pin LCC (tested using 20-pin LCC to 8-pin DIP socket adapters). Cumulative levels 2.5, 5.0, 10.0, 15.0, 20.0, 30.0 and 50.0 krads. No radiation tolerance/hardness was guaranteed by the manufacturer. Test engineer: A. Naji."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Scanned document; read visually from pages 1-5. Table III (specification limits) and Table IV (per-parameter mean and standard deviation) were not transcribed; the narrative gives the limits and failure levels for the two radiation-sensitive parameters directly."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

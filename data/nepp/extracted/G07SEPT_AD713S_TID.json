@@ -1,0 +1,88 @@
+{
+  "document": {
+    "reference": "G07SEPT_AD713S_TID.pdf",
+    "title": "TID TEST Report for the AD713S Manufactured by Analog Devices",
+    "date": "2007-11-01",
+    "document_number": "G07SEPT_AD713S_TID",
+    "authors": ["Stephen Buchner", "Christian Poivey", "Jim Forney", "Craig Stauffer"],
+    "test_facility": "GSFC Co60 source, per MIL-STD-883 Method 1019.6",
+    "modality": "text",
+    "pages": 12
+  },
+  "parts": [
+    {
+      "part_number": "AD713S",
+      "manufacturer": "Analog Devices",
+      "function": "Quad biFET operational amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "Q0708B",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "failed_at",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input offset voltage (manufacturer spec 1.5 mV maximum). Irradiated at room temperature as voltage followers with Vdd/Vss = +/-5 V, positive inputs grounded, outputs floating; measured at VS = +/-15 V",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Post-anneal measurements were taken but the anneal time/temperature is never stated in the report; offset voltage continued to degrade after anneal (average -4.67 mV)",
+          "source_quotes": [
+            {"quote": "The input offset voltage exceeded the manufacturer's specification at 10 krad(Si), while the input leakage current exceeded the manufacturer's specification at about 20 krad(Si).", "page": 12},
+            {"quote": "VOS Input Offset Voltage VCM=0V 1.5 mV", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "failed_at",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input leakage (bias) current (manufacturer spec 150 pA maximum, VCM = 0 V, RS = 10M). Same irradiation bias as above",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The input offset voltage exceeded the manufacturer's specification at 10 krad(Si), while the input leakage current exceeded the manufacturer's specification at about 20 krad(Si).", "page": 12},
+            {"quote": "IB Input Bias Current VCM=0V, RS=10M 150 pA", "page": 3}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Slew rate (spec 16 V/us minimum), maximum output voltage swing (spec exceeds +/-12 V) and power supply current (spec 13.5 mA maximum) all remained inside spec through the 50 krad final dose point. Derived from the data tables; the report's conclusion does not state this",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Slew Rate (V/ s) vs Total Dose ... Average 25 25 25 25 25 25 25 25", "page": 11},
+            {"quote": "SR Slew Rate RL>2k, AV = 1 16 V/ s", "page": 3},
+            {"quote": "Maximum Output (V) vs Total Dose ... Average 13.753 13.746 13.765 13.768 13.770 13.784 13.788 13.789", "page": 8}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Conclusion contradicts Table IV: the report says input offset voltage exceeded the 1.5 mV spec at 10 krad(Si), but no device in Table IV exceeds 1.5 mV at 10 krad (worst is -0.966 mV, D2a). The first individual exceedances appear at 15 krad (D2a -1.95 mV, D3a -1.78 mV, D4a -1.68 mV). The conclusion value was recorded as primary per the schema's contradiction rule.",
+        "Input leakage 'about 20 krad' is an interpolation: Table III/X averages are 8.4e-11 A at 15 krad and 1.64e-10 A at 30 krad, bracketing the 150 pA spec. No 20 krad dose point was actually measured.",
+        "Dose level lists include 7 krad (Table I and Section III) but no 7 krad column exists in any data table; measured columns are 0, 2, 5, 10, 15, 30, 50 krad.",
+        "Post-anneal columns appear in Tables IV, V, VI, VII and X but the anneal conditions (time, temperature, bias) are never described anywhere in the report.",
+        "Report date is 1 November 2007 yet the text says testing 'concluded on 3rd November, 2007' - the report predates the end of testing.",
+        "Two different tables are both labelled 'Table X' (Negative Input Current and Slew Rate); Table VIII/IX are missing. Figure numbering also repeats ('Fig. 5' used twice).",
+        "Slew rate reads exactly 25 V/us for every device at every dose including controls, which suggests an instrument resolution limit rather than a real measurement."
+      ],
+      "notes": "6 devices supplied: SN 1,2 controls; SN 3,4,5,6 irradiated. Each part is a quad op amp, so tables list 16 irradiated amplifier channels (D1a-D4d) plus control channels (C1a-C2d). Full part number AD5962-9063301MCA. Part considered for the Lunar Reconnaissance Orbiter (LRO) mission. Target dose rate given as 1.2 rad(Si)/min in Table I and 20 mrad(Si)/s in Section III - these agree (0.02 rad/s)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "document": {
+    "reference": "tid/VdG_09JAN_RadFET.pdf",
+    "title": "Total Ionizing Dose (TID) Testing of the NMRC RADFET",
+    "date": "2009-11-17",
+    "document_number": null,
+    "authors": ["Michael Campola"],
+    "test_facility": "Co60 gamma source",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "RadFET - CMOS FET Dosimeter",
+      "manufacturer": "Tyndall/NMRC (die), packaged by Chip Supply",
+      "function": "P-channel MOSFET dosimeter (4 P-channel MOSFETs per die)",
+      "technology": "CMOS PMOS, 400 nm implant",
+      "lot_date_code": "0201",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Irradiated on dry ice (near -55 C in test setup), all leads grounded; four 25 krad(Si) steps to 100 krad(Si); stored on dry ice after irradiation",
+          "dose_rate_rad_s": 9.26,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Post-irradiation anneal followed on dry ice ('on ice') and at room temperature ('off ice') out to ~70 h; threshold-voltage recovery tracked (Fig. 6). The 48 hour mark on dry ice shows a greater change than a 3 hour room-temperature anneal.",
+          "source_quotes": [
+            {"quote": "The devices were tested to levels of 0, 50, and 100krads (Si)", "page": 2},
+            {"quote": "Dose Rates:\\n\\n9.26 rads(Si)/sec (see schedule)", "page": 2},
+            {"quote": "Irradiated on Dry Ice (near -55 C in test setup), stored on dry ice after irradtion.", "page": 2},
+            {"quote": "Total\\n                                   3.00        0.13                     100           9.26", "page": 3}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Dose levels are internally inconsistent: text says 'tested to levels of 0, 50, and 100krads (Si)'; the schedule table (p.3) lists four 25 krad steps accumulating to 100 krad; Figure 3 is captioned 'RADFET Radiation Response to 200krad While Cooled During Irradiation'; Figure 4's dose axis only spans 0 to 40 krad-Si. Recorded value is the 100 krad(Si) schedule total.",
+        "This is a dosimeter characterisation with no specification limits and no pass/fail criterion - bound is characterised_to, not at_least."
+      ],
+      "notes": "Threshold voltage was extracted using the tangent line at maximum transconductance. Figure 4 ('Extracted threshold voltage changes') plots threshold voltage shift rising to roughly 5 V over a 0-40 krad(Si) dose axis, but no individual (dose, shift) pair is stated numerically in the text, so no per-level drift number is recorded here. Purpose of the test was to verify proposed MIL-STD-883 Method 1019.7 changes regarding cold-temperature storage; the conclusion is that cold storage postpones annealing for roughly 2 days."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Document is a test-method verification study (MIL-STD-883 1019.7 cold storage) using the RadFET as a dosimeter; it reports parametric drift, not a device tolerance level."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

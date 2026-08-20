@@ -1,0 +1,73 @@
+{
+  "document": {
+    "reference": "tid/PPM-95-145.pdf",
+    "title": "Radiation Report on LT1021-10 (CASSINI/CIRS)",
+    "date": "1995-04-20",
+    "document_number": "PPM-95-145",
+    "authors": ["K. Sahu"],
+    "test_facility": "60Co gamma ray source",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "LT1021-10",
+      "manufacturer": "Linear Technology Corp.",
+      "function": "Voltage Reference",
+      "technology": "Bipolar",
+      "lot_date_code": "9131",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Irradiated and annealed under bias with Vs = +15 Vdc, GND on pin 4 (case), RL per Figure 1. All irradiated parts passed all electrical tests at every level: 5, 10, 15, 20, 30, 50, 75 and 100 krad(Si)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0222, 0.408],
+          "annealing": "168 h at 25 C then 168 h at 100 C, both under bias; no rebound effects observed",
+          "source_quotes": [
+            {"quote": "All parts passed initial electrical measurements. Some increasing degradation in V_Line_1 and V_Line_2 was observed during successive irradiation steps, however, all irradiated parts passed all electrical tests throughout all irradiation and annealing steps. After annealing for 168 hours at 100°C, no rebound effects were observed.", "page": 1},
+            {"quote": "The total dose radiation levels were 5, 10, 15, 20, 30, 50, 75 and 100 krads. The dose rate was between 0.08 and 1.47 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Line regulation parameters V_Line_1 and V_Line_2, biased at Vs = +15 Vdc. Increasing degradation observed over successive irradiation steps but never enough to cross a specification limit",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0222, 0.408],
+          "annealing": "168 h at 25 C then 168 h at 100 C under bias; no rebound",
+          "source_quotes": [
+            {"quote": "Some increasing degradation in V_Line_1 and V_Line_2 was observed during successive irradiation steps, however, all irradiated parts passed all electrical tests throughout all irradiation and annealing steps.", "page": 1}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Contradiction in sample count: the narrative says 'five parts were irradiated under bias... and one part was used as a control sample', but Table I gives Quantity Tested = 5 with the control being SN 1 and radiation samples SN 2, 3, 4 and 5 - i.e. FOUR irradiated parts, not five. sample_size recorded as 4 per Table I.",
+        "Dose rate range converted from the stated 0.08-1.47 krads/hour to 0.0222-0.408 rad(Si)/s. Table II per-step rates are 0.29, 0.25, 0.29, 0.08, 0.59, 1.18, 1.47, 1.47 krads/hour, consistent with the narrative range.",
+        "Specification limits are the manufacturer's pre-irradiation data specification limits; no post-irradiation limits were provided at the time of test.",
+        "No radiation tolerance/hardness was guaranteed by the manufacturer for this part.",
+        "The magnitude of the V_Line_1 / V_Line_2 degradation is given only in Table IV (per-parameter means), which was not read; the narrative gives no numbers."
+      ],
+      "notes": "8-pin TO-5 can. Project CASSINI/CIRS, part number JM38510/12409SGA. A clean pass to 100 krad(Si) with no parametric or functional failure at any level."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Scanned document read visually; pages 1-5 of 7 were read (summary, advisory, Figure 1 bias circuit, Table I, Table II). Table III (spec limits) and Table IV (per-parameter means) were not read."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

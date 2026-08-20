@@ -1,0 +1,116 @@
+{
+  "document": {
+    "reference": "tid/PPM-98-008.pdf",
+    "title": "Radiation Report on OP15 (Analog Devices) (LDC 9722A)",
+    "date": "1998-04-23",
+    "document_number": "PPM-98-008",
+    "authors": [
+      "K. Sahu",
+      "S. Kniffin"
+    ],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "OP15",
+      "manufacturer": "Analog Devices",
+      "function": "Precision, JFET-Input Operational Amplifier",
+      "technology": "Bipolar/JFET",
+      "lot_date_code": "9722A",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "failed_at",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "First (marginal) spec violation of the lot: SN 1218 VOS = 505 uV vs 500 uV limit. Irradiated under bias, +IN = +3.0 V, +V = +20 V, -V = -20 V",
+          "dose_rate_rad_s": 0.333,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "After the 20.0 kRad irradiation, SN 1218 marginally exceeded the specification limit of 500µV for VOS with a reading of 505µV. All parts passed all other tests.",
+              "page": 1
+            },
+            {
+              "quote": "One part marginally exceeded the specification limits for VOS after 20 and 40 kRads exposures.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 40.0,
+          "bound": "between",
+          "failed_at_krad": 60.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "7 of 8 irradiated parts within all specification limits to 40 krad(Si); at 60 krad all parts exceeded the 50 pA -Ibias limit (600-750 pA) and three exceeded VOS. Irradiated under bias, +IN = +3.0 V, +V = +20 V, -V = -20 V",
+          "dose_rate_rad_s": 0.333,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All irradiated parts except one stayed within the specification limits for all tests on irradiation to 40 kRads.",
+              "page": 1
+            },
+            {
+              "quote": "After the 60.0 kRad irradiation, three parts marginally exceeded the specification limit for VOS with readings in the range of 504 to 823µV.",
+              "page": 1
+            },
+            {
+              "quote": "All parts exceeded the specification limit of 50pA for –Ibias with readings in the range of 600 to 750pA.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 200.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Maximum dose tested; parts remained functional (all tests other than VOS, +/-Ibias and Iio passed) through 200 krad(Si). Irradiated under bias. Dose rate for the 200 krad step was reduced to 0.450 kRad/hour (0.125 rad/s).",
+          "dose_rate_rad_s": 0.333,
+          "dose_rate_range_rad_s": [
+            0.125,
+            0.333
+          ],
+          "annealing": "25 C under bias, 4 h / 24 h / 168 h after 200 krad; also a 72 h 25 C anneal between 80 and 100 krad",
+          "source_quotes": [
+            {
+              "quote": "After the 200.0 kRad irradiation, all parts exceeded the specification limit for VOS with readings in the range of 1173 to 2940µV. All parts exceeded the specification limit for ±Ibias with readings in the range of 850 to 1200pA for both.",
+              "page": 2
+            },
+            {
+              "quote": "... All parts passed all other tests.",
+              "page": 2
+            },
+            {
+              "quote": "The total dose radiation levels were 20.0, 40.0, 60.0, 80.0, 100.0, 150.0, and 200.0 kRads. The dose rate was 1.200 kRads/hour (0.333 Rads/s).",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Specification limits used are the manufacturer's pre-irradiation data-sheet limits; no post-irradiation limits existed at test time.",
+        "Reverse annealing: VOS degraded further during 25 C anneal (1173-2940 uV at 200 krad -> 2126-5704 uV after 168 h), so the report warns of worse degradation at space dose rates (ELDRS-like behaviour).",
+        "+/-Ibias bench measurements became unstable above 60 krad (not repeatable to better than 20 pA), so Iio could not be calculated accurately from 60 krad onward.",
+        "Dose rate was not constant: 1.200 kRad/h for the 20-150 krad steps, 0.450 kRad/h for the 200 krad step; document-computed effective dose rate over the whole 14-day sequence is 0.165 rad/s."
+      ],
+      "notes": "11 samples total: 8 irradiated (SN 1150, 1153, 1154, 1155, 1157, 1207, 1218, 1219), 3 controls (SN 1151, 1152, 1220). 8-pin DIP. All parts passed initial electrical measurements. Radiation-sensitive parameters: VOS (limit +/-500 uV), +/-Ibias (limit +/-50 pA), Iio (limit +/-10 pA)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "document": {
+    "reference": "r021497.pdf",
+    "title": "Proton irradiation for investigation of HST SSR fiber optic bus in-flight performance",
+    "date": null,
+    "document_number": "r021497",
+    "authors": [],
+    "test_facility": "University of California at Davis (UCD) Crocker Nuclear Laboratory (CNL) cyclotron, 63 MeV protons",
+    "modality": "text",
+    "pages": 12
+  },
+  "parts": [
+    {
+      "part_number": "SEDS II",
+      "manufacturer": "SCI (Small Explorer Data System II module)",
+      "function": "MIL-STD-1773 fiber optic bus optical-to-electrical / electrical-to-optical transceiver hybrid (Si PIN photodiode receiver, LSI Logic LRH20K rad-hard ASIC, 24 MHz oscillator)",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "Prior knowledge cited to justify irradiating the SEDS II first; not a tolerance measured in this test",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "The SEDS II modules were irradiated first: they have a known high total ionizing dose (TID) tolerance. So, we would not expect TID failure to levels less than 100 kRad (Si).",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": 4e-06,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Single message error cross section at the HST in-flight data rate (38 kbps, 630 messages/sec), normalised for chord-length distribution through the PIN diode, data rate and optical power budget; test system link loss ~13.5 dB (~4 dB worse than flight); fluxes ~1e6-1e7 p/cm2/s",
+          "source_quotes": [
+            {
+              "quote": "Average error cross-section for a single message error at the HST data rate (38 kbps or 630 messages/sec) for the HST in-flight system is ~ 4E-6 cm2.",
+              "page": 3
+            },
+            {
+              "quote": "This takes into account normalization for chord length distributions through the PIN diode as well as data rate and optical power budget issues.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "STATIC operation (quiescent bus, no light); 10 runs each to a fluence equivalent to ~10 days in HST orbit; no upsets observed - the postulated quiescent-period flip-flop toggling was not reproduced",
+          "source_quotes": [
+            {
+              "quote": "STATIC Operation test: No SEUs were observed on multiple runs (10) at fluences of approximately 10 days in orbit for HST.",
+              "page": 3
+            },
+            {
+              "quote": "Thus, this is NOT the cause of the retry failures observed in orbit.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Retry failure mode: no retry failures could be induced until several dB of optical attenuation beyond the nominal 13.5 dB test-system loss was added; single retry error cross section increases with data rate and optical attenuation (values only in Fig. 6, not tabulated)",
+          "source_quotes": [
+            {
+              "quote": "No retry failures could be induced until several dB of additional optical attenuation was added to the test system. As one expects for this system, single retry error cross-section increases with data rate and optical attenuation.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Cross-section vs data rate, vs optical attenuation and vs beam angle are presented only as figures (Figs. 3-6); the PDF's figures are absent from the text layer, so only the one narrative value (~4e-6 cm2) is recorded.",
+        "The ~4e-6 cm2 value is a derived/normalised in-flight-equivalent cross section, not a raw measured beam cross section.",
+        "Appendix 1 numbers (filtering factor F = 2.84e-2, rate estimates) are analysis, not measurements, and are not recorded."
+      ],
+      "notes": "Investigation of anomalously high MIL-STD-1773 bus retry failures on the HST Solid State Recorder after the Feb 1997 servicing mission. Test fluences ~1e8-1e9 p/cm2 per run. PIN diode surface area quoted as 6.4e-3 cm2."
+    },
+    {
+      "part_number": "UT1553B RTI",
+      "manufacturer": "UTMC",
+      "function": "MIL-STD-1553 remote terminal interface IC",
+      "technology": "3.0 micron bulk CMOS",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "Pre-existing limited TID data cited by the authors; not measured in this test",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "It was discovered that limited TID data was available for the RTI IC: > 30 kRad(Si) of tolerance.",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 63.0,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Normal incidence only; test runs to 1e9 protons/cm2; no upsets observed. The report does not state a resulting limiting cross section.",
+          "source_quotes": [
+            {
+              "quote": "UT1553B RTI No SEUs were observed for test runs of fluences of 1E9 protons/cm2. Thus, this device is NOT, from the radiation perspective, the cause of the retry failures.",
+              "page": 3
+            },
+            {
+              "quote": "The UT1553B RTI was tested only at normal incidence (indirect ionization expected, if any effect observed).",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "No limiting cross section is stated by the document; none is computed here."
+      ],
+      "notes": "Manufacturer explicitly does not represent this device as radiation hardened."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 1 part (SEDSII); 2 parts[] entries emitted because the UT1553B RTI was also a device under test with its own result.",
+      "The document also cites an Actel A1280A FPGA TID tolerance of ~6 krad(Si), but that device was shielded rather than tested, so no parts[] entry was created for it."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

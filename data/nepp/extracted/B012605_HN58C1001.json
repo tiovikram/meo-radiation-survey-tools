@@ -1,0 +1,138 @@
+{
+  "document": {
+    "reference": "B012605_HN58C1001.pdf",
+    "title": "SEE Testing of HN58C1001T15 EEPROM (Renesas)",
+    "date": "2005-01-26",
+    "document_number": "B012605_HN58C1001",
+    "authors": ["Stephen Buchner", "Chris Palor", "Jim Forney"],
+    "test_facility": "Brookhaven National Laboratory (BNL), I-127 ions at 321 MeV",
+    "modality": "text",
+    "pages": 2
+  },
+  "parts": [
+    {
+      "part_number": "HN58C1001T15",
+      "manufacturer": "Renesas (formerly Hitachi)",
+      "function": "1 Mbit EEPROM (128K x 8)",
+      "technology": null,
+      "lot_date_code": "10032SS0 / 0433",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": 59.73,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 59.73,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "I-127 at 321 MeV, normal incidence, LET 59.73 MeV-cm2/mg, fluence 1e7 particles/cm2 per part, parts #2 and #3. Normal operating current 6 mA (9 mA during writes); latchup trip threshold set at 50 mA with automatic supply shutdown. Temperature not stated (presumed room temperature). Part continuously read with an AA (10101010) pattern written to one quarter of the memory.",
+          "source_quotes": [
+            {"quote": "No SELs were observed at a LET=60 MeV.cm2/mg for fluences equal to 107 particles/cm2 in parts #2 and #3. Because of the short range of the ions, no conclusions could be drawn for exposures at 60 degrees for which the LET is 120 MeV.cm2/mg.", "page": 2},
+            {"quote": "Should a latchup occur, the current would spike and the computer would instruct the power supply to turn off. Normal operating current is 6 mA and the latchup threshold was set at 50 mA.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.0e-7,
+          "xs_at_let_mev_cm2_mg": 120.0,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "PART #2 ONLY. I-127 at 60 degrees incidence, effective LET 120 MeV-cm2/mg, fluence 2e6 particles/cm2. Zero upsets; limiting cross section derived as 1/fluence.",
+          "source_quotes": [
+            {"quote": "No SEUs were observed at a LET=120 MeV.cm2/mg for a fluence of 2x106 particles/cm2 in part #2. There was one upset in part #3.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 5.0e-7,
+          "xs_at_let_mev_cm2_mg": 120.0,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "PART #3 ONLY. I-127 at 60 degrees incidence, effective LET 120 MeV-cm2/mg. One upset observed. Cross section derived as 1 event / 2e6 particles/cm2, assuming part #3 received the same fluence as part #2 (the document does not state part #3's fluence).",
+          "source_quotes": [
+            {"quote": "No SEUs were observed at a LET=120 MeV.cm2/mg for a fluence of 2x106 particles/cm2 in part #2. There was one upset in part #3.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "PART #1 ONLY. Gross malfunction: 50,000 errors after an exposure of only 1e4 particles/cm2 of I-127. The document describes this as the part not functioning properly and excludes it from the reported results. Angle and effective LET for this exposure are not stated.",
+          "source_quotes": [
+            {"quote": "Three parts were tested. The first did not function properly as it exhibited 50K errors after an exposure of 104 particles/cm2. The two other parts worked fine.", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Part number differs from index: doc = HN58C1001T15 (title 'HN58C1001'), index = HN58V1001.",
+        "LET rounding: the ion table gives 59.73 MeV-cm2/mg but the results text says 'LET=60'. 59.73 is recorded. Likewise the 60-degree effective LET is stated as 120 (59.73/cos(60) = 119.5).",
+        "The document itself warns that the 60-degree data are unreliable: 'Because of the short range of the ions, no conclusions could be drawn for exposures at 60 degrees for which the LET is 120 MeV.cm2/mg.' The ion range is 31 um. The two SEU records at LET 120 are recorded but should be treated as suspect for exactly this reason.",
+        "Part #1's 50,000 errors after 1e4 particles/cm2 would imply an absurd cross section (~5 cm2/device) and is plainly a functional/control-circuitry failure or a defective sample, not an upset rate. No cross section is derived from it.",
+        "Errors are NOT data-cell upsets: 'The errors are not in the data but in the control circuitry, which is refreshed after each run'. The events are therefore closer to control-logic SEFIs than to memory-cell SEUs, though the document calls them SEUs. Effect recorded as SEU to match the document's own wording.",
+        "Part #3's fluence at 60 degrees is not stated; the 5e-7 cm2 value assumes it matched part #2's 2e6 particles/cm2 and is a derivation, not a stated number.",
+        "The SEL limiting cross section 1e-7 cm2 = 1/1e7 is derived from the stated fluence for a zero-event run; the document does not print it. Combining both parts (2e7 total) would give 5e-8 cm2.",
+        "Only one ion (I-127) at one energy was used, so there is no LET sweep and no threshold curve. Test temperature and supply voltage are not stated.",
+        "The part is rated NASA/GSFC Category 1 (recommended for usage in all NASA/GSFC spaceflight applications).",
+        "Only one quarter of the memory was written and monitored, so cross sections are not whole-device values."
+      ],
+      "notes": "No total ionizing dose testing was performed. Three parts tested; part #1 discarded as non-functional, results reported for parts #2 and #3."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

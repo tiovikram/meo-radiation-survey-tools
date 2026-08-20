@@ -1,0 +1,84 @@
+{
+  "document": {
+    "reference": "B112198b.pdf",
+    "title": "Single Event Transient and Latchup Testing of the AD536 Analog Devices RMS-DC Converter (Synopsis V1.0)",
+    "date": "1999-02-12",
+    "document_number": "B112198b",
+    "authors": ["Jim Howard", "Robert Reed", "Jim Forney", "Hak Kim"],
+    "test_facility": "Brookhaven National Laboratory Single Event Effects Test Facility",
+    "modality": "text",
+    "pages": 4
+  },
+  "parts": [
+    {
+      "part_number": "AD536",
+      "manufacturer": "Analog Devices, Inc.",
+      "function": "RMS-DC Converter",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 75.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Bias +/- 8 V; input sine wave 318 kHz, 10 V peak-to-peak; temperature < 40 C; effective LET (tilted) up to 75 MeV-cm2/mg",
+          "source_quotes": [
+            {"quote": "For this condition, no single event induced latchups were observed in the part to an effective LET of 75 MeV-cm2/mg.", "page": 1},
+            {"quote": "The AD536 Analog Devices RMS-DC Converter is considered to have an LET threshold for latchup greater than 75 MeV-cm2/mg.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.4,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 5.0e-3,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "set_amplitude_volts": 2.5,
+          "set_duration_us": null,
+          "condition": "Bias +/- 8 V, 318 kHz 10 Vpp sine input, nominal output 3.3 V; scope triggered on +/- 0.5 V departure from nominal; ions C(1.44), F(3.36), Cl(11.4), Ti(18.7), Br(37.4), I(59.8) MeV-cm2/mg",
+          "source_quotes": [
+            {"quote": "The LET threshold was never observed as transients were observed with an ion that has a normal-incidence LET of 1.4 MeV-cm2/mg. The estimated LET threshold for the device is 1.4 MeV-cm2/mg.", "page": 2},
+            {"quote": "Consider first the cross section data. There is spread in the data as a function of the ion and its effective LET but an approximate saturation cross section level is 5 x 10-3 cm2.", "page": 2},
+            {"quote": "It has single event transients threshold of 1.4 MeV-cm2/mg and a saturation cross section of 5 x 10-3 cm2.", "page": 2},
+            {"quote": "The shape of the spike is pulse of approximately few microseconds and peak heights of up to 2.5 volts above nominal (The exact width of the spike was difficult to determine due to the time scale of the measurements).", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "SET LET threshold 1.4 is an upper bound, not a measurement: transients were already seen at the lowest available LET (C, 1.44 MeV-cm2/mg) so the true threshold is at or below 1.4. The report calls it 'estimated'.",
+        "Saturation cross section 5e-3 cm2 is the authors' own 'approximate saturation cross section level' from the scatter in Fig. 1; no Weibull or other fit is published. Confidence low for this value.",
+        "Beam table lists a maximum normal-incidence LET of 59.8 (I, 343.1 MeV); the 75 MeV-cm2/mg SEL bound is an effective (tilted) LET.",
+        "SET duration is only given qualitatively ('approximately few microseconds'), so set_duration_us left null.",
+        "The Recommendations section mislabels the fourth category as 'Category 1' (should be Category 4) - typographical error in the source."
+      ],
+      "notes": "Device rated Category 2 (recommended for GSFC spaceflight use but may require mitigation). Report notes that with LETth of 1.4 proton-induced sensitivity is very likely but was not tested."
+    }
+  ],
+  "extraction": {"status": "ok", "warnings": [], "parts_claimed_by_index": 1}
+}

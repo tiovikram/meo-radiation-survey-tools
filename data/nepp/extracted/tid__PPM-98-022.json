@@ -1,0 +1,103 @@
+{
+  "document": {
+    "reference": "tid/PPM-98-022.pdf",
+    "title": "Radiation Report on SG1846 (Linfinity) (LDC 9715)",
+    "date": "1998-07-15",
+    "document_number": "PPM-98-022",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source (GSFC)",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "SG1846",
+      "manufacturer": "Linfinity",
+      "function": "Current Mode PWM Controller",
+      "technology": "Bipolar",
+      "lot_date_code": "9715",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 80.0,
+          "bound": "between",
+          "failed_at_krad": 100.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Error Amplifier section, Ios and Voh_swing vs manufacturer's pre-irradiation spec limits (Ios max 250 nA, Voh_swing min 4.30 V). Irradiated under bias per Figure 1 (VIN = 24.0 V). Passed all tests to 80 krad; at 100 krad SN 162 read Ios = 271 nA and SN 168 read Voh_swing = 3.89 V.",
+          "dose_rate_rad_s": 0.33,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Bias anneal at 25C, tested after 24 h and 168 h; no significant recovery in any parameter",
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 80kRads. After 100-200kRad exposures, the parts showed some degradation in Iib, Ios and Voh_swing in the Error Amplifier section only. No significant recovery was noted in any parameter after annealing for 168 hours at 25°C following the 200kRad irradiation step.", "page": 1},
+            {"quote": "After the 100.0 kRad irradiation, SN 162 marginally exceeded the specification limit of 250nA for Ios with a reading of 271nA. SN 168 fell marginally below the specification limit of 4.30V for Voh_swing with a reading of 3.89V. All parts passed all other tests.", "page": 1},
+            {"quote": "The dose rate was 1.200 kRads/hour (0.33 Rads/s).", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "between",
+          "failed_at_krad": 150.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Error Amplifier section, non_inv_Iib and inv_Iib vs spec limit -1.00 uA. Passed at 100 krad; at 150 krad seven parts read -1.04 to -1.36 uA on both. Irradiated under bias per Figure 1.",
+          "dose_rate_rad_s": 0.33,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 h at 25C under bias: some recovery, readings -1.04 to -1.50 uA (still out of spec)",
+          "source_quotes": [
+            {"quote": "After the 150.0 kRad irradiation, seven parts fell below the specification limit of -1.00µA for non_inv_Iib and inv_Iib with readings in the range of -1.04 to -1.36µA for both. SN 162 exceeded the specification limit for Ios with a reading of 329nA. SNs 160 and 168 fell below the specification limit for Voh_swing with readings of 3.15 and 2.09V respectively.", "page": 1},
+            {"quote": "After the 200.0 kRad irradiation, all parts fell below the specification limit for non_inv_Iib and inv_Iib with readings in the range of -1.13 to -1.52µA for both.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 200.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "Current Sense Amplifier, Oscillator, Shut Down Terminal and Output sections: all parts passed all tests through 200 krad and 168 h annealing at 25C. Irradiated under bias per Figure 1.",
+          "dose_rate_rad_s": 0.33,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 h at 25C under bias, all passed",
+          "source_quotes": [
+            {"quote": "Current Sense Amplifier, Oscillator, Shut Down Terminal, and Output Section\n\nAll parts passed all tests through 200kRads and 168 hours annealing at 25°C.", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 200.0,
+          "bound": "failed_at",
+          "failed_at_krad": 200.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "dose_unit": "rad(Si)",
+          "condition": "V_shutdown vs spec limit 400 mV, after 24 h anneal at 25C following the 200 krad step. Three parts read 428, 448 and 416 mV. This degradation appeared only after annealing, not at the 200 krad readout.",
+          "dose_rate_rad_s": 0.33,
+          "dose_rate_range_rad_s": null,
+          "annealing": "24 h at 25C under bias (onset); still out of spec at 168 h",
+          "source_quotes": [
+            {"quote": "After annealing the parts for 24 hours at 25°C, the parts showed no significant recovery in any parameter. The parts did show an increase in degradation in V_shutdown with three parts exceeding the specification limit of 400mV with readings of 428, 448 and 416mV.", "page": 2},
+            {"quote": "After annealing the parts for 168 hours at 25°C ... Three parts continued to exceed the specification limit for V_shutdown with similar readings to those after 24 hours of annealing.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "The 200.0 krad irradiation step used a lower rate (0.450 kRads/hour) than the earlier steps (1.200 kRads/hour); the report also gives an effective dose rate of 0.16 rad(Si)/s over the whole 14-day campaign. dose_rate_rad_s records the per-step nominal rate of 0.33 rad/s.",
+        "Spec limits used are the manufacturer's pre-irradiation data sheet limits; no post-irradiation limits existed at the time. Manufacturer guaranteed no radiation tolerance/hardness.",
+        "GOES (ITT) part number SG565706-1; document part number in body is SG1846J while the index says SG1846.",
+        "Radiation-sensitive parameters identified by the report: non_inv_Iib, inv_Iib, Ios, Voh_swing."
+      ],
+      "notes": "TID entries are per-parameter within the Error Amplifier section; group by condition before summarising. Quantity tested 10 (8 irradiated + 2 controls, SN 158/159)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

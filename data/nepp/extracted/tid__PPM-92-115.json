@@ -1,0 +1,70 @@
+{
+  "document": {
+    "reference": "tid/PPM-92-115.pdf",
+    "title": "Radiation Report on CD54HC40103F3A, GGS/WIND/WAVES Control No. 5734",
+    "date": "1992-03-20",
+    "document_number": "PPM-92-115",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray source (GSFC)",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "CD54HC40103F3A",
+      "manufacturer": "RCA",
+      "function": "8-bit down counter",
+      "technology": "CMOS",
+      "lot_date_code": "8907",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "failed_at",
+          "failed_at_krad": 5.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated under bias per Figure 1 (Vcc = 5.0 V +/-10%, R = 2.2 kohm +/-5%); electrical measurements at 25 C. All four irradiated parts exceeded the maximum specification limit (8 uA) for quiescent supply currents ICCH and ICCL after the first exposure step.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0139, 0.0333],
+          "annealing": "168 h at +25 C then 168 h at +100 C, both under bias; some recovery in ICCH and ICCL",
+          "source_quotes": [
+            {"quote": "All four irradiated parts exceeded the maximum specification limits for ICCH and ICCL after the first radiation exposure to 5 krads. Parts showed increased degradation in ICCH and ICCL on continued irradiation to 10, 15 and 20 krads.", "page": 2},
+            {"quote": "The dose rate was between 0.05 and 0.12 krads/hour, depending on the total dose level (see Table II for radiation schedule).", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "failed_at",
+          "failed_at_krad": 20.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Irradiated under bias per Figure 1; functional test #1 is Vcc = 2 V, VIH = 2.0 V, VIL = 0 V, f = 1 MHz. All four irradiated parts failed functional test #1 and exceeded the maximum specification limit for VOL1.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0139, 0.0333],
+          "annealing": "168 h at +25 C then 168 h at +100 C, both under bias; parts continued to fail functional test #1 after both anneals",
+          "source_quotes": [
+            {"quote": "Additionally, after 20 krads, all four irradiated parts failed functional test #1 and exceeded the maximum specification limit for VOL1.", "page": 2},
+            {"quote": "Parts continued to fail functional test #1 on annealing at 25°C and 100°C, but showed some recovery in ICCH and ICCL.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Dose rate converted from the stated 0.05-0.12 krad(Si)/hour to 0.0139-0.0333 rad(Si)/s.",
+        "5 krad(Si) is the FIRST dose step; the parts were already out of specification for ICCH/ICCL there, so the true parametric failure level is at or below 5 krad(Si) and was never bracketed from below.",
+        "Table IV shows FUNC1 shaded (failing) from the 15 krad column onward in the scan; the narrative attributes the functional failure to 20 krad. The narrative value is recorded. Scan quality makes the Table IV shading unreliable."
+      ],
+      "notes": "5 parts total: SNs 154, 155, 156, 157 irradiated; SN 153 control. Cumulative dose steps 5, 10, 15 and 20 krad(Si). Package 16-lead DIP; generic part number 54HC40103; charge number C23419; GGS/WIND/WAVES control number 5734. Test engineer Anh Phung. Three functional tests at 1 MHz with Vcc = 2.0, 4.5 and 6.0 V. Specification limits are the manufacturer's, per Table III (ICCH/ICCL max 8 uA; VOL1 max 0.1 V at Vcc = 2.0 V)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Document is a scan with no text layer; read visually. Table IV numeric values are partly illegible (shaded/overprinted columns) and were not transcribed."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

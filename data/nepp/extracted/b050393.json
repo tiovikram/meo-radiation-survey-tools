@@ -1,0 +1,251 @@
+{
+  "document": {
+    "reference": "b050393.pdf",
+    "title": "Test Report for HS26C31, HS26C32, and HS2420",
+    "date": "1993-05-03",
+    "document_number": "b050393 (Version 2.0)",
+    "authors": ["A. K. Moran"],
+    "test_facility": "Brookhaven National Laboratories (BNL) Single Event Upset Test Facility (SEUTF), Twin Tandem Van de Graaff",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "HS2420",
+      "manufacturer": "Harris",
+      "function": "Sample and hold (MOSFET input unity gain amplifier, analog switch, output operational amplifier)",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 20.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 5.5e-5,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "LET range 11.4 to 80 MeV/mg/cm2 (Cl-35 213.2 MeV, Ni-58 267 MeV, I-127 315.2 MeV, angled for intermediate LETs); fluence held constant at ~1E7; +5 V continuous stimulus; LETth defined as the highest LET without errors; both test devices gave LETth ~20",
+          "source_quotes": [
+            {"quote": "The HS2420 was fairly radiation resistant, with an LETth of approximately 20 for both test devices. This assumes an LETth defined as the highest LET without errors. The maximum saturation cross section for the device was ~5.5E-5. These values can be seen in the Cross Section vs. LET graph, Figure 3.", "page": 5},
+            {"quote": "Each of the three devices was tested over an LET range of 11.4 to 80, with fluence held constant at ~1E7.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Power monitored throughout each test run for latchup; LET range 11.4 to 80, fluence ~1E7 per run",
+          "source_quotes": [
+            {"quote": "Latchup did not occur during any test run.", "page": 5},
+            {"quote": "It is significant that the piece is resistant to latchup, crucial for spaceflight use.", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Saturation cross-section 5.5E-5 cm2 is stated as approximate and read from Fig. 3 (Cross Section vs LET); no fit form is published and the plateau is not independently verifiable from the text. Recorded in saturated_xs_cm2 because the report explicitly calls it the maximum saturation cross section.",
+        "LETth of ~20 is an operational definition ('highest LET without errors'), i.e. an upper bound on the true threshold, but the report presents it as the measured LETth; recorded as measured with the definition captured in condition.",
+        "xs_basis 'device' inferred from 'maximum saturation cross section for the device'; units of Fig. 3 are not restated in the text.",
+        "No total dose results were reported: 'No total dose results have been reported, but testing is advisable.'"
+      ],
+      "notes": "Sampling rate held at 14.4 k samples/sec; resolution limited to 0.625 V over a 20 V range by the comparator. Judged SEU-hard by the author."
+    },
+    {
+      "part_number": "HS26C31",
+      "manufacturer": "Harris",
+      "function": "Differential line driver",
+      "technology": "1.2 um HCMOS",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 300.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "Manufacturer (Harris) reported total dose hardness; not measured in this document",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Proton testing is unnecessary, and Harris reports total dose hardness of 300 kRad for each piece.", "page": 6}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Driver/receiver pair operated together at 0.9216 MHz with a checkerboard pattern; LET range 11.4 to 80, fluence ~1E7 per run; no upsets throughout the test",
+          "source_quotes": [
+            {"quote": "The HS26C31 and HS26C32 did not upset throughout the test. Therefore, the LETth is at least 80, and the saturation cross section unknown.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Power monitored throughout each test run for latchup; LET range 11.4 to 80",
+          "source_quotes": [
+            {"quote": "Latchup did not occur in these devices, either.", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Saturation cross-section explicitly unknown (no upsets observed); left null rather than derived.",
+        "A limiting cross-section from 1/fluence is not recorded because the driver and receiver were tested as a pair and the per-device fluence attribution is not stated separately; the run fluence is given only as '~1E7'.",
+        "The 300 krad TID number is a vendor-cited heritage level, not a measurement in this document."
+      ],
+      "notes": "Two of four sample pairs (HS26C31/HS26C32) were tested, for both SEU and latchup."
+    },
+    {
+      "part_number": "HS26C32",
+      "manufacturer": "Harris",
+      "function": "Differential line receiver",
+      "technology": "1.2 um HCMOS",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 300.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "Manufacturer (Harris) reported total dose hardness; not measured in this document",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Proton testing is unnecessary, and Harris reports total dose hardness of 300 kRad for each piece.", "page": 6}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Driver/receiver pair operated together at 0.9216 MHz with a checkerboard pattern; LET range 11.4 to 80, fluence ~1E7 per run; no upsets throughout the test",
+          "source_quotes": [
+            {"quote": "The HS26C31 and HS26C32 did not upset throughout the test. Therefore, the LETth is at least 80, and the saturation cross section unknown.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Power monitored throughout each test run for latchup; LET range 11.4 to 80",
+          "source_quotes": [
+            {"quote": "Latchup did not occur in these devices, either.", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Saturation cross-section explicitly unknown (no upsets observed); left null rather than derived.",
+        "SEU/SEL results are reported jointly for the HS26C31/HS26C32 pair; the two parts cannot be separated from the reported data.",
+        "The 300 krad TID number is a vendor-cited heritage level, not a measurement in this document."
+      ],
+      "notes": null
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Ion table gives Cl-35 (213.2 MeV, LET 11.4), Ni-58 (267 MeV, LET 26.5) and I-127 (315.2 MeV, LET 59.4); intermediate LETs up to 80 were obtained by varying the beam angle."
+    ],
+    "parts_claimed_by_index": 3
+  }
+}

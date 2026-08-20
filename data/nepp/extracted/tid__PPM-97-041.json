@@ -1,0 +1,93 @@
+{
+  "document": {
+    "reference": "tid/PPM-97-041.pdf",
+    "title": "Radiation Report on: LM117H (GOES Sounder/Imager)",
+    "date": "1997-10-10",
+    "document_number": "PPM-97-041",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "LM117H",
+      "manufacturer": "National Semiconductor",
+      "function": "Voltage Regulator",
+      "technology": "Bipolar",
+      "lot_date_code": "9305",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated and annealed under bias per Figure 1 (VCC = 30.0 +/- 0.5 V, R1 = 270 Ohm, R2 = 2.7 kOhm, VOUT ~ 15.0 V); parameter V_Line1 (line regulation, VDIF = 3V to 40V), spec limits -7.4 to 12.5 mV; 5 of 8 parts read 13.7 to 15.5 mV at 50.0 kRad",
+          "dose_rate_rad_s": 0.047,
+          "dose_rate_range_rad_s": [0.069, 0.347],
+          "annealing": "48 h at 25 C under bias after 50.0 kRad (partial recovery, two parts still at 12.8 mV); 480 h at 25 C after 75.0 kRad (all recovered except S/N 96 at 12.8 mV); 168 h at 25 C after 200.0 kRad (all recovered except S/N 86 and 96 at 12.5 and 13.0 mV)",
+          "source_quotes": [
+            {
+              "quote": "All parts passed all tests to 30.0 kRads. No significant degradation was noted in any parameter.",
+              "page": 1
+            },
+            {
+              "quote": "After the 50.0 kRad irradiation, five parts exceeded the specification limit of 12.5mV for V_Line1 with readings in the range of 13.7 to 15.5mV. All parts passed all other tests.",
+              "page": 1
+            },
+            {
+              "quote": "After the 75.0 kRad irradiation, all parts exceeded the specification limit for V_Line1 with readings in the range of 14.3 to 17.9mV. All parts passed all other tests.",
+              "page": 1
+            },
+            {
+              "quote": "V_Line1 was the only parameter that showed any degradation with radiation. Figure 2 shows the trend of V_Line1 after each radiation and annealing step.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 200.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Irradiated and annealed under bias per Figure 1 (VCC = 30.0 +/- 0.5 V, R1 = 270 Ohm, R2 = 2.7 kOhm, VOUT ~ 15.0 V); all parameters EXCEPT V_Line1 (IQ_3V, IQ_13V, IADJ_3V, IADJ_40V, Delta_IADJ_1, V_Out_1, V_Out_2, V_Out_3, V_Load1, V_Load2)",
+          "dose_rate_rad_s": 0.047,
+          "dose_rate_range_rad_s": [0.069, 0.347],
+          "annealing": "168 h at 25 C under bias after 200.0 kRad",
+          "source_quotes": [
+            {
+              "quote": "After the 200.0 kRad irradiation, all parts exceeded the specification limit for V_Line1 with readings in the range of 14.8 to 17.7mV. All parts passed all other tests.",
+              "page": 2
+            },
+            {
+              "quote": "V_Line1 was the only parameter that showed any degradation with radiation.",
+              "page": 2
+            },
+            {
+              "quote": "Radiation sensitive parameter: V_Line1.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Typographical error in the narrative: after the 480-hour anneal S/N 96 is reported at '12.8V' where the parameter V_Line1 is in mV (Table IV mean is 11.7 mV) - read as 12.8 mV",
+        "After the 168-hour anneal at 200 kRad, S/N 86 is described as 'marginally exceeding the specification limit' with a reading of 12.5 mV, which equals rather than exceeds the 12.5 mV maximum limit",
+        "Both dose-rate fields are populated as stated by the document: per-step range 0.250-1.250 kRads/hour (0.069-0.347 Rads/s) and effective rate 0.047 Rads/sec over the 49-day campaign",
+        "The 480-hour anneal after the 75.0 kRad step was caused by test-equipment failure, not by test design, so that step's effective dose rate is not representative"
+      ],
+      "notes": "Quantity tested was 10; eight parts (S/N 81, 86, 90, 92, 95, 96, 98, 100) were irradiated and two (S/N 65, 76) were controls. sample_size records the eight irradiated parts. Package TO-39; test equipment A540; test engineer D. Davis. Specification limits are the manufacturer's pre-irradiation data-sheet limits - no post-irradiation limits were provided, and no radiation tolerance/hardness was guaranteed. Interim anneals after the 50.0 and 75.0 kRad steps were added because of the degradation, to better simulate a low-dose-rate space environment. V_Line1 recovers to (or very near) the spec limit after every anneal, so the part's usable tolerance depends on the assumed mission dose rate."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

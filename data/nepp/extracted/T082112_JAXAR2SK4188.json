@@ -1,0 +1,141 @@
+{
+  "document": {
+    "reference": "T082112_JAXAR2SK4188.pdf",
+    "title": "Preliminary SEE Test Report (V2): Single-Event Effects Testing of the Fuji JAXA R2SK4188 n-Type Power MOSFET",
+    "date": "2012-09-27",
+    "document_number": "T082112_JAXAR2SK4188",
+    "authors": [
+      "Jean-Marie Lauenstein",
+      "Megan Casey",
+      "Alyson Topper",
+      "Anthony Phan",
+      "Ted Wilcox"
+    ],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune",
+    "modality": "text",
+    "pages": 14
+  },
+  "parts": [
+    {
+      "part_number": "JAXA R 2SK4188",
+      "manufacturer": "Fuji Electric Device Technology Co., Ltd.",
+      "function": "23 A, 500 V, 0.18 ohm n-channel radiation-hardened power MOSFET",
+      "technology": "2nd generation radiation-hardened power MOSFET (introduced 2008)",
+      "lot_date_code": "package markings 11 2 8",
+      "sample_size": 5,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEGR",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 42.2,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Vgs = 0 V, 1289 MeV Ag ion, surface LET 42.2 MeV.cm2/mg, normal incidence, in air. Both DUTs failed under the first Vds bias applied: failure at Vds = 450 V (DUT 214) and Vds = 410 V (DUT 215). No passing Vds was established at this Vgs.",
+          "source_quotes": [
+            {
+              "quote": "Ag  1289  119.3  42.2 | Vgs 0 V | Maximum Last Passing Vds --* | Minimum Vds at Failure 450 ... --* | 410. *DUT failed under first bias condition.",
+              "page": 1
+            },
+            {
+              "quote": "All failures during these tests were due to SEGR. SEGR is defined to have occurred when the gate current exceeds the vendor specified maximum gate-source leakage current (+/- Igss).",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 42.2,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "Vgs = -13 V, 1289 MeV Ag ion, surface LET 42.2 MeV.cm2/mg, normal incidence, in air. Last-passing / first-failing Vds for the three DUTs: 50 V / 70 V, 50 V / 60 V, 60 V / 70 V. Safe operating Vds at this gate bias lies between 50 and 60 V.",
+          "source_quotes": [
+            {
+              "quote": "Vgs -13 (V) | Maximum Last Passing Vds (V): 50, 50, 60 | Minimum Vds at Failure (V): 70, 60, 70",
+              "page": 1
+            },
+            {
+              "quote": "A summary of the minimum last pass/first fail drain-source voltage (Vds) for a given gate-source voltage bias (Vgs) is provided in Table I below as a function of the ion species, as well as energy, range,",
+              "page": 1
+            },
+            {
+              "quote": "and LET at the surface of the device under test (DUT).",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEB",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 42.2,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "condition": "1289 MeV Ag, LET 42.2 MeV.cm2/mg, Vgs = 0 V (Vds to 450 V) and Vgs = -13 V (Vds to 70 V). No burnout: drain-source breakdown voltage intact on every DUT after test and no surface burn marks found.",
+          "source_quotes": [
+            {
+              "quote": "All device failures were due to gate rupture, with all failures but one (DUT 215) occurring during the beam run. BVdss remained intact for all DUTs. Post-test examination under a 90X stereoscope did not reveal any surface burn marks.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Only one ion (109-Ag, surface LET 42.2 MeV.cm2/mg) was used, so no LET threshold was characterised. The LET values recorded are bounds derived from that single beam condition, not measured thresholds.",
+        "Vds/Vgs SEGR safe-operating-area data are the substantive result but the schema has no drain/gate voltage field; they are carried in the condition strings.",
+        "Vgs = 0 V DUTs failed on the first bias condition applied, so 450 V and 410 V are failure points, not thresholds; no passing Vds exists at that gate bias.",
+        "Report is labelled 'Preliminary ... (V2)'.",
+        "Raw beam-run data (Table B1, page 7), PIGS results (Table C1, page 8) and the TAMU beam log (Table E1, page 14) are embedded images with no text layer and were not extracted.",
+        "Electrical tests were performed with devices mounted on the test board, so parasitic leakage from drain stiffening and gate filter capacitors is included in the reported currents.",
+        "A parametric routine to evaluate total ionizing dose effects (Ids vs Vgs at fixed Vds) is described in the test setup, but no TID results are reported."
+      ],
+      "notes": "6 samples supplied by Fuji April 2012 in SMD-2 packages; DUT 204 damaged before testing (shorted in the on-site aliveness test), leaving 5 (SN 208, 210, 212, 214, 215). Delidded; die approximately 0.60 cm x 0.77 cm (~0.46 cm2). Failure criterion: gate current exceeding the 100 nA Igss spec during the beam run or during the post-irradiation gate stress (PIGS) test, and/or a sudden sustained rise in drain current. Flux 5e3 to 1e4 ions/cm2/s; fluence limit 5e5 ions/cm2 or until a destructive event. Beam air gap 3 cm; ion range in Si 119.3 um. Manufacturer specs: VGSth 2.5-4.5 V, Idss max 25 uA at 400 V, BVdss min 500 V, Igss +/-100 nA, Rds_on 0.18 ohm, Vsd 1.6 V. Evaluated for a GOES-R application requiring a large off-state gate bias."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

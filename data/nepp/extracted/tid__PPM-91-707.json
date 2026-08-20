@@ -1,0 +1,132 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-707.pdf",
+    "title": "Radiation Report on 2N6453 (ISTP/NC/TGRS)",
+    "date": "1991-11-26",
+    "document_number": "PPM-91-707",
+    "authors": [
+      "K. Sahu"
+    ],
+    "test_facility": "cobalt-60 gamma ray source",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "2N6453",
+      "manufacturer": "Interfet",
+      "function": "N-Channel Silicon JFET",
+      "technology": "JFET",
+      "lot_date_code": "04/23/90",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "between",
+          "failed_at_krad": 10.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Igss (Vgs = 10 V, Vds = 0 V; spec max -0.1 nA); one of eight parts exceeded at 10 krad with a reading of -0.68 nA; irradiated under bias Vgs = -16 V, Vds = 0, R = 100 kohm",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.02778,
+            1.38889
+          ],
+          "annealing": "168 h at +25C under bias after 100 krad; no sign of recovery in Igss",
+          "source_quotes": [
+            {
+              "quote": "All parts passed all parametric tests and stayed within the specified limits up to 5 krads of irradiation. After 10 krads, one part exceeded the maximum limit for Igss (actual reading was -0.68nA).",
+              "page": 2
+            },
+            {
+              "quote": "The total dose radiation steps were 5, 10, 20, 50, and 100 krads*. After 100 krads, parts were annealed at +25 degC for 168 hours with measurements taken at 24 and 168 hours. After this annealing, parts were irradiated to 200 krads and, finally, to 300 krads, a total accumulated dose of 300 krads. The dose rate was between 0.1 and 5 krads/hour, depending on the total dose level",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Igss (spec max -0.1 nA); 6 of 8 parts failed at 20 krad (5 marginal, average reading -0.13 nA; one at -0.62 nA)",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.02778,
+            1.38889
+          ],
+          "annealing": "168 h at +25C under bias after 100 krad; no sign of recovery in Igss",
+          "source_quotes": [
+            {
+              "quote": "After 20 krads of irradiation, 6 parts failed the Igss measurement (5 of the failures were marginal [average reading was -0.13 nA], the other failure was more obvious [actual reading was -0.62 nA]).",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Igss (spec max -0.1 nA); all 8 parts failed from 50 krad through 300 krad, readings -0.34 nA to -4.67 nA",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.02778,
+            1.38889
+          ],
+          "annealing": "168 h at +25C under bias after 100 krad; there was no sign of recovery after annealing",
+          "source_quotes": [
+            {
+              "quote": "All 8 parts failed the Igss measurement from 50 krads through 300 krads (readings ranged from -0.34 nA to -4.67 nA). There was no sign of recovery after annealing.",
+              "page": 2
+            }
+          ]
+        },
+        {
+          "value_krad": 300.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "all parameters other than Igss (VBRgss, VGS(off), Idss, |Yfs|); no signs of degradation through 300 krad",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [
+            0.02778,
+            1.38889
+          ],
+          "annealing": "168 h at +25C under bias after 100 krad",
+          "source_quotes": [
+            {
+              "quote": "All other parameters measured showed no signs of degradation through 300 krads of exposure.",
+              "page": 2
+            },
+            {
+              "quote": "The total dose radiation steps were 5, 10, 20, 50, and 100 krads*. After 100 krads, parts were annealed at +25 degC for 168 hours with measurements taken at 24 and 168 hours. After this annealing, parts were irradiated to 200 krads and, finally, to 300 krads, a total accumulated dose of 300 krads. The dose rate was between 0.1 and 5 krads/hour, depending on the total dose level",
+              "page": 2
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Dose rate is a per-step range only, 0.1-5 krad/hour = 0.0278-1.389 rad(Si)/s; the 200 krad step ran at 5.0 krad/h and the 300 krad step at 1.5 krad/h (Table II).",
+        "Igss failure is the only failure mode; every other parameter is intact at 300 krad. Do not collapse these into a single device tolerance.",
+        "Two control samples (S/N 190, 191) were not irradiated."
+      ],
+      "notes": "Gate leakage (Igss) is the sole radiation-sensitive parameter and its spec limit is -0.1 nA, so 'failure' here is a very tight leakage limit rather than loss of function."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

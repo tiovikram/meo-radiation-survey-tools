@@ -1,0 +1,371 @@
+{
+  "document": {
+    "reference": "D120506_ STAR1000.pdf",
+    "title": "Proton SEE Test Plan V1.0 - STAR1000 1Mpixel Radiation Hard CMOS image sensor",
+    "date": "2005-12-23",
+    "document_number": "D120506_ STAR1000",
+    "authors": [
+      "Christian Poivey",
+      "Marty Carts"
+    ],
+    "test_facility": "UC Davis (Crocker Nuclear Laboratory), CA, Single Event Effects Test Facility; 63 MeV protons (63.3 MeV per Table 1); angle of incidence 0 degree and grazing; flux 8e7 to 9e7 particles/cm2/s; 1e10 p/cm2 per run, 8e10 p/cm2 total per device; room temperature",
+    "modality": "text",
+    "pages": 10
+  },
+  "parts": [
+    {
+      "part_number": "STAR1000",
+      "manufacturer": "Fill Factory",
+      "function": "1 Mpixel radiation-hard CMOS image sensor (active pixel sensor with on-chip ADC)",
+      "technology": "CMOS",
+      "lot_date_code": "package marking FF, STR1K-BK7",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 10.8,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "dose_unit": "rad(Si)",
+          "condition": "Dose accumulated incidentally during the 63.3 MeV proton SEE runs, tabulated by the report itself in Table 1 as 'tot dose [krad-Si]'. Eight runs of 1e10 p/cm2 per device, each depositing about 1.35 krad(Si), giving 10.8010 krad(Si) on SN1, 10.8010 on SN2 and 10.8070 on SN3; the common value 10.80 is recorded. Room temperature, 5 V supply, 12 MHz readout, device operating and imaging throughout. The report states 'we did not see any permanent degradation', which is a pass at this level, but no specification limits, no parametric data and no dedicated TID characterisation exist - this is a SEE run, not a TID test, hence provenance 'incidental'. Same exposure as dd[0] and as every see[] record.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "107   1   63.3    grazing     116     1.3530   1.00E+10     8.00E+10 10.8010           255            ref\n115   2   63.3    grazing     114     1.3500   1.00E+10     8.00E+10 10.8010           255            ref\n123   3   63.3    grazing     117     1.3550   1.00E+10     8.00E+10 10.8070           128            ref",
+              "page": 3
+            },
+            {
+              "quote": "100   1   63.3       0        114     1.3470   1.00E+10     1.00E+10 1.3470             8            dark",
+              "page": 3
+            },
+            {
+              "quote": "Transient degradations were observed, but we did not see any permanent degradation, SEL, or SEFI on all 3 parts.",
+              "page": 4
+            },
+            {
+              "quote": "Table 1 shows the irradiation test sequence. All three test samples have been irradiated with 63MeV protons up to a total fluence of 8 x 1010 p/cm2.",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 1.25e-11,
+          "proton_energy_mev": 63.3,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "NO SINGLE EVENT LATCHUP on any of the 3 irradiated parts. 63.3 MeV protons at UC Davis, flux 8e7 to 9e7 p/cm2/s, 0 degree and grazing incidence, room temperature, 5 V supply, 12 MHz readout, 8 runs of 1e10 p/cm2 each to a total of 8e10 p/cm2 per device. Latchup would have been caught by the firmware over-current trip points on the separately monitored image-core, digital and ADC supplies. Limiting per-device proton cross section derived as 1/8.0e10 = 1.25e-11 cm2 per the v2.7 addendum; the report quotes no limit itself.",
+          "source_quotes": [
+            {
+              "quote": "Transient degradations were observed, but we did not see any permanent degradation, SEL, or SEFI on all 3 parts.",
+              "page": 4
+            },
+            {
+              "quote": "Table 1 shows the irradiation test sequence. All three test samples have been irradiated with 63MeV protons up to a total fluence of 8 x 1010 p/cm2.",
+              "page": 3
+            },
+            {
+              "quote": "Facility: UC Davis, CA\nProton energy: 63 MeV\nAngle of incidence: 0 degree and grazing incidence\nFlux:      8 x 107 to 9 x 107 particles/cm2/s.\nFluence: All tests were run to 1 x 1010 p/cm2",
+              "page": 1
+            },
+            {
+              "quote": "The firmware also allows setting trip points on the current measurement data. When one of the monitored current reaches a trip point, the DUT power supplies are shutdown, the time of the event is recorded, the last image is downloaded and saved, and the tripped power supply is identified.",
+              "page": 3
+            }
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 1.25e-11,
+          "proton_energy_mev": 63.3,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "NO SINGLE EVENT FUNCTIONAL INTERRUPT on any of the 3 irradiated parts. Same runs as the SEL record: 63.3 MeV protons at UC Davis, 0 degree and grazing incidence, 8e10 p/cm2 total per device, room temperature, 5 V, 12 MHz, integration times 8 to 255 increments of row readout time. Limiting per-device proton cross section derived as 1/8.0e10 = 1.25e-11 cm2. This is the SAME exposure as the SEL record and is not an independent irradiation.",
+          "source_quotes": [
+            {
+              "quote": "Transient degradations were observed, but we did not see any permanent degradation, SEL, or SEFI on all 3 parts.",
+              "page": 4
+            },
+            {
+              "quote": "Table 1 shows the irradiation test sequence. All three test samples have been irradiated with 63MeV protons up to a total fluence of 8 x 1010 p/cm2.",
+              "page": 3
+            },
+            {
+              "quote": "Facility: UC Davis, CA\nProton energy: 63 MeV\nAngle of incidence: 0 degree and grazing incidence\nFlux:      8 x 107 to 9 x 107 particles/cm2/s.\nFluence: All tests were run to 1 x 1010 p/cm2",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "TRANSIENT IMAGE DEGRADATION OBSERVED (proton-induced transients in the pixel array; the report calls them 'transient degradations' and lists SEU and SET among the effects sought). Integration time 8: minimum integration time investigated, 8 increments of row readout time = 6.8e-4 s. 63.3 MeV protons at UC Davis, flux 8e7 to 9e7 p/cm2/s, 1e10 p/cm2 per run, room temperature, 5 V supply, 12 MHz readout, 2 frames/second, dark and reference target frames, irradiated at both 0 degree and grazing incidence with no significant difference between the two. OBSERVATION: Only a few bright spots; the perturbation is described as minimal. NO EVENT COUNT, NO PIXEL UPSET RATE AND NO CROSS SECTION IS REPORTED anywhere in the document - the results are presented only as annotated images - so every cross-section field is null.",
+          "source_quotes": [
+            {
+              "quote": "Fig 1 shows a picture taken during irradiation with the minimum integration time investigated. We can see only a few bright spots and the perturbation is minimal.",
+              "page": 4
+            },
+            {
+              "quote": "Fig 1: run 100, irradiation 0 degree, SN1, int time =8",
+              "page": 4
+            },
+            {
+              "quote": "Test Temperature:        Room Temperature\nOperating Frequency: 12 MHz\nPower Supply Voltage: 5V.\nIntegration time: 8 to 255 increments of row readout time (6.8 x 10-4s to 2.2 x 10-2 s)\nTarget image: dark and test frame\nPARAMETERS OF INTEREST: Power supply currents, Image quality",
+              "page": 1
+            },
+            {
+              "quote": "Transient degradations were observed, but we did not see any permanent degradation, SEL, or SEFI on all 3 parts.",
+              "page": 4
+            },
+            {
+              "quote": "Figure 5 shows a dark image taken with the maximum integration time investigated during an irradiation at grazing incidence. There is no significant difference between irradiation at 0 degree and at grazing incidence.",
+              "page": 7
+            },
+            {
+              "quote": "Fig 5: run 105, dark image, int time =255, irradiation at grazing incidence",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "TRANSIENT IMAGE DEGRADATION OBSERVED (proton-induced transients in the pixel array; the report calls them 'transient degradations' and lists SEU and SET among the effects sought). Integration time 128: intermediate integration time, 128 increments of row readout time (the report gives seconds only for the 8 and 255 endpoints, 6.8e-4 s and 2.2e-2 s, so no value in seconds is recorded for 128). 63.3 MeV protons at UC Davis, flux 8e7 to 9e7 p/cm2/s, 1e10 p/cm2 per run, room temperature, 5 V supply, 12 MHz readout, 2 frames/second, dark and reference target frames, irradiated at both 0 degree and grazing incidence with no significant difference between the two. OBSERVATION: Background darker than at 255 increments but the alternating horizontal lines are still visible; a similar number of bright spots to the 255-increment case and of similar size. NO EVENT COUNT, NO PIXEL UPSET RATE AND NO CROSS SECTION IS REPORTED anywhere in the document - the results are presented only as annotated images - so every cross-section field is null.",
+          "source_quotes": [
+            {
+              "quote": "Figure 3 shows a dark image taken with an intermediate integration time. The background is darker, but we can still see the alternating horizontal lines. It looks like there are a similar number of bright spots than in Fig 2 and they have a similar size.",
+              "page": 5
+            },
+            {
+              "quote": "Fig 3: run102, SN1, dark image, int time=128, irradiation 0 degree",
+              "page": 6
+            },
+            {
+              "quote": "Test Temperature:        Room Temperature\nOperating Frequency: 12 MHz\nPower Supply Voltage: 5V.\nIntegration time: 8 to 255 increments of row readout time (6.8 x 10-4s to 2.2 x 10-2 s)\nTarget image: dark and test frame\nPARAMETERS OF INTEREST: Power supply currents, Image quality",
+              "page": 1
+            },
+            {
+              "quote": "Transient degradations were observed, but we did not see any permanent degradation, SEL, or SEFI on all 3 parts.",
+              "page": 4
+            },
+            {
+              "quote": "Figure 5 shows a dark image taken with the maximum integration time investigated during an irradiation at grazing incidence. There is no significant difference between irradiation at 0 degree and at grazing incidence.",
+              "page": 7
+            },
+            {
+              "quote": "Fig 5: run 105, dark image, int time =255, irradiation at grazing incidence",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "TRANSIENT IMAGE DEGRADATION OBSERVED (proton-induced transients in the pixel array; the report calls them 'transient degradations' and lists SEU and SET among the effects sought). Integration time 255: maximum integration time investigated, 255 increments of row readout time = 2.2e-2 s. 63.3 MeV protons at UC Davis, flux 8e7 to 9e7 p/cm2/s, 1e10 p/cm2 per run, room temperature, 5 V supply, 12 MHz readout, 2 frames/second, dark and reference target frames, irradiated at both 0 degree and grazing incidence with no significant difference between the two. OBSERVATION: Global change of the dark level - black turns grey and is less saturated; inhomogeneous background with alternating large grey and light-grey horizontal lines; a larger number of bright spots than at short integration time, and the bright spots are larger. The horizontal lines appear on dark images but NOT on the reference-pattern image. The image remains legible. NO EVENT COUNT, NO PIXEL UPSET RATE AND NO CROSS SECTION IS REPORTED anywhere in the document - the results are presented only as annotated images - so every cross-section field is null.",
+          "source_quotes": [
+            {
+              "quote": "Fig 2 shows a picture taken during irradiation with the maximum integration time investigated. We can see a global change of the dark level. Black color is less saturated and turns to gray. We can also see that the background is not homogeneous. Large gray and light gray horizontal lines alternate.",
+              "page": 4
+            },
+            {
+              "quote": "For the same proton flux than the run with low integration time, there is a larger number of bright spots and these bright spots are larger.",
+              "page": 5
+            },
+            {
+              "quote": "Fig 2: run101, SN1, dark image, int time=255, irradiation 0 degree",
+              "page": 5
+            },
+            {
+              "quote": "The effect of irradiation on the dark images is significant. However, the image is still legible. Fig 4 shows a reference pattern image taken with the maximum integration time. As for the dark image, the image is less saturated, but it is still legible. For this reference image, we do not see the large horizontal lines like in Fig 2 and 3.",
+              "page": 6
+            },
+            {
+              "quote": "Fig 4: run 103, SN1, reference image, int time=255, irradiation at 0 degree",
+              "page": 7
+            },
+            {
+              "quote": "Test Temperature:        Room Temperature\nOperating Frequency: 12 MHz\nPower Supply Voltage: 5V.\nIntegration time: 8 to 255 increments of row readout time (6.8 x 10-4s to 2.2 x 10-2 s)\nTarget image: dark and test frame\nPARAMETERS OF INTEREST: Power supply currents, Image quality",
+              "page": 1
+            },
+            {
+              "quote": "Figure 5 shows a dark image taken with the maximum integration time investigated during an irradiation at grazing incidence. There is no significant difference between irradiation at 0 degree and at grazing incidence.",
+              "page": 7
+            },
+            {
+              "quote": "Fig 5: run 105, dark image, int time =255, irradiation at grazing incidence",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "dd": [
+        {
+          "proton_fluence_p_cm2": 80000000000.0,
+          "proton_energy_mev": 63.3,
+          "neutron_fluence_n_cm2": null,
+          "neutron_energy_mev": null,
+          "electron_fluence_e_cm2": null,
+          "electron_energy_mev": null,
+          "parameter": "Image quality (dark level, dark-current bright spots, row-to-row uniformity) and power supply currents (image core, digital, ADC)",
+          "degradation": "No permanent degradation observed after 8e10 p/cm2 of 63.3 MeV protons (0 degree plus grazing incidence) on all 3 irradiated parts. Degradation during irradiation was transient only: bright spots, loss of dark-level saturation and alternating horizontal banding, all growing with integration time, with the image remaining legible. The report gives NO quantitative dark-current, DSNU or responsivity numbers and NO post-irradiation parametric measurements, so no numeric degradation can be recorded.",
+          "source_quotes": [
+            {
+              "quote": "Transient degradations were observed, but we did not see any permanent degradation, SEL, or SEFI on all 3 parts.",
+              "page": 4
+            },
+            {
+              "quote": "Table 1 shows the irradiation test sequence. All three test samples have been irradiated with 63MeV protons up to a total fluence of 8 x 1010 p/cm2.",
+              "page": 3
+            },
+            {
+              "quote": "Test Temperature:        Room Temperature\nOperating Frequency: 12 MHz\nPower Supply Voltage: 5V.\nIntegration time: 8 to 255 increments of row readout time (6.8 x 10-4s to 2.2 x 10-2 s)\nTarget image: dark and test frame\nPARAMETERS OF INTEREST: Power supply currents, Image quality",
+              "page": 1
+            },
+            {
+              "quote": "The effect of irradiation on the dark images is significant. However, the image is still legible. Fig 4 shows a reference pattern image taken with the maximum integration time. As for the dark image, the image is less saturated, but it is still legible. For this reference image, we do not see the large horizontal lines like in Fig 2 and 3.",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "confidence": "high",
+      "flags": [
+        "THE DOCUMENT IS TITLED A TEST PLAN BUT CONTAINS RESULTS. Page 1 reads 'Proton SEE Test Plan V1.0' and the introduction says 'This study is being undertaken', yet Section VI 'Test Results' gives the full 24-run irradiation table and the findings. It is a plan template reused as a report; the Test Date (12/05/05) precedes the Report Date (12/23/05), consistent with a completed test.",
+        "SAMPLE-SIZE ARITHMETIC IS INCONSISTENT. Section II says 'The sample size of the testing is 4 devices. 1 device was not exposed as control sample, and another device will serve as spare part', which leaves 2 devices to irradiate, but Table 1 lists runs on SN 1, 2 and 3 and Section VI reports results 'on all 3 parts'. sample_size is recorded as the stated 4; the number actually irradiated is 3.",
+        "NO CROSS SECTIONS, NO EVENT COUNTS AND NO UPSET RATES ARE REPORTED. The entire SET/SEU result is qualitative and presented as annotated images (Figs 1 to 5 plus Appendix 1 reference images). No bright-spot count, no upset-per-pixel figure and no pixel cross section appears anywhere, so all SET/SEU cross-section fields are null. The three limiting proton cross sections in the SEL and SEFI records are derived as 1/fluence, not quoted by the report.",
+        "THE REPORT NEVER SEPARATES SEU FROM SET. Section IV lists SEL, SEFI, SEU and SET as the effects sought, but Section VI reports only 'transient degradations'. The image perturbations (bright spots, dark-level shift, horizontal banding) are recorded here under effect 'SET' because they are transient analogue perturbations of the pixel/readout chain rather than stored-bit upsets, but the document does not make that attribution and an SEU reading of the bright spots is equally defensible.",
+        "PROTON ENERGY IS QUOTED TWO WAYS: Section III says 63 MeV, Table 1 says 63.3 MeV for every run. 63.3 is used in the typed fields as the more precise per-run value; 63 is the nominal beam energy.",
+        "TABLE 1 FLUENCE COLUMN vs SECTION III. Section III says 'All tests were run to 1 x 1010 p/cm2', which is the per-RUN fluence; the cumulative column reaches 8.00E+10 p/cm2 per device over 8 runs, and Section VI confirms 'up to a total fluence of 8 x 1010 p/cm2'. The derived limiting cross sections use the 8e10 total.",
+        "DOSE RATE IS NOT STATED and has not been recorded. It is however computable from Table 1: about 1.35 krad(Si) in about 114 to 118 s per run, i.e. roughly 11.5 to 11.9 rad(Si)/s, at a flux of 8e7 to 9e7 p/cm2/s. Left out of dose_rate_rad_s because the report does not state it.",
+        "DOSE-PER-FLUENCE CONVERSION IS THE REPORT'S OWN: Table 1 pairs 1.00E+10 p/cm2 with about 1.347 to 1.355 krad(Si) per run, i.e. about 1.35e-10 rad(Si) per proton/cm2 at 63.3 MeV. No conversion was performed by this extraction.",
+        "ROW READOUT TIME IS NOT GIVEN DIRECTLY. Integration time is expressed in 'increments of row readout time', 8 to 255, with only the endpoints given in seconds (6.8e-4 s and 2.2e-2 s). The 128-increment runs therefore have no stated duration in seconds and none has been computed.",
+        "GRAZING INCIDENCE ANGLE IS NOT NUMERIC. Table 1 and Section III say only 'grazing'; no degree value is given, so no angle-corrected LET or effective fluence can be computed. Runs 104 to 107, 112 to 115 and 120 to 123 are grazing.",
+        "NO POST-IRRADIATION OR ANNEALING MEASUREMENTS. The report ends at the last irradiation run; there is no room-temperature anneal, no bake and no delayed re-measurement, so 'no permanent degradation' means only 'nothing visible in the images taken during and immediately around the runs'.",
+        "IMAGES CAPTURED PER RUN ARE LIMITED. The image controller stores at most 200 images with one saved before each run, so any transient occurring between saved frames would not be seen. This bounds the sensitivity of the transient search but is not quantified.",
+        "TARGET IMAGE COLUMN IN TABLE 1 mixes 'dark' and 'ref' frames and the integration-time column varies run to run (8, 128, 255), so the 24 runs are 3 devices x 8 conditions rather than 24 independent conditions."
+      ],
+      "notes": "STAR1000 is a 1 Mpixel radiation-hard CMOS active-pixel image sensor from Fill Factory, package marking 'FF, STR1K-BK7', in an 84-lead ceramic chip carrier. Tested with the Fill Factory STAR-1000 evaluation kit (digital controller board with memory, sequencer and IEEE-1394 FireWire interface; analogue board carrying the supply regulators and buffers; DUT board holding one sensor), driven from a Visual Basic application under Windows 2000/XP at the nominal 2 frames/second. Each supply (image core, digital, ADC) is monitored separately and its current is embedded as extra columns in the transferred image, with firmware trip points that shut the DUT down and save the last image on an over-current - this is the SEL detection mechanism. 24 runs total: SN1 runs 100-107, SN2 runs 108-115, SN3 runs 116-123, each device taking four runs at 0 degree then four at grazing incidence, 1e10 p/cm2 per run. Bottom line: transient image degradation that worsens with integration time, no SEL, no SEFI and no permanent degradation to 8e10 p/cm2 / 10.8 krad(Si)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Merged part count is 1, matching parts_claimed_by_index = 1.",
+      "The document is titled 'Proton SEE Test Plan V1.0' but contains a complete results section; it is treated as a test report. See flags[].",
+      "The report contains NO quantitative SEE results - no event counts, no cross sections, no upset rates. The only numbers in the document are the beam parameters and the Table 1 run/dose/fluence bookkeeping. The two limiting proton cross sections of 1.25e-11 cm2/device (SEL and SEFI) are derived as 1/8.0e10 per the v2.7 addendum. The three SET records carry conditions and observations but null cross sections, which is the honest outcome and not a missed extraction.",
+      "The SEL, SEFI, three SET records, the single tid[] record and the single dd[] record all describe THE SAME 24 irradiation runs. They are one campaign, not seven independent findings; the tid[] and dd[] records are cross-referenced to each other and to the see[] records in their condition strings.",
+      "Page numbers are 1-based PDF page indices. Page 1 = title, devices, facility, test conditions; page 2 = test methods; page 3 = methods continued and Table 1 (the full 24-run irradiation table); page 4 = results statement and Fig 1; pages 5-8 = Figs 2-5; page 9 = Appendix 1 unirradiated reference images; page 10 = Appendix 2 URL.",
+      "Effect typing of the image perturbations as SET rather than SEU is an interpretation; the report says only 'transient degradations'. Flagged."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

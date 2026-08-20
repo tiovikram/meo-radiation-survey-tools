@@ -1,0 +1,58 @@
+{
+  "document": {
+    "reference": "tid/PPM-98-013.pdf",
+    "title": "Radiation Report on: R29773 PROM (Fairchild/Raytheon) (LDC 9347)",
+    "date": "1998-05-08",
+    "document_number": "PPM-98-013",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "R29773",
+      "manufacturer": "Fairchild/Raytheon",
+      "function": "2 x 8k PROM",
+      "technology": "Bipolar",
+      "lot_date_code": "9347",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 200.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parameters (functional test with a random 4kx8 pattern, VOH, VOL, IIH, IIL, IOS, VIC, IOZH, IOZL, IDD chip enabled/disabled) against manufacturer pre-irradiation spec limits; irradiated and annealed under bias per Figure 1 (RL = 2 kohm, VDD = +5.0 V, VDD/2 = +2.5 V); dose steps 20, 40, 60, 80, 100, 150, 200 krad(Si)",
+          "dose_rate_rad_s": 0.33,
+          "dose_rate_range_rad_s": [0.125, 0.333],
+          "annealing": "Under bias at 25 C, tested after 4, 24 and 168 hours (plus a 72 h interim anneal after the 60 krad step); no significant change in any parameter",
+          "source_quotes": [
+            {"quote": "All parts passed all tests through 200kRads. No significant change was noted in any parameter.", "page": 1},
+            {"quote": "The total dose radiation levels were 20.0, 40.0, 60.0, 80.0, 100.0, 150.0, and 200.0 kRads.1 The dose rate was 1.200 kRads/hour (0.33 Rads/s).", "page": 1},
+            {"quote": "After annealing the parts for 4, 24 and 168 hours at 25°C, parts showed no significant change in any parameter.", "page": 1},
+            {"quote": "Radiation sensitive parameters: None.", "page": 7}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "dose_rate_range_rad_s covers the per-step rates: 1.200 krad/hour (0.333 rad/s) for all steps except the 200 krad step at 0.450 krad/hour (0.125 rad/s, adjusted to run over a weekend).",
+        "Effective dose rate over the whole campaign is stated separately as 595.2 rad/hour = 0.17 rad/s, lower than the per-step rates because it includes the 72 h interim anneal.",
+        "Table IV '20.0 krad' column is anomalous across every parameter (VOH 3.05 vs 2.79 elsewhere, VOL 416 vs ~370, IOS -39 vs -35, IDD_enabled 189 vs ~167, IDD_disabled 55 vs ~48-49) and returns to the initial values at 40 krad. This looks like a measurement/column artefact rather than dose response; IDD_CHIP_DISABLED at that column equals the 55 mA spec maximum.",
+        "Manufacturer guaranteed no radiation tolerance/hardness and supplied no post-irradiation limits; all comparisons are against pre-irradiation data sheet limits.",
+        "Test ended at 200 krad(Si) with all parts passing, so 200 krad is a lower bound on tolerance, not a failure level."
+      ],
+      "notes": "Tested for the GOES (ITT) project. 10 samples total: 8 irradiated (SN 473, 490, 501, 778, 781, 790, 846, 853), 2 controls (SN 796, 798)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

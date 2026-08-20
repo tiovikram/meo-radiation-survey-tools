@@ -1,0 +1,64 @@
+{
+  "document": {
+    "reference": "tid/PPM-95-113.pdf",
+    "title": "Radiation Report on HST/STIS Part No. HCPL-5631, Control No. 11686",
+    "date": "1994-12-23",
+    "document_number": "PPM-95-113",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co-60 gamma ray source (GSFC)",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "HCPL-5631",
+      "manufacturer": "Hewlett Packard",
+      "function": "High CMR, High Speed Hermetically Sealed Optocoupler (dual channel), 8-pin DIP",
+      "technology": "Bipolar",
+      "lot_date_code": "9415",
+      "sample_size": 5,
+
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "ALL five irradiated parts passed all parametric and functional tests with NO OBSERVABLE radiation-induced effects. Functional tests: FUNCT 1 (VCC = 4.5 V), FUNCT 2 (VCC = 5.0 V) and FUNCT 3 (VCC = 5.5 V), all at VIL = 0.00 V, VIH = 3.30 V, 1.000 MHz, standard load IOH = -4.0 mA / IOL = 10.0 mA, VREF = 1.5 V. DC parametrics: IOH (max 250 uA at VOUT = 5.5 V, IF = 250 uA), VOL (max 600 mV at LOAD = 10 mA), VF (max 1900 mV at IF = 20 mA), ICCH (max 28 mA at IF = 0 mA), ICCL (max 36 mA at IF = 20 mA), TPLH and TPHL (max 100 ns at LOAD = 13 mA). All tests performed at +25 C only. Parts irradiated and annealed under bias per Figure 1 (TTL-level 50% duty cycle square wave input through 350 ohm, +5 V supply through 10 ohm, 500 ohm x2 output pull-ups).",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0167, 0.0306],
+          "annealing": "168 hours at 25 C under bias after the 10 krad step - still passing all tests with no observable effects",
+          "source_quotes": [
+            {"quote": "All parts passed initial electrical measurements. All irradiated parts passed all parametric and functional tests throughout all irradiation and annealing steps with no observable radiation-induced effects.", "page": 1},
+            {"quote": "The total dose radiation levels were 1, 2, 3, and 10 krads*. The dose rate was between 0.06 and 0.11 krads/hour, depending on the total dose level (see Table II for radiation schedule). After the 10 krad irradiation, parts were annealed at 25°C for 168 hours.", "page": 1}
+          ]
+        }
+      ],
+
+      "see": [],
+      "dd": [],
+
+      "confidence": "high",
+      "flags": [
+        "part number differs from index: doc = HCPL-5631, index = HCPL5631 (hyphen only).",
+        "The 10 krad result is a TEST STOP, not a tolerance limit: the highest level applied was only 10 krad(Si) and nothing had degraded. The part's actual failure level is unknown and is above 10 krad.",
+        "The manufacturer guaranteed NO radiation tolerance/hardness for this part (footnote to Table I), and pass/fail is against manufacturer's pre-irradiation data sheet specification limits; no post-irradiation limits were provided.",
+        "BOILERPLATE MISMATCH: the footnote to Table II says 'High temperature annealing is performed to accelerate long term time dependent effects (TDE), namely, the rebound effect due to the growth of interface states after the radiation exposure... refer to MIL-STD-883D, Method 1019, Para. 3.10.1', but the anneal actually performed was 168 hours at 25 C, not at high temperature. The rebound/TDE screen implied by the footnote was therefore NOT performed.",
+        "Dose rate stated as 0.06 to 0.11 krad/hour; Table II gives 0.06 krad/hr for the 1, 2 and 3 krad steps and 0.11 krad/hr for the 10 krad step. Converted to 0.0167 to 0.0306 rad(Si)/s - a genuinely low dose rate, relevant for a bipolar optocoupler where ELDRS is a concern.",
+        "Schedule gap: the 1 krad irradiation started 11/08/94 but the post-1 krad measurement was not made until 11/16/94, i.e. about 8 days of unintended room-temperature biased anneal before the first readout.",
+        "The document is numbered PPM-95-113 but dated December 23, 1994.",
+        "Parametric drift is negligible and within scatter: IOH mean 2.95 uA initial to 3.11 uA at 10 krad (spec max 250 uA); VF 1518 to 1515 mV (max 1900); ICCL 15.6 to 15.5 mA (max 36); TPLH 50.7 to 51.7 ns and TPHL 49.4 to 49.9 ns (max 100).",
+        "Quantity tested 6 (5 irradiated SNs 53-57, 1 control SN 52).",
+        "Scanned document; Table IV is rotated 90 degrees and read visually."
+      ],
+      "notes": "Co-60 total dose only; no SEE or displacement damage data. Cumulative steps 1, 2, 3, 10 krad(Si), then 168 h anneal at 25 C under bias. Tested for the HST/STIS project. The term 'rads' in this document means rads(silicon) and all levels cited are cumulative."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

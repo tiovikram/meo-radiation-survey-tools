@@ -1,0 +1,71 @@
+{
+  "document": {
+    "reference": "Boutte-TR-AD648-TID-2011June01-20210016274.pdf",
+    "title": "Total Ionizing Dose Testing of the Analog Devices' AD648 Dual Precision Operational Amplifier",
+    "date": "2011-07-11",
+    "document_number": "NASA/TM-20210016274",
+    "authors": ["Alvin J. Boutte", "Jonathan A. Pellish", "Anthony B. Sanders"],
+    "test_facility": "GSFC Radiation Effects Facility (REF) gamma irradiation chamber",
+    "modality": "text",
+    "pages": 18
+  },
+  "parts": [
+    {
+      "part_number": "AD648SQ/QMLV (5962-9753501VPA)",
+      "manufacturer": "Analog Devices",
+      "function": "Dual precision operational amplifier",
+      "technology": "Linear bipolar with BiFET inputs",
+      "lot_date_code": "0953A",
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Group 1, biased: closed-loop configuration, outputs tied to negative inputs, positive inputs at 5 V, supplies at +/-5 V (5 devices). Dose steps 0, 2, 5, 10, 15, 20 krad(Si).",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All 10 parts passed functionality testing up to and including the maximum dose of 20 krad(Si).", "page": 11},
+            {"quote": "Five devices had all pins grounded while the other five were biased in a closed loop configuration with outputs connected to the negative inputs, the positive inputs connected to 5 V with ±5 V going to the supplies.", "page": 10},
+            {"quote": "Ten devices, five in an application specific bias condition and five with all pins grounded, were irradiated at a rate of 10 mrad(Si)/s in the GSFC REF.", "page": 7}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Group 2, unbiased: all pins grounded (5 devices). Dose steps 0, 2, 5, 10, 15, 20 krad(Si).",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All 10 parts passed functionality testing up to and including the maximum dose of 20 krad(Si).", "page": 11},
+            {"quote": "1     5         Biased        1                          0, 2, 5, 10, 15, 20", "page": 10},
+            {"quote": "2     5        Unbiased       1                          0, 2, 5, 10, 15, 20", "page": 10}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Input bias current and input offset current tested outside datasheet specification after 20 krad(Si), but the document states they were also outside specification BEFORE irradiation while remaining within the designer's application requirement; this is therefore not recorded as a radiation-induced parametric failure.",
+        "20 krad(Si) is the maximum dose applied, not a measured failure level; the test stopped there.",
+        "The stated purpose was to determine enhanced low dose rate sensitivity (ELDRS), but only a low dose rate (0.01 rad(Si)/s) arm was run; no high-dose-rate comparison arm exists in this document, so no ELDRS conclusion can be drawn from it.",
+        "All parametric trends (input bias current, input offset current) are presented only as figures; no numeric post-irradiation values are tabulated."
+      ],
+      "notes": "Radiation lot acceptance test (RLAT) for LDC 0953A, wafer lot E156644.1, supporting the MAVEN mission. 10 devices irradiated plus 2 controls. Package CDIP2-T8 (8-lead wide ceramic DIP). Input bias current showed a strong increasing trend with dose in both biased and unbiased groups; input offset current changed little. Datasheet limits used: VIOS 2.0 mV max, IQ 0.4 mA max, IIB 20 pA max, IOS 10 pA max, AOL 300-1000 V/mV, GBW 0.8 MHz, at TA = +25 C and VS = +/-15 V. Recommended for use in specific NASA/GSFC spaceflight applications given necessary derating."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

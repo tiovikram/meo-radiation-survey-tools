@@ -1,0 +1,101 @@
+{
+  "document": {
+    "reference": "tid/2016-Forney-Chen-TR-15-088-AD2S80-2016Mar07-TID-20205003050.pdf",
+    "title": "Total Ionizing Dose Test Report for the AD2S80A Resolver-to-Digital Converter",
+    "date": "2016-05-04",
+    "document_number": "TR-15-088",
+    "authors": ["Dakai Chen", "James Forney"],
+    "test_facility": "Room air source gamma ray facility (NASA GSFC), MIL-STD-883-H TM 1019.8",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "AD2S80A",
+      "manufacturer": "Analog Devices, Inc.",
+      "function": "Variable resolution (10/12/14/16-bit) tracking resolver-to-digital converter",
+      "technology": "BiCMOS II",
+      "lot_date_code": "1452",
+      "sample_size": 20,
+      "tid": [
+        {
+          "value_krad": 18.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Biased (+VS = 12 V, -VS = -12 V, +VI = 5 V), high dose rate 50 rad(Si)/s, room temperature; 5 samples. Increasing ICC with dose, minimal parametric degradation before failure.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": "940 h biased anneal at room temperature - failed devices recovered functionality and supply currents returned to pre-irradiation levels",
+          "source_quotes": [
+            {"quote": "The parts irradiated under bias at high dose rate failed functionally between 18 and 30 krad(Si).", "page": 4},
+            {"quote": "The parts irradiated at high dose rate were annealed under bias. After 940 hours of biased annealing at room temperature, the failed devices recovered functionality. The supply currents annealed to the pre-irradiation levels.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Unbiased (all pins grounded), high dose rate 50 rad(Si)/s, room temperature; 5 samples. 30 krad(Si) is the highest dose tested.",
+          "dose_rate_rad_s": 50.0,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": "940 h biased anneal at room temperature",
+          "source_quotes": [
+            {"quote": "The unbiased parts irradiated at high dose rate survived up to 30 krad(Si) which is the highest tested total dose.", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 12.0,
+          "bound": "between",
+          "failed_at_krad": 18.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Biased (+VS = 12 V, -VS = -12 V, +VI = 5 V), low dose rate 0.01 rad(Si)/s (10 mrad/s), room temperature; 5 samples, 1 of which failed. The remaining 4 biased low-dose-rate parts survived to 30 krad(Si).",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All except for one part irradiated at low dose rate survived up to 30 krad(Si). One part irradiated under bias at low dose rate failed between 12 and 18 krad(Si). There was minimal parametric degradation prior to failure in all cases.", "page": 4},
+            {"quote": "At low dose rate, one biased device showed degradation in ICC. That device failed after 18 krad(Si).", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Unbiased (all pins grounded), low dose rate 0.01 rad(Si)/s, room temperature; 5 samples. 30 krad(Si) is the highest dose tested.",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All except for one part irradiated at low dose rate survived up to 30 krad(Si).", "page": 4},
+            {"quote": "Figure 6. Positive supply current vs. total dose for devices irradiated at 0.01 rad(Si)/sec. Color symbols and gray symbols represent parts irradiated with bias and without bias, respectively. Functional failure occurred for one part irradiated under bias after 18 krad(Si). All other devices remained functional up to 30 krad(Si).", "page": 5}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "High-dose-rate biased failure dose is stated inconsistently: page 4 says 'failed functionally between 18 and 30 krad(Si)', page 5 and the Fig. 5 caption say failure occurred 'after 30 krad(Si)'. The between-18-and-30 bracket is recorded as primary.",
+        "Low-dose-rate biased failure is likewise stated as 'between 12 and 18 krad(Si)' on page 4 but 'after 18 krad(Si)' on page 5 and in the Fig. 6 caption. The 12-18 bracket is recorded as primary.",
+        "No parametric TID limits are reported; only functional failure and ICC trends. Parametric degradation described only as 'minimal'."
+      ],
+      "notes": "20 samples split 4 ways: 5 biased + 5 unbiased at 50 rad(Si)/s, 5 biased + 5 unbiased at 0.01 rad(Si)/s. Dose levels 3, 6, 9, 12, 18, 30 krad(Si). DLA drawing 5962-9096201MQA. Operated in 10-bit mode. Bias is the dominant sensitivity variable; unbiased parts survived to the maximum dose at both dose rates."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

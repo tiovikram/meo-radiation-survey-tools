@@ -1,0 +1,294 @@
+{
+  "document": {
+    "reference": "121891.pdf",
+    "title": "Test Report for RPP ETU Heavy Ion Experiments at Brookhaven National Laboratories 12/18-19/91 (SEP-14: RPP ETU Heavy Ion Exper. at BNL on SEDS SC Computer, 80386 and others)",
+    "date": "1991-12-21",
+    "document_number": "SEP-14 / 121891",
+    "authors": ["Ken LaBel"],
+    "test_facility": "Brookhaven National Laboratories Single Event Upset Test Facility (SEUTF), Tandem Van de Graaff, in vacuum",
+    "modality": "scanned",
+    "pages": 28
+  },
+  "parts": [
+    {
+      "part_number": "80386",
+      "manufacturer": "Intel",
+      "function": "32-bit microprocessor (RPP flight computer processor for SAMPEX SEDS)",
+      "technology": "CHMOSIV/epi, 164-pin CQFP",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.25e-04,
+          "xs_basis": "cm2/device, average over actual system operating modes, at LET 11.3 (quoted as 11.4 in the run tables)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Cl ion, 214 MeV, LET 11.3-11.4 MeVcm2/mg, normal incidence only, flux < ~1E4 /cm2/s. RPP ETU running SEDS flight software in NORMAL and BOOT TALK modes; fluence to upset ~6E3 to ~9E3 /cm2 per run",
+          "source_quotes": [
+            {"quote": "From the new test data, at an LET of 11.3 the 80386 has a (average) device cross section of 1.25E-4 cm2. This compares to the previously reported (5E-7 cm2 per bit X 3845 bits per device) 1.92E-3 cm2.", "page": 24},
+            {"quote": "80386   NORM   4   11.4   ~9E3   GENERAL PROTECTION EXCEPTION   -RPP WATCHDOG -ESM TAKEOVER", "page": 21},
+            {"quote": "80386   BOOT TALK   1   11.4   ~7E3   80386 EXCEPTION - INVALID OPCODE", "page": 21}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 37.1,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Br ion, 289 MeV, LET 37.1 MeVcm2/mg, normal incidence, fluence > 1E5 /cm2, deliberately chosen to force the non-destructive 'microlatchup' condition. When it occurred the RPP hung and recovered fully via ESM Takeover",
+          "source_quotes": [
+            {"quote": "In this series of tests, an LET (37.1) and fluence (>1E5 particles per cm2) was chosen to ensure that this condition occurred.", "page": 20},
+            {"quote": "Previous testing has show that both of these devices show some sensitivity to \"non-destructive\" or microlatchup condition.", "page": 20},
+            {"quote": "Latchup of 80386 or 80387 | RPP \"HUNG\" w/o event message | ESM Takeover", "page": 20}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "This is a system-level (RPP Engineering Test Unit) test: the reported cross-section is a device cross-section derived from system-visible upsets while running flight software, not a bit-level static SEU cross-section, and it is 15x smaller than the previously reported bit-based figure of 1.92E-3 cm2 because the device is not 100% utilized.",
+        "LET is quoted as 11.3 in the ion table and revised-rate narrative but as 11.4 in every run table; both are the same Cl beam.",
+        "SEL/microlatchup threshold of ~30 MeVcm2/mg is quoted heritage from LaBel, 'Single Event Latchup Test Report for the Intel 80386, 80387', 31 October 1991, not measured here; this test only confirmed that latchup occurs at LET 37.1.",
+        "Date code recorded as 'TBS' in the document; left null. Only one RPP ETU (hence one device) was tested.",
+        "No LET threshold was established for the Intel devices in this test; the ion LET was chosen deliberately above the previously reported '< 5' upset threshold (JPL Radiation Effects Databank) to guarantee upsets.",
+        "All runs at normal incidence only; mechanical mounting prevented angled exposure."
+      ],
+      "notes": "Revised SEU rate prediction for the 3-year SAMPEX mission: 0.26 upsets per mission (3845 bits per device), down by a factor of 15 from the earlier bit-based prediction. Observed system responses: general protection exception, invalid-opcode exception, and RPP 'HUNG' without event message; all recovered by RPP hardware watchdog and/or ESM Takeover."
+    },
+    {
+      "part_number": "80387",
+      "manufacturer": "Intel",
+      "function": "Math coprocessor (Attitude and Control System computations)",
+      "technology": "CHMOSIV/epi, 68-pin CQFP",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 11.4,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Cl ion, LET 11.4 MeVcm2/mg, normal incidence, NORMAL SEDS mode, 3 runs, fluence to upset ~1E5 /cm2. Error signature: 80387 exception (invalid operand or overflow); recovered by RPP warm restart",
+          "source_quotes": [
+            {"quote": "80387   NORM   3   11.4   ~1E5   80387 EXCEPTION - INVALID OPERAND OR OVERFLOW   WARM RESTART", "page": 21},
+            {"quote": "80387 | 80387 Event Message | RPP Warm Reset", "page": 19}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 37.1,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Br ion, LET 37.1 MeVcm2/mg, fluence > 1E5 /cm2; non-destructive microlatchup of the 80386 or 80387 causing the RPP to hang, recovered by ESM Takeover. The report does not separate which of the two devices latched",
+          "source_quotes": [
+            {"quote": "In this series of tests, an LET (37.1) and fluence (>1E5 particles per cm2) was chosen to ensure that this condition occurred.", "page": 20},
+            {"quote": "Latchup of 80386 or 80387 | RPP \"HUNG\" w/o event message | ESM Takeover", "page": 20}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "No cross-section is reported for the 80387; only the fluence to upset (~1E5 /cm2) at LET 11.4.",
+        "The latchup entry is shared between the 80386 and 80387 in the source and is recorded on both parts; the source does not attribute it to one device.",
+        "System-level test running flight software, so results are utilization-dependent, not static-mode device data.",
+        "Date code 'TBS' in the document; left null."
+      ],
+      "notes": "Predicted rate 0.02 upsets per 3-year SAMPEX mission (1900 bits per device). Only NORMAL and SEDS diagnostic modes were exercised for this DUT (no BOOT TALK)."
+    },
+    {
+      "part_number": "82380",
+      "manufacturer": "Intel",
+      "function": "DMA controller and multiperipheral",
+      "technology": "CHMOSIII/epi, 164-pin CQFP",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 11.4,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Cl ion, LET 11.4 MeVcm2/mg, normal incidence. NORMAL mode fluence to upset ~9E3 /cm2 (DPU interface stopped, RPP hung, GSE lost TLM lock); BOOT TALK mode ~1E4 to ~5E4 /cm2",
+          "source_quotes": [
+            {"quote": "82380   NORM   1   11.4   ~9E3   DPU I/F STOPPED WORKING   COLD START", "page": 21},
+            {"quote": "82380   BOOT TALK   2   11.4   ~5E4, ~1.5E4   RPP \"HUNG\" W/O EVENT MESSAGES", "page": 21},
+            {"quote": "82380 | Any 82380 SW Task Stopped (TLM, DPU, etc...) | Ground Commands to restart task", "page": 19}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "No cross-section reported; only fluences to upset at a single LET.",
+        "No latchup testing is reported for the 82380 (the microlatchup discussion covers only the 80386 and 80387).",
+        "System-level test running flight software; results are utilization-dependent.",
+        "Date code 'TBS' in the document; left null."
+      ],
+      "notes": "Predicted rate 0.13 upsets per 3-year SAMPEX mission (900 bits per device). Failures ranged from a stopped software task (recoverable by ground command) to an RPP hang requiring watchdog/ESM Takeover, and one case requiring a cold start."
+    },
+    {
+      "part_number": "Bus Control ASIC",
+      "manufacturer": "Matra MHS (designed by Fairchild Space Company)",
+      "function": "Bus Control ASIC: EDAC for the solid state memory, read/write functions, interrupt and I/O, wait-state generator, clock and timing",
+      "technology": "CMOS/epi, 160-pin CQFP",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 8.0,
+          "saturated_xs_cm2": 1.51e-05,
+          "xs_basis": "cm2/device, averaged over all runs at each LET that saw SEUs (Figure 7)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Heavy ion at normal incidence, flux 1E3 to 1E5 /cm2/s, LET points 7.76, 8.76, 11.4 and 26.5 MeVcm2/mg. RPP ETU running SEDS flight software in NORMAL and BOOT TALK modes; the RPP was reconfigured to put this ASIC (on the far side of the processor card) into the beam",
+          "source_quotes": [
+            {"quote": "From this figure, the LET Threshold is approximately 8 with a saturation cross section of 1.51e-5 cm2 per device.", "page": 24},
+            {"quote": "Figure 7 is a graph of the device cross section (averaged for all runs at that LET value that saw SEUs) versus LET values.", "page": 24},
+            {"quote": "NORM   1   11.4   1.2E5   COLD RESTART W/O ANY MESSAGES", "page": 22}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 7.76,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Five NORMAL-mode runs at LET 7.76 to fluences of 1E6-3E7 /cm2 saw no SEUs, and five runs at LET 8.76 to 2-3E7 /cm2 also saw none; other runs at the same two LETs did produce general protection exceptions, so the threshold sits near 8 and the response is marginal there",
+          "source_quotes": [
+            {"quote": "NORM   5   7.76   1E6-3E7   NO SEUS SEEN", "page": 23},
+            {"quote": "NORM   5   8.76   2-3E7   NO SEUS SEEN", "page": 23},
+            {"quote": "NORM   2   7.76   3E6-1E7   GENERAL PROTECTION EXCEPTION   -RPP WATCHDOG", "page": 23}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The saturation cross-section and threshold are read from a hand-drawn log-log plot (Figure 7, page 25) that is annotated 'LET_TH ~ 8' and 'Saturation Device Crossection = 1.51E-5 cm2'; the narrative repeats both numbers, so they are recorded, but they are graphical fits, not tabulated measurements.",
+        "Same-LET runs both with and without SEUs at 7.76 and 8.76 MeVcm2/mg; the threshold is therefore approximate.",
+        "The predicted mission rate is given only jointly for the two Matra ASICs as '0.002 to ~0.3' upsets per mission at 5000 bits each, without separating Bus Control from Serial Control.",
+        "Prior heritage: a Matra MHS SRAM built on the same process with slightly different design rules showed an LET upset threshold of < 5 (LaBel, 'Single Event Latchup Test Report for Two Matra ASICs', 1 November 1991); that is a different device.",
+        "Date code 'TBS'; single device tested."
+      ],
+      "notes": "Observed system effects: cold restart without messages, general protection exceptions, RPP hang, multiple exceptions requiring ~10 warm restarts followed by a cold restart, and non-flight debug-port interface failures. All were recoverable by watchdog, ESM Takeover, warm restart, ground command or cold start."
+    },
+    {
+      "part_number": "Serial Control ASIC",
+      "manufacturer": "Matra MHS (designed by Fairchild Space Company)",
+      "function": "Serial Control ASIC: serial communication interface to the science Data Processing Unit and to the downlink telemetry hardware",
+      "technology": "CMOS/epi, 160-pin CQFP",
+      "lot_date_code": null,
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 4.5,
+          "saturated_xs_cm2": 3.6e-05,
+          "xs_basis": "cm2/device; the report states the saturation cross-section is GREATER than 3.6E-5, i.e. saturation was not reached (Figure 8)",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Heavy ion at normal incidence, flux 1E3 to 1E5 /cm2/s, LET points 3.38, 5.47, 7.74 and 11.4 MeVcm2/mg. SEDS diagnostic and NORMAL modes; failures seen as loopback failures, GSE loss of telemetry lock, HSS input failure and RPP hang",
+          "source_quotes": [
+            {"quote": "Figure 8 is a similar graph for the SC ASIC. Its threshold is near 4.5 with a saturation cross section >3.6e-5 cm2 per device.", "page": 24},
+            {"quote": "SEDS   4   5.47   2-6E6   FAILED LOOPBACK   REBOOT", "page": 22},
+            {"quote": "NORM   1   11.4   ~4.4E4   -GSE LOST TLM LOCK, -HSS INPUT FAILURE", "page": 22}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 3.38,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Three SEDS-mode runs at LET 3.38 MeVcm2/mg to fluences of 1E7-4E7 /cm2 produced no SEUs, bounding the threshold above 3.38 (the graphical fit puts it near 4.5)",
+          "source_quotes": [
+            {"quote": "SEDS   3   3.38   1-4E7   NO SEUS SEEN   -", "page": 22}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Saturation cross-section is stated as a lower bound ('>3.6e-5 cm2 per device') on a hand-drawn plot (Figure 8, page 26) annotated 'LET_TH ~ 4.5'; the value 3.6E-5 is recorded with that caveat since the schema has no greater-than cross-section bound.",
+        "The predicted mission rate is given only jointly for the two Matra ASICs ('0.002 to ~0.3' upsets per mission, 5000 bits each).",
+        "Prior heritage: a Matra MHS SRAM on the same process with slightly different design rules showed an LET upset threshold of < 5 (LaBel, 1 November 1991); a different device.",
+        "Date code 'TBS'; single device tested.",
+        "Page numbers cited are PDF page numbers; printed page numbers are 9 lower (e.g. PDF 24 is printed page 15)."
+      ],
+      "notes": "Error signatures included failed loopback (recovered by reboot), GSE loss of telemetry lock and HSS input failure (recovered by ground commands cycling TLM/HSS), and RPP hang. Consistently the lowest-threshold device on the processor card."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "System-level SEE test of an assembled flight-computer engineering test unit rather than a device-level characterization: cross-sections are system-observable upset cross-sections under flight software, LET thresholds were not swept for the three Intel devices, and only one specimen of each device existed on the single RPP ETU.",
+      "No TID or displacement damage data in this document.",
+      "Ion table (PDF page 5) lists Cl 214 MeV LET 11.3 and Br 289 MeV LET 37.1; a second Cl tune (189 MeV, LET 11.3) was used for the ASIC/SRAM system test, and Ni, Si and F ions were added for ASIC cross-section and threshold determination but their LET values appear only in the run tables (3.38, 5.47, 7.74, 7.76, 8.76, 26.5)."
+    ],
+    "parts_claimed_by_index": 5
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-045.pdf",
+    "title": "Radiation Report on AD7821 (Analog Devices) (LDC 9727)",
+    "date": "2000-01-07",
+    "document_number": "PPM-99-045",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "AD7821TQ/883B",
+      "manufacturer": "Analog Devices",
+      "function": "LC2MOS High Speed, µP Compatible 8-Bit ADC with Track/Hold Function",
+      "technology": "LC2MOS",
+      "lot_date_code": "9727",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": 50.0,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All parameters, all four operating modes; biased, VDD = +5.0 V",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.04,
+          "dose_rate_range_rad_s": [0.021, 0.132],
+          "annealing": "25C under bias, 168 h",
+          "source_quotes": [
+            {
+              "quote": "All parts passed all tests up to 30kRads. After the 50kRad irradiation, four parts had one Missing Code in all four Modes. One part marginally exceeded the specification limit for INL.",
+              "page": 1
+            },
+            {
+              "quote": "Average Dose Rate = 50,000 RADS/313 HOURS=159.7 RADS/HOUR=0.04RADS/SEC",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Missing Codes, Read Mode and all three Write-Read Modes; 4 of 8 parts (SN 4, 6, 7, 9) had one Missing Code",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.04,
+          "dose_rate_range_rad_s": [0.021, 0.132],
+          "annealing": "25C under bias, 168 h; partial recovery — SN 4 still had Missing Code in W-R Modes 2 and 3, SN 6 in W-R Mode 3, SN 9 in RD and W-R Modes 1 and 3",
+          "source_quotes": [
+            {
+              "quote": "After the 50kRad irradiation, SN's 4, 6, 7, and 9 had one Missing Code in RD Mode and all three WR-RD Modes.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "failed_at",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "INL, Write-Read Mode 1, vs 1.00 lsb spec limit; 1 of 8 parts (SN 6) read 1.01 lsb",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.04,
+          "dose_rate_range_rad_s": [0.021, 0.132],
+          "annealing": "25C under bias, 168 h; SN 6 recovered in INL",
+          "source_quotes": [
+            {
+              "quote": "SN 6 marginally exceeded the specification limit of 1.00lsb for INL WR-RD Mode 1 with a reading of 1.01lsb. All parts passed all other tests.",
+              "page": 1
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Per-step dose rates stated as 0.076-0.476 kRads/hour; dose_rate_range_rad_s converted to rad/s (0.021-0.132). Average rate 0.04 rad/s stated directly.",
+        "HST/COS TID requirement of 10 kRads (RDM = 5) is a program requirement, not a measured tolerance; not recorded in tid[].",
+        "Spec limits are manufacturer's pre-irradiation data-sheet limits; no post-irradiation limits or hardness guarantee were provided."
+      ],
+      "notes": "Radiation-sensitive parameters identified by the report: Missing Codes (all modes), INL (Write-Read Mode 1). IDD, Power_Cons and Conversion Time drifted monotonically downward but stayed in spec."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

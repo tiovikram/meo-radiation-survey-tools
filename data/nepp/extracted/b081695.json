@@ -1,0 +1,126 @@
+{
+  "document": {
+    "reference": "b081695.pdf",
+    "title": "Single Event Effect Test Report for FLASH EEPROMs at GSFC Test Trip to BNL",
+    "date": "1995-10-27",
+    "document_number": "b081695",
+    "authors": ["Kenneth A. LaBel", "Christina Seidleck"],
+    "test_facility": "Brookhaven National Laboratory Single Event Upset Test Facility (SEUTF), dual Tandem Van de Graaff",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "E28F016SB",
+      "manufacturer": "Space Electronics Inc. (SEI) package with Intel die",
+      "function": "16 Mbit (1M x 16) Flash EEPROM",
+      "technology": "CMOS",
+      "lot_date_code": "1994",
+      "sample_size": null,
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 26.2,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "SEL threshold bracketed between LET 26.2 (Ni-58 at normal incidence, no latchup) and 29.9 MeV*cm2/mg (first latchup observed). Observed in all test modes. Vcc 5 V, SEL current trip set at 40 mA, nominal 25 C, delidded parts. Upper edge of the bracket = 29.9.",
+          "source_quotes": [
+            {"quote": "SEL was observed on all test modes starting at LETs of between 26.2 and 29.9 (first observed).", "page": 3},
+            {"quote": "SEL LETth is defined as the maximum LET value at which no latchup occurs at a fluence of 1E6 particles/cm2.", "page": 1},
+            {"quote": "This device, from SEI, is a 16 Mbit (1Mx16) EEPROM, Nominal Vcc/Icc for this device (standby/operating mode) is 5V/1-5 mA . SEL current was set at 40 mA.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-06,
+          "xs_at_let_mev_cm2_mg": 59.9,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "SEL was not observed on every test run at LETs >= 29.9, so the latchup cross-section at the maximum tested LET is bounded to less than 1e-6 cm2 per device. This is a no-event/upper-limit value, not a measurement.",
+          "source_quotes": [
+            {"quote": "SEL was not observed on every test run at LETs =>29.9, hence cross-section at max tested LET (59.9) is < 1E-6cm2 per device. This portends a low predicted SEL rate for most spacecraft.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 9.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Control errors on WRITE mode tests: threshold bracketed between LET 9 (no errors) and 11.4 MeV*cm2/mg (first observed, Cl-35 at normal incidence). The device was either not completely written to, or blocks of errors occurred due to an incorrect internal pointer - a control/functional-interrupt error rather than a data bit flip. Upper edge of the bracket = 11.4.",
+          "source_quotes": [
+            {"quote": "Control SEUs were observed on write mode tests staring at LETs between 9 and 11.4 (first observed). When this error occured, the device was not completely written to or blocks of errors occur due to an incorrect pointer inside the device. No other data SEUs were observed for write mode.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Data bit flips in read and static (cell storage) modes: seen on only 2 of more than 20 runs (1 read, 1 static), too few for statistics, and possibly attributable to test setup noise. No threshold or cross-section can be assigned. The cell storage mechanism is not expected to upset.",
+          "source_quotes": [
+            {"quote": "Sporadic data errors (i.e., bitflips) were seen on only 2 other test runs (1 on read mode, 1 on static mode) out of >20. With such few examples occuring, no statistical data is available. However, data errors may be attributable to test setup noise and may not be directly related to the ion beam. The cell storage mechanism is not expected to upset. No other SEUs were noted on read or static mode.", "page": 3}
+          ]
+        }
+      ],
+      "tid": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Maximum tested LET is stated inconsistently: the results text says 'max tested LET (59.9)' while the ion table gives I-127 at 59.7 MeV*cm2/mg at 0 degrees. Recorded 59.9 as printed alongside the cross-section limit.",
+        "Latchup was intermittent above threshold ('SEL was not observed on every test run at LETs >= 29.9'), which is why the report expresses the high-LET result as a cross-section limit rather than a measured cross-section.",
+        "The bit-error counter test hardware failed partway through testing, so only byte errors are discussed. Bits-in-error data is therefore missing.",
+        "LET 29.9 does not appear in the normal-incidence ion table (Ni-58 = 26.2, Br-79 = 36.5); it corresponds to Ni-58 tilted to a shallow angle. Only shallow angles (~30 deg) could be used because of package shadowing.",
+        "Sample size is not stated for this device; the methods section says 'Two to three samples are typically used for testing'."
+      ],
+      "notes": "Test dates 16-18 August 1995. Delidded parts to meet beam penetration limits. Flash EEPROM modes tested: static/cell storage, read only, write only, with a checkerboard pattern. Ion set: Si-28 LET 7.9, Cl-35 11.4, Ni-58 26.2, Br-79 36.5, I-127 59.7 MeV*cm2/mg at normal incidence, with additional effective LETs from tilt. Categorisation: Category 2 if used as a read-only device in flight; Category 3 if used as a read-write device (reasonably high SEL threshold but potential for control errors)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

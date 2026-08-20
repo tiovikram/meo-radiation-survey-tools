@@ -1,0 +1,1011 @@
+{
+  "document": {
+    "reference": "b072994.pdf",
+    "title": "Single Event Effect Test Report for GSFC Test Trip to BNL, Test Dates: July 29-Aug 1, 1994, Version 1.0",
+    "date": "1994-10-06",
+    "document_number": null,
+    "authors": ["Kenneth A. LaBel", "Christina Seidleck"],
+    "test_facility": "Brookhaven National Laboratories (BNL) Single Event Upset Test Facility (SEUTF), dual Tandem Van De Graaff accelerator; ions C/F/Cl/Ni/I/Au at LET 1.46-81.2 MeV*cm2/mg at 0 deg, higher effective LET by tilting; nominal 25 C",
+    "modality": "text",
+    "pages": 15
+  },
+  "parts": [
+    {
+      "part_number": "DAC08AQ",
+      "manufacturer": "PMI",
+      "function": "8 bit digital-to-analog converter with dual complementary true-current outputs",
+      "technology": "Bipolar",
+      "lot_date_code": "9220A",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 3.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 0.019,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "DUT operated in-step with a reference device; DUT output converted to voltage via LF347 (+/-10V range); any variance > 50mA counted as an SEU; nominal device current 6 mA, latchup current set at 8 mA",
+          "source_quotes": [
+            {"quote": "Figure 8 shows the SEU cross section per device versus the test LET value for all DUTs. SEU LETth was experimentally found to be ~3.5 with a maximum saturation cross section of 1.9E-02cm2.", "page": 7},
+            {"quote": "The saturation cross section of the device is the point at which the cross section curve becomes asymptotic.", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "nominal device current 6 mA, latchup current set at 8 mA",
+          "source_quotes": [
+            {"quote": "The device did not latchup for LET values up to 80.", "page": 7}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "the document defines LETth as the maximum LET at which no errors are seen at a fluence of 1.00E07 particles/cm2 (SEU LETth as the minimum LET to cause an effect at that fluence); the ~3.5 value is a narrative estimate ('~')",
+        "Figure 8 (SEU cross section vs LET) is a heavily degraded scan; individual data points could not be resolved, so no additional per-LET cross sections were read from it"
+      ],
+      "notes": "Tested for both SEU and SEL. The stated 1.9E-02 cm2/device is described by the report as the maximum saturation cross section, and the report explicitly defines saturation as the asymptote of the cross-section curve, so it is recorded in saturated_xs_cm2."
+    },
+    {
+      "part_number": "AHE2815DF/CH-SLV",
+      "manufacturer": "Advanced Analog",
+      "function": "DC-DC power converter, 28V/350mA input, 15V/375mA output",
+      "technology": null,
+      "lot_date_code": "9345",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "provenance": "measured",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 35.0,
+          "let_threshold_upper_mev_cm2_mg": 59.6,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "bottom portion of the IC irradiated separately; glitch errors (output discrepancy vs reference lasting less than 1 microsecond)",
+          "source_quotes": [
+            {"quote": "In Figure 9, the bottom of the device, the types of errors that occurred were glitch and solid state. The SEU threshold for both types of errors is between LET values of 35 and 59.6. No destructive errors were seen on the bottom part of the device.", "page": 8},
+            {"quote": "Glitch errors were counted from the time a discrepency in reference and DUT outputs occurred until such a time as the outputs again matched (errors less than 1 microsecond).", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 35.0,
+          "let_threshold_upper_mev_cm2_mg": 59.6,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "bottom portion of the IC irradiated separately; steady-state (solid state) errors, i.e. reference/DUT output discrepancies lasting longer than 1 microsecond at a 1 MHz/second sampling rate",
+          "source_quotes": [
+            {"quote": "In Figure 9, the bottom of the device, the types of errors that occurred were glitch and solid state. The SEU threshold for both types of errors is between LET values of 35 and 59.6. No destructive errors were seen on the bottom part of the device.", "page": 8},
+            {"quote": "Steady state errors were discrepencies counted between reference and DUT outputs at a 1MHz/second sampling rate (i.e., errors lasting longer than 1 microsecond).", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "provenance": "measured",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 20.0,
+          "let_threshold_upper_mev_cm2_mg": 26.6,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "top portion of the IC irradiated separately; PM (power MOSFET) errors - nondestructive nonfunctional mode requiring a power reset, DUT consumption dropping from a nominal 350 mA to 110-125 mA",
+          "source_quotes": [
+            {"quote": "In Figure 10, the top of the device, PM and destructive errors were seen. The SEU threshold for PM errors was between the LET values 20 and 26.6.", "page": 8},
+            {"quote": "A final error counter was used when the device went into a nonfunctional mode (nondestructive). Errors of this nature were thought to be due to the power MOSFET (PM errors) getting switched \"off\" from an \"on\" position and required a power reset to again function normally. During this condition, DUT power consumption dropped from a nominal 350 mA to between 110-125 mA depending on the DUT sample tested.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEGR",
+          "provenance": "measured",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 59.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "top portion of the IC; destructive high-current condition thought to be gate rupture, seen on a single DUT sample only and not reproduced on the other samples",
+          "source_quotes": [
+            {"quote": "A destructive condition thought to be gate rupture was seen at an LET of 59.6 on a single DUT sample. This condition was not seen on the other DUT samples. An analysis by the vendor of the device is currently being performed.", "page": 8},
+            {"quote": "Destructive errors indicated high current conditions (SEL).", "page": 7}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "the document counts the destructive high-current condition under an error class it labels SEL, but describes the observed event as gate rupture; recorded as SEGR per the stated failure mechanism - the SEL/SEGR labels are alternative readings of the SAME single event, not two independent findings",
+        "no cross sections could be read from Figures 9 and 10: the scans are degraded to the point that individual plotted points are unresolvable on the log axis",
+        "the report calls all four error classes 'SEUs'; glitch/steady-state/PM classes mapped to SET/SEU/SEFI by their described signatures"
+      ],
+      "notes": "Because of beam-diameter constraints the top and bottom portions of the IC were irradiated separately, so the top and bottom results are separate conditions and must not be merged. The summary places this device in Category 4 (not recommended for usage in any spaceflight applications) because it showed four separate types of SEE."
+    },
+    {
+      "part_number": "70V25",
+      "manufacturer": "IDT",
+      "function": "16 bit-wide dual-port SRAM",
+      "technology": "CMOS",
+      "lot_date_code": "V5784?",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 3.46,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 5.0e-07,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "static mode (written before irradiation, read after), checkerboard pattern",
+          "source_quotes": [
+            {"quote": "Figure 11 shows the SEU cross section per bit versus the test LET for static (using the checkerboard pattern) versus dynamic mode (using the toggle pattern). As shown, though the static shows a slightly higher cross section, both modes displayed a similar SEU LETth of < 3.46 with a maximum saturation cross section of 5E-07 cm2/bit.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 3.46,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 5.0e-07,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "dynamic mode (written to / read from simultaneously during irradiation), toggle (AC) pattern",
+          "source_quotes": [
+            {"quote": "Figure 11 shows the SEU cross section per bit versus the test LET for static (using the checkerboard pattern) versus dynamic mode (using the toggle pattern). As shown, though the static shows a slightly higher cross section, both modes displayed a similar SEU LETth of < 3.46 with a maximum saturation cross section of 5E-07 cm2/bit.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 3.46,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 5.0e-07,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "static mode, all 0s / all 1s / checkerboard patterns; no pattern dependency observed",
+          "source_quotes": [
+            {"quote": "Figure 12 shows the SEU cross section per bit versus the test LET for static mode using patterns of all 0s, all 1s, and the checkerboard. As shown, no pattern dependency exists for this mode with an LET SEUth < 3.46 and a maximum saturation cross section of 5E-07cm2/bit.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "all test modes and patterns",
+          "source_quotes": [
+            {"quote": "No latchup was seen at any time for this device for LETs up to 80.", "page": 9},
+            {"quote": "No destructive conditions were seen during testing.", "page": 9}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "the ion table lists the F LET as 3.45 MeV*cm2/mg at 0 deg but the 70V25 narrative quotes the same lowest tested point as 3.46",
+        "Figure 13 (multiple-upset histogram) and Figure 14 (NRL equilibrium test, addresses in error vs fluence) contain numeric data but are too degraded to read reliably; only the narrative 5-10% multiple-upset figure is captured, in notes"
+      ],
+      "notes": "Between 5 and 10% of the events seen per test run were multiple-bit upsets per word in static mode with no pattern dependency; dynamic mode showed only a sporadic double bit error (2 in 40 test runs). The report attributes the static/dynamic difference partly to the longer dwell time of an uncorrected upset in static mode. An equilibrium test (Figure 14) was also run for the Naval Research Laboratory. Summary places the device in Category 3 (needs EDAC or parity depending on usage)."
+    },
+    {
+      "part_number": "KM44C4000AJ-7",
+      "manufacturer": "Samsung",
+      "function": "16 Mbit (4M x 4) DRAM",
+      "technology": "CMOS",
+      "lot_date_code": "408Y",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.46,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.7e-07,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "5V supply, nominal Icc 14 mA, latchup current 100 mA; dynamic mode only (read/write during irradiation), 4K refresh cycle; checkerboard pattern for the majority of runs, some all-0 and all-1 runs; no pattern sensitivity and no multiple upsets in a single word",
+          "source_quotes": [
+            {"quote": "As shown in Figure 15, errors were seen at the intitial LET utilized during this test (1.46). The SEU LETth < 1.46 with a saturation cross section per bit of 1.7E-07cm2/bit.", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "provenance": "measured",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 59.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "normal incidence, LET 59.6 (iodine); device goes into a test or standby mode and requires a reset or power reset to clear the condition",
+          "source_quotes": [
+            {"quote": "Stuck bits, as well as Single Event Functional Innterupts (SEFI) (device goes into a test or standby mode and requires a reset or power reset to clear condition) were seen starting at normal incidence with an LET of 59.6.", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "provenance": "measured",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 59.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "stuck bits, seen starting at normal incidence with an LET of 59.6; devices and stuck-bit addresses supplied to G. Swift (JPL) for analysis",
+          "source_quotes": [
+            {"quote": "Stuck bits, as well as Single Event Functional Innterupts (SEFI) (device goes into a test or standby mode and requires a reset or power reset to clear condition) were seen starting at normal incidence with an LET of 59.6.", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "5V supply, latchup current set at 100 mA; no LET value is given for the latchup-free statement",
+          "source_quotes": [
+            {"quote": "No latchup was seen at any time during testing.", "page": 12}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Figure 15 (KM44C4000AJ-7 SEU results) is marked '(graphic not available)' in the PDF, so no per-LET cross sections could be read",
+        "the SEL record has a null LET: the document says 'no latchup was seen at any time during testing' without naming the maximum LET reached for this device"
+      ],
+      "notes": "Test objectives were device characterization, an angular data set, and stuck-bit identification (JPL study by Gary Swift). Summary places the device in Category 3 (requires EDAC; slight stuck-bit and SEFI potential)."
+    },
+    {
+      "part_number": "TC5117400J-6",
+      "manufacturer": "Toshiba",
+      "function": "16 Mbit (4M x 4) DRAM",
+      "technology": "CMOS",
+      "lot_date_code": "Y60927",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "provenance": "measured",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.46,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 1.8e-07,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "5V supply, nominal Icc 18 mA, latchup current 100 mA; dynamic mode only (read/write during irradiation), 2K refresh cycle; checkerboard pattern for all runs",
+          "source_quotes": [
+            {"quote": "As shown in Figure 16, large numbers of errors were seen at the intitial LET utilized during this test (1.46). The SEU LETth < 1.46 with a saturation cross section per bit of 1.8E-07cm2/bit.", "page": 12}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "5V supply, latchup current set at 100 mA; no LET value is given for the latchup-free statement",
+          "source_quotes": [
+            {"quote": "No latchup, stuck bits or multiple upsets in a single word were seen at any time during testing.", "page": 12}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Figure 16 (TC5117400J-6 SEU results) is marked '(graphic not available)' in the PDF, so no per-LET cross sections could be read",
+        "the SEL record has a null LET: the document does not name the maximum LET reached for this device"
+      ],
+      "notes": "No stuck bits and no multiple upsets in a single word were seen, unlike the Samsung part. Summary places the device in Category 3 (requires EDAC) and notes it is more sensitive to bit flips than the KM44C4000AJ."
+    },
+    {
+      "part_number": "LM193",
+      "manufacturer": "National Semiconductor (NSC)",
+      "function": "Linear comparator",
+      "technology": "Bipolar",
+      "lot_date_code": "29344A",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 100.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "xs_at_let_cm2": 1.0e-06,
+          "xs_at_let_mev_cm2_mg": 100.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "5V supply, nominal Icc 0.4 mA, latchup current set at 1.5 mA; SEL testing only",
+          "source_quotes": [
+            {"quote": "No SEL was seen at the highest tested LET. Therefore, the SEL LETth is > 100 with a device cross section < 1.0E-06cm2/device.", "page": 12},
+            {"quote": "6. LM193H\n\nThis device is a linear comparator manufactured by National Semiconductor. During irradiation, this device was supplied with 5V and a nominal Icc of 0.4mA with a latchup current set at 1.5mA. Testing was performed for SEL only.", "page": 12}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "the results section heads this device 'LM193H' while the device table lists 'LM193' and the summary lists 'LM193'",
+        "the < 1.0E-06 cm2/device value is a no-event limiting cross section, consistent with the report's 1E7 particles/cm2 fluence criterion"
+      ],
+      "notes": "Category 1 device (recommended for usage in all spaceflight applications, SEL only). Tested for SEL only - no SEU data."
+    },
+    {
+      "part_number": "REF-02-373J",
+      "manufacturer": "PMI",
+      "function": "Linear voltage reference",
+      "technology": "Bipolar",
+      "lot_date_code": "Q8573944",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 100.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "xs_at_let_cm2": 1.0e-06,
+          "xs_at_let_mev_cm2_mg": 100.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "15V supply, nominal Icc 1.0 mA, latchup current set at 2.0 mA; SEL testing only",
+          "source_quotes": [
+            {"quote": "7. REF-02-373J\n\nThis device is a linear voltage reference manufactured by PMI. During irradiation, this device was supplied with 15V and a nominal Icc of 1.0mA with a latchup current set at 2.0mA. Testing was performed for SEL only.\n\nNo SEL was seen at the highest tested LET. Therefore, the SEL LETth is > 100 with a device cross section\n< 1.0E-06cm2/device.", "page": 13}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "index part number is 'REF-02'; the document uses 'REF-02-373J' in the device table and results, and 'REF-02' in the summary"
+      ],
+      "notes": "Category 1 device. Tested for SEL only."
+    },
+    {
+      "part_number": "SE5521F",
+      "manufacturer": "SGN",
+      "function": "Linear signal conditioner",
+      "technology": "Bipolar",
+      "lot_date_code": "812BD19-9401RD",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 100.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "xs_at_let_cm2": 1.0e-06,
+          "xs_at_let_mev_cm2_mg": 100.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "10V supply, nominal Icc 12.9 mA, latchup current set at 18.0 mA; SEL testing only",
+          "source_quotes": [
+            {"quote": "8. SE5521F\n\nThis device is a linear signal conditioner manufactured by SGN. During irradiation, this device was supplied with 10V and a nominal Icc of 12.9mA with a latchup current set at 18.0mA. Testing was performed for SEL only.\n\nNo SEL was seen at the highest tested LET. Therefore, the SEL LETth is > 100 with a device cross section\n< 1.0E-06cm2/device.", "page": 13}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Category 1 device (listed as 'SE5521' in the summary). Tested for SEL only."
+    },
+    {
+      "part_number": "PA10",
+      "manufacturer": "Apex",
+      "function": "Power linear operational amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "VE1009321",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 100.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "xs_at_let_cm2": 1.0e-06,
+          "xs_at_let_mev_cm2_mg": 100.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "+/-40V supply, nominal Icc +/-10 mA, latchup current set at 45 mA; SEL testing only",
+          "source_quotes": [
+            {"quote": "9. PA10\n\nThis device is a power linear op amp manufactured by Apex. During irradiation, this device was supplied with +/-40V and a nominal Icc of +/-10mA with a latchup current set at 45mA. Testing was performed for SEL only.\n\nNo SEL was seen at the highest tested LET. Therefore, the SEL LETth is >100 with a device cross section\n< 1.0E-06cm2/device.", "page": 13}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Icc fluctuations attributed to accumulated total dose were observed during the SEE runs, but no dose level is stated anywhere in the document, so no tid[] record could be created (incidental dose, unquantified)"
+      ],
+      "notes": "Category 1 device. 'Fluctuations on Icc were seen potentially due to total dose placed on the device. no device failures were seen.' (p. 13). The summary adds: 'We would also like to note that several of the linear device types showed total dose degradation (Icc fluctuations) during testing. No functional failures from this was seen, however.' (p. 15)."
+    },
+    {
+      "part_number": "LM158",
+      "manufacturer": "National Semiconductor (NSC)",
+      "function": "Linear operational amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": "AA0432458",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 100.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "xs_at_let_cm2": 1.0e-06,
+          "xs_at_let_mev_cm2_mg": 100.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "+/-12V supply, nominal Icc +/-10 mA, latchup current set at +/-25 mA; SEL testing only",
+          "source_quotes": [
+            {"quote": "10. LM158\n\nThis device is a linear op amp manufactured by National Semiconductor. During irradiation, this device was supplied with +/-12V and a nominal Icc of +/-10mA with a latchup current set at +/-25mA. Testing was performed for SEL only.\n\nNo SEL was seen at the highest tested LET. Therefore, the SEL LETth is >100 with a device cross section\n< 1.0E-06cm2/device.", "page": 13}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Category 1 device. Tested for SEL only."
+    },
+    {
+      "part_number": "SMP11",
+      "manufacturer": "PMI",
+      "function": "Linear operational amplifier (sample-and-hold family)",
+      "technology": "Bipolar / Super-Beta Transistors",
+      "lot_date_code": "085",
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "provenance": "measured",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": 81.9,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "greater_than",
+          "xs_at_let_cm2": 1.0e-04,
+          "xs_at_let_mev_cm2_mg": 81.9,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "+/-12V supply, nominal Icc +/-10 mA, latchup current set at +/-20 mA; SEL testing only; latchup was destructive - all three samples were non-functional post-irradiation",
+          "source_quotes": [
+            {"quote": "11. SMP11\n\nThis device is a linear op amp manufactured by PMI. During irradiation, this device was supplied with +/-12V and a nominal Icc of +/-10mA with a latchup current set at +/-20mA. Testing was performed for SEL only.\n\nNo SEL was seen on any runs up to an LET of 80.. SEL was seen with an SEL LETth of 81.9 with a device cross section >1.0E-04cm2/device. All three test samples of the device were no longer functional post-irradiation.", "page": 13}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "the document states the SEL LETth AS 81.9 while also saying no SEL occurred up to LET 80; recorded as bound 'between' (last pass 80, first fail 81.9). An alternative reading is a point value of 81.9",
+        "the >1.0E-04 cm2/device cross section is a lower limit ('>'), recorded with xs_bound 'greater_than'; saturation was not observed",
+        "the only device in this report where SEL was actually observed"
+      ],
+      "notes": "Category 2 device: the report says its SEL LETth is high enough that SEL rate predictions even for the worst case space environment are very small, but recommends mitigation of possible SEL occurrence. The SEL was destructive - all three test samples were non-functional after irradiation."
+    },
+    {
+      "part_number": "LM119",
+      "manufacturer": "National Semiconductor (NSC)",
+      "function": "Linear comparator",
+      "technology": "Bipolar",
+      "lot_date_code": "88305",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 110.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "xs_at_let_cm2": 1.0e-06,
+          "xs_at_let_mev_cm2_mg": 110.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "+5V supply, nominal Icc 4 mA, latchup current set at 10 mA; SEL testing only",
+          "source_quotes": [
+            {"quote": "12. LM119\n\nThis device is a linear comparator manufactured by National Semiconductor. During irradiation, this device was supplied with +5V and a nominal Icc of 4mA with a latchup current set at 10mA. Testing was performed for SEL only.", "page": 13},
+            {"quote": "No SEL was seen at the highest tested LET. Therefore, the SEL LETth is > 110 with a device cross section\n< 1.0E-06cm2/device.", "page": 14}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "LM119 does not appear in any of the four summary categories on page 15"
+      ],
+      "notes": "Tested for SEL only. The result statement continues onto PDF page 14."
+    },
+    {
+      "part_number": "OP97",
+      "manufacturer": "PMI",
+      "function": "Linear operational amplifier",
+      "technology": "Bipolar",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 110.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "xs_at_let_cm2": 1.0e-06,
+          "xs_at_let_mev_cm2_mg": 110.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "+5V supply, nominal Icc 0.3 mA, latchup current set at 10 mA; SEL testing only",
+          "source_quotes": [
+            {"quote": "13. OP97\n\nThis device is a linear op amp manufactured by PMI. During irradiation, this device was supplied with +5V and a nominal Icc of 0.3mA with a latchup current set at 10mA. Testing was performed for SEL only.\n\nNo SEL was seen at the highest tested LET. Therefore, the SEL LETth is > 110 with a device cross section\n< 1.0E-06cm2/device.", "page": 14}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "no date code is given for this part in the device table (the Date Code column is blank; 'Bipolar' appears under Date Code because of column drift in the text layer)"
+      ],
+      "notes": "Category 1 device. Tested for SEL only."
+    },
+    {
+      "part_number": "7820RP/372",
+      "manufacturer": "Space Electronics Inc (SEI)",
+      "function": "Analog-to-digital converter repackaged by Space Electronics Inc for use in their Radpak",
+      "technology": "LC2MOS",
+      "lot_date_code": "9234",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "xs_at_let_cm2": 1.0e-07,
+          "xs_at_let_mev_cm2_mg": 80.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "+5V supply, nominal Icc 6 mA, latchup current set at 20 mA; SEL testing only",
+          "source_quotes": [
+            {"quote": "14. 7820RP/372\n\nThis device is a ADC repackaged by Space Electronics Inc for use in their Radpak. During irradiation, this device was supplied with +5V and a nominal Icc of 6mA with a latchup current set at 20mA. Testing was performed for SEL only.\n\nNo SEL was seen at the highest tested LET. Therefore, the SEL LETth is > 80 with a device cross section\n< 1.0E-07cm2/device.", "page": 14}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "this part has both a lower LET bound (80 rather than 100/110) and a tighter limiting cross section (1.0E-07 rather than 1.0E-06) than the other SEL-only linear devices in the same report"
+      ],
+      "notes": "Category 1 device (listed as '7820RP' in the summary). Tested for SEL only."
+    },
+    {
+      "part_number": "LM136AH",
+      "manufacturer": "National Semiconductor (NSC)",
+      "function": "Voltage reference (described in the results section as a linear voltage regulator)",
+      "technology": "Bipolar",
+      "lot_date_code": "9320",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 110.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "xs_at_let_cm2": 1.0e-06,
+          "xs_at_let_mev_cm2_mg": 110.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "+5V supply, nominal Icc 1 mA, latchup current set at 15 mA; SEL testing only",
+          "source_quotes": [
+            {"quote": "15. LM136AH\n\nThis device is a linear voltage regulator manufactured by National Semiconductor. During irradiation, this device was supplied with +5V and a nominal Icc of 1mA with a latchup current set at 15mA. Testing was performed for SEL only.\n\nNo SEL was seen at the highest tested LET. Therefore, the SEL LETth is > 110 with a device cross section\n< 1.0E-06cm2/device.", "page": 14}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "index part number is 'LM136'; the document uses 'LM136AH'"
+      ],
+      "notes": "Category 1 device. Tested for SEL only."
+    },
+    {
+      "part_number": "AD565",
+      "manufacturer": "Analog Devices",
+      "function": "Digital-to-analog converter",
+      "technology": "CMOS",
+      "lot_date_code": "9145",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 110.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "xs_at_let_cm2": 1.0e-06,
+          "xs_at_let_mev_cm2_mg": 110.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "+/-12V supply, nominal Icc +4/-17 mA, latchup current set at +5/-20 mA; SEL testing only",
+          "source_quotes": [
+            {"quote": "16. AD565\n\nThis device is a DAC manufactured by Analog Devices. During irradiation, this device was supplied with +/-12V and a nominal Icc of +4/-17mA with a latchup current set at +5/-20mA. Testing was performed for SEL only.\n\nNo SEL was seen at the highest tested LET. Therefore, the SEL LETth is > 110 with a device cross section\n< 1.0E-06cm2/device.", "page": 14}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "the device table row reads 'AD565   Analog Dev. 9145   CMOS'; '9145' is read as the date code with 'Analog Dev.' as manufacturer"
+      ],
+      "notes": "Category 1 device. Tested for SEL only."
+    },
+    {
+      "part_number": "LM117H",
+      "manufacturer": "National Semiconductor (NSC)",
+      "function": "Linear voltage regulator",
+      "technology": "Bipolar",
+      "lot_date_code": "C92",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 110.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "xs_at_let_cm2": 1.0e-06,
+          "xs_at_let_mev_cm2_mg": 110.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "+5V supply, nominal Icc 3 mA, latchup current set at 25 mA; SEL testing only",
+          "source_quotes": [
+            {"quote": "17. LM117H\n\nThis device is a linear voltage regulator manufactured by National Semiconductor. During irradiation, this device was supplied with +5V and a nominal Icc of 3mA with a latchup current set at 25mA. Testing was performed for SEL only.\n\nNo SEL was seen at the highest tested LET. Therefore, the SEL LETth is > 110 with a device cross section\n< 1.0E-06cm2/device.", "page": 14}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [],
+      "notes": "Category 1 device. Tested for SEL only. (Total dose data on the same generic part type appears in a separate GSFC report, PPM-97-041, not in this document.)"
+    },
+    {
+      "part_number": "LM120H-12/883C",
+      "manufacturer": "National Semiconductor (NSC)",
+      "function": "Linear voltage regulator",
+      "technology": "Bipolar",
+      "lot_date_code": "H2C9327A",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "provenance": "measured",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 110.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "xs_at_let_cm2": 1.0e-06,
+          "xs_at_let_mev_cm2_mg": 110.0,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "+5V supply, nominal Icc 1.5 mA, latchup current set at 18 mA; SEL testing only",
+          "source_quotes": [
+            {"quote": "18. LM120H-12/883C", "page": 14},
+            {"quote": "This device is a linear voltage regulator manufactured by National Semiconductor. During irradiation, this device was supplied with +5V and a nominal Icc of 1.5mA with a latchup current set at 18mA. Testing was performed for SEL only.\n\nNo SEL was seen at the highest tested LET. Therefore, the SEL LETth is > 110 with a device cross section\n< 1.0E-06cm2/device.", "page": 15}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "index part number is 'LM120H'; the document uses 'LM120H-12/883C' in the table and results and 'LM120H' in the summary",
+        "the section heading is on PDF page 14 and its body/result on PDF page 15"
+      ],
+      "notes": "Category 1 device. Tested for SEL only."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "COVERAGE CHECK: the Section II device table (PDF p. 1) lists exactly 18 devices - LM193, REF-02-373J, SE5521F, AHE2815DF/CH-SLV, LM158, PA10, SMP11, LM119, OP97, DAC08AQ, 7820RP/372, LM136AH, AD565, LM117H, LM120H-12/883C, KM44C4000AJ-7, TC5117400J-6, 70V25. Section IV contains 18 numbered result subsections covering exactly the same 18 devices. All 18 are present in parts[]; count matches parts_claimed_by_index = 18.",
+      "The report gives no total ionizing dose measurements. Icc fluctuations attributed to accumulated dose are noted for PA10 and 'several of the linear device types' but no dose level is given anywhere, so tid[] is empty for every part.",
+      "Figures 8-14 are scanned plots of such poor quality that individual data points cannot be resolved on the log axes; no figure-derived cross sections were read (per the schema rule against reading a log axis that cannot be resolved). Figures 15 and 16 are marked '(graphic not available)' in the PDF itself.",
+      "SEL LETth values of 100 and 110 exceed the highest 0-degree ion LET in the beam table (Au, 81.2); the report obtains them by tilting the beam, but no per-device angle is stated.",
+      "Sample size is given only generically ('Two to three samples are typically used for testing'), so sample_size is null for all parts except SMP11, where the text states all three samples failed."
+    ],
+    "parts_claimed_by_index": 18
+  }
+}

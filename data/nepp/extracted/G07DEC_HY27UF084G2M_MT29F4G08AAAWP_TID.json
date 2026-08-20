@@ -1,0 +1,204 @@
+{
+  "document": {
+    "reference": "G07DEC_HY27UF084G2M_MT29F4G08AAAWP_TID.pdf",
+    "title": "Total Dose Test Report for Micron and Hynix 4G NAND Flash Nonvolatile Memory",
+    "date": "2008-01-22",
+    "document_number": "G07DEC_HY27UF084G2M_MT29F4G08AAAWP_TID",
+    "authors": ["Timothy R. Oldham", "Mark Friendlich"],
+    "test_facility": "Co-60 room-air source at NASA/GSFC, Pb/Al filter box, active air-ionization dosimetry, MIL-STD Test Method 1019.6",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "HY27UF084G2M",
+      "manufacturer": "Hynix",
+      "function": "4 Gbit NAND Flash nonvolatile memory (floating-gate NAND cell, serial organization, 4K blocks of 128Kx8 with 64 pages of 2Kx8)",
+      "technology": "CMOS",
+      "lot_date_code": "636A",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Read-only mode (DUT 2). Parts programmed with checkerboard (AA) and biased at 3.6 V DC during exposure, not actively exercised; read only between exposures. No errors beyond pre-existing bad blocks at 10 and 20 krad; at 30 krad DUT 2 showed three or four bad bits in multiple reads, both with and without cache. Bits were left undisturbed into the next exposure increment.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "dose_unit": "rad(SiO2)",
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "At the 10, 20, and 30 krad (SiO2) exposure levels, there were no errors in any device, in any test mode, except those identified in the bad blocks prior to irradiation, with one exception. At the 30 krad level, DUT 2 (Hynix read only) had three or four bad bits in multiple reads, both with and without cache. These bits were not reset immediately, but were left undisturbed for the next exposure increment.", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Read-only mode (DUT 2), data-retention errors. At 50 krad DUT 2 had 13,700 bad bits on the initial read; the count fell by 100-200 on each subsequent re-reading, indicating annealing. No difference between cache and non-cache mode except that cache measurements followed the non-cache reads and so allowed more annealing time. The DUT was then reset successfully and the exposure continued, so this is recoverable degradation, not a failure level.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "dose_unit": "rad(SiO2)",
+          "annealing": "In-situ room-temperature annealing observed between successive re-reads (bad-bit count falling by 100-200 per re-read); no formal anneal step was performed.",
+          "source_quotes": [
+            {"quote": "At the next data point, 50 krad (SiO2), DUT 2 had 13,700 bad bits initially. This number was reduced by 100-200 in each subsequent re-reading, indicating some annealing. There was no difference between cache and non-cache mode, except that the cache measurements were done after the non-cache reads, which allowed more time for annealing. This DUT was then reset successfully, and the exposure was continued.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Fully exercised mode (DUT 4): read, erase and write of four patterns (AA, 55, all ones, all zeroes) plus dynamic block-by-block mode between exposures. At 50 krad DUT 4 lost the ability to program consistently - it could erase to FF but the next programming step produced several tens of thousands to hundreds of thousands of errors, varying with pattern and appearing as randomly distributed incomplete writes. Judged failed and removed from the test.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "dose_unit": "rad(SiO2)",
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "However DUT 4 (Hynix, fully exercised) lost the ability to program consistently. It was judged to have failed, and was removed from the test. It could erase a pattern successfully, to FF, but the next programming step resulted in several tens of thousands of errors, to hundreds of thousands of errors. The exact number varied with the pattern, but the errors appeared to be incomplete writes, randomly distributed.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "between",
+          "failed_at_krad": 75.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Remaining Hynix DUTs (1, 2 read-only and 3 fully exercised). At 75 krad the remaining Hynix parts failed: the read-only parts each had a few hundred thousand errors which needed to be reset, and erase and write operations were not successful on any of the DUTs.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "dose_unit": "rad(SiO2)",
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "At the 75 krad (SiO2) data point, the remaining Hynix parts failed. The read only parts each had a few hundred thousand errors, which needed to be reset. But the erase and write operations were not successful on any of the DUTs.", "page": 5}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Dose-unit conflict: the per-part specification tables state 'Dose Levels (krad (Si))' and 'Target dose rate (rad (Si)/min)', but every result in Section V is stated in krad (SiO2). Results are recorded as printed with dose_unit 'rad(SiO2)'; no conversion was applied.",
+        "Dose rate: the specification tables give a target of 1200-1800 rad/min (20-30 rad/s) and Section III states the rate varies 'up to 30 rads/s'. Recorded as a 20-30 rad/s range; the conversion from rad/min is noted here.",
+        "Report date is printed as '22 Jan 2007' although the test dates are 26 Dec 2007 to 7 Jan 2008; the report year is evidently a typographical error for 2008. document.date recorded as 2008-01-22.",
+        "Dose levels planned were 10, 15, 20, 30, 40, 50, 60, 75, 100 krad then 50 krad steps; the results narrative reports only the 10, 20, 30, 50, 75, 100 and 150 krad points, so the 'last passing' level in each 'between' record is the last level the narrative explicitly reports as clean, not necessarily the last level actually irradiated.",
+        "failure_mode mapping: unrecoverable bit/block errors and loss of program/erase capability are recorded as 'functional'; resettable bit errors and isolated bad blocks that left the device operable are recorded as 'parametric'. The report itself does not use this distinction.",
+        "All DUTs had some bad blocks before irradiation (the parts allow up to 80 factory-marked bad blocks out of 4K), so error counts are relative to a pre-existing bad-block baseline.",
+        "Parts are believed to have been factory burned-in, so burn-in effects could not be controlled for."
+      ],
+      "notes": "5 devices procured (SN 1 control, SN 2-5 irradiated). DUTs 1 and 2 were Hynix read-only; DUTs 3 and 4 were Hynix fully exercised. Devices were programmed with checkerboard (AA) and held at 3.6 V DC (3.3 V nominal +10%) during exposure but not actively exercised. Overall the Hynix part fails between 50 and 75 krad(SiO2): write/erase capability is lost first (DUT 4 at 50 krad), read/retention integrity degrades from 30 krad and collapses by 75 krad. The Hynix part is clearly the softer of the two devices in this report."
+    },
+    {
+      "part_number": "MT29F4G08AAAWP",
+      "manufacturer": "Micron",
+      "function": "4 Gbit NAND Flash nonvolatile memory (floating-gate NAND cell, serial organization, 4K blocks of 128Kx8 with 64 pages of 2Kx8)",
+      "technology": "CMOS",
+      "lot_date_code": "0628",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Read-only mode (DUT 5), block-level failure. No errors beyond pre-existing bad blocks at 10, 20 and 30 krad; at 50 krad DUT 5 had one block that failed, apparently in all test modes. The rest of the circuit appeared fully functional and the test was continued with one additional bad block.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "dose_unit": "rad(SiO2)",
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Also at the 50 krad point, DUT 5 (Micron, read only) had one block that failed, apparently in all test modes. Since the rest of the circuit appeared to be fully functional, the test was continued with one (additional) bad block.", "page": 5},
+            {"quote": "At the 10, 20, and 30 krad (SiO2) exposure levels, there were no errors in any device, in any test mode, except those identified in the bad blocks prior to irradiation, with one exception.", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 75.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "All four Micron DUTs at 75 krad: still functional but with isolated block failures. Affected blocks could be written to zeroes successfully but not erased to ones. Read-only DUT 5 had two bad blocks and DUT 6 four bad blocks on the initial read (resettable except for the bad blocks); fully exercised DUT 7 had one bad block and DUT 8 two bad blocks.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "dose_unit": "rad(SiO2)",
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The Micron parts were still functional at this level, but they had isolated block failures. These blocks could be written to zeroes successfully, but not erased to ones. The two read-only devices had errors in the initial read operation, which appeared to be two bad blocks on DUT 5, and four bad blocks on DUT 6. These DUTs could be reset, except for the bad blocks. DUT 7 had one bad block, and DUT 8 had two bad blocks.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 75.0,
+          "bound": "between",
+          "failed_at_krad": 100.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Fully exercised mode (DUT 8). At 100 krad DUT 8 failed - the first Micron part to do so. In cache-read mode a watchdog error (chip-not-ready indication) occurred; in non-cache mode one of the two previously bad blocks appeared to have repaired itself but there were a few tens of thousands of other randomly distributed errors which could not be erased or programmed. Removed from the test.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "dose_unit": "rad(SiO2)",
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "DUT 8 failed, the first Micron part to do so. In the cache-read mode, there was a watchdog error—an indication of chip not ready. In the non-cache mode, one of the two previously bad blocks seemed to have repaired itself, but there were a few tens of thousands of other errors, randomly distributed. These could not be erased or programmed, so the DUT was considered to have failed. It was removed from the test.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "between",
+          "failed_at_krad": 150.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Read-only mode (DUTs 5 and 6). At 100 krad both had two bad blocks each but appeared otherwise fully functional. At 150 krad they had about 396,000 and 106,000 errors respectively on the initial read, of which about 105,000 could not be reset; both were considered failed and removed from the test.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "dose_unit": "rad(SiO2)",
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "At the 100 krad (SiO2), the two Micron read-only parts had two bad blocks, each, but they appeared otherwise, to be fully functional.", "page": 5},
+            {"quote": "At 150 krad (SiO2), the read only devices, DUTs 5 and 6, had about 396,000 and 106,000 errors, respectively, in the initial read. Of these, about 105,000 could not be reset, so the parts were considered to have failed, and they were removed from the test.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 150.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Fully exercised mode (DUT 7). Functional with one bad block in all test modes at 100 krad. At 150 krad DUT 7 had about 522,000 errors on the initial read but most were successfully reset and the part appeared fully functional except for one or two bad blocks (depending on the test). The bad blocks could have been screened out and the test continued, but testing was discontinued because continuing with only one part would not have been useful - so 150 krad is the highest level reached, not a failure level.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [20.0, 30.0],
+          "dose_unit": "rad(SiO2)",
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "DUT 7 also had about 522,000 errors in the initial read, but most of these were successfully reset. The part appeared to be fully functional, except that one or two blocks (depending on the test) appeared to be bad. These could have been screened out, and the test continued. However, this was not done, because it would not have been useful for only one part.", "page": 5},
+            {"quote": "DUT 7 had one bad block, in all test modes, but it was otherwise fully functional.", "page": 5}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Dose-unit conflict: the per-part specification tables state 'Dose Levels (krad (Si))' and 'Target dose rate (rad (Si)/min)', but every result in Section V is stated in krad (SiO2). Results are recorded as printed with dose_unit 'rad(SiO2)'; no conversion was applied.",
+        "Dose rate: specification target 1200-1800 rad/min (20-30 rad/s); Section III states the rate varies 'up to 30 rads/s'. Recorded as a 20-30 rad/s range; conversion from rad/min noted here.",
+        "Dose levels planned were 10, 15, 20, 30, 40, 50, 60, 75, 100 krad then 50 krad steps; the narrative reports only the 10, 20, 30, 50, 75, 100 and 150 krad points, so 'last passing' levels are the last levels explicitly reported clean.",
+        "failure_mode mapping: unrecoverable bit/block errors and loss of program/erase capability are recorded as 'functional'; resettable bit errors and isolated bad blocks that left the device operable are recorded as 'parametric'. The report itself does not use this distinction.",
+        "All DUTs had some bad blocks before irradiation, so error counts are relative to a pre-existing bad-block baseline.",
+        "The test ended at 150 krad(SiO2) by choice (only one surviving part), so no upper failure level exists for DUT 7."
+      ],
+      "notes": "5 devices procured (SN 1 control, SN 2-5 irradiated). DUTs 5 and 6 were Micron read-only; DUTs 7 and 8 were Micron fully exercised. Devices programmed with checkerboard (AA) and held at 3.6 V DC during exposure, not actively exercised. The Micron part is markedly harder than the Hynix part in the same campaign: first block failure at 50 krad(SiO2), first device failure at 100 krad(SiO2), and one fully exercised part still operable at 150 krad(SiO2). Read-only (retention) and fully exercised (program/erase) modes are distinct conditions and are kept as separate tid[] entries throughout."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "The document reports results in krad(SiO2) while its own specification tables are written in krad(Si); no conversion factor is given anywhere in the report. Every tid[] entry carries dose_unit 'rad(SiO2)' as printed. A reducer comparing these levels against rad(Si) tolerances must apply the SiO2-to-Si conversion itself."
+    ],
+    "parts_claimed_by_index": 2
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "document": {
+    "reference": "G05OCT_UC1825_TID.pdf",
+    "title": "Total Ionizing Dose Test Report: UC1825 High Speed Pulse Width Modulator (Unitrode)",
+    "date": "2005-12-19",
+    "document_number": "G05OCT_UC1825_TID_V2",
+    "authors": ["Stephen Buchner", "Jim Forney", "Hak Kim"],
+    "test_facility": "NASA/GSFC Co60 gamma ray source",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "UC1825",
+      "manufacturer": "Unitrode (Texas Instruments)",
+      "function": "High Speed Pulse Width Modulator",
+      "technology": "Bipolar",
+      "lot_date_code": "0303A",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "failed_at",
+          "failed_at_krad": 10.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Biased (see test circuit, 15 V supply); one of five irradiated parts suffered permanent damage",
+          "dose_rate_rad_s": 1.39,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Room temperature under bias, 160 h (after last exposure)",
+          "source_quotes": [
+            {"quote": "After 10 krad(Si) irradiation, one part suffered permanent damage and was no longer functional. The remaining four devices showed almost no changes in the critical parameters no significant degradation was observed in any part.", "page": 9},
+            {"quote": "Target dose rate (rad (Si)/sec)   5 krad(Si)/hr", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Biased; parameter: voltage reference Vref (spec 5.05 - 5.15 V); four of the surviving parts exceeded maximum Vref at 30 krad after being in spec at 20 krad",
+          "dose_rate_rad_s": 1.39,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Room temperature under bias, 160 h; devices still exceeded maximum Vref after anneal",
+          "source_quotes": [
+            {"quote": "After 20 krad(Si) irradiation, the remaining four devices were still within specifications with very little change.", "page": 9},
+            {"quote": "After 30 krad(Si) irradiation, four of the remaining part exceeded the maximum Vref. All other parameters were within specifications.", "page": 9},
+            {"quote": "After annealing, all five devices exceeded the maximum Vref. All other parameters were within specifications.", "page": 9}
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Biased; all parameters other than Vref remained within specification through the maximum tested dose of 100 krad(Si)",
+          "dose_rate_rad_s": 1.39,
+          "dose_rate_range_rad_s": null,
+          "annealing": "Room temperature under bias, 160 h",
+          "source_quotes": [
+            {"quote": "After 100 krad(Si) irradiation, all five devices exceeded the maximum Vref. All other parameters were within specifications.", "page": 9},
+            {"quote": "Dose Levels (krad (Si))    10, 20, 30, 50, 70, 100", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Dose rate contradiction: Table I gives 'Target dose rate (rad (Si)/sec) 5 krad(Si)/hr' (= 1.39 rad(Si)/s) while Section 3 states 'The target dose rate was 100 rads(Si)/s.' Table I value used (converted from 5 krad/hr); the 100 rad/s figure is the discrepancy.",
+        "Summary is internally inconsistent on sample count: one of five parts is said to have failed permanently at 10 krad, yet the 50/70/100 krad and post-anneal bullets each refer to 'all five devices'.",
+        "Post-anneal rows for Tables XI/XII list 'NA' for the irradiated DUTs in some tables."
+      ],
+      "notes": "5 parts irradiated under bias plus 1 control sample. Full part number 5962-87681012A, LCC package. Test performed October 2005."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Dose rate stated two different ways in the document; see part flags."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "document": {
+    "reference": "G2005_54ACTQ16244_TID.pdf",
+    "title": "Total Ionizing Dose Test: 54ACTQ16244, 16 Bit Buffer/Line Driver with Tri-State Outputs (National Semiconductor)",
+    "date": "2006-03-27",
+    "document_number": "G2005_54ACTQ16244_TID",
+    "authors": ["Jim Forney", "Hak Kim", "Stephen Buchner"],
+    "test_facility": "Co60 gamma cell, NASA-GSFC",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "54ACTQ16244",
+      "manufacturer": "National Semiconductor",
+      "function": "16-Bit Buffer/Line Driver with Tri-State Outputs",
+      "technology": "CMOS",
+      "lot_date_code": "0423",
+      "sample_size": 4,
+      "tid": [
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "biased Vdd = 5V, Vss = gnd, outputs floating, inputs grounded; all parameters (VOL, VOH, supply current, input bias current) within data-sheet specification",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 1.667,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Electrical parametric measurements were all within specifications after exposure to a total ionizing dose of 100 krad(Si).", "page": 5},
+            {"quote": "The parts were biased with Vdd = 5V, Vss = gnd, the outputs were left floating and the inputs were grounded. Total dose radiation levels were 1, 5, 10, 20, 40, 75 and 100 krad(Si), and the dose rate was approximately 100 rads(Si)/min.", "page": 3}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "dose_rate_rad_s converted from the stated 100 rads(Si)/min = 1.667 rad(Si)/s",
+        "exposure levels disagree between sections: Table I 'Exposure Levels: 0, 10, 20, 30, 50, 75, 100'; Section 3 text '1, 5, 10, 20, 40, 75 and 100 krad(Si)'; result tables III/IV/VI/VII list 0, 10, 30, 50, 75, 100 (Table III omits 75). Maximum level is 100 krad(Si) in all three.",
+        "sample count disagrees: Table I 'Quantity Tested: 5', radiation samples SN 1,2,3,4 and control SN 5 (i.e. 4 irradiated); Section 3 text says 'Five parts were irradiated and there was one control device'. sample_size set to 4 (the number of DUT columns in the result tables).",
+        "supply current rises from ~1.4e-10 A pre-rad to ~9.8e-3 A average at 100 krad(Si) but the report states this remains within the 1.6 mA/input specification; no separate failure level identified"
+      ],
+      "notes": "Full part number 5962-9561901QXA, 48-pin flat pack. Parametric measurements made by scanning Vin 0-5 V in 0.1 V steps and recording output voltage, input current and supply current. No pass/fail level was reached; the part passed at the highest level applied."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

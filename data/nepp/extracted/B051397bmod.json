@@ -1,0 +1,267 @@
+{
+  "document": {
+    "reference": "B051397bmod.pdf",
+    "title": "Single Event Effect Test Report on Heavy Ion Testing at Brookhaven National Laboratories, Test dates: 5/13-16/1997",
+    "date": "1997-05-27",
+    "document_number": "B051397bmod",
+    "authors": ["Amy K. Moran", "Kenneth A. LaBel"],
+    "test_facility": "Brookhaven National Laboratories (BNL) Single Event Upset Test Facility (SEUTF), twin Tandem Van de Graaff",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "7805LPRP",
+      "manufacturer": "SEI",
+      "function": "16-bit Analog-to-Digital Converter (with proprietary LPT latchup-protection circuit)",
+      "technology": null,
+      "lot_date_code": "9435",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.45,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Dynamic operation at 40 kHz, static 4.6 V input, 10 MSBs monitored (4.8 mV resolution out of 5 V), room temperature",
+          "source_quotes": [
+            {"quote": "Threshold for bit errors was below the lowest tested LET of 1.45, while threshold for SEL/long errors was 11.4.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 11.4,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Dynamic operation at 40 kHz, room temperature; latchups manifested as ~33 ms 'long errors' cleared non-destructively by the on-chip LPT overcurrent-protection circuit",
+          "source_quotes": [
+            {"quote": "Threshold for bit errors was below the lowest tested LET of 1.45, while threshold for SEL/long errors was 11.4.", "page": 5},
+            {"quote": "output miscompares with a reference device were counted as SEUs, along with \"long errors\" (of ~ 33ms, which were actually SELs that were cleared by the LPT).", "page": 3},
+            {"quote": "SEL LETth is defined as the maximum LET value at which no latchup occurs at a fluence of 1E7 particles/cm2.", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "The stated 'lowest tested LET of 1.45' is not in the document's ion table, whose lowest LET is 3.38 (F-19 at 0 deg); tilting can only raise effective LET. Value recorded as given but the ion producing it is unidentified.",
+        "No cross-sections or saturation cross-sections are given numerically for this device; only Figure 1 (a plot) is provided.",
+        "Per the document's own definition, SEL LETth is the maximum LET at which no latchup occurs, so 11.4 is the highest no-event LET rather than the lowest event LET."
+      ],
+      "notes": "Categorized as Category 2 (recommended for spaceflight, may require some SEE mitigation). Includes an older version of SEI's LPT circuit design to stop and recover from destructive/high-current latchup; the LPT worked adequately."
+    },
+    {
+      "part_number": "CLAy-31",
+      "manufacturer": "NSC",
+      "function": "RAM-based (RAM-programmable) FPGA",
+      "technology": null,
+      "lot_date_code": "F006E0920",
+      "sample_size": null,
+      "tid": [],
+      "see": [],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "No usable result reported: the document explicitly defers analysis and states the results disagree with prior SEE data."
+      ],
+      "notes": "Programmed with a 3022-stage shift register (3022 of 3136 registers, 96% utilization), operated at 1 MHz; retested to explore current jumps detected during previous testing. Document: 'Further analysis is required; test results did not agree with previous SEE data.' (page 5) and 'No recommendation will be made for the CLAy-31 FPGA at this time.' (page 7)."
+    },
+    {
+      "part_number": "FUGA15",
+      "manufacturer": "Sira",
+      "function": "CCD MOSFET driver",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 11.4,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Room temperature, dynamic operation; device tested for SEL only",
+          "source_quotes": [
+            {"quote": "This device was tested for SEL only. Threshold for SEL was between 11.4-12.", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Document gives the SEL threshold as a bracket, 'between 11.4-12'; the lower end (11.4, the highest no-latchup LET) is recorded.",
+        "Summary section calls the device 'FUGA16 CCD Driver' while the sample table and results section call it FUGA15."
+      ],
+      "notes": "Categorized as Category 3 (recommended for some spaceflight applications; very susceptible, requires extensive SEE mitigation or SEL recovery mode). No SEU testing performed."
+    },
+    {
+      "part_number": "AS58C1001SF-15EH",
+      "manufacturer": "Hitachi",
+      "function": "1 Mbit (32k x 8) EEPROM",
+      "technology": null,
+      "lot_date_code": "9646",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Static mode: device pre-loaded with a checkerboard pattern and checked after irradiation. No errors observed.",
+          "source_quotes": [
+            {"quote": "This device was tested in both static and write mode. No errors were seen in static mode.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 18.8,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Write/page mode: device erased prior to irradiation and programmed during irradiation, checkerboard pattern; byte and programming errors",
+          "source_quotes": [
+            {"quote": "In write mode, byte and programming errors were seen beginning at an LET of 18.8, and block errors beginning at an LET of 37.1.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 37.1,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Write/page mode; block errors (control errors)",
+          "source_quotes": [
+            {"quote": "In write mode, byte and programming errors were seen beginning at an LET of 18.8, and block errors beginning at an LET of 37.1.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 37.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Write/page mode; single hard error (permanent stuck bit), mapped around for the rest of the test",
+          "source_quotes": [
+            {"quote": "A single hard error - a stuck bit - occurred at LET 37; it was mapped around for the rest of the test. This type of hard error was not seen in previous testing of the device.", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Static-mode result has no stated maximum LET, so the no-error result cannot be bounded numerically; let_threshold left null.",
+        "Hard-error LET quoted as '37' in the narrative while the corresponding ion (Br-79) is listed at 37.1 in the ion table; recorded as 37.0 as written.",
+        "No cross-section values given numerically; only Figure 2 (a plot)."
+      ],
+      "notes": "Categorized as Category 2. Block errors treated as SEFI (control/block-level errors) per the schema's most-specific-effect rule."
+    },
+    {
+      "part_number": "1840RP",
+      "manufacturer": "SEI",
+      "function": "16-channel analog multiplexer",
+      "technology": null,
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 110.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "+5 V input, 16 channels cycled at 390.6 Hz revolving rate, window comparator with +/-10% (+/-0.5 V) margin, room temperature",
+          "source_quotes": [
+            {"quote": "No SEUs or SEL were seen on the 1840, up to a maximum tested LET of 110.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 110.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "+5 V input, 16 channels cycled at 390.6 Hz revolving rate, room temperature",
+          "source_quotes": [
+            {"quote": "No SEUs or SEL were seen on the 1840, up to a maximum tested LET of 110.", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "LET 110 exceeds the highest 0-degree ion LET in the table (Au-197 at 82.7); it was reached by tilting the beam (effective LET)."
+      ],
+      "notes": "Categorized as Category 1 (recommended for all spaceflight applications; relatively hard or immune to SEEs). SEU duration bins defined as short <10 us, medium 10-100 us, long >10 us (as printed; the 'long' bin definition is internally inconsistent, but no SEUs were observed so it is moot)."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 6 parts (1840RP, 7805LPRP, AS58C1001SF, CLAy-31, FUGA15, M67204EV-50); 5 parts extracted. M67204EV-50 does not appear anywhere in this document.",
+      "The test-sample table also lists ESN (Honeywell, Essential Services Node) and MG80486DX266 (Intel), but the document states 'ESN and MG80486DX266 results are discussed separately' and reports no results for them, so no parts[] entries were created.",
+      "Campaign-wide statements 'Two to three samples are typically used for testing' (page 3) and 'Three device samples were tested' (page 4) are not attributed to specific devices, so sample_size is left null for every part."
+    ],
+    "parts_claimed_by_index": 6
+  }
+}

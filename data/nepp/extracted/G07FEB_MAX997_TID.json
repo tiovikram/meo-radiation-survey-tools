@@ -1,0 +1,73 @@
+{
+  "document": {
+    "reference": "G07FEB_MAX997_TID.pdf",
+    "title": "MAX997 TID Test Report V2 - Ultra High Speed Comparator from Maxim",
+    "date": "2007-04-27",
+    "document_number": "G07FEB_MAX997_TID",
+    "authors": ["Anthony B. Sanders", "James Forney"],
+    "test_facility": "GSFC Co60 source (MIL-STD-883 Method 1019.6)",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "MAX997",
+      "manufacturer": "MAXIM",
+      "function": "Ultra-High Speed Voltage Comparator",
+      "technology": "CMOS",
+      "lot_date_code": "0531",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Biased at Vcc = +5 V with output ~5 V; supply current (Icc) and output saturation voltages (Voh, Vol) met all specifications through 30 krad(Si). Dose levels 5, 10, 15, 20, 30 krad(Si)",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The MAX997 meets all specifications for supply current and output saturation voltage up to a TID of 30krad (Si) except for input offset voltage which was out of spec before irradiation began.", "page": 7},
+            {"quote": "The dose levels were 5,10,15,20, and 30(Si), at a dose rate of approximately 0.02 rad (Si)/sec.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Input offset voltage (Voffset), biased at Vcc = +5 V. Parameter was already out of specification before irradiation, so no pass/fail level can be assigned; it drifted from ~2.5 mV to ~5 mV over the 30 krad(Si) exposure",
+          "dose_rate_rad_s": 0.02,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "The MAX997 meets all specifications for supply current and output saturation voltage up to a TID of 30krad (Si) except for input offset voltage which was out of spec before irradiation began. This offset voltage increased from 2.5mV to 5mV during exposures.", "page": 7}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Input offset voltage was already out of specification pre-irradiation; the ~2x drift (2.5 mV to 5 mV) is therefore recorded as characterised_to, not failed_at.",
+        "The MAX997 datasheet input offset voltage limit is +/-1.5 mV at 25 C (Vcc = 5 V) per the companion report T121408_MAX997; this report does not restate the limit.",
+        "The 30 krad(Si) data table has no Control DUT column (control device data missing at the final level).",
+        "Hysteresis increased from ~6-7 mV pre-rad to 8.0 mV at 30 krad(Si) on all four reported DUTs; no specification limit given.",
+        "Target dose rate 0.02 rad(Si)/s stated in Table I; 'approximately 0.02 rad (Si)/sec' in Section 3. No measured effective rate given."
+      ],
+      "notes": "Six devices total: five irradiated (SN 2-6), one control (SN 1). Measured parameters: IB, VOS, VOH, VOL, ICC, input-referred trip point and hysteresis, via HP4156B parametric analyzer."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Table I lists 'Quantity Tested: 5' and 'Serial Numbers of Radiation Samples: 2, 3, 4, 5, 6' plus one control, i.e. six parts. Section 3 states 'There were six devices. Five devices were exposed... one device was used as a control.' sample_size recorded as the five irradiated parts."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

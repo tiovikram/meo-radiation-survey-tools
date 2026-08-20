@@ -1,0 +1,310 @@
+{
+  "document": {
+    "reference": "I032706_MT29F2G08B.pdf",
+    "title": "Proton SEE Test Report for the MT29F2G08B Micron NAND Flash Memory",
+    "date": "2006-04-25",
+    "document_number": "I032706_MT29F2G08B",
+    "authors": ["Tim Oldham", "Ray Ladbury", "Hak Kim", "Mark Friendlich", "Melanie Berg"],
+    "test_facility": "Indiana University Cyclotron Facility (IUCF), 100 and 200 MeV protons",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "MT29F2G08B",
+      "manufacturer": "Micron",
+      "function": "2 Gbit NAND Flash memory",
+      "technology": "90 nm CMOS NAND Flash",
+      "lot_date_code": "0536",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 61.37,
+          "dose_unit": "rad(Si)",
+          "bound": "failed_at",
+          "failed_at_krad": 61.37,
+          "failure_mode": "functional",
+          "provenance": "incidental",
+          "condition": "Cumulative dose accumulated on DUT 5 during 200 MeV proton SEE runs (dynamic read/erase/write); part could no longer be written",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "54 5 erase/write    AA     200     0                             61.37                   it is not possible to write into it", "page": 4},
+            {"quote": "we did not run, perhaps part is dosed up, it is not possible to write into it", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 48.9,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "Cumulative dose on DUT 1 through the 200 MeV dynamic-read sequence; part still operating",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "38 1   dyn read     AA     200     0 5.90E+08 1.00E+11    5.90   48.90       58   5.8E-10", "page": 4}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 5.0e-12,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static (biased and unbiased) irradiation, all patterns, 200 MeV, run 34 fluence 2.00e11 p/cm2, zero errors",
+          "source_quotes": [
+            {"quote": "There were no static errors observed in any of tests, indicating that the individual bits were not flipped by the proton interactions.", "page": 4},
+            {"quote": "34 1    static      all1   200     0 6.30E+08 2.00E+11 11.95 25.15       0    0.00E+00 we increase the flux, board does not answer, tester hit by a neutron", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 1.0e-10,
+          "proton_energy_mev": 100.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static irradiation, 100 MeV, runs 20-22, fluence 1.00e10 p/cm2 each, zero errors",
+          "source_quotes": [
+            {"quote": "20 1    static      all0   100     0 4.00E+07 1.00E+10    1.00   1.00    0    0.00E+00", "page": 4},
+            {"quote": "22 1    static      all1   100     0 3.90E+07 1.00E+10    1.00   3.00    0    0.00E+00", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 9.0e-10,
+          "proton_xs_at_energy_mev": 100.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 100.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic read, checkerboard AA pattern, 100 MeV, DUT 1, run 24, fluence 1.00e10 p/cm2, 9 errors; errors were erroneous reads (bits not altered post-irradiation)",
+          "source_quotes": [
+            {"quote": "24 1   dyn read     AA     100     0 3.80E+07 1.00E+10    1.00   5.00    9    9.00E-10 checked after irradiation, no error", "page": 4},
+            {"quote": "In dynamic read tests, small numbers of errors were observed initially, but the bits were not altered, post-radiation. This means there were erroneous reads, due to something in the peripheral circuits.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 1.0e-10,
+          "proton_xs_at_energy_mev": 100.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 100.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic read/write, all-0 pattern, 100 MeV, DUT 1, run 26, fluence 1.00e10 p/cm2, 1 error",
+          "source_quotes": [
+            {"quote": "26 1    dyn r/w     all0   100     0 3.70E+07 1.00E+10    1.00   7.00    1    1.00E-10 number of errors to correct, counter is reset during the test, at each write?", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 1.0e-09,
+          "proton_xs_at_energy_mev": 100.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 100.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic read/erase/write, all-0 pattern, 100 MeV, DUT 1, run 31, fluence 1.00e10 p/cm2, 10 errors",
+          "source_quotes": [
+            {"quote": "31 1 erase/write    all0   100     0 4.40E+07 1.00E+10    1.00   12.00   10   1.00E-09", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 9.8e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic read, all-0 pattern, 200 MeV, DUT 2, run 39, fluence 2.00e11 p/cm2, 196 errors",
+          "source_quotes": [
+            {"quote": "39 2   dyn read     all0   200     0 5.60E+08 2.00E+11 11.96 11.96 196        9.8E-10", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 4.05e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic read, all-1 pattern, 200 MeV, DUT 2, run 40, fluence 2.00e11 p/cm2, 81 errors",
+          "source_quotes": [
+            {"quote": "40 2   dyn read     all1   200     0 5.40E+08 2.00E+11 11.96 23.92       81   4.05E-10", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 2.3e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic read/write, all-1 pattern, 200 MeV, DUT 2, run 41, fluence 2.00e11 p/cm2, 46 errors; errors did not disappear with power cycle but were cleared by erase",
+          "source_quotes": [
+            {"quote": "41 2    dyn r/w     all1   200     0 5.60E+08 2.00E+11 11.96 35.88       46   2.3E-10 check on the file for the error number, as before, errors do not disappear with power cycle, OK after erase", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 1.11e-08,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic read/erase/write, all-1 pattern, 200 MeV, DUT 3, run 46, fluence 2.00e11 p/cm2, 2212 errors at cumulative dose 28.61 krad(Si)",
+          "source_quotes": [
+            {"quote": "46 3    write       all1   200     0 6.30E+08 2.00E+11 11.96 28.61 2212 1.11E-08", "page": 4},
+            {"quote": "In all the dynamic test modes, the most significant errors, those with large numbers of simultaneous errors, occurred at high total dose. That is, the errors occurred near the limits of the technology, as determined in previous TID testing.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": 5.0e-12,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Room temperature (not worst case), VDD 3.3 V and 3.3V-10%, 100 and 200 MeV protons, runs to 2e11 p/cm2; Labview overcurrent monitor with automatic power shutdown",
+          "source_quotes": [
+            {"quote": "There was no latchup observed in any of the exposures, but the testing was all done at room temperature, so this was not a worst-case test.", "page": 4},
+            {"quote": "Fluence: All tests were run to (2 x 1011 p/cm2) or until destructive or functional events occurred.", "page": 1}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "limiting cross sections 5e-12 cm2 (200 MeV) and 1e-10 cm2 (100 MeV) are derived as 1/fluence from the quoted zero-event runs, per v2.7",
+        "the tid[] entries are dose accumulated during proton SEE runs, not a TID characterisation; the inability to write at 61.37 krad(Si) is the tester's inference ('perhaps part is dosed up'), not a controlled TID measurement",
+        "the run table contains #VALUE! entries for runs 37, 45, 49 and 53 where the error count was lost or the run was cancelled; no cross section extracted for those",
+        "runs 34, 36, 37, 43 and 49 are annotated as tester/board hits, i.e. the counting electronics itself was upset",
+        "no heavy-ion data in this report; the text notes heavy-ion testing was done elsewhere"
+      ],
+      "notes": "Five devices were tested. Cross sections are per device, computed by the report as errors/fluence. Approximate on-die LET is 0.006 MeV-cm2/mg for 100 MeV protons and 0.0036 for 200 MeV protons. The report categorises this part as Category 3."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Table II contains 35 runs; a representative record per test mode / pattern / energy is emitted rather than one record per run. Every emitted record quotes its own table row verbatim.",
+      "The report explicitly states additional TID testing is required; no controlled TID characterisation is reported here."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

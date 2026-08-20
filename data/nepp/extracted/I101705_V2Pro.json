@@ -1,0 +1,387 @@
+{
+  "document": {
+    "reference": "I101705_V2Pro.pdf",
+    "title": "Xilinx Virtex-II Pro PowerPC Proton Test Results",
+    "date": "2005-10-17",
+    "document_number": "I101705_V2Pro",
+    "authors": ["David Petrick", "James Howard"],
+    "test_facility": "Indiana University Cyclotron Facility (IUCF), Bloomington, Indiana; 200 MeV protons, flux 1e8-5e8 p/s-cm2",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "XQ2VP40",
+      "manufacturer": "Xilinx",
+      "function": "Virtex-II Pro FPGA with two embedded PowerPC405 processor cores",
+      "technology": "Epitaxial CMOS",
+      "lot_date_code": null,
+      "sample_size": 2,
+      "tid": [
+        {
+          "value_krad": 68.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "DUT4: total dose accumulated over 75 proton runs at 200 MeV during SEE testing. No total dose failure or degradation is reported. Not a TID characterisation - no dose steps, no parametric measurements, no dose rate stated.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "A total of 75 runs were conducted at this test at an energy of 200 MeV. The flux used for each run ranged from 1E8 to 5E8 p/sec-cm2. DUT4 and DUT5 accumulated a total dose of 68 krad and 63 krad, respectively.", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 63.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "incidental",
+          "condition": "DUT5: total dose accumulated over the same 75-run 200 MeV proton campaign. No total dose failure or degradation is reported.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "DUT4 and DUT5 accumulated a total dose of 68 krad and 63 krad, respectively.", "page": 4}
+          ]
+        }
+      ],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 1.77e-14,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "STATIC test, PowerPC general-purpose REGISTER bits, 0->1 transitions only. Combined DUT4+DUT5 treated as one DUT (sigma 2.90e-14); DUT4 alone 2.68e-14, DUT5 alone 1.49e-14. 1024 register bits collected per run per PowerPC; PPC_0 initialised to all zeros, PPC_1 to all ones; contents dumped via JTAG/XMD after irradiation. Configuration scrubbing enabled (the static test was the only test not also run with scrubbing off). 200 MeV protons.",
+          "source_quotes": [
+            {"quote": "DUT4     0->1   2.68E-14  2.44E-14 | DUT5  0->1  1.49E-14  3.06E-14 | Combined  0->1  1.77E-14  2.90E-14   (Table 1 - Static Cross-Section Data, Register cm2/bit and sigma)", "page": 5},
+            {"quote": "For each run of this test, 131072 cache bits and 1024 register bits were collected on both PowerPCs. The SEUs are displayed in three categories: (0 1) the event of a 0 flipping to a 1, (1 0) the event of a 1 flipping to a 0, and (0 1 or 1 0) treating both events as a general bit upset event.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 3.53e-14,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "STATIC test, PowerPC REGISTER bits, 1->0 transitions only. Combined (sigma 4.41e-14); DUT4 2.43e-14, DUT5 4.16e-14. The 1->0 case has a slightly higher cross section than 0->1 for registers. 200 MeV protons, scrubbing on.",
+          "source_quotes": [
+            {"quote": "DUT4  1->0  2.43E-14  2.91E-14 | DUT5  1->0  4.16E-14  5.19E-14 | Combined  1->0  3.53E-14  4.41E-14   (Table 1, Register cm2/bit and sigma)", "page": 5},
+            {"quote": "For the register bits, the 1 0 case has a slightly higher cross-section the 0 1 case. The cache unit does not show a significant difference between the two cases.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 2.76e-14,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "STATIC test, PowerPC REGISTER bits, both polarities combined (0->1 or 1->0). Combined DUTs (sigma 3.87e-14); DUT4 2.55e-14, DUT5 2.43e-14. This is the general per-bit register upset cross section. 200 MeV protons, scrubbing on.",
+          "source_quotes": [
+            {"quote": "DUT4  0->1 or 1->0  2.55E-14  2.49E-14 | DUT5  0->1 or 1->0  2.43E-14  4.02E-14 | Combined  0->1 or 1->0  2.76E-14  3.87E-14   (Table 1, Register cm2/bit and sigma)", "page": 5},
+            {"quote": "From this data, the cross-sections of a bit SEU in the register or cache units are both approximately 3E-14 cm2/bit.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 3.01e-14,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "STATIC test, PowerPC 16-KB D-CACHE bits, 0->1 transitions only. Combined (sigma 3.45e-15); DUT4 2.93e-14, DUT5 3.03e-14. 131072 cache bits collected per run per PowerPC. 200 MeV protons, scrubbing on.",
+          "source_quotes": [
+            {"quote": "DUT4  0->1  2.93E-14  2.34E-15 | DUT5  0->1  3.03E-14  3.78E-15 | Combined  0->1  3.01E-14  3.45E-15   (Table 1, Cache cm2/bit and sigma)", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 3.19e-14,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "STATIC test, PowerPC D-CACHE bits, 1->0 transitions only. Combined (sigma 5.00e-15); DUT4 3.04e-14, DUT5 3.28e-14. 200 MeV protons, scrubbing on.",
+          "source_quotes": [
+            {"quote": "DUT4  1->0  3.04E-14  6.53E-16 | DUT5  1->0  3.28E-14  6.24E-15 | Combined  1->0  3.19E-14  5.00E-15   (Table 1, Cache cm2/bit and sigma)", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 3.08e-14,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "STATIC test, PowerPC D-CACHE bits, both polarities combined (0->1 or 1->0). Combined DUTs (sigma 4.14e-15); DUT4 2.98e-14, DUT5 3.12e-14. This is the general per-bit cache upset cross section. 200 MeV protons, scrubbing on.",
+          "source_quotes": [
+            {"quote": "DUT4  0->1 or 1->0  2.98E-14  1.68E-15 | DUT5  0->1 or 1->0  3.12E-14  4.78E-15 | Combined  0->1 or 1->0  3.08E-14  4.14E-15   (Table 1, Cache cm2/bit and sigma)", "page": 5},
+            {"quote": "From this data, the cross-sections of a bit SEU in the register or cache units are both approximately 3E-14 cm2/bit.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 6.04e-14,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "PSEUDO-STATIC test, PowerPC register bits (GPRs and SPRs dumped on a 1 Hz interrupt), DUT PowerPC at 66 MHz with under 1% duty cycle. Combined DUT4+DUT5 (sigma 1.05e-13); DUT4 8.71e-14, DUT5 3.16e-14. 200 MeV protons.",
+          "source_quotes": [
+            {"quote": "DUT4  Register SEUs  8.71E-14  1.33E-13 | DUT5  3.16E-14  5.44E-14 | Combined  6.04E-14  1.05E-13   (Table 2 - Pseudo-Static Cross-Section Data)", "page": 5},
+            {"quote": "The register cross-sections shown in Table 2 are slightly higher than the data taken in the static test. However, as seen by the standard deviation, not enough register SEUs occurred during these runs due to the relatively high cross-section of the run failing.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 7.61e-11,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "PSEUDO-STATIC test, RUN-FAILURE SEFI (PowerPC stops responding to the 1 Hz interrupt), CONFIGURATION SCRUBBING ON. Combined DUT4+DUT5 (sigma 6.28e-11); DUT4 8.63e-11, DUT5 6.25e-11. Logic and BRAM triplicated with the Xilinx TMR tool but the BRAM scrubber core was not implemented; the PowerPC interface converges to non-triplicated IOBs. 200 MeV protons.",
+          "source_quotes": [
+            {"quote": "DUT4  Run-Failure SEFI Scrubbing ON  8.63E-11  7.14E-11 | DUT5  6.25E-11  5.23E-11 | Combined  7.61E-11  6.28E-11   (Table 2)", "page": 5},
+            {"quote": "The second was the cross-section of how long it took for the PowerPC to stop responding to interrupts. This was labeled a run-failure SEFI.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 4.39e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "PSEUDO-STATIC test, RUN-FAILURE SEFI, CONFIGURATION SCRUBBING OFF. Combined DUT4+DUT5 (sigma 4.53e-10); DUT4 4.45e-10, DUT5 4.32e-10. About six times worse than with scrubbing on, because the supporting FPGA logic structures are then unprotected. 200 MeV protons.",
+          "source_quotes": [
+            {"quote": "DUT4  Run-Failure SEFI Scrubbing OFF  4.45E-10  5.75E-10 | DUT5  4.32E-10  3.36E-10 | Combined  4.39E-10  4.53E-10   (Table 2)", "page": 5},
+            {"quote": "The cross-section for the run failing with scrubbing off is about six times greater than when the scrubbing is on since the logic structures that support the PowerPC operation are exposed to SEUs.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 1.34e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "DYNAMIC (Time-of-Day) test, SEFI 1 = a processor SEE that IS recovered by pulsing the PowerPC reset. CONFIGURATION SCRUBBING ON. Combined DUT4+DUT5 (sigma 9.41e-11); DUT4 1.49e-10, DUT5 1.18e-10. Reset recovery success rate 85% combined (DUT4 79%, DUT5 88%). DUT PowerPC at 66 MHz. 200 MeV protons.",
+          "source_quotes": [
+            {"quote": "DUT4  ON  SEFI 1  1.49E-10  1.33E-10 | DUT5  ON  1.18E-10  3.49E-11 | Combined  ON  1.34E-10  9.41E-11   Reset Recovery %  79 / 88 / 85   (Table 3 - Dynamic Cross-Section Data)", "page": 6},
+            {"quote": "Three data points are shown: (1) SEFI 1 – a processor SEE that is recovered with a PowerPC reset, (2) SEFI 2 – a processor SEE that is not recovered with a PowerPC reset and does not respond to an external interrupt which ends the run requiring reconfiguration of the FPGA, and (3) Reset Recovery – the percentage of PowerPC resets that were successful in restarting the application throughout the tests.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 5.91e-11,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "DYNAMIC (Time-of-Day) test, SEFI 2 = a processor SEE NOT recovered by a PowerPC reset and unresponsive to an external interrupt, requiring FPGA reconfiguration. CONFIGURATION SCRUBBING ON. Combined DUT4+DUT5 (sigma 1.15e-10); DUT4 9.75e-11, DUT5 2.07e-11. 200 MeV protons.",
+          "source_quotes": [
+            {"quote": "DUT4  ON  SEFI 2  9.75E-11  1.59E-10 | DUT5  ON  2.07E-11  1.45E-11 | Combined  ON  5.91E-11  1.15E-10   (Table 3)", "page": 6},
+            {"quote": "note that the SEFI 2 data correlates with the run-failure SEFI data from the pseudo-static test for both scrubbing cases. These are essentially the same type of event that causes the PowerPC operation to completely fail.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null,
+          "provenance": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": 4.01e-10,
+          "proton_xs_at_energy_mev": 200.0,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "DYNAMIC (Time-of-Day) test, CONFIGURATION SCRUBBING OFF. SEFI 1 and SEFI 2 are IDENTICAL in this case (4.01e-10, sigma 3.55e-10 combined; DUT4 4.51e-10, DUT5 3.43e-10) because the PowerPC reset never worked with scrubbing off - reset recovery rate 0%. A single record covers both categories.",
+          "source_quotes": [
+            {"quote": "DUT4  OFF  4.51E-10  4.03E-10 | 4.51E-10  4.03E-10 | 0% ; DUT5  OFF  3.43E-10  3.16E-10 | 3.43E-10  3.16E-10 | 0% ; Combined  OFF  4.01E-10  3.55E-10 | 4.01E-10  3.55E-10 | 0%   (Table 3, SEFI 1 and SEFI 2 columns)", "page": 6},
+            {"quote": "For the scrubbing OFF case the reset did not work at all, hence identical data for SEFI 1 and SEFI 2.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "provenance": "quoted_heritage",
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-8,
+          "xs_at_let_mev_cm2_mg": 40.0,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "HEAVY ION data published by the Xilinx Radiation Test Consortium at MAPLD'05, cited by this report for comparison - NOT measured here. Approximately 1e-8 cm2/bit for bit upsets in both the PowerPC registers and the D-cache at LET 40 MeV-cm2/mg. Test conditions not stated in this document.",
+          "source_quotes": [
+            {"quote": "The XRTC published heavy ion data at MAPLD’053 illustrating that the cross-sections for bit upsets in the registers and D-cache are approximately 1E-8 cm2/bit at 40 MeV-cm2/mg. Using the techniques described by Barak4 to estimate proton rates from heavy ion data, the two sets of results are consistent.", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Standard deviations are as large as, or larger than, the means for almost every cross section (e.g. pseudo-static register 6.04e-14 with sigma 1.05e-13; dynamic SEFI 2 scrubbing-on 5.91e-11 with sigma 1.15e-10). The document itself says 'the cross-sections are not tightly bound for either test'. There is no schema slot for the uncertainty, so each sigma is preserved in the record's `condition` text.",
+        "The pseudo-static register cross section (6.04e-14 cm2/bit) is roughly twice the static register value (2.76e-14 cm2/bit) for the same structure. The document attributes this to insufficient statistics rather than a real difference: 'not enough register SEUs occurred during these runs due to the relatively high cross-section of the run failing'.",
+        "Pseudo-static run-failure SEFI and dynamic SEFI 2 are stated by the document to be THE SAME PHYSICAL EVENT ('These are essentially the same type of event that causes the PowerPC operation to completely fail'). They are recorded as separate records because they come from different test applications, but must not be counted as two independent findings. Scrubbing-on: 7.61e-11 (pseudo-static) vs 5.91e-11 (dynamic). Scrubbing-off: 4.39e-10 vs 4.01e-10.",
+        "The 'Combined' rows are recorded as the primary values; the document computes them by merging DUT4 and DUT5 data and treating it as one DUT. Per-DUT values are preserved in `condition` and sometimes differ by more than 4x (e.g. dynamic SEFI 2 scrubbing-on: DUT4 9.75e-11 vs DUT5 2.07e-11).",
+        "All cross sections are design- and mitigation-dependent, not intrinsic device parameters. Logic and BRAM were triplicated with the Xilinx TMR tool, but the BRAM scrubber core was NOT implemented, and the FuncMon-facing IOBs were not triplicated. Results would differ with a different design.",
+        "The TID entries are strictly incidental: dose was accumulated during 75 proton SEE runs with no dose steps, no dose rate, no parametric measurements and no reported failure. 68 krad and 63 krad are the doses reached, not demonstrated tolerances, and the same proton exposure produced the SEE data.",
+        "Reset recovery percentages (79% / 88% / 85% with scrubbing on, 0% with scrubbing off) have no schema slot and are recorded in the relevant `condition` fields.",
+        "Unquantified observation with no record: 'The TOD application also reset itself while irradiated. These resets were not counted as successful resets. Not all of these events were due to PORs or SelectMAP SEFIs' - no cross section is given for these self-resets.",
+        "Configuration-memory upsets, POR events and SelectMAP SEFIs were detected by the ConfigMon FPGA but NO cross sections for them are reported in this document.",
+        "Index part string is 'Virtex II Pro XQ2VP40'; the document's part designation is XQ2VP40 (a dual-PowerPC Virtex-II Pro with an epitaxial layer).",
+        "Only one proton energy (200 MeV) was used, so there is no energy dependence and no Bendel fit is possible.",
+        "Tables 1-3 are embedded images with no text layer; their values were read visually from the rendered pages. The numbers are printed cleanly and legibly, so confidence in the transcription is high, but the source_quotes for those rows are reconstructions of the table layout rather than pdftotext output."
+      ],
+      "notes": "Two soldered DUT cards (DUT4 and DUT5) on the XRTC test board (SEAKR motherboard, ATK Mission Research daughter card). 75 runs at 200 MeV, flux 1e8-5e8 p/s-cm2. Three test applications: static (register and D-cache bit SEUs), pseudo-static (register SEUs plus run-failure SEFIs), and dynamic Time-of-Day (SEFI recovery behaviour). Every test except the static test was run both with and without configuration scrubbing."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

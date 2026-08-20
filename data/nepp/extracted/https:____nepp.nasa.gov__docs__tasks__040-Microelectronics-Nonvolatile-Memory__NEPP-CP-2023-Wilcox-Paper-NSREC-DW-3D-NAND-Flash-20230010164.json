@@ -1,0 +1,284 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/docs/tasks/040-Microelectronics-Nonvolatile-Memory/NEPP-CP-2023-Wilcox-Paper-NSREC-DW-3D-NAND-Flash-20230010164.pdf",
+    "title": "Single-Event Effects Response of 96- and 176-Layer 3D NAND Flash Memories",
+    "date": "2023-07-14",
+    "document_number": "NEPP-CP-2023 / NASA 20230010164",
+    "authors": ["Edward P. Wilcox", "Matthew B. Joplin", "Melanie D. Berg"],
+    "test_facility": "LBNL 88-inch Cyclotron (16 MeV/amu heavy ion, in air); Massachusetts General Hospital Francis H. Burr Proton Therapy Center (125 and 200 MeV protons)",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "MT29F8T08EWLGEM5",
+      "manufacturer": "Micron",
+      "function": "3D NAND flash memory, 512 Gb TLC per die, 8 Tb total (16 die), 132 LBGA",
+      "technology": "96 layers, SLC/TLC floating gate (B27C)",
+      "lot_date_code": "IYG22",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 79.2,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Xe at 45 degrees, effective LET 79.2 MeVcm2/mg at die surface, fluence 1.05E7 /cm2; also no SEL at normal incidence LET 56.0 at 85 C, VCC 3.3 V, fluence 1E7 /cm2",
+          "source_quotes": [
+            {"quote": "Testing with 16 MeV/amu Xe (incident LET 56.0 MeV·cm2 /mg) revealed no single-event latchup (SEL) in any of the devices tested when irradiated at 85°C to a fuence of 1*107 /cm2 at VCC of 3.3 V.", "page": 5},
+            {"quote": "When irradiated at 45° angle (effective LET of 79.2 MeV·cm2 /mg at die surface) no SEL was observed in the two Micron devices to a fuence of 1.05*107 /cm2 .", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 18.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "READID SEFI (loss of communication with the device), heavy ion. Table II counts: LET 18.0 / fluence 2.01E6 -> 13 events (10 RESET, 3 HARD RESET, 0 power cycle); LET 29.0 / 2.61E6 -> 14 (10/1/3); LET 56.0 / 8.58E6 -> 115 (89/20/6); LET 79.2 / 1.05E7 -> 188 (132/40/16). 18.0 is the lowest LET tested for this device",
+          "source_quotes": [
+            {"quote": "18.0         2.01 ∗ 106    10 (77%)       3 (23%)          0 (0%)", "page": 4},
+            {"quote": "56.0         8.58 ∗ 106    89 (77%)      20 (17%)          6 (5%)", "page": 4},
+            {"quote": "The SEFI that completely disrupt functionality are detected in this test by frequent polling of the device with a READID command", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": 5.0e-12,
+          "xs_basis": "per device, READID SEFI, 200 MeV protons; 2 events in 4E11 p/cm2",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "200 MeV protons, total fluence 4E11 /cm2, READID-style polling; both events recovered with RESET",
+          "source_quotes": [
+            {"quote": "200        Micron 96          4*1011            2        5.0*10−12      Recovered with RESET", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "SEU cross-section vs LET data exist only as figures (Fig. 5 and Fig. 7, page 3) and proton SEU only as figures (Fig. 11-13, pages 5-6); no numeric SEU cross-sections are tabulated, so none are extracted.",
+        "SEU response is configuration dependent: lowering (making more negative) the internal read voltage threshold offset increases SEU hardness, especially at low LET. Only shown graphically.",
+        "SEFI LET threshold is bounded only by the lowest LET tested (18.0); the paper notes 'lack of data at any given LET does not imply a zero-error result'.",
+        "Heavy-ion testing could only reach the top-most die of the 16-die stack due to ion range constraints.",
+        "Paper notes precise LET in the sensitive volume is uncertain: control circuitry sits 10-20 um below the die surface under the flash stack, and construction analysis would raise the effective LET."
+      ],
+      "notes": "Decapsulated by laser-chemical process for heavy-ion testing; proton testing done without decapsulation. SEU data taken powered-off to isolate array cell upsets from peripheral circuitry. Aug 2022 heavy-ion data covered 4 blocks (~72 MB SLC) and 2 blocks (~108 MB TLC); Nov 2022 data covered 10 SLC blocks."
+    },
+    {
+      "part_number": "MT29F8T08EWLKEM5",
+      "manufacturer": "Micron",
+      "function": "3D NAND flash memory, 512 Gb TLC per die, 8 Tb total (16 die), 132 LBGA",
+      "technology": "176 layers, SLC/TLC replacement gate (B47T)",
+      "lot_date_code": "2PK22",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 79.2,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Xe at 45 degrees, effective LET 79.2 MeVcm2/mg at die surface, fluence 1.05E7 /cm2; also no SEL at normal incidence LET 56.0 at 85 C, VCC 3.3 V, fluence 1E7 /cm2",
+          "source_quotes": [
+            {"quote": "When irradiated at 45° angle (effective LET of 79.2 MeV·cm2 /mg at die surface) no SEL was observed in the two Micron devices to a fuence of 1.05*107 /cm2 .", "page": 5},
+            {"quote": "Testing with 16 MeV/amu Xe (incident LET 56.0 MeV·cm2 /mg) revealed no single-event latchup (SEL) in any of the devices tested when irradiated at 85°C to a fuence of 1*107 /cm2 at VCC of 3.3 V.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 3.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "READID SEFI, heavy ion. Table III counts: LET 3.0 / fluence 5.00E6 -> 3 events; LET 8.0 / 2.01E6 -> 2; LET 18.0 / 1.01E6 -> 2; LET 29.0 / 1.00E6 -> 7. Every event was recoverable by RESET alone (no HARD RESET or power cycle needed). 3.0 is the lowest LET tested",
+          "source_quotes": [
+            {"quote": "3.0           5.00 ∗ 106      3            0                0", "page": 4},
+            {"quote": "29.0          1.00 ∗ 106      7            0                0", "page": 4},
+            {"quote": "this device had no READID SEFI (SEFI that resulted in loss of communications with the device) requiring more than a RESET command during heavy ion testing.", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Not tested for SEFI with protons due to time constraints (Table VI, page 6).",
+        "SEU cross-section data are figures only (Fig. 6, page 3; Fig. 11-13, pages 5-6); no numeric values extracted.",
+        "SEFI LET threshold bounded only by the lowest LET tested (3.0 MeVcm2/mg), at which 3 events were already seen.",
+        "Heavy-ion testing reached only the top-most die of the 16-die stack."
+      ],
+      "notes": "Replacement-gate 176-layer device. Like the 96-layer part, SEU hardness improves with a more negative read voltage threshold offset (Fig. 6). All READID SEFI recovered with a simple RESET."
+    },
+    {
+      "part_number": "H25G9TC18CX488",
+      "manufacturer": "SK Hynix",
+      "function": "3D NAND flash memory, 512 Gb TLC (single die), 152 BGA",
+      "technology": "176 layers, SLC/TLC charge trap (V7)",
+      "lot_date_code": "212T",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 56.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Xe at normal incidence, incident LET 56.0 MeVcm2/mg, 85 C, VCC 3.3 V, fluence 1E7 /cm2",
+          "source_quotes": [
+            {"quote": "Testing with 16 MeV/amu Xe (incident LET 56.0 MeV·cm2 /mg) revealed no single-event latchup (SEL) in any of the devices tested when irradiated at 85°C to a fuence of 1*107 /cm2 at VCC of 3.3 V.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 79.2,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "45 degree incidence, effective LET 79.2 MeVcm2/mg at die surface: anomalous high-current condition reaching power-supply compliance, cleared by power cycle. The authors say only that this 'may be single-event latchup'",
+          "source_quotes": [
+            {"quote": "The Hynix 176-layer device had an anomalous high-current condition at this LET that reached power supply compliance and required a power cycle. This may be single-event latchup.", "page": 5},
+            {"quote": "Functionality was successfully recovered on-site, but further evaluation for latent damage has not been performed.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 29.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "READID SEFI, heavy ion. Table IV: LET 8.0 / fluence 1.15E6 -> 0 events; LET 29.0 / 1.0E6 -> 1 event, recoverable only by HARD RESET (not plain RESET)",
+          "source_quotes": [
+            {"quote": "8.0           1.15 ∗ 106      0            0                0", "page": 4},
+            {"quote": "29.0          1.0 ∗ 106       0            1                0", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Block-level SEFI, LET 8.0 MeVcm2/mg, fluence 2.23E5 /cm2 per run, shutter gating exposure to a single operational state. Counts of blocks failing to ERASE/PROGRAM/READ: irradiated during ERASE 390/1/385; during PROGRAM 39/1/81; during READ 25/0/35",
+          "source_quotes": [
+            {"quote": "8.0       2.23 ∗ 105               ERASE                      390            1               385", "page": 5},
+            {"quote": "8.0        2.23 ∗ 105              PROGRAM                     39            1                81", "page": 5},
+            {"quote": "8.0       2.23 ∗ 105                READ                       25            0               35", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 29.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Block-level SEFI, LET 29.0 MeVcm2/mg, fluence 2.23E5 /cm2 per run. Counts of blocks failing to ERASE/PROGRAM/READ: irradiated during ERASE 49/3/38; during PROGRAM 167/66/331; during READ 200/113/144",
+          "source_quotes": [
+            {"quote": "29.0       2.23 ∗ 105               ERASE                       49            3               38", "page": 5},
+            {"quote": "29.0       2.23 ∗ 105              PROGRAM                     167           66               331", "page": 5},
+            {"quote": "29.0       2.23 ∗ 105                READ                       200          113               144", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": "READID SEFI, 200 MeV protons; 0 events in 1E11 p/cm2, table lists cross-section 0",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": 200.0,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "200 MeV protons, total fluence 1E11 /cm2, READID-style polling only; block-level SEFI were not evaluated with protons",
+          "source_quotes": [
+            {"quote": "200       SK Hynix 176         1*1011            0             0                  N/A", "page": 6},
+            {"quote": "Block SEFI events affecting memory integrity were not evaluated with protons.", "page": 6}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The 79.2 MeVcm2/mg high-current event is only tentatively identified as SEL by the authors ('This may be single-event latchup'); it is recorded as an upper-bound SEL with that caveat. It directly contradicts the blanket statement that no SEL was seen in any device at LET 56.",
+        "No published mechanism exists to adjust the read voltage threshold offset on this device, so the threshold-offset hardening study was not performed for it.",
+        "SEU data (SLC vs TLC comparison, Fig. 8, page 4) are figures only; no numeric cross-sections extracted.",
+        "Table VI reports a proton SEFI cross-section of '0' for 1E11 p/cm2; no author-computed limiting cross-section is given, so limiting_proton_xs_cm2 is left null rather than derived.",
+        "Block-level SEFI counts in Table V are raw event counts at a fixed fluence of 2.23E5 /cm2; the paper does not convert them to cross-sections."
+      ],
+      "notes": "Charge-trap 176-layer single-die device. Block-level SEFI (failures to erase, program, or read a block) are far more numerous than READID SEFI and depend strongly on which operation was active during irradiation. Figure 10 (page 4) plots SEFI cross-section vs LET for all three memories with filled markers denoting limiting cross-sections (inverse of tested fluence) where no errors were observed; those numeric values are not tabulated."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "No TID data in this paper; SEE only.",
+      "All SEU cross-section results are presented graphically (Figs. 5-8, 11-13) and are not extractable as numbers with verbatim quotes."
+    ],
+    "parts_claimed_by_index": 3
+  }
+}

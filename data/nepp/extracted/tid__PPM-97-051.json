@@ -1,0 +1,54 @@
+{
+  "document": {
+    "reference": "tid/PPM-97-051.pdf",
+    "title": "Radiation Report on: LM317AT",
+    "date": "1997-11-14",
+    "document_number": "PPM-97-051",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "LM317AT",
+      "manufacturer": "National Semiconductor",
+      "function": "3 Terminal Adjustable Regulator",
+      "technology": "Bipolar",
+      "lot_date_code": "M73BL",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Biased: VIN = 35.0 V, VOUT = 26.8 V (R1 = 240 ohm, R2 = 5.0 kohm)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.035, 0.174],
+          "annealing": "48 h at 25C after 50 krad; 168 h at 25C after 100 krad - no significant recovery in any parameter",
+          "source_quotes": [
+            {"quote": "All parts passed all tests to 10.0 kRads. No significant degradation was noted in any parameter. After the 20-100kRad exposures, the parts showed degradation in V_Line1.", "page": 1},
+            {"quote": "After the 20.0 kRad irradiation ... All parts exceeded the specification limit of 7.4V for V_Line1 with readings in the range of 8.1 to 11.4mV.", "page": 2},
+            {"quote": "The dose rate was between 0.125 and 0.625 kRads/hour (0.035 to 0.174 Rads/s).", "page": 1},
+            {"quote": "After annealing the parts for 168 hours at 25°C, the parts showed no significant recovery in any parameter.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "document writes the V_Line1 specification limit as '7.4V' on page 2 while page 1 gives it as +/-7.4mV; readings are in mV, so the page-2 unit is a typo",
+        "effective dose rate over all testing separately stated as 0.036 rad/s; instantaneous range 0.035-0.174 rad/s recorded here"
+      ],
+      "notes": "Failure at 20 krad is parametric (line regulation V_Line1 plus marginal V_Out_3/V_Out_4 excursions). Hard functional-type failures (V_Out_1/V_Out_2 falling below 1.225 V on SNs 201, 204) appeared only at 100 krad. Manufacturer guaranteed no radiation tolerance/hardness; specification limits used are pre-irradiation manufacturer limits. 10 parts total: 8 irradiated, 2 controls."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

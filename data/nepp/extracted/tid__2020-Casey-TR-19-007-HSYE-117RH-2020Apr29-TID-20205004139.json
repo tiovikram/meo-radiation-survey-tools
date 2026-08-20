@@ -1,0 +1,109 @@
+{
+  "document": {
+    "reference": "tid/2020-Casey-TR-19-007-HSYE-117RH-2020Apr29-TID-20205004139.pdf",
+    "title": "HSYE-117RH Voltage Linear Regulator Total Ionizing Dose Test Report",
+    "date": "2020-04-29",
+    "document_number": "TR-19-007 / REAG ID 19-007",
+    "authors": [
+      "Megan Casey",
+      "Anthony Phan",
+      "Alyson Topper"
+    ],
+    "test_facility": "Room air gamma ray facility, MIL-STD-883 Method 1019 compliant (NASA GSFC)",
+    "modality": "text",
+    "pages": 10
+  },
+  "parts": [
+    {
+      "part_number": "HSYE-117RH-Q",
+      "manufacturer": "Intersil",
+      "function": "Adjustable positive voltage linear regulator (Voltage Linear Reference)",
+      "technology": "Bipolar",
+      "lot_date_code": "1830 (wafer lot G3X3CQC)",
+      "sample_size": 5,
+      "tid": [
+        {
+          "value_krad": 75.0,
+          "bound": "between",
+          "failed_at_krad": 100.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Line Regulation (RLINE), spec -0.02% to +0.02%; 3 V <= VDIFF <= 40 V, IOUT = 20 and 50 mA (application-specific load currents); parts unbiased during irradiation, all leads grounded",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Line Regulation parameters increased above the maximum specification after 75 krad(Si).",
+              "page": 6
+            },
+            {
+              "quote": "Line regulation went above maximum specifications after 75 krad(Si).",
+              "page": 10
+            },
+            {
+              "quote": "Group 1  Qty 5  Unbiased  Dose Rate 10 mrad(Si)/s  Exposure Level Steps (krad(Si)) 0, 23, 50, 75, 100, 122.5, 128.5",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 128.5,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Reference Voltage (VREF, spec 1.20-1.30 V), Load Regulation (RLOAD, spec -1.5% to +1.5%) and Adjust Pin Current (IADJ, spec max 100 uA); parts unbiased",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Reference Voltage, Load Regulation, and Adjust Pin Current thresholds were not exceeded during any of the irradiation steps.",
+              "page": 6
+            },
+            {
+              "quote": "Reference voltage, load regulation, and adjustment pin current parameters did not go out of specification during the entire irradiation up to 128 krad(Si).",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "value_krad": 100.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "quoted_heritage",
+          "condition": "Low dose rate (LDR) irradiations performed by the manufacturer (Intersil); level cited by this report, not measured here",
+          "dose_unit": "rad(Si)",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "Low dose rate (LDR) irradiations have been performed by the manufacturer, but only to 100 krad(Si).",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "final exposure step is 128.5 krad(Si) per Table 2, but the summary text rounds it to 'up to 128 krad(Si)'; at_least entry uses the table value 128.5",
+        "the 75 krad line-regulation result is stated as 'after 75 krad(Si)'; the next exposure step is 100 krad(Si), so the failure is bracketed between 75 and 100 krad",
+        "Table 5 'Raw data' is a page-image table and was not machine-readable; per-DUT values were not extracted",
+        "parts were UNBIASED during irradiation - for a bipolar linear regulator this is not necessarily worst case"
+      ],
+      "notes": "Radiation lot acceptance test (RLAT) for the Europa Clipper Propulsion flight lot. Six parts supplied, five irradiated and one control. Entries are per-parameter; group by condition before summarising."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

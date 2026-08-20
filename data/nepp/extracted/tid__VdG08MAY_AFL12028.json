@@ -1,0 +1,259 @@
+{
+  "document": {
+    "reference": "tid/VdG08MAY_AFL12028.pdf",
+    "title": "Total Ionizing Dose Testing of the AFL12028SX/CH",
+    "date": "2008-08-11",
+    "document_number": "VdG08MAY_AFL12028",
+    "authors": ["Hak S. Kim"],
+    "test_facility": "Gamma ray source, NASA GSFC REF (Radiation Effects Facility), per MIL-STD-883 Method 1019",
+    "modality": "text",
+    "pages": 11
+  },
+  "parts": [
+    {
+      "part_number": "AFL12028SX/CH",
+      "manufacturer": "International Rectifier",
+      "function": "DC-DC converter, 80 to 160 V input, 28 V single output, 4 A (112 W) minimum full load",
+      "technology": "Hybrid",
+      "lot_date_code": "0718",
+      "sample_size": 3,
+      "tid": [
+        {
+          "value_krad": 11.0,
+          "bound": "at_least",
+          "failed_at_krad": 20.0,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All measured parameters, all 3 DUTs; ELC application bias (Vin = 120 VDC, Iin = 0.313 A, Vout = 28 VDC, Iout = 1.12 A) with 25 ohm load, DUT case 27-29 C",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": [0.0067, 0.012],
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All three DUTs showed no effect of TID up to 11 Krad exposures. Devices started show failures in Turn On time and few Sync Output parameters after 20 Krad exposures.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Overall conclusion / application-level assessment: 'performed well up to 30 Krad', with the caveat that turn-on delay and some sync-output parameters were already out of specification at and above 20 krad",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": [0.0067, 0.012],
+          "dose_unit": "rad(Si)",
+          "annealing": null,
+          "source_quotes": [
+            {
+              "quote": "All three DUTs performed well up to 30 Krad. Even though some parameters failed at 20 Krad and above, device’s 28V output did not show any sign of degradation even up to 50 Krad dose. Turn on delay time failure and sync output failures may not be detrimental if device synchronization is not a critical factor in the device usage.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "value_krad": 11.0,
+          "bound": "between",
+          "failed_at_krad": 20.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Turn-on delay time (Vin = 80 V, Enable 1 high-to-low), spec 50-120 ms; delay decreased monotonically with dose and dropped below the 50 ms minimum at 20 krad (45.7 / 47.1 / 45.1 ms for DUT48/49/50), reaching 33.8-55.0 ms at 50 krad",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": [0.0067, 0.012],
+          "dose_unit": "rad(Si)",
+          "annealing": "233 h under bias at ambient - no significant change (35.6 / 36.3 / 35.4 ms)",
+          "source_quotes": [
+            {
+              "quote": "Delay time of DUTs dropped below the minimum specification of 50 ns after 20 Krad exposures and kept decreasing after subsequence irradiation.",
+              "page": 6
+            },
+            {
+              "quote": "                20        28.08   1.85E-03   3.00E-01   2.13E-02   -1.25E-03   0.00E+00   1.13E+02   8.57E+01   4.57E-02   -4.81E-01   7.32E+00   5.53E+05   1.23E+01   2.74E-08   6.54E-08",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "between",
+          "failed_at_krad": 30.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Sync output fall time, spec max 100 ns; exceeded the limit by as much as 55% at 30 krad on all three DUTs (140 / 118 / 155 ns)",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": [0.0067, 0.012],
+          "dose_unit": "rad(Si)",
+          "annealing": "No sync pulses at all after 50 krad and after the 233 h anneal, so no post-anneal value exists",
+          "source_quotes": [
+            {
+              "quote": "All parameters except fall time remained within the specification limits until 30 Krad dose. Fall time was longer (as much as 55%) than maximum specification of 100 ns for all DUTs.",
+              "page": 6
+            },
+            {
+              "quote": "                30        28.08   1.54E-03   3.00E-01   2.13E-02   -1.25E-03   0.00E+00   1.13E+02   8.58E+01   3.99E-02   -3.61E-01   6.72E+00   5.45E+05   1.24E+01   2.89E-08   1.40E-07",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Sync output (all six parameters: pulse low level, pulse high level, frequency, duty cycle, rise time, fall time) - all three DUTs stopped producing sync pulses entirely at 50 krad",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": [0.0067, 0.012],
+          "dose_unit": "rad(Si)",
+          "annealing": "233 h under bias at ambient - no recovery, still no sync pulses",
+          "source_quotes": [
+            {
+              "quote": "All three devices failed to output sync pulses after 50 Krad irradiation. Even after 233 hour anneal, all three devices did not produce sync pulses.",
+              "page": 6
+            },
+            {
+              "quote": "                50        28.07   9.92E-04   3.00E-01   2.13E-02   -1.25E-03   0.00E+00   1.13E+02   8.58E+01   3.38E-02   No Sync     No Sync    No Sync    No Sync    No Sync    No Sync",
+              "page": 10
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Output voltage (Vin = 120 V, 100% load), spec 27.44-28.66 V; all three DUTs held 28.0-28.1 V through 50 krad and the 233 h anneal",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": [0.0067, 0.012],
+          "dose_unit": "rad(Si)",
+          "annealing": "233 h under bias at ambient - no change",
+          "source_quotes": [
+            {
+              "quote": "No sign of degradation was observed in the output voltage of the device. All three DUTs maintained 28V output within the device specification after 50 Krad dose.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Line regulation (spec +/-70 mV): DUT48 changed by 40% from its pre-radiation value at 50 krad but all three DUTs stayed well inside specification",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": [0.0067, 0.012],
+          "dose_unit": "rad(Si)",
+          "annealing": "233 h under bias at ambient",
+          "source_quotes": [
+            {
+              "quote": "Two out of three DUTs showed changes in the line regulation after 50 Krad exposures. DUT48 had a change of 40% from the pre-radiation data. However, all changes were well within the device’s maximum and minimum specification.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Load regulation (spec +/-1.0%): rose slightly to 11 krad then plateaued at 0.3%; all changes insignificant against specification",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": [0.0067, 0.012],
+          "dose_unit": "rad(Si)",
+          "annealing": "233 h under bias at ambient",
+          "source_quotes": [
+            {
+              "quote": "A slight increase in the load regulation until dose level reached 11 Krad was observed and it reached a plateau after that. All three DUTs behaved the same way and all changes were insignificant compare to the device’s specification.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Input current in all three conditions (no load, spec max 25 mA; Enable 1 low, spec max 5 mA; Enable 2 low, spec max 50 mA) - no sign of degradation from pre-radiation values on any DUT",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": [0.0067, 0.012],
+          "dose_unit": "rad(Si)",
+          "annealing": "233 h under bias at ambient",
+          "source_quotes": [
+            {
+              "quote": "Three different conditions for input current measurement were a) without load, b) with Enable 1 low and c) with Enable 2 low. All three measurements for all DUTs showed no sign of degradation from the pre-radiation values.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Current limit point (excessive load drives Vout to 90% of nominal), spec 105-115%; no change after 50 krad on any DUT (112-113%)",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": [0.0067, 0.012],
+          "dose_unit": "rad(Si)",
+          "annealing": "233 h under bias at ambient",
+          "source_quotes": [
+            {
+              "quote": "There was no change due to radiation in the current limit point, where excessive load cause output voltage drop to 90% of nominal, for all three DUTs after 50 Krad irradiation.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Efficiency (Vin = 120 V, 100% load), spec min 82%; Appendix A shows 85.5-85.8% at every dose level including 50 krad and after the anneal",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": [0.0067, 0.012],
+          "dose_unit": "rad(Si)",
+          "annealing": "233 h under bias at ambient",
+          "source_quotes": [
+            {
+              "quote": "5.6    Efficiency\nThere was no change due to radiation in the current limit point, where excessive load cause output voltage drop to 90% of nominal, for all three devices after 50 Krad irradiation. See Figure 9.",
+              "page": 6
+            },
+            {
+              "quote": "                50        28.07   9.92E-04   3.00E-01   2.13E-02   -1.25E-03   0.00E+00   1.13E+02   8.58E+01   3.38E-02   No Sync     No Sync    No Sync    No Sync    No Sync    No Sync",
+              "page": 10
+            }
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Unit typo in the document: section 5.7 says the turn-on delay 'dropped below the minimum specification of 50 ns', but Table 5 gives the turn-on delay spec as 50-120 ms and Appendix A values are ~0.03-0.08 s. Read as 50 ms.",
+        "Section 5.6 (Efficiency) repeats the Current Limit Point text verbatim - the efficiency conclusion is inferred from Appendix A (85.5-85.8% throughout, spec min 82%). Confidence medium for that entry.",
+        "Contradiction of emphasis: the Result section says failures began after 20 krad, while the Conclusion says 'All three DUTs performed well up to 30 Krad'. Both are recorded (tid[0]/tid[2] for the 20 krad parametric failures, tid[1] for the conclusion's 30 krad application-level statement).",
+        "The stated dose rate is the average 0.01 rad(Si)/s (0.6 rad/min); per-step averages in Table 4 range 0.4 to 0.72 rad(Si)/min (0.0067-0.012 rad/s). Both recorded per schema v2.7.",
+        "The 11 krad step was interrupted for 54 hours by a GSFC REF power outage.",
+        "The control sample (SN 0734010) was removed from the TID lot after 11 krad and diverted to a parallel SEE test; that SEE test is NOT reported in this document, so see[] is empty.",
+        "Figure 11(b) is titled 'AFL12048' rather than AFL12028 - typo in the document."
+      ],
+      "notes": "Three DUTs (SNs 0734048, 0734049, 0734050) irradiated under ELC application bias; one control (SN 0734010) followed to 11 krad only. Post-irradiation anneal was 233 h under bias at ambient temperature after the 50 krad step. DUT49's 50 krad turn-on time reading (55.0 ms) rose instead of falling; the report attributes this to measurement error, supported by the anneal data."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 1 part; 1 part extracted - agreement.",
+      "tid[] entries are per-parameter views of one irradiation of the same three DUTs; group by condition before summarising."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

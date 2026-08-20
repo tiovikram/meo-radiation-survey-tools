@@ -1,0 +1,473 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/26969/2014-561-Berg-Final-Pres-NEPPweb-SEEMAPLD-V5QV-TN36683.pdf",
+    "title": "Independent Single Event Upset Testing of the Xilinx V5QV",
+    "date": "2014-05",
+    "document_number": "2014-561 / TN36683",
+    "authors": ["Melanie Berg", "Kenneth LaBel", "Hak Kim", "Anthony Phan", "Christina Seidleck"],
+    "test_facility": "Heavy-ion SEE testing (facility not named in the presentation); NASA GSFC Radiation Effects and Analysis Group (REAG)",
+    "modality": "text",
+    "pages": 27
+  },
+  "parts": [
+    {
+      "part_number": "V5QV",
+      "manufacturer": "Xilinx",
+      "function": "Virtex-5QV radiation-hardened SRAM-based FPGA",
+      "technology": "SRAM-based FPGA with hardened configuration memory",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.8,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "bit",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Counter-array DFF single-bit upsets, no DCM, SET filter OFF, 50 MHz, scrubber always on. Upsets present at the lowest LET tested (1.8 MeV*cm2/mg), so the threshold is below it",
+          "source_quotes": [
+            {"quote": "Scrubber always turned on Lowest LET Tested = 1.8 MeV·cm2/mg", "page": 14},
+            {"quote": "No DCM: SET Filter Off versus SET Filter On - Low LET Range", "page": 20}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 3.6,
+          "let_threshold_upper_mev_cm2_mg": 5.7,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "bit",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Counter-array DFF single-bit upsets, no DCM, SET filter ON, 50 MHz, scrubber on. The SET filter raises the onset LET: filter-ON data points begin at 5.7 MeV*cm2/mg with none at the 1.8 and 3.6 points where filter-OFF data exist",
+          "source_quotes": [
+            {"quote": "SET Filter On decreases σSEUs approximately 1.5 decades. SET Filter On also increases on-set LET.", "page": 20}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 6.0e-07, "xs_at_let_mev_cm2_mg": 1.8,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Counter single-bit SEU, no DCM, SET filter OFF, 50 MHz, scrubber on; cm2/bit",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off versus SET Filter On - Low LET Range | Single Bit SET Filter Off / Single Bit SET Filter On", "page": 20}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 6.0e-07, "xs_at_let_mev_cm2_mg": 3.6,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Counter single-bit SEU, no DCM, SET filter OFF, 50 MHz; cm2/bit",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off versus SET Filter On - Low LET Range", "page": 20}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 6.5e-06, "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Counter single-bit SEU, no DCM, SET filter OFF, 50 MHz; cm2/bit",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off versus SET Filter On | Full LET Range", "page": 19}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 7.0e-06, "xs_at_let_mev_cm2_mg": 11.4,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Counter single-bit SEU, no DCM, SET filter OFF, 50 MHz; cm2/bit",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off versus SET Filter On | Full LET Range", "page": 19}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 7.0e-05, "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Counter single-bit SEU, no DCM, SET filter OFF, 50 MHz; cm2/bit",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off versus SET Filter On | Full LET Range", "page": 19}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 1.0e-04, "xs_at_let_mev_cm2_mg": 41.0,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Counter single-bit SEU, no DCM, SET filter OFF, 50 MHz; cm2/bit",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off versus SET Filter On | Full LET Range", "page": 19}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 3.5e-04, "xs_at_let_mev_cm2_mg": 57.5,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Counter single-bit SEU, no DCM, SET filter OFF, 50 MHz; cm2/bit",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off versus SET Filter On | Full LET Range", "page": 19}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 6.0e-04, "xs_at_let_mev_cm2_mg": 81.0,
+          "xs_basis": "bit", "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Counter single-bit SEU, no DCM, SET filter OFF, 50 MHz, highest LET tested (~81 MeV*cm2/mg); curve is still rising so no saturation value is claimed; cm2/bit",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off versus SET Filter On | Full LET Range", "page": 19}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 2.0e-07, "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Counter single-bit SEU, no DCM, SET filter ON, 50 MHz; cm2/bit",
+          "source_quotes": [{"quote": "SET Filter On decreases σSEUs approximately 1.5 decades. SET Filter On also increases on-set LET.", "page": 20}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 1.5e-07, "xs_at_let_mev_cm2_mg": 11.4,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Counter single-bit SEU, no DCM, SET filter ON, 50 MHz; cm2/bit",
+          "source_quotes": [{"quote": "SET Filter On decreases σSEUs approximately 1.5 decades. SET Filter On also increases on-set LET.", "page": 20}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 2.7e-06, "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Counter single-bit SEU, no DCM, SET filter ON, 50 MHz; cm2/bit",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off versus SET Filter On | Full LET Range", "page": 19}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 9.0e-05, "xs_at_let_mev_cm2_mg": 41.0,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Counter single-bit SEU, no DCM, SET filter ON, 50 MHz; cm2/bit",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off versus SET Filter On | Full LET Range", "page": 19}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 1.1e-04, "xs_at_let_mev_cm2_mg": 57.5,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Counter single-bit SEU, no DCM, SET filter ON, 50 MHz; cm2/bit",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off versus SET Filter On | Full LET Range", "page": 19}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 3.0e-04, "xs_at_let_mev_cm2_mg": 81.0,
+          "xs_basis": "bit", "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Counter single-bit SEU, no DCM, SET filter ON, 50 MHz, highest LET tested; curve still rising; cm2/bit",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off versus SET Filter On | Full LET Range", "page": 19}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 6.0e-08, "xs_at_let_mev_cm2_mg": 1.8,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Snap-shot array DFF single-bit SEU, no DCM, SET filter OFF, 50 MHz; cm2/bit. The snap-shot array is active only every 4 cycles, so its cross section is lower than the counter's",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off | Global/Device, Counter/Bit, Snap Shot/Bit, Burst/Device", "page": 17}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 1.5e-05, "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Snap-shot array DFF single-bit SEU, no DCM, SET filter OFF, 50 MHz; cm2/bit",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off | Global/Device, Counter/Bit, Snap Shot/Bit, Burst/Device", "page": 17}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 1.8e-04, "xs_at_let_mev_cm2_mg": 57.5,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Snap-shot array DFF single-bit SEU, no DCM, SET filter OFF, 50 MHz; cm2/bit",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off | Global/Device, Counter/Bit, Snap Shot/Bit, Burst/Device", "page": 17}]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 8.0e-07, "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "GLOBAL route upsets per device (upset sequences lasting longer than a snap-shot cycle, >100s of us, originating at the top of the clock/reset routing tree), no DCM, SET filter OFF, 50 MHz; cm2/device",
+          "source_quotes": [
+            {"quote": "Global Upsets : σSEUs for a sequence of upsets that last greater than a snap shot cycle …> 100's μs: – Upsets are from the clock or reset and stem from the top of the global routing tree.", "page": 16},
+            {"quote": "No DCM: SET Filter Off | Global/Device", "page": 17}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 4.5e-05, "xs_at_let_mev_cm2_mg": 57.5,
+          "xs_basis": "device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Global route upsets per device, no DCM, SET filter OFF, 50 MHz; cm2/device",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off | Global/Device", "page": 17}]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 1.5e-04, "xs_at_let_mev_cm2_mg": 81.0,
+          "xs_basis": "device", "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Global route upsets per device, no DCM, SET filter OFF, 50 MHz, highest LET tested; cm2/device",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off | Global/Device", "page": 17}]
+        },
+        {
+          "effect": "SEFI",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 6.0e-05, "xs_at_let_mev_cm2_mg": 41.0,
+          "xs_basis": "device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Global route upsets per device, no DCM, SET filter ON, 50 MHz; cm2/device. The SET filter raises the onset LET for global upsets but the high-LET values are comparable to filter OFF",
+          "source_quotes": [
+            {"quote": "SET Filter On increases the on-set LET for Global σSEUs .", "page": 22},
+            {"quote": "No DCM: SET Filter On | Global/Device", "page": 18}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 1.3e-07, "xs_at_let_mev_cm2_mg": 1.8,
+          "xs_basis": "device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "BURST upsets per device (sequences of upsets within one snap-shot cycle, <100s of us, originating low in the global routing tree), no DCM, SET filter OFF, 50 MHz; cm2/device",
+          "source_quotes": [
+            {"quote": "Burst: σSEUs for a sequence of upsets that occur within a snap shot cycle (<100's μs): – Upsets are from low in the global routing tree.", "page": 16},
+            {"quote": "No DCM: SET Filter Off | Burst/Device", "page": 17}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 7.0e-06, "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Burst upsets per device, no DCM, SET filter OFF, 50 MHz; cm2/device",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off | Burst/Device", "page": 17}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 2.5e-04, "xs_at_let_mev_cm2_mg": 57.5,
+          "xs_basis": "device", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Burst upsets per device, no DCM, SET filter OFF, 50 MHz; cm2/device",
+          "source_quotes": [{"quote": "No DCM: SET Filter Off | Burst/Device", "page": 17}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 6.5e-07, "xs_at_let_mev_cm2_mg": 11.4,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Counter single-bit SEU WITH DCM (Digital Clock Manager) in the clock tree, SET filter ON, 50 MHz, scrubber on; lowest LET tested with DCM was 5.7 MeV*cm2/mg; cm2/bit. Compare 1.5e-7 for the same point without DCM",
+          "source_quotes": [
+            {"quote": "DCM: SET Filter On | Global/Device, Counter/Bit, Snap Shot/Bit, Burst/Device", "page": 26},
+            {"quote": "Scrubber always turned on Lowest LET Tested = 5.7 MeV·cm2/mg", "page": 24}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 1.5e-05, "xs_at_let_mev_cm2_mg": 20.6,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Counter single-bit SEU WITH DCM, SET filter ON, 50 MHz; cm2/bit. Compare 2.7e-6 for the same point without DCM - DCM use raises susceptibility by roughly 5x here",
+          "source_quotes": [{"quote": "DCM: SET Filter On | Counter/Bit", "page": 26}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 1.5e-15, "xs_at_let_mev_cm2_mg": 2.3,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "CONFIGURATION memory static SEU cross section (load configuration, irradiate, read back and count configuration bit errors); cm2/bit",
+          "source_quotes": [
+            {"quote": "Commercial versus Hardened Configuration Memory in the Virtex-5 | V5 Commercial / V5QV", "page": 11},
+            {"quote": "Static Configuration SEU Tests • Load the configuration into the DUT. • Irradiate the DUT. • Readback configuration and count configuration bit errors after irradiation.", "page": 9}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 5.0e-14, "xs_at_let_mev_cm2_mg": 5.7,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Configuration memory static SEU cross section; cm2/bit",
+          "source_quotes": [{"quote": "Commercial versus Hardened Configuration Memory in the Virtex-5 | V5QV", "page": 11}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 2.7e-12, "xs_at_let_mev_cm2_mg": 20.5,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Configuration memory static SEU cross section; cm2/bit",
+          "source_quotes": [{"quote": "Commercial versus Hardened Configuration Memory in the Virtex-5 | V5QV", "page": 11}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 1.2e-10, "xs_at_let_mev_cm2_mg": 40.5,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Configuration memory static SEU cross section; cm2/bit",
+          "source_quotes": [{"quote": "Commercial versus Hardened Configuration Memory in the Virtex-5 | V5QV", "page": 11}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 6.0e-10, "xs_at_let_mev_cm2_mg": 57.5,
+          "xs_basis": "bit", "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Configuration memory static SEU cross section at the highest LET plotted; the curve is still rising so no saturated value is claimed; cm2/bit",
+          "source_quotes": [{"quote": "Commercial versus Hardened Configuration Memory in the Virtex-5 | V5QV", "page": 11}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null, "xs_at_let_cm2": 2.8e-09, "xs_at_let_mev_cm2_mg": 2.3,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Block RAM (BRAM) SEU cross section, V5QV; cm2/bit",
+          "source_quotes": [{"quote": "Commercial V5 versus V5QV BRAM | V5 Comm / V5 QV", "page": 12}]
+        },
+        {
+          "effect": "SEU",
+          "bound": null, "let_threshold_mev_cm2_mg": null, "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 2.8e-08, "xs_at_let_cm2": null, "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "bit", "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null, "proton_xs_cm2": null, "proton_xs_at_energy_mev": null, "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null}, "fom": null, "provenance": "measured",
+          "condition": "Block RAM (BRAM) SEU cross section, V5QV, at LET 57.5 MeV*cm2/mg; the BRAM curve visibly plateaus above LET ~30 (1.6e-8 at 29, 2.2e-8 at 40.5, 2.8e-8 at 57.5), so this is recorded as the saturated value; cm2/bit",
+          "source_quotes": [{"quote": "Commercial V5 versus V5QV BRAM | V5 Comm / V5 QV", "page": 12}]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "EVERY cross section in this document is read off a chart; there are no numeric tables anywhere in the presentation. All values are 2 significant figures, plot-derived, with the chart title/caption as the quote.",
+        "Mixed normalisation: counter and snap-shot cross sections are per BIT, global and burst cross sections are per DEVICE, configuration and BRAM are per BIT. xs_basis records which.",
+        "Configuration cross section at LET 2.3 (1.5e-15 cm2/bit) sits on the bottom gridline of the Fig. on page 11 and is the least reliable reading in this file.",
+        "The SET-filter-ON threshold record (between 3.6 and 5.7) is inferred from the ABSENCE of filter-ON data points at LET 1.8 and 3.6 in the page-20 chart, combined with the text 'SET Filter On also increases on-set LET'. It is not stated numerically.",
+        "The presentation also plots commercial Virtex-5 configuration and BRAM data for comparison (config ~9e-10 cm2/bit at LET 2.3 rising to ~6e-9 at 8.5; BRAM ~4e-9 at 2.3 to ~1.6e-8 at 8.5). No commercial part number is given, so no separate parts[] entry was created.",
+        "Global-route SEFI onset: with SET filter OFF the lowest global data point is at LET ~20.6; with the filter ON the lowest is at ~41. No numeric threshold is stated.",
+        "Test facility, fluences, flux, bias, temperature, sample size and lot date code are not given anywhere in the presentation.",
+        "Configuration SEFIs are shown qualitatively on page 13 ('Portions of the configuration get zero'd out') with no cross section.",
+        "Test structures listed on page 5 (shift registers to 300 MHz, MicroBlaze at 50 MHz, DSP blocks to 300 MHz) are NOT reported in this presentation - only configuration, global routes, DFFs, DCM and SET filters are. Absence of data for those structures is not a null result."
+      ],
+      "notes": "Conclusions as stated: SET filters give approximately a decade of improvement in DFF SEU susceptibility when DCMs are not used; SET filters increase the LET onset for global routes but do little to mitigate bursts; use of DCMs significantly increases SEU susceptibility and may make SET filter use impractical. Counters have a higher cross section than the snap-shot array because counters are active every cycle while the snap shot is active every 4 cycles and has simpler circuitry. Scrubber was always on. Effective LET points tested (no DCM): approximately 1.8, 3.6, 5.7, 11.4, 20.6, 41, 57.5, 81 MeV*cm2/mg; with DCM the lowest was 5.7."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "INDEX DISAGREEMENT ON PART IDENTITY: the index lists this document's part as 'A3PE3000L' (a Microsemi ProASIC3 FPGA). The document is entirely about the Xilinx Virtex-5QV (V5QV) SRAM-based FPGA; the strings 'A3PE', 'ProASIC' and 'Microsemi' do not appear anywhere in it. The part is recorded as V5QV (Xilinx).",
+      "This is a conference presentation (SEE Symposium / MAPLD 2014), not a test report. All quantitative results are charts without numeric tables, so every cross section here is figure-derived at low confidence.",
+      "Only one part is described, matching the index count of 1, but not the index's part number."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

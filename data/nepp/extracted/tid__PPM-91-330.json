@@ -1,0 +1,86 @@
+{
+  "document": {
+    "reference": "tid/PPM-91-330.pdf",
+    "title": "Radiation Report on ISTP Non-Common Buy Part No. ADC0808MJB",
+    "date": "1991-06-03",
+    "document_number": "PPM-91-330",
+    "authors": ["K. Sahu"],
+    "test_facility": "Cobalt-60 gamma ray facility at GSFC",
+    "modality": "scanned",
+    "pages": 15
+  },
+  "parts": [
+    {
+      "part_number": "ADC0808MJB",
+      "manufacturer": "Texas Instruments",
+      "function": "8-bit A/D Converter with 8-channel input multiplexer",
+      "technology": "CMOS",
+      "lot_date_code": "9033",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 2.5,
+          "bound": "between",
+          "failed_at_krad": 5.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Irradiated under bias (Figure 1 configuration), measurements off-site at 25 C. At 5 krad seven of eight parts marginally failed the mid-scale active channel check (Test 2.X, spec 125-130 code) and all eight failed the inactive channel check (Test 2.XX, spec 0-10 code); some parts also failed CHN #7 Full Scale Convert, Missing Codes, CHN #3 Offset Error and Codewidth. A drift in offset and differential nonlinearity was already visible at 2.5 krad while still passing.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0347, 0.278],
+          "dose_unit": "rad(Si)",
+          "annealing": "24 h and 168 h at 25 C under bias after 50 krad; no significant recovery observed in any parameter",
+          "source_quotes": [
+            {"quote": "All (8) parts passed all initial electrical measurements. Although all parts passed all test after 2.5 krads, a drift in offset and differential nonlinearity (Codewidth) was observed. After 5 krads, seven of the eight parts marginally failed the mid-scale active channel check (Test 2.X) and all parts failed the inactive channel check (Test 2.XX).", "page": 2},
+            {"quote": "In addition, some parts failed the following tests: CHN #7 Full Scale Convert, Missing Codes, CHN #3 Offset Error and Codewidth tests. After 10 krads, all parts failed the above tests except for two parts (SNs 2 and 6) which passed the Codewidth Tests.", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 10.0,
+          "bound": "between",
+          "failed_at_krad": 15.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Irradiated under bias. At 15 krad only SN 4 and SN 5 still had fully functional input multiplexers; every other device had at least one dead channel. SN 6 had a non-functional end-of-conversion (EOC) output and SNs 1, 2 and 6 failed other digital output tests.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0347, 0.278],
+          "dose_unit": "rad(Si)",
+          "annealing": "24 h and 168 h at 25 C under bias; no significant recovery",
+          "source_quotes": [
+            {"quote": "After 15 krads, only SNs 4 and 5 exhibited fully functional input multiplexors. The remaining devices had at least one \"dead\" channel. Gain and Offset errors continued to degrade on these two parts. One part, Sn 6, exhibited a non-functional EOC output, while three parts (SNs 1, 2 and 6) failed other digital output tests.", "page": 2},
+            {"quote": "** Beginning at 15 krads, the end of conversion (EOC) output was no longer functioning for some parts. The mean at 15 krads, shown in Table IV, was calculated from the seven parts for which an EOC output was detected.", "page": 7}
+          ]
+        },
+        {
+          "value_krad": 20.0,
+          "bound": "failed_at",
+          "failed_at_krad": 20.0,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Irradiated under bias. After cumulative exposures to 20 and 30 krad all parts had degraded to the point of being considered non-operational; after 50 krad the parts ceased responding to inputs entirely.",
+          "dose_rate_rad_s": null,
+          "dose_rate_range_rad_s": [0.0347, 0.278],
+          "dose_unit": "rad(Si)",
+          "annealing": "24 h and 168 h at 25 C under bias after 50 krad; no significant recovery in any parameter",
+          "source_quotes": [
+            {"quote": "After additional cumulative exposures to 20 and 30 krads, all parts had continued to degrade to the point where they could be considered non-operational. The parts ceased responding to inputs after 50 krads, and no significant recovery was observed in any of the above parameters on annealing the parts for 24 and 168 hours.", "page": 3}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Dose rate stated in the narrative as 'between 0.1 - 1.0 krad/hour' but Table II lists per-step rates of 125, 250, 500 and 1000 rad/hr; the recorded range 0.0347-0.278 rad(Si)/s corresponds to the Table II values (0.125-1.0 krad/hour).",
+        "Table I gives the manufacturer as Texas Instruments; the ADC0808 generic is more commonly a National Semiconductor part. Recorded as printed.",
+        "Table IV entries at 50 krad and several at 20 krad are marked '**' (EOC output non-functional, means computed over a reduced sample); numeric Table IV values are poorly legible in the scan and were not used except where corroborated by the narrative.",
+        "The 20 krad functional entry is recorded as failed_at because the report gives 'after 20 and 30 krads' collectively rather than a per-level pass/fail; the last clearly passing functional level is 15 krad for SN 4 and 5 only."
+      ],
+      "notes": "10 parts tested: 8 irradiated under bias (SN 1-8), 2 controls (SN 9, 10). 74 parts procured. Dose steps 2.5, 5, 10, 15, 20, 30, 50 krad, then 24 h and 168 h anneals at 25 C under bias. Package 24-pin DIP. This is a very soft part - parametric failure by 5 krad(Si) and effectively non-operational by 20 krad(Si). Table V lists per-test data for SN #3 through the 20 krad step; Appendix I describes each test."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

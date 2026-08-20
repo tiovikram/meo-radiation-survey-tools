@@ -1,0 +1,75 @@
+{
+  "document": {
+    "reference": "B080100b.pdf",
+    "title": "Single Event Transient and Destructive Single Event Effects Testing of the AFL12012DX/CH Advanced Analog Lambda, Inc. DC/DC Converters",
+    "date": "2000-08-24",
+    "document_number": "B080100b",
+    "authors": ["Jim Howard", "Robert Reed", "Barry Willits", "Jim Forney", "Hak Kim"],
+    "test_facility": "Brookhaven National Laboratory Single Event Effects Test Facility (heavy ion)",
+    "modality": "text",
+    "pages": 3
+  },
+  "parts": [
+    {
+      "part_number": "AFL12012DX/CH",
+      "manufacturer": "Advanced Analog Lambda, Inc.",
+      "function": "DC/DC Converter",
+      "technology": null,
+      "lot_date_code": "0005",
+      "sample_size": 1,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SET",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 37.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Vin = 120 and 126 V, load ~7.7 W, 20-25 C, Br ion LET = 37 MeVcm2/mg, all four die regions",
+          "source_quotes": [
+            {"quote": "For the first of the conditions (high voltage and low loading), no single event transients were observed at the output voltage port and no destructive events were observed for any of the four regions.", "page": 2},
+            {"quote": "Ion           LET\n(MeVcm2/mg)\nBr            37", "page": 1}
+          ]
+        },
+        {
+          "effect": "SEE",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 37.0,
+          "saturated_xs_cm2": 1.2e-07,
+          "xs_basis": "per device; single destructive event, sample size of one",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Vin = 116 V, load ~57.6 W, 20-25 C, Br ion LET = 37 MeVcm2/mg, die region #1",
+          "source_quotes": [
+            {"quote": "the device did experience a destructive event when region #1 was exposed under the second set of conditions. That event resulted in the output dropping to zero volts and a loss of functionality that was not recovered after a power cycle.", "page": 2},
+            {"quote": "This destructive condition occurred for the only LET ion used (LET = 37). ... The only thing that can be said about the LET threshold is that it is less than 37.", "page": 2},
+            {"quote": "The calculated cross section for this one event is approximately 1.2 x 10-7 cm2, but the beam was on for a time before it was noticed that the output of the device had dropped to zero.", "page": 2}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Cross section 1.2e-7 cm2 is derived from a single destructive event on a sample size of one; the report itself states no statistical significance can be placed on it and that the beam was on for an unknown time before detection.",
+        "Report cites a related part AFL12005SX/CH with a destructive event at LET 12; that is a different part number and is not extracted as a part entry here.",
+        "Destructive mechanism not identified in the report (not stated as SEB or SEGR), so effect recorded as generic SEE."
+      ],
+      "notes": "Device de-lidded and active area divided into four regions; only one ion (Br, LET 37) was available, so no LET threshold or Weibull fit could be established. Report classifies the device as Category 3."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

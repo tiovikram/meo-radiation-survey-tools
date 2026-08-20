@@ -1,0 +1,74 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/28390/NEPP-TR-TID-2016Oct-Chen-15-062-UC1823A-TN39590.pdf",
+    "title": "Total Ionizing Dose Test Report for the UC1823A Pulse Width Modulator",
+    "date": "2016-10",
+    "document_number": "NEPP-TR-TID-2016Oct-Chen-15-062-UC1823A-TN39590",
+    "authors": ["Dakai Chen", "James Forney"],
+    "test_facility": "Room air source gamma ray facility (MIL-STD-883-H TM1019), active air-ionization dosimetry, Pb/Al filter box",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "UC1823A",
+      "manufacturer": "Texas Instruments",
+      "function": "Pulse Width Modulator (PWM) controller",
+      "technology": null,
+      "lot_date_code": "1345",
+      "sample_size": 10,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "Functional operation; both irradiation bias conditions (5 samples switched on/off for characterisation, 5 continuously biased on); 12 V supply, 541 kHz, non-inverting VIN 2.5 V, room temperature",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "All parts remained functional throughout the irradiation up to 30 krad(Si). The two bias conditions yielded similar results.", "page": 4},
+            {"quote": "Target Dose Rate                                          10 mrad(Si)/s", "page": 1}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "characterised_to",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Error amplifier input bias current (IB) and input offset voltage (VOS), parts taken out of their biased state for characterisation; no specification limits are stated and no pass/fail is declared",
+          "dose_rate_rad_s": 0.01,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Figure 2 shows the average input bias current of the error amplifier vs. total dose for the parts that were taken out of their biased state during characterization. Figure 3 shows the average input offset voltage of the error amplifier vs. total dose for the same set of parts. All other measured parameters showed negligible drift with total dose.", "page": 4},
+            {"quote": "Error Amp bias +                 nA           381         384     391     406     428      459     521", "page": 6},
+            {"quote": "error Amp offset                 mV            1.5        1.56     1.7     1.6     1.9       2     2.1", "page": 6}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "The report declares no specification limits and no pass/fail for parametric drift, so the parametric entry uses characterised_to rather than at_least",
+        "Index lists the part as UC1823; the document tests UC1823A (DLA drawing 5962-8990502VEA)",
+        "Cover page is internally inconsistent: 'Test Date: Oct 2016' but 'Test Report: 1/27/2016'",
+        "Table I lists dose levels as 3, 6, 9, 12, 18 and 30 krad(Si); the Appendix A raw data columns are 3.2, 6, 9, 12, 20 and 30 krad, and Appendix B mixes 18 and 20 across DUTs",
+        "Appendix headers give the dose rate as 0.6 rad/min (= 0.01 rad(Si)/s), consistent with the 10 mrad(Si)/s target",
+        "Appendix B (continuously biased) shows Icc flipping sign from +0.027 A to -0.024 A at the 30 krad step for every DUT including the control (Dut_5), which points to a measurement artefact rather than a radiation effect"
+      ],
+      "notes": "Error amplifier input bias current rose about 37% (e.g. Dut_1 381 -> 521 nA, Dut_5 384 -> 538 nA) and input offset voltage roughly doubled (1.5 -> 2.7 mV on Dut_5) between 0 and 30 krad(Si). Control device values were flat over the same range. Part was suspected of ELDRS, hence the 10 mrad(Si)/s rate; no high-rate comparison arm is reported."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

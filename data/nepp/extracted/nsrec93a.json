@@ -1,0 +1,1038 @@
+{
+  "document": {
+    "reference": "nsrec93a.pdf",
+    "title": "Heavy Ion Test Results for Electronic Devices",
+    "date": null,
+    "document_number": null,
+    "authors": [
+      "Kenneth A. LaBel",
+      "Christina M. Crabtree",
+      "E.G. Stassinopoulos",
+      "Donald Wiseman",
+      "Amy K. Moran"
+    ],
+    "test_facility": "Brookhaven National Laboratory Single Event Upset Test Facility (SEUTF), tandem Van de Graaff",
+    "modality": "text",
+    "pages": 9
+  },
+  "parts": [
+    {
+      "part_number": "RS Encoder",
+      "manufacturer": "UTMC / NASA VLSI Design Center (SERC)",
+      "function": "Reed Solomon Data and Command Encoding custom IC",
+      "technology": "Bulk CMOS/EPI (UTMC radiation hardened)",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 38.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.00065,
+          "xs_at_let_mev_cm2_mg": 120.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Full set of test vectors from a pattern generator; test circuitry at 1.0 MHz with a 5.0 V power supply; room temperature; two device samples. LET0.1 is ~58.",
+          "source_quotes": [
+            {
+              "quote": "RS Encoder    38    6.5E-4/device    > 120",
+              "page": 3
+            },
+            {
+              "quote": "The RS Encoder tested well. Figure 1 is a log-linear graph of the raw data for two device samples. Figure 2 is the linear-linear plot of the same data. The SEU LETth is approximately 38 the LET0.1 is ~58). Figure 2 shows that a saturation device cross-section is not reached. The maximum device cross-section (@ LET = 120) is 6.5E-4 cm2.",
+              "page": 4
+            },
+            {
+              "quote": "The objective of this study was to determine the Linear Energy Transfer (LET) threshold (as recommended in Ref. [1] as the minimum LET value to cause an effect at a fluence of 1E7 particles/cm2 and saturation cross section [1] of candidate spacecraft electronics for Single Event Upset (SEU) and latchup (SEL) due to heavy ions.",
+              "page": 1
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Power supply current monitored for SEL; 5.0 V supply, room temperature",
+          "source_quotes": [
+            {
+              "quote": "RS Encoder    38    6.5E-4/device    > 120",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Table 2 heads the column 'Sat. Cross-section' but the narrative explicitly states 'a saturation device cross-section is not reached'. saturated_xs_cm2 is therefore left null and the value is recorded as xs_at_let_cm2 at LET 120.",
+        "LET0.1 (the LET at which the cross section reaches 10% of maximum) is ~58 - no schema slot, recorded here."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "UT71256",
+      "manufacturer": "UTMC",
+      "function": "32Kx8 Static RAM (SRAM)",
+      "technology": "Bulk 1.2 micron CMOS/EPI with cross-coupled resistors",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 80.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 3.1e-12,
+          "xs_at_let_mev_cm2_mg": 120.0,
+          "xs_basis": "per bit",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static test with alternating 1/0 test pattern; test circuitry nominally 1.3 MHz at 5.0 V; room temperature. Two sample wafer lots with differing cross-coupled resistor values. No SEUs up to LET 81.9; sporadic SEUs on six runs between LET 81.9 and 120 were attributed to a noisy ground line on the test set and were not repeatable.",
+          "source_quotes": [
+            {
+              "quote": "UT71256    > 80    < 3.1E-12/bit    > 120",
+              "page": 3
+            },
+            {
+              "quote": "Both wafer lots tested well. No SEUs were seen up to a LET of 81.9. Sporadic SEUs were seen on six runs (LETs between 81.9 and 120) and mixed between lots, but repeatability of the SEUs was impossible. A noisy ground line on the test set was determined to be the cause of these SEUs. To be conservative, however, the SEU LETth is > 8O with a device cross-section of < 3.1E-12 cm2 per bit.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEL on any test run up to LET 120",
+          "source_quotes": [
+            {
+              "quote": "No SEL was seen on any test run up to a LET of 120.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Table 2 reports the no-event limit under the 'Sat. Cross-section' heading; it is recorded as a limiting xs_at_let_cm2, not a saturated cross section."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "Hot Rod TX/REC",
+      "manufacturer": "Gazelle",
+      "function": "High-speed communications transmitter and receiver chipset (>100 Mbps)",
+      "technology": "GaAs",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEL test only; DUT biased and clocked with Icc monitored; room temperature. No signs of SEL up to the maximum tested LET value of 120.",
+          "source_quotes": [
+            {
+              "quote": "Hot Rod    NA    NA    > 120",
+              "page": 3
+            },
+            {
+              "quote": "SEL test only was performed. No signs of SEL were seen up to the maximum tested LET value of 120.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "SEU was not characterised for this chipset (Table 2 reads 'NA'); the document places it in the category 'Recommended for SEL concerns but requires further SEU testing'.",
+        "The chipset comprises two GaAs ICs (a transmitter and a receiver) tested together; the SEL result is a single chipset-level measurement."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "PALC22V10D-15DMB",
+      "manufacturer": "Cypress Semiconductor",
+      "function": "22V10 Programmable Array Logic (PAL)",
+      "technology": "CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 26.4,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test; latched up at the initial LET offering of 26.4 as soon as the beam was placed on the device; room temperature. After power resetting, permanent errors were found in both device types (akin to SEUs reprogramming the device). No further tests were performed.",
+          "source_quotes": [
+            {
+              "quote": "22V10D-15 (CMOS)    NA    NA    << 26 ;  22V10B-15 (CMOS EPROM)    NA    NA    << 26",
+              "page": 3
+            },
+            {
+              "quote": "Two device types, PALC22V1OB-15DMB (CMOS w/ internal EPROM) and PALC22VlOD-lSDMB (CMOS), latched up at the initial LET offering of 26.4 as soon as the beam was placed on these devices. After power resetting the devices, permanent errors were discovered in both types (this is akin to SEUs causing reprogramming of the devices). SEL LETth is << 26. The SEU threshold is presumed to be even lower. Based on the initial result, no further tests were performed on these samples.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Table 2 states 'SEL LETth << 26' while the narrative says latchup occurred at the initial LET offering of 26.4. The recorded upper bound uses the actual tested LET (26.4).",
+        "The SEU threshold is described only as 'presumed to be even lower' - a presumption, not a measurement, so no SEU record is emitted.",
+        "The index lists a single part '22V10'; the document tests three distinct 22V10 devices (D-15 CMOS, B-15 CMOS EPROM, C-10 BiCMOS) which are emitted separately.",
+        "The document classifies these devices as 'Not recommended for space usage'."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "PALC22V10B-15DMB",
+      "manufacturer": "Cypress Semiconductor",
+      "function": "22V10 Programmable Array Logic (PAL)",
+      "technology": "CMOS with internal EPROM",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 26.4,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test; latched up at the initial LET offering of 26.4 as soon as the beam was placed on the device; room temperature. After power resetting, permanent errors were found in both device types (akin to SEUs reprogramming the device). No further tests were performed.",
+          "source_quotes": [
+            {
+              "quote": "22V10D-15 (CMOS)    NA    NA    << 26 ;  22V10B-15 (CMOS EPROM)    NA    NA    << 26",
+              "page": 3
+            },
+            {
+              "quote": "Two device types, PALC22V1OB-15DMB (CMOS w/ internal EPROM) and PALC22VlOD-lSDMB (CMOS), latched up at the initial LET offering of 26.4 as soon as the beam was placed on these devices. After power resetting the devices, permanent errors were discovered in both types (this is akin to SEUs causing reprogramming of the devices). SEL LETth is << 26. The SEU threshold is presumed to be even lower. Based on the initial result, no further tests were performed on these samples.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Table 2 states 'SEL LETth << 26' while the narrative says latchup occurred at the initial LET offering of 26.4. The recorded upper bound uses the actual tested LET (26.4).",
+        "The SEU threshold is described only as 'presumed to be even lower' - a presumption, not a measurement, so no SEU record is emitted.",
+        "The index lists a single part '22V10'; the document tests three distinct 22V10 devices (D-15 CMOS, B-15 CMOS EPROM, C-10 BiCMOS) which are emitted separately.",
+        "The document classifies these devices as 'Not recommended for space usage'."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "PALC22V10C-10",
+      "manufacturer": "Cypress Semiconductor",
+      "function": "22V10 Programmable Array Logic (PAL)",
+      "technology": "BiCMOS (Bipolar and CMOS)",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-07,
+          "xs_at_let_mev_cm2_mg": 120.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test; no sign of SEL or SEUs up to LET 120 with a fluence of 1e7 particles/cm2; room temperature",
+          "source_quotes": [
+            {
+              "quote": "22V10C-10 (BiCMOS)    > 120    < 1E-7/device    > 120",
+              "page": 3
+            },
+            {
+              "quote": "The PALC22Vl0C-lO performed much differently. This is a BiCMOS (Bipolar and CMOS) process device. This device exhibited no sign of SEL or SEUs up to LET values of 120 with a fluence of lE7 particles per cm2.",
+              "page": 5
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 120.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEL up to LET 120 at a fluence of 1e7 particles/cm2",
+          "source_quotes": [
+            {
+              "quote": "22V10C-10 (BiCMOS)    > 120    < 1E-7/device    > 120",
+              "page": 3
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "The '< 1E-7/device' figure appears under Table 2's 'Sat. Cross-section' heading but is a no-event limit; recorded as a limiting cross section. It is consistent with 1/1e7 cm-2.",
+        "The document places this device in the category 'Recommended for all space missions'."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "Alpha",
+      "manufacturer": "Digital Equipment Corporation",
+      "function": "64-bit RISC microprocessor",
+      "technology": "0.75 micron CMOS",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 3.35,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.0005,
+          "xs_at_let_mev_cm2_mg": 11.4,
+          "xs_basis": "per device",
+          "xs_bound": "greater_than",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Device biased and clocked at 50 MHz, tested for SEL only; room temperature. SEL was seen at ALL tested LET values (3.35 to 11.4).",
+          "source_quotes": [
+            {
+              "quote": "Alpha    NA    NA    < 3.35",
+              "page": 3
+            },
+            {
+              "quote": "The Alpha is a 64-bit Reduced Instruction Set Computer (RISC) processor from Digital Equipment Corporation fabricated on a 0.75 micron CMOS process. The device was biased, clocked at 50 MHz, and tested for SEL only.",
+              "page": 5
+            },
+            {
+              "quote": "SEL was seen at all tested LET values (3.35 to 11.4). SEL LETth is < 3.35 with a device cross-section (at LET = 11.4) of > 5E-4 cm2 per device.",
+              "page": 5
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "The cross section is stated as '> 5E-4 cm2 per device' at LET 11.4, i.e. a lower limit, recorded with xs_bound 'greater_than'.",
+        "SEU was not characterised (Table 2 reads 'NA'). The document classifies the Alpha as 'Not recommended for space usage'."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "AM7968",
+      "manufacturer": "Advanced Micro Devices",
+      "function": "TAXIchip Transmitter (general-purpose interface for point-to-point communications up to 175 Mbaud serially)",
+      "technology": "TTL and Analog logic sections plus an ECL Serial I/O section",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 50.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-08,
+          "xs_at_let_mev_cm2_mg": 50.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Transmitter and receiver mounted together on one test board with power and ground supplied, inputs biased, and a 16 MHz oscillator clocking the DUTs; room temperature. No signs of latchup during any test run. Maximum LET value tested was 50 with a fluence of 1e8 particles/cm2.",
+          "source_quotes": [
+            {
+              "quote": "TAXI    NA    NA    > 50",
+              "page": 3
+            },
+            {
+              "quote": "The DUTs were placed on a test board with power and ground supplied, inputs biased, and a 16 MHz oscillator clocking the DUTs. No signs of latchup were exhibited during any of the test runs. Maximum LET value tested was 50 with a fluence of lE8 particles per cm2. Therefore, either the SEL LET threshold is > 50 or the effective saturation cross section for SEL is < 1E-8 cm2 per device.",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "MUTUALLY EXCLUSIVE READINGS: the document states 'either the SEL LET threshold is > 50 OR the effective saturation cross section for SEL is < 1E-8 cm2 per device'. Both are recorded on the single record (bound=lower_bound at LET 50, and a limiting cross section of 1e-8 cm2) because they describe the same zero-event run - they must not be counted as two independent findings.",
+        "The 1e-8 cm2 limit is consistent with 1/1e8 cm-2.",
+        "The AM7968 transmitter and AM7969 receiver were tested TOGETHER on one board; the SEL result is a single chipset-level measurement reported for both parts - do not count as two independent findings.",
+        "SEU was not characterised (Table 2 reads 'NA'). The document places the TAXI chipset in the category 'Recommended for SEL concerns but requires full SEU characterization'."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "AM7969",
+      "manufacturer": "Advanced Micro Devices",
+      "function": "TAXIchip Receiver (general-purpose interface for point-to-point communications up to 175 Mbaud serially)",
+      "technology": "TTL and Analog logic sections",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 50.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1e-08,
+          "xs_at_let_mev_cm2_mg": 50.0,
+          "xs_basis": "per device",
+          "xs_bound": "limiting",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Transmitter and receiver mounted together on one test board with power and ground supplied, inputs biased, and a 16 MHz oscillator clocking the DUTs; room temperature. No signs of latchup during any test run. Maximum LET value tested was 50 with a fluence of 1e8 particles/cm2.",
+          "source_quotes": [
+            {
+              "quote": "TAXI    NA    NA    > 50",
+              "page": 3
+            },
+            {
+              "quote": "The DUTs were placed on a test board with power and ground supplied, inputs biased, and a 16 MHz oscillator clocking the DUTs. No signs of latchup were exhibited during any of the test runs. Maximum LET value tested was 50 with a fluence of lE8 particles per cm2. Therefore, either the SEL LET threshold is > 50 or the effective saturation cross section for SEL is < 1E-8 cm2 per device.",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "MUTUALLY EXCLUSIVE READINGS: the document states 'either the SEL LET threshold is > 50 OR the effective saturation cross section for SEL is < 1E-8 cm2 per device'. Both are recorded on the single record (bound=lower_bound at LET 50, and a limiting cross section of 1e-8 cm2) because they describe the same zero-event run - they must not be counted as two independent findings.",
+        "The 1e-8 cm2 limit is consistent with 1/1e8 cm-2.",
+        "The AM7968 transmitter and AM7969 receiver were tested TOGETHER on one board; the SEL result is a single chipset-level measurement reported for both parts - do not count as two independent findings.",
+        "SEU was not characterised (Table 2 reads 'NA'). The document places the TAXI chipset in the category 'Recommended for SEL concerns but requires full SEU characterization'."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "7202RE",
+      "manufacturer": "Integrated Device Technology (IDT)",
+      "function": "1Kx9 FIFO",
+      "technology": "CMOS/EPI (IDT radiation enhanced process)",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 3.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 0.00424,
+          "xs_at_let_mev_cm2_mg": 34.0,
+          "xs_basis": "per device",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Dynamic test, three DUTs, room temperature. Cross sections at higher LET values were unobtainable because of SEL. SEU LET0.1 is ~7.5. Several test patterns other than checkerboard produced no statistical difference, and no significant difference was seen for 0-to-1 versus 1-to-0 SEUs.",
+          "source_quotes": [
+            {
+              "quote": "7202RE    3.5    4.24E-3/device    38-40",
+              "page": 3
+            },
+            {
+              "quote": "2. Figure 3 shows the SEU cross-section per bit for all three DUTs versus the tested LET value. The maximum cross-section measured was ~4.24E-3 cm2 per device at an LET of 34. Cross-sections at higber LET values were unable to be obtained due to the occurrence of SEL. The SEU LETth is ~3.5. The SEU LET0.1 is ~7.5.",
+              "page": 6
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 38.0,
+          "let_threshold_upper_mev_cm2_mg": 40.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEL seen in all DUTs with thresholds varying from 38 to 40 at particle fluences of < 1e6 particles/cm2; dynamic test, room temperature. Consistent with data reported in Ref. [3].",
+          "source_quotes": [
+            {
+              "quote": "l. SEL was seen in all DUTs with LET thresholds varying from 38 to 40 at particle fluences of < 1E6 particles/cm2. This is consistent with data reported in Ref. [3].",
+              "page": 6
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Table 2 lists 4.24E-3 cm2/device under 'Sat. Cross-section' but the narrative calls it 'the maximum cross-section measured' at LET 34, with higher-LET points unobtainable because of SEL. Recorded as xs_at_let_cm2, not saturated_xs_cm2.",
+        "The narrative says 'Figure 3 shows the SEU cross-section PER BIT' but then quotes the maximum as '4.24E-3 cm2 PER DEVICE' - internal inconsistency in the basis; per device is used, matching Table 2.",
+        "The 38-40 SEL bracket is a spread across DUTs, not a single-part bracket.",
+        "The document places this device in the category 'may be used in a non-critical application that can tolerate SEUs, but only in low earth orbits'."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "HM628512",
+      "manufacturer": "Hitachi",
+      "function": "4 Mbit SRAM",
+      "technology": "Hi-CMOS/EPI",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 1.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 3e-07,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "per bit",
+          "xs_bound": "measured",
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Static mode, over 130 test runs, three DUTs, room temperature. LET0.1 is ~5. No statistical difference for 0-to-1 versus 1-to-0 bit flips and no test-pattern dependence.",
+          "source_quotes": [
+            {
+              "quote": "HM628512    < 1.5    3.0E-7/bit    > 90",
+              "page": 3
+            },
+            {
+              "quote": "2. Figures 4 and 5 show the cross section per bit for all three DUTs versus the test LET value. The maximum (saturation) cross section per bit is ~3E-7 cm2 (1.25 cm2/device). The SEU LETth < 1.5. The LET0.1 is ~5.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 26.6,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Single Hard Errors (SHEs) or 'stuck bits' - bits stuck at one value. Seen at LET values of 90, 40 and 26.6 for DUTs 1, 2 and 3 respectively. Only 'onesies and twosies' numbers of errors; no cross section could be determined.",
+          "source_quotes": [
+            {
+              "quote": "3. Single Hard Errors (SHEs) or \"stuck bits\" (i.e., bits that were stuck at one value) were seen at LET values of 90, 40, and 26.6 for DUTs 1, 2 and 3, respectively. These were \"onesies and twosies\" numbers of errors and no cross section was able to be determined.",
+              "page": 7
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 90.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEL seen on any of over 130 static test runs, maximum LET 90",
+          "source_quotes": [
+            {
+              "quote": "1. No SEL was seen on any test run (maximum LET of 90) during this experiment.",
+              "page": 7
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The document calls 3e-7 cm2/bit 'the maximum (saturation) cross section per bit', with a per-device equivalent of 1.25 cm2 - the per-device figure is the physical die area scale and is recorded here rather than in a field.",
+        "The SHE/stuck-bit record uses the LOWEST of the three per-DUT observation LETs (26.6); the other two (90 and 40) are in this flag. The three values are per-DUT observations, not a bracket.",
+        "Hitachi could not supply a physical bit map, so multiple upsets within the same word from a single ion strike could not be determined - failed-word rate analysis is therefore not possible from this data.",
+        "The document places this device in the category 'Recommended with system design constraints', requiring EDAC."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "CS5327",
+      "manufacturer": "Crystal Semiconductor",
+      "function": "Stereo (dual) 16-bit delta-sigma Analog-to-Digital Converter",
+      "technology": "3.0 micron CMOS analog die + 2.0 micron CMOS digital die",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 3.5,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "SEUs seen qualitatively in reconstructed output data at EVERY test LET value; room temperature. Device cross-sections could not be determined because of noise reducing the effective number of bits and problems capturing an accurate number of SEUs.",
+          "source_quotes": [
+            {
+              "quote": "CS5327    < 3.5    NA    > 40",
+              "page": 3
+            },
+            {
+              "quote": "Because of difficulty with noise reducing effective number of bits of the device, as well as problems capturing an accurate number of SEUs we were unable to determine device cross- sections. However, we were able to see SEUs (qualitatively in reconstructed output data) at every test LET value, hence the SEU LETth is < 3.5.",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 40.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "No SEL at any tested LET value, maximum LET 40",
+          "source_quotes": [
+            {
+              "quote": "No SEL was seen at any tested LET values (maximum LET of 40).",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "No cross section could be determined for this device; Table 2 reads 'NA'.",
+        "The document places this device in the category 'Recommended for SEL concerns but requires further SEU testing'."
+      ],
+      "notes": null
+    },
+    {
+      "part_number": "EMXO",
+      "manufacturer": "Ball Efratom",
+      "function": "Temperature-controlled precision oscillator",
+      "technology": "Hybrid Circuit",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 85.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Frequency monitored to 1 part in a million (the definition of an SEU for this DUT); power 5.0 V for SEU tests. Neither SEUs nor SEL seen at LET values between 3.4 and 85.",
+          "source_quotes": [
+            {
+              "quote": "EMXO    > 85    NA    > 85",
+              "page": 3
+            },
+            {
+              "quote": "The Ball Efatrom EMXO is a hybrid precision temperature controlled oscillator. Power was supplied to the DUT and the frequency monitored to 1 part in a million (i.e., definition for this DUT of an SEU). Power was 5.0V for SEU tests and 5.5V for SEL tests.",
+              "page": 8
+            },
+            {
+              "quote": "Neither SEUs nor SEL was seen on the Ball Efatrom EMXO oscillator at LET values between 3.4 and 85 (MeV*cm2/mg).",
+              "page": 8
+            }
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 85.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {
+            "l0": null,
+            "w": null,
+            "s": null
+          },
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {
+            "a": null,
+            "b": null
+          },
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Power 5.5 V for SEL tests; no SEL at LET values between 3.4 and 85",
+          "source_quotes": [
+            {
+              "quote": "EMXO    > 85    NA    > 85",
+              "page": 3
+            },
+            {
+              "quote": "Neither SEUs nor SEL was seen on the Ball Efatrom EMXO oscillator at LET values between 3.4 and 85 (MeV*cm2/mg).",
+              "page": 8
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Manufacturer name is spelled 'Ball Efatrom' in the narrative and 'Ball Efatrom' in Table 1; the correct company name is Ball Efratom.",
+        "No fluence is stated for the EMXO runs, so no limiting cross section can be derived.",
+        "The document places this device in the category 'Recommended for all space missions'."
+      ],
+      "notes": null
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "The index claims 11 parts; this extraction reports 13. The index lists '22V10' as a single part but the document tests three distinct Cypress 22V10 devices with different results (PALC22V10D-15DMB, PALC22V10B-15DMB, PALC22V10C-10), which are emitted separately.",
+      "AM7968 and AM7969 (the TAXI chipset) were tested together on a single board; the identical SEL record appears on both parts and is flagged as one chipset-level measurement, not two independent findings.",
+      "Figures 1-5 (cross-section versus LET plots for the RS Encoder, 7202RE and HM628512) are not resolvable from the extracted text layer; no additional cross sections have been read from them. All recorded cross sections come from Table 2 and the narrative.",
+      "Ions used: C-12 (LET 1.45), F-19 (3.45), Cl-35 (11.5), Ni-58 (26.7), I-127 (59.7), Au-197 (81.9). Intermediate and higher effective LETs (up to 120) were obtained by changing the angle of incidence. The document notes energies and LETs are nominal due to beam variances across multiple test dates.",
+      "No document date is printed; the newest reference cited is from July 1992 and the filename indicates NSREC 1993."
+    ],
+    "parts_claimed_by_index": 11
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "document": {
+    "reference": "C111101.pdf",
+    "title": "NAVSEA LTC1272 Total Dose Test Report - Final Report",
+    "date": "2001-11-11",
+    "document_number": "C111101",
+    "authors": ["John Bings", "John Seiler"],
+    "test_facility": "NAVSEA Crane Code 6054, Shepherd Model 484 Cobalt-60 tunnel irradiator",
+    "modality": "text",
+    "pages": 33
+  },
+  "parts": [
+    {
+      "part_number": "LTC1272",
+      "manufacturer": "Linear Technology (LTC)",
+      "function": "12 bit, 250 kHz monolithic sampling analog-to-digital converter",
+      "technology": "LTBiCMOS",
+      "lot_date_code": "0018",
+      "sample_size": 8,
+      "tid": [
+        {
+          "value_krad": 5.0,
+          "bound": "failed_at",
+          "failed_at_krad": 5.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Static bias during irradiation (Vdd = +5.0 V, clock and Ain grounded), 2 parts (SN 5, 6). Maximum differential non-linearity exceeded the +1.0 LSB specification limit at 5 krad(Si); ENOB dropped approximately 10% at 5 krad and approximately 20% at 7.5 krad.",
+          "dose_rate_rad_s": 0.83,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 h biased room temperature anneal immediately after irradiation",
+          "source_quotes": [
+            {"quote": "Both devices biased statically had (maximum) differential non-linearity greater than +1.0 (specification limit) at 5krad(Si).", "page": 2},
+            {"quote": "Statically biased devices showed drop in ENOB of approximately 10% at 5.0krad(Si) and a drop in ENOB of approximately 20% at 7.5krad(Si).", "page": 4},
+            {"quote": "In-situ bias conditions did have an impact on performance, with the dynamically biased parts showing a more gradual degradation in performance beginning at 7.5krad(Si), and the statically biased parts having a more rapid degradation in performance beginning at 5.0krad(Si), see Figure 2.", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 7.5,
+          "bound": "failed_at",
+          "failed_at_krad": 7.5,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Dynamic bias during irradiation (Vdd = +5.0 V, 3.125 MHz clock, 9.995 kHz 4.8 Vp-p sinusoidal input), 6 parts (SN 1, 2, 3, 4, 7, 8). Five of the six dynamically biased devices had maximum DNL greater than 1.0 LSB at 7.5 krad(Si); part #3 was the exception, going out of specification at 10 krad(Si).",
+          "dose_rate_rad_s": 0.83,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 h biased room temperature anneal immediately after irradiation",
+          "source_quotes": [
+            {"quote": "Five devices biased dynamically had (maximum) differential non-linearity greater than 1.0 at 7.5krad(Si).", "page": 2},
+            {"quote": "Figure 2 shows statically biased devices being out of the maximum DNL specification of +1.0 at 5.0krad(Si) and dynamically biased devices being out of maximum DNL specification at 7.5krad(Si). Part #3 is an exception, being out of specification at 10krad(Si).", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 5.0,
+          "bound": "failed_at",
+          "failed_at_krad": 5.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "All eight devices, both bias conditions: parametric failures on the digital outputs (inability to produce all-low or all-high voltage levels on all bits) were observed at 5 krad(Si). The report attributes the problem to the input sample-and-hold circuitry rather than the output drivers.",
+          "dose_rate_rad_s": 0.83,
+          "dose_rate_range_rad_s": null,
+          "annealing": null,
+          "source_quotes": [
+            {"quote": "Parametric failures were observed at 5krad(Si) on all devices. This was made evident by an inability of the device to produce all low voltage levels or all high voltage levels on all bits.", "page": 5},
+            {"quote": "Parametric shifts were observed at 5krad(Si).", "page": 2}
+          ]
+        },
+        {
+          "value_krad": 7.5,
+          "bound": "failed_at",
+          "failed_at_krad": 7.5,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "Missing codes (min DNL = -1.0). Summary states missing codes for both statically biased devices and one dynamically biased device at 7.5 krad(Si).",
+          "dose_rate_rad_s": 0.83,
+          "dose_rate_range_rad_s": null,
+          "annealing": "After the 168 h anneal part #3 still had missing codes",
+          "source_quotes": [
+            {"quote": "Both devices biased statically and one device biased dynamically had missing codes at 7.5krad(Si).", "page": 2},
+            {"quote": "In Figure 3 it can be seen that all devices had missing codes at 10krad(Si), except part #7, which had missing codes at 15krad(Si).", "page": 4}
+          ]
+        },
+        {
+          "value_krad": 30.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": "functional",
+          "provenance": "measured",
+          "condition": "Functionality only: all eight devices were still functional at the maximum cumulative level of 30 krad(Si), although at a significantly degraded performance level (ENOB down more than 25%). Both bias conditions.",
+          "dose_rate_rad_s": 0.83,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 h biased room temperature anneal produced significant recovery (ENOB above 9.0 for all devices) but not to pre-rad levels; all eight devices were still out of the maximum DNL specification after the anneal",
+          "source_quotes": [
+            {"quote": "All eight devices were still functional, though at a significantly degraded performance level, at 30krad(Si).", "page": 2},
+            {"quote": "Although all eight devices were still functional at 30krad(Si), ENOB values showed a drop of more than 25%, except part #3 which actually recovered slightly at 30krad(Si).", "page": 4},
+            {"quote": "After a 168-hour biased room temperature anneal, all eight devices showed a significant improvement in performance, but did not improve to pre rad levels.", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Missing-code onset is contradictory. The Summary says 'Both devices biased statically and one device biased dynamically had missing codes at 7.5krad(Si)'; the Test Results section says 'all devices had missing codes at 10krad(Si), except part #7, which had missing codes at 15krad(Si)'. The 7.5 krad Summary value is recorded as primary and the 10/15 krad narrative is recorded here.",
+        "Dose rate is quoted as 0.8 rad(Si)/sec in the Summary and 0.83 rad(Si)/sec in the Test Setup and on Figures 2-4. 0.83 recorded.",
+        "Parts #2, #3 and #4 inadvertently had the wrong bias applied (clock signal left off) during the irradiation from 5.0 to 7.5 krad(Si); the report states this did not appear to affect the radiation response.",
+        "Devices annealed very rapidly post-irradiation: some devices improved measurably while out of the irradiator for up to 45 minutes between steps. Part #3 was tested last (~30 minutes after irradiation) and shows an apparent recovery at 30 krad(Si) that the authors attribute to annealing, not to a real dose response.",
+        "The voltage reference changed with dose for the parts tested on November 9 but not for those tested on November 13; the reason is stated as unknown.",
+        "DC parametric graphs (Vol, Voh, Voh2) are averages over only those output pins that were at the correct level, so they understate the degradation above 5 krad(Si)."
+      ],
+      "notes": "Eight LTC1272 (SN 1-8) tested in two runs: SN 2, 3, 4, 5, 6 on 9 November 2001 and SN 1, 7, 8 on 11 November 2001. Two statically biased (SN 5, 6), six dynamically biased. Dose increments of interest: 2.5, 5.0, 7.5, 10, 15, 20 and 30 krad(Si). Parameters: SINAD, ENOB, THD, SFDR, DNL plus DC parametrics and power supply currents. Specification points of interest: DNL +/-1.0 LSB max, SINAD 72 dB at 10 kHz, ENOB 11.66 bits. Dynamically biased parts split into two response groups: group 1 (parts 2, 4, 7) ENOB down ~3% at 7.5 krad and ~5% at 10 krad; group 2 (parts 1, 3, 8) ENOB down ~3% at 10 krad and ~8% at 15 krad. Conclusion: 'it is not recommend that this part be used in any system with a radiation specification level of more than 3krad(Si)'."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

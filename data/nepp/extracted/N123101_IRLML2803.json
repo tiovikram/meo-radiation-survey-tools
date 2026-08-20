@@ -1,0 +1,79 @@
+{
+  "document": {
+    "reference": "N123101_IRLML2803.pdf",
+    "title": "NAVSEA Crane Radiation Test Report, Report No: NSWC C6054-IRLML2803-0001 (TID evaluation of the IRLML2803A)",
+    "date": "2001-12-31",
+    "document_number": "NSWC C6054-IRLML2803-0001",
+    "authors": [],
+    "test_facility": "NAVSEA Crane Co-60 test facility, J. L. Shepherd Model 81-22 irradiator with Model 484 radiation tunnel, 8000 Ci source at 670 mm",
+    "modality": "text",
+    "pages": 15
+  },
+  "parts": [
+    {
+      "part_number": "IRLML2803A",
+      "manufacturer": "International Rectifier Corp.",
+      "function": "30 V, 0.25 ohm N-channel power MOSFET, Micro 3 package",
+      "technology": "Power MOSFET",
+      "lot_date_code": "0103 (package markings 1B 1C)",
+      "sample_size": 6,
+      "tid": [
+        {
+          "value_krad": 30.0,
+          "dose_unit": "rad(Si)",
+          "bound": "between",
+          "failed_at_krad": 50.0,
+          "failure_mode": "parametric",
+          "provenance": "measured",
+          "condition": "In-situ bias VD = VS = 0 V, VG = 5 V (6 of the 8 irradiated samples, S/N 2-7). Failing parameter is gate threshold voltage VGS(TH), spec minimum 1 V, measured at IDS = 250 uA with VDS = VGS. At 30 krad(Si) all six read 1.08-1.39 V (in spec); at 50 krad(Si) all six read 0.676-0.974 V (out of spec). IDSS (spec < 1 uA) reached at most 442 nA and RDS_ON (spec < 0.40 ohm) at most 0.25 ohm at 50 krad, so both stayed in spec. Ambient 22 +/- 5 C.",
+          "dose_rate_rad_s": 0.89,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 hours at 25 C under the same bias; VGS(TH) recovered to 1.19-1.53 V (all six back in spec) and IDSS fell back to 3.15-10.8 nA, while RDS_ON rose slightly to 0.27-0.29 ohm",
+          "source_quotes": [
+            {"quote": "Test results indicate that IDSS increased to a maximum of 442 nA at 50 krds and to 10.8 nA after anneal; RDSON decreased slightly to a minimum of 0.23 ohms at 50 krds but increased slightly to 0.29 ohms after anneal; and VGSTH decreased to a minimum of 0.67 V at 50 krds and to 1.15 V after anneal.", "page": 1},
+            {"quote": "Gate Threshold Voltage           IDS = 250 µA                  VGS(TH)                   >1V\n                                       VDS = VGS", "page": 2},
+            {"quote": "Radiation Level 30,000 rd(Si)\n         002         3.80E-09             0.25                  1.33               Biased\n         003         3.10E-09             0.24                  1.08               Biased\n         004         2.00E-09             0.24                  1.18               Biased\n         005         1.40E-09             0.25                  1.39               Biased\n         006         1.50E-09             0.25                  1.33               Biased\n         007         2.30E-09             0.24                  1.16               Biased", "page": 8},
+            {"quote": "Radiation Level 50,000 rd(Si)\n         002         6.40E-08             0.24                  0.908              Biased\n         003         4.42E-07             0.23                  0.676              Biased\n         004         1.24E-07             0.23                  0.782              Biased\n         005         2.80E-08             0.25                  0.974              Biased\n         006         4.30E-08             0.25                  0.914              Biased\n         007         1.66E-07             0.23                  0.761              Biased", "page": 8},
+            {"quote": "Based upon the dosimetry, the dose rate was determined to be 0.89 rd(Si)/s.", "page": 5}
+          ]
+        },
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All leads common (unbiased), S/N 8 and 9 - the two of the eight irradiated samples that were biased with all leads tied together. At 50 krad(Si) VGS(TH) read 1.266 and 1.153 V (spec minimum 1 V), IDSS 0.54 and 0.709 nA (spec < 1 uA) and RDS_ON 0.24 ohm (spec < 0.40 ohm) - all three parameters still in spec at the highest level tested. Ambient 22 +/- 5 C.",
+          "dose_rate_rad_s": 0.89,
+          "dose_rate_range_rad_s": null,
+          "annealing": "168 hours at 25 C under the same bias; VGS(TH) 1.25 and 1.15 V, IDSS 0.796 and 1.18 nA, RDS_ON 0.24 ohm",
+          "source_quotes": [
+            {"quote": "Radiation Level 50,000 rd(Si)\n         008         5.40E-10             0.24                  1.266          PINS COMMON\n         009         7.09E-10             0.24                  1.153          PINS COMMON", "page": 8},
+            {"quote": "Figure 1 depicts the TID insitu bias circuit used for six of the eight test samples. The other two samples were biased with all leads common. Figure 2 shows the CAD layout of the TID bias board. Note that all eight test samples were exposed simultaneously.", "page": 2},
+            {"quote": "Gate Threshold Voltage           IDS = 250 µA                  VGS(TH)                   >1V\n                                       VDS = VGS", "page": 2}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "The report never states a pass/fail conclusion. The bounds recorded here come from comparing the tabulated Appendix C/D readings against the specification limits printed in section 4.0 of the same report (IDSS < 1 uA, RDS_ON < 0.40 ohm, VGS(TH) > 1 V). The report itself only says the parameters 'decreased' or 'increased'.",
+        "Bias dependence is strong and is the main result: the six in-situ biased parts (VG = 5 V) all dropped below the 1 V VGS(TH) minimum by 50 krad(Si), while the two all-leads-common parts were still at 1.15-1.27 V at the same level. Recorded as two separate tid[] entries; they must not be merged.",
+        "The summary's 'VGSTH decreased ... to 1.15 V after anneal' quotes the all-leads-common S/N 9 value; the biased-sample post-anneal minimum is 1.19 V (S/N 3).",
+        "Test stopped at 50 krad(Si), so no failure level is established for the all-leads-common condition.",
+        "Sample_size 6 counts the in-situ biased devices. Ten parts were characterised in total: 8 irradiated (6 biased in situ, 2 all-leads-common) and 2 controls (S/N 1 and 10), whose readings were flat across the whole campaign.",
+        "Dosimetry is reported in rd(CaF2) TLD readings converted to rd(Si); five TLD positions gave dose rates 0.8677-0.9228 rd(Si)/s, quoted as 0.89 rd(Si)/s.",
+        "The test plan called for a dose rate < 1 rd(Si)/s; the achieved 0.89 rd(Si)/s satisfies it but this is a high-dose-rate test, with no low-dose-rate or ELDRS data.",
+        "Report number and part description inconsistently spell the performance specification 'IRLM2803' on the cover page; the part is IRLML2803A."
+      ],
+      "notes": "TID levels 2.5, 5, 10, 20, 30 and 50 krad(Si), all irradiated on 12/18-12/19/2001 with electrical measurements between steps. IDSS rises monotonically over five orders of magnitude (3.6e-12 A pre-rad to 4.42e-7 A at 50 krad on the worst biased part) but never reaches the 1 uA limit. RDS_ON actually improves slightly under irradiation (0.25-0.28 to 0.23-0.25 ohm) and recovers upward on anneal. Test performed to the IRLML2803 TID Test Plan drafted by Christian Poivey, NASA-GSFC Code 561, per MIL-STD-750D Method 1019.4. Appendix E holds per-sample and averaged plots of IDSS, RDS_ON and VGS(TH) versus dose and anneal time; they duplicate the Appendix B-D tables, which were used instead."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

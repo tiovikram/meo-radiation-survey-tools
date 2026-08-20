@@ -1,0 +1,57 @@
+{
+  "document": {
+    "reference": "tid/PPM-97-018.pdf",
+    "title": "Radiation Report on: AD570 (MIDEX/MAP POWER)",
+    "date": "1997-05-15",
+    "document_number": "PPM-97-018",
+    "authors": ["K. Sahu"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "scanned",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "AD570",
+      "manufacturer": "Analog Devices",
+      "function": "8-bit A/D Converter",
+      "technology": "Bipolar",
+      "lot_date_code": "9617",
+      "sample_size": 7,
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "dose_unit": "rad(Si)",
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All 43 electrical tests (ICC_conv, ICC_blk, IEE, B/CONVER IIL and IIH, DB IOL/IOH, DB VOH/VOL, DR VOH/VOL, missing codes, differential nonlinearity, relative accuracy, conversion time) passed with no significant degradation in any test parameter; Table IV notes 'Radiation sensitive parameters: none'. Irradiated under bias per Figure 1 (+5 V and -15 V supplies, 3.0 kohm resistors)",
+          "dose_rate_rad_s": 0.022,
+          "dose_rate_range_rad_s": [0.0172, 0.1389],
+          "annealing": "168 hours at 25 C under bias after the 50.0 krad exposure; no significant change in any parameter, all parts passed all tests",
+          "source_quotes": [
+            {"quote": "All parts passed all tests upon irradiation to 50.0 kRads. No significant degradation was observed in any test parameter.", "page": 1},
+            {"quote": "After annealing the parts for 168 hours at 25°C, the parts showed no significant change in any parameter. All parts passed all tests.", "page": 1},
+            {"quote": "Radiation sensitive parameters: none.", "page": 7}
+          ]
+        }
+      ],
+      "see": [],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Contradiction on sample counts: the summary says 'eight parts were irradiated under bias ... and two parts were used as control samples', but the next paragraph and Table I say seven parts were tested - six radiation samples (S/N 51-56) and one control (S/N 50). Table IV's note also says means were calculated over 'the eight parts irradiated'. Recorded sample_size 7 per Table I",
+        "Contradiction on dose rate: the summary says the dose rate was 'between 0.125 and 0.50 kRads/hour', but Table II lists the first step at 0.062 krad/hour. dose_rate_range_rad_s [0.0172, 0.1389] rad/s is converted from the Table II range 0.062-0.500 krad/hour",
+        "dose_rate_rad_s 0.022 rad/s is the stated effective dose rate over the whole test (50,000 rad / 26 days = 80.1 rad/hour), quoted alongside the per-step range in Table II",
+        "Manufacturer guaranteed no radiation tolerance/hardness for this part; specification limits are pre-irradiation datasheet limits only",
+        "50 krad(Si) is the stop level of the test, not a failure level - the parts had not failed when testing ended"
+      ],
+      "notes": "Dose steps 5.0, 10.0, 15.0, 20.0, 30.0 and 50.0 krad(Si). No failures at any level."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

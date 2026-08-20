@@ -1,0 +1,104 @@
+{
+  "document": {
+    "reference": "90292.pdf",
+    "title": "Test Report for IDT 7202RE 1Kx9 FIFO Heavy Ion Tests at BNL 9-2-92, Version 2.0 (SEP-21)",
+    "date": "1992-09-02",
+    "document_number": "SEP-21",
+    "authors": ["K. A. LaBel"],
+    "test_facility": "Brookhaven National Laboratories (BNL) Single Event Upset Test Facility (SEUTF), Tandem Van de Graaff",
+    "modality": "scanned",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "7202RE",
+      "manufacturer": "IDT (Integrated Device Technology)",
+      "function": "1K x 9 FIFO memory",
+      "technology": "CMOS/EPI",
+      "lot_date_code": null,
+      "sample_size": 3,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 38.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Devices delidded, mounted on DUT board in vacuum chamber. SEL observed on all three DUTs; per-device thresholds spanned LET 38 to 40 MeV.cm2/mg, at particle fluences below 1E6 particles/cm2. Upper bracket of the threshold range = 40 MeV.cm2/mg.",
+          "source_quotes": [
+            {"quote": "Single event latchup (SEL) was seen on all DUTs with LET thresholds varying from 38 to 40 at particle fluences of <1E6 particles/cm2.", "page": 5},
+            {"quote": "SEL potential is a negative key for spaceflight usage, albeit an LET threshold for SEL of >35 represents a low probability of occurence, but NOT impossible.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 3.5,
+          "saturated_xs_cm2": 4.6e-07,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "bit",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Test patterns all 1s, all 0s or checkerboard (AA used for most runs); ions F (LET 3.35), Cl (11.4), Ni (26.6) plus tilted angles giving effective LET 3.35 to 55. LET threshold for zero upsets ~3.5 MeV.cm2/mg; the 10%-of-saturation LET threshold is ~7.5 MeV.cm2/mg. No statistical difference between test patterns or between 0-to-1 and 1-to-0 upsets.",
+          "source_quotes": [
+            {"quote": "Figures 1 and 2 show the average SEU cross section per bit for all three DUTs versus the test LET value. The maximum (saturation) cross section per bit is ~4.6E-7 cm2 (4.24e-3 cm2/device). The LET threshold for zero upsets is ~3.5. The 10% (of saturation cross section) LET threshold is ~7.5.", "page": 5},
+            {"quote": "A few test runs were performed with other test patterns than a checkerboard (all zeroes) with no statistical difference than the other data.", "page": 5},
+            {"quote": "No significant statistical difference was seen for 0-to-1 versus 1-to-0 SEUs.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 3.5,
+          "saturated_xs_cm2": 4.24e-03,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "Same test conditions as the per-bit record; device-level saturation cross section quoted alongside the per-bit value for the 1K x 9 (9216 bit) FIFO.",
+          "source_quotes": [
+            {"quote": "The maximum (saturation) cross section per bit is ~4.6E-7 cm2 (4.24e-3 cm2/device).", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "high",
+      "flags": [
+        "Lot date code listed as 'TBS' (to be supplied) in the test-samples table - unknown.",
+        "Figures 1 and 2 are printed sideways and their per-point cross-section values are not resolvable in the scan; the saturation value and thresholds quoted in the narrative text were used instead of figure reading.",
+        "The three devices had different SEL thresholds (38-40); only the range is given, not per-DUT values."
+      ],
+      "notes": "Study performed for the XTE, TRMM and FUSE programs. Three delidded samples in 32-pin DIP. Ions: F (141.9 MeV, LET 3.35), Cl (211.6 MeV, LET 11.4), Ni (263.9 MeV, LET 26.6), with angle variation giving effective LET up to 55. Beam stopped on latchup, max error count or fluence. Author recommends proton testing because the low SEU LET threshold implies proton upsets. Conclusion: part MAY be acceptable for low earth non-critical usage only; NOT recommended for uplink or downlink applications."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

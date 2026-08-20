@@ -1,0 +1,116 @@
+{
+  "document": {
+    "reference": "T061803_SN54LVT162244A.pdf",
+    "title": "Single Event Transient and Destructive Testing of the Texas Instrument SN54LVT162244A 16-Bit Buffers/Drivers With 3-State Outputs",
+    "date": "2003-10-10",
+    "document_number": "T061803_SN54LVT162244A",
+    "authors": ["Jim Howard", "Chris Palor"],
+    "test_facility": "Texas A&M University Cyclotron Single Event Effects Test Facility, 15 MeV/amu tune",
+    "modality": "text",
+    "pages": 6
+  },
+  "parts": [
+    {
+      "part_number": "SN54LVT162244A",
+      "manufacturer": "Texas Instruments",
+      "function": "16-Bit Buffer/Driver with 3-State Outputs",
+      "technology": "LVT (BiCMOS low-voltage) - not stated explicitly in document",
+      "lot_date_code": "0301",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 76.2,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 1.0e-7,
+          "xs_at_let_mev_cm2_mg": 76.2,
+          "xs_basis": "device",
+          "xs_bound": "limiting",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "VCC = 3.3 V, room temperature, Ar/Cu/Xe at normal incidence and 45 deg (LETeff 8.7, 12.3, 20.7, 29.3, 53.9, 76.2 MeV-cm2/mg); latchup detected by an 80 mA power-supply current limit, never exceeded; each part exposed to 1e7 ions/cm2 or until a latch event",
+          "source_quotes": [
+            {
+              "quote": "Each part was place in the beam until a latch event occurred or 107 ions/cm2 –the beam fluence was then recorded. During our experiment, no latchup event occurred, yielding a threshold LET for latchup > 76.2 MeV-cm2/mg.",
+              "page": 4
+            },
+            {
+              "quote": "Latch up for the device under test was monitored by setting the power supply current limit to 80 mA. If at any point the device starts to draw more than 80 mA then the power supply will shut down automatically. The set power supply current limit was never exceeded during testing.",
+              "page": 4
+            }
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 18.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": 8.0e-5,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": 18.0, "w": 30.0, "s": 1.5},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "vds_volts": null,
+          "vgs_volts": null,
+          "provenance": "measured",
+          "condition": "VCC = 3.3 V, inputs 3.3 V, outputs monitored through 74LS85 comparators (transient detected when P=Q output dropped ~0.25-0.3 V below its high level); cross section = transient events / total fluence at each LET, up to 1e7 ions/cm2 per run. Empirically transients occurred with Cu (LETeff 20.7) and Xe but not with Ar (LETeff 8.7 and 12.3), bracketing the onset between 12.3 and 20.7 MeV-cm2/mg.",
+          "source_quotes": [
+            {
+              "quote": "An average cross section was determined for a given LET as the number of transient events observed divided by the total fluence of all the runs at that LET. The cross section results are presented in Figure 3. A Weibull fit to the data gives an LET threshold for transient of approximately 18 MeV-cm2/mg and a saturation cross section is approximately 10-4 cm2.",
+              "page": 4
+            },
+            {
+              "quote": "DUT #1 DUT #2 Weibull Fit ? sat = 8 x 10-5 cm2  L 0 = 18 MeV-cm2/mg  W = 30 MeV-cm2/mg  S = 1.5",
+              "page": 4
+            },
+            {
+              "quote": "Figure 3. Transient cross section as a function of the effective LET for the SN54LVT162244A 16-Bit Buffers. The curve shows an approximate threshold of 18 MeV-cm2/mg and a saturation cross section of about 10-4 cm2.",
+              "page": 5
+            },
+            {
+              "quote": "Transients from the SN54LVT162244A were encountered with the Cu and Xe beams.",
+              "page": 4
+            }
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "Contradiction on saturation cross section: the Figure 3 legend gives sigma_sat = 8e-5 cm2 while the narrative and the figure caption both say 'approximately 10-4 cm2'. The fitted legend value (8e-5) is recorded as primary; 1e-4 cm2 is the alternative.",
+        "saturated_xs_cm2 is a fitted Weibull asymptote (sigma_sat from the Weibull fit printed in the Figure 3 legend), not an observed plateau; the highest measured LET is 76.2 MeV-cm2/mg.",
+        "let_threshold_mev_cm2_mg = 18 is the Weibull L0 fit parameter, not a directly observed onset. The observed bracket is 12.3 < LETth <= 20.7 MeV-cm2/mg (no transients with Ar, transients with Cu).",
+        "SEL limiting cross section 1e-7 cm2 derived as 1/fluence from the 1e7 ions/cm2 zero-event runs; not stated in the document.",
+        "Transient pulse widths were inferred from comparator output heights, not measured on the DUT: one example transient inferred at about 315 ns and another at about 50 ns (Figures 4 and 5). No amplitude data - the report states transient heights could not be determined.",
+        "No TID data in this document."
+      ],
+      "notes": "GSFC categorisation: 'The SN54LVT162244A 16-Bit Buffers/Drivers are Category 2 devices' (recommended for GSFC spaceflight use but may require mitigation). Flux 5.8e4 to 1.6e5 particles/cm2/s. Normal-incidence ion LETs: Ar 8.57, Cu 20.7, Xe 53.1 MeV-cm2/mg."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index claims 1 part; 1 part extracted - agreement.",
+      "The document reports no total-dose testing; tid[] is empty by design, not by omission."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}

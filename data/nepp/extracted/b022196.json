@@ -1,0 +1,530 @@
+{
+  "document": {
+    "reference": "b022196.pdf",
+    "title": "Single Event Effect Test Report on the Intel 80386 Microprocessor, 80387 Coprocessor, and 82380 Integrated Peripheral (Version 1.0)",
+    "date": "1996-03-07",
+    "document_number": "b022196",
+    "authors": ["Amy K. Moran", "Kenneth A. LaBel"],
+    "test_facility": "Brookhaven National Laboratories (BNL) Single Event Upset Test Facility (SEUTF), twin Tandem Van de Graaff",
+    "modality": "text",
+    "pages": 8
+  },
+  "parts": [
+    {
+      "part_number": "MQ80386-25/B",
+      "manufacturer": "Intel",
+      "function": "32-bit microprocessor",
+      "technology": "CHMOS IV",
+      "lot_date_code": "9442",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 4.0,
+          "let_threshold_upper_mev_cm2_mg": 5.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "COUNT SEUs (device fails to write to a test address, or performs a memory transfer or calculation incorrectly); dynamic test, single-board computer, 16 MHz external clock, Vcc = 5 V and Vcc +/-5%, nominal 25 C, fluence 1e6 p/cm2 per run",
+          "source_quotes": [
+            {"quote": "The LETth (threshold) is between 4-5 for count and reset SEUs, and between 5-6 for lockup SEUs.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 4.0,
+          "let_threshold_upper_mev_cm2_mg": 5.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "RESET SEUs (device locks up, Icc stays at nominal, condition cleared by a reset signal without cycling power); dynamic test, 16 MHz external clock, nominal 25 C",
+          "source_quotes": [
+            {"quote": "The LETth (threshold) is between 4-5 for count and reset SEUs, and between 5-6 for lockup SEUs.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 5.0,
+          "let_threshold_upper_mev_cm2_mg": 6.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "LOCKUP SEUs (device locks up, Icc drops from a nominal 134 mA to ~100 mA indicative of standby mode, power reset required to recover; test runs halted upon lockup); the report classes these as SEUs, recorded here as SEFI because they are functional interrupts requiring a power cycle",
+          "source_quotes": [
+            {"quote": "The LETth (threshold) is between 4-5 for count and reset SEUs, and between 5-6 for lockup SEUs. During lockup, the device current dropped from normal operating current of 134mA to ~100mA; the device is suspected to be entering a standby mode.", "page": 3},
+            {"quote": "Lockup: the device locks up, Icc drops to a current indicative of standby operating mode, and the condition requires a power reset to recover.", "page": 2}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 30.0,
+          "let_threshold_upper_mev_cm2_mg": 32.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "MICROLATCH (Icc rises above normal operating level but stays below the device specified maximum of 680 mA; power reset required to clear). A two-minute dwell test was performed after a microlatch and the device recovered fully following a power reset. Nominal 25 C, Vcc = 5 V",
+          "source_quotes": [
+            {"quote": "\"Traditional\" SEL (Icc > maximum for the device) was not seen on any test run. However, microlatch was observed, with an LETth between 30 and 32. A two-minute dwell test was performed following a microlatch; the device recovered fully following a power reset.", "page": 3}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "'Traditional' SEL (Icc above the 680 mA device maximum) not seen on any test run; the maximum LET reached for this device is not stated anywhere in the report and Figure 5 is not available, so no lower-bound LET can be recorded",
+          "source_quotes": [
+            {"quote": "\"Traditional\" SEL (Icc > maximum for the device) was not seen on any test run.", "page": 3},
+            {"quote": "SEL data for all 80386 devices tested is presented in Figure 5. (Figure 5 not available)", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Figures 1, 2, 3, 4 and 5 (combined, count, reset and lockup SEU data, and SEL data) are marked 'not available' in this copy of the report, so no cross sections could be extracted for this part.",
+        "Maximum LET reached for the traditional-SEL null result is not stated; the ion table tops out at I-127 with LET 59.9 at normal incidence, but the report does not say the 80386 was taken there.",
+        "Sample size not stated per device: 'Two to three samples, typically, were tested per device type.'",
+        "Intro defines LETth at a fluence of 1e7 particles/cm2 but the test parameters state 'Fluences: 1E6 particles/cm2' - internal inconsistency affecting every threshold in this report.",
+        "'Lockup SEU' is recorded as SEFI (power-cycle-requiring functional interrupt); the report itself calls it an SEU. Do not double count with the count/reset SEU records.",
+        "The report notes that an SEU in a peripheral (80387 or 82380) can present as an error on the 80386, so per-device attribution is uncertain in a system-level test."
+      ],
+      "notes": "Categorised by the report as Category 3 (recommended for some spaceflight applications, but requires extensive SEE mitigation techniques or SEL recovery mode)."
+    },
+    {
+      "part_number": "H30466A-21",
+      "manufacturer": "SEI (Space Electronics Inc.) - Intel 80386 die repackaged into a RadPak",
+      "function": "32-bit microprocessor (repackaged Intel 80386)",
+      "technology": "CHMOS IV",
+      "lot_date_code": "9606",
+      "sample_size": 2,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 5.0,
+          "let_threshold_upper_mev_cm2_mg": 6.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "COUNT SEUs; dynamic test, single-board computer, 16 MHz external clock, Vcc = 5 V and Vcc +/-5%, nominal 25 C, serial numbers 042 and 044",
+          "source_quotes": [
+            {"quote": "LETth is between 5-6 for count SEUs, between 3.4-5 for reset SEUs, and between 6-11.4 for lockup SEUs.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 3.4,
+          "let_threshold_upper_mev_cm2_mg": 5.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "RESET SEUs (device locks up, Icc at nominal, cleared by a reset signal without cycling power); dynamic test, 16 MHz external clock, nominal 25 C",
+          "source_quotes": [
+            {"quote": "LETth is between 5-6 for count SEUs, between 3.4-5 for reset SEUs, and between 6-11.4 for lockup SEUs.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEFI",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 6.0,
+          "let_threshold_upper_mev_cm2_mg": 11.4,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "LOCKUP SEUs (Icc drops to standby level, power reset required to recover; runs halted on lockup); recorded as SEFI, the report calls them SEUs",
+          "source_quotes": [
+            {"quote": "LETth is between 5-6 for count SEUs, between 3.4-5 for reset SEUs, and between 6-11.4 for lockup SEUs.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 35.0,
+          "let_threshold_upper_mev_cm2_mg": 37.5,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "MICROLATCH (Icc above normal but below the 680 mA device maximum; power reset required). A 15-minute dwell test was performed in the microlatch state and the device recovered fully after a power reset. Nominal 25 C, Vcc = 5 V",
+          "source_quotes": [
+            {"quote": "\"Traditional\" SEL (Icc > maximum for the device) was not seen on any test run. However, microlatch was observed, with LETth between 35-37.5. A 15-minute dwell test was performed, with the device in a microlatch state; the device recovered fully following a power reset.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "'Traditional' SEL (Icc above the 680 mA device maximum) not seen on any test run; maximum LET reached not stated (Figure 7 unavailable)",
+          "source_quotes": [
+            {"quote": "\"Traditional\" SEL (Icc > maximum for the device) was not seen on any test run.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "Figures 6 and 7 (total SEU and microlatch data) are marked 'not available' in this copy, so no cross sections could be extracted for this part.",
+        "Maximum LET reached for the traditional-SEL null result is not stated.",
+        "Intro defines LETth at a fluence of 1e7 particles/cm2 while the test parameters give 1e6 particles/cm2 per run.",
+        "This is an Intel 80386 die repackaged by SEI in a RadPak; the reset-SEU threshold (3.4-5) is lower than the Intel-packaged MQ80386-25/B (4-5) while the count-SEU threshold is higher (5-6 vs 4-5).",
+        "'Lockup SEU' recorded as SEFI; the report calls it an SEU. Do not double count."
+      ],
+      "notes": "Tested for the EOS-AM project. Categorised by the report as Category 3 (all 80386 and 80387 devices tested)."
+    },
+    {
+      "part_number": "MQ80387-20/B",
+      "manufacturer": "Intel",
+      "function": "Numeric/math coprocessor",
+      "technology": "CHMOS IV",
+      "lot_date_code": "9415",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 9.0,
+          "let_threshold_upper_mev_cm2_mg": 11.4,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Count and reset SEUs (lockup SEUs were not seen); dynamic test, single-board computer, 16 MHz external clock, Vcc = 5 V and Vcc +/-5%, nominal 25 C, fluence 1e6 p/cm2 per run",
+          "source_quotes": [
+            {"quote": "The LETth is between 9-11.4. Only count and reset SEUs were seen; lockup SEUs were not. Figure 8 displays data for count and reset SEU.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.0e-06,
+          "xs_at_let_mev_cm2_mg": 35.0,
+          "xs_basis": "device",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Total SEU device cross section at the highest plotted LET (~35 MeV*cm2/mg), read off Figure 8; the curve is still rising and no saturation is reached",
+          "source_quotes": [
+            {"quote": "Figure 8: Intel MQ80387-20B data for count and reset SEU.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 32.0,
+          "let_threshold_upper_mev_cm2_mg": 35.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.5e-05,
+          "xs_at_let_mev_cm2_mg": 40.0,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "MICROLATCH: Icc jumped from a typical 60 mA to 154-223 mA, staying below the 310 mA device maximum. The device remained functional during microlatch; a reset signal restored function but left the current high, and only a power reset returned the current to normal. A 15-minute dwell test in the microlatch state was survived. Cross section read off Figure 9 at LET ~40 MeV*cm2/mg (highest plotted point)",
+          "source_quotes": [
+            {"quote": "LETth for microlatch SEL was between 32 and 35. During a microlatch, the current jumped from a typical 60mA to between 154-223mA. The device remained functional during a microlatch; upon a reset signal, the device would functionally recover, while the current remained at the higher microlatch level. A power reset brought the current back to normal levels.", "page": 5},
+            {"quote": "Figure 9: Intel MQ80387-20B microlatch data.", "page": 5}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 45.0,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "'Traditional' SEL (Icc above the 310 mA device maximum) not observed; the highest LET plotted in Figure 9 is ~45 MeV*cm2/mg, taken as the maximum LET reached for this device",
+          "source_quotes": [
+            {"quote": "\"Traditional\" SEL was not observed. Figure 9 displays microlatch data.", "page": 5},
+            {"quote": "Figure 9: Intel MQ80387-20B microlatch data.", "page": 5}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "SEU cross section 9.0e-6 cm2 at LET ~35 read from Fig. 8, plot only, 2 significant figures.",
+        "Microlatch cross section 4.5e-5 cm2 at LET ~40 read from Fig. 9, plot only, 2 significant figures.",
+        "The lower-bound LET of 45 for traditional SEL is inferred from the highest plotted point in Fig. 9, not stated in the text.",
+        "Part number printed in the document as MQ80387-20B; the index lists MQ80387-20/B.",
+        "Intro defines LETth at a fluence of 1e7 particles/cm2 while the test parameters give 1e6 particles/cm2 per run.",
+        "Sample size not stated per device: 'Two to three samples, typically, were tested per device type.'",
+        "Microlatch cross section is non-monotonic in Fig. 9 (about 3e-6 at LET 35, 9e-6 at 38, 4.5e-5 at 40, 4e-5 and 2.5e-5 at 45), so no saturation is established."
+      ],
+      "notes": "Tested for the FUSE project. Categorised by the report as Category 3."
+    },
+    {
+      "part_number": "MQ82380-25/B",
+      "manufacturer": "Intel",
+      "function": "Integrated peripheral (DMA transfers, interrupt and timing generation)",
+      "technology": "CHMOS III",
+      "lot_date_code": "9446",
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": 3.4,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": null,
+          "xs_at_let_mev_cm2_mg": null,
+          "xs_basis": "device",
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "RESET SEUs only (count and lockup SEUs were not observed); threshold quoted as approximately 3.4 MeV*cm2/mg, which is the lowest available LET (F-19 at normal incidence, 3.38); dynamic test, 16 MHz external clock, Vcc = 5 V, nominal 25 C",
+          "source_quotes": [
+            {"quote": "LETth for reset SEUs was ~ 3.4. Count and lockup SEUs were not observed. Figure 10 displays SEU data.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": null,
+          "let_threshold_mev_cm2_mg": null,
+          "let_threshold_upper_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 4.5e-05,
+          "xs_at_let_mev_cm2_mg": 20.0,
+          "xs_basis": "device",
+          "xs_bound": "greater_than",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "Total SEU device cross section at the highest plotted LET (~20 MeV*cm2/mg), read off Figure 10; the curve is still rising",
+          "source_quotes": [
+            {"quote": "Figure 10: Intel MQ82380-25/B SEU data.", "page": 6}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 15.0,
+          "let_threshold_upper_mev_cm2_mg": 20.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 9.0e-06,
+          "xs_at_let_mev_cm2_mg": 30.0,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "'Traditional' SEL: device current reached 387 mA, exceeding the specified maximum of 375 mA, on several test runs; the condition was cleared entirely by a SOFTWARE reset. Threshold quoted jointly for microlatch and traditional SEL as between 15 and 20. Cross section read off Figure 11 (SEL series) at LET ~30 MeV*cm2/mg, the highest point plotted",
+          "source_quotes": [
+            {"quote": "Both microlatch and \"traditional\" SEL were observed, with an LETth between 15-20. During several test runs, the device experienced a traditional SEL (with a device current of 387mA, exceeding the specified maximum of 375mA), which was cleared entirely by a software reset. It is suspected that the device actually experienced an SEU which placed it in an undocumented test mode.", "page": 6},
+            {"quote": "Figure 11: Intel MQ82380-25/B microlatch and SEL data.", "page": 7}
+          ]
+        },
+        {
+          "effect": "SEL",
+          "bound": "between",
+          "let_threshold_mev_cm2_mg": 15.0,
+          "let_threshold_upper_mev_cm2_mg": 20.0,
+          "saturated_xs_cm2": null,
+          "xs_at_let_cm2": 8.0e-06,
+          "xs_at_let_mev_cm2_mg": 26.0,
+          "xs_basis": "device",
+          "xs_bound": "measured",
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_xs_cm2": null,
+          "proton_xs_at_energy_mev": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "provenance": "measured",
+          "condition": "MICROLATCH (Icc above normal but below the 375 mA maximum; power reset required to clear). Threshold quoted jointly with traditional SEL as between 15 and 20. Cross section read off Figure 11 (microlatch series) at LET ~26 MeV*cm2/mg, the highest microlatch point plotted. A two-minute dwell test was performed and both the 82380 and 80386 recovered fully after a power reset",
+          "source_quotes": [
+            {"quote": "Both microlatch and \"traditional\" SEL were observed, with an LETth between 15-20.", "page": 6},
+            {"quote": "Despite this coupling, a two-minute dwell test was performed. The 82380 and 80386 both recovered fully, following a power reset. Figure 11 displays both microlatch and SEL data.", "page": 7},
+            {"quote": "Figure 11: Intel MQ82380-25/B microlatch and SEL data.", "page": 7}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "MUTUALLY EXCLUSIVE READINGS: the 387 mA 'traditional SEL' events were cleared by a SOFTWARE reset, and the authors themselves suspect the device instead suffered an SEU that placed it in an undocumented test mode. The SEL record and an SEU reading of the same events are alternatives and must not be counted as two independent findings. See notes.",
+        "SEU cross section 4.5e-5 cm2 at LET ~20 read from Fig. 10, plot only, 2 significant figures.",
+        "SEL cross section 9.0e-6 cm2 at LET ~30 and microlatch cross section 8.0e-6 cm2 at LET ~26 read from Fig. 11, plot only, 2 significant figures. Fig. 11's y-axis is labelled 'Device Cross Section' with no units.",
+        "82380 and 80386 supply currents were coupled: whenever the 82380 latched, the 80386 current also rose (suspected bus contention), so the current-based SEL attribution is not clean.",
+        "LETth 15-20 is quoted jointly for microlatch and traditional SEL and is duplicated into both records - one threshold, not two.",
+        "Reset-SEU threshold of ~3.4 equals the lowest available LET (F-19, 3.38), so the true threshold may be lower; Fig. 10's point at LET 3.4 sits exactly on 1e-6 cm2, which may be a plot floor rather than a measured cross section.",
+        "Intro defines LETth at a fluence of 1e7 particles/cm2 while the test parameters give 1e6 particles/cm2 per run.",
+        "Sample size not stated per device."
+      ],
+      "notes": "Tested for the FUSE project. The report places the 82380 in Category 4 (not recommended for any spaceflight application; may be used but requires very extensive SEU and SEL mitigation). The 387 mA over-current events are recorded here as traditional SEL because that is how the report tabulates them, but the report's own interpretation is that they may be SEU-induced entry into an undocumented test mode - one event class, two readings."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 4
+  }
+}

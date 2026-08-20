@@ -1,0 +1,62 @@
+{
+  "document": {
+    "reference": "tid/PPM-99-040.pdf",
+    "title": "Radiation Report on AD783SQ/883B (Analog Devices) (LDC 9702)",
+    "date": "1999-12-10",
+    "document_number": "PPM-99-040",
+    "authors": ["K. Sahu", "S. Kniffin"],
+    "test_facility": "Co60 gamma ray source",
+    "modality": "text",
+    "pages": 7
+  },
+  "parts": [
+    {
+      "part_number": "AD783SQ/883B",
+      "manufacturer": "Analog Devices",
+      "function": "Complete Very High Speed Sample and Hold Amplifier",
+      "technology": null,
+      "lot_date_code": "9702",
+      "sample_size": 8,
+
+      "tid": [
+        {
+          "value_krad": 50.0,
+          "dose_unit": "rad(Si)",
+          "bound": "at_least",
+          "failed_at_krad": null,
+          "failure_mode": null,
+          "provenance": "measured",
+          "condition": "All 10 tests of Table III (Isupply, PWR_CON, Iin_high, Ibias, +/-PSRR, +Io, -Io, Isink, Acquisition Time) against manufacturer's pre-irradiation data sheet limits; VCC = +5 V, VEE = -5 V, CL = 50 pF; parts irradiated and annealed under bias per Figure 1. Test stopped at 50 krad; no failure observed. Radiation sensitive parameters: None.",
+          "dose_rate_rad_s": 0.04,
+          "dose_rate_range_rad_s": [0.0244, 0.0631],
+          "annealing": "72 h unbiased at 25 C after the 10 krad step (facility power failure); 168 h biased at 25 C after 50 krad - no significant change in any parameter",
+          "source_quotes": [
+            {"quote": "All parts passed all tests up to 50kRads. After annealing the parts at 25°C for 168 hours, the parts showed no significant change in any parameter.", "page": 1},
+            {"quote": "The total dose radiation levels were 2.5, 5.0, 10.0, 20.0, 30.0, and 50.0kRads.1 The average dose rate was 0.16kRads/hour (0.04Rads/s).", "page": 1},
+            {"quote": "Average Dose Rate = 50,000 RADS/310 HOURS=161.0 RADS/HOUR=0.04RADS/SEC", "page": 5},
+            {"quote": "Radiation sensitive parameters: None.", "page": 7}
+          ]
+        }
+      ],
+
+      "see": [],
+      "dd": [],
+
+      "confidence": "high",
+      "flags": [
+        "part number differs from index: doc = AD783SQ/883B, index = AD783SQ",
+        "Table IV Isink measured 9.2-12.5 mA against a stated spec limit of +/-5.0 mA at every step INCLUDING the initial pre-irradiation measurement, yet the report declares all parts passed all tests. The spec limit or the measurement scale for Isink appears to be wrong; this is not a radiation effect.",
+        "Table IV +Io units are printed as uA while Table III and -Io give mA for the same +/-5.0 limits; unit inconsistency in the source.",
+        "Test sequence was interrupted by a ~72 hour unbiased anneal after the 10 krad step due to a facility power failure, so the 20/30/50 krad points are not a continuous biased-irradiation sequence.",
+        "Per-step dose rates in Table II range from 0.088 to 0.227 krad/hour, a factor of ~2.6 spread; the quoted 0.16 krad/hour average is computed as 50 krad over 310 elapsed hours (which includes the anneal/measurement gaps), not as a beam-on average.",
+        "No post-irradiation specification limits were provided by the manufacturer; pass/fail is against pre-irradiation data sheet limits."
+      ],
+      "notes": "Co-60 total dose only; no SEE or displacement damage data. 10 samples characterised, 8 irradiated under bias (SNs 166-173), 2 controls (SNs 164, 165). Steps 2.5, 5.0, 10.0, 20.0, 30.0, 50.0 krad(Si) cumulative. dose_rate_range_rad_s converted from Table II per-step rates 0.088-0.227 krad/hour."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

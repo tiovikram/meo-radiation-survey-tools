@@ -1,0 +1,75 @@
+{
+  "document": {
+    "reference": "T110910_ADS7881.pdf",
+    "title": "Single-Event Latchup Testing of the Texas Instruments ADS7881 12-bit SAR ADC",
+    "date": "2010-11-09",
+    "document_number": "T110910_ADS7881",
+    "authors": ["J. A. Pellish", "H. S. Kim", "A. M. Phan", "A. J. Boutte"],
+    "test_facility": "Texas A&M University Radiation Effects Facility, 15 MeV/amu tune",
+    "modality": "text",
+    "pages": 5
+  },
+  "parts": [
+    {
+      "part_number": "ADS7881IPFBT",
+      "manufacturer": "Texas Instruments",
+      "function": "12-bit 4 MS/s successive-approximation-register analog-to-digital converter",
+      "technology": "Bulk CMOS",
+      "lot_date_code": "1010",
+      "sample_size": 4,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEL",
+          "bound": "lower_bound",
+          "let_threshold_mev_cm2_mg": 77.0,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "60 C, +5 Vdc, static operation, inputs tied low; 181-Ta at 2076 MeV (LET 77 MeV cm2/mg), fluence to 1e7 cm-2",
+          "source_quotes": [
+            {"quote": "Many exposures were conducted, covering irradiations on four separate devices from the same manufacturing lot date code. None of the devices experienced a sustained high-current state that required user-intervention to correct.", "page": 4},
+            {"quote": "181\n    Ta  2076          119                     77", "page": 3},
+            {"quote": "Since the device remained operational throughout the testing, including after exposure, the conclusion is that these events are activating (“turning on”) portions of the analog circuitry and are not destructive.", "page": 4}
+          ]
+        },
+        {
+          "effect": "SET",
+          "bound": "upper_bound",
+          "let_threshold_mev_cm2_mg": 8.5,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "60 C, +5 Vdc, static; non-destructive 0.3-0.5 s high-current spikes (up to ~200 mA) on the analog supply, observed with 40-Ar (LET 8.5) and 181-Ta (LET 77)",
+          "source_quotes": [
+            {"quote": "However, quickly after each irradiation cycle began, a large 0.3-0.5 s current spike was observed. This spike initially looked like a latchup event because it was tripping the current compliance of the power supply.", "page": 4},
+            {"quote": "Note that these high-current events were observed for both argon and tantalum irradiations, suggesting that the event threshold is low.", "page": 4},
+            {"quote": "40\n   Ar    516          183                     8.5", "page": 3}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "medium",
+      "flags": [
+        "The high-current transient events are recorded as SET because the report explicitly concludes they are non-destructive analog turn-on events, not latchup; the LET 8.5 figure is an upper bound on their threshold (lowest LET tested), not a measured threshold.",
+        "No cross-sections reported for either the SEL bound or the high-current transients."
+      ],
+      "notes": "Five parts supplied, four prepared and irradiated (acid-etched to expose die). LET calculations reference the top-surface incident ion; overlayer count unknown. Current limit set to 110% of absolute maximum rating; compliance raised to ~200 mA to observe events. After the current settled to ~12 mA (below the 22 mA maximum) no further transients appeared. Lot recommended with reservations; recommendation covers SEL only, not SEU or SET rates."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [],
+    "parts_claimed_by_index": 1
+  }
+}

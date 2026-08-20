@@ -1,0 +1,96 @@
+{
+  "document": {
+    "reference": "https://nepp.nasa.gov/files/28339/NEPP-CP-2016-Berg-Presentation-RADECS-TN35422.pdf",
+    "title": "The Effects of Race Conditions when Implementing Single-Source Redundant Clock Trees in Triple Modular Redundant Synchronous Architectures",
+    "date": "2016-09-19",
+    "document_number": "NEPP-CP-2016-Berg-Presentation-RADECS-TN35422",
+    "authors": ["Melanie Berg", "Ken LaBel", "Jonathan Pellish"],
+    "test_facility": null,
+    "modality": "text",
+    "pages": 27
+  },
+  "parts": [
+    {
+      "part_number": "XC7K325T",
+      "manufacturer": "Xilinx",
+      "function": "Kintex-7 SRAM-based FPGA",
+      "technology": "SRAM-based FPGA",
+      "lot_date_code": null,
+      "sample_size": null,
+      "tid": [],
+      "see": [
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "NEPP counter-array design under analysis, No-TMR build; heavy ion, LET range approximately 0-12 MeV cm2/mg; results expressed as mean fluence to failure (MFTF, particles/cm2)",
+          "source_quotes": [
+            {"quote": "Device under test (DUT): Xilinx Kintex-7 FPGA (XC7K325T).", "page": 19},
+            {"quote": "There were three versions of the counter-array DUA; based on the inserted TMR scheme: – No TMR, – GTMR, and – DTMR.", "page": 19}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "NEPP counter-array, GTMR-with-partitioning build (three clock domains, one per TMR domain); heavy ion, LET ~0-12 MeV cm2/mg",
+          "source_quotes": [
+            {"quote": "Low LET: GTMR ≅ DTMR… And is a decade better than No TMR", "page": 24},
+            {"quote": "LET >5MeVcm2/mg: GTMR ≅ No TMR… And is a decade worse than DTMR", "page": 24},
+            {"quote": "Consequently, Kintex-7 GTMR versus DTMR heavy-ion data show that GTMR is an ineffective and unreliable mitigation solution.", "page": 26}
+          ]
+        },
+        {
+          "effect": "SEU",
+          "bound": "measured",
+          "let_threshold_mev_cm2_mg": null,
+          "saturated_xs_cm2": null,
+          "xs_basis": null,
+          "xs_bound": null,
+          "weibull": {"l0": null, "w": null, "s": null},
+          "limiting_proton_xs_cm2": null,
+          "proton_energy_mev": null,
+          "bendel": {"a": null, "b": null},
+          "fom": null,
+          "condition": "NEPP counter-array, DTMR-with-partitioning build (single clock shared across three TMR domains); heavy ion, LET ~0-12 MeV cm2/mg",
+          "source_quotes": [
+            {"quote": "DTMR strength decreased due to clock SETs that occur at higher clock tree leaves.", "page": 24},
+            {"quote": "Heavy-ion radiation data show that a singular clock domain (DTMR) provides an improved TMR methodology for SRAM-based FPGAs over redundant clocks.", "page": 4}
+          ]
+        }
+      ],
+      "dd": [],
+      "confidence": "low",
+      "flags": [
+        "conference presentation: all quantitative heavy-ion results appear only as a plotted MFTF-vs-LET curve (page 24) with no numeric table; no cross sections, LET thresholds, Weibull parameters, test facility, ion species, flux, fluence, temperature or bias are stated anywhere in the deck",
+        "no numeric values were read off the figure",
+        "the three see[] entries distinguish design mitigation variants of the same DUT, not distinct device conditions in the usual radiation-test sense"
+      ],
+      "notes": "The deliverable's subject is a TMR architecture comparison, not device characterisation: GTMR clock-skew between redundant clock domains creates race conditions that weaken mitigation as device/design size grows. Data are reported as MFTF (mean fluence to failure) rather than cross section. Conclusion: DTMR is the more applicable TMR strategy for large commercial SRAM-based FPGAs."
+    }
+  ],
+  "extraction": {
+    "status": "ok",
+    "warnings": [
+      "Index part string is 'XC7K325T-1FBG900 Kintex K7'; the deck only ever names 'XC7K325T', so the speed/package suffix was not adopted.",
+      "No extractable numeric radiation parameters. Every record is qualitative and carries null values by design."
+    ],
+    "parts_claimed_by_index": 1
+  }
+}
